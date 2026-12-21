@@ -4,7 +4,6 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, ChevronRight, Clock3, LockKeyhole, Search, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
 import { useLearningProgress } from "@/components/progress-provider";
-import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { ClayCard, ClaySearchBar } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
 import type { ChapterSummary } from "@/types/vocabulary";
@@ -67,7 +66,7 @@ export function ChaptersList({ chapters }: { chapters: ChapterSummary[] }) {
                 <div className="chapter-tile-body">
                   <div className="chapter-tile-title"><span>Chapter {formatChapter(chapter.chapter)}</span><ChevronRight size={16} /></div>
                   <h3>{chapter.englishTitle ?? "Waiting for source"}</h3>
-                  <p>{chapter.available ? <><span lang="ko">{chapter.title}</span>{chapter.title && <KoreanAudioButton text={chapter.title} label={`Listen to the Chapter ${formatChapter(chapter.chapter)} Korean title`} size="small" className="chapter-tile-title-audio" />} · {chapter.vocabularyCount} vocabulary cards{chapter.bookAvailable ? ` · ${chapter.bookPageCount} source pages in Book Mode` : ""}</> : "Add this chapter’s source PDF to open its vocabulary."}</p>
+                  <p>{chapter.available ? <><span lang="ko">{chapter.title}</span> · {chapter.vocabularyCount} vocabulary cards{chapter.bookAvailable ? ` · ${chapter.bookPageCount} source pages in Book Mode` : ""}</> : "Add this chapter’s source PDF to open its vocabulary."}</p>
                   {chapter.available ? <div className="chapter-tile-progress"><span><span style={{ width: `${completion}%` }} /></span><small>{completion}% learned</small></div> : <div className="pending-foot"><Clock3 size={14} /> Content not added yet</div>}
                 </div>
                 <div className="chapter-tile-bottom">{chapter.available ? <><span>{chapter.bookAvailable ? "Open Book Mode" : "Open study space"}</span><ArrowRight size={15} /></> : <><span>View source status</span><ArrowRight size={15} /></>}</div>

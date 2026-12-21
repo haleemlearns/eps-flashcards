@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { AppShell } from "@/components/app-shell";
 import { ProgressProvider } from "@/components/progress-provider";
+import { getChapters } from "@/lib/content";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" suppressHydrationWarning>
       <body>
         <ProgressProvider>
-          <AppShell>{children}</AppShell>
+          <AppShell primaryChapter={getChapters().find((chapter) => chapter.chapter === 1) ?? null}>{children}</AppShell>
         </ProgressProvider>
       </body>
     </html>

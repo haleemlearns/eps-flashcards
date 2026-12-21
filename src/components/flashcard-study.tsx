@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Check, Heart, HelpCircle, Repeat2, RotateCw, Shuffle, Sparkles, Volume2 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useLearningProgress } from "@/components/progress-provider";
+import { useLearningProgress, type ReviewRating } from "@/components/progress-provider";
 import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
 import type { VocabularyItem } from "@/types/vocabulary";
@@ -36,6 +36,9 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   const isLearned = current ? progress.learnedIds.includes(current.id) : false;
   const isDifficult = current ? progress.difficultIds.includes(current.id) : false;
   const isFavorite = current ? progress.favoriteIds.includes(current.id) : false;
+  const hasDistinctLearnerEnglish = current?.sourceEnglish
+    ? current.englishMeaning.trim().toLocaleLowerCase() !== current.sourceEnglish.trim().toLocaleLowerCase()
+    : false;
   const percent = items.length ? (currentIndex / items.length) * 100 : 0;
   const currentId = current?.id;
   const { markSeen } = progress;
@@ -57,6 +60,11 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   }, [items.length]);
 
   const flip = useCallback(() => setFlipped((value) => !value), []);
+  const rateRecall = (rating: ReviewRating) => {
+    if (!current) return;
+    progress.rateReview(current.id, rating);
+    next();
+  };
 
   useEffect(() => {
     const handleKeys = (event: KeyboardEvent) => {
@@ -139,19 +147,21 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
                 <button type="button" className={`tiny-action ${isFavorite ? "is-saved" : ""}`} onClick={() => progress.toggleFavorite(current.id)} aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}><Heart size={17} fill={isFavorite ? "currentColor" : "none"} /></button>
               </div>
               <div className="meaning-block">
-                <span className="meaning-label">தமிழ்</span><strong className="meaning-tamil" lang="ta">{current.tamilMeaning}</strong>
+                <span className="meaning-label">தமிழ் · LEARNER SUPPORT</span><strong className="meaning-tamil" lang="ta">{current.tamilMeaning}</strong>
                 <span className="meaning-divider" />
-                <span className="meaning-label">ENGLISH</span><strong className="meaning-english">{current.englishMeaning}</strong>
+                <span className="meaning-label">{current.sourceEnglish ? "ENGLISH · TEXTBOOK GLOSS" : "ENGLISH"}</span>
+                <strong className="meaning-english">{current.sourceEnglish ?? current.englishMeaning}</strong>
+                {hasDistinctLearnerEnglish && <><span className="meaning-label meaning-label-support">ENGLISH LEARNER NOTE · SUPPLEMENTARY</span><strong className="meaning-english meaning-english-support">{current.englishMeaning}</strong></>}
                 <span className="meaning-romanization">{current.romanization}</span>
               </div>
               <div className="example-block">
-                <div className="example-heading"><span>IN A SENTENCE</span><KoreanAudioButton text={current.exampleSentence.korean} label={`Listen to example: ${current.exampleSentence.korean}`} speed={speed} size="small" /></div>
+                <div className="example-heading"><span>{current.exampleSentence.source === "textbook" ? "TEXTBOOK KOREAN EXAMPLE · TRANSLATIONS BELOW" : "SUPPLEMENTARY GUIDED PRACTICE · NOT A TEXTBOOK QUOTE"}</span><KoreanAudioButton text={current.exampleSentence.korean} label={`Play browser-generated Korean speech for example: ${current.exampleSentence.korean}`} speed={speed} size="small" /></div>
                 <p className="example-korean" lang="ko">{current.exampleSentence.korean}</p>
                 <p className="example-romanization">{current.exampleSentence.romanization}</p>
-                <p className="example-tamil" lang="ta">{current.exampleSentence.tamilMeaning}</p>
-                <p className="example-english">{current.exampleSentence.englishMeaning}</p>
+                <div className="example-translation-row"><span className="example-translation-label">{current.exampleSentence.source === "textbook" ? "Tamil translation" : "Tamil learner support · supplementary"}</span><p className="example-tamil" lang="ta">{current.exampleSentence.tamilMeaning}</p></div>
+                <div className="example-translation-row"><span className="example-translation-label">{current.exampleSentence.source === "textbook" ? "English translation" : "English learner support · supplementary"}</span><p className="example-english">{current.exampleSentence.englishMeaning}</p></div>
               </div>
-              <div className="flashcard-footer"><span><Volume2 size={14} /> Browser Korean speech · ko-KR</span><button type="button" className="back-to-word" onClick={() => setFlipped(false)}>Korean side <RotateCw size={13} /></button></div>
+              <div className="flashcard-footer"><span><Volume2 size={14} /> Browser-generated Korean speech · not textbook audio</span><button type="button" className="back-to-word" onClick={() => setFlipped(false)}>Korean side <RotateCw size={13} /></button></div>
             </div>
           </ClayCard>
         </motion.div>
@@ -166,6 +176,12 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
         </div>
         <button className="control-next" onClick={next} type="button" aria-label="Next flashcard"><span>Next</span><ArrowRight size={18} /></button>
       </div>
+      {flipped && <div className="review-rating-panel" aria-label="Schedule the next vocabulary review">
+        <div><strong>How well did you recall it?</strong><span>Choose a rating to schedule the next review. No textbook answer is scored.</span></div>
+        <div className="review-rating-options">
+          {([{ id: "again", label: "Again" }, { id: "hard", label: "Hard" }, { id: "good", label: "Good" }, { id: "easy", label: "Easy" }] as const).map(({ id, label }) => <button type="button" className={`review-rating review-rating-${id}`} key={id} onClick={() => rateRecall(id)}>{label}</button>)}
+        </div>
+      </div>}
       <div className="study-shortcuts"><span><kbd>←</kbd><kbd>→</kbd> move between cards</span><span><kbd>space</kbd> flip card</span><span><Repeat2 size={13} /> progress saves on this device</span></div>
     </section>
   );

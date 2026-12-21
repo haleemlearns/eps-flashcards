@@ -1,14 +1,25 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 
-const chapterDirectory = path.join(process.cwd(), "src", "data", "chapters");
+const repositoryRoot = process.cwd();
+const chapterDirectory = path.join(repositoryRoot, "src", "data", "chapters");
+const examDirectory = path.join(repositoryRoot, "src", "data", "exams");
 const files = readdirSync(chapterDirectory).filter((file) => /^chapter-\d{2}\.json$/.test(file)).sort();
+const bookFiles = readdirSync(chapterDirectory).filter((file) => /^chapter-\d{2}-book\.json$/.test(file)).sort();
 const allIds = new Set();
+const chapterData = new Map();
 const tamilScript = /\p{Script=Tamil}/u;
 const latinScript = /\p{Script=Latin}/u;
 const hangulScript = /\p{Script=Hangul}/u;
-let total = 0;
+const verificationStatuses = new Set(["verified", "needs-review", "unavailable"]);
+let totalVocabulary = 0;
+let totalBookPages = 0;
+let totalExamQuestions = 0;
 const errors = [];
+
+function isRecord(value) {
+  return Boolean(value && typeof value === "object" && !Array.isArray(value));
+}
 
 function validateMeanings(meanings, context) {
   if (!meanings || typeof meanings !== "object") {
@@ -27,6 +38,62 @@ function validateMeanings(meanings, context) {
   }
 }
 
+function publicAssetExists(assetPath, context) {
+  if (typeof assetPath !== "string" || !assetPath.startsWith("/")) {
+    errors.push(`${context}: expected a local public asset path beginning with /.`);
+    return false;
+  }
+  const resolved = path.join(repositoryRoot, "public", assetPath.replace(/^\/+/, ""));
+  if (!existsSync(resolved)) {
+    errors.push(`${context}: missing local image at ${assetPath}.`);
+    return false;
+  }
+  return true;
+}
+
+function validateBookText(text, context) {
+  if (!isRecord(text)) {
+    errors.push(`${context}: expected a source/translation text object.`);
+    return;
+  }
+  const fields = ["korean", "sourceEnglish", "learnerEnglish", "learnerTamil"];
+  const populated = fields.filter((field) => typeof text[field] === "string" && text[field].trim());
+  if (!populated.length) errors.push(`${context}: at least one source or learner-text field is required.`);
+  for (const field of fields) {
+    if (text[field] !== undefined && (typeof text[field] !== "string" || !text[field].trim())) {
+      errors.push(`${context}: ${field} must be non-empty text when supplied.`);
+    }
+  }
+  if (text.learnerTamil && /\p{Letter}/u.test(text.learnerTamil) && !tamilScript.test(text.learnerTamil)) {
+    errors.push(`${context}: learnerTamil text must contain Tamil-script text when it contains letters.`);
+  }
+  if (text.sourceEnglish && (!latinScript.test(text.sourceEnglish) || tamilScript.test(text.sourceEnglish))) {
+    errors.push(`${context}: sourceEnglish must contain English/Latin text and no Tamil-script text.`);
+  }
+}
+
+function validateNoSourceAnswerKeys(value, context) {
+  if (Array.isArray(value)) {
+    value.forEach((item, index) => validateNoSourceAnswerKeys(item, `${context}[${index}]`));
+    return;
+  }
+  if (!isRecord(value)) return;
+  for (const [key, nested] of Object.entries(value)) {
+    if (["correctOptionId", "answerKey", "answers"].includes(key)) {
+      errors.push(`${context}.${key}: source-book sidecars must not invent textbook answers.`);
+    }
+    if (key === "audio" && isRecord(nested)) {
+      if (nested.status !== "unavailable" || !nested.note) {
+        errors.push(`${context}.audio: unavailable textbook audio needs an explicit note; do not substitute generated speech.`);
+      }
+      if (["path", "file", "url", "src"].some((audioKey) => nested[audioKey])) {
+        errors.push(`${context}.audio: this supplied PDF has no playable source audio.`);
+      }
+    }
+    validateNoSourceAnswerKeys(nested, `${context}.${key}`);
+  }
+}
+
 for (const file of files) {
   const chapterPath = path.join(chapterDirectory, file);
   let chapter;
@@ -42,10 +109,11 @@ for (const file of files) {
     errors.push(`${file}: vocabulary must be an array.`);
     continue;
   }
+  chapterData.set(expectedNumber, chapter);
   if (!Array.isArray(chapter.categories)) errors.push(`${file}: categories must be an array.`);
-  if (chapter.heroImage) {
-    const heroImage = path.join(process.cwd(), "public", chapter.heroImage.replace(/^\/+/, ""));
-    if (!existsSync(heroImage)) errors.push(`${file}: missing hero image at ${chapter.heroImage}.`);
+  if (chapter.heroImage) publicAssetExists(chapter.heroImage, `${file} heroImage`);
+  if (chapter.source?.verificationStatus && !verificationStatuses.has(chapter.source.verificationStatus)) {
+    errors.push(`${file}: unsupported source verificationStatus ${chapter.source.verificationStatus}.`);
   }
   if (chapter.practicePattern) {
     const pattern = chapter.practicePattern;
@@ -58,7 +126,7 @@ for (const file of files) {
   }
 
   for (const item of chapter.vocabulary) {
-    total += 1;
+    totalVocabulary += 1;
     const context = `${file} / ${item.id ?? "(missing id)"}`;
     const required = ["id", "chapter", "korean", "romanization", "tamilMeaning", "englishMeaning", "category", "image", "audio", "exampleSentence", "difficulty"];
     for (const field of required) {
@@ -76,6 +144,9 @@ for (const file of files) {
     if (typeof exampleRomanization !== "string" || !latinScript.test(exampleRomanization) || hangulScript.test(exampleRomanization)) {
       errors.push(`${context}: example sentence romanization must use Latin script only.`);
     }
+    if (!item.exampleSentence || !["textbook", "guided-practice"].includes(item.exampleSentence.source)) {
+      errors.push(`${context}: exampleSentence.source must identify textbook text or supplementary guided practice.`);
+    }
     if (allIds.has(item.id)) errors.push(`${file}: duplicate vocabulary id ${item.id}.`);
     allIds.add(item.id);
     if (Array.isArray(chapter.categories) && !chapter.categories.includes(item.category)) {
@@ -85,7 +156,9 @@ for (const file of files) {
 
     validateMeanings(item, context);
     validateMeanings(item.exampleSentence, `${context} exampleSentence`);
-
+    if (item.sourceEnglish !== undefined && (typeof item.sourceEnglish !== "string" || !latinScript.test(item.sourceEnglish) || tamilScript.test(item.sourceEnglish))) {
+      errors.push(`${context}: sourceEnglish must be a printed Latin-script English gloss, separate from learnerEnglishMeaning.`);
+    }
     if (!item.exampleSentence || ["korean", "romanization"].some((field) => !item.exampleSentence[field])) {
       errors.push(`${context}: example sentence is missing Korean or romanization text.`);
     }
@@ -93,7 +166,7 @@ for (const file of files) {
       errors.push(`${context}: audio must be a local path or null for browser-generated speech.`);
     }
 
-    const localImage = typeof item.image === "string" ? path.join(process.cwd(), "public", item.image.replace(/^\/+/, "")) : "";
+    const localImage = typeof item.image === "string" ? path.join(repositoryRoot, "public", item.image.replace(/^\/+/, "")) : "";
     if (item.image && !existsSync(localImage)) errors.push(`${context}: missing image at ${item.image}.`);
     if (!Array.isArray(item.tags)) errors.push(`${context}: tags must be an array.`);
 
@@ -106,6 +179,147 @@ for (const file of files) {
     ) {
       errors.push(`${context}: country/occupation artwork must reference its supplied-page WebP crop.`);
     }
+    if (expectedNumber === 1 && (!item.sourceEnglish || ![51, 54].includes(item.sourcePage))) {
+      errors.push(`${context}: Chapter 1 vocabulary needs its printed English gloss and printed source page.`);
+    }
+  }
+}
+
+for (const file of bookFiles) {
+  const bookPath = path.join(chapterDirectory, file);
+  let book;
+  try {
+    book = JSON.parse(readFileSync(bookPath, "utf8"));
+  } catch (error) {
+    errors.push(`${file}: invalid JSON (${error.message})`);
+    continue;
+  }
+  const expectedNumber = Number(file.match(/chapter-(\d{2})-book/)?.[1]);
+  const chapter = chapterData.get(expectedNumber);
+  if (!chapter) errors.push(`${file}: a matching chapter vocabulary file is required.`);
+  if (book.chapter !== expectedNumber) errors.push(`${file}: chapter number does not match its filename.`);
+  if (!book.sourceFile || !book.verificationNote || !Array.isArray(book.pages) || !book.pages.length) {
+    errors.push(`${file}: sourceFile, verificationNote, and page records are required.`);
+    continue;
+  }
+  if (!verificationStatuses.has(book.verificationStatus)) errors.push(`${file}: unsupported book verificationStatus.`);
+
+  let priorPrintedPage = 0;
+  let priorPdfPage = 0;
+  const blockIds = new Set();
+  const referencedVocabulary = new Map();
+  for (const page of book.pages) {
+    totalBookPages += 1;
+    const pageContext = `${file} / PDF page ${page.pdfPage ?? "?"}`;
+    if (!Number.isInteger(page.pdfPage) || page.pdfPage <= priorPdfPage) errors.push(`${pageContext}: PDF page numbers must be positive and in source order.`);
+    if (!Number.isInteger(page.printedPage) || page.printedPage <= priorPrintedPage) errors.push(`${pageContext}: printed page numbers must be positive and in source order.`);
+    priorPdfPage = page.pdfPage;
+    priorPrintedPage = page.printedPage;
+    if (!verificationStatuses.has(page.verification)) errors.push(`${pageContext}: unsupported verification status.`);
+    validateBookText(page.title, `${pageContext} title`);
+    publicAssetExists(page.image, `${pageContext} image`);
+    if (!Array.isArray(page.blocks) || !page.blocks.length) {
+      errors.push(`${pageContext}: at least one source block is required.`);
+      continue;
+    }
+
+    for (const block of page.blocks) {
+      const blockContext = `${pageContext} / ${block.id ?? "(missing block id)"}`;
+      if (!block.id || blockIds.has(block.id)) errors.push(`${blockContext}: block IDs must be present and unique within the chapter.`);
+      blockIds.add(block.id);
+      if (!verificationStatuses.has(block.source?.verification)) errors.push(`${blockContext}: source verification status is required.`);
+      if (block.source?.pdfPage !== page.pdfPage || block.source?.printedPage !== page.printedPage) {
+        errors.push(`${blockContext}: source page references must match the containing page.`);
+      }
+      validateBookText(block.title, `${blockContext} title`);
+      for (const line of [...(block.paragraphs ?? []), ...(block.examples ?? [])]) validateBookText(line, `${blockContext} text`);
+      for (const turn of block.dialogue ?? []) {
+        if (!turn.speaker || !Array.isArray(turn.lines) || !turn.lines.length) errors.push(`${blockContext}: dialogue turns need a speaker and source lines.`);
+        for (const line of turn.lines ?? []) validateBookText(line, `${blockContext} dialogue`);
+      }
+      for (const id of block.vocabularyIds ?? []) {
+        if (!chapter?.vocabulary.some((item) => item.id === id)) errors.push(`${blockContext}: unknown vocabulary id ${id}.`);
+        referencedVocabulary.set(id, (referencedVocabulary.get(id) ?? 0) + 1);
+        const item = chapter?.vocabulary.find((entry) => entry.id === id);
+        if (item && item.sourcePage !== page.printedPage) errors.push(`${blockContext}: ${id} points to printed page ${item.sourcePage}, not page ${page.printedPage}.`);
+      }
+      for (const activity of block.activities ?? []) {
+        const activityContext = `${blockContext} / ${activity.id ?? "(missing activity id)"}`;
+        if (!activity.id || !["open-response", "select-one", "matching", "speaking", "writing"].includes(activity.kind)) {
+          errors.push(`${activityContext}: activity ID and a supported kind are required.`);
+        }
+        if (!["not-provided", "unavailable"].includes(activity.answerKeyStatus)) {
+          errors.push(`${activityContext}: textbook answer-key status must say not-provided or unavailable.`);
+        }
+        validateBookText(activity.instructions, `${activityContext} instructions`);
+        for (const prompt of activity.promptItems ?? []) validateBookText(prompt, `${activityContext} prompt`);
+        for (const question of activity.questions ?? []) {
+          validateBookText(question.prompt, `${activityContext} question`);
+          for (const stimulus of question.stimulus ?? []) validateBookText(stimulus, `${activityContext} stimulus`);
+          for (const option of question.options ?? []) validateBookText(option.text, `${activityContext} option ${option.id}`);
+        }
+      }
+    }
+  }
+
+  if (expectedNumber === 1) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 50 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 1 Book Mode must preserve printed pages 50–59 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 1 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 1 page must remain explicitly source-verified.`);
+    }
+    if (chapter) {
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+      }
+    }
+  }
+  validateNoSourceAnswerKeys(book, file);
+}
+
+if (existsSync(examDirectory)) {
+  const examFiles = readdirSync(examDirectory).filter((file) => /^chapter-\d{2}\.json$/.test(file)).sort();
+  const examQuestionIds = new Set();
+  for (const file of examFiles) {
+    let pack;
+    try {
+      pack = JSON.parse(readFileSync(path.join(examDirectory, file), "utf8"));
+    } catch (error) {
+      errors.push(`${file} exam: invalid JSON (${error.message})`);
+      continue;
+    }
+    const expectedNumber = Number(file.match(/chapter-(\d{2})/)?.[1]);
+    if (pack.chapter !== expectedNumber || !chapterData.has(expectedNumber)) errors.push(`${file} exam: chapter number must match an available chapter.`);
+    if (pack.source !== "supplementary" || !pack.note || !/supplementary/i.test(pack.note)) {
+      errors.push(`${file} exam: clearly label the pack and its questions as supplementary practice.`);
+    }
+    if (!Array.isArray(pack.questions) || !pack.questions.length) {
+      errors.push(`${file} exam: at least one question is required.`);
+      continue;
+    }
+    for (const question of pack.questions) {
+      totalExamQuestions += 1;
+      const context = `${file} exam / ${question.id ?? "(missing question id)"}`;
+      if (!question.id || examQuestionIds.has(question.id)) errors.push(`${context}: question IDs must be present and globally unique.`);
+      examQuestionIds.add(question.id);
+      validateBookText(question.prompt, `${context} prompt`);
+      validateBookText(question.explanation, `${context} explanation`);
+      if (!Array.isArray(question.options) || question.options.length < 2) {
+        errors.push(`${context}: at least two choices are required.`);
+        continue;
+      }
+      const optionIds = new Set();
+      for (const option of question.options) {
+        if (!option.id || optionIds.has(option.id)) errors.push(`${context}: choice IDs must be present and unique per question.`);
+        optionIds.add(option.id);
+        validateBookText(option.text, `${context} choice ${option.id}`);
+      }
+      if (!optionIds.has(question.correctOptionId)) errors.push(`${context}: correctOptionId must refer to one listed choice.`);
+    }
   }
 }
 
@@ -113,5 +327,6 @@ if (errors.length) {
   console.error(errors.map((error) => `✗ ${error}`).join("\n"));
   process.exitCode = 1;
 } else {
-  console.log(`✓ Validated ${files.length} chapter file(s), ${total} vocabulary items, all Tamil/English fields, and all referenced local images.`);
+  console.log(`✓ Validated ${files.length} chapter file(s), ${totalVocabulary} vocabulary items, ${bookFiles.length} source-book sidecar(s) / ${totalBookPages} pages, and ${totalExamQuestions} supplementary questions.`);
+  console.log("✓ Checked English/Tamil fields, source gloss references, local images, source page mapping, and no-invented-answer/audio constraints.");
 }

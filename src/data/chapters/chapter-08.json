@@ -1,0 +1,1490 @@
+{
+  "chapter": 8,
+  "slug": "chapter-08",
+  "title": "가족과 친구",
+  "englishTitle": "Family and Friends",
+  "description": "Ask and answer about family and friends, describe appearance and personality, and practice respectful Korean.",
+  "heroImage": "/images/chapter-08/hero-family.webp",
+  "categoryDescriptions": {
+    "Family": "Family relationships and relative terms",
+    "Honorific forms": "Everyday and honorific word pairs for people and actions",
+    "Related words": "Food, home and action words printed alongside the family vocabulary",
+    "Looks and Personality": "Describe appearance, character and behavior"
+  },
+  "grammarLessons": [
+    {
+      "id": "subject-honorific-suffix",
+      "koreanPattern": "-(으)시-",
+      "tamilTitle": "மரியாதைக்குரிய நபரை வினையில் காட்டுதல்",
+      "beginnerSummaryTamil": "ஒருவரைப் பற்றி மரியாதையுடன் பேசும்போது, அவரைப் பற்றிய வினைச்சொல் அல்லது பெயரடையுடன் -(으)시- சேர்க்கப்படுகிறது. சொல்லின் அடியில் உள்ள இறுதி ஒலியைப் பார்த்து -으시- அல்லது -시- என்பதைத் தேர்ந்தெடுக்க வேண்டும்.",
+      "rules": [
+        {
+          "titleTamil": "சொல்லின் அடியைப் பார்த்து -으시- / -시- தேர்ந்தெடுக்கவும்",
+          "formula": "받침 உள்ள (ㄹ தவிர) அடிச்சொல் + -으시- · உயிர் அல்லது ㄹ இறுதி + -시-",
+          "explanationTamil": "அகராதி வடிவத்தில் உள்ள -다-வை நீக்கி அடிச்சொல்லைப் பாருங்கள். அடியில் ㄹ அல்லாத இறுதி மெய் இருந்தால் -으시- சேர்க்கவும்: 읽다 → 읽으세요 / 읽으십니다. இறுதி மெய் இல்லையெனில், அல்லது இறுதி ㄹ என்றால், -시- சேர்க்கவும்: 보다 → 보세요 / 보십니다."
+        },
+        {
+          "titleTamil": "மரியாதை வாக்கியத்தில் எழுவாய்ப் பின்சொல்லையும் மாற்றுங்கள்",
+          "formula": "이/가 → 께서 · 은/는 → 께서는",
+          "explanationTamil": "வாக்கியத்தின் பயனிலை -(으)시- வடிவில் இருக்கும்போது, நபரைக் குறிக்கும் எழுவாய்க்கு மரியாதை வடிவமான 께서 அல்லது 께서는 பயன்படுத்தப்படுகிறது. உதாரணம்: 아버지께서는 회사원이십니다."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "할머니께서 텔레비전을 보세요.",
+          "romanization": "Halmeonikkeseo tellebijeoneul boseyo.",
+          "tamilMeaning": "பாட்டி தொலைக்காட்சி பார்க்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 122
+        },
+        {
+          "korean": "어머니께서 음식을 만드십니다.",
+          "romanization": "Eomeonikkeseo eumsigeul mandeusimnida.",
+          "tamilMeaning": "அம்மா உணவு தயாரிக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 122
+        },
+        {
+          "korean": "할아버지께서 신문을 읽으십니다.",
+          "romanization": "Harabeojikkeseo sinmuneul ilgeusimnida.",
+          "tamilMeaning": "தாத்தா செய்தித்தாளைப் படிக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 122
+        },
+        {
+          "korean": "아버지께서는 회사원이십니다.",
+          "romanization": "Abeojikkeseoneun hoesa-wonisimnida.",
+          "tamilMeaning": "என் தந்தை நிறுவன ஊழியர்.",
+          "source": "textbook",
+          "sourcePage": 122
+        },
+        {
+          "korean": "어머니께서는 한국에서 무슨 일을 하세요?",
+          "romanization": "Eomeonikkeseoneun Hangugeseo museun ireul haseyo?",
+          "tamilMeaning": "அம்மா கொரியாவில் என்ன வேலை செய்கிறார்?",
+          "source": "textbook",
+          "sourcePage": 123
+        }
+      ],
+      "tipTamil": "계시다, 드시다, 주무시다, 말씀하시다, 편찮으시다 போன்ற சில சொற்கள் தனித்த மரியாதைச் சொற்கள்; அவை குடும்பச் சொற்களுடன் பக்கம் 121-இல் கொடுக்கப்பட்டுள்ளன.",
+      "sourcePages": [
+        122,
+        123
+      ]
+    },
+    {
+      "id": "listing-connector-go",
+      "koreanPattern": "-고",
+      "tamilTitle": "சொற்களையும் செயல்களையும் இணைத்தல்",
+      "beginnerSummaryTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட நிலைகள், செயல்கள் அல்லது உண்மைகளை இணைக்க வினைச்சொல் அல்லது பெயரடையின் அடியுடன் -고 சேர்க்கவும். கால வரிசையில் நிகழும் செயல்களையும் -고 மூலம் இணைக்கலாம்.",
+      "rules": [
+        {
+          "titleTamil": "அடிச்சொல்லுடன் -고 சேர்த்து இரண்டு பண்புகள் அல்லது உண்மைகளை இணைக்கவும்",
+          "formula": "வினை / பெயரடை அடிச்சொல் + -고",
+          "explanationTamil": "அகராதி வடிவத்தின் -다-வை நீக்கி -고 சேர்க்கவும். இறுதி மெய் உள்ளதா இல்லையா என்பதைப் பொறுத்து வடிவம் மாறாது: 크다 → 크고, 예쁘다 → 예쁘고. இவ்வாறு ஒரே நபர் அல்லது பொருளைப் பற்றி ஒன்றுக்கு மேற்பட்ட தகவல்களைக் கூறலாம்."
+        },
+        {
+          "titleTamil": "தொடர்ச்சியாக நடந்த செயல்களையும் இணைக்கலாம்",
+          "formula": "முதல் செயல் + -고 + அடுத்த செயல்",
+          "explanationTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட செயல்களை நடந்த வரிசையில் சொல்லும்போது முதல் செயலை -고 வடிவில் வைத்து அடுத்த செயலை இணைக்கவும். உதாரணம்: 운동을 하고 샤워했어요 (உடற்பயிற்சி செய்து குளித்தேன்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "닛차난 씨는 키가 크고 머리가 길어요.",
+          "romanization": "Nitchanan ssineun kiga keugo meoriga gireoyo.",
+          "tamilMeaning": "நிட்சனன் உயரமாகவும் நீண்ட தலைமுடியுடனும் இருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 125
+        },
+        {
+          "korean": "저는 음식을 만들고 민민아웅 씨는 설거지를 해요.",
+          "romanization": "Jeoneun eumsigeul mandeulgo Minmin-aung ssineun seolgeo jireul haeyo.",
+          "tamilMeaning": "நான் உணவு செய்கிறேன்; மின்மினா ஆங் பாத்திரம் கழுவுகிறார்.",
+          "source": "textbook",
+          "sourcePage": 125
+        },
+        {
+          "korean": "다라 씨는 캄보디아 사람이고 칼로 씨는 필리핀 사람이에요.",
+          "romanization": "Dara ssineun Kambodia saramigo Kallo ssineun Pillipin saramieyo.",
+          "tamilMeaning": "தாரா கம்போடியாவைச் சேர்ந்தவர்; காலோ பிலிப்பைன்ஸைச் சேர்ந்தவர்.",
+          "source": "textbook",
+          "sourcePage": 125
+        },
+        {
+          "korean": "카림 씨는 운동을 하고 샤워했어요.",
+          "romanization": "Karim ssineun undongeul hago syawohasseoyo.",
+          "tamilMeaning": "கரீம் உடற்பயிற்சி செய்து குளித்தார்.",
+          "source": "textbook",
+          "sourcePage": 125
+        },
+        {
+          "korean": "제 동생은 똑똑하고 활발해요.",
+          "romanization": "Je dongsaeng-eun ttokttokhago hwalbalhaeyo.",
+          "tamilMeaning": "என் இளைய உடன்பிறப்பு புத்திசாலியும் சுறுசுறுப்பானவரும் ஆவார்.",
+          "source": "textbook",
+          "sourcePage": 126
+        }
+      ],
+      "tipTamil": "-고 இணைக்கும் இடத்தில் நிறுத்தாமல், வாக்கியத்தின் இறுதியில் வரும் சொல்லைத் தேவையான மரியாதை அல்லது கால வடிவத்தில் முடிக்கவும்.",
+      "sourcePages": [
+        125,
+        126
+      ]
+    }
+  ],
+  "source": {
+    "file": "8.pdf (user-provided source)",
+    "pages": "120–129",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map to printed pages 120–129. Vocabulary cards transcribe the printed glosses on pp. 121 and 124; sourceEnglish preserves those glosses, while Tamil and extra English support are learner translations. Example sentences are marked as textbook text or guided practice. Book Mode preserves the full page scans and cites each printed page. The PDF references audio tracks 63–67 but includes no playable recordings; no textbook answer keys are included.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "limitations": [
+      "The supplied PDF references audio tracks 63–67 but contains no playable recordings. Original audio is marked unavailable; browser-generated speech is supplementary only.",
+      "The reading and listening questions and written practice do not include separate answer keys. Blank source responses remain unanswered.",
+      "Tamil translations, example sentences marked guided-practice, and any English not printed in the textbook are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "Family",
+    "Honorific forms",
+    "Related words",
+    "Looks and Personality"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch08-v001",
+      "chapter": 8,
+      "korean": "이름",
+      "romanization": "Ireum",
+      "tamilMeaning": "பெயர்",
+      "englishMeaning": "name",
+      "sourceEnglish": "name",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/name-tag.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름이 뭐예요?",
+        "romanization": "Ireumi mwoyeyo?",
+        "tamilMeaning": "உங்கள் பெயர் என்ன?",
+        "englishMeaning": "What is your name?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v002",
+      "chapter": 8,
+      "korean": "성함",
+      "romanization": "Seongham",
+      "tamilMeaning": "பெயர் (மரியாதைச் சொல்)",
+      "englishMeaning": "name (honorific)",
+      "sourceEnglish": "name (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/name-tag.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성함이 어떻게 되세요?",
+        "romanization": "Seonghami eotteoke doesyo?",
+        "tamilMeaning": "தங்கள் பெயர் என்ன?",
+        "englishMeaning": "May I ask your name?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v003",
+      "chapter": 8,
+      "korean": "집",
+      "romanization": "Jip",
+      "tamilMeaning": "வீடு; இல்லம்",
+      "englishMeaning": "house",
+      "sourceEnglish": "house",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에 있어요.",
+        "romanization": "Jibe isseoyo.",
+        "tamilMeaning": "வீட்டில் இருக்கிறேன்.",
+        "englishMeaning": "I am at home.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v004",
+      "chapter": 8,
+      "korean": "댁",
+      "romanization": "Daek",
+      "tamilMeaning": "வீடு; இல்லம் (மரியாதைச் சொல்)",
+      "englishMeaning": "house (honorific)",
+      "sourceEnglish": "house (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니께서 댁에 계세요.",
+        "romanization": "Halmeonikkeseo daege gyeseyo.",
+        "tamilMeaning": "பாட்டி வீட்டில் இருக்கிறார்.",
+        "englishMeaning": "Grandmother is at home.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v005",
+      "chapter": 8,
+      "korean": "나이",
+      "romanization": "Nai",
+      "tamilMeaning": "வயது",
+      "englishMeaning": "age",
+      "sourceEnglish": "age",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandfather.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나이가 몇 살이에요?",
+        "romanization": "Naiga myeot sarieyo?",
+        "tamilMeaning": "உங்கள் வயது எவ்வளவு?",
+        "englishMeaning": "How old are you?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v006",
+      "chapter": 8,
+      "korean": "연세",
+      "romanization": "Yeonse",
+      "tamilMeaning": "வயது (மரியாதைச் சொல்)",
+      "englishMeaning": "age (honorific)",
+      "sourceEnglish": "age (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandmother.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "연세가 어떻게 되세요?",
+        "romanization": "Yeonsega eotteoke doeseyo?",
+        "tamilMeaning": "தங்களுடைய வயது எவ்வளவு?",
+        "englishMeaning": "How old are you?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v007",
+      "chapter": 8,
+      "korean": "할아버지",
+      "romanization": "Harabeoji",
+      "tamilMeaning": "தாத்தா",
+      "englishMeaning": "grandfather",
+      "sourceEnglish": "grandfather",
+      "category": "Family",
+      "image": "/images/chapter-08/family/grandfather.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할아버지께서 신문을 읽으십니다.",
+        "romanization": "Harabeojikkeseo sinmuneul ilgeusimnida.",
+        "tamilMeaning": "தாத்தா செய்தித்தாளைப் படிக்கிறார்.",
+        "englishMeaning": "Grandfather reads the newspaper.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v008",
+      "chapter": 8,
+      "korean": "할머니",
+      "romanization": "Halmeoni",
+      "tamilMeaning": "பாட்டி",
+      "englishMeaning": "grandmother",
+      "sourceEnglish": "grandmother",
+      "category": "Family",
+      "image": "/images/chapter-08/family/grandmother.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니께서 텔레비전을 보세요.",
+        "romanization": "Halmeonikkeseo tellebijeoneul boseyo.",
+        "tamilMeaning": "பாட்டி தொலைக்காட்சி பார்க்கிறார்.",
+        "englishMeaning": "Grandmother watches television.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v009",
+      "chapter": 8,
+      "korean": "아버지(아빠)",
+      "romanization": "Abeoji (appa)",
+      "tamilMeaning": "தந்தை (அப்பா)",
+      "englishMeaning": "father; dad",
+      "sourceEnglish": "father (dad)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/father.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아버지께서는 경찰관이세요.",
+        "romanization": "Abeojikkeseoneun gyeongchalgwan-iseyo.",
+        "tamilMeaning": "என் தந்தை காவல்துறை அதிகாரி.",
+        "englishMeaning": "My father is a police officer.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v010",
+      "chapter": 8,
+      "korean": "어머니(엄마)",
+      "romanization": "Eomeoni (eomma)",
+      "tamilMeaning": "தாய் (அம்மா)",
+      "englishMeaning": "mother; mom",
+      "sourceEnglish": "mother (mom)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/mother.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어머니께서 요리를 잘하세요.",
+        "romanization": "Eomeonikkeseo yorireul jalhaseyo.",
+        "tamilMeaning": "அம்மா நன்றாகச் சமைப்பார்.",
+        "englishMeaning": "My mother is good at cooking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v011",
+      "chapter": 8,
+      "korean": "부모님",
+      "romanization": "Bumonim",
+      "tamilMeaning": "பெற்றோர்",
+      "englishMeaning": "parents",
+      "sourceEnglish": "parents",
+      "category": "Family",
+      "image": "/images/chapter-08/family/parents.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부모님께서는 어디에 계세요?",
+        "romanization": "Bumonimkkeseoneun eodie gyeseyo?",
+        "tamilMeaning": "உங்கள் பெற்றோர் எங்கே இருக்கிறார்கள்?",
+        "englishMeaning": "Where are your parents?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v012",
+      "chapter": 8,
+      "korean": "형/오빠",
+      "romanization": "Hyeong / oppa",
+      "tamilMeaning": "அண்ணன் (ஆண் பேசுபவருக்கு 형; பெண் பேசுபவருக்கு 오빠)",
+      "englishMeaning": "older brother",
+      "sourceEnglish": "older brother (to a younger brother)/older brother (to a younger sister)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/older-brother.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "형은 피자를 먹어요.",
+        "romanization": "Hyeongeun pijareul meogeoyo.",
+        "tamilMeaning": "அண்ணன் பீட்சா சாப்பிடுகிறார்.",
+        "englishMeaning": "My older brother eats pizza.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08",
+        "speaker-gender"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v013",
+      "chapter": 8,
+      "korean": "누나/언니",
+      "romanization": "Nuna / eonni",
+      "tamilMeaning": "அக்கா (ஆண் பேசுபவருக்கு 누나; பெண் பேசுபவருக்கு 언니)",
+      "englishMeaning": "older sister",
+      "sourceEnglish": "older sister (to a younger brother)/older sister (to a younger sister)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/older-sister.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "누나는 방을 청소해요.",
+        "romanization": "Nunaneun bangeul cheongsohaeyo.",
+        "tamilMeaning": "அக்கா அறையைச் சுத்தம் செய்கிறார்.",
+        "englishMeaning": "My older sister cleans the room.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08",
+        "speaker-gender"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v014",
+      "chapter": 8,
+      "korean": "나(남자)",
+      "romanization": "Na (namja)",
+      "tamilMeaning": "நான் (ஆண் பேசுபவர்)",
+      "englishMeaning": "me (male speaker)",
+      "sourceEnglish": "me (man)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/me-male.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 남자예요.",
+        "romanization": "Jeoneun namjayeyo.",
+        "tamilMeaning": "நான் ஆண்.",
+        "englishMeaning": "I am a man.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v015",
+      "chapter": 8,
+      "korean": "나(여자)",
+      "romanization": "Na (yeoja)",
+      "tamilMeaning": "நான் (பெண் பேசுபவர்)",
+      "englishMeaning": "me (female speaker)",
+      "sourceEnglish": "me (woman)",
+      "category": "Family",
+      "image": "/images/chapter-08/family/me-female.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 여자예요.",
+        "romanization": "Jeoneun yeojayeyo.",
+        "tamilMeaning": "நான் பெண்.",
+        "englishMeaning": "I am a woman.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v016",
+      "chapter": 8,
+      "korean": "아내",
+      "romanization": "Anae",
+      "tamilMeaning": "மனைவி",
+      "englishMeaning": "wife",
+      "sourceEnglish": "wife",
+      "category": "Family",
+      "image": "/images/chapter-08/family/wife.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 아내는 베트남 사람이에요.",
+        "romanization": "Je anae-neun Beteunam saramieyo.",
+        "tamilMeaning": "என் மனைவி வியட்நாமைச் சேர்ந்தவர்.",
+        "englishMeaning": "My wife is Vietnamese.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v017",
+      "chapter": 8,
+      "korean": "남편",
+      "romanization": "Nampyeon",
+      "tamilMeaning": "கணவர்",
+      "englishMeaning": "husband",
+      "sourceEnglish": "husband",
+      "category": "Family",
+      "image": "/images/chapter-08/family/husband.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 남편은 요리를 해요.",
+        "romanization": "Je nampyeoneun yorireul haeyo.",
+        "tamilMeaning": "என் கணவர் சமைக்கிறார்.",
+        "englishMeaning": "My husband cooks.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v018",
+      "chapter": 8,
+      "korean": "여동생",
+      "romanization": "Yeodongsaeng",
+      "tamilMeaning": "தங்கை; இளைய சகோதரி",
+      "englishMeaning": "younger sister",
+      "sourceEnglish": "younger sister",
+      "category": "Family",
+      "image": "/images/chapter-08/family/younger-sister.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여동생이 몇 명이에요?",
+        "romanization": "Yeodongsaengi myeot myeong-ieyo?",
+        "tamilMeaning": "உங்களுக்கு எத்தனை தங்கைகள் இருக்கிறார்கள்?",
+        "englishMeaning": "How many younger sisters do you have?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v019",
+      "chapter": 8,
+      "korean": "남동생",
+      "romanization": "Namdongsaeng",
+      "tamilMeaning": "தம்பி; இளைய சகோதரன்",
+      "englishMeaning": "younger brother",
+      "sourceEnglish": "younger brother",
+      "category": "Family",
+      "image": "/images/chapter-08/family/younger-brother.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "남동생도 닛차난 씨처럼 키가 커요?",
+        "romanization": "Namdongsaengdo Nitchanan ssicheoreom kiga keoyo?",
+        "tamilMeaning": "தம்பியும் நிட்சனனைப் போல உயரமாக இருக்கிறாரா?",
+        "englishMeaning": "Is your younger brother tall like Nitchanan?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v020",
+      "chapter": 8,
+      "korean": "아들",
+      "romanization": "Adeul",
+      "tamilMeaning": "மகன்",
+      "englishMeaning": "son",
+      "sourceEnglish": "son",
+      "category": "Family",
+      "image": "/images/chapter-08/family/son.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아들이 부모님께 반말을 해요.",
+        "romanization": "Adeuri bumonimkke banmareul haeyo.",
+        "tamilMeaning": "மகன் பெற்றோரிடம் மரியாதையற்ற பேச்சு வடிவைப் பயன்படுத்துகிறார்.",
+        "englishMeaning": "A son speaks informally to his parents.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v021",
+      "chapter": 8,
+      "korean": "딸",
+      "romanization": "Ttal",
+      "tamilMeaning": "மகள்",
+      "englishMeaning": "daughter",
+      "sourceEnglish": "daughter",
+      "category": "Family",
+      "image": "/images/chapter-08/family/daughter.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "딸이나 아들이 부모님께 반말을 하기도 해요.",
+        "romanization": "Ttarina adeuri bumonimkke banmareul hagido haeyo.",
+        "tamilMeaning": "மகளோ மகனோ பெற்றோரிடம் முறைசாரா பேச்சைப் பயன்படுத்துவதும் உண்டு.",
+        "englishMeaning": "A daughter or son may speak informally to their parents.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v022",
+      "chapter": 8,
+      "korean": "형제",
+      "romanization": "Hyeongje",
+      "tamilMeaning": "சகோதரர்கள் (ஆண் உடன்பிறப்புகள்)",
+      "englishMeaning": "brothers",
+      "sourceEnglish": "brothers",
+      "category": "Family",
+      "image": "/images/chapter-08/family/brothers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "형제가 있어요.",
+        "romanization": "Hyeongjega isseoyo.",
+        "tamilMeaning": "எனக்கு சகோதரர்கள் இருக்கிறார்கள்.",
+        "englishMeaning": "I have brothers.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v023",
+      "chapter": 8,
+      "korean": "자매",
+      "romanization": "Jamae",
+      "tamilMeaning": "சகோதரிகள்",
+      "englishMeaning": "sisters",
+      "sourceEnglish": "sisters",
+      "category": "Family",
+      "image": "/images/chapter-08/family/sisters.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자매가 있어요.",
+        "romanization": "Jamaega isseoyo.",
+        "tamilMeaning": "எனக்கு சகோதரிகள் இருக்கிறார்கள்.",
+        "englishMeaning": "I have sisters.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v024",
+      "chapter": 8,
+      "korean": "남매",
+      "romanization": "Nammae",
+      "tamilMeaning": "சகோதரனும் சகோதரியும்",
+      "englishMeaning": "brother and sister",
+      "sourceEnglish": "brother and sister",
+      "category": "Family",
+      "image": "/images/chapter-08/family/brother-and-sister.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 집에는 남매가 있어요.",
+        "romanization": "Geu jibeneun nammaega isseoyo.",
+        "tamilMeaning": "அந்தக் குடும்பத்தில் ஒரு சகோதரனும் சகோதரியும் இருக்கிறார்கள்.",
+        "englishMeaning": "There is a brother and sister in that family.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v025",
+      "chapter": 8,
+      "korean": "있다",
+      "romanization": "Itda",
+      "tamilMeaning": "இரு; இருக்க",
+      "englishMeaning": "to exist",
+      "sourceEnglish": "to exist",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왕민 씨는 기숙사에 있어요.",
+        "romanization": "Wangmin ssineun gisugsae isseoyo.",
+        "tamilMeaning": "வாங்மின் விடுதியில் இருக்கிறார்.",
+        "englishMeaning": "Wang Min is in the dormitory.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v026",
+      "chapter": 8,
+      "korean": "계시다",
+      "romanization": "Gyesida",
+      "tamilMeaning": "இருக்க (மரியாதை வடிவம்)",
+      "englishMeaning": "to exist (honorific)",
+      "sourceEnglish": "to exist (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandfather.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "반장님께서는 사무실에 계세요.",
+        "romanization": "Banjangnimkkeseoneun samusire gyeseyo.",
+        "tamilMeaning": "வகுப்புத் தலைவர் அலுவலகத்தில் இருக்கிறார்.",
+        "englishMeaning": "The class leader is in the office.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v027",
+      "chapter": 8,
+      "korean": "먹다",
+      "romanization": "Meokda",
+      "tamilMeaning": "சாப்பிடு",
+      "englishMeaning": "to eat",
+      "sourceEnglish": "to eat",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandmother-eating.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "형은 피자를 먹어요.",
+        "romanization": "Hyeongeun pijareul meogeoyo.",
+        "tamilMeaning": "அண்ணன் பீட்சா சாப்பிடுகிறார்.",
+        "englishMeaning": "My older brother eats pizza.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v028",
+      "chapter": 8,
+      "korean": "잡수시다/드시다",
+      "romanization": "Japsusida / deusida",
+      "tamilMeaning": "சாப்பிடு (மரியாதை வடிவம்)",
+      "englishMeaning": "to eat (honorific)",
+      "sourceEnglish": "to eat (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandmother-eating.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니께서 비빔밥을 드세요.",
+        "romanization": "Halmeonikkeseo bibimbabeul deuseyo.",
+        "tamilMeaning": "பாட்டி பிபிம்பாப் சாப்பிடுகிறார்.",
+        "englishMeaning": "Grandmother eats bibimbap.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v029",
+      "chapter": 8,
+      "korean": "자다",
+      "romanization": "Jada",
+      "tamilMeaning": "தூங்கு",
+      "englishMeaning": "to sleep",
+      "sourceEnglish": "to sleep",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandfather-sleeping.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이는 밤에 자요.",
+        "romanization": "Aineun bame jayo.",
+        "tamilMeaning": "குழந்தை இரவில் தூங்குகிறது.",
+        "englishMeaning": "The child sleeps at night.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v030",
+      "chapter": 8,
+      "korean": "주무시다",
+      "romanization": "Jumusida",
+      "tamilMeaning": "தூங்கு (மரியாதை வடிவம்)",
+      "englishMeaning": "to sleep (honorific)",
+      "sourceEnglish": "to sleep (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandfather-sleeping.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아버지께서 일찍 주무세요.",
+        "romanization": "Abeojikkeseo iljjik jumuseyo.",
+        "tamilMeaning": "அப்பா சீக்கிரம் தூங்குகிறார்.",
+        "englishMeaning": "Father goes to sleep early.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v031",
+      "chapter": 8,
+      "korean": "말하다",
+      "romanization": "Malhada",
+      "tamilMeaning": "பேசு",
+      "englishMeaning": "to speak",
+      "sourceEnglish": "to speak",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandmother-speaking.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구가 한국어로 말해요.",
+        "romanization": "Chinguga Hangugeoro malhaeyo.",
+        "tamilMeaning": "நண்பர் கொரிய மொழியில் பேசுகிறார்.",
+        "englishMeaning": "My friend speaks Korean.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v032",
+      "chapter": 8,
+      "korean": "말씀하시다",
+      "romanization": "Malsseumhasida",
+      "tamilMeaning": "பேசு (மரியாதை வடிவம்)",
+      "englishMeaning": "to speak (honorific)",
+      "sourceEnglish": "to speak (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/family/grandmother-speaking.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니가 말씀하십니다.",
+        "romanization": "Halmeoniga malsseumhasimnida.",
+        "tamilMeaning": "பாட்டி பேசுகிறார்.",
+        "englishMeaning": "Grandmother is speaking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v033",
+      "chapter": 8,
+      "korean": "아프다",
+      "romanization": "Apeuda",
+      "tamilMeaning": "உடல்நலம் சரியில்லாமல் இருக்க",
+      "englishMeaning": "to be sick",
+      "sourceEnglish": "to be sick",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/feeling-unwell.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동생이 아파요.",
+        "romanization": "Dongsaengi apayo.",
+        "tamilMeaning": "என் இளைய உடன்பிறப்புக்கு உடல்நலம் சரியில்லை.",
+        "englishMeaning": "My younger sibling is sick.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v034",
+      "chapter": 8,
+      "korean": "편찮으시다",
+      "romanization": "Pyeonchaneusida",
+      "tamilMeaning": "உடல்நலம் சரியில்லாமல் இருக்க (மரியாதை வடிவம்)",
+      "englishMeaning": "to be sick (honorific)",
+      "sourceEnglish": "to be sick (honorific)",
+      "category": "Honorific forms",
+      "image": "/images/chapter-08/illustrations/feeling-unwell.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니께서 편찮으세요.",
+        "romanization": "Halmeonikkeseo pyeonchaneuseyo.",
+        "tamilMeaning": "பாட்டிக்கு உடல்நலம் சரியில்லை.",
+        "englishMeaning": "Grandmother is unwell.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v035",
+      "chapter": 8,
+      "korean": "피자",
+      "romanization": "Pija",
+      "tamilMeaning": "பீட்சா",
+      "englishMeaning": "pizza",
+      "sourceEnglish": "pizza",
+      "category": "Related words",
+      "image": "/images/chapter-08/illustrations/pizza.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "형은 피자를 먹어요.",
+        "romanization": "Hyeongeun pijareul meogeoyo.",
+        "tamilMeaning": "அண்ணன் பீட்சா சாப்பிடுகிறார்.",
+        "englishMeaning": "My older brother eats pizza.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v036",
+      "chapter": 8,
+      "korean": "비빔밥",
+      "romanization": "Bibimbap",
+      "tamilMeaning": "பிபிம்பாப் (கொரிய கலவைச் சோறு)",
+      "englishMeaning": "bibimbap",
+      "sourceEnglish": "bibimbap",
+      "category": "Related words",
+      "image": "/images/chapter-08/illustrations/bibimbap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 비빔밥을 좋아해요.",
+        "romanization": "Jeoneun bibimbabeul joahaeyo.",
+        "tamilMeaning": "எனக்குப் பிபிம்பாப் பிடிக்கும்.",
+        "englishMeaning": "I like bibimbap.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v037",
+      "chapter": 8,
+      "korean": "마당",
+      "romanization": "Madang",
+      "tamilMeaning": "முற்றம்; வீட்டு முன்றில்",
+      "englishMeaning": "yard",
+      "sourceEnglish": "yard",
+      "category": "Related words",
+      "image": "/images/chapter-08/illustrations/yard.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이들이 마당에서 놀아요.",
+        "romanization": "Aideuri madangeseo norayo.",
+        "tamilMeaning": "குழந்தைகள் முற்றத்தில் விளையாடுகிறார்கள்.",
+        "englishMeaning": "The children play in the yard.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v038",
+      "chapter": 8,
+      "korean": "창문",
+      "romanization": "Changmun",
+      "tamilMeaning": "ஜன்னல்",
+      "englishMeaning": "window",
+      "sourceEnglish": "window",
+      "category": "Related words",
+      "image": "/images/chapter-08/illustrations/window.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창문이 커요.",
+        "romanization": "Changmuni keoyo.",
+        "tamilMeaning": "ஜன்னல் பெரியதாக இருக்கிறது.",
+        "englishMeaning": "The window is large.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v039",
+      "chapter": 8,
+      "korean": "닦다",
+      "romanization": "Dakda",
+      "tamilMeaning": "துடை; துடைத்துச் சுத்தம் செய்",
+      "englishMeaning": "to wipe",
+      "sourceEnglish": "to wipe",
+      "category": "Related words",
+      "image": "/images/chapter-08/illustrations/wipe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책상을 닦아요.",
+        "romanization": "Chaeksangeul dakkayo.",
+        "tamilMeaning": "மேசையைத் துடைக்கிறேன்.",
+        "englishMeaning": "I wipe the desk.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 121
+    },
+    {
+      "id": "ch08-v040",
+      "chapter": 8,
+      "korean": "예쁘다",
+      "romanization": "Yeppeuda",
+      "tamilMeaning": "அழகாக இருக்க",
+      "englishMeaning": "to be pretty",
+      "sourceEnglish": "to be pretty",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/pretty.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닛차난은 키가 크고 예쁩니다.",
+        "romanization": "Nitchanan-eun kiga keugo yeppeumnida.",
+        "tamilMeaning": "நிட்சனன் உயரமாகவும் அழகாகவும் இருக்கிறார்.",
+        "englishMeaning": "Nitchanan is tall and pretty.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v041",
+      "chapter": 8,
+      "korean": "멋있다",
+      "romanization": "Meositda",
+      "tamilMeaning": "அழகாக; கம்பீரமாக இருக்க",
+      "englishMeaning": "to be good looking",
+      "sourceEnglish": "to be good looking",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/good-looking.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아버지께서 키가 크고 멋있으세요.",
+        "romanization": "Abeojikkeseo kiga keugo meosisseuseyo.",
+        "tamilMeaning": "அப்பா உயரமாகவும் கம்பீரமாகவும் இருக்கிறார்.",
+        "englishMeaning": "Your father is tall and good-looking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v042",
+      "chapter": 8,
+      "korean": "귀엽다",
+      "romanization": "Gwiyeopda",
+      "tamilMeaning": "கொஞ்சும் அழகாக இருக்க",
+      "englishMeaning": "to be cute",
+      "sourceEnglish": "to be cute",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/cute.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이가 귀여워요.",
+        "romanization": "Aiga gwiyeowoyo.",
+        "tamilMeaning": "குழந்தை கொஞ்சும் அழகாக இருக்கிறது.",
+        "englishMeaning": "The child is cute.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v043",
+      "chapter": 8,
+      "korean": "잘생기다",
+      "romanization": "Jalsaenggida",
+      "tamilMeaning": "அழகான தோற்றமுடையவராக இருக்க (பொதுவாக ஆணைக் குறிக்கும்)",
+      "englishMeaning": "to be handsome",
+      "sourceEnglish": "to be handsome",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/handsome.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그분은 잘생겼어요.",
+        "romanization": "Geubuneun jalsaenggyeosseoyo.",
+        "tamilMeaning": "அவர் அழகான தோற்றமுடையவர்.",
+        "englishMeaning": "He is handsome.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v044",
+      "chapter": 8,
+      "korean": "키가 크다",
+      "romanization": "Kiga keuda",
+      "tamilMeaning": "உயரமாக இருக்க",
+      "englishMeaning": "to be tall",
+      "sourceEnglish": "to be tall",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/tall.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아버지께서 키가 크고 멋있으세요.",
+        "romanization": "Abeojikkeseo kiga keugo meosisseuseyo.",
+        "tamilMeaning": "அப்பா உயரமாகவும் கம்பீரமாகவும் இருக்கிறார்.",
+        "englishMeaning": "Your father is tall and good-looking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v045",
+      "chapter": 8,
+      "korean": "키가 작다",
+      "romanization": "Kiga jakda",
+      "tamilMeaning": "உயரம் குறைவாக இருக்க",
+      "englishMeaning": "to be short",
+      "sourceEnglish": "to be short",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/short.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 동생은 키가 작아요.",
+        "romanization": "Je dongsaeng-eun kiga jagayo.",
+        "tamilMeaning": "என் இளைய உடன்பிறப்பு உயரம் குறைவாக இருக்கிறார்.",
+        "englishMeaning": "My younger sibling is short.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v046",
+      "chapter": 8,
+      "korean": "머리가 길다",
+      "romanization": "Meoriga gilda",
+      "tamilMeaning": "தலைமுடி நீளமாக இருக்க",
+      "englishMeaning": "to have long hair",
+      "sourceEnglish": "to have long hair",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/long-hair.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닛차난 씨는 키가 크고 머리가 길어요.",
+        "romanization": "Nitchanan ssineun kiga keugo meoriga gireoyo.",
+        "tamilMeaning": "நிட்சனன் உயரமாகவும் நீண்ட தலைமுடியுடனும் இருக்கிறார்.",
+        "englishMeaning": "Nitchanan is tall and has long hair.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v047",
+      "chapter": 8,
+      "korean": "머리가 짧다",
+      "romanization": "Meoriga jjalbda",
+      "tamilMeaning": "தலைமுடி குட்டையாக இருக்க",
+      "englishMeaning": "to have short hair",
+      "sourceEnglish": "to have short hair",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/short-hair.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자야 씨는 머리가 짧아요?",
+        "romanization": "Jaya ssineun meoriga jjalbayo?",
+        "tamilMeaning": "ஜயாவுக்குக் குட்டையான தலைமுடியா?",
+        "englishMeaning": "Does Jaya have short hair?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v048",
+      "chapter": 8,
+      "korean": "재미있다",
+      "romanization": "Jaemiitda",
+      "tamilMeaning": "சுவாரசியமாக இருக்க",
+      "englishMeaning": "to be interesting",
+      "sourceEnglish": "to be interesting",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/interesting.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 친구는 재미있어요.",
+        "romanization": "Je chinguneun jaemiisseoyo.",
+        "tamilMeaning": "என் நண்பர் சுவாரசியமானவர்.",
+        "englishMeaning": "My friend is interesting.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v049",
+      "chapter": 8,
+      "korean": "친절하다",
+      "romanization": "Chinjeolhada",
+      "tamilMeaning": "அன்பாக; உதவும் மனப்பான்மையுடன் இருக்க",
+      "englishMeaning": "to be kind",
+      "sourceEnglish": "to be kind",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/kind.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그리고 친절합니다.",
+        "romanization": "Geurigo chinjeolhamnida.",
+        "tamilMeaning": "மேலும், அவர் அன்பானவர்.",
+        "englishMeaning": "And (they are) kind.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v050",
+      "chapter": 8,
+      "korean": "착하다",
+      "romanization": "Chakada",
+      "tamilMeaning": "நல்ல குணமுடையவராக இருக்க",
+      "englishMeaning": "to be nice",
+      "sourceEnglish": "to be nice",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/nice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 친구는 착해요.",
+        "romanization": "Je chinguneun chakhaeyo.",
+        "tamilMeaning": "என் நண்பர் நல்ல குணமுடையவர்.",
+        "englishMeaning": "My friend is nice.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v051",
+      "chapter": 8,
+      "korean": "부지런하다",
+      "romanization": "Bujireonhada",
+      "tamilMeaning": "சுறுசுறுப்பாக; உழைப்பாளியாக இருக்க",
+      "englishMeaning": "to be diligent",
+      "sourceEnglish": "to be diligent",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/diligent.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 친구는 부지런해요.",
+        "romanization": "Je chinguneun bujireonhaeyo.",
+        "tamilMeaning": "என் நண்பர் உழைப்பாளி.",
+        "englishMeaning": "My friend is diligent.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v052",
+      "chapter": 8,
+      "korean": "활발하다",
+      "romanization": "Hwalbalhada",
+      "tamilMeaning": "சுறுசுறுப்பாக இருக்க",
+      "englishMeaning": "to be active",
+      "sourceEnglish": "to be active",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/active.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 동생은 똑똑하고 활발해요.",
+        "romanization": "Je dongsaeng-eun ttokttokhago hwalbalhaeyo.",
+        "tamilMeaning": "என் இளைய உடன்பிறப்பு புத்திசாலியும் சுறுசுறுப்பானவரும் ஆவார்.",
+        "englishMeaning": "My younger sibling is smart and active.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v053",
+      "chapter": 8,
+      "korean": "얌전하다",
+      "romanization": "Yamjeonhada",
+      "tamilMeaning": "அடக்கமாக; அமைதியாக இருக்க",
+      "englishMeaning": "to be calm",
+      "sourceEnglish": "to be calm",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/calm.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동생은 얌전해요?",
+        "romanization": "Dongsaeng-eun yamjeonhaeyo?",
+        "tamilMeaning": "உங்கள் இளைய உடன்பிறப்பு அமைதியானவரா?",
+        "englishMeaning": "Is your younger sibling calm?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v054",
+      "chapter": 8,
+      "korean": "똑똑하다",
+      "romanization": "Ttokttokhada",
+      "tamilMeaning": "புத்திசாலியாக இருக்க",
+      "englishMeaning": "to be smart",
+      "sourceEnglish": "to be smart",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/smart.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 동생은 똑똑하고 활발해요.",
+        "romanization": "Je dongsaeng-eun ttokttokhago hwalbalhaeyo.",
+        "tamilMeaning": "என் இளைய உடன்பிறப்பு புத்திசாலியும் சுறுசுறுப்பானவரும் ஆவார்.",
+        "englishMeaning": "My younger sibling is smart and active.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    },
+    {
+      "id": "ch08-v055",
+      "chapter": 8,
+      "korean": "성격이 급하다",
+      "romanization": "Seonggyeogi geuphada",
+      "tamilMeaning": "அவசர குணமுடையவராக; பொறுமையின்றி இருக்க",
+      "englishMeaning": "to be impatient",
+      "sourceEnglish": "to be impatient",
+      "category": "Looks and Personality",
+      "image": "/images/chapter-08/looks/impatient.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 성격이 급해요.",
+        "romanization": "Jeoneun seonggyeogi geuphaeyo.",
+        "tamilMeaning": "எனக்கு அவசர குணம்.",
+        "englishMeaning": "I am impatient.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-08"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 124
+    }
+  ]
+}

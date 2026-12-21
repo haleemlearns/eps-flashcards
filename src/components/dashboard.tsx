@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronRight, CircleDot, Flame, Heart, Languages, Sparkles, Target } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLearningProgress } from "@/components/progress-provider";
+import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
 import type { ChapterSummary, VocabularyItem } from "@/types/vocabulary";
@@ -38,7 +39,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <h1>Good to see you, <span>learner.</span></h1>
           <p>Your next small step in Korean starts right here.</p>
         </div>
-        <div className="welcome-tag"><span className="welcome-tag-icon"><Languages size={19} /></span><span><strong>தமிழ் · 한국어</strong><small>Your study languages</small></span></div>
+        <div className="welcome-tag"><span className="welcome-tag-icon"><Languages size={19} /></span><span><strong><span lang="ta">தமிழ்</span> · <span lang="ko">한국어</span></strong><small>Your study languages</small></span><KoreanAudioButton text="한국어" label="Say the Korean word for Korean" size="small" /></div>
       </motion.section>
 
       <motion.section className="hero-clay" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.05 }}>
@@ -52,14 +53,14 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           </Link>
           <div className="hero-meta"><span><CircleDot size={13} /> {readyChapters} {readyChapters === 1 ? "chapter" : "chapters"} available</span><span className="hero-meta-dot">·</span><span>{total} source-based words</span></div>
         </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="hero-sunburst"><Sparkles size={17} /></div>
-          <div className="hero-sticker hero-sticker-top"><span>가</span><small>say it gently</small></div>
+        <div className="hero-art">
+          <div className="hero-sunburst" aria-hidden="true"><Sparkles size={17} /></div>
+          <div className="hero-sticker hero-sticker-top" aria-hidden="true"><span>가</span><small>say it gently</small></div>
           <div className="hero-illustration-wrap">
             <VocabularyImage src="/images/chapter-01/occupations/seonsaengnim-teacher.webp" alt="" className="hero-person-image" priority />
           </div>
-          <div className="hero-word-pop"><strong>안녕하세요</strong><span>annyeonghaseyo</span></div>
-          <div className="hero-sticker hero-sticker-bottom">நல்வரவு <span>✦</span></div>
+          <div className="hero-word-pop"><div><strong lang="ko">안녕하세요</strong><span lang="ko-Latn">annyeonghaseyo</span></div><KoreanAudioButton text="안녕하세요" label="Listen to the Korean greeting annyeonghaseyo" size="small" /></div>
+          <div className="hero-sticker hero-sticker-bottom" lang="ta">நல்வரவு <span>✦</span></div>
         </div>
         <div className="hero-bottom-note"><span className="hero-bottom-icon"><BookOpen size={15} /></span><span><b>Chapter 01 · Self Introduction</b><small>Countries · Occupations · First words</small></span><ArrowUpRight size={17} /></div>
       </motion.section>
@@ -94,7 +95,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
         </ClayCard>
 
         <ClayCard className="chapter-snapshot">
-          <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · 자기소개</p></div><div className="chapter-number-bubble">01</div></div>
+          <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · <span lang="ko">자기소개</span> <KoreanAudioButton text="자기소개" label="Listen to the Chapter 1 Korean title" size="small" /></p></div><div className="chapter-number-bubble">01</div></div>
           <div className="chapter-snapshot-content">
             <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.webp" alt="Nepal flag illustration" /></div>
             <div className="snapshot-text"><ClayBadge tone="blue">{chapterOneItems.length} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter 01 mastery</span><b>{chapterOnePercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${chapterOnePercent}%` }} /></div></div>

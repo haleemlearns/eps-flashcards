@@ -6,6 +6,8 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useLearningProgress, type ReviewRating } from "@/components/progress-provider";
 import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
+import { useKoreanSpeech } from "@/components/korean-speech-provider";
+import { KOREAN_SPEECH_SPEEDS, type KoreanSpeechSpeed } from "@/lib/korean-speech";
 import type { VocabularyItem } from "@/types/vocabulary";
 
 function shuffled<T>(values: T[]) {
@@ -17,13 +19,18 @@ function shuffled<T>(values: T[]) {
   return result;
 }
 
+function formatSpeechSpeed(speed: KoreanSpeechSpeed) {
+  return `${speed.toFixed(speed % 1 ? 2 : 1).replace(/0+$/u, "").replace(/\.$/u, "")}×`;
+}
+
 export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: { items: VocabularyItem[]; title?: string; onExit?: () => void }) {
   const progress = useLearningProgress();
+  const speech = useKoreanSpeech();
   const originalOrder = useMemo(() => items.map((item) => item.id), [items]);
   const [order, setOrder] = useState<string[]>(originalOrder);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [speed, setSpeed] = useState<0.75 | 1>(1);
+  const speed = speech.defaultSpeed;
 
   // Resolve the whole card by stable ID so its Korean, meanings, and image stay paired.
   const itemById = useMemo(() => {
@@ -107,9 +114,13 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
           <p>Listen, recall, then reveal the meaning. Little by little, it sticks.</p>
         </div>
         <div className="study-tools">
-          <button type="button" className={`speed-toggle ${speed === 0.75 ? "is-slow" : ""}`} onClick={() => setSpeed((value) => value === 1 ? 0.75 : 1)} aria-label={`Speech speed is ${speed === 1 ? "normal" : "slow"}; switch speed`} title="Switch between slow and normal Korean speech">
-            <span className="speed-toggle-dot" />{speed === 1 ? "1× Normal" : "0.75× Slow"}
-          </button>
+          <label className={`speed-toggle ${speed < 1 ? "is-slow" : ""}`} title="Set the shared Korean speech speed">
+            <span className="speed-toggle-dot" aria-hidden="true" />
+            <span className="sr-only">Default Korean speech speed</span>
+            <select value={speed} onChange={(event) => speech.setDefaultSpeed(Number(event.target.value) as KoreanSpeechSpeed)} aria-label="Default Korean speech speed">
+              {KOREAN_SPEECH_SPEEDS.map((option) => <option value={option} key={option}>{formatSpeechSpeed(option)}{option === 1 ? " Normal" : ""}</option>)}
+            </select>
+          </label>
           <button type="button" className="study-tool-button" onClick={randomize}><Shuffle size={15} /> Shuffle</button>
         </div>
       </div>

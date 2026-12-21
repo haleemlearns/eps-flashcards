@@ -1,79 +1,49 @@
 "use client";
 
-import { AudioLines, Volume2 } from "lucide-react";
-import { useEffect, useState } from "react";
+import { AudioLines, Pause, Play, Volume2 } from "lucide-react";
+import { useKoreanSpeech } from "@/components/korean-speech-provider";
 import { cn } from "@/lib/utils";
 
 type Props = {
   text: string;
   label?: string;
+  playbackId?: string;
   size?: "small" | "normal";
-  speed?: 0.75 | 1;
+  speed?: 0.5 | 0.75 | 1 | 1.25;
   className?: string;
 };
 
-function preferredKoreanVoice(voices: SpeechSynthesisVoice[]) {
-  const koreanVoices = voices.filter((voice) => voice.lang.toLowerCase().startsWith("ko"));
-  return (
-    koreanVoices.find((voice) => /natural|enhanced|premium|yuna|seoyeon|heami|sora/i.test(voice.name)) ??
-    koreanVoices.find((voice) => voice.lang.toLowerCase() === "ko-kr") ??
-    koreanVoices[0] ??
-    null
-  );
-}
+export function KoreanAudioButton({ text, label, playbackId, size = "normal", speed, className }: Props) {
+  const speech = useKoreanSpeech();
+  const id = playbackId ?? `korean-text:${text}`;
+  const isCurrent = speech.isCurrent(id);
+  const status = isCurrent ? speech.snapshot.status : "idle";
+  const title = !speech.supported
+    ? "Browser speech synthesis is not supported. Original textbook audio is not included."
+    : speech.voiceFallbackMessage
+      ? `${speech.voiceFallbackMessage} Original textbook audio is not included.`
+      : `Browser-generated Korean speech using ${speech.selectedVoice?.name ?? "the selected Korean voice"}; not original textbook audio.`;
+  const actionLabel = status === "speaking" ? "Pause" : status === "paused" ? "Resume" : isCurrent && speech.snapshot.queueMode ? "Replay" : "Play";
 
-export function KoreanAudioButton({ text, label, size = "normal", speed = 1, className }: Props) {
-  const [supported, setSupported] = useState(false);
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
-  const [speaking, setSpeaking] = useState(false);
-
-  useEffect(() => {
-    if (!("speechSynthesis" in window)) return;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- feature-detect the browser speech API after client hydration.
-    setSupported(true);
-    const updateVoices = () => setVoice(preferredKoreanVoice(window.speechSynthesis.getVoices()));
-    updateVoices();
-    window.speechSynthesis.addEventListener?.("voiceschanged", updateVoices);
-    window.speechSynthesis.onvoiceschanged = updateVoices;
-    return () => {
-      window.speechSynthesis.removeEventListener?.("voiceschanged", updateVoices);
-      if (window.speechSynthesis.onvoiceschanged === updateVoices) window.speechSynthesis.onvoiceschanged = null;
-    };
-  }, []);
-
-  const speak = () => {
-    if (!supported || !text.trim()) return;
-    const synth = window.speechSynthesis;
-    // A single shared queue keeps rapid taps from stacking multiple utterances.
-    synth.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "ko-KR";
-    utterance.rate = speed;
-    utterance.pitch = 1;
-    if (voice) utterance.voice = voice;
-    utterance.onstart = () => setSpeaking(true);
-    utterance.onend = () => setSpeaking(false);
-    utterance.onerror = () => setSpeaking(false);
-    synth.speak(utterance);
+  const handleClick = () => {
+    if (status === "speaking") speech.pause();
+    else if (status === "paused") speech.resume();
+    else if (isCurrent && speech.snapshot.queueMode) speech.replay();
+    else speech.speak(text, { id, label: label ?? text, speed });
   };
-
-  const title = !supported
-    ? "Browser-generated Korean speech is unavailable in this browser; original textbook audio is not included"
-    : voice
-      ? `Browser-generated Korean speech using ${voice.name}; this is not original textbook audio`
-      : "Browser-generated Korean speech using a ko-KR voice if available; this is not original textbook audio";
 
   return (
     <button
       type="button"
-      onClick={speak}
-      disabled={!supported || !text.trim()}
-      className={cn("clay-icon-button audio-button", size === "small" && "audio-button-small", speaking && "is-speaking", className)}
-      aria-label={`Play browser-generated Korean speech (not textbook audio): ${label ?? text}`}
+      onClick={handleClick}
+      disabled={!speech.supported || !text.trim()}
+      className={cn("clay-icon-button audio-button", size === "small" && "audio-button-small", status === "speaking" && "is-speaking", status === "paused" && "is-paused", className)}
+      aria-label={`${actionLabel} browser-generated Korean speech (not textbook audio): ${label ?? text}`}
+      aria-pressed={status === "speaking"}
       title={title}
     >
-      {speaking ? <AudioLines size={size === "small" ? 15 : 18} className="audio-wave-icon" /> : <Volume2 size={size === "small" ? 15 : 18} />}
-      <span className="sr-only" aria-live="polite">{speaking ? "Speaking Korean" : ""}</span>
+      {status === "speaking" ? <Pause size={size === "small" ? 14 : 17} /> : status === "paused" ? <Play size={size === "small" ? 14 : 17} /> : status === "idle" && speech.snapshot.activeId === id && speech.snapshot.queueMode ? <AudioLines size={size === "small" ? 15 : 18} /> : <Volume2 size={size === "small" ? 15 : 18} />}
+      <span className="sr-only" aria-live="polite">{status === "speaking" ? "Speaking Korean" : status === "paused" ? "Korean speech paused" : ""}</span>
     </button>
   );
 }

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { AppShell } from "@/components/app-shell";
+import { KoreanSpeechProvider } from "@/components/korean-speech-provider";
 import { ProgressProvider } from "@/components/progress-provider";
 import { getChapters } from "@/lib/content";
 import "./globals.css";
@@ -26,7 +27,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" suppressHydrationWarning>
       <body>
         <ProgressProvider>
-          <AppShell primaryChapter={getChapters().find((chapter) => chapter.chapter === 1) ?? null}>{children}</AppShell>
+          <KoreanSpeechProvider>
+            <AppShell primaryChapter={getChapters().find((chapter) => chapter.chapter === 1) ?? null}>{children}</AppShell>
+          </KoreanSpeechProvider>
         </ProgressProvider>
       </body>
     </html>

@@ -1,0 +1,1636 @@
+{
+  "chapter": 5,
+  "slug": "chapter-05",
+  "title": "날짜와 요일",
+  "englishTitle": "Dates and Days of the Week",
+  "description": "Name the days of the week, ask and answer dates, and talk about completed past events.",
+  "heroImage": "/images/chapter-05/source-pages/page-90.webp",
+  "categoryDescriptions": {
+    "Days of the Week": "Monday through Sunday",
+    "Relative Time": "Yesterday, today, tomorrow, and nearby weeks, months, and years",
+    "Months": "The twelve months and how they are named in Korean",
+    "Date Units & Questions": "Words for months and dates, and questions about when or which date",
+    "Date Numbers": "Sino-Korean numbers shown for reading dates",
+    "Birthday Words": "Birthday conversation vocabulary and a traditional birthday soup"
+  },
+  "practicePattern": {
+    "korean": "오늘이 몇 월 며칠이에요?",
+    "romanization": "Oneuri myeot wol myeochirieyo?",
+    "tamilMeaning": "இன்று என்ன மாதம், என்ன தேதி?",
+    "englishMeaning": "What is today’s date?",
+    "note": "The question is printed on p. 94. Tamil and English support are supplementary translations."
+  },
+  "grammarLessons": [
+    {
+      "id": "time-particle-e",
+      "koreanPattern": "에 (time)",
+      "tamilTitle": "நேரத்தைக் குறிக்கும் 에",
+      "beginnerSummaryTamil": "நேரத்தைக் குறிக்கும் பெயர்ச்சொல்லுக்குப் பின் ‘에’ சேர்த்து, ஒரு செயல் எப்போது நடக்கிறது என்று சொல்லலாம். ஆனால் 어제, 오늘, 내일, 지금 போன்ற தொடர்புடைய நேரச் சொற்களுக்குப் பின் ‘에’ சேர்க்க வேண்டாம்.",
+      "rules": [
+        {
+          "titleTamil": "ஒரு செயல் எப்போது நடக்கிறது என்று சொல்ல",
+          "formula": "நேரப் பெயர் + 에 · 월요일에 일해요.",
+          "explanationTamil": "நாள், வார இறுதி போன்ற நேரத்தைக் குறிக்கும் பெயர்ச்சொல்லுக்குப் பின் ‘에’ சேர்க்கப்படுகிறது. அது செயல் நடைபெறும் நேரத்தைக் குறிக்கிறது."
+        },
+        {
+          "titleTamil": "어제, 오늘, 내일, 지금 உடன் 에 சேர்க்க வேண்டாம்",
+          "formula": "어제 / 오늘 / 내일 / 지금 + வினைச்சொல்",
+          "explanationTamil": "நேற்று, இன்று, நாளை, இப்போது போன்ற நேரச் சொற்களுடன் ‘에’ சேராது. பாடப்புத்தகம் ‘오늘에 영화를 봐요.’ என்பதைத் தவறான வடிவமாகக் காட்டுகிறது."
+        },
+        {
+          "titleTamil": "இடம் அல்லது செல்லும் இடத்தையும் 에 குறிக்கலாம்",
+          "formula": "இடம் + 에 + 있어요 / 가요",
+          "explanationTamil": "இந்தப் பக்கத்தில், இடப் பெயருடன் வரும் ‘에’ ஒருவர் அல்லது பொருள் இருக்கும் இடத்தையும், செல்லும் இலக்கையும் குறிக்க முடியும் என்று விளக்குகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "월요일에 일해요.",
+          "romanization": "Woryoire ilhaeyo.",
+          "tamilMeaning": "திங்கட்கிழமைகளில் வேலை செய்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 92
+        },
+        {
+          "korean": "금요일에 영화를 봐요.",
+          "romanization": "Geumyoire yeonghwareul bwayo.",
+          "tamilMeaning": "வெள்ளிக்கிழமைகளில் திரைப்படம் பார்க்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 92
+        },
+        {
+          "korean": "주말에 쉬어요.",
+          "romanization": "Jumare swieoyo.",
+          "tamilMeaning": "வார இறுதியில் ஓய்வெடுக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 92
+        },
+        {
+          "korean": "다라 씨는 회사에 있어요.",
+          "romanization": "Dara ssineun hoesae isseoyo.",
+          "tamilMeaning": "தாரா நிறுவனத்தில் இருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 92
+        },
+        {
+          "korean": "푸캄 씨는 집에 가요.",
+          "romanization": "Pukam ssineun jibe gayo.",
+          "tamilMeaning": "புகாம் வீட்டுக்குச் செல்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 92
+        }
+      ],
+      "tipTamil": "‘에’ நேரத்தையும் இடம்/செல்லும் இலக்கையும் குறிக்கலாம்; வாக்கியத்தில் எந்தப் பொருள் என்பதைப் பெயர்ச்சொல்லும் வினைச்சொல்லும் காட்டும்.",
+      "sourcePages": [
+        92
+      ]
+    },
+    {
+      "id": "past-tense-at-eot",
+      "koreanPattern": "-았/었-",
+      "tamilTitle": "கடந்த காலச் செயல் அல்லது நிலை",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் ‘-았/었-’ சேர்த்து, ஒரு செயல் அல்லது நிலை ஏற்கனவே நடந்துவிட்டது என்று சொல்லலாம். ㅏ/ㅗ வேர்களுக்கு -았-, மற்ற உயிர்களுக்கு -었-, 하다 வினைகளுக்கு -했- வரும்.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ ஆக இருந்தால்",
+          "formula": "ㅏ, ㅗ + -았- · 자다 → 잤어요",
+          "explanationTamil": "வினை அல்லது பெயரடை வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ என்றால், கடந்தகால வடிவத்தில் ‘-았-’ பயன்படுத்தப்படுகிறது."
+        },
+        {
+          "titleTamil": "மற்ற உயிர்களில் முடியும் வேர்கள்",
+          "formula": "மற்ற உயிர்கள் + -었- · 먹다 → 먹었어요",
+          "explanationTamil": "ㅏ, ㅗ அல்லாத பிற உயிர்களில் முடியும் வேர்களுக்கு ‘-었-’ சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்கள்",
+          "formula": "-하다 → -했- · 일하다 → 일했어요",
+          "explanationTamil": "‘-하다’ என முடியும் வினைச்சொற்கள் கடந்தகாலத்தில் ‘-했-’ வடிவமாக மாறுகின்றன."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "자다 → 잤어요",
+          "romanization": "Jada → jasseoyo.",
+          "tamilMeaning": "தூங்கு → தூங்கினேன் / தூங்கினார்.",
+          "source": "textbook",
+          "sourcePage": 95
+        },
+        {
+          "korean": "먹다 → 먹었어요",
+          "romanization": "Meokda → meogeosseoyo.",
+          "tamilMeaning": "சாப்பிடு → சாப்பிட்டேன் / சாப்பிட்டார்.",
+          "source": "textbook",
+          "sourcePage": 95
+        },
+        {
+          "korean": "일하다 → 일했어요",
+          "romanization": "Ilhada → ilhaesseoyo.",
+          "tamilMeaning": "வேலை செய் → வேலை செய்தேன் / செய்தார்.",
+          "source": "textbook",
+          "sourcePage": 95
+        },
+        {
+          "korean": "작년에 한국에 왔어요.",
+          "romanization": "Jangnyeone Hanguge wasseoyo.",
+          "tamilMeaning": "கடந்த ஆண்டு கொரியாவுக்கு வந்தேன்.",
+          "source": "textbook",
+          "sourcePage": 95
+        },
+        {
+          "korean": "어제 빵을 먹었어요.",
+          "romanization": "Eoje ppangeul meogeosseoyo.",
+          "tamilMeaning": "நேற்று ரொட்டி சாப்பிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 95
+        },
+        {
+          "korean": "지난주에 쇼핑했어요.",
+          "romanization": "Jinanjue syopinghaesseoyo.",
+          "tamilMeaning": "கடந்த வாரம் பொருட்கள் வாங்கச் சென்றேன்.",
+          "source": "textbook",
+          "sourcePage": 95
+        }
+      ],
+      "tipTamil": "இந்தப் பக்கத்தில் 잤어요, 먹었어요, 일했어요 என்ற வடிவங்களும், 왔어요, 먹었어요, 쇼핑했어요 என்ற கடந்தகால வாக்கியங்களும் உள்ளன.",
+      "sourcePages": [
+        95
+      ]
+    }
+  ],
+  "source": {
+    "file": "5.pdf (user-provided source)",
+    "pages": "Printed pages 90–99 (PDF pages 1–10)",
+    "notes": "The 55 vocabulary cards transcribe the printed words and English glosses on pp. 91 and 94: the seven weekdays, relative-day words, months, date units and question words, relative weeks/months/years, the twelve printed Sino-Korean numbers, and birthday vocabulary. Calendar, weekday, birthday, and seaweed-soup illustrations are cropped from the supplied PDF; all ten original page scans are retained at 1530 × 1980. Grammar summaries cover 에 for time (p. 92) and -았/었- past forms (p. 95). The Book sidecar transcribes all ten supplied pages (printed pp. 90–99), with source English distinguished from supplementary learner translations. Printed listening track 52 and conversation/pronunciation tracks 48–51 have no playable audio in the PDF; no answers are invented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "limitations": [
+      "The supplied PDF references audio tracks 48–52 but contains no playable recordings; browser speech is not presented as textbook audio.",
+      "The source pages do not provide answer keys for the printed activities, reading questions, or listening questions; blank responses and choices remain unmarked.",
+      "Tamil meanings and any English explanation not printed in the textbook are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "Days of the Week",
+    "Relative Time",
+    "Months",
+    "Date Units & Questions",
+    "Date Numbers",
+    "Birthday Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch05-v001",
+      "chapter": 5,
+      "korean": "월요일",
+      "romanization": "Woryoil",
+      "tamilMeaning": "திங்கட்கிழமை",
+      "englishMeaning": "Monday",
+      "sourceEnglish": "MONDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/monday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "월요일에 일해요.",
+        "romanization": "Woryoire ilhaeyo.",
+        "tamilMeaning": "திங்கட்கிழமைகளில் வேலை செய்கிறேன்.",
+        "englishMeaning": "I work on Mondays.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v002",
+      "chapter": 5,
+      "korean": "화요일",
+      "romanization": "Hwayoil",
+      "tamilMeaning": "செவ்வாய்க்கிழமை",
+      "englishMeaning": "Tuesday",
+      "sourceEnglish": "TUESDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/tuesday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화요일에 병원에 가요.",
+        "romanization": "Hwayoire byeongwone gayo.",
+        "tamilMeaning": "செவ்வாய்க்கிழமை மருத்துவமனைக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to the hospital on Tuesdays.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v003",
+      "chapter": 5,
+      "korean": "수요일",
+      "romanization": "Suyoil",
+      "tamilMeaning": "புதன்கிழமை",
+      "englishMeaning": "Wednesday",
+      "sourceEnglish": "WEDNESDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/wednesday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수요일에 일해요?",
+        "romanization": "Suyoire ilhaeyo?",
+        "tamilMeaning": "புதன்கிழமை வேலை செய்கிறீர்களா?",
+        "englishMeaning": "Do you work on Wednesdays?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v004",
+      "chapter": 5,
+      "korean": "목요일",
+      "romanization": "Mogyoil",
+      "tamilMeaning": "வியாழக்கிழமை",
+      "englishMeaning": "Thursday",
+      "sourceEnglish": "THURSDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/thursday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 목요일입니다.",
+        "romanization": "Oneureun mogyoirimnida.",
+        "tamilMeaning": "இன்று வியாழக்கிழமை.",
+        "englishMeaning": "Today is Thursday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v005",
+      "chapter": 5,
+      "korean": "금요일",
+      "romanization": "Geumyoil",
+      "tamilMeaning": "வெள்ளிக்கிழமை",
+      "englishMeaning": "Friday",
+      "sourceEnglish": "FRIDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/friday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금요일에 영화를 봐요.",
+        "romanization": "Geumyoire yeonghwareul bwayo.",
+        "tamilMeaning": "வெள்ளிக்கிழமைகளில் திரைப்படம் பார்க்கிறேன்.",
+        "englishMeaning": "I watch a movie on Fridays.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v006",
+      "chapter": 5,
+      "korean": "토요일",
+      "romanization": "Toyoil",
+      "tamilMeaning": "சனிக்கிழமை",
+      "englishMeaning": "Saturday",
+      "sourceEnglish": "SATURDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/saturday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "토요일에 한국어를 공부해요.",
+        "romanization": "Toyoire hangugeoreul gongbuhaeyo.",
+        "tamilMeaning": "சனிக்கிழமைகளில் கொரிய மொழி படிக்கிறேன்.",
+        "englishMeaning": "I study Korean on Saturdays.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v007",
+      "chapter": 5,
+      "korean": "일요일",
+      "romanization": "Iryoil",
+      "tamilMeaning": "ஞாயிற்றுக்கிழமை",
+      "englishMeaning": "Sunday",
+      "sourceEnglish": "SUNDAY",
+      "category": "Days of the Week",
+      "image": "/images/chapter-05/weekdays/sunday.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일요일에 운동해요.",
+        "romanization": "Iryoire undonghaeyo.",
+        "tamilMeaning": "ஞாயிற்றுக்கிழமைகளில் உடற்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I exercise on Sundays.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "days-of-the-week"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v008",
+      "chapter": 5,
+      "korean": "어제",
+      "romanization": "Eoje",
+      "tamilMeaning": "நேற்று",
+      "englishMeaning": "yesterday",
+      "sourceEnglish": "yesterday",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 빵을 먹었어요.",
+        "romanization": "Eoje ppangeul meogeosseoyo.",
+        "tamilMeaning": "நேற்று ரொட்டி சாப்பிட்டேன்.",
+        "englishMeaning": "I ate bread yesterday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v009",
+      "chapter": 5,
+      "korean": "오늘",
+      "romanization": "Oneul",
+      "tamilMeaning": "இன்று",
+      "englishMeaning": "today",
+      "sourceEnglish": "today",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 목요일입니다.",
+        "romanization": "Oneureun mogyoirimnida.",
+        "tamilMeaning": "இன்று வியாழக்கிழமை.",
+        "englishMeaning": "Today is Thursday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v010",
+      "chapter": 5,
+      "korean": "내일",
+      "romanization": "Naeil",
+      "tamilMeaning": "நாளை",
+      "englishMeaning": "tomorrow",
+      "sourceEnglish": "tomorrow",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일이 몇 월 며칠이에요?",
+        "romanization": "Naeiri myeot wol myeochirieyo?",
+        "tamilMeaning": "நாளை என்ன மாதம், என்ன தேதி?",
+        "englishMeaning": "What is tomorrow’s date?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v011",
+      "chapter": 5,
+      "korean": "평일",
+      "romanization": "Pyeongil",
+      "tamilMeaning": "வாரநாள்",
+      "englishMeaning": "weekday",
+      "sourceEnglish": "weekday",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "평일에 일해요.",
+        "romanization": "Pyeongire ilhaeyo.",
+        "tamilMeaning": "வாரநாட்களில் வேலை செய்கிறேன்.",
+        "englishMeaning": "I work on weekdays.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v012",
+      "chapter": 5,
+      "korean": "주말",
+      "romanization": "Jumal",
+      "tamilMeaning": "வார இறுதி",
+      "englishMeaning": "weekend",
+      "sourceEnglish": "weekend",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "푸캄 씨, 주말에 뭐 해요?",
+        "romanization": "Pukam ssineun jumare mwo haeyo?",
+        "tamilMeaning": "புகாம், வார இறுதியில் என்ன செய்கிறீர்கள்?",
+        "englishMeaning": "Phukham, what do you do on the weekend?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v013",
+      "chapter": 5,
+      "korean": "매일",
+      "romanization": "Maeil",
+      "tamilMeaning": "தினமும்",
+      "englishMeaning": "everyday",
+      "sourceEnglish": "everyday",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/weekdays/weekdays-context.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "푸캄 씨는 매일 한국어를 배워요?",
+        "romanization": "Pukam ssineun maeil hangugeoreul baewoyo?",
+        "tamilMeaning": "புகாம் தினமும் கொரிய மொழி கற்கிறாரா?",
+        "englishMeaning": "Does Phukham study Korean every day?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 91
+    },
+    {
+      "id": "ch05-v014",
+      "chapter": 5,
+      "korean": "지난달",
+      "romanization": "Jinandal",
+      "tamilMeaning": "கடந்த மாதம்",
+      "englishMeaning": "last month",
+      "sourceEnglish": "last month",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지난달에 한국에 왔어요.",
+        "romanization": "Jinandal-e Hanguge wasseoyo.",
+        "tamilMeaning": "கடந்த மாதம் கொரியாவுக்கு வந்தேன்.",
+        "englishMeaning": "I came to Korea last month.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v015",
+      "chapter": 5,
+      "korean": "이번 달",
+      "romanization": "Ibeon dal",
+      "tamilMeaning": "இந்த மாதம்",
+      "englishMeaning": "this month",
+      "sourceEnglish": "this month",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 달에 생일이 있어요.",
+        "romanization": "Ibeon dare saengiri isseoyo.",
+        "tamilMeaning": "இந்த மாதம் பிறந்தநாள் வருகிறது.",
+        "englishMeaning": "My birthday is this month.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v016",
+      "chapter": 5,
+      "korean": "다음 달",
+      "romanization": "Daeum dal",
+      "tamilMeaning": "அடுத்த மாதம்",
+      "englishMeaning": "next month",
+      "sourceEnglish": "next month",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 달에 친구를 만나요.",
+        "romanization": "Daeum dare chingureul mannayo.",
+        "tamilMeaning": "அடுத்த மாதம் நண்பரைச் சந்திக்கிறேன்.",
+        "englishMeaning": "I will meet a friend next month.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v017",
+      "chapter": 5,
+      "korean": "월",
+      "romanization": "Wol",
+      "tamilMeaning": "மாதம்",
+      "englishMeaning": "month",
+      "sourceEnglish": "month",
+      "category": "Date Units & Questions",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘이 몇 월 며칠이에요?",
+        "romanization": "Oneuri myeot wol myeochirieyo?",
+        "tamilMeaning": "இன்று என்ன மாதம், என்ன தேதி?",
+        "englishMeaning": "What is today’s date?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-units-questions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v018",
+      "chapter": 5,
+      "korean": "1월",
+      "romanization": "Ilwol",
+      "tamilMeaning": "ஜனவரி",
+      "englishMeaning": "January",
+      "sourceEnglish": "January",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "1월이에요.",
+        "romanization": "Ilwol-ieyo.",
+        "tamilMeaning": "ஜனவரி மாதம்.",
+        "englishMeaning": "It’s January.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v019",
+      "chapter": 5,
+      "korean": "2월",
+      "romanization": "Iwol",
+      "tamilMeaning": "பிப்ரவரி",
+      "englishMeaning": "February",
+      "sourceEnglish": "February",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "2월이에요.",
+        "romanization": "Iwol-ieyo.",
+        "tamilMeaning": "பிப்ரவரி மாதம்.",
+        "englishMeaning": "It’s February.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v020",
+      "chapter": 5,
+      "korean": "3월",
+      "romanization": "Samwol",
+      "tamilMeaning": "மார்ச்",
+      "englishMeaning": "March",
+      "sourceEnglish": "March",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "3월이에요.",
+        "romanization": "Samwol-ieyo.",
+        "tamilMeaning": "மார்ச் மாதம்.",
+        "englishMeaning": "It’s March.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v021",
+      "chapter": 5,
+      "korean": "4월",
+      "romanization": "Sawol",
+      "tamilMeaning": "ஏப்ரல்",
+      "englishMeaning": "April",
+      "sourceEnglish": "April",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "4월이에요.",
+        "romanization": "Sawol-ieyo.",
+        "tamilMeaning": "ஏப்ரல் மாதம்.",
+        "englishMeaning": "It’s April.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v022",
+      "chapter": 5,
+      "korean": "5월",
+      "romanization": "Owol",
+      "tamilMeaning": "மே",
+      "englishMeaning": "May",
+      "sourceEnglish": "May",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 20일이에요.",
+        "romanization": "Owol isipirieyo.",
+        "tamilMeaning": "மே 20 ஆம் தேதி.",
+        "englishMeaning": "It’s May 20th.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v023",
+      "chapter": 5,
+      "korean": "6월",
+      "romanization": "Yuwol",
+      "tamilMeaning": "ஜூன்",
+      "englishMeaning": "June",
+      "sourceEnglish": "June",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "6월 21일이에요.",
+        "romanization": "Yuwol isip-il-ieyo.",
+        "tamilMeaning": "ஜூன் 21 ஆம் தேதி.",
+        "englishMeaning": "It’s June 21st.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v024",
+      "chapter": 5,
+      "korean": "7월",
+      "romanization": "Chilwol",
+      "tamilMeaning": "ஜூலை",
+      "englishMeaning": "July",
+      "sourceEnglish": "July",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "7월이에요.",
+        "romanization": "Chilwol-ieyo.",
+        "tamilMeaning": "ஜூலை மாதம்.",
+        "englishMeaning": "It’s July.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v025",
+      "chapter": 5,
+      "korean": "8월",
+      "romanization": "Palwol",
+      "tamilMeaning": "ஆகஸ்ட்",
+      "englishMeaning": "August",
+      "sourceEnglish": "August",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "8월 7일이에요.",
+        "romanization": "Palwol ilgopil-ieyo.",
+        "tamilMeaning": "ஆகஸ்ட் 7 ஆம் தேதி.",
+        "englishMeaning": "It’s August 7th.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v026",
+      "chapter": 5,
+      "korean": "9월",
+      "romanization": "Guwol",
+      "tamilMeaning": "செப்டம்பர்",
+      "englishMeaning": "September",
+      "sourceEnglish": "September",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "9월이에요.",
+        "romanization": "Guwol-ieyo.",
+        "tamilMeaning": "செப்டம்பர் மாதம்.",
+        "englishMeaning": "It’s September.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v027",
+      "chapter": 5,
+      "korean": "10월",
+      "romanization": "Siwol",
+      "tamilMeaning": "அக்டோபர்",
+      "englishMeaning": "October",
+      "sourceEnglish": "October",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "10월 17일이에요.",
+        "romanization": "Siwol sipchil-ieyo.",
+        "tamilMeaning": "அக்டோபர் 17 ஆம் தேதி.",
+        "englishMeaning": "It’s October 17th.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v028",
+      "chapter": 5,
+      "korean": "11월",
+      "romanization": "Sibirwol",
+      "tamilMeaning": "நவம்பர்",
+      "englishMeaning": "November",
+      "sourceEnglish": "November",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "11월이에요.",
+        "romanization": "Sibirwol-ieyo.",
+        "tamilMeaning": "நவம்பர் மாதம்.",
+        "englishMeaning": "It’s November.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v029",
+      "chapter": 5,
+      "korean": "12월",
+      "romanization": "Sibiwol",
+      "tamilMeaning": "டிசம்பர்",
+      "englishMeaning": "December",
+      "sourceEnglish": "December",
+      "category": "Months",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "12월이에요.",
+        "romanization": "Sibiwol-ieyo.",
+        "tamilMeaning": "டிசம்பர் மாதம்.",
+        "englishMeaning": "It’s December.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "months"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v030",
+      "chapter": 5,
+      "korean": "일",
+      "romanization": "Il",
+      "tamilMeaning": "தேதி",
+      "englishMeaning": "day of the month",
+      "sourceEnglish": "day",
+      "category": "Date Units & Questions",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 20일이에요.",
+        "romanization": "Owol isipirieyo.",
+        "tamilMeaning": "மே 20 ஆம் தேதி.",
+        "englishMeaning": "It’s May 20th.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-units-questions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v031",
+      "chapter": 5,
+      "korean": "지난주",
+      "romanization": "Jinanju",
+      "tamilMeaning": "கடந்த வாரம்",
+      "englishMeaning": "last week",
+      "sourceEnglish": "last week",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지난주에 쇼핑했어요.",
+        "romanization": "Jinanjue syopinghaesseoyo.",
+        "tamilMeaning": "கடந்த வாரம் பொருட்கள் வாங்கச் சென்றேன்.",
+        "englishMeaning": "I went shopping last week.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v032",
+      "chapter": 5,
+      "korean": "이번 주",
+      "romanization": "Ibeon ju",
+      "tamilMeaning": "இந்த வாரம்",
+      "englishMeaning": "this week",
+      "sourceEnglish": "this week",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주에 한국어를 공부해요.",
+        "romanization": "Ibeon jue hangugeoreul gongbuhaeyo.",
+        "tamilMeaning": "இந்த வாரம் கொரிய மொழி படிக்கிறேன்.",
+        "englishMeaning": "I am studying Korean this week.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v033",
+      "chapter": 5,
+      "korean": "다음 주",
+      "romanization": "Daeum ju",
+      "tamilMeaning": "அடுத்த வாரம்",
+      "englishMeaning": "next week",
+      "sourceEnglish": "next week",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 주에 영화를 봐요.",
+        "romanization": "Daeum jue yeonghwareul bwayo.",
+        "tamilMeaning": "அடுத்த வாரம் திரைப்படம் பார்க்கிறேன்.",
+        "englishMeaning": "I will watch a movie next week.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v034",
+      "chapter": 5,
+      "korean": "일",
+      "romanization": "Il",
+      "tamilMeaning": "ஒன்று",
+      "englishMeaning": "one",
+      "sourceEnglish": "one",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 1일이에요.",
+        "romanization": "Owol iril-ieyo.",
+        "tamilMeaning": "மே 1 ஆம் தேதி.",
+        "englishMeaning": "It’s May 1.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v035",
+      "chapter": 5,
+      "korean": "이",
+      "romanization": "I",
+      "tamilMeaning": "இரண்டு",
+      "englishMeaning": "two",
+      "sourceEnglish": "two",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 2일이에요.",
+        "romanization": "Owol iil-ieyo.",
+        "tamilMeaning": "மே 2 ஆம் தேதி.",
+        "englishMeaning": "It’s May 2.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v036",
+      "chapter": 5,
+      "korean": "삼",
+      "romanization": "Sam",
+      "tamilMeaning": "மூன்று",
+      "englishMeaning": "three",
+      "sourceEnglish": "three",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 3일이에요.",
+        "romanization": "Owol sam-il-ieyo.",
+        "tamilMeaning": "மே 3 ஆம் தேதி.",
+        "englishMeaning": "It’s May 3.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v037",
+      "chapter": 5,
+      "korean": "사",
+      "romanization": "Sa",
+      "tamilMeaning": "நான்கு",
+      "englishMeaning": "four",
+      "sourceEnglish": "four",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 4일이에요.",
+        "romanization": "Owol sa-il-ieyo.",
+        "tamilMeaning": "மே 4 ஆம் தேதி.",
+        "englishMeaning": "It’s May 4.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v038",
+      "chapter": 5,
+      "korean": "오",
+      "romanization": "O",
+      "tamilMeaning": "ஐந்து",
+      "englishMeaning": "five",
+      "sourceEnglish": "five",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 5일이에요.",
+        "romanization": "Owol o-il-ieyo.",
+        "tamilMeaning": "மே 5 ஆம் தேதி.",
+        "englishMeaning": "It’s May 5.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v039",
+      "chapter": 5,
+      "korean": "육",
+      "romanization": "Yuk",
+      "tamilMeaning": "ஆறு",
+      "englishMeaning": "six",
+      "sourceEnglish": "six",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 6일이에요.",
+        "romanization": "Owol yug-il-ieyo.",
+        "tamilMeaning": "மே 6 ஆம் தேதி.",
+        "englishMeaning": "It’s May 6.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v040",
+      "chapter": 5,
+      "korean": "칠",
+      "romanization": "Chil",
+      "tamilMeaning": "ஏழு",
+      "englishMeaning": "seven",
+      "sourceEnglish": "seven",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 7일이에요.",
+        "romanization": "Owol chil-il-ieyo.",
+        "tamilMeaning": "மே 7 ஆம் தேதி.",
+        "englishMeaning": "It’s May 7.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v041",
+      "chapter": 5,
+      "korean": "팔",
+      "romanization": "Pal",
+      "tamilMeaning": "எட்டு",
+      "englishMeaning": "eight",
+      "sourceEnglish": "eight",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 8일이에요.",
+        "romanization": "Owol pal-il-ieyo.",
+        "tamilMeaning": "மே 8 ஆம் தேதி.",
+        "englishMeaning": "It’s May 8.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v042",
+      "chapter": 5,
+      "korean": "구",
+      "romanization": "Gu",
+      "tamilMeaning": "ஒன்பது",
+      "englishMeaning": "nine",
+      "sourceEnglish": "nine",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 9일이에요.",
+        "romanization": "Owol gu-il-ieyo.",
+        "tamilMeaning": "மே 9 ஆம் தேதி.",
+        "englishMeaning": "It’s May 9.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v043",
+      "chapter": 5,
+      "korean": "십",
+      "romanization": "Sip",
+      "tamilMeaning": "பத்து",
+      "englishMeaning": "ten",
+      "sourceEnglish": "ten",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 10일이에요.",
+        "romanization": "Owol sibir-il-ieyo.",
+        "tamilMeaning": "மே 10 ஆம் தேதி.",
+        "englishMeaning": "It’s May 10.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v044",
+      "chapter": 5,
+      "korean": "이십",
+      "romanization": "Isip",
+      "tamilMeaning": "இருபது",
+      "englishMeaning": "twenty",
+      "sourceEnglish": "twenty",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 20일이에요.",
+        "romanization": "Owol isib-il-ieyo.",
+        "tamilMeaning": "மே 20 ஆம் தேதி.",
+        "englishMeaning": "It’s May 20.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v045",
+      "chapter": 5,
+      "korean": "삼십",
+      "romanization": "Samsip",
+      "tamilMeaning": "முப்பது",
+      "englishMeaning": "thirty",
+      "sourceEnglish": "thirty",
+      "category": "Date Numbers",
+      "image": "/images/chapter-05/dates/calendar-numbers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월 30일이에요.",
+        "romanization": "Owol samsib-il-ieyo.",
+        "tamilMeaning": "மே 30 ஆம் தேதி.",
+        "englishMeaning": "It’s May 30.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-numbers",
+        "sino-korean-numbers"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v046",
+      "chapter": 5,
+      "korean": "작년",
+      "romanization": "Jangnyeon",
+      "tamilMeaning": "கடந்த ஆண்டு",
+      "englishMeaning": "last year",
+      "sourceEnglish": "last year",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작년에 한국에 왔어요.",
+        "romanization": "Jangnyeone Hanguge wasseoyo.",
+        "tamilMeaning": "கடந்த ஆண்டு கொரியாவுக்கு வந்தேன்.",
+        "englishMeaning": "I came to Korea last year.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v047",
+      "chapter": 5,
+      "korean": "올해",
+      "romanization": "Olhae",
+      "tamilMeaning": "இந்த ஆண்டு",
+      "englishMeaning": "this year",
+      "sourceEnglish": "this year",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "올해 생일은 언제예요?",
+        "romanization": "Olhae saengireun eonjeyeyo?",
+        "tamilMeaning": "இந்த ஆண்டு பிறந்தநாள் எப்போது?",
+        "englishMeaning": "When is your birthday this year?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v048",
+      "chapter": 5,
+      "korean": "내년",
+      "romanization": "Naenyeon",
+      "tamilMeaning": "அடுத்த ஆண்டு",
+      "englishMeaning": "next year",
+      "sourceEnglish": "next year",
+      "category": "Relative Time",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내년에 한국에 가요.",
+        "romanization": "Naenyeone Hanguge gayo.",
+        "tamilMeaning": "அடுத்த ஆண்டு கொரியாவுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I will go to Korea next year.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "relative-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v049",
+      "chapter": 5,
+      "korean": "언제",
+      "romanization": "Eonje",
+      "tamilMeaning": "எப்போது",
+      "englishMeaning": "when",
+      "sourceEnglish": "when",
+      "category": "Date Units & Questions",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생일이 언제예요?",
+        "romanization": "Saengiri eonjeyeyo?",
+        "tamilMeaning": "பிறந்தநாள் எப்போது?",
+        "englishMeaning": "When is your birthday?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-units-questions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v050",
+      "chapter": 5,
+      "korean": "몇 월",
+      "romanization": "Myeot wol",
+      "tamilMeaning": "எந்த மாதம்",
+      "englishMeaning": "which month",
+      "sourceEnglish": "which month",
+      "category": "Date Units & Questions",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘이 몇 월 며칠이에요?",
+        "romanization": "Oneuri myeot wol myeochirieyo?",
+        "tamilMeaning": "இன்று என்ன மாதம், என்ன தேதி?",
+        "englishMeaning": "What is today’s date?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-units-questions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v051",
+      "chapter": 5,
+      "korean": "며칠",
+      "romanization": "Myeochil",
+      "tamilMeaning": "என்ன தேதி",
+      "englishMeaning": "which date",
+      "sourceEnglish": "which date",
+      "category": "Date Units & Questions",
+      "image": "/images/chapter-05/dates/calendar-months.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘이 몇 월 며칠이에요?",
+        "romanization": "Oneuri myeot wol myeochirieyo?",
+        "tamilMeaning": "இன்று என்ன மாதம், என்ன தேதி?",
+        "englishMeaning": "What is today’s date?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "date-units-questions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v052",
+      "chapter": 5,
+      "korean": "생일",
+      "romanization": "Saengil",
+      "tamilMeaning": "பிறந்தநாள்",
+      "englishMeaning": "birthday",
+      "sourceEnglish": "birthday",
+      "category": "Birthday Words",
+      "image": "/images/chapter-05/birthdays/birthday-party.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생일이 언제예요?",
+        "romanization": "Saengiri eonjeyeyo?",
+        "tamilMeaning": "பிறந்தநாள் எப்போது?",
+        "englishMeaning": "When is your birthday?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "birthday-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v053",
+      "chapter": 5,
+      "korean": "친구",
+      "romanization": "Chingu",
+      "tamilMeaning": "நண்பர்",
+      "englishMeaning": "friend",
+      "sourceEnglish": "friend",
+      "category": "Birthday Words",
+      "image": "/images/chapter-05/birthdays/birthday-party.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구가 기숙사에 왔어요.",
+        "romanization": "Chinguga gisuksae wasseoyo.",
+        "tamilMeaning": "நண்பர் விடுதிக்கு வந்தார்.",
+        "englishMeaning": "My friend came to the dormitory.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "birthday-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v054",
+      "chapter": 5,
+      "korean": "케이크",
+      "romanization": "Keikeu",
+      "tamilMeaning": "கேக்",
+      "englishMeaning": "cake",
+      "sourceEnglish": "cake",
+      "category": "Birthday Words",
+      "image": "/images/chapter-05/birthdays/birthday-party.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "케이크를 먹었어요.",
+        "romanization": "Keikeureul meogeosseoyo.",
+        "tamilMeaning": "கேக் சாப்பிட்டோம்.",
+        "englishMeaning": "We ate cake.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "birthday-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    },
+    {
+      "id": "ch05-v055",
+      "chapter": 5,
+      "korean": "미역국",
+      "romanization": "Miyeokguk",
+      "tamilMeaning": "கடற்பாசி சூப்",
+      "englishMeaning": "seaweed soup",
+      "sourceEnglish": "seaweed soup",
+      "category": "Birthday Words",
+      "image": "/images/chapter-05/birthdays/seaweed-soup.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "미역국을 먹었어요.",
+        "romanization": "Miyeokgugeul meogeosseoyo.",
+        "tamilMeaning": "கடற்பாசி சூப் சாப்பிட்டேன்.",
+        "englishMeaning": "I ate seaweed soup.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-05",
+        "birthday-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 94
+    }
+  ]
+}

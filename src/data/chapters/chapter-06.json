@@ -20,8 +20,27 @@
   },
   "source": {
     "file": "6.pdf (user-provided source)",
-    "pages": "Printed pages 101–109 (PDF pages 2–10)",
-    "notes": "The 52 cards transcribe the Time vocabulary and related-word strip on printed p. 101 and the Daily Routines vocabulary and related-word strip on printed p. 104. Korean hour readings follow the native-number forms printed in the source; minute readings follow the Sino-Korean forms. All card illustrations are original embedded JPEG resources extracted directly from the supplied PDF without replacement or visual edits. Example sentences are marked as guided practice unless identified as textbook text."
+    "pages": "Printed pages 100–109 (PDF pages 1–10)",
+    "notes": "The 52 vocabulary cards retain their IDs and cover the time and related-word entries on printed page 101 and the daily-routine and related-word entries on printed page 104. Exact printed English glosses are stored separately from learner-facing meanings. All card illustrations remain original embedded JPEG resources extracted from the supplied PDF without replacement or visual edits, and example sentences remain identified as textbook text or guided practice. The Chapter 6 Book sequence transcribes all ten supplied PDF pages in order (printed pp. 100–109); PDF p. 1 maps to printed p. 100 and PDF pp. 2–10 map to printed pp. 101–109. See chapter-06-book.json. Tamil meanings and any English support not printed in the textbook are supplementary learner translations. The supplied PDF references audio tracks 53–57 but contains no playable recordings; no source answer keys are included.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "limitations": [
+      "The supplied PDF has no playable audio for the printed tracks 53–57.",
+      "The supplied pages do not include separate answer keys for the reading or listening tests and do not provide completed responses to practice activities.",
+      "Tamil translations and explanatory English not printed in the source are supplementary learner support."
+    ]
   },
   "categories": [
     "Time",
@@ -54,7 +73,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "hour"
     },
     {
       "id": "ch06-v002",
@@ -80,7 +100,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "minute"
     },
     {
       "id": "ch06-v003",
@@ -106,7 +127,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "one o'clock"
     },
     {
       "id": "ch06-v004",
@@ -132,7 +154,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "two o'clock"
     },
     {
       "id": "ch06-v005",
@@ -158,7 +181,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "three o'clock"
     },
     {
       "id": "ch06-v006",
@@ -184,7 +208,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "four o'clock"
     },
     {
       "id": "ch06-v007",
@@ -210,7 +235,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "five o'clock"
     },
     {
       "id": "ch06-v008",
@@ -236,7 +262,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "six o'clock"
     },
     {
       "id": "ch06-v009",
@@ -262,7 +289,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "seven o'clock"
     },
     {
       "id": "ch06-v010",
@@ -288,7 +316,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "eight o'clock"
     },
     {
       "id": "ch06-v011",
@@ -314,7 +343,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "nine o'clock"
     },
     {
       "id": "ch06-v012",
@@ -340,7 +370,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "ten o'clock"
     },
     {
       "id": "ch06-v013",
@@ -366,7 +397,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "eleven o'clock"
     },
     {
       "id": "ch06-v014",
@@ -392,7 +424,8 @@
         "hour"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "twelve o'clock"
     },
     {
       "id": "ch06-v015",
@@ -418,7 +451,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "five minutes"
     },
     {
       "id": "ch06-v016",
@@ -444,7 +478,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "ten minutes"
     },
     {
       "id": "ch06-v017",
@@ -470,7 +505,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "fifteen minutes"
     },
     {
       "id": "ch06-v018",
@@ -496,7 +532,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "twenty minutes"
     },
     {
       "id": "ch06-v019",
@@ -522,7 +559,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "twenty five minutes"
     },
     {
       "id": "ch06-v020",
@@ -548,7 +586,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "thirty minutes (half)"
     },
     {
       "id": "ch06-v021",
@@ -574,7 +613,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "thirty five minutes"
     },
     {
       "id": "ch06-v022",
@@ -600,7 +640,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "forty minutes"
     },
     {
       "id": "ch06-v023",
@@ -626,7 +667,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "forty five minutes"
     },
     {
       "id": "ch06-v024",
@@ -652,7 +694,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "fifty minutes"
     },
     {
       "id": "ch06-v025",
@@ -678,7 +721,8 @@
         "minute"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "fifty five minutes"
     },
     {
       "id": "ch06-v026",
@@ -704,7 +748,8 @@
         "am-pm"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "AM"
     },
     {
       "id": "ch06-v027",
@@ -730,7 +775,8 @@
         "am-pm"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "PM"
     },
     {
       "id": "ch06-v028",
@@ -756,7 +802,8 @@
         "question"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "what time"
     },
     {
       "id": "ch06-v029",
@@ -782,7 +829,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "morning"
     },
     {
       "id": "ch06-v030",
@@ -808,7 +856,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "afternoon"
     },
     {
       "id": "ch06-v031",
@@ -834,7 +883,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "evening"
     },
     {
       "id": "ch06-v032",
@@ -860,7 +910,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "dawn"
     },
     {
       "id": "ch06-v033",
@@ -886,7 +937,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "daytime"
     },
     {
       "id": "ch06-v034",
@@ -912,7 +964,8 @@
         "part-of-day"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "night"
     },
     {
       "id": "ch06-v035",
@@ -938,7 +991,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to get up"
     },
     {
       "id": "ch06-v036",
@@ -964,7 +1018,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to wash"
     },
     {
       "id": "ch06-v037",
@@ -990,7 +1045,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to brush one's teeth"
     },
     {
       "id": "ch06-v038",
@@ -1016,7 +1072,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to have a meal"
     },
     {
       "id": "ch06-v039",
@@ -1042,7 +1099,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to go to work"
     },
     {
       "id": "ch06-v040",
@@ -1068,7 +1126,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to leave work"
     },
     {
       "id": "ch06-v041",
@@ -1094,7 +1153,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to play a game"
     },
     {
       "id": "ch06-v042",
@@ -1120,7 +1180,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to clean"
     },
     {
       "id": "ch06-v043",
@@ -1146,7 +1207,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to go grocery shopping"
     },
     {
       "id": "ch06-v044",
@@ -1172,7 +1234,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to take a walk"
     },
     {
       "id": "ch06-v045",
@@ -1198,7 +1261,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to take a shower"
     },
     {
       "id": "ch06-v046",
@@ -1224,7 +1288,8 @@
         "daily-life"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to meet a friend"
     },
     {
       "id": "ch06-v047",
@@ -1250,7 +1315,8 @@
         "frequency"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "usually"
     },
     {
       "id": "ch06-v048",
@@ -1276,7 +1342,8 @@
         "frequency"
       ],
       "difficulty": "easy",
-      "sourcePage": 101
+      "sourcePage": 101,
+      "sourceEnglish": "these days"
     },
     {
       "id": "ch06-v049",
@@ -1301,7 +1368,8 @@
         "place"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "lounge"
     },
     {
       "id": "ch06-v050",
@@ -1309,7 +1377,7 @@
       "korean": "매점",
       "romanization": "Maejeom",
       "tamilMeaning": "சிற்றுண்டிக் கடை",
-      "englishMeaning": "Park",
+      "englishMeaning": "snack bar",
       "category": "Useful words",
       "image": "/images/chapter-06/daily-routines/grocery-shopping.jpeg",
       "audio": null,
@@ -1326,7 +1394,8 @@
         "place"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "snack bar"
     },
     {
       "id": "ch06-v051",
@@ -1351,7 +1420,8 @@
         "place"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "park"
     },
     {
       "id": "ch06-v052",
@@ -1376,7 +1446,8 @@
         "verb"
       ],
       "difficulty": "easy",
-      "sourcePage": 104
+      "sourcePage": 104,
+      "sourceEnglish": "to buy"
     }
   ]
 }

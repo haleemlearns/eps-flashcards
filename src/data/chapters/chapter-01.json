@@ -6,7 +6,7 @@
   "source": {
     "file": "1.pdf (user-provided source)",
     "pages": "Printed pages 50–59 (PDF pages 1–10)",
-    "notes": "The 43 vocabulary cards retain their original IDs and cover all 18 country names, 16 occupations, and 9 related words shown on printed pages 51 and 54. Exact printed English glosses are recorded separately from learner-facing meanings. Tamil meanings and any English support not printed in the textbook are supplementary learner translations. The supplied PDF references audio tracks 28–32 but does not include playable audio; no original answer keys are provided. Chapters without supplied source material remain empty.",
+    "notes": "The 43 vocabulary cards retain their original IDs and cover all 18 country names, 16 occupations, and 9 related words shown on printed pages 51 and 54. Exact printed English glosses are recorded separately from learner-facing meanings. The Chapter 1 Book sequence transcribes and references all ten supplied PDF pages (printed pp. 50–59); see chapter-01-book.json. Tamil meanings and any English support not printed in the textbook are supplementary learner translations. The supplied PDF references audio tracks 28–32 but does not include playable audio; no original answer keys are provided. Chapters without supplied source material remain empty.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [

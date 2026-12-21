@@ -75,6 +75,100 @@ export interface ExamOption {
   text: ExamText;
 }
 
+/** Text extracted from the supplied textbook plus clearly labeled learner support. */
+export type BookText = ExamText;
+
+export interface BookSourceReference {
+  pdfPage: number;
+  printedPage: number;
+  verification: SourceVerificationStatus;
+  note?: string;
+}
+
+export interface BookOption {
+  id: string;
+  text: BookText;
+}
+
+export interface BookQuestion {
+  id: string;
+  prompt: BookText;
+  options?: BookOption[];
+  stimulus?: BookText[];
+}
+
+export interface BookActivity {
+  id: string;
+  kind: "open-response" | "select-one" | "matching" | "speaking" | "writing";
+  instructions: BookText;
+  questions?: BookQuestion[];
+  /** Printed labels or matching terms. Their order is the source order, not an answer key. */
+  promptItems?: BookText[];
+  answerKeyStatus: "not-provided" | "unavailable";
+  note?: string;
+}
+
+export interface BookAudioReference {
+  track?: number;
+  status: "unavailable";
+  note: string;
+}
+
+export type BookBlockKind =
+  | "chapter-intro"
+  | "learning-objectives"
+  | "vocabulary"
+  | "related-words"
+  | "grammar"
+  | "conversation"
+  | "pronunciation"
+  | "culture"
+  | "self-assessment"
+  | "reading"
+  | "listening"
+  | "useful-expression"
+  | "activity";
+
+export interface BookDialogueTurn {
+  speaker: string;
+  speakerEnglish?: string;
+  lines: BookText[];
+}
+
+export interface BookBlock {
+  id: string;
+  kind: BookBlockKind;
+  title: BookText;
+  source: BookSourceReference;
+  paragraphs?: BookText[];
+  examples?: BookText[];
+  dialogue?: BookDialogueTurn[];
+  vocabularyIds?: string[];
+  activities?: BookActivity[];
+  audio?: BookAudioReference;
+  selfAssessmentIds?: string[];
+}
+
+export interface BookPage {
+  pdfPage: number;
+  printedPage: number;
+  title: BookText;
+  image: string;
+  verification: SourceVerificationStatus;
+  verificationNote?: string;
+  blocks: BookBlock[];
+}
+
+export interface ChapterBook {
+  chapter: number;
+  sourceFile: string;
+  verificationStatus: SourceVerificationStatus;
+  reviewedAt?: string;
+  verificationNote: string;
+  limitations?: string[];
+  pages: BookPage[];
+}
+
 export interface ChapterContent {
   chapter: number;
   slug: string;
@@ -96,6 +190,7 @@ export interface ChapterContent {
   };
   categories: string[];
   vocabulary: VocabularyItem[];
+  book?: ChapterBook;
 }
 
 export interface SupplementaryExamQuestion {

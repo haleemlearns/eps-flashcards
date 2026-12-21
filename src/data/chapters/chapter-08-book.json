@@ -1,0 +1,1859 @@
+{
+  "chapter": 8,
+  "sourceFile": "8.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed in order. PDF page 1 maps to printed page 120 and PDF pages 2–10 map to printed pages 121–129. Complete page scans retain the original layout and illustrations. Printed English is stored as source text; added Tamil and any additional English are learner support, not textbook quotations.",
+  "limitations": [
+    "The supplied PDF references audio tracks 63–67 but contains no playable recordings. Original audio is marked unavailable; browser-generated speech is not presented as a textbook recording.",
+    "The source provides no separate answer keys for the reading/listening tests or the blank practice activities. No textbook answers are selected or supplied.",
+    "Tamil translations and any English learner support not printed in the textbook are supplementary."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 120,
+      "title": {
+        "korean": "가족과 친구",
+        "sourceEnglish": "Family and Friends"
+      },
+      "image": "/images/chapter-08/source-pages/page-120.webp",
+      "verification": "verified",
+      "verificationNote": "The chapter title, opening family photo and two learning objectives visually checked. The grammar, vocabulary and culture preview is preserved in the source-page scan.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "가족과 친구",
+            "sourceEnglish": "Family and Friends"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 120,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "아버지께서 키가 크시네요.",
+              "learnerEnglish": "Your father is tall.",
+              "learnerTamil": "உங்கள் அப்பா உயரமாக இருக்கிறார்."
+            },
+            {
+              "korean": "키가 크고 멋있으세요.",
+              "learnerEnglish": "He is tall and good-looking.",
+              "learnerTamil": "அவர் உயரமாகவும் கம்பீரமாகவும் இருக்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 120,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가족과 친구에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about family and friends.",
+              "learnerTamil": "குடும்பம் மற்றும் நண்பர்களைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "외모와 성격에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about appearance and personality.",
+              "learnerTamil": "தோற்றம் மற்றும் குணத்தைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 121,
+      "title": {
+        "korean": "어휘 1 · 가족",
+        "sourceEnglish": "VOCABULARY 1 · Family"
+      },
+      "image": "/images/chapter-08/source-pages/page-121.webp",
+      "verification": "verified",
+      "verificationNote": "The family diagram, ordinary/honorific word pairs, related-word strip and three blank picture exercises were visually checked. No response was added to the blanks.",
+      "blocks": [
+        {
+          "id": "family-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 1 · 가족",
+            "sourceEnglish": "VOCABULARY 1 · Family"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 121,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch08-v007",
+            "ch08-v008",
+            "ch08-v009",
+            "ch08-v010",
+            "ch08-v011",
+            "ch08-v012",
+            "ch08-v013",
+            "ch08-v014",
+            "ch08-v015",
+            "ch08-v016",
+            "ch08-v017",
+            "ch08-v018",
+            "ch08-v019",
+            "ch08-v020",
+            "ch08-v021",
+            "ch08-v022",
+            "ch08-v023",
+            "ch08-v024"
+          ]
+        },
+        {
+          "id": "family-honorific-words",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "높임 표현",
+            "learnerEnglish": "Everyday and honorific word forms shown with the family vocabulary",
+            "learnerTamil": "குடும்பச் சொற்களுடன் காட்டப்பட்ட சாதாரண மற்றும் மரியாதைச் சொல் வடிவங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 121,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch08-v001",
+            "ch08-v002",
+            "ch08-v003",
+            "ch08-v004",
+            "ch08-v005",
+            "ch08-v006",
+            "ch08-v025",
+            "ch08-v026",
+            "ch08-v027",
+            "ch08-v028",
+            "ch08-v029",
+            "ch08-v030",
+            "ch08-v031",
+            "ch08-v032",
+            "ch08-v033",
+            "ch08-v034"
+          ]
+        },
+        {
+          "id": "family-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words printed at the foot of the family vocabulary page",
+            "learnerTamil": "குடும்பச் சொற்கள் பக்கத்தின் கீழே அச்சிடப்பட்ட தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 121,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch08-v035",
+            "ch08-v036",
+            "ch08-v037",
+            "ch08-v038",
+            "ch08-v039"
+          ]
+        },
+        {
+          "id": "family-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 121,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "할머니가 말씀하십니다.",
+              "learnerEnglish": "Grandmother is speaking.",
+              "learnerTamil": "பாட்டி பேசுகிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "family-picture-honorifics",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "family-picture-1",
+                  "prompt": {
+                    "korean": "(1) 할아버지가 ____________________.",
+                    "learnerTamil": "(1) தாத்தா ____________________.",
+                    "learnerEnglish": "(1) Grandfather ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: grandfather is asleep.",
+                      "learnerTamil": "படக் குறிப்பு: தாத்தா தூங்குகிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "family-picture-2",
+                  "prompt": {
+                    "korean": "(2) 할머니가 아침을 ____________________.",
+                    "learnerTamil": "(2) பாட்டி காலை உணவை ____________________.",
+                    "learnerEnglish": "(2) Grandmother ____________________ breakfast."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: grandmother is having breakfast.",
+                      "learnerTamil": "படக் குறிப்பு: பாட்டி காலை உணவு சாப்பிடுகிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "family-picture-3",
+                  "prompt": {
+                    "korean": "(3) 할아버지가 방에 ____________________.",
+                    "learnerTamil": "(3) தாத்தா அறையில் ____________________.",
+                    "learnerEnglish": "(3) Grandfather ____________________ in the room."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: grandfather is in a room.",
+                      "learnerTamil": "படக் குறிப்பு: தாத்தா அறையில் இருக்கிறார்."
+                    }
+                  ]
+                }
+              ],
+              "note": "The source shows three picture cues and blank sentences; no responses are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 122,
+      "title": {
+        "korean": "문법 1 · -(으)시-",
+        "sourceEnglish": "GRAMMAR 1 · -(으)시-"
+      },
+      "image": "/images/chapter-08/source-pages/page-122.webp",
+      "verification": "verified",
+      "verificationNote": "The -(으)시- explanation, attachment table, particle tip and model sentences were checked. Both practice sets retain their printed blanks; no responses are supplied.",
+      "blocks": [
+        {
+          "id": "honorific-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)시-"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 122,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)시-’는 동사, 형용사에 붙어 문장의 주체가 높임의 대상임을 나타낸다.",
+              "sourceEnglish": "‘-(으)시-’ is attached to verbs and adjectives to show that the subject of the sentence is honorific.",
+              "learnerTamil": "-(으)시- என்பது வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து, வாக்கியத்தின் எழுவாய் மரியாதைக்குரியவர் என்பதைக் காட்டுகிறது."
+            },
+            {
+              "korean": "받침 O · 읽다 → 읽으세요 / 읽으십니다",
+              "learnerEnglish": "With a final consonant (batchim): 읽다 → 읽으세요 / 읽으십니다.",
+              "learnerTamil": "இறுதி மெய் இருந்தால்: 읽다 → 읽으세요 / 읽으십니다."
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ · 보다 → 보세요 / 보십니다",
+              "learnerEnglish": "With no final consonant, or a final ㄹ: 보다 → 보세요 / 보십니다.",
+              "learnerTamil": "இறுதி மெய் இல்லையெனில் அல்லது இறுதி ㄹ ஆக இருந்தால்: 보다 → 보세요 / 보십니다."
+            },
+            {
+              "korean": "서술어에 주체를 높이는 ‘-(으)시-’가 있으면 조사 ‘이/가’ 대신에 ‘께서’, ‘은/는’ 대신에 ‘께서는’을 사용한다.",
+              "sourceEnglish": "When the predicate includes ‘-(으)시-’, the subject-honorific marker, ‘이/가’ is replaced with ‘께서’ and ‘은/는’ with ‘께서는’.",
+              "learnerTamil": "பயனிலையில் -(으)시- வந்தால், எழுவாயைக் குறிக்கும் இ/가-க்கு பதிலாக 께서-வும், 은/는-க்கு பதிலாக 께서는-வும் பயன்படுத்தப்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "할머니께서 텔레비전을 보세요.",
+              "learnerEnglish": "Grandmother watches television.",
+              "learnerTamil": "பாட்டி தொலைக்காட்சி பார்க்கிறார்."
+            },
+            {
+              "korean": "어머니께서 음식을 만드십니다.",
+              "learnerEnglish": "Mother prepares food.",
+              "learnerTamil": "அம்மா உணவு தயாரிக்கிறார்."
+            },
+            {
+              "korean": "할아버지께서 신문을 읽으십니다.",
+              "learnerEnglish": "Grandfather reads the newspaper.",
+              "learnerTamil": "தாத்தா செய்தித்தாளைப் படிக்கிறார்."
+            },
+            {
+              "korean": "예: 아버지께서는 회사원이십니다.",
+              "learnerEnglish": "Example: My father is a company employee.",
+              "learnerTamil": "எடுத்துக்காட்டு: என் தந்தை நிறுவன ஊழியர்."
+            }
+          ]
+        },
+        {
+          "id": "honorific-sentence-writing",
+          "kind": "activity",
+          "title": {
+            "korean": "1. [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "1. Complete the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 122,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "왕민 씨는 기숙사에 있어요. 반장님께서는 사무실에 계세요.",
+              "learnerEnglish": "Wang Min is in the dormitory. The class leader is in the office.",
+              "learnerTamil": "வாங்மின் விடுதியில் இருக்கிறார். வகுப்புத் தலைவர் அலுவலகத்தில் இருக்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "honorific-sentence-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "honorific-write-1",
+                  "prompt": {
+                    "korean": "(1) 형은 피자를 먹어요. 어머니께서는 비빔밥을 ____________________.",
+                    "learnerTamil": "(1) அண்ணன் பீட்சா சாப்பிடுகிறார். அம்மா பிபிம்பாப் ____________________.",
+                    "learnerEnglish": "(1) My older brother eats pizza. Mother ____________________ bibimbap."
+                  }
+                },
+                {
+                  "id": "honorific-write-2",
+                  "prompt": {
+                    "korean": "(2) 누나는 방을 청소해요. 할아버지께서는 마당을 ____________________.",
+                    "learnerTamil": "(2) அக்கா அறையைச் சுத்தம் செய்கிறார். தாத்தா முற்றத்தை ____________________.",
+                    "learnerEnglish": "(2) My older sister cleans the room. Grandfather ____________________ the yard."
+                  }
+                },
+                {
+                  "id": "honorific-write-3",
+                  "prompt": {
+                    "korean": "(3) 동생이 슈퍼마켓에 가요. 아버지께서도 슈퍼마켓에 ____________________.",
+                    "learnerTamil": "(3) இளைய உடன்பிறப்பு சூப்பர் மார்க்கெட்டுக்குச் செல்கிறார். அப்பாவும் அங்கு ____________________.",
+                    "learnerEnglish": "(3) My younger sibling goes to the supermarket. Father also ____________________ to the supermarket."
+                  }
+                },
+                {
+                  "id": "honorific-write-4",
+                  "prompt": {
+                    "korean": "(4) 오빠가 텔레비전을 봐요. 할머니께서도 텔레비전을 ____________________.",
+                    "learnerTamil": "(4) அண்ணன் தொலைக்காட்சி பார்க்கிறார். பாட்டியும் தொலைக்காட்சி ____________________.",
+                    "learnerEnglish": "(4) My older brother watches television. Grandmother also ____________________ television."
+                  }
+                }
+              ],
+              "note": "The printed prompts leave all four honorific verb forms blank. No answer key is supplied."
+            }
+          ]
+        },
+        {
+          "id": "honorific-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "2. [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "2. Complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 122,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 어머니께서 무엇을 하십니까? · 나: 어머니께서 청소를 하십니다.",
+              "learnerEnglish": "A: What is your mother doing? · B: My mother is cleaning.",
+              "learnerTamil": "அ: அம்மா என்ன செய்கிறார்? · ஆ: அம்மா சுத்தம் செய்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "honorific-conversation-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "honorific-talk-1",
+                  "prompt": {
+                    "korean": "(1) 가: 할아버지께서 무엇을 하십니까? · 나: ____________________.",
+                    "learnerTamil": "(1) அ: தாத்தா என்ன செய்கிறார்? · ஆ: ____________________.",
+                    "learnerEnglish": "(1) A: What is grandfather doing? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: grandfather is reading a book.",
+                      "learnerTamil": "படக் குறிப்பு: தாத்தா புத்தகம் படிக்கிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "honorific-talk-2",
+                  "prompt": {
+                    "korean": "(2) 가: 할머니께서 무엇을 하십니까? · 나: ____________________.",
+                    "learnerTamil": "(2) அ: பாட்டி என்ன செய்கிறார்? · ஆ: ____________________.",
+                    "learnerEnglish": "(2) A: What is grandmother doing? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: grandmother is having tea.",
+                      "learnerTamil": "படக் குறிப்பு: பாட்டி தேநீர் அருந்துகிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "honorific-talk-3",
+                  "prompt": {
+                    "korean": "(3) 가: 아버지께서 무엇을 하십니까? · 나: ____________________.",
+                    "learnerTamil": "(3) அ: அப்பா என்ன செய்கிறார்? · ஆ: ____________________.",
+                    "learnerEnglish": "(3) A: What is father doing? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: someone is wiping a window.",
+                      "learnerTamil": "படக் குறிப்பு: ஒருவர் ஜன்னலைத் துடைக்கிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "honorific-talk-4",
+                  "prompt": {
+                    "korean": "(4) 가: 어머니께서 무엇을 하십니까? · 나: ____________________.",
+                    "learnerTamil": "(4) அ: அம்மா என்ன செய்கிறார்? · ஆ: ____________________.",
+                    "learnerEnglish": "(4) A: What is mother doing? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture prompt: mother is cooking.",
+                      "learnerTamil": "படக் குறிப்பு: அம்மா சமைக்கிறார்."
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed page gives pictures and blank replies. No completed responses are added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 123,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION"
+      },
+      "image": "/images/chapter-08/source-pages/page-123.webp",
+      "verification": "verified",
+      "verificationNote": "The full Madu–Phuong conversation, two comprehension prompts, location speaking model and pronunciation note were visually checked. Tracks 63–64 are not present as playable audio.",
+      "blocks": [
+        {
+          "id": "conversation-madu-phuong",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 123,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 63,
+            "status": "unavailable",
+            "note": "Track 63 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madu",
+              "lines": [
+                {
+                  "korean": "프엉 씨, 어머니께서 한국에 계세요?",
+                  "sourceEnglish": "Phuong, is your mother in Korea?",
+                  "learnerTamil": "ஃபுவோங், உங்கள் அம்மா கொரியாவில் இருக்கிறாரா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "네, 같이 살아요.",
+                  "sourceEnglish": "Yes, she lives with me.",
+                  "learnerTamil": "ஆம், அவர் என்னுடன் வசிக்கிறார்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madu",
+              "lines": [
+                {
+                  "korean": "어머니께서는 한국에서 무슨 일을 하세요?",
+                  "sourceEnglish": "What does your mother do in Korea?",
+                  "learnerTamil": "உங்கள் அம்மா கொரியாவில் என்ன வேலை செய்கிறார்?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "베트남 식당에서 일하세요. 어머니께서 요리를 잘하세요.",
+                  "sourceEnglish": "She works at a Vietnamese restaurant. She is good at cooking.",
+                  "learnerTamil": "அவர் வியட்நாமிய உணவகத்தில் வேலை செய்கிறார். அம்மா நன்றாகச் சமைப்பார்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-about-phuong",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 123,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-about-phuong",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "phuong-answer-1",
+                  "prompt": {
+                    "korean": "① 프엉 씨 어머니는 어디에 계세요?",
+                    "sourceEnglish": "Where is Phuong’s mother?",
+                    "learnerTamil": "ஃபுவோங்கின் அம்மா எங்கே இருக்கிறார்?"
+                  }
+                },
+                {
+                  "id": "phuong-answer-2",
+                  "prompt": {
+                    "korean": "② 프엉 씨의 어머니는 어디에서 일하세요?",
+                    "sourceEnglish": "Where does Phuong’s mother work?",
+                    "learnerTamil": "ஃபுவோங்கின் அம்மா எங்கே வேலை செய்கிறார்?"
+                  }
+                }
+              ],
+              "note": "The source prints the questions but no separate answer key."
+            }
+          ]
+        },
+        {
+          "id": "family-location-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 123,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 부모님께서는 어디에 계세요? · 나: 인도네시아에 계세요.",
+              "learnerTamil": "அ: உங்கள் பெற்றோர் எங்கே இருக்கிறார்கள்? · ஆ: இந்தோனேசியாவில் இருக்கிறார்கள்.",
+              "learnerEnglish": "A: Where are your parents? · B: They are in Indonesia."
+            },
+            {
+              "korean": "가: 아버지께서는 무슨 일을 하세요? · 나: 회사원이세요.",
+              "learnerTamil": "அ: உங்கள் அப்பா என்ன வேலை செய்கிறார்? · ஆ: அவர் நிறுவன ஊழியர்.",
+              "learnerEnglish": "A: What does your father do? · B: He is a company employee."
+            }
+          ],
+          "activities": [
+            {
+              "id": "family-location-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "인도네시아 · 아버지 · 회사원",
+                  "learnerTamil": "இந்தோனேசியா · அப்பா · நிறுவன ஊழியர்",
+                  "learnerEnglish": "Indonesia · father · company employee"
+                },
+                {
+                  "korean": "태국 · 어머니 · 간호사",
+                  "learnerTamil": "தாய்லாந்து · அம்மா · செவிலியர்",
+                  "learnerEnglish": "Thailand · mother · nurse"
+                }
+              ],
+              "note": "The first set is modeled in the source; the second remains a speaking prompt."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-bilabial-stops",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㅂ, ㅃ, ㅍ",
+            "sourceEnglish": "PRONUNCIATION · ㅂ, ㅃ, ㅍ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 123,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 64,
+            "status": "unavailable",
+            "note": "Track 64 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅂ, ㅃ, ㅍ’는 입술에서 공기가 파열되어 발음되는 자음이다. ‘ㅃ’는 공기의 세기가 가장 약한 자음이고, ‘ㅍ’는 공기의 세기가 가장 센 자음이다. ‘ㅂ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+              "sourceEnglish": "‘ㅂ, ㅃ, ㅍ’ are bi-labial plosive consonants. ‘ㅃ’ is pronounced with the weakest aspiration, ‘ㅍ’ with the strongest, and ‘ㅂ’ with moderate aspiration.",
+              "learnerTamil": "ㅂ, ㅃ, ㅍ ஆகியவை இரு உதடுகளால் உச்சரிக்கப்படும் வெடிப்பொலிகள். ㅃ-இல் காற்று மிகக் குறைவாகவும், ㅍ-இல் மிக அதிகமாகவும் வெளிவரும்; ㅂ-இல் நடுத்தரமாக இருக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 빠, 바, 파 · 뽀, 보, 포",
+              "learnerEnglish": "(1) Sound contrasts: 빠, 바, 파 · 뽀, 보, 포",
+              "learnerTamil": "(1) ஒலி வேறுபாடுகள்: 빠, 바, 파 · 뽀, 보, 포"
+            },
+            {
+              "korean": "(2) 빠르다 · 바다 · 파도",
+              "learnerEnglish": "(2) fast · sea · wave",
+              "learnerTamil": "(2) வேகமான · கடல் · அலை"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 124,
+      "title": {
+        "korean": "어휘 2 · 외모와 성격",
+        "sourceEnglish": "VOCABULARY 2 · Looks and Personality"
+      },
+      "image": "/images/chapter-08/source-pages/page-124.webp",
+      "verification": "verified",
+      "verificationNote": "All sixteen appearance/personality expressions, their illustrations, the printed model and three unanswered prompts were checked.",
+      "blocks": [
+        {
+          "id": "looks-personality-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 2 · 외모와 성격",
+            "sourceEnglish": "VOCABULARY 2 · Looks and Personality"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 124,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch08-v040",
+            "ch08-v041",
+            "ch08-v042",
+            "ch08-v043",
+            "ch08-v044",
+            "ch08-v045",
+            "ch08-v046",
+            "ch08-v047",
+            "ch08-v048",
+            "ch08-v049",
+            "ch08-v050",
+            "ch08-v051",
+            "ch08-v052",
+            "ch08-v053",
+            "ch08-v054",
+            "ch08-v055"
+          ]
+        },
+        {
+          "id": "looks-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 124,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 마두 씨는 멋있어요? · 나: 네, 멋있어요.",
+              "learnerTamil": "அ: மாது அழகாக இருக்கிறாரா? · ஆ: ஆம், அழகாக இருக்கிறார்.",
+              "learnerEnglish": "A: Is Madu good-looking? · B: Yes, he is."
+            }
+          ],
+          "activities": [
+            {
+              "id": "looks-picture-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "looks-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 닛차난 씨는 키가 커요? · 나: 네, ____________________.",
+                    "learnerTamil": "(1) அ: நிட்சனன் உயரமாக இருக்கிறாரா? · ஆ: ஆம், ____________________.",
+                    "learnerEnglish": "(1) A: Is Nitchanan tall? · B: Yes, ____________________."
+                  }
+                },
+                {
+                  "id": "looks-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 자야 씨는 머리가 짧아요? · 나: 아니요, ____________________.",
+                    "learnerTamil": "(2) அ: ஜயாவுக்குக் குட்டையான தலைமுடியா? · ஆ: இல்லை, ____________________.",
+                    "learnerEnglish": "(2) A: Does Jaya have short hair? · B: No, ____________________."
+                  }
+                },
+                {
+                  "id": "looks-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 동생은 얌전해요? · 나: 아니요, ____________________.",
+                    "learnerTamil": "(3) அ: இளைய உடன்பிறப்பு அமைதியானவரா? · ஆ: இல்லை, ____________________.",
+                    "learnerEnglish": "(3) A: Is the younger sibling calm? · B: No, ____________________."
+                  }
+                }
+              ],
+              "note": "The three picture prompts have blank responses in the supplied page; no answer key is added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 125,
+      "title": {
+        "korean": "문법 2 · -고",
+        "sourceEnglish": "GRAMMAR 2 · -고"
+      },
+      "image": "/images/chapter-08/source-pages/page-125.webp",
+      "verification": "verified",
+      "verificationNote": "The -고 definition, two chronological-order examples, six word-pair dialogue prompts and friend-introduction model were checked. Blank prompts remain unanswered.",
+      "blocks": [
+        {
+          "id": "go-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-고"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 125,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-고’는 동사, 형용사에 붙여 두 가지 이상의 상태, 행위, 사실을 나열함을 나타낸다.",
+              "sourceEnglish": "‘-고’ is attached to verbs and adjectives to list two or more states, actions, or facts.",
+              "learnerTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட நிலைகள், செயல்கள் அல்லது உண்மைகளைப் பட்டியலிட வினைச்சொல் அல்லது பெயரடையுடன் -고 சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "두 가지 이상의 행위를 시간적인 순서대로 연결할 때에도 ‘-고’를 사용한다.",
+              "sourceEnglish": "‘-고’ is also used to connect two or more actions in chronological order.",
+              "learnerTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட செயல்களை நடந்த கால வரிசையில் இணைக்கவும் -고 பயன்படுத்தப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "닛차난 씨는 키가 크고 머리가 길어요.",
+              "learnerEnglish": "Nitchanan is tall and has long hair.",
+              "learnerTamil": "நிட்சனன் உயரமாகவும் நீண்ட தலைமுடியுடனும் இருக்கிறார்."
+            },
+            {
+              "korean": "저는 음식을 만들고 민민아웅 씨는 설거지를 해요.",
+              "learnerEnglish": "I prepare food, and Min Min Aung does the dishes.",
+              "learnerTamil": "நான் உணவு செய்கிறேன்; மின்மினா ஆங் பாத்திரம் கழுவுகிறார்."
+            },
+            {
+              "korean": "다라 씨는 캄보디아 사람이고 칼로 씨는 필리핀 사람이에요.",
+              "learnerEnglish": "Dara is Cambodian, and Kallo is Filipino.",
+              "learnerTamil": "தாரா கம்போடியாவைச் சேர்ந்தவர்; காலோ பிலிப்பைன்ஸைச் சேர்ந்தவர்."
+            },
+            {
+              "korean": "카림 씨는 운동을 하고 샤워했어요.",
+              "learnerEnglish": "Karim exercised and took a shower.",
+              "learnerTamil": "கரீம் உடற்பயிற்சி செய்து குளித்தார்."
+            }
+          ]
+        },
+        {
+          "id": "go-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "1. 대화를 완성하세요.",
+            "sourceEnglish": "1. Complete the conversations."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 125,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "go-dialogue-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations.",
+                "learnerTamil": "உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "go-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 사과가 어때요? · 나: ____________________.",
+                    "learnerTamil": "(1) அ: ஆப்பிள்கள் எப்படி இருக்கின்றன? · ஆ: ____________________.",
+                    "learnerEnglish": "(1) A: How are the apples? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "싸다 · 맛있다",
+                      "learnerEnglish": "inexpensive · delicious",
+                      "learnerTamil": "மலிவானது · சுவையானது"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 지금 날씨가 어때요? · 나: ____________________.",
+                    "learnerTamil": "(2) அ: இப்போது வானிலை எப்படி? · ஆ: ____________________.",
+                    "learnerEnglish": "(2) A: How is the weather now? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "춥다 · 눈이 오다",
+                      "learnerEnglish": "cold · snow is falling",
+                      "learnerTamil": "குளிர் · பனி பொழிகிறது"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 칼로 씨는 어때요? · 나: ____________________.",
+                    "learnerTamil": "(3) அ: காலோ எப்படிப்பட்டவர்? · ஆ: ____________________.",
+                    "learnerEnglish": "(3) A: What is Kallo like? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "재미있다 · 착하다",
+                      "learnerEnglish": "interesting · nice",
+                      "learnerTamil": "சுவாரசியமானவர் · நல்லவர்"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 주말에 뭐 했어요? · 나: ____________________.",
+                    "learnerTamil": "(4) அ: வார இறுதியில் என்ன செய்தீர்கள்? · ஆ: ____________________.",
+                    "learnerEnglish": "(4) A: What did you do on the weekend? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "빨래하다 · 청소하다",
+                      "learnerEnglish": "do laundry · clean",
+                      "learnerTamil": "துணி துவை · சுத்தம் செய்"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-dialogue-5",
+                  "prompt": {
+                    "korean": "(5) 가: 자야 씨는 어때요? · 나: ____________________.",
+                    "learnerTamil": "(5) அ: ஜயா எப்படிப்பட்டவர்? · ஆ: ____________________.",
+                    "learnerEnglish": "(5) A: What is Jaya like? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "똑똑하다 · 부지런하다",
+                      "learnerEnglish": "smart · diligent",
+                      "learnerTamil": "புத்திசாலி · உழைப்பாளி"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-dialogue-6",
+                  "prompt": {
+                    "korean": "(6) 가: 한국어 공부가 어때요? · 나: ____________________.",
+                    "learnerTamil": "(6) அ: கொரிய மொழிப் படிப்பு எப்படி? · ஆ: ____________________.",
+                    "learnerEnglish": "(6) A: How is studying Korean? · B: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "쉽다 · 재미있다",
+                      "learnerEnglish": "easy · interesting",
+                      "learnerTamil": "எளிது · சுவாரசியம்"
+                    }
+                  ]
+                }
+              ],
+              "note": "The page prints word pairs and blank replies; no completed dialogue answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "friend-description-writing",
+          "kind": "activity",
+          "title": {
+            "korean": "2. [보기]와 같이 쓰고 친구를 소개해 보세요.",
+            "sourceEnglish": "2. Write to introduce your friend as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 125,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "제 친구 닛차난은 태국 사람입니다. 닛차난은 키가 크고 예쁩니다. 그리고 친절합니다.",
+              "learnerEnglish": "My friend Nitchanan is Thai. Nitchanan is tall and pretty. Nitchanan is also kind.",
+              "learnerTamil": "என் நண்பர் நிட்சனன் தாய்லாந்தைச் சேர்ந்தவர். நிட்சனன் உயரமாகவும் அழகாகவும் இருக்கிறார். மேலும் அன்பானவர்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "friend-description-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 쓰고 친구를 소개해 보세요.",
+                "sourceEnglish": "Write to introduce your friend as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல எழுதி உங்கள் நண்பரை அறிமுகப்படுத்துங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "친구 이름 (국적) · 외모 · 성격",
+                  "learnerEnglish": "Friend’s name (nationality) · appearance · personality",
+                  "learnerTamil": "நண்பரின் பெயர் (நாட்டினர்) · தோற்றம் · குணம்"
+                },
+                {
+                  "korean": "친구 1 · 닛차난 (태국) · 키가 크다, 예쁘다 · 친절하다",
+                  "learnerEnglish": "Friend 1 · Nitchanan (Thailand) · tall, pretty · kind",
+                  "learnerTamil": "நண்பர் 1 · நிட்சனன் (தாய்லாந்து) · உயரம், அழகு · அன்பு"
+                },
+                {
+                  "korean": "친구 2 · ____________________",
+                  "learnerEnglish": "Friend 2 · fill in your own details",
+                  "learnerTamil": "நண்பர் 2 · உங்கள் விவரங்களை எழுதுங்கள்"
+                }
+              ],
+              "note": "Friend 1 is the printed model. Friend 2 is a blank writing prompt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 126,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION"
+      },
+      "image": "/images/chapter-08/source-pages/page-126.webp",
+      "verification": "verified",
+      "verificationNote": "The Wang Min–Nitchanan dialogue, two unanswered questions, paired speaking prompts and useful expression were checked. Tracks 65–66 are not playable in the supplied PDF.",
+      "blocks": [
+        {
+          "id": "conversation-wangmin-nitchanan",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 126,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 65,
+            "status": "unavailable",
+            "note": "Track 65 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wang Min",
+              "lines": [
+                {
+                  "korean": "가족사진이네요. 이분이 어머니세요?",
+                  "sourceEnglish": "Oh, a family photo. Is this your mother?",
+                  "learnerTamil": "குடும்பப் புகைப்படம்! இவர் உங்கள் அம்மாவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "네, 이분이 어머니시고, 이분이 아버지세요.",
+                  "sourceEnglish": "Yes, this is my mother, and this is my father.",
+                  "learnerTamil": "ஆம், இவர் என் அம்மா; இவர் என் அப்பா."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wang Min",
+              "lines": [
+                {
+                  "korean": "아버지께서 키가 크고 멋있으세요. 아버지께서는 무슨 일을 하세요?",
+                  "sourceEnglish": "Your father is so tall and good-looking. What does your father do?",
+                  "learnerTamil": "உங்கள் அப்பா உயரமாகவும் கம்பீரமாகவும் இருக்கிறார். அவர் என்ன வேலை செய்கிறார்?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "아버지께서는 경찰관이세요.",
+                  "sourceEnglish": "My father is a police officer.",
+                  "learnerTamil": "என் அப்பா காவல்துறை அதிகாரி."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-about-nitchanan-family",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 126,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-about-nitchanan-family",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "nitchanan-answer-1",
+                  "prompt": {
+                    "korean": "① 닛차난 씨의 아버지께서는 무슨 일을 하세요?",
+                    "sourceEnglish": "What does Nitchanan’s father do?",
+                    "learnerTamil": "நிட்சனனின் அப்பா என்ன வேலை செய்கிறார்?"
+                  }
+                },
+                {
+                  "id": "nitchanan-answer-2",
+                  "prompt": {
+                    "korean": "② 닛차난 씨의 아버지께서는 키가 작으세요?",
+                    "sourceEnglish": "Is Nitchanan’s father short?",
+                    "learnerTamil": "நிட்சனனின் அப்பா உயரம் குறைவானவரா?"
+                  }
+                }
+              ],
+              "note": "The page prints the questions but no separate answer key."
+            }
+          ]
+        },
+        {
+          "id": "family-personality-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 126,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이 사람은 누구예요? · 나: 제 동생이에요. 제 동생은 똑똑하고 활발해요.",
+              "learnerTamil": "அ: இவர் யார்? · ஆ: என் இளைய உடன்பிறப்பு. அவர் புத்திசாலியும் சுறுசுறுப்பானவரும்.",
+              "learnerEnglish": "A: Who is this person? · B: This is my younger sibling. My younger sibling is smart and active."
+            }
+          ],
+          "activities": [
+            {
+              "id": "family-personality-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "동생 · 똑똑하다 · 활발하다",
+                  "learnerEnglish": "younger sibling · smart · active",
+                  "learnerTamil": "இளைய உடன்பிறப்பு · புத்திசாலி · சுறுசுறுப்பு"
+                },
+                {
+                  "korean": "오빠 · 착하다 · 친절하다",
+                  "learnerEnglish": "older brother (used by a younger sister) · nice · kind",
+                  "learnerTamil": "அண்ணன் (பெண் பேசுபவரின் சொல்) · நல்லவர் · அன்பானவர்"
+                }
+              ],
+              "note": "The first word set is modeled on the page; the second is a prompt for the learner."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-repeat",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현",
+            "sourceEnglish": "USEFUL EXPRESSION"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 126,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 66,
+            "status": "unavailable",
+            "note": "Track 66 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "examples": [
+            {
+              "korean": "한 번 더 말씀해 주시겠어요?",
+              "sourceEnglish": "Could you say that again?",
+              "learnerTamil": "இன்னொரு முறை சொல்ல முடியுமா?"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "가",
+              "speakerEnglish": "A",
+              "lines": [
+                {
+                  "korean": "죄송하지만 한 번 더 말씀해 주시겠어요? 제가 잘 못 들었어요.",
+                  "sourceEnglish": "I’m sorry, but could you say that again? I didn’t hear you well.",
+                  "learnerTamil": "மன்னிக்கவும், இன்னொரு முறை சொல்ல முடியுமா? எனக்கு சரியாகக் கேட்கவில்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "speakerEnglish": "B",
+              "lines": [
+                {
+                  "korean": "아, 이천 원 더 주셔야 돼요.",
+                  "sourceEnglish": "Ah, you need to pay 2,000 won more.",
+                  "learnerTamil": "ஆ, நீங்கள் இன்னும் 2,000 வோன் கொடுக்க வேண்டும்."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 127,
+      "title": {
+        "korean": "높임말과 반말",
+        "sourceEnglish": "Honorific Language and Non-honorific (Banmal)"
+      },
+      "image": "/images/chapter-08/source-pages/page-127.webp",
+      "verification": "verified",
+      "verificationNote": "The culture explanation about honorifics and banmal and all three self-assessment statements were visually checked. English quotations are retained as printed; Tamil is supplementary.",
+      "blocks": [
+        {
+          "id": "culture-honorific-banmal",
+          "kind": "culture",
+          "title": {
+            "korean": "높임말과 반말",
+            "sourceEnglish": "Honorific Language and Non-honorific (Banmal)"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 127,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국어에는 높임말(존댓말)과 반말이 있습니다. 높임말은 자신보다 나이가 많거나 지위가 높은 사람에게 사용하며, 반말은 나이가 적은 사람에게 사용합니다. 그러나 자신보다 나이가 적어도 처음 만난 사람이나 가깝지 않은 사람에게는 상대방을 존중하는 의미로 높임말을 사용하는 것이 좋습니다. 최근에는 직장에서도 자신보다 어리거나 지위가 낮은 사람에게 높임말을 사용하는 경우가 많습니다.",
+              "sourceEnglish": "In Korean there are honorific (polite) language, and non-honorific language. Honorific language is used for people who are older or higher in status than yourself. Non-honorific language is used for people who are younger than you. However, even if someone is younger, if you are meeting them for the first time or you are not close, it is better to use honorific language to show respect. Recently, it is common in workplaces to still use honorific language with colleagues who are younger or lower in hierarchy.",
+              "learnerTamil": "கொரிய மொழியில் மரியாதை மொழியும் முறைசாரா மொழியும் உள்ளன. வயதில் அல்லது பதவியில் தம்மைவிட உயர்ந்தவர்களிடம் மரியாதை மொழி பயன்படுத்தப்படுகிறது; இளையவர்களிடம் முறைசாரா மொழி பயன்படுத்தப்படுகிறது. இருப்பினும், இளையவராக இருந்தாலும் முதன்முறையாகச் சந்திப்பவரிடமோ நெருக்கமில்லாதவரிடமோ மரியாதை காட்ட மரியாதை மொழியைப் பயன்படுத்துவது நல்லது. பணியிடங்களிலும் வயதில் அல்லது பதவியில் இளைய சக ஊழியர்களிடம் மரியாதை மொழியைப் பயன்படுத்துவது தற்போது பொதுவானது."
+            },
+            {
+              "korean": "한국어로 말할 때는 대화 상대방이나 대화 상황에 따라 높임말과 반말을 잘 구별해서 사용해야 합니다. 그렇지 않으면 상대방을 불편하게 할 수 있습니다.",
+              "sourceEnglish": "When speaking in Korean, it is important to choose well between honorific and non-honorific language depending on the conversation partner or situation to avoid making them uncomfortable.",
+              "learnerTamil": "கொரிய மொழியில் பேசும்போது, பேசும் நபரையும் சூழலையும் பொறுத்து மரியாதை மொழியையும் முறைசாரா மொழியையும் சரியாகத் தேர்ந்தெடுக்க வேண்டும். இல்லையெனில் மற்றவருக்கு அசௌகரியம் ஏற்படலாம்."
+            },
+            {
+              "korean": "한편, 자신보다 나이가 많아도 가족과 같이 아주 가까운 관계라면 반말을 사용하기도 합니다. 딸이나 아들이 부모님께 반말을 하는 것을 쉽게 들을 수 있는 것도 이 때문입니다. 이와 같이 높임말과 반말은 존중의 정도뿐만 아니라 친밀감의 정도를 드러내는 중요한 역할을 합니다.",
+              "sourceEnglish": "On the other hand, even with older family members or very close relationships, non-honorific language can be used. It is common to hear children using non-honorific language with their parents because of this. Thus, honorific and non-honorific language reflects not only the degree of respect but also the degree of intimacy.",
+              "learnerTamil": "மறுபுறம், வயதில் மூத்தவராக இருந்தாலும் குடும்பம் போன்ற மிக நெருக்கமான உறவில் முறைசாரா மொழியைப் பயன்படுத்தலாம். குழந்தைகள் பெற்றோரிடம் முறைசாரா மொழியில் பேசுவதைக் கேட்பதும் இதனால் தான். எனவே, மரியாதை மொழியும் முறைசாரா மொழியும் மரியாதையையும் நெருக்கத்தையும் வெளிப்படுத்துகின்றன."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "SELF ASSESSMENT"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 127,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가족과 친구에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about family and friends.",
+              "learnerTamil": "குடும்பம் மற்றும் நண்பர்களைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "외모와 성격에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about appearance and personality.",
+              "learnerTamil": "தோற்றம் மற்றும் குணத்தைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "높임말을 사용하여 말할 수 있다.",
+              "sourceEnglish": "I can speak using honorific language.",
+              "learnerTamil": "மரியாதை மொழியைப் பயன்படுத்திப் பேச முடியும்."
+            }
+          ],
+          "selfAssessmentIds": [
+            "ch08-self-family-friends",
+            "ch08-self-appearance-personality",
+            "ch08-self-honorifics"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 128,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-08/source-pages/page-128.webp",
+      "verification": "verified",
+      "verificationNote": "All five EPS-TOPIK reading questions and their choices were visually checked. The printed passage and the visible wording “크으십니다” are retained; no answer is selected.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 128,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-eps-topik",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Source reading questions and choices transcribed from this page.",
+                "learnerTamil": "இந்தப் பக்கத்தில் அச்சிடப்பட்ட வாசிப்புக் கேள்விகளும் தேர்வுகளும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-1",
+                  "prompt": {
+                    "korean": "1. 다음 내용과 관계있는 그림을 고르십시오. · 할머니입니다.",
+                    "learnerTamil": "1. கூற்றுடன் பொருந்தும் படத்தைத் தேர்ந்தெடுக்கவும்: “இவர் பாட்டி.”",
+                    "learnerEnglish": "1. Choose the picture related to the statement: “This is grandmother.”"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-1-a",
+                      "text": {
+                        "korean": "① 할아버지",
+                        "learnerEnglish": "grandfather",
+                        "learnerTamil": "தாத்தா"
+                      }
+                    },
+                    {
+                      "id": "reading-1-b",
+                      "text": {
+                        "korean": "② 할머니",
+                        "learnerEnglish": "grandmother",
+                        "learnerTamil": "பாட்டி"
+                      }
+                    },
+                    {
+                      "id": "reading-1-c",
+                      "text": {
+                        "korean": "③ 아버지",
+                        "learnerEnglish": "father",
+                        "learnerTamil": "அப்பா"
+                      }
+                    },
+                    {
+                      "id": "reading-1-d",
+                      "text": {
+                        "korean": "④ 어머니",
+                        "learnerEnglish": "mother",
+                        "learnerTamil": "அம்மா"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-2",
+                  "prompt": {
+                    "korean": "2. 다음 단어와 의미가 비슷한 말은 무엇입니까? · 연세",
+                    "learnerTamil": "2. “연세” என்ற சொல்லுக்கு ஒத்த பொருள் கொண்டது எது?",
+                    "learnerEnglish": "2. Which word has a similar meaning to “연세”?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-2-a",
+                      "text": {
+                        "korean": "① 이름",
+                        "learnerEnglish": "name",
+                        "learnerTamil": "பெயர்"
+                      }
+                    },
+                    {
+                      "id": "reading-2-b",
+                      "text": {
+                        "korean": "② 나이",
+                        "learnerEnglish": "age",
+                        "learnerTamil": "வயது"
+                      }
+                    },
+                    {
+                      "id": "reading-2-c",
+                      "text": {
+                        "korean": "③ 고향",
+                        "learnerEnglish": "hometown",
+                        "learnerTamil": "சொந்த ஊர்"
+                      }
+                    },
+                    {
+                      "id": "reading-2-d",
+                      "text": {
+                        "korean": "④ 국적",
+                        "learnerEnglish": "nationality",
+                        "learnerTamil": "தேசியம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-3",
+                  "prompt": {
+                    "korean": "3. 다음 단어의 반대말은 무엇입니까? · 활발하다",
+                    "learnerTamil": "3. “활발하다” என்ற சொல்லின் எதிர்ச்சொல் எது?",
+                    "learnerEnglish": "3. What is the opposite of “활발하다”?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-3-a",
+                      "text": {
+                        "korean": "① 친절하다",
+                        "learnerEnglish": "to be kind",
+                        "learnerTamil": "அன்பாக இருக்க"
+                      }
+                    },
+                    {
+                      "id": "reading-3-b",
+                      "text": {
+                        "korean": "② 똑똑하다",
+                        "learnerEnglish": "to be smart",
+                        "learnerTamil": "புத்திசாலியாக இருக்க"
+                      }
+                    },
+                    {
+                      "id": "reading-3-c",
+                      "text": {
+                        "korean": "③ 얌전하다",
+                        "learnerEnglish": "to be calm",
+                        "learnerTamil": "அமைதியாக இருக்க"
+                      }
+                    },
+                    {
+                      "id": "reading-3-d",
+                      "text": {
+                        "korean": "④ 부지런하다",
+                        "learnerEnglish": "to be diligent",
+                        "learnerTamil": "உழைப்பாளியாக இருக்க"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-4",
+                  "prompt": {
+                    "korean": "4. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerTamil": "4. அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "4. Choose the sentence whose underlined part is correct."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-4-a",
+                      "text": {
+                        "korean": "① 어머니께서 청소를 하십니다.",
+                        "learnerEnglish": "Mother is cleaning.",
+                        "learnerTamil": "அம்மா சுத்தம் செய்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-4-b",
+                      "text": {
+                        "korean": "② 아버지께서 창문을 닦습니다.",
+                        "learnerEnglish": "Father wipes the window.",
+                        "learnerTamil": "அப்பா ஜன்னலைத் துடைக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-4-c",
+                      "text": {
+                        "korean": "③ 할머니께서 음식을 만드십니다.",
+                        "learnerEnglish": "Grandmother prepares food.",
+                        "learnerTamil": "பாட்டி உணவு தயாரிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-4-d",
+                      "text": {
+                        "korean": "④ 할아버지께서는 키가 크으십니다.",
+                        "learnerEnglish": "Grandfather is tall.",
+                        "learnerTamil": "தாத்தா உயரமாக இருக்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerTamil": "5. பகுதியைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "5. Read the passage and choose the statement that matches it."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-5-a",
+                      "text": {
+                        "korean": "① 한국에서는 친한 사람에게 높임말을 사용해서 말합니다.",
+                        "learnerEnglish": "In Korea, people use honorific language with close friends.",
+                        "learnerTamil": "கொரியாவில் நெருங்கியவர்களிடம் மரியாதை மொழி பயன்படுத்துகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-5-b",
+                      "text": {
+                        "korean": "② 한국 사람은 상대의 나이에 따라 사용하는 말이 다릅니다.",
+                        "learnerEnglish": "Koreans use different language depending on the other person’s age.",
+                        "learnerTamil": "எதிரிலிருப்பவரின் வயதுக்கு ஏற்ப கொரியர்கள் வேறுபட்ட மொழிநடையைப் பயன்படுத்துகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-5-c",
+                      "text": {
+                        "korean": "③ 나이가 어린 사람에게는 친하지 않아도 반말을 사용합니다.",
+                        "learnerEnglish": "Banmal is used with younger people even when they are not close.",
+                        "learnerTamil": "நெருக்கமில்லாவிட்டாலும் இளையவர்களிடம் முறைசாரா மொழி பயன்படுத்தப்படுகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-5-d",
+                      "text": {
+                        "korean": "④ 가족처럼 가까운 관계여도 나이가 많으면 높임말을 사용해야 합니다.",
+                        "learnerEnglish": "Honorific language must be used with older people even in close family relationships.",
+                        "learnerTamil": "குடும்பம் போன்ற நெருக்கமான உறவிலும் வயதில் மூத்தவர்களிடம் மரியாதை மொழி பயன்படுத்த வேண்டும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 자신보다 나이가 많은 사람에게 높임말을 사용합니다. 그러나 자신보다 나이가 많아도 가족과 같이 가까운 관계일 때는 반말을 사용하기도 합니다. 그리고 자신보다 나이가 적은 사람에게는 반말을 사용합니다. 하지만 나이가 적어도 처음 만났거나 친하지 않은 사람에게는 높임말을 사용해야 합니다.",
+                      "learnerTamil": "கொரியாவில் தம்மைவிட வயதில் மூத்தவர்களிடம் மரியாதை மொழி பயன்படுத்தப்படுகிறது. ஆனால் குடும்பம் போன்ற நெருக்கமான உறவில் வயதில் மூத்தவரிடமும் முறைசாரா மொழி பயன்படுத்தப்படலாம். இளையவர்களிடமும் முறைசாரா மொழி பயன்படுத்தப்படும். இருந்தாலும், இளையவராக இருந்தாலும் முதன்முறையாகச் சந்தித்தவர் அல்லது நெருக்கமில்லாதவர் என்றால் மரியாதை மொழியைப் பயன்படுத்த வேண்டும்.",
+                      "learnerEnglish": "In Korea, honorific language is used for people older than you. However, even with someone older, banmal may be used in close relationships such as family. Banmal is also used with people younger than you. But even if someone is younger, honorific language should be used when you have just met or are not close."
+                    }
+                  ]
+                }
+              ],
+              "note": "The page contains questions and choices but no marked answers or separate answer key. No choice is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 129,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-08/source-pages/page-129.webp",
+      "verification": "verified",
+      "verificationNote": "The five listening question sets, all options and the printed script were visually checked. Track 67 is unavailable in the supplied PDF; no answers are selected.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 129,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 67,
+            "status": "unavailable",
+            "note": "Track 67 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "activities": [
+            {
+              "id": "listening-eps-topik",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerTamil": "[1–2] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "[1–2] Listen and choose the appropriate answer to each question."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-1",
+                  "prompt": {
+                    "korean": "1."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-1-a",
+                      "text": {
+                        "korean": "① 네, 아버지께서는 집에 계세요.",
+                        "learnerEnglish": "Yes, my father is at home.",
+                        "learnerTamil": "ஆம், அப்பா வீட்டில் இருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-1-b",
+                      "text": {
+                        "korean": "② 네, 아버지께서는 키가 크세요.",
+                        "learnerEnglish": "Yes, my father is tall.",
+                        "learnerTamil": "ஆம், அப்பா உயரமாக இருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-1-c",
+                      "text": {
+                        "korean": "③ 아니요, 아버지께서는 회사원이세요.",
+                        "learnerEnglish": "No, my father is a company employee.",
+                        "learnerTamil": "இல்லை, அப்பா நிறுவன ஊழியர்."
+                      }
+                    },
+                    {
+                      "id": "listening-1-d",
+                      "text": {
+                        "korean": "④ 아니요, 아버지께서는 네팔에 사세요.",
+                        "learnerEnglish": "No, my father lives in Nepal.",
+                        "learnerTamil": "இல்லை, அப்பா நேபாளத்தில் வசிக்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-2",
+                  "prompt": {
+                    "korean": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-2-a",
+                      "text": {
+                        "korean": "① 학생이에요.",
+                        "learnerEnglish": "A student.",
+                        "learnerTamil": "மாணவர்."
+                      }
+                    },
+                    {
+                      "id": "listening-2-b",
+                      "text": {
+                        "korean": "② 부지런해요.",
+                        "learnerEnglish": "Diligent.",
+                        "learnerTamil": "உழைப்பாளி."
+                      }
+                    },
+                    {
+                      "id": "listening-2-c",
+                      "text": {
+                        "korean": "③ 한 명 있어요.",
+                        "learnerEnglish": "There is one.",
+                        "learnerTamil": "ஒருவர் இருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-2-d",
+                      "text": {
+                        "korean": "④ 미얀마에 있어요.",
+                        "learnerEnglish": "In Myanmar.",
+                        "learnerTamil": "மியான்மரில்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-3",
+                  "prompt": {
+                    "korean": "3. [3~4] 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerTamil": "3. [3–4] இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?",
+                    "learnerEnglish": "3. [3–4] What are the two people talking about?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-3-a",
+                      "text": {
+                        "korean": "① 가족",
+                        "learnerEnglish": "family",
+                        "learnerTamil": "குடும்பம்"
+                      }
+                    },
+                    {
+                      "id": "listening-3-b",
+                      "text": {
+                        "korean": "② 고향",
+                        "learnerEnglish": "hometown",
+                        "learnerTamil": "சொந்த ஊர்"
+                      }
+                    },
+                    {
+                      "id": "listening-3-c",
+                      "text": {
+                        "korean": "③ 나이",
+                        "learnerEnglish": "age",
+                        "learnerTamil": "வயது"
+                      }
+                    },
+                    {
+                      "id": "listening-3-d",
+                      "text": {
+                        "korean": "④ 친구",
+                        "learnerEnglish": "friend",
+                        "learnerTamil": "நண்பர்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-4",
+                  "prompt": {
+                    "korean": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-4-a",
+                      "text": {
+                        "korean": "① 성격",
+                        "learnerEnglish": "personality",
+                        "learnerTamil": "குணம்"
+                      }
+                    },
+                    {
+                      "id": "listening-4-b",
+                      "text": {
+                        "korean": "② 외모",
+                        "learnerEnglish": "appearance",
+                        "learnerTamil": "தோற்றம்"
+                      }
+                    },
+                    {
+                      "id": "listening-4-c",
+                      "text": {
+                        "korean": "③ 직업",
+                        "learnerEnglish": "occupation",
+                        "learnerTamil": "தொழில்"
+                      }
+                    },
+                    {
+                      "id": "listening-4-d",
+                      "text": {
+                        "korean": "④ 취미",
+                        "learnerEnglish": "hobby",
+                        "learnerTamil": "பொழுதுபோக்கு"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-5",
+                  "prompt": {
+                    "korean": "5. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerTamil": "5. கேட்டு, அடுத்து வருவதற்கு மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "5. Listen and choose the most appropriate next statement."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-5-a",
+                      "text": {
+                        "korean": "① 가족은 베트남에 살아요.",
+                        "learnerEnglish": "My family lives in Vietnam.",
+                        "learnerTamil": "என் குடும்பம் வியட்நாமில் வசிக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-5-b",
+                      "text": {
+                        "korean": "② 남동생은 지금 게임해요.",
+                        "learnerEnglish": "My younger brother is playing a game now.",
+                        "learnerTamil": "என் தம்பி இப்போது விளையாட்டு விளையாடுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-5-c",
+                      "text": {
+                        "korean": "③ 가족은 지금 베트남에 없어요.",
+                        "learnerEnglish": "My family is not in Vietnam now.",
+                        "learnerTamil": "என் குடும்பம் இப்போது வியட்நாமில் இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-5-d",
+                      "text": {
+                        "korean": "④ 남동생은 없고 오빠가 있어요.",
+                        "learnerEnglish": "I do not have a younger brother; I have an older brother.",
+                        "learnerTamil": "எனக்குத் தம்பி இல்லை; அண்ணன் இருக்கிறார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source page has no marked answers or separate answer key. No choices are selected; the printed dialogue script is transcribed below."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 129,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 아버지께서 키가 크세요?",
+              "learnerTamil": "1. பெண்: உங்கள் அப்பா உயரமாக இருக்கிறாரா?",
+              "learnerEnglish": "1. Woman: Is your father tall?"
+            },
+            {
+              "korean": "2. 남: 여동생이 몇 명이에요?",
+              "learnerTamil": "2. ஆண்: உங்களுக்கு எத்தனை தங்கைகள் இருக்கிறார்கள்?",
+              "learnerEnglish": "2. Man: How many younger sisters do you have?"
+            },
+            {
+              "korean": "3. 남: 이분이 딜로바 씨 아버지세요? · 여: 네. 그리고 그 옆에 계신 분은 제 어머니세요.",
+              "learnerTamil": "3. ஆண்: இவர் தில்ரோபாவின் அப்பாவா? · பெண்: ஆம். அவர் அருகில் நிற்பவர் என் அம்மா.",
+              "learnerEnglish": "3. Man: Is this Dilroba’s father? · Woman: Yes. And the person standing next to him is my mother."
+            },
+            {
+              "korean": "4. 남: 동생도 닛차난 씨처럼 키가 커요? · 여: 아니요. 제 동생은 키가 작아요.",
+              "learnerTamil": "4. ஆண்: உங்கள் இளைய உடன்பிறப்பும் நிட்சனனைப் போல உயரமா? · பெண்: இல்லை. என் இளைய உடன்பிறப்பு உயரம் குறைவானவர்.",
+              "learnerEnglish": "4. Man: Is your younger sibling tall like Nitchanan? · Woman: No. My younger sibling is short."
+            },
+            {
+              "korean": "5. 남: 프엉 씨는 남동생이 있어요?",
+              "learnerTamil": "5. ஆண்: ஃபுவோங், உங்களுக்கு ஒரு தம்பி இருக்கிறாரா?",
+              "learnerEnglish": "5. Man: Phuong, do you have a younger brother?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

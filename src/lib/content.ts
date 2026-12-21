@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
-import type { ChapterContent, ChapterSummary, SupplementaryExamPack, VocabularyItem } from "@/types/vocabulary";
+import type { ChapterBook, ChapterContent, ChapterSummary, SupplementaryExamPack, VocabularyItem } from "@/types/vocabulary";
 
 const CHAPTER_DIR = path.join(process.cwd(), "src", "data", "chapters");
 const EXAM_DIR = path.join(process.cwd(), "src", "data", "exams");
@@ -10,6 +10,10 @@ const LATIN_SCRIPT = /\p{Script=Latin}/u;
 
 function chapterFile(chapter: number) {
   return path.join(CHAPTER_DIR, `chapter-${String(chapter).padStart(2, "0")}.json`);
+}
+
+function chapterBookFile(chapter: number) {
+  return path.join(CHAPTER_DIR, `chapter-${String(chapter).padStart(2, "0")}-book.json`);
 }
 
 function parseChapter(filePath: string): ChapterContent {
@@ -32,6 +36,15 @@ function parseChapter(filePath: string): ChapterContent {
     if (!TAMIL_SCRIPT.test(example.tamilMeaning) || !LATIN_SCRIPT.test(example.englishMeaning) || TAMIL_SCRIPT.test(example.englishMeaning)) {
       throw new Error(`Invalid example meanings in ${context}: keep Tamil-script and English/Latin text in their matching fields.`);
     }
+  }
+
+  const bookPath = chapterBookFile(parsed.chapter);
+  if (existsSync(bookPath)) {
+    const book = JSON.parse(readFileSync(bookPath, "utf8")) as ChapterBook;
+    if (book.chapter !== parsed.chapter || !Array.isArray(book.pages)) {
+      throw new Error(`Invalid book data in ${path.basename(bookPath)}: chapter number and pages are required.`);
+    }
+    parsed.book = book;
   }
   return parsed;
 }

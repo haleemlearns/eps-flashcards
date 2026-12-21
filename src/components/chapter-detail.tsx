@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Compass, FileUp, Flame, Layers3, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, BookOpenCheck, Check, ChevronRight, Compass, FileText, FileUp, Flame, Globe, Headphones, Layers3, MessageCircle, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
+import { ChapterBookView, ChapterMaterialView, type ChapterMaterialKind } from "@/components/chapter-book";
 import { FlashcardStudy } from "@/components/flashcard-study";
 import { GrammarLessons } from "@/components/grammar-lessons";
 import { useLearningProgress } from "@/components/progress-provider";
@@ -15,10 +16,35 @@ import type { ChapterContent, VocabularyItem } from "@/types/vocabulary";
 const EMPTY_VOCABULARY: VocabularyItem[] = [];
 const EMPTY_CATEGORIES: string[] = [];
 
-type Mode = "overview" | "flashcards" | "revision" | "words";
+const chapterTabs = [
+  { id: "overview", label: "Overview", icon: Compass },
+  { id: "words", label: "Vocabulary", icon: BookOpen },
+  { id: "conversation", label: "Conversation", icon: MessageCircle },
+  { id: "culture", label: "Culture", icon: Globe },
+  { id: "reading", label: "Reading Questions", icon: FileText },
+  { id: "listening", label: "Listening Questions", icon: Headphones },
+  { id: "book", label: "Book", icon: BookOpenCheck },
+  { id: "flashcards", label: "Practice", icon: Sparkles },
+  { id: "revision", label: "Revision", icon: Flame },
+] as const;
 
-export function ChapterDetail({ chapterNumber, content, initialMode = "overview" }: { chapterNumber: number; content: ChapterContent | null; initialMode?: Mode }) {
-  const [mode, setMode] = useState<Mode>(initialMode);
+type Mode = (typeof chapterTabs)[number]["id"];
+
+function ChapterModeTabs({ mode, onChange }: { mode: Mode; onChange: (mode: Mode) => void }) {
+  return <div className="chapter-mode-tabs" role="tablist" aria-label="Chapter sections">
+    {chapterTabs.map((tab) => {
+      const Icon = tab.icon;
+      return <button key={tab.id} type="button" role="tab" aria-label={tab.label} aria-selected={mode === tab.id} className={mode === tab.id ? "is-active" : ""} onClick={() => onChange(tab.id)}><Icon size={16} /> {tab.label}</button>;
+    })}
+  </div>;
+}
+
+function ChapterMaterialUnavailable({ chapter, title }: { chapter: number; title: string }) {
+  return <section className="chapter-material-empty clay-card"><div className="chapter-material-empty-icon"><BookOpen size={19} /></div><span className="eyebrow">CHAPTER {formatChapter(chapter)} · SOURCE MATERIAL</span><h2>{title}</h2><p>Textbook source material has not been added for this chapter yet. Content and answer keys are never invented.</p></section>;
+}
+
+export function ChapterDetail({ chapterNumber, content }: { chapterNumber: number; content: ChapterContent | null }) {
+  const [mode, setMode] = useState<Mode>("overview");
   const [category, setCategory] = useState("All words");
   const [studyItems, setStudyItems] = useState<VocabularyItem[]>(() => content?.vocabulary ?? EMPTY_VOCABULARY);
   const progress = useLearningProgress();
@@ -43,6 +69,17 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
     if (nextMode === "revision") setStudyItems(vocabulary.filter((item) => progress.difficultIds.includes(item.id)));
     setMode(nextMode);
   };
+  const renderSourceMode = () => {
+    if (mode === "conversation" || mode === "culture" || mode === "reading" || mode === "listening") {
+      return <ChapterMaterialView book={content?.book} vocabulary={vocabulary} chapter={chapterNumber} kind={mode as ChapterMaterialKind} />;
+    }
+    if (mode === "book") {
+      return content?.book
+        ? <ChapterBookView book={content.book} vocabulary={vocabulary} chapter={chapterNumber} />
+        : <ChapterMaterialUnavailable chapter={chapterNumber} title="Book pages" />;
+    }
+    return null;
+  };
 
   if (!content) {
     return (
@@ -56,7 +93,12 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
           <ClayBadge tone="peach">No placeholder words · no invented textbook content</ClayBadge>
           <Link className="clay-button clay-button-soft pending-back-button" href="/chapters"><span>Return to chapter path</span><ArrowRight size={16} /></Link>
         </section>
-        <div className="pending-note-row"><div><BookOpen size={18} /><span><strong>Data-first chapter system</strong><small>Each chapter loads from a separate JSON file when it’s added.</small></span></div><Link href="/chapters" className="text-link">See available chapter <ChevronRight size={15} /></Link></div>
+        <ChapterModeTabs mode={mode} onChange={changeMode} />
+        {mode === "overview" ? (
+          <div className="pending-note-row"><div><BookOpen size={18} /><span><strong>Data-first chapter system</strong><small>Each chapter loads from a separate JSON file when it’s added.</small></span></div><Link href="/chapters" className="text-link">See available chapter <ChevronRight size={15} /></Link></div>
+        ) : mode === "words" || mode === "flashcards" || mode === "revision" ? (
+          <ChapterMaterialUnavailable chapter={chapterNumber} title={mode === "words" ? "Vocabulary" : mode === "flashcards" ? "Practice" : "Revision"} />
+        ) : renderSourceMode()}
       </div>
     );
   }
@@ -77,14 +119,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
         <div className="chapter-hero-progress"><div className="chapter-hero-progress-label"><span>Your chapter progress</span><b>{learnedCount} / {content.vocabulary.length} words</b></div><div className="chapter-progress-track"><span style={{ width: `${completion}%` }} /></div></div>
       </section>
 
-      <div className="chapter-mode-tabs" role="tablist" aria-label="Chapter view">
-        {[
-          { id: "overview", label: "Overview", icon: Compass },
-          { id: "words", label: "Vocabulary", icon: BookOpen },
-          { id: "flashcards", label: "Practice", icon: Sparkles },
-          { id: "revision", label: "Revision", icon: Flame },
-        ].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
-      </div>
+      <ChapterModeTabs mode={mode} onChange={changeMode} />
 
       {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} practice`} onExit={() => setMode("overview")} />}
 
@@ -126,6 +161,8 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
           </div>
         </section>
       )}
+
+      {renderSourceMode()}
     </div>
   );
 }

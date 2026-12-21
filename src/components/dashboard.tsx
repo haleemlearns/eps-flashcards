@@ -48,8 +48,8 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <ClayBadge tone="lavender"><span className="tiny-live-dot" /> YOUR LEARNING JOURNEY</ClayBadge>
           <h2>A little Korean,<br /><em>every day.</em></h2>
           <p>Meet people, introduce yourself, and grow your vocabulary one tactile flashcard at a time.</p>
-          <Link href="/chapters/1?study=1" className="clay-button clay-button-primary hero-cta">
-            <span>Continue Chapter 01</span><ArrowRight size={17} />
+          <Link href="/chapters/1" className="clay-button clay-button-primary hero-cta">
+            <span>Open Chapter 01</span><ArrowRight size={17} />
           </Link>
           <div className="hero-meta"><span><CircleDot size={13} /> {readyChapters} {readyChapters === 1 ? "chapter" : "chapters"} available</span><span className="hero-meta-dot">·</span><span>{total} source-based words</span></div>
         </div>

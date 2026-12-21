@@ -107,6 +107,19 @@ function BookBlockView({ block, vocabulary, printedPage }: { block: BookBlock; v
         </ClayBadge>
       </div>
 
+      {block.illustration && (
+        <figure className="book-block-illustration">
+          <Image
+            src={block.illustration.src}
+            alt={block.illustration.alt}
+            width={block.illustration.width}
+            height={block.illustration.height}
+            sizes="(max-width: 760px) 100vw, 700px"
+          />
+          {block.illustration.caption && <figcaption><TextLine text={block.illustration.caption} id={`book:p${printedPage}:${block.id}:illustration-caption`} compact /></figcaption>}
+        </figure>
+      )}
+
       {block.kind === "vocabulary" || block.kind === "related-words" ? <VocabSet block={block} vocabulary={vocabulary} page={printedPage} /> : null}
 
       {block.paragraphs?.map((line, index) => <TextLine key={index} text={line} id={`book:p${printedPage}:${block.id}:paragraph:${index}`} />)}

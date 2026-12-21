@@ -286,6 +286,45 @@ for (const file of files) {
       errors.push(`${file}: Chapter 9 source review must list printed pages 130–139 in order.`);
     }
   }
+  if (expectedNumber === 10) {
+    if (chapter.vocabulary.length !== 42) errors.push(`${file}: Chapter 10 must include all 42 vocabulary items printed on pages 141 and 144.`);
+    const expectedCategoryCounts = { "Description words": 12, "Fruit & related words": 7, "Money & payment": 9, "Shopping actions": 7, "Related shopping words": 7 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 10 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["크다", "to be big", 141], ["작다", "to be small", 141], ["싱싱하다", "to be fresh", 141], ["상하다", "to be spoiled", 141],
+      ["많다", "to be many/much", 141], ["적다", "to be few", 141], ["싸다", "to be cheap", 141], ["비싸다", "to be expensive", 141],
+      ["가볍다", "to be light", 141], ["무겁다", "to be heavy", 141], ["길다", "to be long", 141], ["짧다", "to be short", 141],
+      ["과일", "fruit", 141], ["수박", "watermelon", 141], ["딸기", "strawberry", 141], ["오렌지", "orange", 141],
+      ["상자", "box", 141], ["잘", "well", 141], ["원", "won (Korean currency)", 141],
+      ["지폐", "banknote", 144], ["동전", "coin", 144], ["돈", "money", 144], ["백", "hundred", 144], ["천", "thousand", 144],
+      ["만", "ten thousand", 144], ["현금", "cash", 144], ["신용카드", "credit card", 144], ["상품권", "gift certificate", 144],
+      ["값/가격", "price", 144], ["값을 깎다", "to bargain", 144], ["계산하다", "to pay", 144], ["넣다", "to put in", 144],
+      ["포장하다/싸다", "to wrap up", 144], ["바꾸다/교환하다", "to exchange", 144], ["환불하다", "to refund", 144],
+      ["바지", "pants", 144], ["들다", "to hold", 144], ["어지럽다", "to be messy", 144], ["함께", "together", 144],
+      ["신발", "shoes", 144], ["닫다", "to close", 144], ["종이 가방", "paper bag", 144],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 141 and 144.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![141, 144].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 10 vocabulary ${item.id} needs its printed English gloss and source page 141 or 144.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 10 vocabulary ${item.id} must not reference an unsupplied audio recording.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-네요", "-아/어 주세요"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 10 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 140 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 10 source review must list printed pages 140–149 in order.`);
+    }
+  }
 }
 
 for (const file of bookFiles) {
@@ -335,6 +374,13 @@ for (const file of bookFiles) {
         errors.push(`${blockContext}: source page references must match the containing page.`);
       }
       validateBookText(block.title, `${blockContext} title`);
+      if (block.illustration) {
+        publicAssetExists(block.illustration.src, `${blockContext} illustration`);
+        if (!block.illustration.alt || !Number.isInteger(block.illustration.width) || !Number.isInteger(block.illustration.height)) {
+          errors.push(`${blockContext}: source illustrations need alt text and integer dimensions.`);
+        }
+        if (block.illustration.caption) validateBookText(block.illustration.caption, `${blockContext} illustration caption`);
+      }
       for (const line of [...(block.paragraphs ?? []), ...(block.examples ?? [])]) validateBookText(line, `${blockContext} text`);
       for (const turn of block.dialogue ?? []) {
         if (!turn.speaker || !Array.isArray(turn.lines) || !turn.lines.length) errors.push(`${blockContext}: dialogue turns need a speaker and source lines.`);
@@ -507,6 +553,37 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![131, 134].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 9 vocabulary ${item.id} needs its printed English gloss and source page 131 or 134.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 10) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 140 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 10 Book section must preserve printed pages 140–149 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 10 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 10 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-10/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 10 source scans must use the verified page-140–149 WebP sequence.`);
+    }
+    const chapter10BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["vocabulary", "related-words", "grammar", "conversation", "pronunciation", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter10BlockKinds.has(kind)) errors.push(`${file}: Chapter 10 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([73, 74, 75, 76, 77])) {
+      errors.push(`${file}: Chapter 10 must record unavailable source tracks 73–77 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 42) errors.push(`${file}: Chapter 10 Book section must reference all 42 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![141, 144].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 10 vocabulary ${item.id} needs its printed English gloss and source page 141 or 144.`);
         }
       }
     }

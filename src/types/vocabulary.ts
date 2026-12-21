@@ -135,6 +135,14 @@ export interface BookDialogueTurn {
   lines: BookText[];
 }
 
+export interface BookIllustration {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption?: BookText;
+}
+
 export interface BookBlock {
   id: string;
   kind: BookBlockKind;
@@ -143,6 +151,7 @@ export interface BookBlock {
   paragraphs?: BookText[];
   examples?: BookText[];
   dialogue?: BookDialogueTurn[];
+  illustration?: BookIllustration;
   vocabularyIds?: string[];
   activities?: BookActivity[];
   audio?: BookAudioReference;

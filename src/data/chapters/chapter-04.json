@@ -1,0 +1,915 @@
+{
+  "chapter": 4,
+  "slug": "chapter-04",
+  "title": "동작과 사물",
+  "englishTitle": "Actions and Objects",
+  "description": "Talk about everyday actions, food and objects, and what someone is doing now.",
+  "heroImage": "/images/chapter-04/source-pages/page-80.webp",
+  "categoryDescriptions": {
+    "Everyday Life Verbs": "Common actions in everyday life",
+    "Action Verbs": "Core verbs for eating, drinking, watching, and reading",
+    "Everyday Life Nouns": "Food, drinks, media, and reading materials",
+    "Time Words": "Words for now and today"
+  },
+  "practicePattern": {
+    "korean": "지금 뭐 해요?",
+    "romanization": "Jigeum mwo haeyo?",
+    "tamilMeaning": "இப்போது என்ன செய்கிறீர்கள்?",
+    "englishMeaning": "What are you doing now?",
+    "note": "The question appears in the Chapter 4 conversations (pp. 83 and 86); the English meaning is learner support based on the printed dialogue."
+  },
+  "grammarLessons": [
+    {
+      "id": "informal-polite-present-ayo-eoyo",
+      "koreanPattern": "-아요/어요",
+      "tamilTitle": "மரியாதையான வழக்குப் பேச்சு வினைமுற்று",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடை வேருடன் ‘-아요/어요’ சேர்த்து, வழக்கமான சூழலில் கேட்பவரை மரியாதையுடன் குறிப்பிடும் வாக்கியங்களை முடிக்கலாம். இது விளக்கம், கேள்வி, கட்டளை, வேண்டுகோள் ஆகியவற்றில் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ ஆக இருந்தால்",
+          "formula": "ㅏ/ㅗ + -아요 · 자다 → 자요",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ ஆக இருந்தால் ‘-아요’ சேர்க்கப்படுகிறது. உயிர் சேரும்போது சில வடிவங்கள் சுருங்கும்: 자다 → 자요."
+        },
+        {
+          "titleTamil": "மற்ற உயிர்களில் முடியும் வேர்கள்",
+          "formula": "பிற உயிர்கள் + -어요 · 쉬다 → 쉬어요",
+          "explanationTamil": "ㅏ, ㅗ அல்லாத உயிரில் முடியும் வேர்களுக்கு பொதுவாக ‘-어요’ சேர்க்கப்படுகிறது. எடுத்துக்காட்டு: 쉬다 → 쉬어요."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்கள்",
+          "formula": "-하다 → -해요 · 공부하다 → 공부해요",
+          "explanationTamil": "‘-하다’ என முடியும் வினைச்சொற்கள் ‘-해요’ வடிவமாக மாறுகின்றன. எடுத்துக்காட்டு: 공부하다 → 공부해요."
+        },
+        {
+          "titleTamil": "உயிர் சேர்க்கையில் நிகழும் சுருக்கம்",
+          "formula": "ㅏ+ㅏ→ㅏ · ㅓ+ㅓ→ㅓ · ㅗ+ㅏ→ㅘ · ㅜ+ㅓ→ㅝ · ㅣ+ㅓ→ㅕ",
+          "explanationTamil": "உயிரில் முடியும் வேர்களுக்கு ‘-아요/어요’ சேரும்போது, சேரும் ‘아/어’ சில நேரங்களில் விடுபடலாம் அல்லது வேரின் கடைசி உயிருடன் ஒன்றாகச் சுருங்கலாம். எடுத்துக்காட்டுகள்: 자다 → 자요, 마시다 → 마셔요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "칼로 씨는 자요.",
+          "romanization": "Kallo ssineun jayo.",
+          "tamilMeaning": "காலோ தூங்குகிறார்.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "korean": "프엉 씨는 쉬어요.",
+          "romanization": "Peuong ssineun swieoyo.",
+          "tamilMeaning": "புவாங் ஓய்வெடுக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 82
+        },
+        {
+          "korean": "유수프 씨는 공부해요.",
+          "romanization": "Yusup ssineun gongbuhaeyo.",
+          "tamilMeaning": "யூசுப் படிக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 82
+        }
+      ],
+      "tipTamil": "பக்கம் 84-இல் வேரின் கடைசி உயிரும் ‘아/어’ சேர்க்கையும் ஒன்றாகச் சுருங்கும் வடிவங்களும் காட்டப்பட்டுள்ளன. வாக்கியங்களில் ‘해요’ வடிவத்தைப் பயன்படுத்துங்கள்.",
+      "sourcePages": [
+        82,
+        84
+      ]
+    },
+    {
+      "id": "object-particle-eul-reul",
+      "koreanPattern": "을/를",
+      "tamilTitle": "செயப்படுபொருளைக் குறிக்கும் 을/를",
+      "beginnerSummaryTamil": "‘을/를’ பெயர்ச்சொல்லுடன் சேர்ந்து, அது வாக்கியத்தின் செயப்படுபொருள் என்பதைச் சுட்டுகிறது. பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால் 을; 받침 இல்லாவிட்டால் 를 பயன்படுத்தவும்.",
+      "rules": [
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால்",
+          "formula": "பெயர்ச்சொல் + 을 · 밥을",
+          "explanationTamil": "பெயர்ச்சொல் 받침-இல் முடிந்தால் ‘을’ சேர்க்கவும். எடுத்துக்காட்டு: 밥 → 밥을."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால்",
+          "formula": "பெயர்ச்சொல் + 를 · 사과를",
+          "explanationTamil": "பெயர்ச்சொல் 받침 இல்லாமல் முடிந்தால் ‘를’ சேர்க்கவும். எடுத்துக்காட்டு: 사과 → 사과를."
+        },
+        {
+          "titleTamil": "செயலைக் குறிக்கும் பெயர்ச்சொல் + 하다",
+          "formula": "운동하다 ↔ 운동을 하다 · 전화하다 ↔ 전화를 하다",
+          "explanationTamil": "செயலைக் குறிக்கும் பெயர்ச்சொல் மற்றும் ‘하다’ சேர்ந்த வினையை, அதே பொருளில் பெயர்ச்சொல் + 을/를 + 하다 எனவும் சொல்லலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "왕민 씨는 밥을 먹어요.",
+          "romanization": "Wangmin ssineun babeul meogeoyo.",
+          "tamilMeaning": "வாங்மின் சோறு சாப்பிடுகிறார்.",
+          "source": "textbook",
+          "sourcePage": 85
+        },
+        {
+          "korean": "자야 씨는 지금 책을 읽어요.",
+          "romanization": "Jaya ssineun jigeum chaegeul ilgeoyo.",
+          "tamilMeaning": "ஜயா இப்போது புத்தகம் வாசிக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 85
+        },
+        {
+          "korean": "민민아웅 씨는 오늘 영화를 봐요.",
+          "romanization": "Minmin Aung ssineun oneul yeonghwareul bwayo.",
+          "tamilMeaning": "மின்மின் ஆங் இன்று திரைப்படம் பார்க்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 85
+        }
+      ],
+      "tipTamil": "பாடப்புத்தகம் 운동해요 → 운동을 해요, 전화해요 → 전화를 해요 எனக் காட்டுகிறது; பொருள் மாறாது.",
+      "sourcePages": [
+        85
+      ]
+    }
+  ],
+  "source": {
+    "file": "4.pdf (user-provided source)",
+    "pages": "Printed pages 80–89 (PDF pages 1–10)",
+    "notes": "The chapter vocabulary includes the 11 everyday verbs (including 하다), the four action verbs shown with object groups, 12 everyday nouns, and the two time words printed on pp. 81 and 84. Grammar summaries cover -아요/어요 and vowel contraction (pp. 82, 84) and 을/를 with action-noun + 하다 (p. 85). The Book sidecar transcribes all ten supplied pages and keeps printed Korean and source English separate from supplementary English/Tamil learner support. The PDF references audio tracks 43–47 but contains no playable recordings; no textbook answers are added.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "limitations": [
+      "The supplied PDF references original audio tracks 43–47 but includes no playable recordings; no generated speech is presented as textbook audio.",
+      "Reading, listening, writing, and speaking activities are transcribed without marking or inventing textbook answers.",
+      "Tamil translations and English explanations not printed in the book are supplementary learner support, not source text."
+    ]
+  },
+  "categories": [
+    "Everyday Life Verbs",
+    "Action Verbs",
+    "Everyday Life Nouns",
+    "Time Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch04-v001",
+      "chapter": 4,
+      "korean": "일하다",
+      "romanization": "Ilhada",
+      "tamilMeaning": "வேலை செய்தல்",
+      "englishMeaning": "to work",
+      "sourceEnglish": "to work",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/work.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마두 씨는 일해요.",
+        "romanization": "Madu ssineun ilhaeyo.",
+        "tamilMeaning": "மாது வேலை செய்கிறார்.",
+        "englishMeaning": "Madu is working.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v002",
+      "chapter": 4,
+      "korean": "공부하다",
+      "romanization": "Gongbuhada",
+      "tamilMeaning": "படித்தல்",
+      "englishMeaning": "to study",
+      "sourceEnglish": "to study",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/study.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유수프 씨는 공부해요.",
+        "romanization": "Yusup ssineun gongbuhaeyo.",
+        "tamilMeaning": "யூசுப் படிக்கிறார்.",
+        "englishMeaning": "Yusuf is studying.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v003",
+      "chapter": 4,
+      "korean": "운동하다",
+      "romanization": "Undonghada",
+      "tamilMeaning": "உடற்பயிற்சி செய்தல்",
+      "englishMeaning": "to exercise",
+      "sourceEnglish": "to exercise",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/exercise.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닛찬난 씨는 운동해요.",
+        "romanization": "Nitchannan ssineun undonghaeyo.",
+        "tamilMeaning": "நிட்சனன் உடற்பயிற்சி செய்கிறார்.",
+        "englishMeaning": "Nitchanan is exercising.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v004",
+      "chapter": 4,
+      "korean": "전화하다",
+      "romanization": "Jeonhwahada",
+      "tamilMeaning": "தொலைபேசியில் அழைத்தல்",
+      "englishMeaning": "to call",
+      "sourceEnglish": "to call",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/call.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 전화해요.",
+        "romanization": "Chinguege jeonhwahaeyo.",
+        "tamilMeaning": "நண்பருக்கு தொலைபேசியில் அழைக்கிறேன்.",
+        "englishMeaning": "I call a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v005",
+      "chapter": 4,
+      "korean": "요리하다",
+      "romanization": "Yorihada",
+      "tamilMeaning": "சமைத்தல்",
+      "englishMeaning": "to cook",
+      "sourceEnglish": "to cook",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/cook.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다라 씨는 요리해요.",
+        "romanization": "Dara ssineun yorihaeyo.",
+        "tamilMeaning": "தாரா சமைக்கிறார்.",
+        "englishMeaning": "Dara is cooking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v006",
+      "chapter": 4,
+      "korean": "쇼핑하다",
+      "romanization": "Syopinghada",
+      "tamilMeaning": "கடைக்குச் சென்று பொருட்கள் வாங்குதல்",
+      "englishMeaning": "to shop",
+      "sourceEnglish": "to shop",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/shop.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쇼핑해요.",
+        "romanization": "Syopinghaeyo.",
+        "tamilMeaning": "பொருட்கள் வாங்குகிறேன்.",
+        "englishMeaning": "I am shopping.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v007",
+      "chapter": 4,
+      "korean": "쉬다",
+      "romanization": "Swida",
+      "tamilMeaning": "ஓய்வெடுத்தல்",
+      "englishMeaning": "to take a break",
+      "sourceEnglish": "to take a break",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/rest.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프엉 씨는 쉬어요.",
+        "romanization": "Peuong ssineun swieoyo.",
+        "tamilMeaning": "புவாங் ஓய்வெடுக்கிறார்.",
+        "englishMeaning": "Phuong is taking a break.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v008",
+      "chapter": 4,
+      "korean": "자다",
+      "romanization": "Jada",
+      "tamilMeaning": "தூங்குதல்",
+      "englishMeaning": "to sleep",
+      "sourceEnglish": "to sleep",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/sleep.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "칼로 씨는 자요.",
+        "romanization": "Kallo ssineun jayo.",
+        "tamilMeaning": "காலோ தூங்குகிறார்.",
+        "englishMeaning": "Kallo is sleeping.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v009",
+      "chapter": 4,
+      "korean": "가다",
+      "romanization": "Gada",
+      "tamilMeaning": "செல்லுதல்",
+      "englishMeaning": "to go",
+      "sourceEnglish": "to go",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/go.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에 가요.",
+        "romanization": "Hoesae gayo.",
+        "tamilMeaning": "நிறுவனத்திற்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to the company.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v010",
+      "chapter": 4,
+      "korean": "오다",
+      "romanization": "Oda",
+      "tamilMeaning": "வருதல்",
+      "englishMeaning": "to come",
+      "sourceEnglish": "to come",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/come.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사에 와요.",
+        "romanization": "Gisuksae wayo.",
+        "tamilMeaning": "விடுதிக்கு வருகிறேன்.",
+        "englishMeaning": "I come to the dormitory.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v011",
+      "chapter": 4,
+      "korean": "하다",
+      "romanization": "Hada",
+      "tamilMeaning": "செய்தல்",
+      "englishMeaning": "to do",
+      "sourceEnglish": "to do",
+      "category": "Everyday Life Verbs",
+      "image": "/images/chapter-04/actions/do.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운동을 해요.",
+        "romanization": "Undongeul haeyo.",
+        "tamilMeaning": "உடற்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I exercise.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 81
+    },
+    {
+      "id": "ch04-v012",
+      "chapter": 4,
+      "korean": "먹다",
+      "romanization": "Meokda",
+      "tamilMeaning": "சாப்பிடுதல்",
+      "englishMeaning": "to eat",
+      "sourceEnglish": "to eat",
+      "category": "Action Verbs",
+      "image": "/images/chapter-04/action-verbs/eat.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왕민 씨는 밥을 먹어요.",
+        "romanization": "Wangmin ssineun babeul meogeoyo.",
+        "tamilMeaning": "வாங்மின் சோறு சாப்பிடுகிறார்.",
+        "englishMeaning": "Wangmin is eating rice.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "action-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v013",
+      "chapter": 4,
+      "korean": "마시다",
+      "romanization": "Masida",
+      "tamilMeaning": "குடித்தல்",
+      "englishMeaning": "to drink",
+      "sourceEnglish": "to drink",
+      "category": "Action Verbs",
+      "image": "/images/chapter-04/action-verbs/drink.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 지금 커피를 마셔요.",
+        "romanization": "Jeoneun jigeum keopireul masyeoyo.",
+        "tamilMeaning": "நான் இப்போது காபி குடிக்கிறேன்.",
+        "englishMeaning": "I am drinking coffee now.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "action-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v014",
+      "chapter": 4,
+      "korean": "보다",
+      "romanization": "Boda",
+      "tamilMeaning": "பார்த்தல்",
+      "englishMeaning": "to watch",
+      "sourceEnglish": "to watch",
+      "category": "Action Verbs",
+      "image": "/images/chapter-04/action-verbs/watch.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 텔레비전을 봐요.",
+        "romanization": "Jeoneun tellebijeoneul bwayo.",
+        "tamilMeaning": "நான் தொலைக்காட்சி பார்க்கிறேன்.",
+        "englishMeaning": "I am watching TV.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "action-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v015",
+      "chapter": 4,
+      "korean": "읽다",
+      "romanization": "Ikda",
+      "tamilMeaning": "வாசித்தல்",
+      "englishMeaning": "to read",
+      "sourceEnglish": "to read",
+      "category": "Action Verbs",
+      "image": "/images/chapter-04/action-verbs/read.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자야 씨는 지금 책을 읽어요.",
+        "romanization": "Jaya ssineun jigeum chaegeul ilgeoyo.",
+        "tamilMeaning": "ஜயா இப்போது புத்தகம் வாசிக்கிறார்.",
+        "englishMeaning": "Jaya is reading a book now.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "action-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v016",
+      "chapter": 4,
+      "korean": "밥",
+      "romanization": "Bap",
+      "tamilMeaning": "சோறு",
+      "englishMeaning": "rice",
+      "sourceEnglish": "rice",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/rice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왕민 씨는 밥을 먹어요.",
+        "romanization": "Wangmin ssineun babeul meogeoyo.",
+        "tamilMeaning": "வாங்மின் சோறு சாப்பிடுகிறார்.",
+        "englishMeaning": "Wangmin is eating rice.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v017",
+      "chapter": 4,
+      "korean": "빵",
+      "romanization": "Ppang",
+      "tamilMeaning": "ரொட்டி",
+      "englishMeaning": "bread",
+      "sourceEnglish": "bread",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/bread.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빵을 먹어요.",
+        "romanization": "Ppangeul meogeoyo.",
+        "tamilMeaning": "ரொட்டி சாப்பிடுகிறேன்.",
+        "englishMeaning": "I am eating bread.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v018",
+      "chapter": 4,
+      "korean": "물",
+      "romanization": "Mul",
+      "tamilMeaning": "தண்ணீர்",
+      "englishMeaning": "water",
+      "sourceEnglish": "water",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/water.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물을 마셔요.",
+        "romanization": "Mureul masyeoyo.",
+        "tamilMeaning": "தண்ணீர் குடிக்கிறேன்.",
+        "englishMeaning": "I drink water.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v019",
+      "chapter": 4,
+      "korean": "주스",
+      "romanization": "Juseu",
+      "tamilMeaning": "பழச்சாறு",
+      "englishMeaning": "juice",
+      "sourceEnglish": "juice",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/juice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주스 한 병 주세요.",
+        "romanization": "Juseu han byeong juseyo.",
+        "tamilMeaning": "ஒரு பாட்டில் பழச்சாறு கொடுங்கள்.",
+        "englishMeaning": "Can I have a bottle of juice, please?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v020",
+      "chapter": 4,
+      "korean": "사과",
+      "romanization": "Sagwa",
+      "tamilMeaning": "ஆப்பிள்",
+      "englishMeaning": "apple",
+      "sourceEnglish": "apple",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/apple.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이것은 사과입니다.",
+        "romanization": "Igeoseun sagwaimnida.",
+        "tamilMeaning": "இது ஒரு ஆப்பிள்.",
+        "englishMeaning": "This is an apple.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v021",
+      "chapter": 4,
+      "korean": "과자",
+      "romanization": "Gwaja",
+      "tamilMeaning": "சிற்றுண்டி",
+      "englishMeaning": "snack",
+      "sourceEnglish": "snack",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/snack.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "과자를 먹어요.",
+        "romanization": "Gwajareul meogeoyo.",
+        "tamilMeaning": "சிற்றுண்டி சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat a snack.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v022",
+      "chapter": 4,
+      "korean": "우유",
+      "romanization": "Uyu",
+      "tamilMeaning": "பால்",
+      "englishMeaning": "milk",
+      "sourceEnglish": "milk",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/milk.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우유를 마셔요.",
+        "romanization": "Uyureul masyeoyo.",
+        "tamilMeaning": "பால் குடிக்கிறேன்.",
+        "englishMeaning": "I drink milk.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v023",
+      "chapter": 4,
+      "korean": "커피",
+      "romanization": "Keopi",
+      "tamilMeaning": "காபி",
+      "englishMeaning": "coffee",
+      "sourceEnglish": "coffee",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/coffee.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 지금 커피를 마셔요.",
+        "romanization": "Jeoneun jigeum keopireul masyeoyo.",
+        "tamilMeaning": "நான் இப்போது காபி குடிக்கிறேன்.",
+        "englishMeaning": "I am drinking coffee now.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v024",
+      "chapter": 4,
+      "korean": "텔레비전",
+      "romanization": "Tellebijeon",
+      "tamilMeaning": "தொலைக்காட்சி",
+      "englishMeaning": "television",
+      "sourceEnglish": "television",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/television.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 텔레비전을 봐요.",
+        "romanization": "Jeoneun tellebijeoneul bwayo.",
+        "tamilMeaning": "நான் தொலைக்காட்சி பார்க்கிறேன்.",
+        "englishMeaning": "I am watching TV.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v025",
+      "chapter": 4,
+      "korean": "영화",
+      "romanization": "Yeonghwa",
+      "tamilMeaning": "திரைப்படம்",
+      "englishMeaning": "movie",
+      "sourceEnglish": "movie",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/movie.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "민민아웅 씨는 오늘 영화를 봐요.",
+        "romanization": "Minmin Aung ssineun oneul yeonghwareul bwayo.",
+        "tamilMeaning": "மின்மின் ஆங் இன்று திரைப்படம் பார்க்கிறார்.",
+        "englishMeaning": "Min Min Aung is watching a movie today.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v026",
+      "chapter": 4,
+      "korean": "책",
+      "romanization": "Chaek",
+      "tamilMeaning": "புத்தகம்",
+      "englishMeaning": "book",
+      "sourceEnglish": "book",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/book.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자야 씨는 지금 책을 읽어요.",
+        "romanization": "Jaya ssineun jigeum chaegeul ilgeoyo.",
+        "tamilMeaning": "ஜயா இப்போது புத்தகம் வாசிக்கிறார்.",
+        "englishMeaning": "Jaya is reading a book now.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v027",
+      "chapter": 4,
+      "korean": "신문",
+      "romanization": "Sinmun",
+      "tamilMeaning": "செய்தித்தாள்",
+      "englishMeaning": "newspaper",
+      "sourceEnglish": "newspaper",
+      "category": "Everyday Life Nouns",
+      "image": "/images/chapter-04/nouns/newspaper.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신문을 읽어요.",
+        "romanization": "Sinmuneul ilgeoyo.",
+        "tamilMeaning": "செய்தித்தாள் வாசிக்கிறேன்.",
+        "englishMeaning": "I read a newspaper.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "everyday-life-nouns"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v028",
+      "chapter": 4,
+      "korean": "지금",
+      "romanization": "Jigeum",
+      "tamilMeaning": "இப்போது",
+      "englishMeaning": "now",
+      "sourceEnglish": "now",
+      "category": "Time Words",
+      "image": "/images/chapter-04/time/now.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지금 뭐 해요?",
+        "romanization": "Jigeum mwo haeyo?",
+        "tamilMeaning": "இப்போது என்ன செய்கிறீர்கள்?",
+        "englishMeaning": "What are you doing now?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "time-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    },
+    {
+      "id": "ch04-v029",
+      "chapter": 4,
+      "korean": "오늘",
+      "romanization": "Oneul",
+      "tamilMeaning": "இன்று",
+      "englishMeaning": "today",
+      "sourceEnglish": "today",
+      "category": "Time Words",
+      "image": "/images/chapter-04/time/today.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "민민아웅 씨는 오늘 영화를 봐요.",
+        "romanization": "Minmin Aung ssineun oneul yeonghwareul bwayo.",
+        "tamilMeaning": "மின்மின் ஆங் இன்று திரைப்படம் பார்க்கிறார்.",
+        "englishMeaning": "Min Min Aung is watching a movie today.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-04",
+        "time-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 84
+    }
+  ]
+}

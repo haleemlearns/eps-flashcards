@@ -1,0 +1,1813 @@
+{
+  "chapter": 4,
+  "sourceFile": "4.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were visually reviewed and mapped to printed pages 80–89. Source Korean and printed English are distinguished from supplementary learner translations.",
+  "limitations": [
+    "The PDF references original audio tracks 43–47 but contains no playable recordings. The tracks remain marked unavailable; no generated speech is substituted.",
+    "No textbook answer keys are supplied. Reading, listening, writing, matching, and open-response prompts remain unmarked or blank.",
+    "English visual descriptions and Tamil translations not printed in the textbook are labeled learner support and are supplementary."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 80,
+      "title": {
+        "korean": "동작과 사물",
+        "sourceEnglish": "Actions and Objects"
+      },
+      "image": "/images/chapter-04/source-pages/page-80.webp",
+      "verification": "verified",
+      "verificationNote": "Chapter opener, overview, cover dialogue, and both learning objectives checked against PDF page 1 / printed page 80.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "동작과 사물",
+            "sourceEnglish": "Actions and Objects"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 80,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법",
+              "sourceEnglish": "GRAMMAR"
+            },
+            {
+              "korean": "-아요/어요 · 을/를"
+            },
+            {
+              "korean": "어휘",
+              "sourceEnglish": "VOCABULARY"
+            },
+            {
+              "korean": "일상 관련 동작 동사 · 일상 관련 명사",
+              "sourceEnglish": "Everyday Life Verbs · Everyday Life Nouns"
+            },
+            {
+              "korean": "문화와 정보",
+              "sourceEnglish": "CULTURE & INFORMATION"
+            },
+            {
+              "korean": "한국의 좌식 문화",
+              "sourceEnglish": "Korea's Floor-sitting Culture"
+            },
+            {
+              "korean": "지금 뭐 해요?",
+              "learnerEnglish": "What are you doing now?",
+              "learnerTamil": "இப்போது என்ன செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "쇼핑해요.",
+              "learnerEnglish": "I am shopping.",
+              "learnerTamil": "பொருட்கள் வாங்குகிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 80,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "하고 있는 일을 말할 수 있다.",
+              "sourceEnglish": "Can talk about what someone is doing.",
+              "learnerTamil": "ஒருவர் இப்போது என்ன செய்கிறார் என்பதைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "무엇을 하는지 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer what someone is doing.",
+              "learnerTamil": "என்ன செய்கிறார் என்று கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 81,
+      "title": {
+        "korean": "일상 관련 동작 동사",
+        "sourceEnglish": "Everyday Life Verbs"
+      },
+      "image": "/images/chapter-04/source-pages/page-81.webp",
+      "verification": "verified",
+      "verificationNote": "All 11 printed English verb glosses, the 가다/오다 + place + 에 tip and examples, and the five-picture matching prompt checked. The response matching lines remain blank.",
+      "blocks": [
+        {
+          "id": "everyday-verbs-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 1 · 일상 관련 동작 동사",
+            "sourceEnglish": "VOCABULARY 1 · Everyday Life Verbs"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 81,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch04-v001",
+            "ch04-v002",
+            "ch04-v003",
+            "ch04-v004",
+            "ch04-v005",
+            "ch04-v006",
+            "ch04-v007",
+            "ch04-v008",
+            "ch04-v009",
+            "ch04-v010",
+            "ch04-v011"
+          ]
+        },
+        {
+          "id": "go-come-place-particle-tip",
+          "kind": "related-words",
+          "title": {
+            "korean": "가다 · 오다",
+            "learnerEnglish": "Place + 에 with “go” and “come”"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 81,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘가다’, ‘오다’는 ‘장소+에’와 함께 사용해요.",
+              "sourceEnglish": "Verbs ‘가다’ (to go) and ‘오다’ (to come) are used with ‘place + 에’.",
+              "learnerTamil": "‘가다’ (செல்), ‘오다’ (வா) ஆகிய வினைச்சொற்களுடன் இடத்தைக் குறிக்கும் பெயருக்குப் பின் ‘에’ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "예: 회사에 가요. · 기숙사에 와요.",
+              "learnerEnglish": "Examples: I go to the company. · I come to the dormitory.",
+              "learnerTamil": "எடுத்துக்காட்டுகள்: நிறுவனத்திற்குச் செல்கிறேன். · விடுதிக்கு வருகிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "everyday-verbs-matching-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 81,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "verb-picture-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "பொருத்தமானவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1)–(5) 그림",
+                  "learnerEnglish": "Five numbered picture cues; see the original scan.",
+                  "learnerTamil": "(1)–(5) எண்களிட்ட படக் குறிப்புகள்; அசல் பக்கப் படத்தைப் பார்க்கவும்."
+                },
+                {
+                  "korean": "자다 · 쉬다 · 요리하다 · 공부하다 · 운동하다",
+                  "learnerEnglish": "to sleep · to take a break · to cook · to study · to exercise",
+                  "learnerTamil": "தூங்குதல் · ஓய்வெடுத்தல் · சமைத்தல் · படித்தல் · உடற்பயிற்சி செய்தல்"
+                }
+              ],
+              "note": "The five numbered illustrations and blank matching dots are visible in the page scan. No matches are marked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 82,
+      "title": {
+        "korean": "-아요/어요"
+      },
+      "image": "/images/chapter-04/source-pages/page-82.webp",
+      "verification": "verified",
+      "verificationNote": "The -아요/어요 rule, conjugation examples, writing prompts, and speaking model were visually checked. Only source-completed examples are filled.",
+      "blocks": [
+        {
+          "id": "grammar-informal-polite-ending",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아요/어요"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 82,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아요/어요’는 동사, 형용사에 붙여 비격식 상황에서 듣는 사람을 높이면서 문장을 끝맺을 때 사용한다. 설명, 질문, 명령, 요청의 상황에서 모두 사용할 수 있다.",
+              "sourceEnglish": "‘-아요/어요’ is used to end sentences to make the listener higher in informal situations when attached to verbs and adjectives. It can be used for explanations, questions, commands, and requests.",
+              "learnerTamil": "‘-아요/어요’ வினைச்சொற்கள் மற்றும் பெயரடைகளுடன் சேர்ந்து, வழக்கமான சூழலில் கேட்பவரை மரியாதையுடன் குறிப்பிடும் வாக்கியங்களை முடிக்கிறது. விளக்கம், கேள்வி, கட்டளை, வேண்டுகோள் ஆகியவற்றில் இதைப் பயன்படுத்தலாம்."
+            },
+            {
+              "korean": "ㅏ, ㅗ → -아요 · 자다 → 자요",
+              "learnerEnglish": "Stems with ㅏ or ㅗ use -아요; 자다 becomes 자요.",
+              "learnerTamil": "ㅏ அல்லது ㅗ உயிரில் முடியும் வேர்களுக்கு -아요 சேர்க்கவும்; 자다 → 자요."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ… → -어요 · 쉬다 → 쉬어요",
+              "learnerEnglish": "Other vowel endings use -어요; 쉬다 becomes 쉬어요.",
+              "learnerTamil": "மற்ற உயிர்களில் முடியும் வேர்களுக்கு -어요 சேர்க்கவும்; 쉬다 → 쉬어요."
+            },
+            {
+              "korean": "-하다 → -해요 · 공부하다 → 공부해요",
+              "learnerEnglish": "Verbs ending in -하다 change to -해요.",
+              "learnerTamil": "-하다 என முடியும் வினைச்சொற்கள் -해요 ஆக மாறும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "칼로 씨는 자요.",
+              "learnerEnglish": "Kallo is sleeping.",
+              "learnerTamil": "காலோ தூங்குகிறார்."
+            },
+            {
+              "korean": "프엉 씨는 쉬어요.",
+              "learnerEnglish": "Phuong is taking a break.",
+              "learnerTamil": "புவாங் ஓய்வெடுக்கிறார்."
+            },
+            {
+              "korean": "유수프 씨는 공부해요.",
+              "learnerEnglish": "Yusuf is studying.",
+              "learnerTamil": "யூசுப் படிக்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "informal-polite-writing-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "문장을 쓰세요.",
+            "sourceEnglish": "Write the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 82,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 자다 + (아요 / 어요 / 해요) → 자요.",
+              "learnerEnglish": "Example: 자다 + (아요 / 어요 / 해요) → 자요.",
+              "learnerTamil": "எடுத்துக்காட்டு: 자다 + (아요 / 어요 / 해요) → 자요."
+            },
+            {
+              "korean": "(1) 가다 · (2) 오다 · (3) 쉬다 · (4) 자다 · (5) 전화하다 · (6) 공부하다 + (아요 / 어요 / 해요)",
+              "learnerEnglish": "Six verb stems to conjugate; the source answer lines are blank.",
+              "learnerTamil": "ஆறு வினைச்சொல் வேர்களை உருமாற்றவும்; மூலப் புத்தகத்தில் பதில் இடங்கள் காலியாக உள்ளன."
+            }
+          ],
+          "activities": [
+            {
+              "id": "ayo-eoyo-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "ayo-eoyo-write-1",
+                  "prompt": {
+                    "korean": "(1) 가다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(1) ‘가다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                },
+                {
+                  "id": "ayo-eoyo-write-2",
+                  "prompt": {
+                    "korean": "(2) 오다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(2) ‘오다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                },
+                {
+                  "id": "ayo-eoyo-write-3",
+                  "prompt": {
+                    "korean": "(3) 쉬다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(3) ‘쉬다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                },
+                {
+                  "id": "ayo-eoyo-write-4",
+                  "prompt": {
+                    "korean": "(4) 자다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(4) ‘자다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                },
+                {
+                  "id": "ayo-eoyo-write-5",
+                  "prompt": {
+                    "korean": "(5) 전화하다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(5) ‘전화하다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                },
+                {
+                  "id": "ayo-eoyo-write-6",
+                  "prompt": {
+                    "korean": "(6) 공부하다 + (아요 / 어요 / 해요) → ____________________.",
+                    "learnerTamil": "(6) ‘공부하다’ வினையை -아요/어요 வடிவமாக மாற்றி எழுதவும்."
+                  }
+                }
+              ],
+              "note": "Only the printed example is completed; all six source response lines remain blank."
+            }
+          ]
+        },
+        {
+          "id": "informal-polite-speaking-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "대화해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 82,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 지금 뭐 해요? · 나: 운동해요.",
+              "learnerEnglish": "Example: A: What are you doing now? · B: I am exercising.",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: இப்போது என்ன செய்கிறீர்கள்? · ஆ: உடற்பயிற்சி செய்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "ayo-eoyo-picture-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 그림",
+                  "learnerEnglish": "Image cue: a person sleeping.",
+                  "learnerTamil": "படக் குறிப்பு: ஒருவர் தூங்குகிறார்."
+                },
+                {
+                  "korean": "(2) 그림",
+                  "learnerEnglish": "Image cue: a person taking a break.",
+                  "learnerTamil": "படக் குறிப்பு: ஒருவர் ஓய்வெடுக்கிறார்."
+                },
+                {
+                  "korean": "(3) 그림",
+                  "learnerEnglish": "Image cue: a person cooking.",
+                  "learnerTamil": "படக் குறிப்பு: ஒருவர் சமைக்கிறார்."
+                },
+                {
+                  "korean": "(4) 그림",
+                  "learnerEnglish": "Image cue: a person making a phone call.",
+                  "learnerTamil": "படக் குறிப்பு: ஒருவர் தொலைபேசியில் பேசுகிறார்."
+                }
+              ],
+              "note": "The source provides four picture cues but no completed responses for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 83,
+      "title": {
+        "korean": "대화 1",
+        "sourceEnglish": "CONVERSATION 1"
+      },
+      "image": "/images/chapter-04/source-pages/page-83.webp",
+      "verification": "verified",
+      "verificationNote": "Conversation track 43, the printed answer prompts, speaking model, and ㅢ pronunciation note/examples checked. Tracks 43–44 are unavailable as recordings.",
+      "blocks": [
+        {
+          "id": "conversation-actions-now",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 83,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 43,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 43 but contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "진수",
+              "lines": [
+                {
+                  "korean": "다라 씨는 뭐 해요?",
+                  "sourceEnglish": "What is Dara doing?",
+                  "learnerTamil": "தாரா என்ன செய்கிறார்?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "다라 씨는 요리해요.",
+                  "sourceEnglish": "Dara is cooking.",
+                  "learnerTamil": "தாரா சமைக்கிறார்."
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "lines": [
+                {
+                  "korean": "닛찬난 씨도 요리해요?",
+                  "sourceEnglish": "Is Nitchanan also cooking?",
+                  "learnerTamil": "நிட்சனனும் சமைக்கிறாரா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "아니요, 닛찬난 씨는 운동해요.",
+                  "sourceEnglish": "No, Nitchanan is exercising.",
+                  "learnerTamil": "இல்லை, நிட்சனன் உடற்பயிற்சி செய்கிறார்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conversation-actions-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 83,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "actions-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "actions-answer-me-1",
+                  "prompt": {
+                    "korean": "다라 씨는 뭐 해요?",
+                    "sourceEnglish": "What is Dara doing?",
+                    "learnerTamil": "தாரா என்ன செய்கிறார்?"
+                  }
+                },
+                {
+                  "id": "actions-answer-me-2",
+                  "prompt": {
+                    "korean": "닛찬난 씨는 운동해요?",
+                    "sourceEnglish": "Is Nitchanan exercising?",
+                    "learnerTamil": "நிட்சனன் உடற்பயிற்சி செய்கிறாரா?"
+                  }
+                }
+              ],
+              "note": "The source leaves the response space blank; no answer is supplied."
+            }
+          ]
+        },
+        {
+          "id": "conversation-actions-speaking-model",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 83,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 유진 씨는 뭐 해요?",
+              "learnerEnglish": "A: What is Yujin doing?",
+              "learnerTamil": "அ: யூஜின் என்ன செய்கிறார்?"
+            },
+            {
+              "korean": "나: 유진 씨는 공부해요.",
+              "learnerEnglish": "B: Yujin is studying.",
+              "learnerTamil": "ஆ: யூஜின் படிக்கிறார்."
+            },
+            {
+              "korean": "가: 마두 씨는 뭐 해요?",
+              "learnerEnglish": "A: What is Madu doing?",
+              "learnerTamil": "அ: மாது என்ன செய்கிறார்?"
+            },
+            {
+              "korean": "나: 마두 씨는 일해요.",
+              "learnerEnglish": "B: Madu is working.",
+              "learnerTamil": "ஆ: மாது வேலை செய்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "actions-guided-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "공부하다 · 일하다",
+                  "learnerEnglish": "to study · to work",
+                  "learnerTamil": "படித்தல் · வேலை செய்தல்"
+                },
+                {
+                  "korean": "요리하다 · 쉬다",
+                  "learnerEnglish": "to cook · to take a break",
+                  "learnerTamil": "சமைத்தல் · ஓய்வெடுத்தல்"
+                }
+              ],
+              "note": "The printed model is preserved; the expression cues are supplied for open speaking practice."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-eui",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 ㅢ",
+            "sourceEnglish": "PRONUNCIATION · ㅢ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 83,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 44,
+            "status": "unavailable",
+            "note": "The printed pronunciation track 44 is not included as playable audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅢ’는 낱말의 첫음절에서 [의]로 발음한다. 그러나 자음을 첫소리로 가지고 있는 음절의 ‘ㅢ’는 [이]로 발음한다.",
+              "sourceEnglish": "‘ㅢ’ is pronounced as [ui] in the first syllable of a word, but in syllables where it is preceded by a consonant, it is pronounced as [i].",
+              "learnerTamil": "‘ㅢ’ ஒரு சொல்லின் முதல் அசையில் [ui] என ஒலிக்கும். ஆனால் மெய்யெழுத்தால் தொடங்கும் அசையில் வரும் ‘ㅢ’ [i] என ஒலிக்கும்."
+            },
+            {
+              "korean": "(1) 의자 · 의미 · 의지",
+              "learnerEnglish": "(1) chair · meaning · will/intention",
+              "learnerTamil": "(1) நாற்காலி · பொருள் · மனஉறுதி"
+            },
+            {
+              "korean": "(2) 희망 · 흰색 · 띄어쓰기",
+              "learnerEnglish": "(2) hope · white color · word spacing",
+              "learnerTamil": "(2) நம்பிக்கை · வெள்ளை நிறம் · சொற்களுக்கிடையிலான இடைவெளி"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 84,
+      "title": {
+        "korean": "일상 관련 명사",
+        "sourceEnglish": "Everyday Life Nouns"
+      },
+      "image": "/images/chapter-04/source-pages/page-84.webp",
+      "verification": "verified",
+      "verificationNote": "All 12 noun glosses, four verb-group labels, two time words, blank fill-in activity, and printed vowel-contraction tip checked.",
+      "blocks": [
+        {
+          "id": "everyday-nouns-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 2 · 일상 관련 명사",
+            "sourceEnglish": "VOCABULARY 2 · Everyday Life Nouns"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 84,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch04-v016",
+            "ch04-v017",
+            "ch04-v018",
+            "ch04-v019",
+            "ch04-v020",
+            "ch04-v021",
+            "ch04-v022",
+            "ch04-v023",
+            "ch04-v024",
+            "ch04-v025",
+            "ch04-v026",
+            "ch04-v027"
+          ]
+        },
+        {
+          "id": "everyday-object-verbs",
+          "kind": "related-words",
+          "title": {
+            "korean": "먹다 · 마시다 · 보다 · 읽다",
+            "sourceEnglish": "to eat · to drink · to watch · to read"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 84,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch04-v012",
+            "ch04-v013",
+            "ch04-v014",
+            "ch04-v015"
+          ]
+        },
+        {
+          "id": "time-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "지금 · 오늘",
+            "sourceEnglish": "now · today"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 84,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch04-v028",
+            "ch04-v029"
+          ]
+        },
+        {
+          "id": "noun-verb-fill-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "빈칸에 들어갈 말로 알맞은 것을 쓰세요.",
+            "sourceEnglish": "Fill in the blanks with the correct words."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 84,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "noun-verb-fill",
+              "kind": "writing",
+              "instructions": {
+                "korean": "빈칸에 들어갈 말로 알맞은 것을 쓰세요.",
+                "sourceEnglish": "Fill in the blanks with the correct words.",
+                "learnerTamil": "காலியிடங்களில் பொருத்தமான சொற்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "읽어요: 책 · ______ · ______",
+                  "learnerEnglish": "read: book · blank · blank",
+                  "learnerTamil": "வாசி: புத்தகம் · காலி · காலி"
+                },
+                {
+                  "korean": "먹어요: 밥 · ______ · ______",
+                  "learnerEnglish": "eat: rice · blank · blank",
+                  "learnerTamil": "சாப்பிடு: சோறு · காலி · காலி"
+                },
+                {
+                  "korean": "마셔요: 커피 · ______ · ______",
+                  "learnerEnglish": "drink: coffee · blank · blank",
+                  "learnerTamil": "குடி: காபி · காலி · காலி"
+                },
+                {
+                  "korean": "봐요: 영화 · ______ · ______",
+                  "learnerEnglish": "watch: movie · blank · blank",
+                  "learnerTamil": "பார்: திரைப்படம் · காலி · காலி"
+                }
+              ],
+              "note": "The source prints one example under each verb and leaves the remaining boxes empty."
+            }
+          ]
+        },
+        {
+          "id": "vowel-contraction-note",
+          "kind": "grammar",
+          "title": {
+            "learnerEnglish": "Learner note · Vowel contraction with -아요/어요"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 84,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "모음으로 끝나는 용언들은 ‘-아요/어요’가 붙을 때 ‘-아/어’가 탈락하거나 어간의 마지막 모음과 ‘-아/어’가 하나의 모음으로 축약되기도 한다.",
+              "sourceEnglish": "When combining ‘-아요/어요’ with verbs or adjectives ending with a vowel, ‘-아/어’ is sometimes omitted or combines with the last vowel of the verb or adjective stem into a single vowel.",
+              "learnerTamil": "உயிரில் முடியும் வினைச்சொற்கள் அல்லது பெயரடைகளுடன் ‘-아요/어요’ சேரும்போது, ‘-아/어’ விடுபடலாம் அல்லது வேரின் கடைசி உயிருடன் சேர்ந்து ஒரே உயிராகச் சுருங்கலாம்."
+            },
+            {
+              "korean": "ㅏ+ㅏ→ㅏ · ㅓ+ㅓ→ㅓ · ㅗ+ㅏ→ㅘ · ㅜ+ㅓ→ㅝ · ㅣ+ㅓ→ㅕ",
+              "learnerTamil": "உயிர் சேர்க்கைச் சுருக்கங்கள்: ㅏ+ㅏ→ㅏ · ㅓ+ㅓ→ㅓ · ㅗ+ㅏ→ㅘ · ㅜ+ㅓ→ㅝ · ㅣ+ㅓ→ㅕ"
+            },
+            {
+              "korean": "예: 자다 → 자+아요 → 자요 · 마시다 → 마시+어요 → 마셔요",
+              "learnerEnglish": "Examples: 자다 → 자요 · 마시다 → 마셔요.",
+              "learnerTamil": "எடுத்துக்காட்டுகள்: 자다 → 자요 · 마시다 → 마셔요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 85,
+      "title": {
+        "korean": "을/를"
+      },
+      "image": "/images/chapter-04/source-pages/page-85.webp",
+      "verification": "verified",
+      "verificationNote": "The 을/를 rule, 받침 table, action-noun + 하다 tip, examples and two practice activities checked. Blanks remain unfilled.",
+      "blocks": [
+        {
+          "id": "grammar-object-particle",
+          "kind": "grammar",
+          "title": {
+            "korean": "을/를"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 85,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘을/를’은 명사와 결합하여 문장의 목적어임을 나타낸다.",
+              "sourceEnglish": "‘을/를’ combines with a noun to show the object of a sentence.",
+              "learnerTamil": "‘을/를’ பெயர்ச்சொல்லுடன் சேர்ந்து, அது வாக்கியத்தின் செயப்படுபொருள் என்பதைச் சுட்டுகிறது."
+            },
+            {
+              "korean": "받침 ○ → 을 · 밥을",
+              "learnerEnglish": "Nouns ending in a final consonant take 을: 밥을.",
+              "learnerTamil": "பெயர்ச்சொல் 받침-இல் முடிந்தால் 을 சேர்க்கவும்: 밥을."
+            },
+            {
+              "korean": "받침 × → 를 · 사과를",
+              "learnerEnglish": "Nouns without a final consonant take 를: 사과를.",
+              "learnerTamil": "பெயர்ச்சொல் 받침 இல்லாமல் முடிந்தால் 를 சேர்க்கவும்: 사과를."
+            },
+            {
+              "korean": "‘동작 명사+-하다’ 용언은 의미 변화 없이 ‘동작 명사+을/를 하다’의 형태로 사용할 수 있다.",
+              "sourceEnglish": "The verb form ‘(action noun)+ -하다’ can be used as ‘(action noun)+을/를 하다’ without changing the meaning.",
+              "learnerTamil": "செயலைக் குறிக்கும் பெயர்ச்சொல் + 하다 என்ற வினையை, அதே பொருளில் பெயர்ச்சொல் + 을/를 + 하다 என்றும் பயன்படுத்தலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "왕민 씨는 밥을 먹어요.",
+              "learnerEnglish": "Wangmin eats rice.",
+              "learnerTamil": "வாங்மின் சோறு சாப்பிடுகிறார்."
+            },
+            {
+              "korean": "자야 씨는 지금 책을 읽어요.",
+              "learnerEnglish": "Jaya is reading a book now.",
+              "learnerTamil": "ஜயா இப்போது புத்தகம் வாசிக்கிறார்."
+            },
+            {
+              "korean": "민민아웅 씨는 오늘 영화를 봐요.",
+              "learnerEnglish": "Min Min Aung is watching a movie today.",
+              "learnerTamil": "மின்மின் ஆங் இன்று திரைப்படம் பார்க்கிறார்."
+            },
+            {
+              "korean": "운동해요 → 운동을 해요 · 전화해요 → 전화를 해요.",
+              "learnerTamil": "பொருள் மாறாமல் இவ்வாறு கூறலாம்: 운동해요 → 운동을 해요 · 전화해요 → 전화를 해요."
+            }
+          ]
+        },
+        {
+          "id": "object-particle-word-bank-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 85,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "object-particle-fill",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "பொருத்தமானவற்றைத் தேர்ந்து வாக்கியங்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "신문 · 물 · 책 · 밥 · 주스 · 텔레비전",
+                  "learnerTamil": "செய்தித்தாள் · தண்ணீர் · புத்தகம் · சோறு · பழச்சாறு · தொலைக்காட்சி"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "object-particle-fill-1",
+                  "prompt": {
+                    "korean": "(1) ____________________ (을 / 를) 봐요.",
+                    "learnerTamil": "(1) ____________________ (을 / 를) பார்க்கிறேன்."
+                  }
+                },
+                {
+                  "id": "object-particle-fill-2",
+                  "prompt": {
+                    "korean": "(2) ____________________ (을 / 를) 읽어요.",
+                    "learnerTamil": "(2) ____________________ (을 / 를) வாசிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "object-particle-fill-3",
+                  "prompt": {
+                    "korean": "(3) ____________________ (을 / 를) 읽어요.",
+                    "learnerTamil": "(3) ____________________ (을 / 를) வாசிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "object-particle-fill-4",
+                  "prompt": {
+                    "korean": "(4) ____________________ (을 / 를) 마셔요.",
+                    "learnerTamil": "(4) ____________________ (을 / 를) குடிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "object-particle-fill-5",
+                  "prompt": {
+                    "korean": "(5) ____________________ (을 / 를) 마셔요.",
+                    "learnerTamil": "(5) ____________________ (을 / 를) குடிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "object-particle-fill-6",
+                  "prompt": {
+                    "korean": "(6) ____________________ (을 / 를) 먹어요.",
+                    "learnerTamil": "(6) ____________________ (을 / 를) சாப்பிடுகிறேன்."
+                  }
+                }
+              ],
+              "note": "The printed word bank and six blank prompts are preserved; no choices are inserted into the blanks."
+            }
+          ]
+        },
+        {
+          "id": "object-particle-speaking-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "대화해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 85,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] (빵) 가: 왕민 씨, 지금 뭐 해요?",
+              "learnerEnglish": "Example cue: bread. A: Wangmin, what are you doing now?",
+              "learnerTamil": "எடுத்துக்காட்டு குறிப்பு: ரொட்டி. அ: வாங்மின், இப்போது என்ன செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 빵을 먹어요.",
+              "learnerEnglish": "B: I am eating bread.",
+              "learnerTamil": "ஆ: ரொட்டி சாப்பிடுகிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "object-particle-picture-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "물 · 책 · 과자 · 영화 · 커피 · 사과 · 신문 · 우유",
+                  "learnerTamil": "தண்ணீர் · புத்தகம் · சிற்றுண்டி · திரைப்படம் · காபி · ஆப்பிள் · செய்தித்தாள் · பால்"
+                }
+              ],
+              "note": "The eight source cues are listed without completed dialogue responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 86,
+      "title": {
+        "korean": "대화 2",
+        "sourceEnglish": "CONVERSATION 2"
+      },
+      "image": "/images/chapter-04/source-pages/page-86.webp",
+      "verification": "verified",
+      "verificationNote": "Conversation 2, its unanswered comprehension questions, speaking model, and useful expression 어서 오세요 checked. Tracks 45–46 are unavailable as recordings.",
+      "blocks": [
+        {
+          "id": "conversation-what-are-you-doing",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 86,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 45,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 45 but does not include a playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 지금 뭐 해요?",
+                  "sourceEnglish": "Wangmin, what are you doing now?",
+                  "learnerTamil": "வாங்மின், இப்போது என்ன செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "저는 텔레비전을 봐요.",
+                  "sourceEnglish": "I'm watching TV.",
+                  "learnerTamil": "நான் தொலைக்காட்சி பார்க்கிறேன்."
+                },
+                {
+                  "korean": "프엉 씨도 지금 텔레비전을 봐요?",
+                  "sourceEnglish": "Are you also watching TV?",
+                  "learnerTamil": "புவாங், நீங்களும் இப்போது தொலைக்காட்சி பார்க்கிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "아니요. 저는 밥을 먹어요.",
+                  "sourceEnglish": "No, I'm eating.",
+                  "learnerTamil": "இல்லை. நான் சாப்பிட்டுக்கொண்டிருக்கிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conversation-what-are-you-doing-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 86,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "conversation-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "conversation-answer-me-1",
+                  "prompt": {
+                    "korean": "왕민 씨는 지금 뭐 해요?",
+                    "sourceEnglish": "What is Wangmin doing now?",
+                    "learnerTamil": "வாங்மின் இப்போது என்ன செய்கிறார்?"
+                  }
+                },
+                {
+                  "id": "conversation-answer-me-2",
+                  "prompt": {
+                    "korean": "프엉 씨는 지금 텔레비전을 봐요?",
+                    "sourceEnglish": "Is Phuong watching TV now?",
+                    "learnerTamil": "புவாங் இப்போது தொலைக்காட்சி பார்க்கிறாரா?"
+                  }
+                }
+              ],
+              "note": "The answer area is blank in the supplied source."
+            }
+          ]
+        },
+        {
+          "id": "conversation-object-speaking-model",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 86,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 자하라 씨, 지금 뭐 해요?",
+              "learnerEnglish": "A: Zahara, what are you doing now?",
+              "learnerTamil": "அ: ஜஹாரா, இப்போது என்ன செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 저는 책을 읽어요.",
+              "learnerEnglish": "B: I am reading a book.",
+              "learnerTamil": "ஆ: நான் புத்தகம் வாசிக்கிறேன்."
+            },
+            {
+              "korean": "진수 씨는 뭐 해요?",
+              "learnerEnglish": "What is Jinsu doing?",
+              "learnerTamil": "ஜின்சு என்ன செய்கிறார்?"
+            },
+            {
+              "korean": "가: 저는 지금 커피를 마셔요.",
+              "learnerEnglish": "A: I am drinking coffee now.",
+              "learnerTamil": "அ: நான் இப்போது காபி குடிக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "conversation-object-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "책을 읽다 · 커피를 마시다",
+                  "learnerEnglish": "read a book · drink coffee",
+                  "learnerTamil": "புத்தகம் வாசி · காபி குடி"
+                },
+                {
+                  "korean": "사과를 먹다 · 영화를 보다",
+                  "learnerEnglish": "eat an apple · watch a movie",
+                  "learnerTamil": "ஆப்பிள் சாப்பிடு · திரைப்படம் பார்"
+                }
+              ],
+              "note": "Printed model lines and expression cues are retained; no additional textbook answer is added."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-welcome",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 어서 오세요.",
+            "sourceEnglish": "USEFUL EXPRESSION · Welcome."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 86,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 46,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 46 but contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "어서 오세요. 뭐 찾으세요?",
+                  "sourceEnglish": "Welcome. What are you looking for?",
+                  "learnerTamil": "வரவேற்கிறோம். என்ன தேடுகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "주스 한 병 주세요.",
+                  "sourceEnglish": "Can I have a bottle of juice please?",
+                  "learnerTamil": "ஒரு பாட்டில் பழச்சாறு தர முடியுமா?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 87,
+      "title": {
+        "korean": "한국의 좌식 문화",
+        "sourceEnglish": "Korea's Floor-sitting Culture"
+      },
+      "image": "/images/chapter-04/source-pages/page-87.webp",
+      "verification": "verified",
+      "verificationNote": "Both Korean/English culture paragraphs and all three unchecked self-assessment statements checked. Checkboxes remain unmarked.",
+      "blocks": [
+        {
+          "id": "culture-floor-sitting-ondol",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 좌식 문화",
+            "sourceEnglish": "Korea's Floor-sitting Culture"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 87,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국인들은 방이나 마루의 바닥에 앉아서 식사를 하거나 휴식을 취하는 좌식 문화를 가지고 있습니다. 이러한 좌식 문화는 가족이나 가까운 친구들끼리 함께 소통하고 유대감을 형성하는 데 도움을 줍니다. 좌식 문화로 인해 한국 사람들은 대부분 집안에서 신발을 벗고 생활하며, 바닥에 앉아서 식사를 하는 식당도 쉽게 볼 수 있습니다.",
+              "sourceEnglish": "Koreans have a floor-sitting culture where they sit on the floor in rooms or on the floors in communal spaces to eat or relax. This culture helps foster communication and bonding among family members or close friends. Due to this culture, Koreans usually take off their shoes at home, and you can easily find restaurants where people sit on the floor to eat.",
+              "learnerTamil": "கொரியர்கள் அறைகளிலோ பொதுவிடங்களின் தரையிலோ அமர்ந்து உணவருந்தவும் ஓய்வெடுக்கவும் பழகிய தரையில் அமரும் கலாச்சாரத்தைக் கொண்டுள்ளனர். இந்தப் பழக்கம் குடும்பத்தினரும் நெருங்கிய நண்பர்களும் ஒன்றாகப் பேசவும் பிணைப்பை உருவாக்கவும் உதவுகிறது. இதனால் கொரியர்கள் பொதுவாக வீட்டில் காலணிகளை கழற்றி வாழ்கிறார்கள்; தரையில் அமர்ந்து உணவருந்தும் உணவகங்களையும் எளிதில் காணலாம்."
+            },
+            {
+              "korean": "좌식 문화가 현대에도 지속되는 이유는 한국의 전통 난방 방식인 ‘온돌’의 영향 때문이라고 합니다. 온돌은 바닥을 따뜻하게 하는 한국의 전통 난방 시스템으로, 여러 가구가 모여 사는 아파트에서도 파이프를 바닥에 깔아 뜨거운 물을 순환시키는 방식으로 사용됩니다. 밖에서는 주로 소파나 의자에 앉아 생활하는 젊은 사람들도 집안에서는 자주 따뜻한 바닥에 앉아 TV를 보거나 쉬기도 합니다.",
+              "sourceEnglish": "The reason this floor-sitting culture continues into modern times is due to ‘ondol’. Ondol is a traditional Korean heating system that warms the floor. It is also used in apartments where many households live together by laying pipes in the floor to circulate hot water. Outside, young people usually sit on sofas or chairs, but at home, they often sit on the warm floor to watch TV or relax.",
+              "learnerTamil": "இந்த தரையில் அமரும் கலாச்சாரம் இன்றும் தொடர்வதற்கு ‘ஒண்டோல்’ எனும் பாரம்பரிய கொரிய வெப்பமூட்டும் முறையின் தாக்கமே காரணம். ஒண்டோல் தரையைச் சூடாக்குகிறது. பல குடும்பங்கள் வசிக்கும் அடுக்குமாடிக் குடியிருப்புகளிலும் தரையின் கீழ் குழாய்கள் அமைத்து சூடான நீரைச் சுழற்றும் முறையில் இது பயன்படுத்தப்படுகிறது. வெளியே இளைஞர்கள் பெரும்பாலும் சோபா அல்லது நாற்காலியில் அமர்ந்தாலும், வீட்டில் வெப்பமான தரையில் அமர்ந்து தொலைக்காட்சி பார்ப்பதோ ஓய்வெடுப்பதோ வழக்கம்."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "SELF-ASSESSMENT"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 87,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "지금 하고 있는 일을 말할 수 있다.",
+              "sourceEnglish": "I can talk about what somebody is doing now.",
+              "learnerTamil": "இப்போது ஒருவர் என்ன செய்கிறார் என்று சொல்ல முடியும்."
+            },
+            {
+              "korean": "동작 및 사물에 관한 어휘들을 말할 수 있다.",
+              "sourceEnglish": "I can name verbs and objects related to actions.",
+              "learnerTamil": "செயல்களுடன் தொடர்புடைய வினைச்சொற்களையும் பொருட்களையும் பெயரிட முடியும்."
+            },
+            {
+              "korean": "무엇을 하는지 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer what somebody is doing.",
+              "learnerTamil": "ஒருவர் என்ன செய்கிறார் என்று கேட்டு பதிலளிக்க முடியும்."
+            }
+          ],
+          "selfAssessmentIds": [
+            "talk-about-actions",
+            "name-action-vocabulary",
+            "ask-about-actions"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 88,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING"
+      },
+      "image": "/images/chapter-04/source-pages/page-88.webp",
+      "verification": "verified",
+      "verificationNote": "The complete reading instructions, pictured prompts, underlined-sentence choices, ondol passage, and all answer options checked. No answer is marked.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 · EPS-TOPIK",
+            "sourceEnglish": "READING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 88,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-match",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "[1–2] Choose the picture related to each statement.",
+                "learnerTamil": "[1–2] ஒவ்வொரு கூற்றுக்கும் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-picture-1",
+                  "prompt": {
+                    "korean": "1. 요리를 하고 있습니다.",
+                    "learnerEnglish": "Someone is cooking.",
+                    "learnerTamil": "1. ஒருவர் சமைத்துக்கொண்டிருக்கிறார்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-picture-1-1",
+                      "text": {
+                        "learnerEnglish": "① Picture: a person using a machine at a counter.",
+                        "learnerTamil": "① படம்: ஒருவர் மேசையருகே இயந்திரத்தைப் பயன்படுத்துகிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-2",
+                      "text": {
+                        "learnerEnglish": "② Picture: a person cooking at a stove.",
+                        "learnerTamil": "② படம்: ஒருவர் அடுப்பில் சமைக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-3",
+                      "text": {
+                        "learnerEnglish": "③ Picture: a person reading a book.",
+                        "learnerTamil": "③ படம்: ஒருவர் புத்தகம் வாசிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-4",
+                      "text": {
+                        "learnerEnglish": "④ Picture: a person vacuuming.",
+                        "learnerTamil": "④ படம்: ஒருவர் தூசி உறிஞ்சியால் சுத்தம் செய்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-picture-2",
+                  "prompt": {
+                    "korean": "2. 공부를 하고 있습니다.",
+                    "learnerEnglish": "Someone is studying.",
+                    "learnerTamil": "2. ஒருவர் படித்துக்கொண்டிருக்கிறார்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-picture-2-1",
+                      "text": {
+                        "learnerEnglish": "① Picture: a customer shopping for clothes.",
+                        "learnerTamil": "① படம்: ஒருவர் ஆடைகள் வாங்குகிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-2",
+                      "text": {
+                        "learnerEnglish": "② Picture: a person drinking coffee.",
+                        "learnerTamil": "② படம்: ஒருவர் காபி குடிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-3",
+                      "text": {
+                        "learnerEnglish": "③ Picture: a person working at a computer.",
+                        "learnerTamil": "③ படம்: ஒருவர் கணினியில் வேலை செய்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-4",
+                      "text": {
+                        "learnerEnglish": "④ Picture: a person writing in a book.",
+                        "learnerTamil": "④ படம்: ஒருவர் புத்தகத்தில் எழுதுகிறார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The picture descriptions are supplementary visual descriptions; all four source illustrations remain visible in the original page scan. No choice is selected."
+            },
+            {
+              "id": "reading-correct-sentence",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "[3–4] Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "[3–4] அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-correct-sentence-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3. Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "3. அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-correct-sentence-3-1",
+                      "text": {
+                        "korean": "① 책이 읽어요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-3-2",
+                      "text": {
+                        "korean": "② 물을 마셔요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-3-3",
+                      "text": {
+                        "korean": "③ 전화에 해요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-3-4",
+                      "text": {
+                        "korean": "④ 신문는 봐요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-correct-sentence-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4. Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "4. அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-correct-sentence-4-1",
+                      "text": {
+                        "korean": "① 운동을 하요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-4-2",
+                      "text": {
+                        "korean": "② 회사에 가아요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-4-3",
+                      "text": {
+                        "korean": "③ 커피를 마셔요."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-sentence-4-4",
+                      "text": {
+                        "korean": "④ 텔레비전을 봐요."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Underlines are visible in the source scan; text underlining is not represented in this sidecar. All options remain unmarked."
+            },
+            {
+              "id": "reading-ondol-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the passage and choose the statement that matches its content.",
+                "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-ondol-question-5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "5. Which statement matches the passage?",
+                    "learnerTamil": "5. உரையுடன் எந்தக் கூற்று பொருந்துகிறது?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한국인들은 대부분 집안에서 신발을 벗고 생활하며 바닥에 앉아서 식사를 하거나 TV를 보기도 합니다. 이러한 좌식 문화는 바닥을 따뜻하게 하는 한국의 전통 난방 방식 때문에 생겨난 것으로 현대에도 지속되고 있습니다. 밖에서는 주로 소파나 의자에 앉아 생활하는 젊은 사람들도 집안에서는 자주 따뜻한 바닥에 앉아 TV를 보거나 쉬기도 합니다.",
+                      "learnerEnglish": "Most Koreans take off their shoes at home and may sit on the floor to eat or watch TV. This floor-sitting culture arose because of Korea’s traditional floor-warming system and continues today. Even young people who usually sit on sofas or chairs outside often sit on the warm floor at home to watch TV or relax.",
+                      "learnerTamil": "பெரும்பாலான கொரியர்கள் வீட்டில் காலணிகளை கழற்றி வாழ்கிறார்கள்; தரையில் அமர்ந்து உணவருந்தவோ தொலைக்காட்சி பார்க்கவோ செய்கிறார்கள். தரையைச் சூடாக்கும் பாரம்பரிய கொரிய வெப்பமூட்டும் முறையால் உருவான இந்த கலாச்சாரம் இன்றும் தொடர்கிறது. வெளியே சோபா அல்லது நாற்காலியில் அமரும் இளைஞர்களும் வீட்டில் வெப்பமான தரையில் அமர்ந்து தொலைக்காட்சி பார்க்கவோ ஓய்வெடுக்கவோ செய்கிறார்கள்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-ondol-5-1",
+                      "text": {
+                        "korean": "① 좌식 문화는 한국의 전통 생활 방식입니다.",
+                        "learnerEnglish": "① Floor-sitting culture is a traditional Korean way of life.",
+                        "learnerTamil": "① தரையில் அமரும் கலாச்சாரம் கொரியாவின் பாரம்பரிய வாழ்க்கை முறையாகும்."
+                      }
+                    },
+                    {
+                      "id": "reading-ondol-5-2",
+                      "text": {
+                        "korean": "② 한국인들은 집안에서 신발을 신고 생활합니다.",
+                        "learnerEnglish": "② Koreans wear shoes inside their homes.",
+                        "learnerTamil": "② கொரியர்கள் வீட்டுக்குள் காலணிகளை அணிந்து வாழ்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-ondol-5-3",
+                      "text": {
+                        "korean": "③ 한국인들은 바닥에 앉아서 식사하지 않습니다.",
+                        "learnerEnglish": "③ Koreans do not sit on the floor to eat.",
+                        "learnerTamil": "③ கொரியர்கள் தரையில் அமர்ந்து உணவருந்துவதில்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-ondol-5-4",
+                      "text": {
+                        "korean": "④ 젊은 사람들은 좌식 문화에 익숙하지 않습니다.",
+                        "learnerEnglish": "④ Young people are not accustomed to floor-sitting culture.",
+                        "learnerTamil": "④ இளைஞர்களுக்கு தரையில் அமரும் கலாச்சாரம் பழக்கமில்லை."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The passage and four printed choices are transcribed without selecting an answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 89,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING"
+      },
+      "image": "/images/chapter-04/source-pages/page-89.webp",
+      "verification": "verified",
+      "verificationNote": "Track 47 listening prompts, all options, and the printed script checked. Original audio is unavailable; no answers are selected.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 · EPS-TOPIK",
+            "sourceEnglish": "LISTENING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 89,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 47,
+            "status": "unavailable",
+            "note": "Track 47 is printed on the page, but the supplied PDF contains no playable audio."
+          },
+          "activities": [
+            {
+              "id": "listening-object-blank",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 빈칸에 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose the word that fits in the blank.",
+                "learnerTamil": "கேட்டு, காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-object-blank-1",
+                  "prompt": {
+                    "korean": "1. 이것은 □입니다.",
+                    "learnerEnglish": "1. This is a _____.",
+                    "learnerTamil": "1. இது ஒரு _____."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-object-blank-1-1",
+                      "text": {
+                        "korean": "① 사과",
+                        "learnerEnglish": "① apple",
+                        "learnerTamil": "① ஆப்பிள்"
+                      }
+                    },
+                    {
+                      "id": "listening-object-blank-1-2",
+                      "text": {
+                        "korean": "② 바지",
+                        "learnerEnglish": "② trousers",
+                        "learnerTamil": "② கால்சட்டை"
+                      }
+                    },
+                    {
+                      "id": "listening-object-blank-1-3",
+                      "text": {
+                        "korean": "③ 과자",
+                        "learnerEnglish": "③ snack",
+                        "learnerTamil": "③ சிற்றுண்டி"
+                      }
+                    },
+                    {
+                      "id": "listening-object-blank-1-4",
+                      "text": {
+                        "korean": "④ 소파",
+                        "learnerEnglish": "④ sofa",
+                        "learnerTamil": "④ சோபா"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Track 47 is unavailable; all four printed choices are retained and unmarked."
+            },
+            {
+              "id": "listening-picture-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "[2–3] Listen and choose the picture related to the content.",
+                "learnerTamil": "[2–3] கேட்டு, உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-picture-2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "2. Choose the related picture.",
+                    "learnerTamil": "2. தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-picture-2-1",
+                      "text": {
+                        "learnerEnglish": "① Picture: a person sleeping in bed.",
+                        "learnerTamil": "① படம்: ஒருவர் படுக்கையில் தூங்குகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-2-2",
+                      "text": {
+                        "learnerEnglish": "② Picture: a person seated at a table with a drink.",
+                        "learnerTamil": "② படம்: ஒருவர் மேசையில் அமர்ந்து பானம் அருந்துகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-2-3",
+                      "text": {
+                        "learnerEnglish": "③ Picture: a person exercising outdoors.",
+                        "learnerTamil": "③ படம்: ஒருவர் வெளியே உடற்பயிற்சி செய்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-2-4",
+                      "text": {
+                        "learnerEnglish": "④ Picture: a person working at a counter.",
+                        "learnerTamil": "④ படம்: ஒருவர் கவுண்டரில் வேலை செய்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-picture-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3. Choose the related picture.",
+                    "learnerTamil": "3. தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-picture-3-1",
+                      "text": {
+                        "learnerEnglish": "① Picture: a person taking a break at a table.",
+                        "learnerTamil": "① படம்: ஒருவர் மேசையில் ஓய்வெடுக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-3-2",
+                      "text": {
+                        "learnerEnglish": "② Picture: a person watching television.",
+                        "learnerTamil": "② படம்: ஒருவர் தொலைக்காட்சி பார்க்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-3-3",
+                      "text": {
+                        "learnerEnglish": "③ Picture: a person making a phone call.",
+                        "learnerTamil": "③ படம்: ஒருவர் தொலைபேசியில் பேசுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-picture-3-4",
+                      "text": {
+                        "learnerEnglish": "④ Picture: a person washing dishes.",
+                        "learnerTamil": "④ படம்: ஒருவர் பாத்திரங்களை கழுவுகிறார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Visual descriptions are supplementary; all original picture options remain available in the page scan and are not selected."
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[4–5] Listen and choose the response that fits each question.",
+                "learnerTamil": "[4–5] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4. Choose the appropriate response.",
+                    "learnerTamil": "4. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-4-1",
+                      "text": {
+                        "korean": "① 네, 주스를 사요.",
+                        "learnerEnglish": "① Yes, I buy juice.",
+                        "learnerTamil": "① ஆம், நான் பழச்சாறு வாங்குகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-2",
+                      "text": {
+                        "korean": "② 네, 주스가 없어요.",
+                        "learnerEnglish": "② Yes, there is no juice.",
+                        "learnerTamil": "② ஆம், பழச்சாறு இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-3",
+                      "text": {
+                        "korean": "③ 아니요, 주스예요.",
+                        "learnerEnglish": "③ No, it is juice.",
+                        "learnerTamil": "③ இல்லை, அது பழச்சாறு."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-4",
+                      "text": {
+                        "korean": "④ 아니요, 주스를 안 마셔요.",
+                        "learnerEnglish": "④ No, I do not drink juice.",
+                        "learnerTamil": "④ இல்லை, நான் பழச்சாறு குடிப்பதில்லை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-response-5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "5. Choose the appropriate response.",
+                    "learnerTamil": "5. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-5-1",
+                      "text": {
+                        "korean": "① 유진 씨예요.",
+                        "learnerEnglish": "① It is Yujin.",
+                        "learnerTamil": "① அது யூஜின்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-5-2",
+                      "text": {
+                        "korean": "② 영화를 봐요.",
+                        "learnerEnglish": "② I watch a movie.",
+                        "learnerTamil": "② நான் திரைப்படம் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-5-3",
+                      "text": {
+                        "korean": "③ 회사에 안 가요.",
+                        "learnerEnglish": "③ I do not go to the company.",
+                        "learnerTamil": "③ நான் நிறுவனத்திற்குச் செல்வதில்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-response-5-4",
+                      "text": {
+                        "korean": "④ 유진 씨를 만나요.",
+                        "learnerEnglish": "④ I meet Yujin.",
+                        "learnerTamil": "④ நான் யூஜினைச் சந்திக்கிறேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The five source listening prompts/choices remain unmarked. Track 47 has no supplied playable recording."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 지문",
+            "sourceEnglish": "Printed listening script"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 89,
+            "verification": "verified",
+            "note": "This is the printed script only; the corresponding audio was not supplied."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 이것은 사과입니다.",
+              "learnerEnglish": "1. Man: This is an apple.",
+              "learnerTamil": "1. ஆண்: இது ஒரு ஆப்பிள்."
+            },
+            {
+              "korean": "2. 여: 지금 뭐 해요? · 남: 운동해요.",
+              "learnerEnglish": "2. Woman: What are you doing now? · Man: I am exercising.",
+              "learnerTamil": "2. பெண்: இப்போது என்ன செய்கிறீர்கள்? · ஆண்: உடற்பயிற்சி செய்கிறேன்."
+            },
+            {
+              "korean": "3. 여: 지금 뭐 해요? · 남: 텔레비전을 봐요.",
+              "learnerEnglish": "3. Woman: What are you doing now? · Man: I am watching TV.",
+              "learnerTamil": "3. பெண்: இப்போது என்ன செய்கிறீர்கள்? · ஆண்: தொலைக்காட்சி பார்க்கிறேன்."
+            },
+            {
+              "korean": "4. 남: 주스를 마셔요?",
+              "learnerEnglish": "4. Man: Are you drinking juice?",
+              "learnerTamil": "4. ஆண்: பழச்சாறு குடிக்கிறீர்களா?"
+            },
+            {
+              "korean": "5. 남: 유진 씨는 뭐 해요?",
+              "learnerEnglish": "5. Man: What is Yujin doing?",
+              "learnerTamil": "5. ஆண்: யூஜின் என்ன செய்கிறார்?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

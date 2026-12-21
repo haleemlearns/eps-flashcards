@@ -1,0 +1,1901 @@
+{
+  "chapter": 5,
+  "sourceFile": "5.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were visually reviewed and mapped in order to printed pages 90–99. Source Korean and printed English are distinguished from supplementary English/Tamil learner support.",
+  "limitations": [
+    "The PDF references original audio tracks 48–52 but contains no playable recordings. The tracks remain marked unavailable; no generated or browser speech is substituted.",
+    "No answer keys are supplied. Reading, listening, writing, speaking, and date/day exercises remain unanswered or unmarked; the printed script’s missing responses for listening items 3 and 4 are not invented.",
+    "Tamil translations and English explanations not printed in the textbook are supplementary learner support, not source text."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 90,
+      "title": {
+        "korean": "날짜와 요일",
+        "sourceEnglish": "Dates and Days of the Week"
+      },
+      "image": "/images/chapter-05/source-pages/page-90.webp",
+      "verification": "verified",
+      "verificationNote": "Chapter title, outline, cover exchange, and both learning objectives checked against PDF p. 1 / printed p. 90.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "날짜와 요일",
+            "sourceEnglish": "Dates and Days of the Week"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 90,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법",
+              "sourceEnglish": "GRAMMAR"
+            },
+            {
+              "korean": "에(시간) · -았/었-"
+            },
+            {
+              "korean": "어휘",
+              "sourceEnglish": "VOCABULARY"
+            },
+            {
+              "korean": "요일 · 날짜 관련 어휘",
+              "sourceEnglish": "Days of the Week · Vocabulary Related to Dates"
+            },
+            {
+              "korean": "문화와 정보",
+              "sourceEnglish": "CULTURE & INFORMATION"
+            },
+            {
+              "korean": "양력과 음력",
+              "sourceEnglish": "Solar and Lunar Calendars"
+            },
+            {
+              "korean": "4월 16일이 무슨 요일이에요?",
+              "learnerEnglish": "What day of the week is April 16?",
+              "learnerTamil": "ஏப்ரல் 16 எந்தக் கிழமை?"
+            },
+            {
+              "korean": "화요일이에요.",
+              "learnerEnglish": "It is Tuesday.",
+              "learnerTamil": "அது செவ்வாய்க்கிழமை."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 90,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "요일을 말할 수 있다.",
+              "sourceEnglish": "Can name the days of the week.",
+              "learnerTamil": "வாரத்தின் நாட்களைப் பெயரிட முடியும்."
+            },
+            {
+              "korean": "날짜를 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer what date it is.",
+              "learnerTamil": "தேதி என்ன என்று கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 91,
+      "title": {
+        "korean": "요일",
+        "sourceEnglish": "Days of the Week"
+      },
+      "image": "/images/chapter-05/source-pages/page-91.webp",
+      "verification": "verified",
+      "verificationNote": "All 13 printed headwords, the 무슨 tip, and two unanswered weekday activities checked against PDF p. 2 / printed p. 91.",
+      "blocks": [
+        {
+          "id": "days-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 1 · 요일",
+            "sourceEnglish": "VOCABULARY 1 · Days of the Week"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 91,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch05-v001",
+            "ch05-v002",
+            "ch05-v003",
+            "ch05-v004",
+            "ch05-v005",
+            "ch05-v006",
+            "ch05-v007",
+            "ch05-v008",
+            "ch05-v009",
+            "ch05-v010",
+            "ch05-v011",
+            "ch05-v012",
+            "ch05-v013"
+          ]
+        },
+        {
+          "id": "question-word-museun",
+          "kind": "related-words",
+          "title": {
+            "korean": "무슨"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 91,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘무슨’은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다.",
+              "sourceEnglish": "‘무슨’ is used before a noun to ask about something related to that noun that is unknown.",
+              "learnerTamil": "‘무슨’ பெயர்ச்சொல்லுக்கு முன் வந்து, அந்தப் பெயர்ச்சொல்லுடன் தொடர்புடைய தெரியாத ஒன்றைப் பற்றிக் கேட்கப் பயன்படுகிறது."
+            },
+            {
+              "korean": "무슨 운동을 좋아해요?",
+              "learnerEnglish": "What kind of exercise do you like?",
+              "learnerTamil": "எந்த வகையான உடற்பயிற்சி உங்களுக்குப் பிடிக்கும்?"
+            },
+            {
+              "korean": "오늘이 무슨 요일이에요?",
+              "learnerEnglish": "What day of the week is today?",
+              "learnerTamil": "இன்று என்ன கிழமை?"
+            }
+          ]
+        },
+        {
+          "id": "weekday-practice-activities",
+          "kind": "activity",
+          "title": {
+            "korean": "요일 연습",
+            "sourceEnglish": "Days-of-the-week practice"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 91,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "weekday-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "일요일 · 쉬다",
+                  "learnerEnglish": "Sunday · take a break",
+                  "learnerTamil": "ஞாயிற்றுக்கிழமை · ஓய்வெடுத்தல்"
+                },
+                {
+                  "korean": "화요일 · 병원에 가다",
+                  "learnerEnglish": "Tuesday · go to the hospital",
+                  "learnerTamil": "செவ்வாய்க்கிழமை · மருத்துவமனைக்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "목요일 · 미용실에 가다",
+                  "learnerEnglish": "Thursday · go to the hair salon",
+                  "learnerTamil": "வியாழக்கிழமை · முடி திருத்தகத்திற்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "토요일 · 일하다",
+                  "learnerEnglish": "Saturday · work",
+                  "learnerTamil": "சனிக்கிழமை · வேலை செய்தல்"
+                }
+              ],
+              "note": "The source gives picture/action cues and blank lines; no completed sentences are supplied."
+            },
+            {
+              "id": "weekday-calendar-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "weekday-calendar-1",
+                  "prompt": {
+                    "korean": "(1) 가: 오늘이 무슨 요일이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(1) அ: இன்று என்ன கிழமை? · ஆ: ____________________ கிழமை."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Calendar cue with “today” marked.",
+                      "learnerTamil": "“இன்று” குறிக்கப்பட்டுள்ள காலண்டர் குறிப்பு."
+                    }
+                  ]
+                },
+                {
+                  "id": "weekday-calendar-2",
+                  "prompt": {
+                    "korean": "(2) 가: 내일이 무슨 요일이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(2) அ: நாளை என்ன கிழமை? · ஆ: ____________________ கிழமை."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Calendar cue with “today” marked.",
+                      "learnerTamil": "“இன்று” குறிக்கப்பட்டுள்ள காலண்டர் குறிப்பு."
+                    }
+                  ]
+                },
+                {
+                  "id": "weekday-calendar-3",
+                  "prompt": {
+                    "korean": "(3) 가: 오늘이 무슨 요일이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(3) அ: இன்று என்ன கிழமை? · ஆ: ____________________ கிழமை."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Calendar cue with “today” marked.",
+                      "learnerTamil": "“இன்று” குறிக்கப்பட்டுள்ள காலண்டர் குறிப்பு."
+                    }
+                  ]
+                },
+                {
+                  "id": "weekday-calendar-4",
+                  "prompt": {
+                    "korean": "(4) 가: 내일이 무슨 요일이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(4) அ: நாளை என்ன கிழமை? · ஆ: ____________________ கிழமை."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Calendar cue with “today” marked.",
+                      "learnerTamil": "“இன்று” குறிக்கப்பட்டுள்ள காலண்டர் குறிப்பு."
+                    }
+                  ]
+                }
+              ],
+              "note": "The four calendar positions and blank responses remain visible in the original scan; answers are not filled in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 92,
+      "title": {
+        "korean": "에(시간)"
+      },
+      "image": "/images/chapter-05/source-pages/page-92.webp",
+      "verification": "verified",
+      "verificationNote": "The time use of 에, relative-time exception, place/destination note, examples, and two blank activities checked against PDF p. 3 / printed p. 92.",
+      "blocks": [
+        {
+          "id": "grammar-time-particle",
+          "kind": "grammar",
+          "title": {
+            "korean": "에(시간)"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 92,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘에’는 시간을 나타내는 명사와 결합하여 어떤 일이 일어나는 때를 나타낸다.",
+              "sourceEnglish": "‘에’ combines with nouns to show the time when something happens.",
+              "learnerTamil": "‘에’ நேரத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேர்ந்து, ஒரு செயல் எப்போது நடைபெறுகிறது என்பதைக் காட்டுகிறது."
+            },
+            {
+              "korean": "월요일에 일해요.",
+              "sourceEnglish": "I work on Mondays.",
+              "learnerTamil": "திங்கட்கிழமைகளில் வேலை செய்கிறேன்."
+            },
+            {
+              "korean": "금요일에 영화를 봐요.",
+              "sourceEnglish": "I watch a movie on Fridays.",
+              "learnerTamil": "வெள்ளிக்கிழமைகளில் திரைப்படம் பார்க்கிறேன்."
+            },
+            {
+              "korean": "주말에 쉬어요.",
+              "sourceEnglish": "I rest on the weekend.",
+              "learnerTamil": "வார இறுதியில் ஓய்வெடுக்கிறேன்."
+            },
+            {
+              "korean": "시간을 나타내는 ‘어제, 오늘, 내일, 지금’ 등과는 결합하지 않는다.",
+              "sourceEnglish": "It does not combine with time-related words like ‘yesterday, today, tomorrow, now’, etc.",
+              "learnerTamil": "‘어제’, ‘오늘’, ‘내일’, ‘지금’ போன்ற நேரச் சொற்களுடன் ‘에’ சேராது."
+            },
+            {
+              "korean": "오늘에 영화를 봐요. (X)",
+              "learnerTamil": "‘오늘’க்குப் பின் ‘에’ சேர்க்கும் இந்த வடிவம் தவறு."
+            },
+            {
+              "korean": "장소를 나타내는 명사와 결합하면 사람이나 물건이 존재하는 곳을 나타내거나 이동의 목적지를 나타낸다.",
+              "sourceEnglish": "When it combines with a noun indicating a place, it shows where a person or object exists, or the destination of movement.",
+              "learnerTamil": "இடத்தைக் குறிக்கும் பெயருடன் சேரும்போது, ஒருவர் அல்லது பொருள் இருக்கும் இடத்தையோ செல்லும் இலக்கையோ ‘에’ குறிக்கலாம்."
+            },
+            {
+              "korean": "다라 씨는 회사에 있어요. · 푸캄 씨는 집에 가요.",
+              "learnerEnglish": "Dara is at the company. · Phukham goes home.",
+              "learnerTamil": "தாரா நிறுவனத்தில் இருக்கிறார். · புகாம் வீட்டுக்குச் செல்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "time-particle-writing",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 쓰세요.",
+            "sourceEnglish": "Look at the pictures and write the sentences."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 92,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "time-particle-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 일요일 · 쉬다",
+                  "learnerEnglish": "Sunday · take a break",
+                  "learnerTamil": "(1) ஞாயிற்றுக்கிழமை · ஓய்வெடுத்தல்"
+                },
+                {
+                  "korean": "(2) 화요일 · 병원에 가다",
+                  "learnerEnglish": "Tuesday · go to the hospital",
+                  "learnerTamil": "(2) செவ்வாய்க்கிழமை · மருத்துவமனைக்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "(3) 목요일 · 미용실에 가다",
+                  "learnerEnglish": "Thursday · go to the hair salon",
+                  "learnerTamil": "(3) வியாழக்கிழமை · முடி திருத்தகத்திற்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "(4) 토요일 · 일하다",
+                  "learnerEnglish": "Saturday · work",
+                  "learnerTamil": "(4) சனிக்கிழமை · வேலை செய்தல்"
+                }
+              ],
+              "note": "The page shows four picture cues and blank answer lines; the sentences are not completed."
+            }
+          ]
+        },
+        {
+          "id": "time-particle-calendar-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 92,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 월요일에 뭐 해요? · 나: 시장에 가요.",
+              "learnerEnglish": "Example: A: What do you do on Mondays? · B: I go to the market.",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: திங்கட்கிழமைகளில் என்ன செய்கிறீர்கள்? · ஆ: சந்தைக்குச் செல்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "time-particle-calendar-dialogue-prompts",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "time-particle-calendar-1",
+                  "prompt": {
+                    "korean": "(1) 가: ____________________? · 나: 운동해요.",
+                    "learnerTamil": "(1) அ: ____________________? · ஆ: உடற்பயிற்சி செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "time-particle-calendar-2",
+                  "prompt": {
+                    "korean": "(2) 가: ____________________? · 나: 쇼핑해요.",
+                    "learnerTamil": "(2) அ: ____________________? · ஆ: பொருட்கள் வாங்குகிறேன்."
+                  }
+                },
+                {
+                  "id": "time-particle-calendar-3",
+                  "prompt": {
+                    "korean": "(3) 가: ____________________? · 나: 은행에 가요.",
+                    "learnerTamil": "(3) அ: ____________________? · ஆ: வங்கிக்குச் செல்கிறேன்."
+                  }
+                },
+                {
+                  "id": "time-particle-calendar-4",
+                  "prompt": {
+                    "korean": "(4) 가: ____________________? · 나: 영화를 봐요.",
+                    "learnerTamil": "(4) அ: ____________________? · ஆ: திரைப்படம் பார்க்கிறேன்."
+                  }
+                }
+              ],
+              "note": "The source’s seven-day picture calendar supplies cues; only its printed example is completed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 93,
+      "title": {
+        "korean": "대화 1",
+        "sourceEnglish": "CONVERSATION 1"
+      },
+      "image": "/images/chapter-05/source-pages/page-93.webp",
+      "verification": "verified",
+      "verificationNote": "Conversation track 48, comprehension prompts, speaking model, and pronunciation track 49 checked. Both source recordings are unavailable.",
+      "blocks": [
+        {
+          "id": "conversation-weekend-routine",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 93,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 48,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 48 but contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "푸캄 씨, 주말에 뭐 해요?",
+                  "sourceEnglish": "Phukham, what do you do on the weekend?",
+                  "learnerTamil": "புகாம், வார இறுதியில் என்ன செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "푸캄",
+              "lines": [
+                {
+                  "korean": "토요일에 한국어를 공부해요.",
+                  "sourceEnglish": "I study Korean on Saturdays.",
+                  "learnerTamil": "சனிக்கிழமைகளில் கொரிய மொழி படிக்கிறேன்."
+                },
+                {
+                  "korean": "일요일에 운동해요.",
+                  "sourceEnglish": "I exercise on Sundays.",
+                  "learnerTamil": "ஞாயிற்றுக்கிழமைகளில் உடற்பயிற்சி செய்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "오늘은 뭐 해요?",
+                  "sourceEnglish": "What are you doing today?",
+                  "learnerTamil": "இன்று என்ன செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "푸캄",
+              "lines": [
+                {
+                  "korean": "오늘은 영화를 봐요.",
+                  "sourceEnglish": "I am watching a movie today.",
+                  "learnerTamil": "இன்று திரைப்படம் பார்க்கிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weekend-routine-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 93,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "weekend-routine-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "weekend-routine-q1",
+                  "prompt": {
+                    "korean": "푸캄 씨는 매일 한국어를 배워요?",
+                    "sourceEnglish": "Does Phukham study Korean every day?",
+                    "learnerTamil": "புகாம் தினமும் கொரிய மொழி கற்கிறாரா?"
+                  }
+                },
+                {
+                  "id": "weekend-routine-q2",
+                  "prompt": {
+                    "korean": "푸캄 씨는 일요일에 뭐 해요?",
+                    "sourceEnglish": "What does Phukham do on Sundays?",
+                    "learnerTamil": "புகாம் ஞாயிற்றுக்கிழமைகளில் என்ன செய்கிறார்?"
+                  }
+                }
+              ],
+              "note": "The source leaves the response area blank; no additional responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "weekend-routine-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 93,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 토요일에 뭐 해요? · 나: 운동해요.",
+              "learnerEnglish": "A: What do you do on Saturdays? · B: I exercise.",
+              "learnerTamil": "அ: சனிக்கிழமைகளில் என்ன செய்கிறீர்கள்? · ஆ: உடற்பயிற்சி செய்கிறேன்."
+            },
+            {
+              "korean": "닛찬난 씨는 토요일에 뭐 해요? · 가: 저는 요리해요.",
+              "learnerEnglish": "What does Nitchanan do on Saturdays? · A: I cook.",
+              "learnerTamil": "நிட்சனன் சனிக்கிழமைகளில் என்ன செய்கிறார்? · அ: நான் சமைக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "weekend-routine-guided-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "토요일 · 운동하다 · 요리하다",
+                  "learnerEnglish": "Saturday · exercise · cook",
+                  "learnerTamil": "சனிக்கிழமை · உடற்பயிற்சி செய் · சமை"
+                },
+                {
+                  "korean": "일요일 · 쉬다 · 텔레비전을 보다",
+                  "learnerEnglish": "Sunday · take a break · watch television",
+                  "learnerTamil": "ஞாயிற்றுக்கிழமை · ஓய்வெடு · தொலைக்காட்சி பார்"
+                }
+              ],
+              "note": "The source’s printed model and expression cues are retained; no extra responses are written."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-eui",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 ㅢ",
+            "sourceEnglish": "PRONUNCIATION · ㅢ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 93,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 49,
+            "status": "unavailable",
+            "note": "The printed pronunciation track 49 is not included as playable audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "낱말의 첫음절 이외의 ‘ㅢ’는 [의] 또는 [이]로 발음한다. 조사 ‘의’는 [의] 또는 [에]로 발음한다.",
+              "sourceEnglish": "In syllables other than the first, ‘ㅢ’ is pronounced as [ɨi] or [i]. ‘의’ used as a particle is pronounced as [ɨi] or [e].",
+              "learnerTamil": "சொல்லின் முதல் அசையைத் தவிர, ‘ㅢ’ [의] அல்லது [이] என ஒலிக்கலாம். வேற்றுமை உருபாக வரும் ‘의’ [의] அல்லது [에] என ஒலிக்கலாம்."
+            },
+            {
+              "korean": "(1) 주의[주의/주이] · 강의[강의/강이] · 예의[예의/예이]",
+              "learnerTamil": "(1) அசை எடுத்துக்காட்டுகள்: 주의 · 강의 · 예의."
+            },
+            {
+              "korean": "(2) 사랑의[사랑의/사랑에] · 우리의[우리의/우리에]",
+              "learnerTamil": "(2) உருபு எடுத்துக்காட்டுகள்: 사랑의 · 우리의."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 94,
+      "title": {
+        "korean": "날짜 관련 어휘",
+        "sourceEnglish": "Dates"
+      },
+      "image": "/images/chapter-05/source-pages/page-94.webp",
+      "verification": "verified",
+      "verificationNote": "All 42 printed date-related vocabulary cards, the question-word tip, and four unanswered picture-date prompts checked against PDF p. 5 / printed p. 94.",
+      "blocks": [
+        {
+          "id": "dates-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 2 · 날짜 관련 어휘",
+            "sourceEnglish": "VOCABULARY 2 · Dates"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 94,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch05-v014",
+            "ch05-v015",
+            "ch05-v016",
+            "ch05-v017",
+            "ch05-v018",
+            "ch05-v019",
+            "ch05-v020",
+            "ch05-v021",
+            "ch05-v022",
+            "ch05-v023",
+            "ch05-v024",
+            "ch05-v025",
+            "ch05-v026",
+            "ch05-v027",
+            "ch05-v028",
+            "ch05-v029",
+            "ch05-v030",
+            "ch05-v031",
+            "ch05-v032",
+            "ch05-v033",
+            "ch05-v034",
+            "ch05-v035",
+            "ch05-v036",
+            "ch05-v037",
+            "ch05-v038",
+            "ch05-v039",
+            "ch05-v040",
+            "ch05-v041",
+            "ch05-v042",
+            "ch05-v043",
+            "ch05-v044",
+            "ch05-v045",
+            "ch05-v046",
+            "ch05-v047",
+            "ch05-v048",
+            "ch05-v049",
+            "ch05-v050",
+            "ch05-v051",
+            "ch05-v052",
+            "ch05-v053",
+            "ch05-v054",
+            "ch05-v055"
+          ]
+        },
+        {
+          "id": "date-question-word-tip",
+          "kind": "related-words",
+          "title": {
+            "korean": "언제 · 몇 월 · 며칠"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 94,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘언제’, ‘몇 월’, ‘며칠’은 시간이나 날짜를 물을 때 사용한다.",
+              "sourceEnglish": "‘When,’ ‘which month,’ and ‘which date’ are used to ask about the time or date.",
+              "learnerTamil": "‘எப்போது’, ‘எந்த மாதம்’, ‘என்ன தேதி’ ஆகியவை நேரம் அல்லது தேதியைக் கேட்கப் பயன்படுகின்றன."
+            },
+            {
+              "korean": "오늘이 몇 월 며칠이에요? · 시월 오일이에요.",
+              "learnerEnglish": "What is today’s date? · It is October 5th.",
+              "learnerTamil": "இன்று என்ன மாதம், என்ன தேதி? · அக்டோபர் 5 ஆம் தேதி."
+            }
+          ]
+        },
+        {
+          "id": "date-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 94,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "date-calendar-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "date-calendar-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 오늘이 몇 월 며칠이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(1) அ: இன்று என்ன மாதம், என்ன தேதி? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "6 JUNE · 21",
+                      "learnerEnglish": "Calendar date cue: June 21.",
+                      "learnerTamil": "காலண்டர் தேதி: ஜூன் 21."
+                    }
+                  ]
+                },
+                {
+                  "id": "date-calendar-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 오늘이 몇 월 며칠이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(2) அ: இன்று என்ன மாதம், என்ன தேதி? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "8 AUG · 7",
+                      "learnerEnglish": "Calendar date cue: August 7.",
+                      "learnerTamil": "காலண்டர் தேதி: ஆகஸ்ட் 7."
+                    }
+                  ]
+                },
+                {
+                  "id": "date-calendar-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 오늘이 몇 월 며칠이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(3) அ: இன்று என்ன மாதம், என்ன தேதி? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "10 OCT · 22",
+                      "learnerEnglish": "Calendar date cue: October 22.",
+                      "learnerTamil": "காலண்டர் தேதி: அக்டோபர் 22."
+                    }
+                  ]
+                },
+                {
+                  "id": "date-calendar-q4",
+                  "prompt": {
+                    "korean": "(4) 가: 오늘이 몇 월 며칠이에요? · 나: ____________________ 이에요.",
+                    "learnerTamil": "(4) அ: இன்று என்ன மாதம், என்ன தேதி? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "3 MAR · 15",
+                      "learnerEnglish": "Calendar date cue: March 15.",
+                      "learnerTamil": "காலண்டர் தேதி: மார்ச் 15."
+                    }
+                  ]
+                }
+              ],
+              "note": "Date cards are transcribed as printed. The response lines remain blank; no answers are inferred."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 95,
+      "title": {
+        "korean": "-았/었-"
+      },
+      "image": "/images/chapter-05/source-pages/page-95.webp",
+      "verification": "verified",
+      "verificationNote": "The -았/었- rule, three endings, examples, picture prompts, and one printed dialogue model checked against PDF p. 6 / printed p. 95.",
+      "blocks": [
+        {
+          "id": "grammar-past-tense",
+          "kind": "grammar",
+          "title": {
+            "korean": "-았/었-"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 95,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-았/었-’은 동사, 형용사에 붙어 일이나 상황이 이미 일어났음을 나타낸다.",
+              "sourceEnglish": "‘-았/었-’ attaches to verbs and adjectives to show that something has already happened.",
+              "learnerTamil": "‘-았/었-’ வினைச்சொற்கள் மற்றும் பெயரடைகளுடன் சேர்ந்து, செயல் அல்லது நிலை ஏற்கனவே நடந்துவிட்டதைக் காட்டுகிறது."
+            },
+            {
+              "korean": "ㅏ, ㅗ → -았- · 자다 → 잤어요",
+              "learnerEnglish": "Stems with ㅏ or ㅗ use -았-: 자다 → 잤어요.",
+              "learnerTamil": "ㅏ அல்லது ㅗ உயிர் கொண்ட வேர்களுக்கு -았-: 자다 → 잤어요."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ … → -었- · 먹다 → 먹었어요",
+              "learnerEnglish": "Other vowel stems use -었-: 먹다 → 먹었어요.",
+              "learnerTamil": "மற்ற உயிர் வேர்களுக்கு -었-: 먹다 → 먹었어요."
+            },
+            {
+              "korean": "-하다 → -했- · 일하다 → 일했어요",
+              "learnerEnglish": "-하다 changes to -했-: 일하다 → 일했어요.",
+              "learnerTamil": "-하다, கடந்தகாலத்தில் -했- ஆக மாறும்: 일하다 → 일했어요."
+            },
+            {
+              "korean": "작년에 한국에 왔어요.",
+              "learnerTamil": "கடந்த ஆண்டு கொரியாவுக்கு வந்தேன்."
+            },
+            {
+              "korean": "어제 빵을 먹었어요.",
+              "learnerTamil": "நேற்று ரொட்டி சாப்பிட்டேன்."
+            },
+            {
+              "korean": "지난주에 쇼핑했어요.",
+              "learnerTamil": "கடந்த வாரம் பொருட்கள் வாங்கச் சென்றேன்."
+            }
+          ]
+        },
+        {
+          "id": "past-tense-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 95,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "past-tense-picture-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 어제 · 그림",
+                  "learnerEnglish": "Yesterday · picture cue: a person heading out with a briefcase.",
+                  "learnerTamil": "(1) நேற்று · கையில் பெட்டியுடன் ஒருவர் வெளியே செல்லும் படக் குறிப்பு."
+                },
+                {
+                  "korean": "(2) 어제 · 그림",
+                  "learnerEnglish": "Yesterday · picture cue: a person seated with a drink.",
+                  "learnerTamil": "(2) நேற்று · பானத்துடன் அமர்ந்திருக்கும் ஒருவர்."
+                },
+                {
+                  "korean": "(3) 어제 · 그림",
+                  "learnerEnglish": "Yesterday · picture cue: a person watching television.",
+                  "learnerTamil": "(3) நேற்று · தொலைக்காட்சி பார்க்கும் ஒருவர்."
+                },
+                {
+                  "korean": "(4) 어제 · 그림",
+                  "learnerEnglish": "Yesterday · picture cue: a person working at a counter.",
+                  "learnerTamil": "(4) நேற்று · கவுண்டரில் வேலை செய்யும் ஒருவர்."
+                }
+              ],
+              "note": "Only picture cues and blank sentences are printed; responses are not supplied."
+            }
+          ]
+        },
+        {
+          "id": "past-tense-calendar-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 95,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 5월 27일에 뭐 했어요? · 나: 쇼핑했어요.",
+              "learnerEnglish": "Example: A: What did you do on May 27? · B: I went shopping.",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: மே 27 அன்று என்ன செய்தீர்கள்? · ஆ: பொருட்கள் வாங்கச் சென்றேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "past-tense-calendar-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "past-calendar-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 5월 6일에 뭐 했어요? · 나: ____________________.",
+                    "learnerTamil": "(1) அ: மே 6 அன்று என்ன செய்தீர்கள்? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "The calendar/picture cue is shown on the source page.",
+                      "learnerTamil": "காலண்டர்/படக் குறிப்பு அசல் பக்கத்தில் உள்ளது."
+                    }
+                  ]
+                },
+                {
+                  "id": "past-calendar-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 5월 10일에 뭐 했어요? · 나: ____________________.",
+                    "learnerTamil": "(2) அ: மே 10 அன்று என்ன செய்தீர்கள்? · ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "The calendar/picture cue is shown on the source page.",
+                      "learnerTamil": "காலண்டர்/படக் குறிப்பு அசல் பக்கத்தில் உள்ளது."
+                    }
+                  ]
+                },
+                {
+                  "id": "past-calendar-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 지난주 화요일에 뭐 했어요? · 나: ____________________.",
+                    "learnerTamil": "(3) அ: கடந்த வாரம் செவ்வாய்க்கிழமை என்ன செய்தீர்கள்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "past-calendar-q4",
+                  "prompt": {
+                    "korean": "(4) 가: 어제 뭐 했어요? · 나: ____________________.",
+                    "learnerTamil": "(4) அ: நேற்று என்ன செய்தீர்கள்? · ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is retained. All four response blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 96,
+      "title": {
+        "korean": "대화 2",
+        "sourceEnglish": "CONVERSATION 2"
+      },
+      "image": "/images/chapter-05/source-pages/page-96.webp",
+      "verification": "verified",
+      "verificationNote": "Birthday conversation track 50, comprehension prompts, completed speaking model, and useful-expression track 51 checked. Both recordings are unavailable.",
+      "blocks": [
+        {
+          "id": "conversation-birthday",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 50,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 50 but does not include a playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "생일이 언제예요?",
+                  "sourceEnglish": "When is your birthday?",
+                  "learnerTamil": "உங்கள் பிறந்தநாள் எப்போது?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "lines": [
+                {
+                  "korean": "5월 20일이에요.",
+                  "sourceEnglish": "It’s May 20th.",
+                  "learnerTamil": "மே 20 ஆம் தேதி."
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "lines": [
+                {
+                  "korean": "생일에 뭐 했어요?",
+                  "sourceEnglish": "What did you do on your birthday?",
+                  "learnerTamil": "பிறந்தநாளில் என்ன செய்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "lines": [
+                {
+                  "korean": "친구가 기숙사에 왔어요.",
+                  "sourceEnglish": "My friend came to the dormitory.",
+                  "learnerTamil": "என் நண்பர் விடுதிக்கு வந்தார்."
+                },
+                {
+                  "korean": "케이크를 먹었어요.",
+                  "sourceEnglish": "We ate cake.",
+                  "learnerTamil": "நாங்கள் கேக் சாப்பிட்டோம்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "birthday-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "birthday-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "birthday-q1",
+                  "prompt": {
+                    "korean": "다라 씨 생일은 언제예요?",
+                    "sourceEnglish": "When is Dara’s birthday?",
+                    "learnerTamil": "தாராவின் பிறந்தநாள் எப்போது?"
+                  }
+                },
+                {
+                  "id": "birthday-q2",
+                  "prompt": {
+                    "korean": "다라 씨는 생일에 뭐 했어요?",
+                    "sourceEnglish": "What did Dara do on his birthday?",
+                    "learnerTamil": "தாரா பிறந்தநாளில் என்ன செய்தார்?"
+                  }
+                }
+              ],
+              "note": "The source leaves the response area blank; no answers are added."
+            }
+          ]
+        },
+        {
+          "id": "birthday-guided-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 생일이 언제예요? · 나: 10월 1일이에요.",
+              "learnerEnglish": "A: When is your birthday? · B: It is October 1st.",
+              "learnerTamil": "அ: உங்கள் பிறந்தநாள் எப்போது? · ஆ: அக்டோபர் 1 ஆம் தேதி."
+            },
+            {
+              "korean": "가: 생일에 뭐 했어요? · 나: 미역국을 먹었어요.",
+              "learnerEnglish": "A: What did you do on your birthday? · B: I ate seaweed soup.",
+              "learnerTamil": "அ: பிறந்தநாளில் என்ன செய்தீர்கள்? · ஆ: கடற்பாசி சூப் சாப்பிட்டேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "birthday-cue-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "10월 1일 · 미역국을 먹다",
+                  "learnerEnglish": "October 1 · eat seaweed soup",
+                  "learnerTamil": "அக்டோபர் 1 · கடற்பாசி சூப் சாப்பிடுதல்"
+                },
+                {
+                  "korean": "6월 7일 · 영화를 보다",
+                  "learnerEnglish": "June 7 · watch a movie",
+                  "learnerTamil": "ஜூன் 7 · திரைப்படம் பார்ப்பது"
+                }
+              ],
+              "note": "The printed dialogue model and two date/action cues are preserved."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-what-would-you-like",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 뭐 드시겠어요?",
+            "sourceEnglish": "USEFUL EXPRESSION · What would you like to eat?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 51,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 51 but does not contain a playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "손님, 뭐 드시겠어요?",
+                  "sourceEnglish": "Customer: What would you like to eat?",
+                  "learnerTamil": "வாடிக்கையாளர்: என்ன சாப்பிட விரும்புகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "비빔밥 주세요.",
+                  "sourceEnglish": "Can I have the bibimbap, please?",
+                  "learnerTamil": "பிபிம்பாப் கொடுங்கள், தயவுசெய்து."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 97,
+      "title": {
+        "korean": "양력과 음력",
+        "sourceEnglish": "Solar and Lunar Calendars"
+      },
+      "image": "/images/chapter-05/source-pages/page-97.webp",
+      "verification": "verified",
+      "verificationNote": "All three culture paragraphs and the three unchecked self-assessment statements checked against PDF p. 8 / printed p. 97.",
+      "blocks": [
+        {
+          "id": "culture-solar-lunar-calendars",
+          "kind": "culture",
+          "title": {
+            "korean": "양력과 음력",
+            "sourceEnglish": "Solar and Lunar Calendars"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 97,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 달력을 보면 큰 숫자와 함께 작은 숫자로 날짜가 적혀 있는 것을 볼 수 있습니다. 큰 숫자는 양력을 기준으로 한 날짜이고, 작은 숫자는 음력을 기준으로 한 날짜입니다. 한국에서는 양력과 함께 음력을 아직 사용하기 때문에 달력에도 양력과 음력을 함께 표시해 줍니다.",
+              "sourceEnglish": "If you look at a Korean calendar, you will see dates marked with both large and small numbers. The large numbers are based on the solar calendar, and the small numbers are based on the lunar calendar. In Korea, both the solar and lunar calendars are still used, so both are shown on the calendar.",
+              "learnerTamil": "கொரியக் காலண்டரில் பெரிய எண்களும் சிறிய எண்களும் தேதிகளைக் குறிக்கும். பெரிய எண்கள் சூரிய நாட்காட்டியையும் சிறிய எண்கள் சந்திர நாட்காட்டியையும் அடிப்படையாகக் கொண்டவை. கொரியாவில் இரண்டும் இன்னும் பயன்படுத்தப்படுவதால், காலண்டரில் இரண்டும் காட்டப்படுகின்றன."
+            },
+            {
+              "korean": "회사나 학교, 정부 기관 등의 일정은 모두 양력을 기준으로 합니다. 광복절이나 한글날 등 국경일이나 법정 공휴일도 양력이 기준입니다. 그러나 전통 명절인 설날이나 추석은 음력을 기준으로 합니다. 그래서 한국에는 양력 1월 1일과 음력 1월 1일, 새해 첫날이 두 번 있습니다. 그리고 개인의 종교가 존중되는 한국에서는 예수님과 부처님의 탄생일이 모두 공휴일인데, 예수님의 탄생일인 크리스마스(12월 25일)는 양력을 기준으로, 부처님의 탄생일(4월 8일)은 음력을 기준으로 기념합니다.",
+              "sourceEnglish": "Schedules for companies, schools, and government agencies are all based on the solar calendar. National holidays and legal holidays, like Independence Day and Hangeul Day, are also based on the solar calendar. However, traditional holidays like Lunar New Year (Seollal) and Chuseok are based on the lunar calendar. Therefore, Korea has two New Year's Days: January 1st in the solar calendar and January 1st in the lunar calendar. Additionally, as Korea is a country where individual religions are all respected, the birthdays of both Jesus and the Buddha are public holidays. Christmas (December 25th), the birthday of Jesus, is based on the solar calendar, while Buddha's birthday (April 8th) is based on the lunar calendar.",
+              "learnerTamil": "நிறுவனங்கள், பள்ளிகள், அரசு அமைப்புகளின் அட்டவணைகள் சூரிய நாட்காட்டியைப் பின்பற்றுகின்றன. தேசிய மற்றும் சட்ட விடுமுறைகளும் அதையே பின்பற்றுகின்றன. ஆனால் சியோல்லால், சுசோக் போன்ற பாரம்பரியப் பண்டிகைகள் சந்திர நாட்காட்டியைப் பின்பற்றுகின்றன. எனவே கொரியாவில் சூரிய ஜனவரி 1-மும் சந்திர ஜனவரி 1-மும் என புத்தாண்டு இரண்டு முறை வருகிறது. கிறிஸ்துமஸ் சூரிய நாட்காட்டியையும் புத்தரின் பிறந்தநாள் சந்திர நாட்காட்டியையும் பின்பற்றுகின்றன."
+            },
+            {
+              "korean": "생일의 경우에도 양력을 기준으로 하는 사람이 있고, 음력을 기준으로 하는 사람이 있습니다. 이렇게 양력과 음력이 함께 쓰이고 있어서 진짜 생일이 아닌 날에 백화점이나 병원 등으로부터 ‘고객님, 생일 축하합니다.’라는 문자를 받는 해프닝이 일어나기도 합니다.",
+              "sourceEnglish": "Some people use the solar calendar for their birthday, while others use the lunar calendar. Because of the dual use of solar and lunar calendars, there can be amusing situations where people receive messages like “Happy Birthday!” from department stores or hospitals on a day that is not their real birthday.",
+              "learnerTamil": "பிறந்தநாளைச் சிலர் சூரிய நாட்காட்டிப்படியும் சிலர் சந்திர நாட்காட்டிப்படியும் கொண்டாடுகிறார்கள். இரு நாட்காட்டிகளும் பயன்படுத்தப்படுவதால், உண்மையான பிறந்தநாள் அல்லாத நாளில் கடைகள் அல்லது மருத்துவமனைகளிடமிருந்து “பிறந்தநாள் வாழ்த்துகள்!” என்ற செய்தி வரக்கூடும்."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "SELF-ASSESSMENT"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 97,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "요일을 묻고 답할 수 있다.",
+              "sourceEnglish": "I can ask and answer what day of the week it is.",
+              "learnerTamil": "வாரத்தின் நாள் என்ன என்று கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "날짜를 묻고 답할 수 있다.",
+              "sourceEnglish": "I can ask and answer what date it is.",
+              "learnerTamil": "தேதி என்ன என்று கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "과거의 일에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about past events.",
+              "learnerTamil": "கடந்த கால நிகழ்வுகளைப் பற்றிப் பேச முடியும்."
+            }
+          ],
+          "selfAssessmentIds": [
+            "ask-about-weekday",
+            "ask-about-date",
+            "talk-about-past-events"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 98,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING"
+      },
+      "image": "/images/chapter-05/source-pages/page-98.webp",
+      "verification": "verified",
+      "verificationNote": "All five reading items, printed answer choices, and solar/lunar calendar passage checked against PDF p. 9 / printed p. 98; answers remain unmarked.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 · EPS-TOPIK",
+            "sourceEnglish": "READING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 98,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-date-and-weekend",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "[1–2] Which is related to the following word(s)?",
+                "learnerTamil": "[1–2] பின்வரும் சொல்/சொற்களுடன் தொடர்புடையதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-date-q1",
+                  "prompt": {
+                    "korean": "1. 7월 15일",
+                    "learnerEnglish": "1. July 15",
+                    "learnerTamil": "1. ஜூலை 15"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-date-q1-1",
+                      "text": {
+                        "korean": "① 이름",
+                        "learnerEnglish": "① name",
+                        "learnerTamil": "① பெயர்"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q1-2",
+                      "text": {
+                        "korean": "② 계절",
+                        "learnerEnglish": "② season",
+                        "learnerTamil": "② பருவம்"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q1-3",
+                      "text": {
+                        "korean": "③ 날짜",
+                        "learnerEnglish": "③ date",
+                        "learnerTamil": "③ தேதி"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q1-4",
+                      "text": {
+                        "korean": "④ 시간",
+                        "learnerEnglish": "④ time",
+                        "learnerTamil": "④ நேரம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-date-q2",
+                  "prompt": {
+                    "korean": "2. 토요일, 일요일",
+                    "learnerEnglish": "2. Saturday, Sunday",
+                    "learnerTamil": "2. சனிக்கிழமை, ஞாயிற்றுக்கிழமை"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-date-q2-1",
+                      "text": {
+                        "korean": "① 평일",
+                        "learnerEnglish": "① weekday",
+                        "learnerTamil": "① வாரநாள்"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q2-2",
+                      "text": {
+                        "korean": "② 장소",
+                        "learnerEnglish": "② place",
+                        "learnerTamil": "② இடம்"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q2-3",
+                      "text": {
+                        "korean": "③ 주말",
+                        "learnerEnglish": "③ weekend",
+                        "learnerTamil": "③ வார இறுதி"
+                      }
+                    },
+                    {
+                      "id": "reading-date-q2-4",
+                      "text": {
+                        "korean": "④ 물건",
+                        "learnerEnglish": "④ object",
+                        "learnerTamil": "④ பொருள்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed options for both questions are preserved and unmarked."
+            },
+            {
+              "id": "reading-correct-underlined-parts",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "[3–4] Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "[3–4] அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-grammar-q3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3. Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "3. அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-grammar-q3-1",
+                      "text": {
+                        "korean": "① 옷장가 있어요."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q3-2",
+                      "text": {
+                        "korean": "② 저는 농부이 아닙니다."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q3-3",
+                      "text": {
+                        "korean": "③ 저는 텔레비전을 봐요."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q3-4",
+                      "text": {
+                        "korean": "④ 선생님은 한국 사람입니다."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-grammar-q4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4. Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "4. அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-grammar-q4-1",
+                      "text": {
+                        "korean": "① 주말에 일하았어요."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q4-2",
+                      "text": {
+                        "korean": "② 어제 신문을 읽었어요."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q4-3",
+                      "text": {
+                        "korean": "③ 작년에 한국에 오었어요."
+                      }
+                    },
+                    {
+                      "id": "reading-grammar-q4-4",
+                      "text": {
+                        "korean": "④ 수요일에 영화관에 가았어요."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The original scan shows underlines; all options remain unmarked and the underlining itself is visible in the page scan."
+            },
+            {
+              "id": "reading-solar-lunar-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the passage and choose the statement that matches its content.",
+                "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-calendar-q5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "5. Which statement matches the passage?",
+                    "learnerTamil": "5. உரையுடன் எந்தக் கூற்று பொருந்துகிறது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-calendar-q5-1",
+                      "text": {
+                        "korean": "① 한국에는 음력 달력이 따로 있습니다.",
+                        "learnerEnglish": "① Korea has a separate lunar calendar.",
+                        "learnerTamil": "① கொரியாவில் தனியான சந்திர நாட்காட்டி உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "reading-calendar-q5-2",
+                      "text": {
+                        "korean": "② 회사의 일정은 음력을 기준으로 합니다.",
+                        "learnerEnglish": "② Company schedules are based on the lunar calendar.",
+                        "learnerTamil": "② நிறுவன அட்டவணைகள் சந்திர நாட்காட்டியைப் பின்பற்றுகின்றன."
+                      }
+                    },
+                    {
+                      "id": "reading-calendar-q5-3",
+                      "text": {
+                        "korean": "③ 음력으로 생일을 기념하는 사람도 있습니다.",
+                        "learnerEnglish": "③ Some people celebrate their birthdays according to the lunar calendar.",
+                        "learnerTamil": "③ சிலர் சந்திர நாட்காட்டிப்படி பிறந்தநாளைக் கொண்டாடுகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-calendar-q5-4",
+                      "text": {
+                        "korean": "④ 한국의 전통 명절은 양력을 기준으로 합니다.",
+                        "learnerEnglish": "④ Traditional Korean holidays are based on the solar calendar.",
+                        "learnerTamil": "④ கொரிய பாரம்பரியப் பண்டிகைகள் சூரிய நாட்காட்டியைப் பின்பற்றுகின்றன."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국의 달력은 양력과 음력을 함께 표시합니다. 회사와 학교의 일정, 국경일 등은 양력을 기준으로 합니다. 그러나 설날, 추석과 같은 전통 명절은 음력을 기준으로 합니다. 생일의 경우에도 양력을 기준으로 하는 사람이 있고, 음력을 기준으로 하는 사람이 있습니다. 이처럼 한국에서는 양력과 음력이 모두 사용됩니다.",
+                      "learnerEnglish": "Korean calendars show both the solar and lunar calendars. Schedules for companies and schools, and national holidays, are based on the solar calendar. Traditional holidays such as Seollal and Chuseok are based on the lunar calendar. Some people also use the solar calendar for birthdays, while others use the lunar calendar. Thus, both calendars are used in Korea.",
+                      "learnerTamil": "கொரியக் காலண்டர்கள் சூரிய மற்றும் சந்திர நாட்காட்டி தேதிகளை இரண்டையும் காட்டுகின்றன. நிறுவனங்கள், பள்ளிகள் மற்றும் தேசிய விடுமுறைகளின் அட்டவணைகள் சூரிய நாட்காட்டியைப் பின்பற்றுகின்றன. சியோல்லால், சுசோக் போன்ற பாரம்பரியப் பண்டிகைகள் சந்திர நாட்காட்டியைப் பின்பற்றுகின்றன. பிறந்தநாளுக்கும் சிலர் சூரிய நாட்காட்டியையும் சிலர் சந்திர நாட்காட்டியையும் பயன்படுத்துகிறார்கள். எனவே கொரியாவில் இரண்டும் பயன்படுகின்றன."
+                    }
+                  ]
+                }
+              ],
+              "note": "The passage and all four printed choices are transcribed; no choice is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 99,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING"
+      },
+      "image": "/images/chapter-05/source-pages/page-99.webp",
+      "verification": "verified",
+      "verificationNote": "Listening track 52, all five prompts/options, and the printed script checked against PDF p. 10 / printed p. 99. The script has no response for items 3 and 4; audio and answers remain unavailable.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 · EPS-TOPIK",
+            "sourceEnglish": "LISTENING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 99,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 52,
+            "status": "unavailable",
+            "note": "Track 52 is printed on the page, but the supplied PDF contains no playable audio."
+          },
+          "activities": [
+            {
+              "id": "listening-weekday-blank",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 빈칸에 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose what belongs in the blank.",
+                "learnerTamil": "கேட்டு, காலியிடத்திற்குப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-weekday-q1",
+                  "prompt": {
+                    "korean": "1. 오늘은 □입니다.",
+                    "learnerEnglish": "1. Today is _____.",
+                    "learnerTamil": "1. இன்று _____."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-weekday-q1-1",
+                      "text": {
+                        "korean": "① 월요일",
+                        "learnerEnglish": "① Monday",
+                        "learnerTamil": "① திங்கட்கிழமை"
+                      }
+                    },
+                    {
+                      "id": "listening-weekday-q1-2",
+                      "text": {
+                        "korean": "② 목요일",
+                        "learnerEnglish": "② Thursday",
+                        "learnerTamil": "② வியாழக்கிழமை"
+                      }
+                    },
+                    {
+                      "id": "listening-weekday-q1-3",
+                      "text": {
+                        "korean": "③ 금요일",
+                        "learnerEnglish": "③ Friday",
+                        "learnerTamil": "③ வெள்ளிக்கிழமை"
+                      }
+                    },
+                    {
+                      "id": "listening-weekday-q1-4",
+                      "text": {
+                        "korean": "④ 일요일",
+                        "learnerEnglish": "④ Sunday",
+                        "learnerTamil": "④ ஞாயிற்றுக்கிழமை"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Track 52 is unavailable in the supplied PDF; all choices remain unmarked."
+            },
+            {
+              "id": "listening-date-picture",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                "learnerTamil": "கேட்டு, கேட்ட உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-date-q2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "2. Choose the related calendar date.",
+                    "learnerTamil": "2. தொடர்புடைய காலண்டர் தேதியைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-date-q2-1",
+                      "text": {
+                        "sourceEnglish": "4 APR · 17"
+                      }
+                    },
+                    {
+                      "id": "listening-date-q2-2",
+                      "text": {
+                        "sourceEnglish": "7 JUL · 7"
+                      }
+                    },
+                    {
+                      "id": "listening-date-q2-3",
+                      "text": {
+                        "sourceEnglish": "10 OCT · 17"
+                      }
+                    },
+                    {
+                      "id": "listening-date-q2-4",
+                      "text": {
+                        "sourceEnglish": "11 NOV · 7"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four source options are calendar pictures; their printed month abbreviations/numbers are transcribed without selecting one."
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[3–4] Listen and choose the response that fits each question.",
+                "learnerTamil": "[3–4] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-q3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3. Choose the appropriate response.",
+                    "learnerTamil": "3. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-q3-1",
+                      "text": {
+                        "korean": "① 네, 수요일이에요."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q3-2",
+                      "text": {
+                        "korean": "② 네, 수요일에 일해요."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q3-3",
+                      "text": {
+                        "korean": "③ 아니요, 수요일을 좋아해요."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q3-4",
+                      "text": {
+                        "korean": "④ 아니요, 수요일에 일이 많아요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-response-q4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4. Choose the appropriate response.",
+                    "learnerTamil": "4. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-q4-1",
+                      "text": {
+                        "korean": "① 오늘입니다."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q4-2",
+                      "text": {
+                        "korean": "② 주말입니다."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q4-3",
+                      "text": {
+                        "korean": "③ 화요일입니다."
+                      }
+                    },
+                    {
+                      "id": "listening-response-q4-4",
+                      "text": {
+                        "korean": "④ 2월 9일입니다."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed script contains the question for item 3 but no response for items 3 or 4; no response or answer is invented."
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic-q5",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-topic-q5-1",
+                      "text": {
+                        "korean": "① 날씨",
+                        "learnerEnglish": "① weather",
+                        "learnerTamil": "① வானிலை"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-q5-2",
+                      "text": {
+                        "korean": "② 요일",
+                        "learnerEnglish": "② day of the week",
+                        "learnerTamil": "② வாரத்தின் நாள்"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-q5-3",
+                      "text": {
+                        "korean": "③ 음식",
+                        "learnerEnglish": "③ food",
+                        "learnerTamil": "③ உணவு"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-q5-4",
+                      "text": {
+                        "korean": "④ 이름",
+                        "learnerEnglish": "④ name",
+                        "learnerTamil": "④ பெயர்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All printed choices remain unmarked; the original listening recording is unavailable."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 지문",
+            "sourceEnglish": "Printed listening script"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 99,
+            "verification": "verified",
+            "note": "This is the printed script only; the corresponding track 52 audio was not supplied."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 오늘은 목요일입니다.",
+              "learnerEnglish": "1. Woman: Today is Thursday.",
+              "learnerTamil": "1. பெண்: இன்று வியாழக்கிழமை."
+            },
+            {
+              "korean": "2. 남: 내일이 몇 월 며칠이에요?",
+              "learnerEnglish": "2. Man: What is tomorrow’s date?",
+              "learnerTamil": "2. ஆண்: நாளை என்ன மாதம், என்ன தேதி?"
+            },
+            {
+              "korean": "여: 10월 17일이에요.",
+              "learnerEnglish": "Woman: It is October 17th.",
+              "learnerTamil": "பெண்: அக்டோபர் 17 ஆம் தேதி."
+            },
+            {
+              "korean": "3. 남: 수요일에 일해요?",
+              "learnerEnglish": "3. Man: Do you work on Wednesdays?",
+              "learnerTamil": "3. ஆண்: புதன்கிழமைகளில் வேலை செய்கிறீர்களா?"
+            },
+            {
+              "korean": "4. 남: 오늘이 무슨 요일이에요?",
+              "learnerEnglish": "4. Man: What day of the week is today?",
+              "learnerTamil": "4. ஆண்: இன்று என்ன கிழமை?"
+            },
+            {
+              "korean": "5. 여: 8월 7일이 무슨 요일이에요?",
+              "learnerEnglish": "5. Woman: What day of the week is August 7?",
+              "learnerTamil": "5. பெண்: ஆகஸ்ட் 7 எந்தக் கிழமை?"
+            },
+            {
+              "korean": "남: 월요일이에요.",
+              "learnerEnglish": "Man: It is Monday.",
+              "learnerTamil": "ஆண்: அது திங்கட்கிழமை."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

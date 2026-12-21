@@ -53,7 +53,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <div className="hero-sunburst"><Sparkles size={17} /></div>
           <div className="hero-sticker hero-sticker-top"><span>가</span><small>say it gently</small></div>
           <div className="hero-illustration-wrap">
-            <VocabularyImage src="/images/chapter-01/occupations/seonsaengnim-teacher.svg" alt="" className="hero-person-image" priority />
+            <VocabularyImage src="/images/chapter-01/occupations/seonsaengnim-teacher.webp" alt="" className="hero-person-image" priority />
           </div>
           <div className="hero-word-pop"><strong>안녕하세요</strong><span>annyeonghaseyo</span></div>
           <div className="hero-sticker hero-sticker-bottom">நல்வரவு <span>✦</span></div>
@@ -93,7 +93,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
         <ClayCard className="chapter-snapshot">
           <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · 자기소개</p></div><div className="chapter-number-bubble">01</div></div>
           <div className="chapter-snapshot-content">
-            <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.svg" alt="Nepal flag illustration" /></div>
+            <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.webp" alt="Nepal flag illustration" /></div>
             <div className="snapshot-text"><ClayBadge tone="blue">{total} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter mastery</span><b>{learnedPercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${learnedPercent}%` }} /></div></div>
           </div>
           <Link href="/chapters/1" className="text-link">Explore this chapter <ChevronRight size={16} /></Link>

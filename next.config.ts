@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Arena's proxied preview uses a dynamic *.e2b.app host for the Next.js dev client.
+  allowedDevOrigins: ["*.e2b.app"],
   agentRules: false,
   experimental: { agentUpgrade: false },
   images: {

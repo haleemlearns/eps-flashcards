@@ -6,7 +6,7 @@
   "source": {
     "file": "1.pdf (user-provided source)",
     "pages": "Printed pages 50–59 (PDF pages 1–10)",
-    "notes": "Vocabulary cards transcribe the two dedicated vocabulary spreads (countries, printed p. 51; occupations, printed p. 54) and the related-word strips on those spreads. Practice sentences are learner-friendly examples built from Chapter 1 patterns, not textbook quotations. Chapter 2–60 content is intentionally left empty until its source is provided."
+    "notes": "Vocabulary cards transcribe the two dedicated vocabulary spreads (countries, printed p. 51; occupations, printed p. 54) and the related-word strips on those spreads. The country flags and occupation illustrations are cropped directly from the supplied PDF; related-word strip entries have original supporting icons because the source strip has no pictures. Practice sentences are learner-friendly examples built from Chapter 1 patterns, not textbook quotations. Chapter 2–60 content is intentionally left empty until its source is provided."
   },
   "categories": [
     "Countries",
@@ -22,7 +22,7 @@
       "tamilMeaning": "தென் கொரியா",
       "englishMeaning": "Republic of Korea",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/hanguk-south-korea.svg",
+      "image": "/images/chapter-01/countries/hanguk-south-korea.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 한국 사람입니다.",
@@ -48,7 +48,7 @@
       "tamilMeaning": "நேபாளம்",
       "englishMeaning": "Nepal",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/nepal-nepal.svg",
+      "image": "/images/chapter-01/countries/nepal-nepal.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 네팔 사람입니다.",
@@ -74,7 +74,7 @@
       "tamilMeaning": "கிழக்கு திமோர்",
       "englishMeaning": "East Timor",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/dongtimoreu-east-timor.svg",
+      "image": "/images/chapter-01/countries/dongtimoreu-east-timor.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 동티모르 사람입니다.",
@@ -100,7 +100,7 @@
       "tamilMeaning": "லாவோஸ்",
       "englishMeaning": "Laos",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/raoseu-laos.svg",
+      "image": "/images/chapter-01/countries/raoseu-laos.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 라오스 사람입니다.",
@@ -126,7 +126,7 @@
       "tamilMeaning": "மங்கோலியா",
       "englishMeaning": "Mongolia",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/mongol-mongolia.svg",
+      "image": "/images/chapter-01/countries/mongol-mongolia.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 몽골 사람입니다.",
@@ -152,7 +152,7 @@
       "tamilMeaning": "மியான்மர்",
       "englishMeaning": "Myanmar",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/miyanma-myanmar.svg",
+      "image": "/images/chapter-01/countries/miyanma-myanmar.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 미얀마 사람입니다.",
@@ -178,7 +178,7 @@
       "tamilMeaning": "பங்களாதேஷ்",
       "englishMeaning": "Bangladesh",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/banggeulladesi-bangladesh.svg",
+      "image": "/images/chapter-01/countries/banggeulladesi-bangladesh.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 방글라데시 사람입니다.",
@@ -204,7 +204,7 @@
       "tamilMeaning": "வியட்நாம்",
       "englishMeaning": "Vietnam",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/beteunam-vietnam.svg",
+      "image": "/images/chapter-01/countries/beteunam-vietnam.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 베트남 사람입니다.",
@@ -230,7 +230,7 @@
       "tamilMeaning": "இலங்கை",
       "englishMeaning": "Sri Lanka",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/seurirangka-sri-lanka.svg",
+      "image": "/images/chapter-01/countries/seurirangka-sri-lanka.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 스리랑카 사람입니다.",
@@ -256,7 +256,7 @@
       "tamilMeaning": "உஸ்பெகிஸ்தான்",
       "englishMeaning": "Uzbekistan",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/ujeubekiseutan-uzbekistan.svg",
+      "image": "/images/chapter-01/countries/ujeubekiseutan-uzbekistan.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 우즈베키스탄 사람입니다.",
@@ -282,7 +282,7 @@
       "tamilMeaning": "இந்தோனேசியா",
       "englishMeaning": "Indonesia",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/indonesia-indonesia.svg",
+      "image": "/images/chapter-01/countries/indonesia-indonesia.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 인도네시아 사람입니다.",
@@ -308,7 +308,7 @@
       "tamilMeaning": "சீனா",
       "englishMeaning": "China",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/jungguk-china.svg",
+      "image": "/images/chapter-01/countries/jungguk-china.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 중국 사람입니다.",
@@ -334,7 +334,7 @@
       "tamilMeaning": "கம்போடியா",
       "englishMeaning": "Cambodia",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/kambodia-cambodia.svg",
+      "image": "/images/chapter-01/countries/kambodia-cambodia.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 캄보디아 사람입니다.",
@@ -360,7 +360,7 @@
       "tamilMeaning": "கிர்கிஸ்தான்",
       "englishMeaning": "Kyrgyzstan",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/kireugiseuseutan-kyrgyzstan.svg",
+      "image": "/images/chapter-01/countries/kireugiseuseutan-kyrgyzstan.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 키르기스스탄 사람입니다.",
@@ -386,7 +386,7 @@
       "tamilMeaning": "தஜிகிஸ்தான்",
       "englishMeaning": "Tajikistan",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/tajikiseutan-tajikistan.svg",
+      "image": "/images/chapter-01/countries/tajikiseutan-tajikistan.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 타지키스탄 사람입니다.",
@@ -412,7 +412,7 @@
       "tamilMeaning": "தாய்லாந்து",
       "englishMeaning": "Thailand",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/taeguk-thailand.svg",
+      "image": "/images/chapter-01/countries/taeguk-thailand.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 태국 사람입니다.",
@@ -438,7 +438,7 @@
       "tamilMeaning": "பாகிஸ்தான்",
       "englishMeaning": "Pakistan",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/pakiseutan-pakistan.svg",
+      "image": "/images/chapter-01/countries/pakiseutan-pakistan.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 파키스탄 사람입니다.",
@@ -464,7 +464,7 @@
       "tamilMeaning": "பிலிப்பைன்ஸ்",
       "englishMeaning": "The Philippines",
       "category": "Countries",
-      "image": "/images/chapter-01/countries/pillipin-philippines.svg",
+      "image": "/images/chapter-01/countries/pillipin-philippines.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 필리핀 사람입니다.",
@@ -490,13 +490,13 @@
       "tamilMeaning": "மாணவர் / மாணவி",
       "englishMeaning": "Student",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/haksaeng-student.svg",
+      "image": "/images/chapter-01/occupations/haksaeng-student.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 학생입니다.",
         "romanization": "Jeoneun haksaengimnida.",
-        "tamilMeaning": "I am a student.",
-        "englishMeaning": "நான் ஒரு மாணவர் / மாணவி.",
+        "tamilMeaning": "நான் ஒரு மாணவர் / மாணவி.",
+        "englishMeaning": "I am a student.",
         "source": "guided-practice"
       },
       "tags": [
@@ -516,13 +516,13 @@
       "tamilMeaning": "ஆசிரியர்",
       "englishMeaning": "Teacher (honorific)",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/seonsaengnim-teacher.svg",
+      "image": "/images/chapter-01/occupations/seonsaengnim-teacher.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 선생님입니다.",
         "romanization": "Jeoneun seonsaengnimimnida.",
-        "tamilMeaning": "I am a teacher.",
-        "englishMeaning": "நான் ஆசிரியர்.",
+        "tamilMeaning": "நான் ஆசிரியர்.",
+        "englishMeaning": "I am a teacher.",
         "source": "guided-practice"
       },
       "tags": [
@@ -542,13 +542,13 @@
       "tamilMeaning": "நிறுவன ஊழியர்",
       "englishMeaning": "Company employee",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/hoesawon-company-employee.svg",
+      "image": "/images/chapter-01/occupations/hoesawon-company-employee.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 회사원입니다.",
         "romanization": "Jeoneun hoesawonimnida.",
-        "tamilMeaning": "I am a company employee.",
-        "englishMeaning": "நான் ஒரு நிறுவன ஊழியர்.",
+        "tamilMeaning": "நான் ஒரு நிறுவன ஊழியர்.",
+        "englishMeaning": "I am a company employee.",
         "source": "guided-practice"
       },
       "tags": [
@@ -568,13 +568,13 @@
       "tamilMeaning": "தொழிலாளர்",
       "englishMeaning": "Worker",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/geulloja-worker.svg",
+      "image": "/images/chapter-01/occupations/geulloja-worker.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 근로자입니다.",
         "romanization": "Jeoneun geullojaimnida.",
-        "tamilMeaning": "I am a worker.",
-        "englishMeaning": "நான் ஒரு தொழிலாளர்.",
+        "tamilMeaning": "நான் ஒரு தொழிலாளர்.",
+        "englishMeaning": "I am a worker.",
         "source": "guided-practice"
       },
       "tags": [
@@ -594,13 +594,13 @@
       "tamilMeaning": "காவல்துறை அதிகாரி",
       "englishMeaning": "Police officer",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/gyeongchalgwan-police-officer.svg",
+      "image": "/images/chapter-01/occupations/gyeongchalgwan-police-officer.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 경찰관입니다.",
         "romanization": "Jeoneun gyeongchalgwanimnida.",
-        "tamilMeaning": "I am a police officer.",
-        "englishMeaning": "நான் காவல்துறை அதிகாரி.",
+        "tamilMeaning": "நான் காவல்துறை அதிகாரி.",
+        "englishMeaning": "I am a police officer.",
         "source": "guided-practice"
       },
       "tags": [
@@ -620,13 +620,13 @@
       "tamilMeaning": "தீயணைப்பு வீரர்",
       "englishMeaning": "Firefighter",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/sobanggwan-firefighter.svg",
+      "image": "/images/chapter-01/occupations/sobanggwan-firefighter.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 소방관입니다.",
         "romanization": "Jeoneun sobanggwanimnida.",
-        "tamilMeaning": "I am a firefighter.",
-        "englishMeaning": "நான் தீயணைப்பு வீரர்.",
+        "tamilMeaning": "நான் தீயணைப்பு வீரர்.",
+        "englishMeaning": "I am a firefighter.",
         "source": "guided-practice"
       },
       "tags": [
@@ -646,13 +646,13 @@
       "tamilMeaning": "அரசு ஊழியர்",
       "englishMeaning": "Public official",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/gongmuwon-public-official.svg",
+      "image": "/images/chapter-01/occupations/gongmuwon-public-official.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 공무원입니다.",
         "romanization": "Jeoneun gongmuwonimnida.",
-        "tamilMeaning": "I am a public official.",
-        "englishMeaning": "நான் அரசு ஊழியர்.",
+        "tamilMeaning": "நான் அரசு ஊழியர்.",
+        "englishMeaning": "I am a public official.",
         "source": "guided-practice"
       },
       "tags": [
@@ -672,13 +672,13 @@
       "tamilMeaning": "கடை ஊழியர்",
       "englishMeaning": "Clerk",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/jeomwon-clerk.svg",
+      "image": "/images/chapter-01/occupations/jeomwon-clerk.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 점원입니다.",
         "romanization": "Jeoneun jeomwonimnida.",
-        "tamilMeaning": "I am a clerk.",
-        "englishMeaning": "நான் கடை ஊழியர்.",
+        "tamilMeaning": "நான் கடை ஊழியர்.",
+        "englishMeaning": "I am a clerk.",
         "source": "guided-practice"
       },
       "tags": [
@@ -698,13 +698,13 @@
       "tamilMeaning": "மருத்துவர்",
       "englishMeaning": "Doctor",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/uisa-doctor.svg",
+      "image": "/images/chapter-01/occupations/uisa-doctor.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 의사입니다.",
         "romanization": "Jeoneun uisaimnida.",
-        "tamilMeaning": "I am a doctor.",
-        "englishMeaning": "நான் மருத்துவர்.",
+        "tamilMeaning": "நான் மருத்துவர்.",
+        "englishMeaning": "I am a doctor.",
         "source": "guided-practice"
       },
       "tags": [
@@ -724,13 +724,13 @@
       "tamilMeaning": "செவிலியர்",
       "englishMeaning": "Nurse",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/ganhosa-nurse.svg",
+      "image": "/images/chapter-01/occupations/ganhosa-nurse.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 간호사입니다.",
         "romanization": "Jeoneun ganhosaimnida.",
-        "tamilMeaning": "I am a nurse.",
-        "englishMeaning": "நான் செவிலியர்.",
+        "tamilMeaning": "நான் செவிலியர்.",
+        "englishMeaning": "I am a nurse.",
         "source": "guided-practice"
       },
       "tags": [
@@ -750,13 +750,13 @@
       "tamilMeaning": "சமையல்காரர்",
       "englishMeaning": "Cook",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/yorisa-cook.svg",
+      "image": "/images/chapter-01/occupations/yorisa-cook.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 요리사입니다.",
         "romanization": "Jeoneun yorisaimnida.",
-        "tamilMeaning": "I am a cook.",
-        "englishMeaning": "நான் சமையல்காரர்.",
+        "tamilMeaning": "நான் சமையல்காரர்.",
+        "englishMeaning": "I am a cook.",
         "source": "guided-practice"
       },
       "tags": [
@@ -776,13 +776,13 @@
       "tamilMeaning": "ஓட்டுநர்",
       "englishMeaning": "Driver",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/unjeongisa-driver.svg",
+      "image": "/images/chapter-01/occupations/unjeongisa-driver.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 운전기사입니다.",
         "romanization": "Jeoneun unjeongisaimnida.",
-        "tamilMeaning": "I am a driver.",
-        "englishMeaning": "நான் ஓட்டுநர்.",
+        "tamilMeaning": "நான் ஓட்டுநர்.",
+        "englishMeaning": "I am a driver.",
         "source": "guided-practice"
       },
       "tags": [
@@ -802,13 +802,13 @@
       "tamilMeaning": "தொழில்நுட்ப நிபுணர்",
       "englishMeaning": "Technician",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/gisulja-technician.svg",
+      "image": "/images/chapter-01/occupations/gisulja-technician.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 기술자입니다.",
         "romanization": "Jeoneun gisuljaimnida.",
-        "tamilMeaning": "I am a technician.",
-        "englishMeaning": "நான் ஒரு தொழில்நுட்ப நிபுணர்.",
+        "tamilMeaning": "நான் ஒரு தொழில்நுட்ப நிபுணர்.",
+        "englishMeaning": "I am a technician.",
         "source": "guided-practice"
       },
       "tags": [
@@ -828,13 +828,13 @@
       "tamilMeaning": "தச்சர்",
       "englishMeaning": "Carpenter",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/moksu-carpenter.svg",
+      "image": "/images/chapter-01/occupations/moksu-carpenter.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 목수입니다.",
         "romanization": "Jeoneun moksuimnida.",
-        "tamilMeaning": "I am a carpenter.",
-        "englishMeaning": "நான் தச்சர்.",
+        "tamilMeaning": "நான் தச்சர்.",
+        "englishMeaning": "I am a carpenter.",
         "source": "guided-practice"
       },
       "tags": [
@@ -854,13 +854,13 @@
       "tamilMeaning": "விவசாயி",
       "englishMeaning": "Farmer",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/nongbu-farmer.svg",
+      "image": "/images/chapter-01/occupations/nongbu-farmer.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 농부입니다.",
         "romanization": "Jeoneun nongbuimnida.",
-        "tamilMeaning": "I am a farmer.",
-        "englishMeaning": "நான் விவசாயி.",
+        "tamilMeaning": "நான் விவசாயி.",
+        "englishMeaning": "I am a farmer.",
         "source": "guided-practice"
       },
       "tags": [
@@ -880,13 +880,13 @@
       "tamilMeaning": "மீனவர்",
       "englishMeaning": "Fisherperson",
       "category": "Occupations",
-      "image": "/images/chapter-01/occupations/eobu-fisherperson.svg",
+      "image": "/images/chapter-01/occupations/eobu-fisherperson.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 어부입니다.",
         "romanization": "Jeoneun eobuimnida.",
-        "tamilMeaning": "I am a fisher.",
-        "englishMeaning": "நான் மீனவர்.",
+        "tamilMeaning": "நான் மீனவர்.",
+        "englishMeaning": "I am a fisher.",
         "source": "guided-practice"
       },
       "tags": [

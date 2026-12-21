@@ -14,7 +14,7 @@ Every card contains Korean, Revised Romanization, Tamil and English meanings, a 
 
 Chapters 02–60 are visible as pending source slots. They intentionally contain no guessed title or vocabulary. Add each chapter only after its source material is supplied and reviewed.
 
-The illustrations in `public/images/chapter-01/` are original, lightweight SVGs: simplified flag art for country words and newly drawn role/meaning pictograms. The textbook’s artwork is not copied into the repository.
+The 18 country flags and 16 occupation illustrations in `public/images/chapter-01/` are WebP crops from the corresponding Chapter 1 vocabulary spreads in the supplied PDF (printed pages 51 and 54). The 9 related-word entries use original SVG mnemonic icons because those source strips have no illustrations. The crop/source distinction is recorded in the chapter data.
 
 ## Features
 
@@ -25,7 +25,7 @@ The illustrations in `public/images/chapter-01/` are original, lightweight SVGs:
 - Speech queue cancellation to prevent overlapping utterances; when no dedicated Korean voice is installed, the browser is asked for its `ko-KR` fallback voice
 - Favorites, learned, difficult, recent, and daily-goal progress saved in `localStorage` on the learner’s device
 - Search in Korean, Tamil, English, and romanization (`Ctrl/⌘+K` opens the explorer); chapter/category/difficulty and collection filters
-- Local SVG images for all 43 current words, checked by the data validator
+- Local chapter artwork: 34 source-page WebP crops plus 9 original related-word SVG icons; all referenced paths are checked by the data validator
 - Chapter data is discovered from separate JSON files rather than hard-coded into the UI
 
 ## Stack
@@ -33,7 +33,7 @@ The illustrations in `public/images/chapter-01/` are original, lightweight SVGs:
 - Next.js App Router (Next.js 16), React, TypeScript
 - Tailwind CSS plus a reusable CSS-token layer for claymorphism components
 - Framer Motion and Lucide icons
-- JSON chapter content and local SVG assets
+- JSON chapter content and local WebP/SVG assets
 - Browser `SpeechSynthesis` (no external audio service or API key required)
 
 ## Run locally

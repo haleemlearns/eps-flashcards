@@ -11,6 +11,7 @@ import {
   type KoreanSpeechSnapshot,
   type KoreanSpeechSpeed,
 } from "@/lib/korean-speech";
+import { LEGACY_STORAGE_KEYS } from "@/lib/storage-keys";
 
 interface SpeechPreferences {
   voiceURI: string | null;
@@ -85,7 +86,8 @@ export function KoreanSpeechProvider({ children }: { children: React.ReactNode }
 
   useEffect(() => {
     try {
-      const stored = window.localStorage.getItem(KOREAN_SPEECH_PREFERENCES_KEY);
+      const stored = window.localStorage.getItem(KOREAN_SPEECH_PREFERENCES_KEY)
+        || window.localStorage.getItem(LEGACY_STORAGE_KEYS.speechPreferences);
       if (stored) {
         const preferences = readPreferences(JSON.parse(stored));
         // eslint-disable-next-line react-hooks/set-state-in-effect -- preferences exist only in browser storage.

@@ -1,4 +1,6 @@
-export const KOREAN_SPEECH_PREFERENCES_KEY = "malar-korean-speech-v1";
+import { STORAGE_KEYS } from "./storage-keys";
+
+export const KOREAN_SPEECH_PREFERENCES_KEY = STORAGE_KEYS.speechPreferences;
 export const KOREAN_SPEECH_SPEEDS = [0.5, 0.75, 1, 1.25] as const;
 export type KoreanSpeechSpeed = (typeof KOREAN_SPEECH_SPEEDS)[number];
 export type KoreanSpeechStatus = "idle" | "speaking" | "paused";

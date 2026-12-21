@@ -4,14 +4,27 @@ import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import typescript from "typescript";
 
+const storageKeysPath = fileURLToPath(new URL("../src/lib/storage-keys.ts", import.meta.url));
+const storageKeysSource = await readFile(storageKeysPath, "utf8");
+const storageKeysCompiled = typescript.transpileModule(storageKeysSource, {
+  compilerOptions: { module: typescript.ModuleKind.CommonJS, target: typescript.ScriptTarget.ES2022 },
+});
+const storageKeysModule = { exports: {} };
+vm.runInNewContext(storageKeysCompiled.outputText, { module: storageKeysModule, exports: storageKeysModule.exports }, { filename: storageKeysPath });
+
 const sourcePath = fileURLToPath(new URL("../src/lib/korean-speech.ts", import.meta.url));
 const source = await readFile(sourcePath, "utf8");
 const compiled = typescript.transpileModule(source, {
   compilerOptions: { module: typescript.ModuleKind.CommonJS, target: typescript.ScriptTarget.ES2022 },
 });
 const loadedModule = { exports: {} };
-vm.runInNewContext(compiled.outputText, { module: loadedModule, exports: loadedModule.exports }, { filename: sourcePath });
-const { KoreanSpeechController, chooseKoreanVoice, getKoreanVoices, splitKoreanSpeech } = loadedModule.exports;
+const localRequire = (specifier) => {
+  if (specifier === "./storage-keys") return storageKeysModule.exports;
+  throw new Error(`Unexpected test dependency: ${specifier}`);
+};
+vm.runInNewContext(compiled.outputText, { module: loadedModule, exports: loadedModule.exports, require: localRequire }, { filename: sourcePath });
+const { KOREAN_SPEECH_PREFERENCES_KEY, KoreanSpeechController, chooseKoreanVoice, getKoreanVoices, splitKoreanSpeech } = loadedModule.exports;
+assert.equal(KOREAN_SPEECH_PREFERENCES_KEY, "eps-topik-in-tamil-korean-speech-v1");
 
 assert.deepEqual(Array.from(splitKoreanSpeech("안녕하세요. 반갑습니다!\n감사합니다.")), ["안녕하세요.", "반갑습니다!", "감사합니다."]);
 const longText = Array.from({ length: 80 }, (_, index) => `한국어 ${index + 1} 문장입니다.`).join(" ");

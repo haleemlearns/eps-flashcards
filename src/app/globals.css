@@ -773,8 +773,11 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
   .main-column { margin-left: 0; padding-bottom: 76px; }
   .topbar { height: 59px; padding: 0 16px; }
   .breadcrumb { display: none; }
-  .topbar-brand-mobile { display: flex; align-items: center; gap: 7px; color: var(--ink); font-size: 16px; letter-spacing: -.5px; }
+  .topbar-brand-mobile { display: flex; align-items: center; gap: 7px; color: var(--ink); font-size: 13px; letter-spacing: -.4px; }
   .topbar-brand-mobile .brand-mark { color: #fff; }
+  .topbar-brand-mobile .brand-name-wrap { line-height: 1; }
+  .topbar-brand-mobile .brand-name { font-size: 13px; letter-spacing: -.55px; }
+  .topbar-brand-mobile .brand-caption { margin-top: 3px; font-size: 7px; letter-spacing: 1.1px; }
   .topbar-actions { gap: 8px; }
   .topbar-search { width: 40px; height: 40px; justify-content: center; padding: 0; border-radius: 13px; }
   .topbar-search span, .topbar-search kbd, .profile-chip { display: none; }

@@ -4,8 +4,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import {
   EMPTY_PROGRESS,
   PROGRESS_STORAGE_KEY,
+  loadProgressFromStorage,
   localDayKey,
-  normalizeProgress,
   restoreProgress as restoreSavedProgress,
   scheduleReview,
   type ExamAttempt,
@@ -39,9 +39,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      const saved = window.localStorage.getItem(PROGRESS_STORAGE_KEY);
       // eslint-disable-next-line react-hooks/set-state-in-effect -- this client-only state is unavailable during SSR.
-      if (saved) setProgress(normalizeProgress(JSON.parse(saved)));
+      setProgress(loadProgressFromStorage(window.localStorage));
     } catch {
       // Learning should remain usable when storage is disabled or contains stale data.
     }

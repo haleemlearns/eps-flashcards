@@ -39,7 +39,7 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = `malar-progress-${new Date().toISOString().slice(0, 10)}.json`;
+      link.download = `eps-topik-in-tamil-progress-${new Date().toISOString().slice(0, 10)}.json`;
       document.body.appendChild(link);
       link.click();
       link.remove();
@@ -70,7 +70,7 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
       setBackupName(file.name);
       setMessage("Backup checked. Choose merge to keep both sets of progress, or replace to restore only this backup.");
     } catch (reason) {
-      setError(reason instanceof Error ? reason.message : "This file could not be read as a Malar progress backup.");
+      setError(reason instanceof Error ? reason.message : "This file could not be read as an EPS TOPIK in Tamil progress backup.");
     }
   };
 
@@ -114,7 +114,7 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
       </section>
 
       <section className="progress-section-card clay-card">
-        <div className="progress-section-heading"><div><div className="eyebrow"><Sparkles size={13} /> SUPPLEMENTARY EXAMS</div><h2>Recent attempts</h2><p>Scores apply only to Malar’s separate supplementary quiz sets.</p></div><span className="progress-section-count">{progress.examAttempts.length} saved</span></div>
+        <div className="progress-section-heading"><div><div className="eyebrow"><Sparkles size={13} /> SUPPLEMENTARY EXAMS</div><h2>Recent attempts</h2><p>Scores apply only to EPS TOPIK in Tamil supplementary quiz sets.</p></div><span className="progress-section-count">{progress.examAttempts.length} saved</span></div>
         {lastAttempts.length ? <ul className="progress-attempt-list">{lastAttempts.map((attempt) => <li key={attempt.id}><span>Chapter {formatChapter(attempt.chapter)}</span><strong>{attempt.score}/{attempt.total}</strong><small>{new Date(attempt.completedAt).toLocaleDateString()}</small></li>)}</ul> : <p className="progress-empty-copy">No exam attempts yet. Start a clearly labeled supplementary set in Exam Mode.</p>}
       </section>
 
@@ -128,7 +128,7 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
         {backupName && backupPreview && <div className="backup-preview"><strong>{backupName}</strong><span>{backupPreview.learnedIds.length} learned · {backupPreview.favoriteIds.length} favorites · {Object.keys(backupPreview.reviewSchedule).length} review schedules</span><div><button type="button" className="clay-button clay-button-soft" onClick={() => restore("merge")}><ArrowUpFromLine size={15} /> Merge safely</button><button type="button" className="clay-button clay-button-outline" onClick={() => restore("replace")}><RotateCcw size={15} /> Replace local progress</button></div></div>}
         {message && <p className="backup-status" role="status"><Check size={14} /> {message}</p>}
         {error && <p className="backup-error" role="alert"><CircleAlert size={14} /> {error}</p>}
-        <p className="backup-compat-note">The app continues using the existing <code>malar-eps-progress-v1</code> browser-storage key. Existing learned, difficult, favorite, seen, daily-goal, and today-learned data are retained.</p>
+        <p className="backup-compat-note">Your progress is saved on this device with the EPS TOPIK in Tamil storage key. Existing learned, difficult, favorite, seen, review-schedule, daily-goal, today-learned, and supplementary-exam data are retained.</p>
       </section>
     </div>
   );

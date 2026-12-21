@@ -7,13 +7,13 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Malar — EPS-TOPIK Korean",
-    template: "%s · Malar",
+    default: "EPS TOPIK in Tamil",
+    template: "%s · EPS TOPIK in Tamil",
   },
   description:
-    "A calm, visual Korean vocabulary practice space for Tamil-speaking EPS-TOPIK learners.",
-  applicationName: "Malar Korean",
-  appleWebApp: { capable: true, title: "Malar Korean", statusBarStyle: "default" },
+    "A calm, visual Korean vocabulary practice space from EPS TOPIK in Tamil, made for Tamil-speaking EPS-TOPIK learners.",
+  applicationName: "EPS TOPIK in Tamil",
+  appleWebApp: { capable: true, title: "EPS TOPIK in Tamil", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {

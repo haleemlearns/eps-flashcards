@@ -10,6 +10,7 @@
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "test:speech": "node scripts/test-korean-speech.mjs",
+    "test:progress": "node scripts/test-progress-storage.mjs",
     "validate:data": "node scripts/validate-data.mjs"
   },
   "dependencies": {

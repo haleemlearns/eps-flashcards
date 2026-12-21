@@ -5,9 +5,9 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowUpRight,
   BarChart3,
+  BookOpen,
   ChevronRight,
   ClipboardList,
-  Flower2,
   Home,
   LibraryBig,
   Moon,
@@ -20,6 +20,7 @@ import { MotionConfig } from "framer-motion";
 import { useEffect, useState } from "react";
 import { KoreanAudioToolbar } from "@/components/korean-audio-toolbar";
 import { useLearningProgress } from "@/components/progress-provider";
+import { LEGACY_STORAGE_KEYS, STORAGE_KEYS } from "@/lib/storage-keys";
 import { cn, formatChapter } from "@/lib/utils";
 import type { ChapterSummary } from "@/types/vocabulary";
 
@@ -60,18 +61,31 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
   const router = useRouter();
   const progress = useLearningProgress();
   const [dark, setDark] = useState(false);
+  const [themeHydrated, setThemeHydrated] = useState(false);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("malar-theme");
-    const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate the theme preference from browser storage after SSR.
-    setDark(stored ? stored === "dark" : Boolean(prefersDark));
+    try {
+      const current = window.localStorage.getItem(STORAGE_KEYS.theme);
+      const legacy = window.localStorage.getItem(LEGACY_STORAGE_KEYS.theme);
+      const stored = current === "dark" || current === "light" ? current : legacy;
+      const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate the theme preference from browser storage after SSR.
+      setDark(stored === "dark" || (stored !== "light" && Boolean(prefersDark)));
+    } catch {
+      setDark(false);
+    }
+    setThemeHydrated(true);
   }, []);
 
   useEffect(() => {
+    if (!themeHydrated) return;
     document.documentElement.classList.toggle("dark", dark);
-    window.localStorage.setItem("malar-theme", dark ? "dark" : "light");
-  }, [dark]);
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.theme, dark ? "dark" : "light");
+    } catch {
+      // The current session theme still works when browser storage is unavailable.
+    }
+  }, [dark, themeHydrated]);
 
   useEffect(() => {
     const handleSearchShortcut = (event: KeyboardEvent) => {
@@ -85,7 +99,7 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
     return () => window.removeEventListener("keydown", handleSearchShortcut);
   }, [pathname, router]);
 
-  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter study" : routeLabels[pathname] ?? "Malar Korean";
+  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter study" : routeLabels[pathname] ?? "EPS TOPIK in Tamil";
   const chapterPrefix = primaryChapter ? `ch${formatChapter(primaryChapter.chapter)}-` : "";
   const chapterLearned = primaryChapter ? progress.learnedIds.filter((id) => id.startsWith(chapterPrefix)).length : 0;
   const chapterPercent = primaryChapter?.vocabularyCount ? Math.round(chapterLearned / primaryChapter.vocabularyCount * 100) : 0;
@@ -95,9 +109,9 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
     <MotionConfig reducedMotion="user">
       <div className="app-frame">
         <aside className="desktop-sidebar" aria-label="Main navigation">
-          <Link href="/" className="brand-lockup" aria-label="Malar Korean home">
-            <span className="brand-mark"><Flower2 size={25} strokeWidth={2.2} /></span>
-            <span className="brand-name-wrap"><strong className="brand-name">malar</strong><span className="brand-caption">EPS-TOPIK KOREAN</span></span>
+          <Link href="/" className="brand-lockup" aria-label="EPS TOPIK in Tamil home">
+            <span className="brand-mark"><BookOpen size={25} strokeWidth={2.2} /></span>
+            <span className="brand-name-wrap"><strong className="brand-name">EPS TOPIK</strong><span className="brand-caption">in Tamil</span></span>
           </Link>
 
           <div className="sidebar-section-label">LEARN</div>
@@ -125,14 +139,17 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
         <div className="main-column">
           <header className="topbar">
             <div className="topbar-heading">
-              <Link href="/" className="topbar-brand-mobile" aria-label="Malar home"><span className="brand-mark small"><Flower2 size={19} /></span><b>malar</b></Link>
+              <Link href="/" className="topbar-brand-mobile" aria-label="EPS TOPIK in Tamil home">
+                <span className="brand-mark small"><BookOpen size={19} /></span>
+                <span className="brand-name-wrap"><b className="brand-name">EPS TOPIK</b><span className="brand-caption">in Tamil</span></span>
+              </Link>
               <div className="breadcrumb"><span>LEARNING SPACE</span><ChevronRight size={13} /><strong>{routeLabel}</strong></div>
             </div>
             <div className="topbar-actions">
               <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary"><Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd></Link>
               {pathname !== "/chapters" && <KoreanAudioToolbar />}
               <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
-              <div className="profile-chip" aria-label="Learner profile"><span className="profile-avatar">M</span><span className="profile-name">My learning</span></div>
+              <div className="profile-chip" aria-label="Learner profile"><span className="profile-avatar">E</span><span className="profile-name">My learning</span></div>
             </div>
           </header>
           <main className="page-content">{children}</main>

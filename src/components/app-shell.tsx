@@ -130,7 +130,7 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
             </div>
             <div className="topbar-actions">
               <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary"><Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd></Link>
-              <KoreanAudioToolbar />
+              {pathname !== "/chapters" && <KoreanAudioToolbar />}
               <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
               <div className="profile-chip" aria-label="Learner profile"><span className="profile-avatar">M</span><span className="profile-name">My learning</span></div>
             </div>

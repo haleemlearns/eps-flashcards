@@ -1493,8 +1493,6 @@ html.dark .speech-fallback-message { color: #f0d09e; }
 
 .chapter-tile { position: relative; }
 .chapter-tile-overlay-link { position: absolute; z-index: 1; inset: 0; border-radius: inherit; }
-.chapter-tile-title-audio { position: relative; z-index: 2; width: 30px; min-width: 30px; height: 30px; min-height: 30px; margin-inline: 4px; vertical-align: middle; }
-@media (max-width: 760px) { .chapter-tile-title-audio { width: 40px; min-width: 40px; height: 40px; min-height: 40px; } }
 
 .korean-audio-text[role="button"] { border-radius: 4px; cursor: pointer; text-decoration: underline dotted color-mix(in srgb, var(--primary-strong) 45%, transparent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .korean-audio-text[role="button"]:hover { color: var(--primary-strong); background: color-mix(in srgb, var(--primary-wash) 58%, transparent); text-decoration-color: var(--primary-strong); }

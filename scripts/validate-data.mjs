@@ -383,6 +383,26 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 8) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 120 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 8 Book Mode must preserve printed pages 120–129 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 8 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 8 page must remain explicitly source-verified.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 55) errors.push(`${file}: Chapter 8 must include all 55 vocabulary entries printed on pages 121 and 124.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![121, 124].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 8 vocabulary ${item.id} needs its printed English gloss and source page 121 or 124.`);
+        }
+      }
+    }
+  }
   validateNoSourceAnswerKeys(book, file);
 }
 

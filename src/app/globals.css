@@ -464,11 +464,12 @@ html.dark .grammar-note-icon { background: #37314f; }
 .study-counter { flex: none; color: var(--muted); font-size: 9px; }
 .study-counter strong { color: var(--primary-strong); font-size: 13px; }
 .flashcard-stage { position: relative; display: flex; justify-content: center; align-items: center; perspective: 1600px; min-height: 482px; padding: 0 42px; }
-.flashcard-rotator { position: relative; width: min(100%, 530px); min-height: 444px; transform-style: preserve-3d; }
-.flashcard-surface { position: relative; width: 100%; min-height: 444px; overflow: hidden; border-radius: 28px; background: var(--surface); transform-style: preserve-3d; }
-.flashcard-face { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 20px 22px 15px; border-radius: inherit; overflow: hidden; }
+.flashcard-rotator { position: relative; width: min(100%, 530px); min-height: 444px; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
+/* Keep this 3D wrapper unclipped: overflow:hidden flattens its faces and can reveal the mirrored front instead of the back. Each face clips its own contents. */
+.flashcard-surface { position: relative; width: 100%; min-height: 444px; border-radius: 28px; background: var(--surface); -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
+.flashcard-face { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 20px 22px 15px; border-radius: inherit; overflow: hidden; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .flashcard-front { background: radial-gradient(ellipse at 82% 29%, rgba(231,224,255,.55), transparent 40%), var(--surface); }
-.flashcard-back { background: radial-gradient(ellipse at 15% 4%, rgba(255,229,241,.44), transparent 38%), var(--surface); }
+.flashcard-back { transform: rotateY(180deg); background: radial-gradient(ellipse at 15% 4%, rgba(255,229,241,.44), transparent 38%), var(--surface); }
 .card-tap-layer { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; border: 0; border-radius: inherit; opacity: 0; background: transparent; cursor: pointer; }
 .flashcard-face > :not(.card-tap-layer) { position: relative; z-index: 1; pointer-events: none; }
 .flashcard-face button:not(.card-tap-layer) { position: relative; z-index: 2; pointer-events: auto; }

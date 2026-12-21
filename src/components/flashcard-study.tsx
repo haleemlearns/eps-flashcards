@@ -113,9 +113,9 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
 
       <div className="flashcard-stage">
         <div className="card-side-decoration card-side-left" aria-hidden="true"><span>{items.length > 1 ? items[(index - 1 + items.length) % items.length].korean : "말"}</span></div>
-        <motion.div className="flashcard-rotator" animate={{ rotateY: flipped ? 180 : 0 }} transition={{ duration: 0.54, ease: [0.22, 1, 0.36, 1] }} style={{ transformStyle: "preserve-3d" }}>
+        <motion.div className="flashcard-rotator" animate={{ rotateY: flipped ? 180 : 0 }} transition={{ duration: 0.54, ease: [0.22, 1, 0.36, 1] }}>
           <ClayCard className="flashcard-surface" aria-label={`Flashcard ${currentIndex} of ${items.length}`}>
-            <div className="flashcard-front flashcard-face" style={{ backfaceVisibility: "hidden" }}>
+            <div className="flashcard-front flashcard-face" aria-hidden={flipped} inert={flipped}>
               <button className="card-tap-layer" type="button" onClick={() => setFlipped(true)} aria-label="Reveal the meaning" />
               <div className="flashcard-topline">
                 <ClayBadge tone={current.category === "Countries" ? "blue" : current.category === "Occupations" ? "mint" : "lavender"}>{current.category}</ClayBadge>
@@ -132,7 +132,7 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
               <div className="flashcard-footer"><span><RotateCw size={14} /> Tap card to reveal meaning</span><span className="flashcard-card-num">{currentIndex} / {items.length}</span></div>
             </div>
 
-            <div className="flashcard-back flashcard-face" style={{ transform: "rotateY(180deg)", backfaceVisibility: "hidden" }}>
+            <div className="flashcard-back flashcard-face" aria-hidden={!flipped} inert={!flipped}>
               <button className="card-tap-layer" type="button" onClick={() => setFlipped(false)} aria-label="Show the Korean word" />
               <div className="flashcard-topline">
                 <ClayBadge tone="pink">MEANING</ClayBadge>

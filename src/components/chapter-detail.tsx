@@ -18,13 +18,13 @@ const EMPTY_CATEGORIES: string[] = [];
 
 const chapterTabs = [
   { id: "overview", label: "Overview", icon: Compass },
+  { id: "book", label: "Book", icon: BookOpenCheck },
   { id: "words", label: "Vocabulary", icon: BookOpen },
   { id: "grammar", label: "Grammar", icon: BookOpenCheck },
   { id: "conversation", label: "Conversation", icon: MessageCircle },
   { id: "culture", label: "Culture", icon: Globe },
   { id: "reading", label: "Reading Questions", icon: FileText },
   { id: "listening", label: "Listening Questions", icon: Headphones },
-  { id: "book", label: "Book", icon: BookOpenCheck },
   { id: "flashcards", label: "Practice", icon: Sparkles },
   { id: "revision", label: "Revision", icon: Flame },
 ] as const;

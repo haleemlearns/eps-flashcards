@@ -550,7 +550,7 @@ kbd { display: inline-grid; min-width: 18px; height: 17px; place-items: center; 
 .filtered-count { color: var(--muted); font-size: 9px; white-space: nowrap; }
 .filtered-count strong { color: var(--ink); }
 .explorer-filter-row > .clay-button { min-height: 34px; padding: 0 11px; font-size: 8px; }
-.vocabulary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.vocabulary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .vocabulary-tile { position: relative; min-width: 0; padding: 11px; overflow: hidden; border-radius: 21px; animation: tile-enter .28s both ease-out; box-shadow: var(--shadow-raised-small); transition: transform .17s ease, box-shadow .17s ease; }
 .vocabulary-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-raised); }
 @keyframes tile-enter { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
@@ -1505,4 +1505,126 @@ html.dark .speech-fallback-message { color: #f0d09e; }
 @media (max-width: 760px) {
   .book-contents-korean { margin-inline-start: 54px; font-size: 10px; }
   .book-contents-entry .book-contents-korean ~ .audio-button { width: 38px; min-width: 38px; height: 38px; min-height: 38px; }
+}
+
+/* Center page and section headings consistently on desktop and mobile. */
+.welcome-row,
+.page-heading-row {
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.welcome-row > :first-child,
+.page-heading-row > :first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.welcome-row > :last-child,
+.page-heading-row > :last-child { align-self: center; }
+.welcome-row .eyebrow,
+.page-heading-row .eyebrow,
+.section-heading-row .eyebrow,
+.chapter-hero-copy .eyebrow,
+.pending-chapter-hero .eyebrow,
+.progress-section-heading .eyebrow { justify-content: center; }
+.page-heading-row:has(.practice-total),
+.page-heading-row:has(.exam-attempt-total) { align-items: center; }
+
+.section-heading-row,
+.study-heading-row,
+.progress-section-heading,
+.book-source-order-heading {
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.section-heading-row > :first-child,
+.study-heading-copy,
+.progress-section-heading > :first-child,
+.book-source-order-heading > :first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.section-heading-row > :last-child,
+.study-tools,
+.progress-section-heading > :last-child,
+.book-source-order-heading > :last-child { align-self: center; }
+.chapter-section-heading .text-link { align-self: center; }
+.revision-collection .section-heading-row { align-items: center; }
+.study-tools { margin-top: 0; }
+.book-source-order-heading .listen-all-button { width: auto; }
+
+.chapter-hero-copy,
+.hero-copy { text-align: center; }
+.chapter-hero-badges { flex-wrap: wrap; justify-content: center; }
+.chapter-hero-actions { justify-content: center; }
+.hero-meta { flex-wrap: wrap; justify-content: center; }
+.chapter-hero-description { width: min(100%, 455px); margin-right: auto; margin-left: auto; }
+.hero-copy > p { margin-right: auto; margin-left: auto; }
+.pending-chapter-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.pending-chapter-hero h1,
+.pending-chapter-hero p { margin-right: auto; margin-left: auto; }
+.book-intro-card > div:nth-child(2) { text-align: center; }
+.book-support-disclaimer { justify-content: center; text-align: center; }
+.backup-heading { align-items: center; flex-direction: column; text-align: center; }
+
+/* Extra card width and wrapping keep the English and Tamil glosses readable. */
+.vocabulary-tamil,
+.vocabulary-english,
+.chapter-word-tamil,
+.chapter-word-english {
+  display: flex;
+  overflow: visible;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.vocabulary-tamil > span,
+.vocabulary-english > span,
+.chapter-word-tamil > span,
+.chapter-word-english > span {
+  color: var(--muted);
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .45px;
+  line-height: 1.35;
+}
+.vocabulary-tamil > strong,
+.vocabulary-english > strong,
+.chapter-word-tamil > strong,
+.chapter-word-english > strong {
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.chapter-word-english > small { color: var(--muted); font-size: 7px; line-height: 1.4; }
+
+@media (max-width: 760px) {
+  .welcome-row,
+  .page-heading-row,
+  .section-heading-row,
+  .study-heading-row,
+  .progress-section-heading,
+  .book-source-order-heading { align-items: center; text-align: center; }
+  .chapter-section-heading .text-link { align-self: center; }
+  .revision-collection .section-heading-row { align-items: center; }
+  .study-tools { align-self: center; }
+  .book-source-order-heading .listen-all-button { width: 100%; }
 }

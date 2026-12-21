@@ -6,7 +6,7 @@
   "source": {
     "file": "1.pdf (user-provided source)",
     "pages": "Printed pages 50–59 (PDF pages 1–10)",
-    "notes": "The 43 vocabulary cards retain their original IDs and cover all 18 country names, 16 occupations, and 9 related words shown on printed pages 51 and 54. Exact printed English glosses are recorded separately from learner-facing meanings. The Chapter 1 Book sequence transcribes and references all ten supplied PDF pages (printed pp. 50–59); see chapter-01-book.json. Tamil meanings and any English support not printed in the textbook are supplementary learner translations. The supplied PDF references audio tracks 28–32 but does not include playable audio; no original answer keys are provided. Chapters without supplied source material remain empty.",
+    "notes": "The 43 vocabulary cards retain their original IDs and cover all 18 country names, 16 occupations, and 9 related words shown on printed pages 51 and 54. Exact printed English glosses are recorded separately from learner-facing meanings. The Grammar tab summarizes the two printed grammar points on pp. 52 and 55 (입니다/입니까? and 은/는), with textbook examples cited by page; Tamil explanations are supplementary learner support. The Chapter 1 Book sequence transcribes and references all ten supplied PDF pages (printed pp. 50–59); see chapter-01-book.json. Tamil meanings and any English support not printed in the textbook are supplementary learner translations. The supplied PDF references audio tracks 28–32 but does not include playable audio; no original answer keys are provided. Chapters without supplied source material remain empty.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -1184,6 +1184,109 @@
       ],
       "difficulty": "easy",
       "sourcePage": 54
+    }
+  ],
+  "grammarLessons": [
+    {
+      "id": "formal-copula-imnida-imnikka",
+      "koreanPattern": "입니다 / 입니까?",
+      "tamilTitle": "அடையாளத்தை மரியாதையாகச் சொல்லவும் கேட்கவும்",
+      "beginnerSummaryTamil": "பெயர்ச்சொல்லால் ஒருவரின் அடையாளம் அல்லது பண்பை முறையான மரியாதை வாக்கியத்தில் கூற ‘입니다’ பயன்படுகிறது. அதே பண்பைப் பற்றி கேள்வி கேட்க ‘입니까?’ பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "முறையான மரியாதைக் கூற்றில்",
+          "formula": "பெயர்ச்சொல் + 입니다",
+          "explanationTamil": "ஒருவரின் அடையாளம் அல்லது பண்பைக் கூறும்போது, பெயர்ச்சொல்லுக்குப் பின் 입니다 சேர்க்கவும். பாடப்பக்கத்தில் இது முறையான சூழலில் மரியாதையாகப் பேசும் வாக்கியப் பயனிலை என விளக்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "அதே பண்பைக் கேள்வியாகக் கேட்க",
+          "formula": "பெயர்ச்சொல் + 입니까?",
+          "explanationTamil": "입니까? என்பது 입니다 என்பதன் கேள்வி வடிவம். ஒருவரின் அடையாளம் அல்லது பண்பைப் பற்றி கேட்கும்போது பெயர்ச்சொல்லுக்குப் பின் இதைப் பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "(저는) 유수프입니다.",
+          "romanization": "(jeoneun) Yuseupeu-imnida.",
+          "tamilMeaning": "(நான்) யூசுப்.",
+          "source": "textbook",
+          "sourcePage": 52
+        },
+        {
+          "korean": "왕민입니다.",
+          "romanization": "Wang Min-imnida.",
+          "tamilMeaning": "(நான்) வாங் மின்.",
+          "source": "textbook",
+          "sourcePage": 52
+        },
+        {
+          "korean": "가: 어느 나라 사람입니까?",
+          "romanization": "Ga: Eoneu nara saramimnikka?",
+          "tamilMeaning": "அ: நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?",
+          "source": "textbook",
+          "sourcePage": 52
+        },
+        {
+          "korean": "나: (저는) 라오스 사람입니다.",
+          "romanization": "Na: (jeoneun) Raoseu saramimnida.",
+          "tamilMeaning": "ஆ: (நான்) லாவோஸைச் சேர்ந்தவன் / சேர்ந்தவள்.",
+          "source": "textbook",
+          "sourcePage": 52
+        }
+      ],
+      "sourcePages": [
+        52
+      ]
+    },
+    {
+      "id": "topic-particles-eun-neun",
+      "koreanPattern": "은/는",
+      "tamilTitle": "வாக்கியத்தின் தலைப்பைக் குறிக்கும் 은/는",
+      "beginnerSummaryTamil": "은/는 பெயர்ச்சொல்லுடன் இணைந்து வாக்கியத்தின் தலைப்பு அல்லது பேசப்படும் பொருளைக் குறிக்கிறது. சொல்லின் இறுதியில் 받침 இருந்தால் 은; 받침 இல்லாவிட்டால் 는.",
+      "rules": [
+        {
+          "titleTamil": "வாக்கியத்தின் தலைப்பைக் குறிக்கும்",
+          "formula": "பெயர்ச்சொல் + 은/는",
+          "explanationTamil": "은/는 ஒரு பெயர்ச்சொல்லுடன் சேர்ந்து, வாக்கியத்தில் எதைப் பற்றி பேசுகிறோம் என்பதைச் சுட்டுகிறது."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால்",
+          "formula": "받침 ○ → 은  ·  푸캄 → 푸캄은",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 (இறுதி மெய்) இருந்தால் 은 சேர்க்கப்படுகிறது. பாடப்பக்க அட்டவணையில் 푸캄은 எடுத்துக்காட்டாகக் கொடுக்கப்பட்டுள்ளது."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால்",
+          "formula": "받침 × → 는  ·  자야 → 자야는",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால் 는 சேர்க்கப்படுகிறது. பாடப்பக்க அட்டவணையில் 자야는 எடுத்துக்காட்டாக உள்ளது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "투안은 목수입니다.",
+          "romanization": "Tuan-eun moksu-imnida.",
+          "tamilMeaning": "துவான் ஒரு தச்சர்.",
+          "source": "textbook",
+          "sourcePage": 55
+        },
+        {
+          "korean": "진수 씨는 회사원입니다.",
+          "romanization": "Jinsu ssineun hoesawon-imnida.",
+          "tamilMeaning": "ஜின்சு நிறுவன ஊழியர்.",
+          "source": "textbook",
+          "sourcePage": 55
+        },
+        {
+          "korean": "자하라 씨는 파키스탄 사람입니다.",
+          "romanization": "Zahara ssineun Pakiseutan saramimnida.",
+          "tamilMeaning": "ஜஹாரா பாகிஸ்தானைச் சேர்ந்தவர்.",
+          "source": "textbook",
+          "sourcePage": 55
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொல்லின் இறுதி அமைப்பைப் பார்த்து வடிவத்தைத் தேர்ந்தெடுக்கவும்: 받침 இருந்தால் 은; இல்லையெனில் 는. இரண்டும் வாக்கியத்தின் தலைப்பைக் குறிக்கின்றன.",
+      "sourcePages": [
+        55
+      ]
     }
   ]
 }

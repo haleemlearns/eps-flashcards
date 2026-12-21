@@ -402,7 +402,7 @@ html.dark .chapter-detail-hero { background: linear-gradient(115deg, #383451, #3
 .chapter-mode-tabs button:hover { color: var(--primary-strong); }
 .chapter-mode-tabs button.is-active { color: var(--primary-strong); background: var(--primary-wash); box-shadow: var(--shadow-inset); }
 .chapter-section-heading h2 { font-size: 21px; }
-.category-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+.category-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 15px; }
 .category-card { position: relative; display: flex; min-height: 178px; align-items: flex-end; overflow: hidden; padding: 15px; border: 1px solid rgba(255,255,255,.85); border-radius: 22px; color: var(--ink); text-align: left; box-shadow: var(--shadow-raised); cursor: pointer; transition: transform .2s ease, box-shadow .2s ease; }
 .category-card:hover { transform: translateY(-3px) rotate(-.4deg); box-shadow: 13px 15px 28px rgba(101, 88, 145, .17), -6px -6px 18px rgba(255,255,255,.85); }
 .category-lavender { background: linear-gradient(135deg, #e9e3ff, #f4efff); }

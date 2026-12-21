@@ -23,6 +23,16 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
 
   const vocabulary = content?.vocabulary ?? EMPTY_VOCABULARY;
   const categoryNames = content?.categories ?? EMPTY_CATEGORIES;
+  const chapterLabel = `Chapter ${formatChapter(content?.chapter ?? chapterNumber)}`;
+  const chapterPrefix = `ch${formatChapter(content?.chapter ?? chapterNumber)}-`;
+  const chapterDescription = content?.description ?? (content?.chapter === 1
+    ? "Introduce yourself with the words for countries, occupations, and the essential expressions in between."
+    : "Explore this chapter’s Korean vocabulary and build confidence one card at a time.");
+  const aboutSet = content?.chapter === 1
+    ? "The 43 headwords come from the two vocabulary spreads and their related-word strips in the supplied PDF. Example sentences are clearly labeled guided practice."
+    : content?.source.notes;
+  const heroImage = content?.heroImage ?? vocabulary[0]?.image;
+  const practicePattern = content?.practicePattern;
   const selectedItems = useMemo(() => category === "All words" ? vocabulary : vocabulary.filter((item) => item.category === category), [category, vocabulary]);
   const categoryCounts = categoryNames.map((name) => ({ name, count: vocabulary.filter((item) => item.category === name).length }));
   const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
@@ -58,11 +68,11 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
           <div className="eyebrow"><span className="tiny-live-dot" /> CHAPTER {formatChapter(content.chapter)} · SOURCE VERIFIED</div>
           <h1>{content.englishTitle}</h1>
           <p className="chapter-title-korean" lang="ko">{content.title}</p>
-          <p className="chapter-hero-description">Introduce yourself with the words for countries, occupations, and the essential expressions in between.</p>
+          <p className="chapter-hero-description">{chapterDescription}</p>
           <div className="chapter-hero-badges"><ClayBadge tone="blue"><BookOpen size={13} /> {content.vocabulary.length} vocabulary cards</ClayBadge><ClayBadge tone="mint"><Layers3 size={13} /> {categoryCounts.length} learning groups</ClayBadge></div>
-          <div className="chapter-hero-actions"><ClayButton icon={<Sparkles size={16} />} onClick={() => changeMode("flashcards")}>Start learning</ClayButton><button className="chapter-secondary-action" onClick={() => { setCategory("All words"); changeMode("revision"); }}><Flame size={16} /> Review focus words <span>{progress.difficultIds.filter((id) => id.startsWith("ch01-")).length}</span></button></div>
+          <div className="chapter-hero-actions"><ClayButton icon={<Sparkles size={16} />} onClick={() => changeMode("flashcards")}>Start learning</ClayButton><button className="chapter-secondary-action" onClick={() => { setCategory("All words"); changeMode("revision"); }}><Flame size={16} /> Review focus words <span>{progress.difficultIds.filter((id) => id.startsWith(chapterPrefix)).length}</span></button></div>
         </div>
-        <div className="chapter-hero-art" aria-hidden="true"><div className="chapter-hero-halo" /><div className="chapter-hero-flag"><VocabularyImage src="/images/chapter-01/countries/hanguk-south-korea.webp" alt="" /></div><div className="chapter-hero-sticker">자기소개 <span>01</span></div><div className="chapter-hero-mini"><strong>{completion}%</strong><small>chapter learned</small></div></div>
+        <div className="chapter-hero-art" aria-hidden="true"><div className="chapter-hero-halo" />{heroImage && <div className="chapter-hero-flag"><VocabularyImage src={heroImage} alt="" /></div>}<div className="chapter-hero-sticker">{content.title} <span>{formatChapter(content.chapter)}</span></div><div className="chapter-hero-mini"><strong>{completion}%</strong><small>chapter learned</small></div></div>
         <div className="chapter-hero-progress"><div className="chapter-hero-progress-label"><span>Your chapter progress</span><b>{learnedCount} / {content.vocabulary.length} words</b></div><div className="chapter-progress-track"><span style={{ width: `${completion}%` }} /></div></div>
       </section>
 
@@ -70,7 +80,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
         {[{ id: "overview", label: "Overview", icon: Compass }, { id: "words", label: "Vocabulary", icon: BookOpen }, { id: "flashcards", label: "Flashcards", icon: Sparkles }, { id: "revision", label: "Revision", icon: Flame }].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
       </div>
 
-      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? "Chapter 01 focus review" : `${category === "All words" ? "Chapter 01" : category} flashcards`} onExit={() => setMode("overview")} />}
+      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} flashcards`} onExit={() => setMode("overview")} />}
 
       {mode === "overview" && (
         <>
@@ -83,20 +93,20 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
                 <button key={group.name} type="button" className={`category-card ${colors[index % colors.length]}`} onClick={() => { setCategory(group.name); setStudyItems(content.vocabulary.filter((item) => item.category === group.name)); setMode("flashcards"); }}>
                   <span className="category-card-count">{String(group.count).padStart(2, "0")} WORDS</span>
                   <span className="category-card-image">{sample && <VocabularyImage src={sample.image} alt="" />}</span>
-                  <span className="category-card-title"><strong>{group.name === "Countries" ? "Countries" : group.name === "Occupations" ? "Occupations" : "First expressions"}</strong><small>{group.name === "Countries" ? "Where are you from?" : group.name === "Occupations" ? "What do you do?" : "Small words, big meaning"}</small></span>
+                  <span className="category-card-title"><strong>{group.name === "Related words" ? "First expressions" : group.name}</strong><small>{content.categoryDescriptions?.[group.name] ?? (group.name === "Countries" ? "Where are you from?" : group.name === "Occupations" ? "What do you do?" : group.name === "Related words" ? "Small words, big meaning" : "Explore the words in this group")}</small></span>
                   <span className="category-card-arrow"><ArrowRight size={17} /></span>
                 </button>
               );
             })}
           </section>
-          <ClayCard className="chapter-grammar-note"><div className="grammar-note-icon"><Sparkles size={19} /></div><div><span className="eyebrow">A PATTERN TO TRY</span><h3>저는 {content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.</h3><p>“I am a …” · A guided practice pattern from this chapter, not a quoted textbook sentence.</p></div><KoreanAudioButton text={`저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`} label="Listen to the sample pattern" /></ClayCard>
-          <div className="chapter-source-callout"><Sparkles size={15} /><p><strong>About this set.</strong> The 43 headwords come from the two vocabulary spreads and their related-word strips in the supplied PDF. Example sentences are clearly labeled guided practice.</p></div>
+          <ClayCard className="chapter-grammar-note"><div className="grammar-note-icon"><Sparkles size={19} /></div><div><span className="eyebrow">A PATTERN TO TRY</span><h3>{practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`}</h3><p>{practicePattern ? <><span lang="ta">{practicePattern.tamilMeaning}</span> · {practicePattern.englishMeaning}{practicePattern.note && <small>{practicePattern.note}</small>}</> : <>“I am a …” · A guided practice pattern from this chapter, not a quoted textbook sentence.</>}</p></div><KoreanAudioButton text={practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`} label="Listen to the sample pattern" /></ClayCard>
+          <div className="chapter-source-callout"><Sparkles size={15} /><p><strong>About this set.</strong> {aboutSet}</p></div>
         </>
       )}
 
       {mode === "words" && (
         <section className="chapter-words-view">
-          <div className="section-heading-row chapter-section-heading"><div><span className="eyebrow">CHAPTER 01 WORD LIST</span><h2>Meet each word.</h2><p>Listen to pronunciation or save a word for a second look.</p></div><div className="word-list-count">{selectedItems.length} words</div></div>
+          <div className="section-heading-row chapter-section-heading"><div><span className="eyebrow">CHAPTER {formatChapter(content.chapter)} WORD LIST</span><h2>Meet each word.</h2><p>Listen to pronunciation or save a word for a second look.</p></div><div className="word-list-count">{selectedItems.length} words</div></div>
           <div className="filter-pills chapter-word-filters"><button type="button" className={category === "All words" ? "filter-pill is-selected" : "filter-pill"} onClick={() => setCategory("All words")}>All words <span>{content.vocabulary.length}</span></button>{categoryCounts.map((group) => <button type="button" key={group.name} className={category === group.name ? "filter-pill is-selected" : "filter-pill"} onClick={() => setCategory(group.name)}>{group.name} <span>{group.count}</span></button>)}</div>
           <div className="chapter-word-grid">
             {selectedItems.map((item) => {

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "countries",
+    "name": "Countries",
+    "koreanHeading": "나라 이름",
+    "tamilLabel": "நாடுகள்",
+    "englishPrompt": "Where are you from?",
+    "tone": "blue"
+  },
+  {
+    "id": "occupations",
+    "name": "Occupations",
+    "koreanHeading": "직업명",
+    "tamilLabel": "தொழில்கள்",
+    "englishPrompt": "What do you do?",
+    "tone": "mint"
+  },
+  {
+    "id": "related-words",
+    "name": "Related words",
+    "koreanHeading": "관련 어휘",
+    "tamilLabel": "தொடர்புடைய சொற்கள்",
+    "englishPrompt": "Small words, big meaning.",
+    "tone": "lavender"
+  }
+]

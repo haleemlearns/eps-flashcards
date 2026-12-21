@@ -1,0 +1,1814 @@
+{
+  "chapter": 10,
+  "sourceFile": "10.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 140–149. The scans preserve the original page layout and artwork; exercises remain unanswered unless a response was already printed as an example.",
+  "limitations": [
+    "The PDF references audio tracks 73–77 but contains no playable recordings. Original audio is marked unavailable; no recording has been fabricated.",
+    "Reading, listening, writing, and speaking activities are preserved without answer keys. The printed listening script contains only the text on page 149.",
+    "Tamil translations and English not printed in the textbook are supplementary learner support. Three small vocabulary pictograms are supplementary artwork; all other illustrations and page scans are source-derived."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 140,
+      "title": {
+        "korean": "물건 구입",
+        "sourceEnglish": "Shopping"
+      },
+      "image": "/images/chapter-10/source-pages/page-140.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "물건 구입",
+            "sourceEnglish": "Shopping"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 140,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 140,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "물건의 상태에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer about the descriptions of things.",
+              "learnerEnglish": "Can ask and answer about how items look or feel.",
+              "learnerTamil": "பொருட்களின் நிலை குறித்து கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "필요한 것을 상대방에게 요청할 수 있다.",
+              "sourceEnglish": "Can request items needed from others.",
+              "learnerEnglish": "Can politely request items I need.",
+              "learnerTamil": "தேவையான பொருட்களை மற்றவர்களிடம் கேட்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 141,
+      "title": {
+        "korean": "어휘 1 · 상태 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Description Words"
+      },
+      "image": "/images/chapter-10/source-pages/page-141.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "description-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "상태 관련 어휘",
+            "sourceEnglish": "Description Words"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch10-v001",
+            "ch10-v002",
+            "ch10-v003",
+            "ch10-v004",
+            "ch10-v005",
+            "ch10-v006",
+            "ch10-v007",
+            "ch10-v008",
+            "ch10-v009",
+            "ch10-v010",
+            "ch10-v011",
+            "ch10-v012"
+          ]
+        },
+        {
+          "id": "description-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words printed beneath the pictures",
+            "learnerTamil": "படங்களின் கீழே அச்சிடப்பட்ட தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch10-v013",
+            "ch10-v014",
+            "ch10-v015",
+            "ch10-v016",
+            "ch10-v017",
+            "ch10-v018",
+            "ch10-v019"
+          ]
+        },
+        {
+          "id": "description-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 날씨가 나빠요? 나: 아니요, 날씨가 좋아요.",
+              "sourceEnglish": "Example: A: Is the weather bad? B: No, the weather is good.",
+              "learnerEnglish": "எடுத்துக்காட்டு: A: வானிலை மோசமாக இருக்கிறதா? B: இல்லை, வானிலை நன்றாக இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "description-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerEnglish": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "description-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 오렌지가 많아요? 나: 아니요, __________.",
+                    "sourceEnglish": "(1) A: Are there many oranges? B: No, __________.",
+                    "learnerEnglish": "(1) A: ஆரஞ்சுகள் நிறைய இருக்கிறதா? B: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "description-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 상자가 가벼워요? 나: 아니요, __________.",
+                    "sourceEnglish": "(2) A: Is the box light? B: No, __________.",
+                    "learnerEnglish": "(2) A: பெட்டி எடை குறைவாக இருக்கிறதா? B: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "description-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 수박이 작아요? 나: 아니요, __________.",
+                    "sourceEnglish": "(3) A: Is the watermelon small? B: No, __________.",
+                    "learnerEnglish": "(3) A: தர்பூசணி சிறியதா? B: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "description-q4",
+                  "prompt": {
+                    "korean": "(4) 가: 케이크가 싸요? 나: 아니요, __________.",
+                    "sourceEnglish": "(4) A: Is the cake cheap? B: No, __________.",
+                    "learnerEnglish": "(4) A: கேக் மலிவானதா? B: இல்லை, __________."
+                  }
+                }
+              ],
+              "note": "The source page leaves all four responses blank; no answers are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 142,
+      "title": {
+        "korean": "-네요",
+        "sourceEnglish": "GRAMMAR 1 · -네요"
+      },
+      "image": "/images/chapter-10/source-pages/page-142.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grammar-neyo-source",
+          "kind": "grammar",
+          "title": {
+            "korean": "-네요"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 142,
+            "verification": "verified",
+            "note": "The source also explains ㄹ deletion before endings beginning with ㄴ, ㅂ, or ㅅ; see the printed page scan."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-네요’는 동사, 형용사에 붙어 새롭게 안 사실 또는 지금 느끼거나 눈에 보이는 것에 대해서 가볍게 감탄하거나 놀람을 나타낸다.",
+              "sourceEnglish": "‘-네요’ is attached to verbs and adjectives to lightly express surprise or admiration about something newly learned, seen, or felt.",
+              "learnerEnglish": "புதிதாக அறிந்த, இப்போது உணர்ந்த அல்லது கண்ணுக்குத் தெரிந்த ஒன்றைப் பற்றி மென்மையான வியப்பையோ பாராட்டையோ -네요 மூலம் தெரிவிக்கலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "수박이 정말 크네요.",
+              "sourceEnglish": "The watermelon is really big.",
+              "learnerEnglish": "தர்பூசணி உண்மையிலேயே பெரியதாக இருக்கிறது."
+            },
+            {
+              "korean": "날씨가 정말 덥네요.",
+              "sourceEnglish": "The weather is really hot.",
+              "learnerEnglish": "வானிலை உண்மையிலேயே சூடாக இருக்கிறது."
+            },
+            {
+              "korean": "닛차난 씨는 한국 음식을 잘 만드네요.",
+              "sourceEnglish": "Nitchanan makes Korean food well.",
+              "learnerEnglish": "நிட்சனன் கொரிய உணவை நன்றாகச் செய்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "neyo-choice-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "1. 알맞은 것을 골라 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 142,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "neyo-choice-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerEnglish": "சரியான சொல்லைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "neyo-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 영어 공부가 어때요? 나: 조금 __________.",
+                    "sourceEnglish": "(1) A: How is studying English? B: It is a little __________.",
+                    "learnerEnglish": "(1) A: ஆங்கிலம் படிப்பது எப்படி இருக்கிறது? B: கொஞ்சம் __________."
+                  }
+                },
+                {
+                  "id": "neyo-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 날씨가 어때요? 나: 오늘 정말 __________.",
+                    "sourceEnglish": "(2) A: How is the weather? B: It is really __________ today.",
+                    "learnerEnglish": "(2) A: வானிலை எப்படி இருக்கிறது? B: இன்று உண்மையிலேயே __________."
+                  }
+                },
+                {
+                  "id": "neyo-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 이 수박은 삼만 원이에요. 나: 네? __________.",
+                    "sourceEnglish": "(3) A: This watermelon is 30,000 won. B: What? __________.",
+                    "learnerEnglish": "(3) A: இந்தத் தர்பூசணி முப்பதாயிரம் வோன். B: என்ன? __________."
+                  }
+                },
+                {
+                  "id": "neyo-q4",
+                  "prompt": {
+                    "korean": "(4) 가: 이 사람이 우리 언니예요. 나: 언니가 __________.",
+                    "sourceEnglish": "(4) A: This person is my older sister. B: Your sister is __________.",
+                    "learnerEnglish": "(4) A: இவர் என் அக்கா. B: உங்கள் அக்கா __________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "춥다",
+                  "sourceEnglish": "cold",
+                  "learnerEnglish": "குளிராக"
+                },
+                {
+                  "korean": "예쁘다",
+                  "sourceEnglish": "pretty",
+                  "learnerEnglish": "அழகாக"
+                },
+                {
+                  "korean": "어렵다",
+                  "sourceEnglish": "difficult",
+                  "learnerEnglish": "கடினமாக"
+                },
+                {
+                  "korean": "비싸다",
+                  "sourceEnglish": "expensive",
+                  "learnerEnglish": "விலையுயர்ந்ததாக"
+                }
+              ],
+              "note": "The source prints a word bank and blanks only; the exercise is intentionally unanswered."
+            }
+          ]
+        },
+        {
+          "id": "neyo-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "2. 그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 142,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 커피가 어때요? 나: 커피가 뜨겁네요.",
+              "sourceEnglish": "A: How is the coffee? B: The coffee is hot.",
+              "learnerEnglish": "A: காபி எப்படி இருக்கிறது? B: காபி சூடாக இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "neyo-picture-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerEnglish": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "neyo-speaking-q1",
+                  "prompt": {
+                    "korean": "(1) 딸기, 맛있다",
+                    "sourceEnglish": "(1) strawberries · tasty",
+                    "learnerEnglish": "(1) ஸ்ட்ராபெரி · சுவையானது"
+                  }
+                },
+                {
+                  "id": "neyo-speaking-q2",
+                  "prompt": {
+                    "korean": "(2) 사과, 싱싱하다",
+                    "sourceEnglish": "(2) apple · fresh",
+                    "learnerEnglish": "(2) ஆப்பிள் · பசுமையானது"
+                  }
+                },
+                {
+                  "id": "neyo-speaking-q3",
+                  "prompt": {
+                    "korean": "(3) 날씨, 바람이 많이 불다",
+                    "sourceEnglish": "(3) weather · very windy",
+                    "learnerEnglish": "(3) வானிலை · பலமாகக் காற்று வீசுகிறது"
+                  }
+                }
+              ],
+              "note": "The image cues are printed, but the learner responses are not supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 143,
+      "title": {
+        "korean": "대화 1 · 과일 가게",
+        "sourceEnglish": "CONVERSATION 1 · Fruit Shop"
+      },
+      "image": "/images/chapter-10/source-pages/page-143.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "fruit-shop-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 73,
+            "status": "unavailable",
+            "note": "Track 73 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "주인",
+              "speakerEnglish": "Shop owner",
+              "lines": [
+                {
+                  "korean": "어서 오세요.",
+                  "sourceEnglish": "Welcome.",
+                  "learnerEnglish": "வரவேற்கிறோம்."
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "안녕하세요? 과일이 싱싱하네요. 뭐가 맛있어요?",
+                  "sourceEnglish": "Hello. The fruit looks fresh! Which ones are tasty?",
+                  "learnerEnglish": "வணக்கம். பழங்கள் பசுமையாக இருக்கின்றன! எவை சுவையாக இருக்கும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "주인",
+              "speakerEnglish": "Shop owner",
+              "lines": [
+                {
+                  "korean": "딸기하고 오렌지가 맛있어요.",
+                  "sourceEnglish": "Strawberries and oranges are tasty.",
+                  "learnerEnglish": "ஸ்ட்ராபெரியும் ஆரஞ்சும் சுவையாக இருக்கின்றன."
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "그럼 딸기 한 상자하고 오렌지 다섯 개 주세요.",
+                  "sourceEnglish": "Then give me one box of strawberries and five oranges.",
+                  "learnerEnglish": "அப்படியானால் ஒரு பெட்டி ஸ்ட்ராபெரியும் ஐந்து ஆரஞ்சுகளும் கொடுங்கள்."
+                },
+                {
+                  "korean": "얼마예요?",
+                  "sourceEnglish": "How much is it?",
+                  "learnerEnglish": "எவ்வளவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "주인",
+              "speakerEnglish": "Shop owner",
+              "lines": [
+                {
+                  "korean": "이만 원이에요.",
+                  "sourceEnglish": "It’s 20,000 won.",
+                  "learnerEnglish": "இருபதாயிரம் வோன்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "fruit-shop-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerEnglish": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "fruit-shop-q1",
+                  "prompt": {
+                    "korean": "① 과일이 어때요?",
+                    "sourceEnglish": "① How are the fruits?",
+                    "learnerEnglish": "① பழங்கள் எப்படி இருக்கின்றன?"
+                  }
+                },
+                {
+                  "id": "fruit-shop-q2",
+                  "prompt": {
+                    "korean": "② 프엉은 무슨 과일을 샀어요?",
+                    "sourceEnglish": "② What fruit did Phuong buy?",
+                    "learnerEnglish": "② ப்ருவோங் எந்தப் பழங்களை வாங்கினார்?"
+                  }
+                }
+              ],
+              "note": "The source prints questions only; no answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "fruit-shop-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 어서 오세요. 나: 수박이 정말 크네요. 얼마예요? 가: 이만 원이에요.",
+              "sourceEnglish": "Example dialogue: A: Welcome. B: The watermelon is really big. How much is it? A: It is 20,000 won.",
+              "learnerEnglish": "எடுத்துக்காட்டு: A: வரவேற்கிறோம். B: தர்பூசணி உண்மையிலேயே பெரியதாக இருக்கிறது. எவ்வளவு? A: இருபதாயிரம் வோன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "fruit-shop-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerEnglish": "கொடுக்கப்பட்ட சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "수박, 크다, 이만 원",
+                  "sourceEnglish": "watermelon · big · 20,000 won",
+                  "learnerEnglish": "தர்பூசணி · பெரியது · இருபதாயிரம் வோன்"
+                },
+                {
+                  "korean": "포도, 싱싱하다, 오천 원",
+                  "sourceEnglish": "grapes · fresh · 5,000 won",
+                  "learnerEnglish": "திராட்சை · பசுமையானது · ஐயாயிரம் வோன்"
+                }
+              ],
+              "note": "The watermelon dialogue is printed as an example. The grape cue remains an unanswered speaking prompt."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-velar-stops",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㄱ, ㄲ, ㅋ",
+            "sourceEnglish": "PRONUNCIATION · ㄱ, ㄲ, ㅋ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 74,
+            "status": "unavailable",
+            "note": "Track 74 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄱ, ㄲ, ㅋ’는 연구개에서 공기가 파열되어 발음되는 자음이다. ‘ㄲ’는 공기의 세기가 가장 약한 자음이고, ‘ㅋ’는 공기의 세기가 가장 센 자음이다. ‘ㄱ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+              "sourceEnglish": "‘ㄱ, ㄲ, ㅋ’ are velar plosive consonants. ‘ㄲ’ is pronounced with the weakest aspiration, ‘ㅋ’ with the strongest, and ‘ㄱ’ with moderate aspiration.",
+              "learnerEnglish": "ㄱ, ㄲ, ㅋ ஆகியவை காற்று மென்மையான அண்ணத்தைத் தொடும் இடத்தில் வெடிப்பொலியாக உச்சரிக்கப்படும் மெய்கள். ㄲ-இல் காற்றழுத்தம் மிகக் குறைவு; ㅋ-இல் மிக அதிகம்; ㄱ-இல் நடுத்தரமாக இருக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 가, 까, 카: 고, 꼬, 코",
+              "sourceEnglish": "(1) ga, kka, ka; go, kko, ko",
+              "learnerEnglish": "(1) கா, க்கா, கா; கோ, க்கோ, கோ"
+            },
+            {
+              "korean": "(2) 가위, 까치, 카드",
+              "sourceEnglish": "(2) scissors · magpie · card",
+              "learnerEnglish": "(2) கத்தரி · மாக்பை பறவை · அட்டை"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 144,
+      "title": {
+        "korean": "어휘 2 · 화폐 및 물품 구매",
+        "sourceEnglish": "VOCABULARY 2 · Currency and Purchasing Items"
+      },
+      "image": "/images/chapter-10/source-pages/page-144.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "currency-shopping-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "화폐 및 물품 구매 관련 어휘",
+            "sourceEnglish": "Currency and Purchasing Items"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 144,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch10-v020",
+            "ch10-v021",
+            "ch10-v022",
+            "ch10-v023",
+            "ch10-v024",
+            "ch10-v025",
+            "ch10-v026",
+            "ch10-v027",
+            "ch10-v028",
+            "ch10-v029",
+            "ch10-v030",
+            "ch10-v031",
+            "ch10-v032",
+            "ch10-v033",
+            "ch10-v034",
+            "ch10-v035"
+          ]
+        },
+        {
+          "id": "currency-shopping-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words printed below the illustrations",
+            "learnerTamil": "படங்களின் கீழே அச்சிடப்பட்ட தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 144,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch10-v036",
+            "ch10-v037",
+            "ch10-v038",
+            "ch10-v039",
+            "ch10-v040",
+            "ch10-v041",
+            "ch10-v042"
+          ]
+        },
+        {
+          "id": "shopping-actions-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 144,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 지금 뭐 해요? 나: 교환해요.",
+              "sourceEnglish": "A: What are you doing now? B: I am exchanging them.",
+              "learnerEnglish": "A: இப்போது என்ன செய்கிறீர்கள்? B: மாற்றிக் கொண்டிருக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "shopping-actions-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerEnglish": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "shopping-action-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 지금 뭐 해요? 나: __________.",
+                    "sourceEnglish": "(1) A: What are you doing now? B: __________.",
+                    "learnerEnglish": "(1) A: இப்போது என்ன செய்கிறீர்கள்? B: __________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "55,000원 · 50,000원",
+                      "sourceEnglish": "Picture cue: negotiating a price from 55,000 to 50,000 won.",
+                      "learnerEnglish": "படக் குறிப்பு: 55,000 வோனிலிருந்து 50,000 வோனாக விலைப் பேரம் பேசுதல்."
+                    }
+                  ]
+                },
+                {
+                  "id": "shopping-action-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 지금 뭐 해요? 나: __________.",
+                    "sourceEnglish": "(2) A: What are you doing now? B: __________.",
+                    "learnerEnglish": "(2) A: இப்போது என்ன செய்கிறீர்கள்? B: __________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "Picture cue: paying at a shop counter.",
+                      "learnerEnglish": "படக் குறிப்பு: கடை கவுண்டரில் பணம் செலுத்துதல்."
+                    }
+                  ]
+                },
+                {
+                  "id": "shopping-action-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 지금 뭐 해요? 나: __________.",
+                    "sourceEnglish": "(3) A: What are you doing now? B: __________.",
+                    "learnerEnglish": "(3) A: இப்போது என்ன செய்கிறீர்கள்? B: __________."
+                  },
+                  "stimulus": [
+                    {
+                      "sourceEnglish": "Picture cue: returning shoes for a refund.",
+                      "learnerEnglish": "படக் குறிப்பு: காலணியைத் திருப்பிக் கொடுத்து பணத்தைத் திரும்பப் பெறுதல்."
+                    }
+                  ]
+                }
+              ],
+              "note": "Only the example is completed in the source. The three picture prompts remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 145,
+      "title": {
+        "korean": "-아/어 주세요",
+        "sourceEnglish": "GRAMMAR 2 · -아/어 주세요"
+      },
+      "image": "/images/chapter-10/source-pages/page-145.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grammar-juseyo-source",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어 주세요"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 145,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어 주세요’는 동사에 붙어 다른 사람에게 그 동작을 부탁하거나 가볍게 명령할 때 쓰인다.",
+              "sourceEnglish": "‘-아/어 주세요’ is attached to verbs to request or lightly command someone to do that action.",
+              "learnerEnglish": "மற்றொருவரிடம் ஒரு செயலைச் செய்யுமாறு கேட்கும்போதோ மென்மையாகக் கட்டளையிடும்போதோ வினைச்சொல்லுடன் -아/어 주세요 சேர்க்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "우리 집에 와 주세요.",
+              "sourceEnglish": "Please come to my house.",
+              "learnerEnglish": "எங்கள் வீட்டுக்கு வாருங்கள்."
+            },
+            {
+              "korean": "딸기를 좀 씻어 주세요.",
+              "sourceEnglish": "Please wash the strawberries.",
+              "learnerEnglish": "ஸ்ட்ராபெரிகளைச் சற்றுக் கழுவிக் கொடுங்கள்."
+            },
+            {
+              "korean": "바지가 작아요. 교환해 주세요.",
+              "sourceEnglish": "The pants are small. Please exchange them.",
+              "learnerEnglish": "காற்சட்டை சிறியது. மாற்றிக் கொடுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "juseyo-choice-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "1. 알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 145,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "지금은 일해요. 오후에 전화해 주세요.",
+              "sourceEnglish": "I am working now. Please call this afternoon.",
+              "learnerEnglish": "இப்போது வேலை செய்கிறேன். பிற்பகலில் தொலைபேசியில் அழையுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "juseyo-choice-practice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerEnglish": "சரியான சொல்லைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "juseyo-q1",
+                  "prompt": {
+                    "korean": "(1) 사과가 상했어요. 사과를 __________.",
+                    "sourceEnglish": "(1) The apple has spoiled. Please __________ the apple.",
+                    "learnerEnglish": "(1) ஆப்பிள் கெட்டுப்போய்விட்டது. ஆப்பிளை __________."
+                  }
+                },
+                {
+                  "id": "juseyo-q2",
+                  "prompt": {
+                    "korean": "(2) 상자가 너무 무거워요. 상자를 좀 __________.",
+                    "sourceEnglish": "(2) The box is very heavy. Please __________ the box.",
+                    "learnerEnglish": "(2) பெட்டி மிகவும் கனமாக இருக்கிறது. பெட்டியைச் சற்று __________."
+                  }
+                },
+                {
+                  "id": "juseyo-q3",
+                  "prompt": {
+                    "korean": "(3) 김치찌개를 좋아해요. 김치찌개를 __________.",
+                    "sourceEnglish": "(3) I like kimchi stew. Please __________ kimchi stew.",
+                    "learnerEnglish": "(3) எனக்குக் கிம்ச்சி ஸ்டூ பிடிக்கும். கிம்ச்சி ஸ்டூவை __________."
+                  }
+                },
+                {
+                  "id": "juseyo-q4",
+                  "prompt": {
+                    "korean": "(4) 사무실이 어지럽네요. 사무실을 좀 __________.",
+                    "sourceEnglish": "(4) The office is messy. Please __________ the office.",
+                    "learnerEnglish": "(4) அலுவலகம் ஒழுங்கின்றி இருக்கிறது. அலுவலகத்தைச் சற்று __________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "들다",
+                  "sourceEnglish": "to hold / lift",
+                  "learnerEnglish": "பிடிக்க / தூக்க"
+                },
+                {
+                  "korean": "바꾸다",
+                  "sourceEnglish": "to change / exchange",
+                  "learnerEnglish": "மாற்ற"
+                },
+                {
+                  "korean": "만들다",
+                  "sourceEnglish": "to make",
+                  "learnerEnglish": "செய்ய"
+                },
+                {
+                  "korean": "전화하다",
+                  "sourceEnglish": "to call",
+                  "learnerEnglish": "தொலைபேசியில் அழைக்க"
+                },
+                {
+                  "korean": "청소하다",
+                  "sourceEnglish": "to clean",
+                  "learnerEnglish": "சுத்தம் செய்ய"
+                }
+              ],
+              "note": "The source prints a verb bank and blanks; the four exercise responses are not provided."
+            }
+          ]
+        },
+        {
+          "id": "juseyo-picture-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "2. 그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 145,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 포장을 좀 해 주세요. 나: 네, 알겠어요.",
+              "sourceEnglish": "A: Please wrap it up. B: Okay, understood.",
+              "learnerEnglish": "A: கொஞ்சம் பொதிந்து கொடுங்கள். B: சரி, புரிந்துகொண்டேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "juseyo-picture-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerEnglish": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "값을 깎다",
+                  "sourceEnglish": "to bargain",
+                  "learnerEnglish": "விலைப் பேரம் பேசுதல்"
+                },
+                {
+                  "korean": "신발을 가방에 넣다",
+                  "sourceEnglish": "put the shoes in a bag",
+                  "learnerEnglish": "காலணிகளைப் பையில் வைக்க"
+                },
+                {
+                  "korean": "창문을 닫다",
+                  "sourceEnglish": "close the window",
+                  "learnerEnglish": "சன்னலை மூட"
+                }
+              ],
+              "note": "The three verb phrases are printed as picture cues; no completed dialogue is supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 146,
+      "title": {
+        "korean": "대화 2 · 옷 가게",
+        "sourceEnglish": "CONVERSATION 2 · Clothing Store"
+      },
+      "image": "/images/chapter-10/source-pages/page-146.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "clothing-store-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 146,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 75,
+            "status": "unavailable",
+            "note": "Track 75 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "칼로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "사장님, 이 바지 얼마예요?",
+                  "sourceEnglish": "Hi, how much are these pants?",
+                  "learnerEnglish": "사ார், இந்தக் காற்சட்டை எவ்வளவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "주인",
+              "speakerEnglish": "Shop owner",
+              "lines": [
+                {
+                  "korean": "사만 삼천 원이에요.",
+                  "sourceEnglish": "43,000 won.",
+                  "learnerEnglish": "நாற்பத்து மூவாயிரம் வோன்."
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "사만 삼천 원요? 비싸네요. 좀 깎아 주세요.",
+                  "sourceEnglish": "43,000 won? That’s a bit expensive. Can you please give me a discount?",
+                  "learnerEnglish": "நாற்பத்து மூவாயிரம் வோனா? விலை கொஞ்சம் அதிகம். சற்றுக் குறைத்துக் கொடுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "주인",
+              "speakerEnglish": "Shop owner",
+              "lines": [
+                {
+                  "korean": "알았어요. 사만 원 주세요.",
+                  "sourceEnglish": "Okay. Give me 40,000 won.",
+                  "learnerEnglish": "சரி. நாற்பதாயிரம் வோன் கொடுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "감사합니다. 종이 가방에 넣어 주세요.",
+                  "sourceEnglish": "Thank you. Please put them in a paper bag.",
+                  "learnerEnglish": "நன்றி. காகிதப் பையில் வைத்து கொடுங்கள்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "clothing-store-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerEnglish": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "clothing-store-q1",
+                  "prompt": {
+                    "korean": "① 칼로는 무엇을 샀어요?",
+                    "sourceEnglish": "① What did Carlo buy?",
+                    "learnerEnglish": "① கார்லோ என்ன வாங்கினார்?"
+                  }
+                },
+                {
+                  "id": "clothing-store-q2",
+                  "prompt": {
+                    "korean": "② 바지를 얼마에 샀어요?",
+                    "sourceEnglish": "② How much did he pay for the pants?",
+                    "learnerEnglish": "② காற்சட்டைக்கு அவர் எவ்வளவு கொடுத்தார்?"
+                  }
+                }
+              ],
+              "note": "The source prints questions only; no answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "clothing-store-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 146,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 무엇을 도와드릴까요? 나: 옷이 좀 작네요. 바꿔 주세요. 가: 네, 알겠습니다.",
+              "sourceEnglish": "A: How can I help you? B: The clothes are a little small. Please exchange them. A: Okay, understood.",
+              "learnerEnglish": "A: உங்களுக்கு எப்படி உதவலாம்? B: உடை சற்று சிறியது. மாற்றிக் கொடுங்கள். A: சரி, புரிந்துகொண்டேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "clothing-store-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerEnglish": "கொடுக்கப்பட்ட சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "오렌지가 정말 싸다, 계산하다",
+                  "sourceEnglish": "oranges · really cheap · pay",
+                  "learnerEnglish": "ஆரஞ்சு · மிகவும் மலிவு · பணம் செலுத்துதல்"
+                }
+              ],
+              "note": "The orange-shopping cue is printed without a completed dialogue."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-korean-word",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 이건 한국말로 뭐예요?",
+            "sourceEnglish": "USEFUL EXPRESSION · What is this in Korean?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 146,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 76,
+            "status": "unavailable",
+            "note": "Track 76 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "이건 한국말로 뭐예요?",
+                  "sourceEnglish": "What is this in Korean?",
+                  "learnerEnglish": "இதை கொரிய மொழியில் என்ன என்று சொல்வார்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "그건 ‘종이’라고 해요.",
+                  "sourceEnglish": "That is called ‘종이’.",
+                  "learnerEnglish": "அதை “종이” என்று சொல்வார்கள்."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 147,
+      "title": {
+        "korean": "문화와 정보 · 무인 판매점",
+        "sourceEnglish": "CULTURE & INFORMATION · Unmanned Stores"
+      },
+      "image": "/images/chapter-10/source-pages/page-147.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "unmanned-stores-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "무인 판매점",
+            "sourceEnglish": "Unmanned Stores"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 147,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "무인 판매점은 사람이 직접 판매를 하지 않고, 자동화된 시스템을 통해 상품을 판매하는 가게입니다. 보통 고객이 원하는 상품을 선택한 후 카드나 스마트폰을 이용하여 직접 결제하는 방식으로 운영됩니다. 그러나 고급화된 센서, 카메라, RFID (Radio Frequency Identification) 기술 등을 활용한 매장에서는 고객이 모바일 앱으로 QR 코드를 스캔하여 사전 결제를 하면 상품이 나오는 방식으로 운영되기도 합니다.",
+              "sourceEnglish": "Unmanned stores are shops where goods are sold through automated systems without direct human involvement. Customers typically choose the products they want and pay using a card or smartphone. In more advanced stores that use sensors, cameras, and RFID technology, customers scan a QR code with a mobile app and make a prepayment, after which the product is dispensed.",
+              "learnerEnglish": "மனிதர்கள் நேரடியாக விற்பனை செய்யாமல், தானியங்கி அமைப்புகள் மூலம் பொருட்களை விற்கும் கடைகளே ஆளில்லா கடைகள். வாடிக்கையாளர்கள் விரும்பிய பொருளைத் தேர்ந்தெடுத்து அட்டை அல்லது திறன்பேசி மூலம் பணம் செலுத்துகிறார்கள். சென்சார், கேமரா, RFID தொழில்நுட்பம் உள்ள மேம்பட்ட கடைகளில், செயலியில் QR குறியீட்டை ஸ்கேன் செய்து முன்பணம் செலுத்திய பிறகு பொருள் வழங்கப்படும்."
+            },
+            {
+              "korean": "무인 판매점은 무인 슈퍼, 무인 편의점처럼 음료수, 과자, 컵라면, 생필품 등 다양한 종류의 상품을 판매하는 곳도 있고, 무인 생수 판매점, 무인 계란 판매점, 무인 아이스크림 판매점, 무인 라면 판매점, 무인 과일 판매점, 무인 문구점과 같이 특정 상품만을 취급하는 곳도 있습니다. 이 외에도 무인 세탁소와 무인 카페, 무인 골프장 등 무인으로 서비스를 제공하는 곳도 있습니다.",
+              "sourceEnglish": "There are various types of unmanned stores like unmanned supermarkets and unmanned convenience stores that sell drinks, snacks, instant noodles and daily necessities. There are also stores that specialize in specific items like unmanned water stores, unmanned egg stores, unmanned ice cream stores, unmanned noodle stores, unmanned fruit stores, and unmanned stationery stores. Other unmanned services include unmanned laundromats, unmanned cafes, and unmanned golf centers.",
+              "learnerEnglish": "பானங்கள், சிற்றுண்டிகள், உடனடி நூடுல்ஸ், அன்றாடத் தேவைகள் விற்கும் ஆளில்லா சூப்பர் மார்க்கெட் மற்றும் வசதிக் கடைகள் உள்ளன. குடிநீர், முட்டை, ஐஸ்கிரீம், நூடுல்ஸ், பழங்கள், எழுதுபொருட்கள் போன்ற குறிப்பிட்ட பொருட்களை மட்டுமே விற்கும் கடைகளும் உள்ளன. ஆளில்லா சலவையகங்கள், கஃபேக்கள், கோல்ஃப் மையங்கள் போன்ற சேவைகளும் வழங்கப்படுகின்றன."
+            },
+            {
+              "korean": "이러한 무인 판매점은 24시간 운영되고 있어 언제든지 필요한 때에 이용할 수 있다는 장점이 있습니다. 또한 외국인처럼 언어 장벽이 있는 사람들도 자유롭고 간편하게 이용할 수 있습니다.",
+              "sourceEnglish": "These unmanned stores operate 24 hours, making them convenient to use at any time. Foreigners and other people who have language barriers can also use these stores freely and conveniently.",
+              "learnerEnglish": "இத்தகைய ஆளில்லா கடைகள் 24 மணி நேரமும் இயங்குவதால், தேவையான நேரத்தில் பயன்படுத்தலாம். மொழித் தடைகள் உள்ள வெளிநாட்டினரும் இக்கடைகளை எளிதாகவும் வசதியாகவும் பயன்படுத்தலாம்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-10/culture/unmanned-store.webp",
+            "alt": "Customers using a self-order kiosk in an unmanned convenience store.",
+            "width": 731,
+            "height": 232,
+            "caption": {
+              "learnerEnglish": "Source photo: customers placing an order at an unmanned-store kiosk.",
+              "learnerTamil": "மூலப் படம்: ஆளில்லா கடை கியோஸ்கில் வாடிக்கையாளர்கள் ஆர்டர் செய்கிறார்கள்."
+            }
+          }
+        },
+        {
+          "id": "shopping-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 147,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "물건의 상태에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer about the descriptions of things.",
+              "learnerEnglish": "பொருட்களின் நிலை குறித்து கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "사물의 상태와 관련된 어휘들을 말할 수 있다.",
+              "sourceEnglish": "I can use vocabulary to describe objects.",
+              "learnerEnglish": "பொருட்களை விவரிக்கும் சொற்களைப் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "필요한 것을 상대방에게 요청할 수 있다.",
+              "sourceEnglish": "I can request the items I need from others.",
+              "learnerEnglish": "தேவையான பொருட்களை மற்றவர்களிடம் கேட்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 148,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-10/source-pages/page-148.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 148,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-and-word",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "sourceEnglish": "Choose the picture related to the following.",
+                "learnerEnglish": "பின்வரும் உரையுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q1-coin",
+                  "prompt": {
+                    "korean": "동전입니다.",
+                    "sourceEnglish": "It is a coin.",
+                    "learnerEnglish": "இது ஒரு நாணயம்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-q1-option-1",
+                      "text": {
+                        "sourceEnglish": "① Picture: a credit card.",
+                        "learnerEnglish": "① படம்: கடன் அட்டை."
+                      }
+                    },
+                    {
+                      "id": "reading-q1-option-2",
+                      "text": {
+                        "sourceEnglish": "② Picture: shoes.",
+                        "learnerEnglish": "② படம்: காலணிகள்."
+                      }
+                    },
+                    {
+                      "id": "reading-q1-option-3",
+                      "text": {
+                        "sourceEnglish": "③ Picture: a coin.",
+                        "learnerEnglish": "③ படம்: ஒரு நாணயம்."
+                      }
+                    },
+                    {
+                      "id": "reading-q1-option-4",
+                      "text": {
+                        "sourceEnglish": "④ Picture: a gift box.",
+                        "learnerEnglish": "④ படம்: பரிசுப் பெட்டி."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-q2-strawberry",
+                  "prompt": {
+                    "korean": "다음 단어와 관계있는 것은 무엇입니까? · 딸기",
+                    "sourceEnglish": "Which word is related to the following? · strawberry",
+                    "learnerEnglish": "பின்வரும் சொல்லுடன் தொடர்புடையது எது? · ஸ்ட்ராபெரி"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-q2-option-1",
+                      "text": {
+                        "korean": "① 교통",
+                        "sourceEnglish": "① transportation",
+                        "learnerEnglish": "① போக்குவரத்து"
+                      }
+                    },
+                    {
+                      "id": "reading-q2-option-2",
+                      "text": {
+                        "korean": "② 과일",
+                        "sourceEnglish": "② fruit",
+                        "learnerEnglish": "② பழம்"
+                      }
+                    },
+                    {
+                      "id": "reading-q2-option-3",
+                      "text": {
+                        "korean": "③ 음료수",
+                        "sourceEnglish": "③ beverage",
+                        "learnerEnglish": "③ பானம்"
+                      }
+                    },
+                    {
+                      "id": "reading-q2-option-4",
+                      "text": {
+                        "korean": "④ 기념일",
+                        "sourceEnglish": "④ anniversary",
+                        "learnerEnglish": "④ ஆண்டு விழா"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The two source questions are reproduced without selected options or an answer key."
+            },
+            {
+              "id": "reading-underlined-sentence",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "sourceEnglish": "Choose the sentence in which the underlined part is correct.",
+                "learnerEnglish": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q3-sentence",
+                  "prompt": {
+                    "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "sourceEnglish": "Choose the sentence in which the underlined part is correct.",
+                    "learnerEnglish": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-q3-option-1",
+                      "text": {
+                        "korean": "① 상자가 아주 무거웠어요.",
+                        "sourceEnglish": "① The box was very heavy.",
+                        "learnerEnglish": "① பெட்டி மிகவும் கனமாக இருந்தது."
+                      }
+                    },
+                    {
+                      "id": "reading-q3-option-2",
+                      "text": {
+                        "korean": "② 동생의 가방이 예뻐요.",
+                        "sourceEnglish": "② My younger sibling’s bag is pretty.",
+                        "learnerEnglish": "② என் தம்பி/தங்கையின் பை அழகாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-q3-option-3",
+                      "text": {
+                        "korean": "③ 오늘 날씨가 정말 더워요.",
+                        "sourceEnglish": "③ The weather is really hot today.",
+                        "learnerEnglish": "③ இன்று வானிலை உண்மையிலேயே சூடாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-q3-option-4",
+                      "text": {
+                        "korean": "④ 한국 음식을 잘 만드네요.",
+                        "sourceEnglish": "④ They make Korean food well.",
+                        "learnerEnglish": "④ கொரிய உணவை நன்றாகச் செய்கிறார்கள்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source underlines parts of the choices; no answer is marked."
+            },
+            {
+              "id": "reading-context-matching",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "sourceEnglish": "Read the text and choose the statement that matches it.",
+                "learnerEnglish": "பின்வரும் உரையைப் படித்து, அதற்குப் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q4-promotion",
+                  "prompt": {
+                    "korean": "4. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "sourceEnglish": "4. Read the text and choose the statement that matches it.",
+                    "learnerEnglish": "4. உரையைப் படித்து அதற்குப் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-q4-option-1",
+                      "text": {
+                        "korean": "① 휴지는 할인을 안 합니다.",
+                        "sourceEnglish": "① Tissues are not discounted.",
+                        "learnerEnglish": "① டிஷ்யூவுக்கு தள்ளுபடி இல்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-q4-option-2",
+                      "text": {
+                        "korean": "② 9월 12일까지 싸게 팝니다.",
+                        "sourceEnglish": "② They sell the items cheaply until September 12.",
+                        "learnerEnglish": "② செப்டம்பர் 12 வரை மலிவாக விற்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-q4-option-3",
+                      "text": {
+                        "korean": "③ 포도는 한 상자에 17,900원입니다.",
+                        "sourceEnglish": "③ Grapes cost 17,900 won per box.",
+                        "learnerEnglish": "③ ஒரு பெட்டி திராட்சை 17,900 வோன்."
+                      }
+                    },
+                    {
+                      "id": "reading-q4-option-4",
+                      "text": {
+                        "korean": "④ 콜라는 한 병을 사면 한 병을 더 줍니다.",
+                        "sourceEnglish": "④ Buy one bottle of cola and get one more.",
+                        "learnerEnglish": "④ ஒரு பாட்டில் கோலா வாங்கினால் இன்னொரு பாட்டில் கிடைக்கும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "‘하나마트’ 할인 행사 · 9월 12일부터 15일까지 3일 동안 · 콜라 2,900원 1+1 · 포도 한 상자 17,900원 → 12,900원 · 휴지 12개 13,500원 → 10,000원",
+                      "sourceEnglish": "Hana Mart discount event · September 12–15 · Cola 2,900 won, buy one get one · One box of grapes: 17,900 → 12,900 won · 12 rolls of tissue: 13,500 → 10,000 won",
+                      "learnerEnglish": "ஹனா மார்ட் தள்ளுபடி · செப்டம்பர் 12–15 வரை · கோலா 2,900 வோன், ஒன்று வாங்கினால் ஒன்று இலவசம் · ஒரு பெட்டி திராட்சை: 17,900 இலிருந்து 12,900 வோன் · 12 டிஷ்யூ ரோல்கள்: 13,500 இலிருந்து 10,000 வோன்"
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-q5-unmanned-stores",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "sourceEnglish": "5. Read the text and choose the statement that matches it.",
+                    "learnerEnglish": "5. உரையைப் படித்து அதற்குப் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-q5-option-1",
+                      "text": {
+                        "korean": "① 무인 판매점 수가 점점 줄어들고 있습니다.",
+                        "sourceEnglish": "① The number of unmanned stores is gradually decreasing.",
+                        "learnerEnglish": "① ஆளில்லா கடைகளின் எண்ணிக்கை படிப்படியாகக் குறைகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-q5-option-2",
+                      "text": {
+                        "korean": "② 무인 판매점에서는 직원이 계산을 도와줍니다.",
+                        "sourceEnglish": "② Staff help customers pay at unmanned stores.",
+                        "learnerEnglish": "② ஆளில்லா கடைகளில் பணியாளர்கள் பணம் செலுத்த உதவுகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-q5-option-3",
+                      "text": {
+                        "korean": "③ 밤에도 무인 판매점에서 물건을 살 수 있습니다.",
+                        "sourceEnglish": "③ You can buy things at unmanned stores at night, too.",
+                        "learnerEnglish": "③ இரவிலும் ஆளில்லா கடைகளில் பொருட்களை வாங்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-q5-option-4",
+                      "text": {
+                        "korean": "④ 무인 판매점은 외국인들이 이용하기에 불편합니다.",
+                        "sourceEnglish": "④ Unmanned stores are inconvenient for foreigners to use.",
+                        "learnerEnglish": "④ ஆளில்லா கடைகள் வெளிநாட்டினர் பயன்படுத்துவதற்கு சிரமமானவை."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "최근에 한국에서는 무인 판매점이 늘고 있습니다. 무인 판매점은 직원이 없고 보통 고객이 원하는 상품을 선택해서 직접 결제하는 방식으로 운영됩니다. 대부분 24시간 운영되고 있어 언제든지 이용할 수 있습니다. 또한 한국어를 잘 못해도 간편하게 물건을 살 수 있습니다.",
+                      "sourceEnglish": "Unmanned stores are increasing in Korea. They have no staff, and customers usually choose the products they want and pay directly. Most operate 24 hours, so customers can use them at any time. People can also shop conveniently even if they do not speak Korean well.",
+                      "learnerEnglish": "சமீபத்தில் கொரியாவில் ஆளில்லா கடைகள் அதிகரித்து வருகின்றன. அவற்றில் பணியாளர்கள் இல்லை; வாடிக்கையாளர்கள் விரும்பிய பொருளைத் தேர்ந்தெடுத்து நேரடியாகப் பணம் செலுத்துகிறார்கள். பெரும்பாலானவை 24 மணி நேரமும் இயங்குவதால் எப்போது வேண்டுமானாலும் பயன்படுத்தலாம். கொரிய மொழி நன்றாகத் தெரியாதவர்களும் எளிதாகப் பொருட்களை வாங்கலாம்."
+                    }
+                  ]
+                }
+              ],
+              "note": "The source reading questions are preserved without answers or selected choices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 149,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-10/source-pages/page-149.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 149,
+            "verification": "verified",
+            "note": "Only the printed script on page 149 is transcribed. The referenced track 77 was not supplied; the listening questions remain unanswered."
+          },
+          "audio": {
+            "track": 77,
+            "status": "unavailable",
+            "note": "Track 77 is referenced on the page, but the supplied PDF contains no playable recording."
+          },
+          "activities": [
+            {
+              "id": "listening-items",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "1. 다음을 듣고 빈칸에 알맞은 것을 고르십시오.",
+                "sourceEnglish": "1. Listen and choose what belongs in the blank.",
+                "learnerEnglish": "1. கேட்டு, காலியிடத்திற்குப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q1-syllable",
+                  "prompt": {
+                    "korean": "수 ____",
+                    "sourceEnglish": "Complete the syllable beginning with 수.",
+                    "learnerEnglish": "수-வில் தொடங்கும் சொல்லை நிறைவு செய்யுங்கள்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-q1-option-1",
+                      "text": {
+                        "korean": "① 건"
+                      }
+                    },
+                    {
+                      "id": "listening-q1-option-2",
+                      "text": {
+                        "korean": "② 박"
+                      }
+                    },
+                    {
+                      "id": "listening-q1-option-3",
+                      "text": {
+                        "korean": "③ 업"
+                      }
+                    },
+                    {
+                      "id": "listening-q1-option-4",
+                      "text": {
+                        "korean": "④ 술"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-picture-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "2. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "sourceEnglish": "2. Listen and choose the picture related to what you hear.",
+                "learnerEnglish": "2. கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q2-shoe-price",
+                  "prompt": {
+                    "korean": "2.",
+                    "sourceEnglish": "2. Choose the related shoe picture.",
+                    "learnerEnglish": "2. தொடர்புடைய காலணி படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-q2-option-1",
+                      "text": {
+                        "korean": "① 운동화 · 35,000원",
+                        "sourceEnglish": "① Sneakers · 35,000 won",
+                        "learnerEnglish": "① விளையாட்டுக் காலணி · 35,000 வோன்"
+                      }
+                    },
+                    {
+                      "id": "listening-q2-option-2",
+                      "text": {
+                        "korean": "② 운동화 · 45,000원",
+                        "sourceEnglish": "② Sneakers · 45,000 won",
+                        "learnerEnglish": "② விளையாட்டுக் காலணி · 45,000 வோன்"
+                      }
+                    },
+                    {
+                      "id": "listening-q2-option-3",
+                      "text": {
+                        "korean": "③ 운동화 · 53,000원",
+                        "sourceEnglish": "③ Sneakers · 53,000 won",
+                        "learnerEnglish": "③ விளையாட்டுக் காலணி · 53,000 வோன்"
+                      }
+                    },
+                    {
+                      "id": "listening-q2-option-4",
+                      "text": {
+                        "korean": "④ 운동화 · 54,000원",
+                        "sourceEnglish": "④ Sneakers · 54,000 won",
+                        "learnerEnglish": "④ விளையாட்டுக் காலணி · 54,000 வோன்"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-topic",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "3. 두 사람은 무엇에 대해 말하고 있습니까?",
+                "sourceEnglish": "3. What are the two people talking about?",
+                "learnerEnglish": "3. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q3-topic",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "sourceEnglish": "What are the two people talking about?",
+                    "learnerEnglish": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-q3-option-1",
+                      "text": {
+                        "korean": "① 가격",
+                        "sourceEnglish": "① price",
+                        "learnerEnglish": "① விலை"
+                      }
+                    },
+                    {
+                      "id": "listening-q3-option-2",
+                      "text": {
+                        "korean": "② 날씨",
+                        "sourceEnglish": "② weather",
+                        "learnerEnglish": "② வானிலை"
+                      }
+                    },
+                    {
+                      "id": "listening-q3-option-3",
+                      "text": {
+                        "korean": "③ 장소",
+                        "sourceEnglish": "③ place",
+                        "learnerEnglish": "③ இடம்"
+                      }
+                    },
+                    {
+                      "id": "listening-q3-option-4",
+                      "text": {
+                        "korean": "④ 직업",
+                        "sourceEnglish": "④ occupation",
+                        "learnerEnglish": "④ தொழில்"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-response",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "4. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "sourceEnglish": "4. Listen and choose the most appropriate response.",
+                "learnerEnglish": "4. கேட்டு, தொடர்ந்து சொல்ல மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q4-response",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "sourceEnglish": "Choose the most appropriate response.",
+                    "learnerEnglish": "மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-q4-option-1",
+                      "text": {
+                        "korean": "① 바지는 얼마예요?",
+                        "sourceEnglish": "① How much are the pants?",
+                        "learnerEnglish": "① காற்சட்டை எவ்வளவு?"
+                      }
+                    },
+                    {
+                      "id": "listening-q4-option-2",
+                      "text": {
+                        "korean": "② 한 벌에 사만 원이에요.",
+                        "sourceEnglish": "② It is 40,000 won per item.",
+                        "learnerEnglish": "② ஒரு உடை நாற்பதாயிரம் வோன்."
+                      }
+                    },
+                    {
+                      "id": "listening-q4-option-3",
+                      "text": {
+                        "korean": "③ 종이 가방에 좀 넣어 주세요.",
+                        "sourceEnglish": "③ Please put them in a paper bag.",
+                        "learnerEnglish": "③ காகிதப் பையில் கொஞ்சம் வைத்து கொடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-q4-option-4",
+                      "text": {
+                        "korean": "④ 하얀색도 있는데 보여 드릴까요?",
+                        "sourceEnglish": "④ There is a white one, too. Shall I show it to you?",
+                        "learnerEnglish": "④ வெள்ளை நிறமும் இருக்கிறது; காட்டட்டுமா?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-purpose",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 여자는 여기에 왜 왔습니까?",
+                "sourceEnglish": "5. Why did the woman come here?",
+                "learnerEnglish": "5. அந்தப் பெண் இங்கு ஏன் வந்தார்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q5-purpose",
+                  "prompt": {
+                    "korean": "여자는 여기에 왜 왔습니까?",
+                    "sourceEnglish": "Why did the woman come here?",
+                    "learnerEnglish": "அந்தப் பெண் இங்கு ஏன் வந்தார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-q5-option-1",
+                      "text": {
+                        "korean": "① 바지를 교환하려고",
+                        "sourceEnglish": "① To exchange pants",
+                        "learnerEnglish": "① காற்சட்டையை மாற்றுவதற்காக"
+                      }
+                    },
+                    {
+                      "id": "listening-q5-option-2",
+                      "text": {
+                        "korean": "② 바지를 환불하려고",
+                        "sourceEnglish": "② To get a refund for pants",
+                        "learnerEnglish": "② காற்சட்டைக்குப் பணத்தைத் திரும்பப் பெறுவதற்காக"
+                      }
+                    },
+                    {
+                      "id": "listening-q5-option-3",
+                      "text": {
+                        "korean": "③ 신발을 교환하려고",
+                        "sourceEnglish": "③ To exchange shoes",
+                        "learnerEnglish": "③ காலணியை மாற்றுவதற்காக"
+                      }
+                    },
+                    {
+                      "id": "listening-q5-option-4",
+                      "text": {
+                        "korean": "④ 신발을 환불하려고",
+                        "sourceEnglish": "④ To get a refund for shoes",
+                        "learnerEnglish": "④ காலணிக்குப் பணத்தைத் திரும்பப் பெறுவதற்காக"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "korean": "듣기 지문 · 1. 여: 수박",
+              "sourceEnglish": "Printed listening script · 1. Woman: Watermelon.",
+              "learnerEnglish": "அச்சிடப்பட்ட கேட்புப் பயிற்சி உரை · 1. பெண்: தர்பூசணி."
+            },
+            {
+              "korean": "2. 남: 운동화가 얼마예요? 여: 사만 오천 원이에요.",
+              "sourceEnglish": "2. Man: How much are the sneakers? Woman: They are 45,000 won.",
+              "learnerEnglish": "2. ஆண்: விளையாட்டுக் காலணி எவ்வளவு? பெண்: நாற்பத்தைந்தாயிரம் வோன்."
+            },
+            {
+              "korean": "3. 남: 이 티셔츠는 오만 원이에요. 여: 티셔츠가 비싸네요. 좀 깎아 주세요.",
+              "sourceEnglish": "3. Man: This T-shirt is 50,000 won. Woman: The T-shirt is expensive. Please give me a discount.",
+              "learnerEnglish": "3. ஆண்: இந்த டி-ஷர்ட் ஐம்பதாயிரம் வோன். பெண்: டி-ஷர்ட் விலை அதிகமாக இருக்கிறது. கொஞ்சம் குறைத்துக் கொடுங்கள்."
+            },
+            {
+              "korean": "4. 여: 사장님, 이 바지 다른 색깔도 있어요?",
+              "sourceEnglish": "4. Woman: Excuse me, do these pants come in another color?",
+              "learnerEnglish": "4. பெண்: கடைக்காரரே, இந்தக் காற்சட்டையில் வேறு நிறமும் இருக்கிறதா?"
+            },
+            {
+              "korean": "5. 남: 어서 오세요. 뭘 찾으세요? 여: 바지가 좀 커서 바꾸려고요.",
+              "sourceEnglish": "5. Man: Welcome. What are you looking for? Woman: The pants are a little big, so I came to exchange them.",
+              "learnerEnglish": "5. ஆண்: வரவேற்கிறோம். என்ன தேடுகிறீர்கள்? பெண்: காற்சட்டை சற்று பெரியதாக இருப்பதால் மாற்ற வந்தேன்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

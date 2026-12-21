@@ -1081,6 +1081,9 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
 .book-block-english { margin: 1px 0 0; color: var(--muted); font-size: 9px; font-weight: 680; }
 .book-support-label { font-weight: 500; }
 .book-block-heading .clay-badge { flex: none; padding: 5px 7px; font-size: 7px; }
+.book-block-illustration { width: min(100%, 700px); margin: 2px 0; }
+.book-block-illustration > img { display: block; width: 100%; height: auto; border-radius: 13px; }
+.book-block-illustration figcaption { margin-top: 5px; }
 .book-text-line { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .book-text-line + .book-text-line { margin-top: 8px; }
 .book-text-line.is-compact { gap: 3px; }

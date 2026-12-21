@@ -1,0 +1,1153 @@
+{
+  "chapter": 10,
+  "slug": "chapter-10",
+  "title": "물건 구입",
+  "englishTitle": "Shopping",
+  "description": "Describe things, ask about their condition, bargain over prices, and make polite requests in Korean.",
+  "heroImage": "/images/chapter-10/hero-shopping.webp",
+  "categoryDescriptions": {
+    "Description words": "Twelve adjectives for size, freshness, quantity, price, weight, and length printed on page 141.",
+    "Fruit & related words": "Seven fruit, shopping, and price words listed beneath the page 141 illustrations.",
+    "Money & payment": "Nine money, denomination, and payment terms printed on page 144.",
+    "Shopping actions": "Seven common verbs for pricing, payment, wrapping, exchanging, and refunds from page 144.",
+    "Related shopping words": "Seven related shopping terms printed beneath the page 144 illustrations."
+  },
+  "grammarLessons": [
+    {
+      "id": "new-realization-네요",
+      "koreanPattern": "-네요",
+      "tamilTitle": "புதிதாக உணர்ந்ததை -네요 மூலம் கூறுதல்",
+      "beginnerSummaryTamil": "புதிதாகக் கண்ட, கேட்ட அல்லது உணர்ந்த விஷயத்தைப் பற்றி மென்மையான ஆச்சரியம் அல்லது பாராட்டை -네요 மூலம் சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அல்லது பெயரடையின் வேருடன் -네요 சேர்க்கவும்",
+          "formula": "வினைச்சொல் / பெயரடை வேர்ச்சொல் + -네요",
+          "explanationTamil": "இப்போது புதிதாகத் தெரிந்த, பார்த்த அல்லது உணர்ந்த விஷயத்தைப் பற்றி மென்மையாகக் கருத்து சொல்ல -네요 சேர்க்கவும். உதாரணம்: 수박이 크네요 (தர்பூசணி பெரியதாக இருக்கிறது!)."
+        },
+        {
+          "titleTamil": "ㄹ இறுதி மெய் நீங்கும்",
+          "formula": "길다 → 기네요",
+          "explanationTamil": "வேர்ச்சொல் ㄹ-இல் முடிந்தால், ㄴ-இல் தொடங்கும் -네요 இணைக்கும்போது அந்த ㄹ நீங்கும். எனவே 길다 என்பதிலிருந்து 기네요 உருவாகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "수박이 정말 크네요.",
+          "romanization": "Subagi jeongmal keuneyo.",
+          "tamilMeaning": "தர்பூசணி உண்மையிலேயே பெரியதாக இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 142
+        },
+        {
+          "korean": "날씨가 정말 덥네요.",
+          "romanization": "Nalssiga jeongmal deomneyo.",
+          "tamilMeaning": "வானிலை உண்மையிலேயே சூடாக இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 142
+        },
+        {
+          "korean": "닛차난 씨는 한국 음식을 잘 만드네요.",
+          "romanization": "Nitchanan-ssineun Hanguk eumsigeul jal mandeuneyo.",
+          "tamilMeaning": "நிட்சனன் கொரிய உணவை நன்றாகச் செய்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 142
+        }
+      ],
+      "tipTamil": "ㄹ-இல் முடியும் வேர்ச்சொல்லுக்குப் பிறகு ㄴ, ㅂ, ㅅ-இல் தொடங்கும் முடிவுகள் வரும்போது ㄹ நீங்கும். புத்தக எடுத்துக்காட்டு: 바지가 좀 기네요.",
+      "sourcePages": [
+        142
+      ]
+    },
+    {
+      "id": "polite-request-아어주세요",
+      "koreanPattern": "-아/어 주세요",
+      "tamilTitle": "மரியாதையாக வேண்டுகோள் விடுக்க -아/어 주세요 பயன்படுத்துதல்",
+      "beginnerSummaryTamil": "ஒருவர் ஒரு செயலைச் செய்யுமாறு மரியாதையாகக் கேட்கும்போது, வினைச்சொல்லின் வேருடன் -아/어 주세요 சேர்க்கப்படுகிறது. இது மென்மையான கட்டளையாகவும் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உள்ள வேருக்கு -아 주세요 சேர்க்கவும்",
+          "formula": "ㅏ / ㅗ + 아 주세요",
+          "explanationTamil": "வினைச்சொல் வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ என்றால் -아 주세요 சேர்க்கவும். உதாரணம்: 깎다 → 깎아 주세요 (விலையைக் குறைத்துக் கொடுங்கள்)."
+        },
+        {
+          "titleTamil": "மற்ற உயிரெழுத்துகளுக்குப் பிறகு -어 주세요 சேர்க்கவும்",
+          "formula": "மற்ற உயிரெழுத்துகள் + 어 주세요",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ அல்லாதபோது -어 주세요 சேர்க்கவும். உதாரணம்: 읽다 → 읽어 주세요 (படித்துக் கொடுங்கள்)."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொற்கள் -해 주세요 ஆகும்",
+          "formula": "-하다 → -해 주세요",
+          "explanationTamil": "-하다 வினைச்சொல்லை வேண்டுகோளாக மாற்றும்போது -하다 பகுதி -해 주세요 ஆக மாறும். உதாரணம்: 요리하다 → 요리해 주세요 (சமைத்துக் கொடுங்கள்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "우리 집에 와 주세요.",
+          "romanization": "Uri jibe wa juseyo.",
+          "tamilMeaning": "எங்கள் வீட்டுக்கு வாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 145
+        },
+        {
+          "korean": "딸기를 좀 씻어 주세요.",
+          "romanization": "Ttalgi-reul jom ssiseo juseyo.",
+          "tamilMeaning": "ஸ்ட்ராபெரிகளைச் சற்று கழுவிக் கொடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 145
+        },
+        {
+          "korean": "바지가 작아요. 교환해 주세요.",
+          "romanization": "Bajiga jagayo. Gyohwanhae juseyo.",
+          "tamilMeaning": "காற்சட்டை சிறியதாக இருக்கிறது. மாற்றிக் கொடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 145
+        }
+      ],
+      "tipTamil": "좀 என்பது “கொஞ்சம்” என்று பொருள்படும்; வேண்டுகோளில் இது சொல்லை மென்மையாக்குகிறது. எடுத்துக்காட்டு: 딸기를 좀 씻어 주세요.",
+      "sourcePages": [
+        145
+      ]
+    }
+  ],
+  "source": {
+    "file": "10.pdf (user-provided source)",
+    "pages": "140–149",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 140–149. The 42 vocabulary cards transcribe the printed English glosses from pp. 141 and 144. Both grammar lessons, conversations, culture content, reading/listening prompts, and the printed listening script are preserved in the Book sidecar. Source-page scans and extracted textbook artwork are included. Three simple pictograms for strawberry, well, and messy are supplementary because no dedicated illustrations were printed for those words. Tamil translations and any English not printed in the textbook are supplementary learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "limitations": [
+      "The supplied PDF references audio tracks 73–77 but contains no playable recordings. Original audio is marked unavailable; no recording has been fabricated.",
+      "Reading, listening, speaking, and writing activities are preserved without answer keys. The printed listening script contains only the lines shown on page 149.",
+      "Tamil translations and any English not printed in the source are supplementary learner support. Three simple pictograms are supplementary artwork; the remaining illustrations and all page scans are source-derived."
+    ]
+  },
+  "categories": [
+    "Description words",
+    "Fruit & related words",
+    "Money & payment",
+    "Shopping actions",
+    "Related shopping words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch10-v001",
+      "chapter": 10,
+      "korean": "크다",
+      "romanization": "Keuda",
+      "tamilMeaning": "பெரியதாக இருக்க",
+      "englishMeaning": "to be big",
+      "sourceEnglish": "to be big",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-big.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수박이 정말 크네요.",
+        "romanization": "Subagi jeongmal keuneyo.",
+        "tamilMeaning": "தர்பூசணி உண்மையிலேயே பெரியதாக இருக்கிறது.",
+        "englishMeaning": "The watermelon is really big.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v002",
+      "chapter": 10,
+      "korean": "작다",
+      "romanization": "Jakda",
+      "tamilMeaning": "சிறியதாக இருக்க",
+      "englishMeaning": "to be small",
+      "sourceEnglish": "to be small",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-small.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바지가 작아요.",
+        "romanization": "Bajiga jagayo.",
+        "tamilMeaning": "காற்சட்டை சிறியதாக இருக்கிறது.",
+        "englishMeaning": "The pants are small.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v003",
+      "chapter": 10,
+      "korean": "싱싱하다",
+      "romanization": "Singsinghada",
+      "tamilMeaning": "புதியதாகவும் பசுமையாகவும் இருக்க",
+      "englishMeaning": "to be fresh",
+      "sourceEnglish": "to be fresh",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-fresh.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "과일이 싱싱하네요.",
+        "romanization": "Gwa-il-i singsinghaneyo.",
+        "tamilMeaning": "பழங்கள் எவ்வளவு பசுமையாக இருக்கின்றன!",
+        "englishMeaning": "The fruit looks fresh.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v004",
+      "chapter": 10,
+      "korean": "상하다",
+      "romanization": "Sanghada",
+      "tamilMeaning": "கெட்டுப்போயிருக்க",
+      "englishMeaning": "to be spoiled",
+      "sourceEnglish": "to be spoiled",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-spoiled.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사과가 상했어요.",
+        "romanization": "Sagwaga sanghaesseoyo.",
+        "tamilMeaning": "ஆப்பிள் கெட்டுப்போய்விட்டது.",
+        "englishMeaning": "The apple has spoiled.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v005",
+      "chapter": 10,
+      "korean": "많다",
+      "romanization": "Manta",
+      "tamilMeaning": "அதிகமாக இருக்க",
+      "englishMeaning": "to be many/much",
+      "sourceEnglish": "to be many/much",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-many.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오렌지가 많아요?",
+        "romanization": "Orenjiga manayo?",
+        "tamilMeaning": "ஆரஞ்சுகள் அதிகமாக இருக்கின்றனவா?",
+        "englishMeaning": "Are there many oranges?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v006",
+      "chapter": 10,
+      "korean": "적다",
+      "romanization": "Jeokda",
+      "tamilMeaning": "குறைவாக இருக்க",
+      "englishMeaning": "to be few",
+      "sourceEnglish": "to be few",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-few.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 손님이 적어요.",
+        "romanization": "Oneureun sonn-imi jeogeoyo.",
+        "tamilMeaning": "இன்று வாடிக்கையாளர்கள் குறைவாக இருக்கிறார்கள்.",
+        "englishMeaning": "There are few customers today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v007",
+      "chapter": 10,
+      "korean": "싸다",
+      "romanization": "Ssada",
+      "tamilMeaning": "மலிவாக இருக்க",
+      "englishMeaning": "to be cheap",
+      "sourceEnglish": "to be cheap",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-cheap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오렌지가 정말 싸요.",
+        "romanization": "Orenjiga jeongmal ssayo.",
+        "tamilMeaning": "ஆரஞ்சுகள் உண்மையிலேயே மலிவாக இருக்கின்றன.",
+        "englishMeaning": "The oranges are really cheap.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v008",
+      "chapter": 10,
+      "korean": "비싸다",
+      "romanization": "Bissada",
+      "tamilMeaning": "விலையுயர்ந்ததாக இருக்க",
+      "englishMeaning": "to be expensive",
+      "sourceEnglish": "to be expensive",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-expensive.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사만 삼천 원요? 비싸네요.",
+        "romanization": "Saman samcheon won-yo? Bissaneyo.",
+        "tamilMeaning": "நாற்பத்து மூவாயிரம் வோனா? விலை அதிகமாக இருக்கிறதே.",
+        "englishMeaning": "43,000 won? That is expensive.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v009",
+      "chapter": 10,
+      "korean": "가볍다",
+      "romanization": "Gabyeopda",
+      "tamilMeaning": "எடை குறைவாக இருக்க",
+      "englishMeaning": "to be light",
+      "sourceEnglish": "to be light",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-light.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자가 가벼워요?",
+        "romanization": "Sangjaga gabyeowoyo?",
+        "tamilMeaning": "பெட்டி எடை குறைவாக இருக்கிறதா?",
+        "englishMeaning": "Is the box light?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v010",
+      "chapter": 10,
+      "korean": "무겁다",
+      "romanization": "Mugeopda",
+      "tamilMeaning": "கனமாக இருக்க",
+      "englishMeaning": "to be heavy",
+      "sourceEnglish": "to be heavy",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-heavy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자가 너무 무거워요.",
+        "romanization": "Sangjaga neomu mugeowoyo.",
+        "tamilMeaning": "பெட்டி மிகவும் கனமாக இருக்கிறது.",
+        "englishMeaning": "The box is very heavy.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v011",
+      "chapter": 10,
+      "korean": "길다",
+      "romanization": "Gilda",
+      "tamilMeaning": "நீளமாக இருக்க",
+      "englishMeaning": "to be long",
+      "sourceEnglish": "to be long",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-long.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 바지가 길어요.",
+        "romanization": "I bajiga gireoyo.",
+        "tamilMeaning": "இந்தக் காற்சட்டை நீளமாக இருக்கிறது.",
+        "englishMeaning": "These pants are long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v012",
+      "chapter": 10,
+      "korean": "짧다",
+      "romanization": "Jjalda",
+      "tamilMeaning": "குறுகியதாக இருக்க",
+      "englishMeaning": "to be short",
+      "sourceEnglish": "to be short",
+      "category": "Description words",
+      "image": "/images/chapter-10/vocabulary/description-short.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 바지가 짧아요.",
+        "romanization": "I bajiga jjalbayo.",
+        "tamilMeaning": "இந்தக் காற்சட்டை குறுகியதாக இருக்கிறது.",
+        "englishMeaning": "These pants are short.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v013",
+      "chapter": 10,
+      "korean": "과일",
+      "romanization": "Gwail",
+      "tamilMeaning": "பழம்",
+      "englishMeaning": "fruit",
+      "sourceEnglish": "fruit",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/fruit-shopping.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "과일이 싱싱하네요.",
+        "romanization": "Gwa-il-i singsinghaneyo.",
+        "tamilMeaning": "பழங்கள் எவ்வளவு பசுமையாக இருக்கின்றன!",
+        "englishMeaning": "The fruit looks fresh.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v014",
+      "chapter": 10,
+      "korean": "수박",
+      "romanization": "Subak",
+      "tamilMeaning": "தர்பூசணி",
+      "englishMeaning": "watermelon",
+      "sourceEnglish": "watermelon",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/description-big.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수박이 정말 크네요.",
+        "romanization": "Subagi jeongmal keuneyo.",
+        "tamilMeaning": "தர்பூசணி உண்மையிலேயே பெரியதாக இருக்கிறது.",
+        "englishMeaning": "The watermelon is really big.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v015",
+      "chapter": 10,
+      "korean": "딸기",
+      "romanization": "Ttalgi",
+      "tamilMeaning": "ஸ்ட்ராபெரி",
+      "englishMeaning": "strawberry",
+      "sourceEnglish": "strawberry",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/related-strawberry.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "딸기하고 오렌지가 맛있어요.",
+        "romanization": "Ttalgi-hago orenji-ga masisseoyo.",
+        "tamilMeaning": "ஸ்ட்ராபெரியும் ஆரஞ்சும் சுவையாக இருக்கின்றன.",
+        "englishMeaning": "Strawberries and oranges are tasty.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v016",
+      "chapter": 10,
+      "korean": "오렌지",
+      "romanization": "Orenji",
+      "tamilMeaning": "ஆரஞ்சு",
+      "englishMeaning": "orange",
+      "sourceEnglish": "orange",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/description-few.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "딸기하고 오렌지가 맛있어요.",
+        "romanization": "Ttalgi-hago orenji-ga masisseoyo.",
+        "tamilMeaning": "ஸ்ட்ராபெரியும் ஆரஞ்சும் சுவையாக இருக்கின்றன.",
+        "englishMeaning": "Strawberries and oranges are tasty.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v017",
+      "chapter": 10,
+      "korean": "상자",
+      "romanization": "Sangja",
+      "tamilMeaning": "பெட்டி",
+      "englishMeaning": "box",
+      "sourceEnglish": "box",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/related-box.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "딸기 한 상자 주세요.",
+        "romanization": "Ttalgi han sangja juseyo.",
+        "tamilMeaning": "ஒரு பெட்டி ஸ்ட்ராபெரி கொடுங்கள்.",
+        "englishMeaning": "One box of strawberries, please.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v018",
+      "chapter": 10,
+      "korean": "잘",
+      "romanization": "Jal",
+      "tamilMeaning": "நன்றாக",
+      "englishMeaning": "well",
+      "sourceEnglish": "well",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/related-well.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닛차난 씨는 한국 음식을 잘 만드네요.",
+        "romanization": "Nitchanan-ssineun Hanguk eumsigeul jal mandeuneyo.",
+        "tamilMeaning": "நிட்சனன் கொரிய உணவை நன்றாகச் செய்கிறார்.",
+        "englishMeaning": "Nitchanan makes Korean food well.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v019",
+      "chapter": 10,
+      "korean": "원",
+      "romanization": "Won",
+      "tamilMeaning": "வோன் (கொரிய நாணயம்)",
+      "englishMeaning": "won (Korean currency)",
+      "sourceEnglish": "won (Korean currency)",
+      "category": "Fruit & related words",
+      "image": "/images/chapter-10/vocabulary/currency-banknote.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이만 원이에요.",
+        "romanization": "Iman won-ieyo.",
+        "tamilMeaning": "இருபதாயிரம் வோன்.",
+        "englishMeaning": "It is 20,000 won.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 141
+    },
+    {
+      "id": "ch10-v020",
+      "chapter": 10,
+      "korean": "지폐",
+      "romanization": "Jipye",
+      "tamilMeaning": "காகிதப் பணத்தாள்",
+      "englishMeaning": "banknote",
+      "sourceEnglish": "banknote",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-banknote.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지폐를 지갑에 넣어요.",
+        "romanization": "Jipyereul jigabe neoeoyo.",
+        "tamilMeaning": "பணத்தாளை பணப்பையில் வைக்கிறேன்.",
+        "englishMeaning": "I put the banknote in my wallet.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v021",
+      "chapter": 10,
+      "korean": "동전",
+      "romanization": "Dongjeon",
+      "tamilMeaning": "நாணயம்",
+      "englishMeaning": "coin",
+      "sourceEnglish": "coin",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-coins.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동전입니다.",
+        "romanization": "Dongjeon-imnida.",
+        "tamilMeaning": "இது ஒரு நாணயம்.",
+        "englishMeaning": "It is a coin.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v022",
+      "chapter": 10,
+      "korean": "돈",
+      "romanization": "Don",
+      "tamilMeaning": "பணம்",
+      "englishMeaning": "money",
+      "sourceEnglish": "money",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-money.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "돈이 얼마 있어요?",
+        "romanization": "Doni eolma isseoyo?",
+        "tamilMeaning": "உங்களிடம் எவ்வளவு பணம் இருக்கிறது?",
+        "englishMeaning": "How much money do you have?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v023",
+      "chapter": 10,
+      "korean": "백",
+      "romanization": "Baek",
+      "tamilMeaning": "நூறு",
+      "englishMeaning": "hundred",
+      "sourceEnglish": "hundred",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-hundred.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "백 원이에요.",
+        "romanization": "Baek won-ieyo.",
+        "tamilMeaning": "நூறு வோன்.",
+        "englishMeaning": "It is 100 won.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v024",
+      "chapter": 10,
+      "korean": "천",
+      "romanization": "Cheon",
+      "tamilMeaning": "ஆயிரம்",
+      "englishMeaning": "thousand",
+      "sourceEnglish": "thousand",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-thousand.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "천 원이에요.",
+        "romanization": "Cheon won-ieyo.",
+        "tamilMeaning": "ஆயிரம் வோன்.",
+        "englishMeaning": "It is 1,000 won.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v025",
+      "chapter": 10,
+      "korean": "만",
+      "romanization": "Man",
+      "tamilMeaning": "பத்தாயிரம்",
+      "englishMeaning": "ten thousand",
+      "sourceEnglish": "ten thousand",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/currency-ten-thousand.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "만 원이에요.",
+        "romanization": "Man won-ieyo.",
+        "tamilMeaning": "பத்தாயிரம் வோன்.",
+        "englishMeaning": "It is 10,000 won.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v026",
+      "chapter": 10,
+      "korean": "현금",
+      "romanization": "Hyeongeum",
+      "tamilMeaning": "ரொக்கம்",
+      "englishMeaning": "cash",
+      "sourceEnglish": "cash",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/payment-cash.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "현금으로 계산해 주세요.",
+        "romanization": "Hyeongeumeuro gyesanhae juseyo.",
+        "tamilMeaning": "ரொக்கமாகப் பணம் செலுத்துங்கள்.",
+        "englishMeaning": "Please pay in cash.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v027",
+      "chapter": 10,
+      "korean": "신용카드",
+      "romanization": "Sinyong-kadeu",
+      "tamilMeaning": "கடன் அட்டை",
+      "englishMeaning": "credit card",
+      "sourceEnglish": "credit card",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/payment-credit-card.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신용카드로 계산할게요.",
+        "romanization": "Sinyong-kadeuro gyesanhalgeyo.",
+        "tamilMeaning": "கடன் அட்டையில் பணம் செலுத்துகிறேன்.",
+        "englishMeaning": "I will pay by credit card.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v028",
+      "chapter": 10,
+      "korean": "상품권",
+      "romanization": "Sangpumgwon",
+      "tamilMeaning": "பரிசுச் சான்றிதழ்",
+      "englishMeaning": "gift certificate",
+      "sourceEnglish": "gift certificate",
+      "category": "Money & payment",
+      "image": "/images/chapter-10/vocabulary/payment-gift-certificate.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상품권이 있어요.",
+        "romanization": "Sangpumgwoni isseoyo.",
+        "tamilMeaning": "என்னிடம் பரிசுச் சான்றிதழ் இருக்கிறது.",
+        "englishMeaning": "I have a gift certificate.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v029",
+      "chapter": 10,
+      "korean": "값/가격",
+      "romanization": "Gap/gagyeok",
+      "tamilMeaning": "விலை",
+      "englishMeaning": "price",
+      "sourceEnglish": "price",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-price.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사장님, 이 바지 얼마예요?",
+        "romanization": "Sajangnim, i baji eolma-yeyo?",
+        "tamilMeaning": "கடைக்காரரே, இந்தக் காற்சட்டை எவ்வளவு?",
+        "englishMeaning": "Excuse me, how much are these pants?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v030",
+      "chapter": 10,
+      "korean": "값을 깎다",
+      "romanization": "Gapseul kkakda",
+      "tamilMeaning": "விலையைக் குறைக்கப் பேரம் பேசுதல்",
+      "englishMeaning": "to bargain",
+      "sourceEnglish": "to bargain",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-bargain.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "좀 깎아 주세요.",
+        "romanization": "Jom kkakka juseyo.",
+        "tamilMeaning": "விலையைக் கொஞ்சம் குறைத்துக் கொடுங்கள்.",
+        "englishMeaning": "Please give me a discount.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v031",
+      "chapter": 10,
+      "korean": "계산하다",
+      "romanization": "Gyesanhada",
+      "tamilMeaning": "பணம் செலுத்துதல்",
+      "englishMeaning": "to pay",
+      "sourceEnglish": "to pay",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-pay.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계산해 주세요.",
+        "romanization": "Gyesanhae juseyo.",
+        "tamilMeaning": "பணம் செலுத்துங்கள்.",
+        "englishMeaning": "Please ring this up.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v032",
+      "chapter": 10,
+      "korean": "넣다",
+      "romanization": "Neota",
+      "tamilMeaning": "உள்ளே வைக்க",
+      "englishMeaning": "to put in",
+      "sourceEnglish": "to put in",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-put-in.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "종이 가방에 넣어 주세요.",
+        "romanization": "Jongi gabange neoeo juseyo.",
+        "tamilMeaning": "காகிதப் பையில் வைத்து கொடுங்கள்.",
+        "englishMeaning": "Please put them in a paper bag.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v033",
+      "chapter": 10,
+      "korean": "포장하다/싸다",
+      "romanization": "Pojanghada/ssada",
+      "tamilMeaning": "பொதிந்து வைக்க / சுற்றிப் பொதிய",
+      "englishMeaning": "to wrap up",
+      "sourceEnglish": "to wrap up",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-wrap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포장을 좀 해 주세요.",
+        "romanization": "Pojangeul jom hae juseyo.",
+        "tamilMeaning": "கொஞ்சம் பொதிந்து கொடுங்கள்.",
+        "englishMeaning": "Please wrap it up.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v034",
+      "chapter": 10,
+      "korean": "바꾸다/교환하다",
+      "romanization": "Bakkuda/gyohwanhada",
+      "tamilMeaning": "மாற்றுதல் / பரிமாற்றம் செய்தல்",
+      "englishMeaning": "to exchange",
+      "sourceEnglish": "to exchange",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-exchange.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바지가 작아요. 교환해 주세요.",
+        "romanization": "Bajiga jagayo. Gyohwanhae juseyo.",
+        "tamilMeaning": "காற்சட்டை சிறியதாக இருக்கிறது. மாற்றிக் கொடுங்கள்.",
+        "englishMeaning": "The pants are small. Please exchange them.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v035",
+      "chapter": 10,
+      "korean": "환불하다",
+      "romanization": "Hwanbulhada",
+      "tamilMeaning": "பணத்தைத் திருப்பித் தருதல்",
+      "englishMeaning": "to refund",
+      "sourceEnglish": "to refund",
+      "category": "Shopping actions",
+      "image": "/images/chapter-10/vocabulary/shopping-refund.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "환불해 주세요.",
+        "romanization": "Hwanbulhae juseyo.",
+        "tamilMeaning": "பணத்தைத் திருப்பித் தாருங்கள்.",
+        "englishMeaning": "Please give me a refund.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v036",
+      "chapter": 10,
+      "korean": "바지",
+      "romanization": "Baji",
+      "tamilMeaning": "காற்சட்டை",
+      "englishMeaning": "pants",
+      "sourceEnglish": "pants",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/related-pants.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사장님, 이 바지 얼마예요?",
+        "romanization": "Sajangnim, i baji eolma-yeyo?",
+        "tamilMeaning": "கடைக்காரரே, இந்தக் காற்சட்டை எவ்வளவு?",
+        "englishMeaning": "Excuse me, how much are these pants?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v037",
+      "chapter": 10,
+      "korean": "들다",
+      "romanization": "Deulda",
+      "tamilMeaning": "கையில் பிடிக்க",
+      "englishMeaning": "to hold",
+      "sourceEnglish": "to hold",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/description-light.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 가방을 들어 주세요.",
+        "romanization": "I gabangeul deureo juseyo.",
+        "tamilMeaning": "இந்தப் பையைத் தூக்கிப் பிடியுங்கள்.",
+        "englishMeaning": "Please hold this bag.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v038",
+      "chapter": 10,
+      "korean": "어지럽다",
+      "romanization": "Eojireopda",
+      "tamilMeaning": "ஒழுங்கின்றி இருக்க",
+      "englishMeaning": "to be messy",
+      "sourceEnglish": "to be messy",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/related-messy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사무실이 어지럽네요.",
+        "romanization": "Samusiri eojireopneyo.",
+        "tamilMeaning": "அலுவலகம் ஒழுங்கின்றி இருக்கிறதே.",
+        "englishMeaning": "The office is messy.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v039",
+      "chapter": 10,
+      "korean": "함께",
+      "romanization": "Hamkke",
+      "tamilMeaning": "ஒன்றாக",
+      "englishMeaning": "together",
+      "sourceEnglish": "together",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/market-together.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구와 함께 쇼핑해요.",
+        "romanization": "Chinguwa hamkke syopinghaeyo.",
+        "tamilMeaning": "நண்பருடன் சேர்ந்து கடைக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go shopping together with a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v040",
+      "chapter": 10,
+      "korean": "신발",
+      "romanization": "Sinbal",
+      "tamilMeaning": "காலணி",
+      "englishMeaning": "shoes",
+      "sourceEnglish": "shoes",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/description-cheap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신발이 정말 커요.",
+        "romanization": "Sinbari jeongmal keoyo.",
+        "tamilMeaning": "காலணிகள் உண்மையிலேயே பெரியதாக இருக்கின்றன.",
+        "englishMeaning": "The shoes are really big.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v041",
+      "chapter": 10,
+      "korean": "닫다",
+      "romanization": "Datda",
+      "tamilMeaning": "மூட",
+      "englishMeaning": "to close",
+      "sourceEnglish": "to close",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/related-close-window.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문을 닫아요.",
+        "romanization": "Muneul dadayo.",
+        "tamilMeaning": "கதவை மூடுகிறேன்.",
+        "englishMeaning": "I close the door.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    },
+    {
+      "id": "ch10-v042",
+      "chapter": 10,
+      "korean": "종이 가방",
+      "romanization": "Jongi gabang",
+      "tamilMeaning": "காகிதப் பை",
+      "englishMeaning": "paper bag",
+      "sourceEnglish": "paper bag",
+      "category": "Related shopping words",
+      "image": "/images/chapter-10/vocabulary/shopping-put-in.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "종이 가방에 넣어 주세요.",
+        "romanization": "Jongi gabange neoeo juseyo.",
+        "tamilMeaning": "காகிதப் பையில் வைத்து கொடுங்கள்.",
+        "englishMeaning": "Please put them in a paper bag.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-10"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 144
+    }
+  ]
+}

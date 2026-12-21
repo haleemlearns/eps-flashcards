@@ -18,6 +18,61 @@
     "englishMeaning": "I rest in the lounge.",
     "note": "The chapter’s -에서 pattern marks the place where an action happens. This example appears on the grammar page."
   },
+  "grammarLessons": [
+    {
+      "id": "formal-polite-endings",
+      "koreanPattern": "-(으)ㅂ니다 / -(으)ㅂ니까?",
+      "tamilTitle": "மரியாதையாகச் சொல்லவும் கேட்கவும்",
+      "beginnerSummaryTamil": "முறையான சூழலில் ஒருவரிடம் மரியாதையாகப் பேசும்போது, வினைச்சொல் அல்லது பெயரடையின் முடிவை மாற்றுகிறோம். ஒரு தகவலைச் சொல்லும்போது -ㅂ니다/-습니다; கேள்வியாகக் கேட்கும்போது -ㅂ니까?/-습니까? பயன்படுத்தப்படும்.",
+      "rules": [
+        {
+          "titleTamil": "வினை அடியில் இறுதி மெய் (받침) இருந்தால்",
+          "formula": "-습니다  ·  -습니까?",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடையின் அகராதி வடிவத்தில் உள்ள -다 என்பதை நீக்கி அடியைப் பாருங்கள். அடியின் முடிவில் 받침 (இறுதி மெய்) இருந்தால், கூற்றுக்கு -습니다; கேள்விக்கு -습니까? சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால்",
+          "formula": "-ㅂ니다  ·  -ㅂ니까?",
+          "explanationTamil": "அடியில் 받침 இல்லாவிட்டால் -ㅂ니다/-ㅂ니까? சேர்க்கவும். அடியின் முடிவில் ㄹ இருந்தால், ㄹ-ஐ நீக்கிவிட்டு அதே முடிவுகளைச் சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        { "korean": "먹다 → 먹습니다 / 먹습니까?", "romanization": "meokda → meokseumnida / meokseumnikka?", "tamilMeaning": "சாப்பிடு → மரியாதையான கூற்று: சாப்பிடுகிறேன்/சாப்பிடுகிறார்; கேள்வி: சாப்பிடுகிறீர்களா?", "source": "textbook", "sourcePage": 102 },
+        { "korean": "보다 → 봅니다 / 봅니까?", "romanization": "boda → bomnida / bomnikka?", "tamilMeaning": "பார் → மரியாதையான கூற்று: பார்க்கிறேன்/பார்க்கிறார்; கேள்வி: பார்க்கிறீர்களா?", "source": "textbook", "sourcePage": 102 },
+        { "korean": "살다 → 삽니다 / 삽니까?", "romanization": "salda → samnida / samnikka?", "tamilMeaning": "வாழ் → மரியாதையான கூற்று: வாழ்கிறேன்/வாழ்கிறார்; கேள்வி: வாழ்கிறீர்களா?", "source": "guided-practice" },
+        { "korean": "푸캄 씨는 지금 기숙사에 있습니다.", "romanization": "Pukam ssineun jigeum gisuksa-e itseumnida.", "tamilMeaning": "புகாம் இப்போது விடுதியில் இருக்கிறார்.", "source": "textbook", "sourcePage": 102 },
+        { "korean": "프엉 씨는 몇 시에 잡니까?", "romanization": "Peu-eong ssineun myeot sie jamnikka?", "tamilMeaning": "ஃபுவோங் எத்தனை மணிக்குத் தூங்குகிறார்?", "source": "textbook", "sourcePage": 102 }
+      ],
+      "tipTamil": "கேள்வியைச் சொன்னால் இறுதியில் -습니까? அல்லது -ㅂ니까? வரும். இந்தப் பாடத்தில் உள்ள எடுத்துக்காட்டுகள் முறையான மரியாதை மொழிநடையைப் பயிற்சி செய்கின்றன.",
+      "sourcePages": [102]
+    },
+    {
+      "id": "location-particles-eseo-e",
+      "koreanPattern": "에서 / 에",
+      "tamilTitle": "செயல் நடக்கும் இடமா, இருப்பிடமா?",
+      "beginnerSummaryTamil": "ஒரு இடத்தைச் சொல்லும்போது, அங்கே ஒரு செயல் நடக்கிறதா அல்லது ஒருவர்/பொருள் அங்கே இருக்கிறதா என்று பாருங்கள். செயல் நடைபெறும் இடத்துக்கு 에서; இருப்பிடத்தைக் கூற இந்தப் பாடத்தில் 에 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "அந்த இடத்தில் ஒரு செயல் நடைபெற்றால்",
+          "formula": "இடம் + 에서 + செயல்",
+          "explanationTamil": "யாராவது எங்கே உடற்பயிற்சி செய்கிறார், படிக்கிறார், சுத்தம் செய்கிறார் அல்லது வாங்குகிறார் என்று சொன்னால், செயல் நடைபெறும் இடத்தின் பின் 에서 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "ஒருவர் அல்லது பொருள் எங்கே இருக்கிறது என்று சொன்னால்",
+          "formula": "இடம் + 에 + 있어요 / 있습니다",
+          "explanationTamil": "ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைச் சொல்லும்போது, அந்த இடத்தின் பின் 에 சேர்க்கவும். இது இங்கே கற்பிக்கும் இருப்பிடப் பயன்பாடு; 에-க்கு வேறு பயன்பாடுகளும் உள்ளன."
+        }
+      ],
+      "examples": [
+        { "korean": "아지자 씨는 공원에서 운동을 해요.", "romanization": "Aziza ssineun gongwoneseo undongeul haeyo.", "tamilMeaning": "அசிசா பூங்காவில் உடற்பயிற்சி செய்கிறார்.", "source": "textbook", "sourcePage": 105 },
+        { "korean": "마두 씨는 편의점에서 주스를 삽니다.", "romanization": "Madu ssineun pyeonuijeomeseo juseureul samnida.", "tamilMeaning": "மாது வசதிக் கடையில் சாறு வாங்குகிறார்.", "source": "textbook", "sourcePage": 105 },
+        { "korean": "휴게실에서 쉬어요.", "romanization": "Hyugesil-eseo swieoyo.", "tamilMeaning": "நான் ஓய்வறையில் ஓய்வெடுக்கிறேன்.", "source": "textbook", "sourcePage": 105 },
+        { "korean": "유수프 씨는 공원에 있어요.", "romanization": "Yusup ssineun gongwone isseoyo.", "tamilMeaning": "யூசுப் பூங்காவில் இருக்கிறார்.", "source": "textbook", "sourcePage": 105 }
+      ],
+      "tipTamil": "எளிய நினைவுக் குறிப்பு: “எங்கே செய்கிறார்?” என்று கேட்டால் அந்தச் செயலைக் கவனியுங்கள் (에서). “எங்கே இருக்கிறார்/இருக்கிறது?” என்று கேட்டால் இருப்பிடத்தைச் சொல்லுங்கள் (에).",
+      "sourcePages": [105]
+    }
+  ],
   "source": {
     "file": "6.pdf (user-provided source)",
     "pages": "Printed pages 100–109 (PDF pages 1–10)",

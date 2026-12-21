@@ -423,6 +423,46 @@ html.dark .grammar-note-icon { background: #37314f; }
 .chapter-grammar-note > div:nth-child(2) { flex: 1; min-width: 0; }
 .chapter-grammar-note h3 { margin: 4px 0 1px; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 15px; }
 .chapter-grammar-note p { margin: 0; color: var(--muted); font-size: 8px; }
+.grammar-lessons-section { display: flex; flex-direction: column; gap: 13px; }
+.grammar-lessons-heading { align-items: flex-end; }
+.grammar-support-badge { flex: none; padding: 7px 10px; border-radius: 10px; color: #4c846e; background: #e7f6ef; font-size: 8px; font-weight: 750; }
+html.dark .grammar-support-badge { color: #a8dfc3; background: #2e493d; }
+.grammar-lesson-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 14px; align-items: start; }
+.grammar-lesson-card { min-width: 0; padding: 17px; border-radius: 21px; }
+.grammar-lesson-card-header { padding-bottom: 11px; border-bottom: 1px solid var(--line); }
+.grammar-lesson-card-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.grammar-lesson-number { padding: 5px 8px; border-radius: 9px; color: var(--primary-strong); background: var(--primary-wash); font-size: 8px; font-weight: 800; }
+.grammar-lesson-pages { color: var(--muted); font-size: 8px; }
+.grammar-lesson-pattern { margin: 11px 0 2px; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 20px; font-weight: 820; letter-spacing: -.35px; }
+.grammar-lesson-title { margin: 0; font-size: 13px; font-weight: 740; }
+.grammar-lesson-summary { margin-top: 11px; padding: 10px 11px; border: 1px solid color-mix(in srgb, var(--primary) 12%, var(--line)); border-radius: 13px; background: var(--surface-soft); }
+.grammar-lesson-summary strong { color: var(--primary-strong); font-size: 8px; }
+.grammar-lesson-summary p { margin: 4px 0 0; color: var(--ink); font-size: 11px; line-height: 1.75; }
+.grammar-rule-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap: 8px; margin-top: 10px; }
+.grammar-rule-card { min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--surface-raised) 65%, var(--surface)); }
+.grammar-rule-heading { display: flex; align-items: flex-start; gap: 7px; }
+.grammar-rule-heading > span { flex: none; color: var(--muted); font-size: 7px; font-weight: 800; letter-spacing: .45px; }
+.grammar-rule-heading strong { font-size: 9px; line-height: 1.5; }
+.grammar-rule-formula { width: fit-content; max-width: 100%; margin: 8px 0 0; padding: 5px 7px; border-radius: 8px; color: var(--primary-strong); background: var(--primary-wash); font-family: "Noto Sans KR", "Noto Sans Tamil", sans-serif; font-size: 10px; font-weight: 780; line-height: 1.55; overflow-wrap: anywhere; }
+.grammar-rule-explanation { margin: 7px 0 0; color: var(--muted); font-size: 9px; line-height: 1.7; }
+.grammar-example-list { margin-top: 12px; }
+.grammar-example-list h5 { margin: 0 0 4px; font-size: 9px; font-weight: 790; }
+.grammar-example { padding: 9px 0; border-top: 1px solid var(--line); }
+.grammar-example-topline { display: flex; align-items: flex-start; justify-content: space-between; gap: 7px; }
+.grammar-example-korean { flex: 1; min-width: 0; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 12px; font-weight: 730; line-height: 1.55; overflow-wrap: anywhere; }
+.grammar-example-source { flex: none; margin-top: 2px; padding: 3px 5px; border-radius: 7px; font-size: 7px; font-weight: 730; }
+.grammar-example-source.is-textbook { color: #477e68; background: #eaf7f0; }
+.grammar-example-source.is-practice { color: #916d45; background: #fff2df; }
+html.dark .grammar-example-source.is-textbook { color: #9fe0bd; background: #2e493e; }
+html.dark .grammar-example-source.is-practice { color: #f0c995; background: #4d3f2f; }
+.grammar-example-romanization { margin: 1px 0 0; color: var(--muted); font-size: 8px; overflow-wrap: anywhere; }
+.grammar-example-tamil { margin: 4px 0 0; color: var(--ink); font-size: 10px; line-height: 1.65; }
+.grammar-lesson-tip { display: flex; align-items: flex-start; gap: 8px; margin-top: 9px; padding: 9px 10px; border-radius: 12px; color: #775c2f; background: #fff5df; }
+.grammar-lesson-tip > svg { flex: none; margin-top: 2px; }
+.grammar-lesson-tip strong { font-size: 8px; }
+.grammar-lesson-tip p { margin: 3px 0 0; font-size: 9px; line-height: 1.65; }
+html.dark .grammar-lesson-tip { color: #f3d49b; background: #453b2d; }
+.grammar-learning-note { margin: 0; color: var(--muted); font-size: 9px; line-height: 1.65; }
 .chapter-source-callout, .explorer-source-note { display: flex; align-items: flex-start; gap: 7px; color: var(--muted); font-size: 9px; }
 .chapter-source-callout svg, .explorer-source-note svg { flex: none; margin-top: 1px; color: #a98edf; }
 .chapter-source-callout p { margin: 0; }
@@ -814,6 +854,17 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
   .chapter-grammar-note h3 { font-size: 12px; }
   .chapter-grammar-note p { max-width: 250px; font-size: 7px; }
   .chapter-grammar-note > .audio-button { width: 33px; height: 33px; }
+  .grammar-lessons-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .grammar-support-badge { align-self: flex-start; }
+  .grammar-lesson-grid { grid-template-columns: 1fr; gap: 10px; }
+  .grammar-lesson-card { padding: 12px; border-radius: 17px; }
+  .grammar-lesson-pattern { font-size: 18px; }
+  .grammar-lesson-summary p { font-size: 10px; }
+  .grammar-rule-list { grid-template-columns: 1fr; }
+  .grammar-rule-card { padding: 9px; }
+  .grammar-example-topline { flex-wrap: wrap; }
+  .grammar-example-source { white-space: normal; }
+  .grammar-learning-note { font-size: 8px; }
   .chapter-word-grid { grid-template-columns: 1fr; gap: 8px; }
   .chapter-word-card { padding: 8px; }
   .chapter-word-card > .vocab-image-frame { width: 61px; }

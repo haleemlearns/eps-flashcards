@@ -35,6 +35,32 @@ export interface PracticePattern {
   note?: string;
 }
 
+/** A Tamil-first, beginner-friendly grammar rule for a chapter overview. */
+export interface GrammarLessonRule {
+  titleTamil: string;
+  formula: string;
+  explanationTamil: string;
+}
+
+export interface GrammarLessonExample {
+  korean: string;
+  romanization: string;
+  tamilMeaning: string;
+  source: "textbook" | "guided-practice";
+  sourcePage?: number;
+}
+
+export interface GrammarLesson {
+  id: string;
+  koreanPattern: string;
+  tamilTitle: string;
+  beginnerSummaryTamil: string;
+  rules: GrammarLessonRule[];
+  examples: GrammarLessonExample[];
+  tipTamil?: string;
+  sourcePages: number[];
+}
+
 export type SourceVerificationStatus = "verified" | "needs-review" | "unavailable";
 
 /**
@@ -149,6 +175,7 @@ export interface ChapterContent {
   heroImage?: string;
   categoryDescriptions?: Record<string, string>;
   practicePattern?: PracticePattern;
+  grammarLessons?: GrammarLesson[];
   source: {
     file: string;
     pages: string;

@@ -21,6 +21,12 @@ function isRecord(value) {
   return Boolean(value && typeof value === "object" && !Array.isArray(value));
 }
 
+function validateTamilText(value, context) {
+  if (typeof value !== "string" || !tamilScript.test(value)) {
+    errors.push(`${context}: learner-facing explanation must contain Tamil-script text.`);
+  }
+}
+
 function validateMeanings(meanings, context) {
   if (!meanings || typeof meanings !== "object") {
     errors.push(`${context}: meanings must be an object with Tamil and English fields.`);
@@ -114,6 +120,66 @@ for (const file of files) {
   if (chapter.heroImage) publicAssetExists(chapter.heroImage, `${file} heroImage`);
   if (chapter.source?.verificationStatus && !verificationStatuses.has(chapter.source.verificationStatus)) {
     errors.push(`${file}: unsupported source verificationStatus ${chapter.source.verificationStatus}.`);
+  }
+  if (chapter.grammarLessons !== undefined) {
+    if (!Array.isArray(chapter.grammarLessons)) {
+      errors.push(`${file}: grammarLessons must be an array when supplied.`);
+    } else {
+      const lessonIds = new Set();
+      for (const [lessonIndex, lesson] of chapter.grammarLessons.entries()) {
+        if (!isRecord(lesson)) {
+          errors.push(`${file} / grammar lesson ${lessonIndex + 1}: expected a lesson object.`);
+          continue;
+        }
+        const context = `${file} / grammar lesson ${lesson.id ?? "(missing id)"}`;
+        if (!lesson.id || lessonIds.has(lesson.id)) errors.push(`${context}: lesson IDs must be present and unique within the chapter.`);
+        lessonIds.add(lesson.id);
+        if (!lesson.koreanPattern || !lesson.tamilTitle || !lesson.beginnerSummaryTamil) {
+          errors.push(`${context}: Korean pattern, Tamil title, and Tamil beginner summary are required.`);
+        }
+        validateTamilText(lesson.tamilTitle, `${context} title`);
+        validateTamilText(lesson.beginnerSummaryTamil, `${context} summary`);
+        if (!Array.isArray(lesson.sourcePages) || !lesson.sourcePages.length || lesson.sourcePages.some((page) => !Number.isInteger(page) || page < 1)) {
+          errors.push(`${context}: at least one positive printed source page is required.`);
+        }
+        if (!Array.isArray(lesson.rules) || !lesson.rules.length) {
+          errors.push(`${context}: at least one grammar rule is required.`);
+        } else {
+          for (const [index, rule] of lesson.rules.entries()) {
+            const ruleContext = `${context} / rule ${index + 1}`;
+            if (!isRecord(rule)) {
+              errors.push(`${ruleContext}: expected a rule object.`);
+              continue;
+            }
+            if (!rule.titleTamil || !rule.formula || !rule.explanationTamil) errors.push(`${ruleContext}: Tamil rule title, formula, and explanation are required.`);
+            validateTamilText(rule.titleTamil, `${ruleContext} title`);
+            validateTamilText(rule.explanationTamil, `${ruleContext} explanation`);
+          }
+        }
+        if (!Array.isArray(lesson.examples) || !lesson.examples.length) {
+          errors.push(`${context}: at least one grammar example is required.`);
+        } else {
+          for (const [index, example] of lesson.examples.entries()) {
+            const exampleContext = `${context} / example ${index + 1}`;
+            if (!isRecord(example)) {
+              errors.push(`${exampleContext}: expected an example object.`);
+              continue;
+            }
+            if (!example.korean || !example.romanization || !example.tamilMeaning || !["textbook", "guided-practice"].includes(example.source)) {
+              errors.push(`${exampleContext}: Korean, romanization, Tamil meaning, and source type are required.`);
+            }
+            validateTamilText(example.tamilMeaning, `${exampleContext} meaning`);
+            if (typeof example.romanization !== "string" || !latinScript.test(example.romanization) || hangulScript.test(example.romanization)) {
+              errors.push(`${exampleContext}: romanization must use Latin script only.`);
+            }
+            if (example.source === "textbook" && (!Number.isInteger(example.sourcePage) || !Array.isArray(lesson.sourcePages) || !lesson.sourcePages.includes(example.sourcePage))) {
+              errors.push(`${exampleContext}: textbook examples must cite one of the lesson's printed source pages.`);
+            }
+          }
+        }
+        if (lesson.tipTamil) validateTamilText(lesson.tipTamil, `${context} tip`);
+      }
+    }
   }
   if (chapter.practicePattern) {
     const pattern = chapter.practicePattern;
@@ -293,6 +359,26 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![101, 104].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 6 vocabulary ${item.id} needs its printed English gloss and source page 101 or 104.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 7) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 110 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 7 Book Mode must preserve printed pages 110–119 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 7 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 7 page must remain explicitly source-verified.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 29) errors.push(`${file}: Chapter 7 must include all 29 vocabulary entries printed on pages 111 and 114.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![111, 114].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 7 vocabulary ${item.id} needs its printed English gloss and source page 111 or 114.`);
         }
       }
     }

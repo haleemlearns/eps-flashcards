@@ -1,0 +1,665 @@
+{
+  "chapter": 7,
+  "sourceFile": "7.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed in order. PDF page 1 maps to printed page 110 and PDF pages 2–10 map to printed pages 111–119. The page images retain the complete source layouts. Printed English is stored as source text; added Tamil and any added English are learner support.",
+  "limitations": [
+    "The supplied PDF references audio tracks 58–62 but contains no playable recordings. Original audio is marked unavailable; browser-generated speech is not presented as a textbook recording.",
+    "The reading and listening pages do not include separate answer keys, and practice exercises leave response lines blank. No textbook answers are added.",
+    "Tamil translations and English explanations not printed in the source are supplementary learner support."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 110,
+      "title": { "korean": "계절과 날씨", "sourceEnglish": "Seasons and the Weather" },
+      "image": "/images/chapter-07/source-pages/page-110.webp",
+      "verification": "verified",
+      "verificationNote": "Chapter title, opening weather exchange, section map, and both learning objectives visually checked.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": { "korean": "계절과 날씨", "sourceEnglish": "Seasons and the Weather" },
+          "source": { "pdfPage": 1, "printedPage": 110, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "오늘은 날씨가 어때요?", "learnerEnglish": "How is the weather today?", "learnerTamil": "இன்று வானிலை எப்படி இருக்கிறது?" },
+            { "korean": "너무 더워요.", "learnerEnglish": "It is very hot.", "learnerTamil": "மிகவும் வெப்பமாக இருக்கிறது." },
+            { "korean": "문법", "sourceEnglish": "GRAMMAR" },
+            { "korean": "‘ㅂ’ 불규칙 활용 · 안", "learnerEnglish": "The ㅂ irregular change · negation with 안", "learnerTamil": "ㅂ ஒழுங்கற்ற மாற்றம் · 안 மூலம் மறுப்பு" },
+            { "korean": "어휘", "sourceEnglish": "VOCABULARY" },
+            { "korean": "계절", "sourceEnglish": "Seasons" },
+            { "korean": "날씨", "sourceEnglish": "Weather" },
+            { "korean": "문화와 정보", "sourceEnglish": "CULTURE & INFORMATION" },
+            { "korean": "날씨", "sourceEnglish": "Weather" }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": { "korean": "학습 목표", "sourceEnglish": "LEARNING OBJECTIVES" },
+          "source": { "pdfPage": 1, "printedPage": 110, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "좋아하는 계절에 대해 말할 수 있다.", "sourceEnglish": "Can talk about one's favorite season.", "learnerTamil": "தனக்குப் பிடித்த பருவத்தைப் பற்றிப் பேச முடியும்." },
+            { "korean": "날씨에 대해 묻고 대답할 수 있다.", "sourceEnglish": "Can ask and answer questions about the weather.", "learnerTamil": "வானிலையைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்." }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 111,
+      "title": { "korean": "어휘 1 · 계절", "sourceEnglish": "VOCABULARY 1 · Seasons" },
+      "image": "/images/chapter-07/source-pages/page-111.webp",
+      "verification": "verified",
+      "verificationNote": "All four seasons, four weather adjectives, eight related words, the printed example, and four picture prompts visually checked. Blank responses remain blank.",
+      "blocks": [
+        {
+          "id": "seasons-vocabulary",
+          "kind": "vocabulary",
+          "title": { "korean": "어휘 1 · 계절", "sourceEnglish": "VOCABULARY 1 · Seasons" },
+          "source": { "pdfPage": 2, "printedPage": 111, "verification": "verified" },
+          "vocabularyIds": ["ch07-v001", "ch07-v002", "ch07-v003", "ch07-v004", "ch07-v005", "ch07-v006", "ch07-v007", "ch07-v008"]
+        },
+        {
+          "id": "season-related-words",
+          "kind": "related-words",
+          "title": { "korean": "관련 어휘", "learnerEnglish": "Related words printed with the seasons vocabulary", "learnerTamil": "பருவச் சொற்களுடன் அச்சிடப்பட்ட தொடர்புடைய சொற்கள்" },
+          "source": { "pdfPage": 2, "printedPage": 111, "verification": "verified" },
+          "vocabularyIds": ["ch07-v009", "ch07-v010", "ch07-v011", "ch07-v012", "ch07-v013", "ch07-v014", "ch07-v015", "ch07-v016"]
+        },
+        {
+          "id": "complete-season-dialogues",
+          "kind": "activity",
+          "title": { "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example." },
+          "source": { "pdfPage": 2, "printedPage": 111, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 무슨 계절이에요? · 나: 가을이에요.", "learnerEnglish": "A: What season is it? · B: It is fall.", "learnerTamil": "அ: இது என்ன பருவம்? · ஆ: இலையுதிர் காலம்." }
+          ],
+          "activities": [
+            {
+              "id": "complete-season-dialogues",
+              "kind": "writing",
+              "instructions": { "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடலை நிறைவு செய்யுங்கள்." },
+              "questions": [
+                { "id": "season-dialogue-1", "prompt": { "korean": "(1) 가: 무슨 계절이에요? · 나: ____________________.", "learnerEnglish": "(1) A: What season is it? · B: ____________________.", "learnerTamil": "(1) அ: இது என்ன பருவம்? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a sunny summer scene.", "learnerTamil": "படக் குறிப்பு: வெயிலான கோடைக்காலக் காட்சி." }] },
+                { "id": "season-dialogue-2", "prompt": { "korean": "(2) 가: 무슨 계절이에요? · 나: ____________________.", "learnerEnglish": "(2) A: What season is it? · B: ____________________.", "learnerTamil": "(2) அ: இது என்ன பருவம்? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a child with a snowman.", "learnerTamil": "படக் குறிப்பு: பனிமனிதனுடன் இருக்கும் குழந்தை." }] },
+                { "id": "season-dialogue-3", "prompt": { "korean": "(3) 가: 무슨 계절이에요? · 나: ____________________.", "learnerEnglish": "(3) A: What season is it? · B: ____________________.", "learnerTamil": "(3) அ: இது என்ன பருவம்? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: flowers and a butterfly.", "learnerTamil": "படக் குறிப்பு: மலர்களும் வண்ணத்துப்பூச்சியும்." }] },
+                { "id": "season-dialogue-4", "prompt": { "korean": "(4) 가: 가을은 날씨가 어때요? · 나: ____________________.", "learnerEnglish": "(4) A: How is the weather in fall? · B: ____________________.", "learnerTamil": "(4) அ: இலையுதிர் காலத்தில் வானிலை எப்படி? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a windy fall day.", "learnerTamil": "படக் குறிப்பு: காற்று வீசும் இலையுதிர் நாள்." }] }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page supplies four picture prompts and blank response lines; no completed responses are printed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 112,
+      "title": { "korean": "‘ㅂ’ 불규칙 활용", "sourceEnglish": "GRAMMAR 1" },
+      "image": "/images/chapter-07/source-pages/page-112.webp",
+      "verification": "verified",
+      "verificationNote": "The ㅂ-irregular rule and exception box, printed examples, four sentence-transformation prompts, and picture-based speaking prompts visually checked. No exercise blanks were completed.",
+      "blocks": [
+        {
+          "id": "bieup-irregular-grammar",
+          "kind": "grammar",
+          "title": { "korean": "‘ㅂ’ 불규칙 활용", "sourceEnglish": "GRAMMAR 1" },
+          "source": { "pdfPage": 3, "printedPage": 112, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "용언의 어간이 ‘ㅂ’으로 끝나는 일부 동사나 형용사가 모음으로 시작하는 어미와 결합할 때 용언 어간의 ‘ㅂ’이 ‘우’로 바뀐다.", "sourceEnglish": "In some verbs and adjectives that end with ‘ㅂ’, the ‘ㅂ’ changes to ‘우’ when combined with suffixes that start with a vowel.", "learnerTamil": "ㅂ-இல் முடியும் சில வினைச்சொற்கள் அல்லது பெயரடைகளுடன் உயிரெழுத்தால் தொடங்கும் முடிவு சேரும்போது, அந்தச் சொல்லின் ㅂ, 우-ஆக மாறுகிறது." },
+            { "korean": "예 날씨가 너무 더워요.", "learnerEnglish": "Example: The weather is very hot.", "learnerTamil": "எடுத்துக்காட்டு: வானிலை மிகவும் வெப்பமாக இருக்கிறது." },
+            { "korean": "가: 영어 공부가 어때요? · 나: 조금 어려워요.", "learnerEnglish": "A: How is studying English? · B: It is a little difficult.", "learnerTamil": "அ: ஆங்கிலம் படிப்பது எப்படி? · ஆ: சற்றுக் கடினமாக இருக்கிறது." },
+            { "korean": "용언의 어간이 ‘ㅂ’으로 끝나는 동사나 형용사 중 ‘잡다, 입다, 좁다’ 등은 규칙 활용을 한다.", "sourceEnglish": "Verbs and adjectives like ‘잡다’ (to grab), ‘입다’ (to wear), and ‘좁다’ (to be narrow) follow regular conjugation.", "learnerTamil": "잡다 (பிடி), 입다 (அணி), 좁다 (குறுகிய) போன்ற ㅂ-இல் முடியும் சில சொற்கள் வழக்கமான மாற்றத்தையே பின்பற்றுகின்றன." },
+            { "korean": "예 새 바지를 입었어요. · 새 바지를 이웠어요. (X)", "learnerEnglish": "Example: I wore new pants. · The form ‘이웠어요’ is marked incorrect on the page.", "learnerTamil": "எடுத்துக்காட்டு: புதிய கால்சட்டையை அணிந்தேன். ‘이웠어요’ என்ற வடிவத்தைப் பாடப்புத்தகம் தவறு எனக் குறிக்கிறது." }
+          ]
+        },
+        {
+          "id": "write-bieup-irregular-sentences",
+          "kind": "activity",
+          "title": { "korean": "문장을 쓰세요", "sourceEnglish": "Write the sentences as shown in the example." },
+          "source": { "pdfPage": 3, "printedPage": 112, "verification": "verified" },
+          "examples": [
+            { "korean": "보기: 날씨, 춥다 → 날씨가 추워요.", "learnerEnglish": "Model: weather, cold → The weather is cold.", "learnerTamil": "மாதிரி: வானிலை, குளிர் → வானிலை குளிராக இருக்கிறது." }
+          ],
+          "activities": [
+            {
+              "id": "write-bieup-irregular-sentences",
+              "kind": "writing",
+              "instructions": { "korean": "[보기와 같이] 문장을 쓰세요.", "sourceEnglish": "Write the sentences as shown in the example.", "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்." },
+              "promptItems": [
+                { "korean": "(1) 한국어 공부, 쉽다", "learnerEnglish": "(1) Korean study · easy", "learnerTamil": "(1) கொரிய மொழிப் படிப்பு · எளிது" },
+                { "korean": "(2) 영어 공부, 어렵다", "learnerEnglish": "(2) English study · difficult", "learnerTamil": "(2) ஆங்கிலப் படிப்பு · கடினம்" },
+                { "korean": "(3) 물, 차갑다", "learnerEnglish": "(3) water · cold", "learnerTamil": "(3) தண்ணீர் · குளிர்ந்தது" },
+                { "korean": "(4) 커피, 뜨겁다", "learnerEnglish": "(4) coffee · hot", "learnerTamil": "(4) காபி · சூடானது" }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The source leaves all four transformation lines blank. The model is the only completed item."
+            }
+          ]
+        },
+        {
+          "id": "speak-about-the-seasons",
+          "kind": "activity",
+          "title": { "korean": "그림을 보고 대화해 보세요", "sourceEnglish": "Look at the pictures and practice speaking as shown in the example." },
+          "source": { "pdfPage": 3, "printedPage": 112, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 여름은 어때요? · 나: 너무 더워요.", "learnerEnglish": "A: How is summer? · B: It is very hot.", "learnerTamil": "அ: கோடைக்காலம் எப்படி? · ஆ: மிகவும் வெப்பமாக இருக்கிறது." }
+          ],
+          "activities": [
+            {
+              "id": "speak-about-the-seasons",
+              "kind": "speaking",
+              "instructions": { "korean": "그림을 보고 [보기]와 같이 대화해 보세요.", "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்." },
+              "promptItems": [
+                { "korean": "여름 · 겨울 · 주스 · 일", "learnerEnglish": "summer · winter · juice · work", "learnerTamil": "கோடைக்காலம் · குளிர்காலம் · சாறு · வேலை" },
+                { "korean": "춥다 · 덥다 · 쉽다 · 차갑다", "learnerEnglish": "cold · hot · easy · cold (for objects)", "learnerTamil": "குளிர் · வெப்பம் · எளிது · (பொருள்) குளிர்ந்தது" }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page provides a model dialogue and three picture prompts; learner responses are not printed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 113,
+      "title": { "korean": "대화 · 발음", "sourceEnglish": "CONVERSATION · PRONUNCIATION" },
+      "image": "/images/chapter-07/source-pages/page-113.webp",
+      "verification": "verified",
+      "verificationNote": "The Jaya–Carlo conversation, two answer-me questions, season speaking model, and ㅖ pronunciation explanation and examples visually checked.",
+      "blocks": [
+        {
+          "id": "conversation-seasons",
+          "kind": "conversation",
+          "title": { "korean": "대화 1", "sourceEnglish": "CONVERSATION 1" },
+          "source": { "pdfPage": 4, "printedPage": 113, "verification": "verified" },
+          "audio": { "track": 58, "status": "unavailable", "note": "Track 58 is referenced on the page; the supplied PDF contains no playable recording." },
+          "dialogue": [
+            { "speaker": "칼로", "speakerEnglish": "Carlo", "lines": [
+              { "korean": "자야 씨는 무슨 계절을 좋아해요?", "sourceEnglish": "Jaya, what season do you like?", "learnerTamil": "ஜயாவுக்கு எந்தப் பருவம் பிடிக்கும்?" }
+            ] },
+            { "speaker": "자야", "speakerEnglish": "Jaya", "lines": [
+              { "korean": "저는 여름을 좋아해요.", "sourceEnglish": "I like summer.", "learnerTamil": "எனக்குக் கோடைக்காலம் பிடிக்கும்." }
+            ] },
+            { "speaker": "칼로", "speakerEnglish": "Carlo", "lines": [
+              { "korean": "몽골의 겨울은 어때요?", "sourceEnglish": "How is winter in Mongolia?", "learnerTamil": "மங்கோலியாவில் குளிர்காலம் எப்படி இருக்கும்?" }
+            ] },
+            { "speaker": "자야", "speakerEnglish": "Jaya", "lines": [
+              { "korean": "몽골의 겨울은 너무 추워요.", "sourceEnglish": "Winter in Mongolia is very cold.", "learnerTamil": "மங்கோலியாவின் குளிர்காலம் மிகவும் குளிராக இருக்கும்." }
+            ] }
+          ]
+        },
+        {
+          "id": "answer-me-seasons",
+          "kind": "activity",
+          "title": { "korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!" },
+          "source": { "pdfPage": 4, "printedPage": 113, "verification": "verified" },
+          "activities": [
+            {
+              "id": "answer-me-seasons",
+              "kind": "open-response",
+              "instructions": { "korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!", "learnerTamil": "பதிலளித்துப் பாருங்கள்!" },
+              "questions": [
+                { "id": "season-answer-1", "prompt": { "korean": "① 자야 씨는 무슨 계절을 좋아해요?", "sourceEnglish": "Which season does Jaya like?", "learnerTamil": "① ஜயாவுக்கு எந்தப் பருவம் பிடிக்கும்?" } },
+                { "id": "season-answer-2", "prompt": { "korean": "② 몽골의 겨울은 날씨가 어때요?", "sourceEnglish": "How is the weather in winter in Mongolia?", "learnerTamil": "② மங்கோலியாவின் குளிர்கால வானிலை எப்படி இருக்கும்?" } }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The printed questions have no separate answer key. The conversation above is retained as source text."
+            }
+          ]
+        },
+        {
+          "id": "season-speaking-model",
+          "kind": "activity",
+          "title": { "korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions." },
+          "source": { "pdfPage": 4, "printedPage": 113, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 봄은 날씨가 어때요? · 나: 따뜻해요.", "learnerEnglish": "A: How is the weather in spring? · B: It is warm.", "learnerTamil": "அ: வசந்த காலத்தில் வானிலை எப்படி? · ஆ: வெதுவெதுப்பாக இருக்கிறது." },
+            { "korean": "가: 가을은 날씨가 어때요? · 나: 시원해요.", "learnerEnglish": "A: How is the weather in fall? · B: It is cool.", "learnerTamil": "அ: இலையுதிர் காலத்தில் வானிலை எப்படி? · ஆ: இதமாகக் குளிர்ச்சியாக இருக்கிறது." }
+          ],
+          "activities": [
+            {
+              "id": "season-speaking-model",
+              "kind": "speaking",
+              "instructions": { "korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions.", "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்." },
+              "promptItems": [
+                { "korean": "봄 · 따뜻하다 · 가을 · 시원하다", "learnerEnglish": "spring · warm · fall · cool", "learnerTamil": "வசந்த காலம் · வெதுவெதுப்பு · இலையுதிர் காலம் · இதமான குளிர்ச்சி" },
+                { "korean": "여름 · 덥다 · 겨울 · 춥다", "learnerEnglish": "summer · hot · winter · cold", "learnerTamil": "கோடைக்காலம் · வெப்பம் · குளிர்காலம் · குளிர்" }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page prints two model exchanges and word prompts; no further responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-ye",
+          "kind": "pronunciation",
+          "title": { "korean": "발음 · ㅖ", "sourceEnglish": "PRONUNCIATION · ㅖ" },
+          "source": { "pdfPage": 4, "printedPage": 113, "verification": "verified" },
+          "audio": { "track": 59, "status": "unavailable", "note": "Track 59 is referenced for pronunciation, but no playable recording is included in the supplied PDF." },
+          "paragraphs": [
+            { "korean": "‘예, 례’의 ‘ㅖ’는 반드시 이중모음으로 발음한다. 그러나 다른 자음 뒤에 있는 ‘ㅖ’는 [ㅔ]로도 발음할 수 있다.", "sourceEnglish": "The ‘ㅖ’ in ‘예, 례’ must be pronounced as the diphthong [ye]. However, elsewhere ‘ㅖ’ can also be pronounced as [e].", "learnerTamil": "‘예, 례’ என்பவற்றில் வரும் ㅖ-ஐ இரட்டை உயிரொலியாக [யே] உச்சரிக்க வேண்டும். மற்ற சில மெய்யெழுத்துகளுக்குப் பின் வரும் ㅖ-ஐ [எ] போலவும் உச்சரிக்கலாம்." }
+          ],
+          "examples": [
+            { "korean": "(1) 예약, 예습, 세례", "learnerEnglish": "(1) reservation · preview study · baptism", "learnerTamil": "(1) முன்பதிவு · முன்கூட்டிப் படித்தல் · ஞானஸ்நானம்" },
+            { "korean": "(2) 시계, 계란, 지혜, 은혜", "learnerEnglish": "(2) clock · egg · wisdom · grace", "learnerTamil": "(2) கடிகாரம் · முட்டை · ஞானம் · அருள்" }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 114,
+      "title": { "korean": "어휘 2 · 날씨", "sourceEnglish": "VOCABULARY 2 · Weather" },
+      "image": "/images/chapter-07/source-pages/page-114.webp",
+      "verification": "verified",
+      "verificationNote": "All nine weather expressions, four related words, printed example, and four picture-based conversation prompts visually checked. Blank responses remain blank.",
+      "blocks": [
+        {
+          "id": "weather-vocabulary",
+          "kind": "vocabulary",
+          "title": { "korean": "어휘 2 · 날씨", "sourceEnglish": "VOCABULARY 2 · Weather" },
+          "source": { "pdfPage": 5, "printedPage": 114, "verification": "verified" },
+          "vocabularyIds": ["ch07-v017", "ch07-v018", "ch07-v019", "ch07-v020", "ch07-v021", "ch07-v022", "ch07-v023", "ch07-v024", "ch07-v025"]
+        },
+        {
+          "id": "weather-related-words",
+          "kind": "related-words",
+          "title": { "korean": "관련 어휘", "learnerEnglish": "Related words printed with the weather vocabulary", "learnerTamil": "வானிலைச் சொற்களுடன் அச்சிடப்பட்ட தொடர்புடைய சொற்கள்" },
+          "source": { "pdfPage": 5, "printedPage": 114, "verification": "verified" },
+          "vocabularyIds": ["ch07-v026", "ch07-v027", "ch07-v028", "ch07-v029"]
+        },
+        {
+          "id": "complete-weather-dialogues",
+          "kind": "activity",
+          "title": { "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example." },
+          "source": { "pdfPage": 5, "printedPage": 114, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 날씨가 어때요? · 나: 날씨가 좋아요.", "learnerEnglish": "A: How is the weather? · B: The weather is good.", "learnerTamil": "அ: வானிலை எப்படி? · ஆ: வானிலை நன்றாக இருக்கிறது." }
+          ],
+          "activities": [
+            {
+              "id": "complete-weather-dialogues",
+              "kind": "writing",
+              "instructions": { "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடலை நிறைவு செய்யுங்கள்." },
+              "questions": [
+                { "id": "weather-dialogue-1", "prompt": { "korean": "(1) 가: 날씨가 어때요? · 나: ____________________.", "learnerEnglish": "(1) A: How is the weather? · B: ____________________.", "learnerTamil": "(1) அ: வானிலை எப்படி? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: snow is falling.", "learnerTamil": "படக் குறிப்பு: பனி பொழிகிறது." }] },
+                { "id": "weather-dialogue-2", "prompt": { "korean": "(2) 가: 날씨가 어때요? · 나: ____________________.", "learnerEnglish": "(2) A: How is the weather? · B: ____________________.", "learnerTamil": "(2) அ: வானிலை எப்படி? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a person walking in the rain.", "learnerTamil": "படக் குறிப்பு: மழையில் நடக்கும் ஒருவர்." }] },
+                { "id": "weather-dialogue-3", "prompt": { "korean": "(3) 가: 날씨가 어때요? · 나: ____________________.", "learnerEnglish": "(3) A: How is the weather? · B: ____________________.", "learnerTamil": "(3) அ: வானிலை எப்படி? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a cloudy sky.", "learnerTamil": "படக் குறிப்பு: மேகமூட்டமான வானம்." }] },
+                { "id": "weather-dialogue-4", "prompt": { "korean": "(4) 가: 날씨가 어때요? · 나: ____________________.", "learnerEnglish": "(4) A: How is the weather? · B: ____________________.", "learnerTamil": "(4) அ: வானிலை எப்படி? · ஆ: ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a strong wind is blowing.", "learnerTamil": "படக் குறிப்பு: பலமாகக் காற்று வீசுகிறது." }] }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "Four picture prompts and blank response lines are printed; no completed responses are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 115,
+      "title": { "korean": "안", "sourceEnglish": "GRAMMAR 2" },
+      "image": "/images/chapter-07/source-pages/page-115.webp",
+      "verification": "verified",
+      "verificationNote": "The 안 negation rule, -지 않다 alternative, noun-plus-하다 placement note, four printed examples, and both activity prompt sets visually checked. Blank exercise lines remain blank.",
+      "blocks": [
+        {
+          "id": "an-negation-grammar",
+          "kind": "grammar",
+          "title": { "korean": "안", "sourceEnglish": "GRAMMAR 2" },
+          "source": { "pdfPage": 6, "printedPage": 115, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "‘안’은 동사, 형용사의 앞에 놓여 행위나 상태를 단순히 부정함을 나타내거나 주어가 의지를 가지고 하지 않음을 나타낸다.", "sourceEnglish": "‘안’ is placed before verbs and adjectives to simply negate the action or state or to show the subject does not want to do something.", "learnerTamil": "안 என்பது வினைச்சொல் அல்லது பெயரடைக்கு முன் வந்து செயல் அல்லது நிலையை மறுக்கிறது; சில சூழல்களில் செயலைச் செய்ய விருப்பமில்லை என்பதையும் காட்டலாம்." },
+            { "korean": "예 비가 안 와요. · 흐엉은 기분이 안 좋아요.", "learnerEnglish": "Examples: It is not raining. · Huong does not feel well.", "learnerTamil": "எடுத்துக்காட்டுகள்: மழை பெய்யவில்லை. · ஹுவோங்கின் மனநிலை நன்றாக இல்லை." },
+            { "korean": "‘안’ 대신에 ‘-지 않다’를 동사, 형용사 뒤에 붙여 부정의 뜻을 나타낼 수 있다.", "sourceEnglish": "Instead of ‘안’, ‘-지 않다’ can be attached after verbs and adjectives to show negation.", "learnerTamil": "안-க்கு மாற்றாக, வினைச்சொல் அல்லது பெயரடைக்குப் பின் -지 않다 சேர்த்தும் மறுப்பைக் காட்டலாம்." },
+            { "korean": "예 비가 오지 않아요.", "learnerEnglish": "Example: It is not raining.", "learnerTamil": "எடுத்துக்காட்டு: மழை பெய்யவில்லை." },
+            { "korean": "명사와 ‘-하다’가 결합된 동사를 부정할 때는 명사와 ‘하다’ 사이에 ‘안’을 쓴다.", "sourceEnglish": "When negating verbs that combine a noun and ‘-하다’, ‘안’ is placed between the noun and ‘하다’.", "learnerTamil": "பெயர்ச்சொல் + 하다 சேர்ந்து உருவான வினையை மறுக்கும்போது, பெயர்ச்சொல்லுக்கும் 하다-க்கும் இடையில் 안-ஐ வைக்கவும்." },
+            { "korean": "예 오늘은 일 안 해요. · 나는 운동 안 해요.", "learnerEnglish": "Examples: I am not working today. · I do not exercise.", "learnerTamil": "எடுத்துக்காட்டுகள்: இன்று நான் வேலை செய்யவில்லை. · நான் உடற்பயிற்சி செய்வதில்லை." }
+          ]
+        },
+        {
+          "id": "complete-negation-dialogues",
+          "kind": "activity",
+          "title": { "korean": "그림을 보고 대화를 완성하세요", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example." },
+          "source": { "pdfPage": 6, "printedPage": 115, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 눈이 와요? · 나: 아니요, 눈이 안 와요.", "learnerEnglish": "A: Is it snowing? · B: No, it is not snowing.", "learnerTamil": "அ: பனி பொழிகிறதா? · ஆ: இல்லை, பனி பொழியவில்லை." }
+          ],
+          "activities": [
+            {
+              "id": "complete-negation-dialogues",
+              "kind": "writing",
+              "instructions": { "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.", "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடலை நிறைவு செய்யுங்கள்." },
+              "questions": [
+                { "id": "negation-dialogue-1", "prompt": { "korean": "(1) 가: 날씨가 좋아요? · 나: 아니요, ____________________.", "learnerEnglish": "(1) A: Is the weather good? · B: No, ____________________.", "learnerTamil": "(1) அ: வானிலை நன்றாக இருக்கிறதா? · ஆ: இல்லை, ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: cloudy weather.", "learnerTamil": "படக் குறிப்பு: மேகமூட்டமான வானிலை." }] },
+                { "id": "negation-dialogue-2", "prompt": { "korean": "(2) 가: 비가 와요? · 나: 아니요, ____________________.", "learnerEnglish": "(2) A: Is it raining? · B: No, ____________________.", "learnerTamil": "(2) அ: மழை பெய்கிறதா? · ஆ: இல்லை, ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: rain stops and the sky clears.", "learnerTamil": "படக் குறிப்பு: மழை நின்று வானம் தெளிகிறது." }] },
+                { "id": "negation-dialogue-3", "prompt": { "korean": "(3) 가: 바람이 불어요? · 나: 아니요, ____________________.", "learnerEnglish": "(3) A: Is the wind blowing? · B: No, ____________________.", "learnerTamil": "(3) அ: காற்று வீசுகிறதா? · ஆ: இல்லை, ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a person under a sunny sky.", "learnerTamil": "படக் குறிப்பு: வெயிலில் இருக்கும் ஒருவர்." }] },
+                { "id": "negation-dialogue-4", "prompt": { "korean": "(4) 가: 추워요? · 나: 아니요, ____________________.", "learnerEnglish": "(4) A: Is it cold? · B: No, ____________________.", "learnerTamil": "(4) அ: குளிராக இருக்கிறதா? · ஆ: இல்லை, ____________________." }, "stimulus": [{ "learnerEnglish": "Picture prompt: a person resting in warm sunshine.", "learnerTamil": "படக் குறிப்பு: வெயிலில் ஓய்வெடுக்கும் ஒருவர்." }] }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The four response lines are blank in the source."
+            }
+          ]
+        },
+        {
+          "id": "choose-what-to-do-instead",
+          "kind": "activity",
+          "title": { "korean": "[보기와 같이] 대화해 보세요", "sourceEnglish": "Practice speaking as shown in the example." },
+          "source": { "pdfPage": 6, "printedPage": 115, "verification": "verified" },
+          "examples": [
+            { "korean": "밥 ×, 빵 ○ · 가: 밥을 먹어요? · 나: 아니요, 밥을 안 먹어요. 빵을 먹어요.", "learnerEnglish": "Rice ×, bread ○ · A: Are you eating rice? · B: No, I am not eating rice. I am eating bread.", "learnerTamil": "சோறு ×, ரொட்டி ○ · அ: சோறு சாப்பிடுகிறீர்களா? · ஆ: இல்லை, சோறு சாப்பிடவில்லை. ரொட்டி சாப்பிடுகிறேன்." }
+          ],
+          "activities": [
+            {
+              "id": "choose-what-to-do-instead",
+              "kind": "speaking",
+              "instructions": { "korean": "[보기와 같이] 대화해 보세요.", "sourceEnglish": "Practice speaking as shown in the example.", "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்." },
+              "promptItems": [
+                { "korean": "(1) 커피 ×, 주스 ○", "learnerEnglish": "(1) coffee ×, juice ○", "learnerTamil": "(1) காபி ×, சாறு ○" },
+                { "korean": "(2) 책 ×, 신문 ○", "learnerEnglish": "(2) book ×, newspaper ○", "learnerTamil": "(2) புத்தகம் ×, செய்தித்தாள் ○" },
+                { "korean": "(3) 청소 ×, 게임 ○", "learnerEnglish": "(3) cleaning ×, game ○", "learnerTamil": "(3) சுத்தம் செய்தல் ×, விளையாட்டு ○" },
+                { "korean": "(4) 일하다 ×, 쉬다 ○", "learnerEnglish": "(4) work ×, rest ○", "learnerTamil": "(4) வேலை செய்தல் ×, ஓய்வெடுத்தல் ○" }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page provides paired word prompts but no completed learner responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 116,
+      "title": { "korean": "대화 2 · 유용한 표현", "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION" },
+      "image": "/images/chapter-07/source-pages/page-116.webp",
+      "verification": "verified",
+      "verificationNote": "The Dara–Thuy phone conversation, two answer-me questions, speaking model and word prompts, and useful expression model visually checked.",
+      "blocks": [
+        {
+          "id": "conversation-weather-phone",
+          "kind": "conversation",
+          "title": { "korean": "대화 2", "sourceEnglish": "CONVERSATION 2" },
+          "source": { "pdfPage": 7, "printedPage": 116, "verification": "verified" },
+          "audio": { "track": 60, "status": "unavailable", "note": "Track 60 is referenced on the page; the supplied PDF contains no playable recording." },
+          "dialogue": [
+            { "speaker": "다라", "speakerEnglish": "Dara", "lines": [
+              { "korean": "여보세요? 투이 씨, 하노이는 지금 날씨가 어때요?", "sourceEnglish": "Hello? Thuy, how is the weather in Hanoi now?", "learnerTamil": "ஹலோ? தூய், ஹனோயில் இப்போது வானிலை எப்படி இருக்கிறது?" }
+            ] },
+            { "speaker": "투이", "speakerEnglish": "Thuy", "lines": [
+              { "korean": "비가 많이 와요. 서울에도 비가 와요?", "sourceEnglish": "It is raining a lot. Is it raining in Seoul too?", "learnerTamil": "மழை அதிகமாகப் பெய்கிறது. சியோலிலும் மழை பெய்கிறதா?" }
+            ] },
+            { "speaker": "다라", "speakerEnglish": "Dara", "lines": [
+              { "korean": "아니요, 비가 안 와요.", "sourceEnglish": "No, it is not raining.", "learnerTamil": "இல்லை, மழை பெய்யவில்லை." }
+            ] },
+            { "speaker": "투이", "speakerEnglish": "Thuy", "lines": [
+              { "korean": "그럼 많이 더워요?", "sourceEnglish": "Then is it very hot?", "learnerTamil": "அப்படியானால் மிகவும் வெப்பமாக இருக்கிறதா?" }
+            ] },
+            { "speaker": "다라", "speakerEnglish": "Dara", "lines": [
+              { "korean": "오늘은 바람이 불어요. 별로 안 더워요.", "sourceEnglish": "It is windy today. It is not really hot.", "learnerTamil": "இன்று காற்று வீசுகிறது. அவ்வளவு வெப்பமாக இல்லை." }
+            ] }
+          ]
+        },
+        {
+          "id": "answer-me-weather",
+          "kind": "activity",
+          "title": { "korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!" },
+          "source": { "pdfPage": 7, "printedPage": 116, "verification": "verified" },
+          "activities": [
+            {
+              "id": "answer-me-weather",
+              "kind": "open-response",
+              "instructions": { "korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!", "learnerTamil": "பதிலளித்துப் பாருங்கள்!" },
+              "questions": [
+                { "id": "weather-answer-1", "prompt": { "korean": "① 하노이는 지금 날씨가 좋아요?", "sourceEnglish": "Is the weather in Hanoi good now?", "learnerTamil": "① ஹனோயில் இப்போது வானிலை நன்றாக இருக்கிறதா?" } },
+                { "id": "weather-answer-2", "prompt": { "korean": "② 서울은 오늘 날씨가 어때요?", "sourceEnglish": "How is the weather in Seoul today?", "learnerTamil": "② சியோலில் இன்று வானிலை எப்படி இருக்கிறது?" } }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The questions have no separate answer key; the preceding conversation is shown as printed source text."
+            }
+          ]
+        },
+        {
+          "id": "weather-speaking-model",
+          "kind": "activity",
+          "title": { "korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions." },
+          "source": { "pdfPage": 7, "printedPage": 116, "verification": "verified" },
+          "examples": [
+            { "korean": "가: 날씨가 좋아요? · 나: 아니요, 날씨가 안 좋아요.", "learnerEnglish": "A: Is the weather good? · B: No, the weather is not good.", "learnerTamil": "அ: வானிலை நன்றாக இருக்கிறதா? · ஆ: இல்லை, வானிலை நன்றாக இல்லை." },
+            { "korean": "가: 비가 와요? · 나: 네, 비가 와요.", "learnerEnglish": "A: Is it raining? · B: Yes, it is raining.", "learnerTamil": "அ: மழை பெய்கிறதா? · ஆ: ஆம், மழை பெய்கிறது." }
+          ],
+          "activities": [
+            {
+              "id": "weather-speaking-model",
+              "kind": "speaking",
+              "instructions": { "korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions.", "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்." },
+              "promptItems": [
+                { "korean": "날씨 · 좋다 · 비 · 오다", "learnerEnglish": "weather · good · rain · come/fall", "learnerTamil": "வானிலை · நன்றாக இரு · மழை · பெய்" },
+                { "korean": "바람 · 불다 · 눈 · 오다", "learnerEnglish": "wind · blow · snow · come/fall", "learnerTamil": "காற்று · வீசு · பனி · பொழி" }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page prints two model exchanges and vocabulary prompts; no additional responses are provided."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-sounds-good",
+          "kind": "useful-expression",
+          "title": { "korean": "유용한 표현", "sourceEnglish": "USEFUL EXPRESSION" },
+          "source": { "pdfPage": 7, "printedPage": 116, "verification": "verified" },
+          "audio": { "track": 61, "status": "unavailable", "note": "Track 61 is referenced for the useful-expression model, but no playable recording is included in the supplied PDF." },
+          "examples": [
+            { "korean": "그게 좋겠어요.", "sourceEnglish": "That sounds good.", "learnerTamil": "அது நல்ல யோசனையாக இருக்கிறது." },
+            { "korean": "가: 점심부터 먹고 일할까요? · 나: 그게 좋겠어요.", "sourceEnglish": "A: Shall we eat lunch before working? · B: That sounds good.", "learnerTamil": "அ: முதலில் மதிய உணவு சாப்பிட்டுவிட்டு வேலை செய்யலாமா? · ஆ: அது நல்ல யோசனையாக இருக்கிறது." }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 117,
+      "title": { "korean": "날씨", "sourceEnglish": "CULTURE & INFORMATION · Weather" },
+      "image": "/images/chapter-07/source-pages/page-117.webp",
+      "verification": "verified",
+      "verificationNote": "All five culture paragraphs, their printed English translations, and all three self-assessment objectives visually checked.",
+      "blocks": [
+        {
+          "id": "culture-weather-seasons",
+          "kind": "culture",
+          "title": { "korean": "날씨", "sourceEnglish": "Weather" },
+          "source": { "pdfPage": 8, "printedPage": 117, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "한국은 봄, 여름, 가을, 겨울 사계절이 뚜렷한 나라입니다. 봄(3월~5월)은 따뜻하며, 벚꽃, 영산홍과 같은 아름다운 꽃이 많이 핍니다. 사람들은 봄맞이 꽃구경도 가고 아름다운 봄 경치를 즐깁니다.", "sourceEnglish": "Korea has four distinct seasons: spring, summer, fall, and winter. Spring (March~May) is warm with beautiful flowers like cherry blossoms and azaleas. People enjoy spring flower viewing and the beautiful scenery.", "learnerTamil": "கொரியாவில் வசந்தம், கோடை, இலையுதிர், குளிர்காலம் என நான்கு தெளிவான பருவங்கள் உள்ளன. வசந்த காலம் (மார்ச்–மே) வெதுவெதுப்பாக இருக்கும்; செர்ரி மலர், அசேலியா போன்ற அழகான மலர்கள் நிறைய பூக்கும். மக்கள் வசந்த மலர்களைப் பார்க்கச் சென்று அழகான இயற்கைக் காட்சியை ரசிக்கிறார்கள்." },
+            { "korean": "여름(6월~8월)에는 덥고 비가 많이 옵니다. 장마가 끝나고 30도가 넘는 무더위가 시작되면 사람들은 아름다운 해변이나 계곡으로 휴가를 떠납니다. 밤에는 열대야로 잠을 설치기도 합니다.", "sourceEnglish": "Summer (June~August) is hot and rainy. After the monsoon season ends, temperatures soar above 30°C. People go on vacation to beautiful beaches or valleys. Tropical nights can make it hard to sleep.", "learnerTamil": "கோடை காலத்தில் (ஜூன்–ஆகஸ்ட்) வெப்பமும் மழையும் அதிகம். பருவமழை முடிந்து வெப்பநிலை 30°C-ஐத் தாண்டும்போது, மக்கள் அழகான கடற்கரைகளுக்கும் பள்ளத்தாக்குகளுக்கும் விடுமுறைக்குச் செல்கிறார்கள். வெப்பமான இரவுகளில் தூங்குவது கடினமாகலாம்." },
+            { "korean": "가을(9월~11월)에는 맑고 시원한 날씨가 이어집니다. 형형색색으로 곱게 물든 단풍을 보기 위해 산으로 여행을 떠나는 사람들이 많습니다. 날씨가 좋아 학교 운동회나 축제 등과 같은 중요한 행사가 많이 열립니다.", "sourceEnglish": "Fall (September~November) has clear, cool weather. Many people travel to the mountains to see the colorful foliage. Important events like school sports days and festivals are often held with the good weather.", "learnerTamil": "இலையுதிர் காலத்தில் (செப்டம்பர்–நவம்பர்) தெளிவான, இதமான குளிர்ச்சியான வானிலை நீடிக்கும். பல வண்ணங்களில் மாறும் இலையுதிர் இலைகளைப் பார்க்கப் பலர் மலைப்பகுதிகளுக்குப் பயணம் செய்கிறார்கள். நல்ல வானிலை இருப்பதால் பள்ளி விளையாட்டு விழாக்கள், திருவிழாக்கள் போன்ற முக்கிய நிகழ்ச்சிகள் அடிக்கடி நடைபெறும்." },
+            { "korean": "겨울(12월~2월)은 영하 10도까지 내려갈 정도로 매우 춥고, 강물이 얼기도 합니다. 높은 지대에는 눈이 많이 내려 스키나 스케이트보드 등 겨울 스포츠를 즐기는 사람들이 많습니다. 3일은 춥고, 4일은 따뜻한 ‘3한4온’ 현상이 나타나기도 합니다.", "sourceEnglish": "Winter (December~February) is very cold, dropping to -10°C, and rivers may freeze. There is a lot of snow in higher areas, so many enjoy winter sports like skiing and snowboarding. There’s also the phenomenon of ‘3 han 4 on (3 cold 4 warm)’ where it’s cold for three days and warm for four days.", "learnerTamil": "குளிர்காலத்தில் (டிசம்பர்–பிப்ரவரி) வெப்பநிலை −10°C வரை குறையக்கூடும்; ஆறுகளும் உறையலாம். உயரமான பகுதிகளில் பனி அதிகமாகப் பொழிவதால், பலர் பனிச்சறுக்கு போன்ற குளிர்கால விளையாட்டுகளை அனுபவிக்கிறார்கள். மூன்று நாட்கள் குளிராகவும் நான்கு நாட்கள் வெப்பமாகவும் இருக்கும் ‘3 ஹான் 4 ஓன்’ நிகழ்வும் சில சமயங்களில் தோன்றும்." },
+            { "korean": "한국 사람들은 너무 더운 여름이나 너무 추운 겨울보다 시원하고 경치가 아름다운 봄과 가을을 좋아합니다. 그러나 요즘은 이상 기온으로 봄과 가을이 짧아진 것 같다고 많은 사람들이 이야기합니다.", "sourceEnglish": "Koreans like the cool and beautiful spring and fall seasons rather than the overly hot summers or the overly cold winters. However, many people say that these days, the spring and fall seasons seem to be getting shorter due to abnormal temperatures.", "learnerTamil": "மிகவும் வெப்பமான கோடையையும் மிகவும் குளிரான குளிர்காலத்தையும் விட, இதமான மற்றும் அழகான வசந்தத்தையும் இலையுதிரையும் கொரிய மக்கள் விரும்புகிறார்கள். ஆனால், அசாதாரண வெப்பநிலை காரணமாக இப்போது வசந்தமும் இலையுதிரும் குறுகிய காலமாகிவிட்டதாகப் பலர் கூறுகிறார்கள்." }
+          ]
+        },
+        {
+          "id": "self-assessment",
+          "kind": "self-assessment",
+          "title": { "korean": "확인해요", "sourceEnglish": "SELF ASSESSMENT" },
+          "source": { "pdfPage": 8, "printedPage": 117, "verification": "verified" },
+          "selfAssessmentIds": ["ch07-self-favorite-season", "ch07-self-weather", "ch07-self-negation"],
+          "paragraphs": [
+            { "korean": "좋아하는 계절에 대해 이야기할 수 있다.", "sourceEnglish": "I can talk about my favorite seasons.", "learnerTamil": "எனக்குப் பிடித்த பருவங்களைப் பற்றிப் பேச முடியும்." },
+            { "korean": "날씨에 대해 묻고 대답할 수 있다.", "sourceEnglish": "I can ask and answer questions about the weather.", "learnerTamil": "வானிலையைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்." },
+            { "korean": "부정 표현을 사용하여 말할 수 있다.", "sourceEnglish": "I can use negative expressions.", "learnerTamil": "மறுப்பு வடிவங்களைப் பயன்படுத்திப் பேச முடியும்." }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 118,
+      "title": { "korean": "읽기", "sourceEnglish": "READING · EPS-TOPIK" },
+      "image": "/images/chapter-07/source-pages/page-118.webp",
+      "verification": "verified",
+      "verificationNote": "All five reading questions, their printed choices, and the seasonal reading passage visually checked. No choices are marked and no answer key is included.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": { "korean": "읽기", "sourceEnglish": "READING" },
+          "source": { "pdfPage": 9, "printedPage": 118, "verification": "verified" },
+          "activities": [
+            {
+              "id": "reading-eps-topik",
+              "kind": "select-one",
+              "instructions": { "korean": "다음을 읽고 물음에 답하십시오.", "learnerEnglish": "Read the following and answer the questions.", "learnerTamil": "பின்வருவனவற்றைப் படித்துக் கேள்விகளுக்குப் பதிலளிக்கவும்." },
+              "questions": [
+                {
+                  "id": "reading-1",
+                  "prompt": { "korean": "다음 단어와 관계있는 것은 무엇입니까? · 여름", "learnerEnglish": "Which word is related to the word ‘summer’?", "learnerTamil": "‘கோடைக்காலம்’ என்ற சொல்லுடன் தொடர்புடையது எது?" },
+                  "options": [
+                    { "id": "reading-1-a", "text": { "korean": "계절", "learnerEnglish": "season", "learnerTamil": "பருவம்" } },
+                    { "id": "reading-1-b", "text": { "korean": "여행", "learnerEnglish": "travel", "learnerTamil": "பயணம்" } },
+                    { "id": "reading-1-c", "text": { "korean": "장소", "learnerEnglish": "place", "learnerTamil": "இடம்" } },
+                    { "id": "reading-1-d", "text": { "korean": "명절", "learnerEnglish": "holiday", "learnerTamil": "பண்டிகை விடுமுறை" } }
+                  ]
+                },
+                {
+                  "id": "reading-2",
+                  "prompt": { "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.", "learnerEnglish": "Choose the sentence whose underlined part is correct.", "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்." },
+                  "options": [
+                    { "id": "reading-2-a", "text": { "korean": "집까지 걸어서 20분쯤 들어요.", "learnerEnglish": "It takes about 20 minutes to walk home.", "learnerTamil": "வீட்டுக்குச் நடந்து செல்ல சுமார் 20 நிமிடங்கள் ஆகும்." } },
+                    { "id": "reading-2-b", "text": { "korean": "퇴근 시간에는 차가 많이 걸려요.", "learnerEnglish": "There is a lot of traffic at quitting time.", "learnerTamil": "வேலை முடியும் நேரத்தில் போக்குவரத்து நெரிசல் அதிகமாக இருக்கும்." } },
+                    { "id": "reading-2-c", "text": { "korean": "생일에 친구들을 집으로 건너갔어요.", "learnerEnglish": "I crossed over to my friends’ house on my birthday.", "learnerTamil": "என் பிறந்தநாளில் நண்பர்களின் வீட்டுக்குச் சென்றேன்." } },
+                    { "id": "reading-2-d", "text": { "korean": "아침에 비가 왔는데 지금은 그쳤어요.", "learnerEnglish": "It rained in the morning, but it has stopped now.", "learnerTamil": "காலையில் மழை பெய்தது; ஆனால் இப்போது நின்றுவிட்டது." } }
+                  ]
+                },
+                {
+                  "id": "reading-3",
+                  "prompt": { "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오. · 김치찌개가 너무 ________. 조심해서 천천히 드세요.", "learnerEnglish": "Choose the best word for the blank: The kimchi stew is very ________. Be careful and eat slowly.", "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்: கிம்ச்சி சூப் மிகவும் ________. கவனமாக மெதுவாகச் சாப்பிடுங்கள்." },
+                  "options": [
+                    { "id": "reading-3-a", "text": { "korean": "적습니다", "learnerEnglish": "few; little", "learnerTamil": "குறைவு" } },
+                    { "id": "reading-3-b", "text": { "korean": "비쌉니다", "learnerEnglish": "expensive", "learnerTamil": "விலை உயர்ந்தது" } },
+                    { "id": "reading-3-c", "text": { "korean": "맛있습니다", "learnerEnglish": "delicious", "learnerTamil": "சுவையானது" } },
+                    { "id": "reading-3-d", "text": { "korean": "뜨겁습니다", "learnerEnglish": "hot", "learnerTamil": "சூடானது" } }
+                  ]
+                },
+                {
+                  "id": "reading-4",
+                  "prompt": { "korean": "빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오. · 제 고향은 ________. 저는 한국에 와서 처음 겨울을 경험했습니다. 너무 추워서 깜짝 놀랐습니다.", "learnerEnglish": "Choose a suitable expression for the blank: My hometown is ________. I experienced winter for the first time after coming to Korea. I was surprised because it was so cold.", "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்: என் சொந்த ஊர் ________. கொரியாவுக்கு வந்த பிறகுதான் முதன்முறையாகக் குளிர்காலத்தை அனுபவித்தேன். மிகவும் குளிராக இருந்ததால் ஆச்சரியப்பட்டேன்." },
+                  "options": [
+                    { "id": "reading-4-a", "text": { "korean": "바람이 많이 붑니다", "learnerEnglish": "It is very windy.", "learnerTamil": "காற்று அதிகமாக வீசுகிறது." } },
+                    { "id": "reading-4-b", "text": { "korean": "비가 자주 옵니다", "learnerEnglish": "It rains often.", "learnerTamil": "அடிக்கடி மழை பெய்கிறது." } },
+                    { "id": "reading-4-c", "text": { "korean": "날씨가 항상 따뜻합니다", "learnerEnglish": "The weather is always warm.", "learnerTamil": "வானிலை எப்போதும் வெதுவெதுப்பாக இருக்கும்." } },
+                    { "id": "reading-4-d", "text": { "korean": "날씨가 너무 춥습니다", "learnerEnglish": "The weather is very cold.", "learnerTamil": "வானிலை மிகவும் குளிராக இருக்கிறது." } }
+                  ]
+                },
+                {
+                  "id": "reading-5",
+                  "prompt": { "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오. · 한국은 사계절이 뚜렷한 나라입니다. 따뜻한 봄이 되면 사람들은 꽃구경을 갑니다. 여름에는 덥고 비가 많이 오며, 장마가 끝나면 무더위가 시작됩니다. 가을은 날씨가 좋아서 축제 등과 같은 행사가 많이 열립니다. 겨울은 매우 춥지만 스키 등 겨울 스포츠를 즐기는 사람들이 많습니다.", "learnerEnglish": "Read the passage and choose the statement that matches it. Korea has four distinct seasons. In warm spring, people go to see flowers. Summer is hot and rainy, and intense heat begins after the rainy season. Many events such as festivals are held in fall because the weather is good. Winter is very cold, but many people enjoy winter sports such as skiing.", "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும். கொரியாவில் நான்கு தெளிவான பருவங்கள் உள்ளன. வசந்த காலம் வெதுவெதுப்பாக இருக்கும் போது மக்கள் மலர்களைப் பார்க்கச் செல்கிறார்கள். கோடையில் வெப்பமும் மழையும் அதிகம்; மழைக்காலம் முடிந்ததும் கடும் வெப்பம் தொடங்குகிறது. இலையுதிரில் வானிலை நன்றாக இருப்பதால் திருவிழாக்கள் போன்ற நிகழ்ச்சிகள் பல நடைபெறும். குளிர்காலம் மிகவும் குளிராக இருந்தாலும் பலர் பனிச்சறுக்கு போன்ற குளிர்கால விளையாட்டுகளை விரும்புகிறார்கள்." },
+                  "options": [
+                    { "id": "reading-5-a", "text": { "korean": "한국은 계절의 변화가 뚜렷하지 않습니다.", "learnerEnglish": "The seasonal changes in Korea are not distinct.", "learnerTamil": "கொரியாவில் பருவ மாற்றங்கள் தெளிவாக இல்லை." } },
+                    { "id": "reading-5-b", "text": { "korean": "축제는 날씨가 좋은 가을에 많이 열립니다.", "learnerEnglish": "Many festivals are held in fall when the weather is good.", "learnerTamil": "வானிலை நன்றாக இருக்கும் இலையுதிர் காலத்தில் பல திருவிழாக்கள் நடைபெறுகின்றன." } },
+                    { "id": "reading-5-c", "text": { "korean": "무더위가 끝나면 비가 많이 오는 장마가 시작됩니다.", "learnerEnglish": "The rainy season begins after the intense heat ends.", "learnerTamil": "கடும் வெப்பம் முடிந்த பிறகு அதிக மழை பெய்யும் பருவமழை தொடங்குகிறது." } },
+                    { "id": "reading-5-d", "text": { "korean": "겨울에는 너무 추워서 사람들이 야외 활동을 하지 않습니다.", "learnerEnglish": "People do not do outdoor activities in winter because it is too cold.", "learnerTamil": "குளிர்காலம் மிகவும் குளிராக இருப்பதால் மக்கள் வெளிப்புறச் செயல்களில் ஈடுபடுவதில்லை." } }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The supplied page prints questions and choices but no marked answers or separate answer key. No answer is selected here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 119,
+      "title": { "korean": "듣기", "sourceEnglish": "LISTENING · EPS-TOPIK" },
+      "image": "/images/chapter-07/source-pages/page-119.webp",
+      "verification": "verified",
+      "verificationNote": "The listening instructions, all five question/choice sets, and the printed listening script visually checked. Track 62 is unavailable; no answers are marked or added.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": { "korean": "듣기", "sourceEnglish": "LISTENING" },
+          "source": { "pdfPage": 10, "printedPage": 119, "verification": "verified" },
+          "audio": { "track": 62, "status": "unavailable", "note": "Track 62 is referenced on the page, but the supplied PDF contains no playable recording." },
+          "activities": [
+            {
+              "id": "listening-eps-topik",
+              "kind": "select-one",
+              "instructions": { "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.", "learnerEnglish": "Listen and choose the picture related to what you hear.", "learnerTamil": "கேட்டவற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்." },
+              "questions": [
+                {
+                  "id": "listening-1",
+                  "prompt": { "korean": "1. 들은 내용과 관계있는 그림", "learnerEnglish": "1. Choose the picture related to what you hear.", "learnerTamil": "1. கேட்டவற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்." },
+                  "options": [
+                    { "id": "listening-1-a", "text": { "learnerEnglish": "Picture 1: a person swimming.", "learnerTamil": "படம் 1: நீந்தும் ஒருவர்." } },
+                    { "id": "listening-1-b", "text": { "learnerEnglish": "Picture 2: a person fishing.", "learnerTamil": "படம் 2: மீன் பிடிக்கும் ஒருவர்." } },
+                    { "id": "listening-1-c", "text": { "learnerEnglish": "Picture 3: a person hiking.", "learnerTamil": "படம் 3: மலைப்பாதையில் நடக்கும் ஒருவர்." } },
+                    { "id": "listening-1-d", "text": { "learnerEnglish": "Picture 4: a person taking a photograph.", "learnerTamil": "படம் 4: புகைப்படம் எடுக்கும் ஒருவர்." } }
+                  ]
+                },
+                {
+                  "id": "listening-2",
+                  "prompt": { "korean": "두 사람은 무엇에 대해 말하고 있습니까?", "learnerEnglish": "What are the two people talking about?", "learnerTamil": "இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?" },
+                  "options": [
+                    { "id": "listening-2-a", "text": { "korean": "위치", "learnerEnglish": "location", "learnerTamil": "இருப்பிடம்" } },
+                    { "id": "listening-2-b", "text": { "korean": "주문", "learnerEnglish": "order", "learnerTamil": "ஆர்டர்" } },
+                    { "id": "listening-2-c", "text": { "korean": "날씨", "learnerEnglish": "weather", "learnerTamil": "வானிலை" } },
+                    { "id": "listening-2-d", "text": { "korean": "요일", "learnerEnglish": "day of the week", "learnerTamil": "வாரத்தின் நாள்" } }
+                  ]
+                },
+                {
+                  "id": "listening-3",
+                  "prompt": { "korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오. · 3", "learnerEnglish": "[3–4] Listen and choose the appropriate response. · 3", "learnerTamil": "[3–4] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும். · 3" },
+                  "options": [
+                    { "id": "listening-3-a", "text": { "korean": "네, 커피가 맛있어요.", "learnerEnglish": "Yes, the coffee is delicious.", "learnerTamil": "ஆம், காபி சுவையாக இருக்கிறது." } },
+                    { "id": "listening-3-b", "text": { "korean": "네, 커피를 정말 좋아해요.", "learnerEnglish": "Yes, I really like coffee.", "learnerTamil": "ஆம், எனக்குக் காபி மிகவும் பிடிக்கும்." } },
+                    { "id": "listening-3-c", "text": { "korean": "아니요, 커피가 너무 많아요.", "learnerEnglish": "No, there is too much coffee.", "learnerTamil": "இல்லை, காபி மிகவும் அதிகமாக இருக்கிறது." } },
+                    { "id": "listening-3-d", "text": { "korean": "아니요, 커피가 별로 뜨겁지 않아요.", "learnerEnglish": "No, the coffee is not very hot.", "learnerTamil": "இல்லை, காபி அவ்வளவு சூடாக இல்லை." } }
+                  ]
+                },
+                {
+                  "id": "listening-4",
+                  "prompt": { "korean": "4. 다음을 듣고 물음에 알맞은 대답을 고르십시오.", "learnerEnglish": "4. Listen and choose the appropriate response.", "learnerTamil": "4. கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்." },
+                  "options": [
+                    { "id": "listening-4-a", "text": { "korean": "싸게 샀어요.", "learnerEnglish": "I bought it cheaply.", "learnerTamil": "மலிவாக வாங்கினேன்." } },
+                    { "id": "listening-4-b", "text": { "korean": "조금 전에 샀어요.", "learnerEnglish": "I bought it a little while ago.", "learnerTamil": "சிறிது நேரத்திற்கு முன்பு வாங்கினேன்." } },
+                    { "id": "listening-4-c", "text": { "korean": "비가 와서 샀어요.", "learnerEnglish": "I bought it because it was raining.", "learnerTamil": "மழை பெய்ததால் வாங்கினேன்." } },
+                    { "id": "listening-4-d", "text": { "korean": "편의점에서 샀어요.", "learnerEnglish": "I bought it at a convenience store.", "learnerTamil": "வசதிக் கடையில் வாங்கினேன்." } }
+                  ]
+                },
+                {
+                  "id": "listening-5",
+                  "prompt": { "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.", "learnerEnglish": "Listen and choose the most appropriate next statement.", "learnerTamil": "கேட்டு, அடுத்து வருவதற்கு மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்." },
+                  "options": [
+                    { "id": "listening-5-a", "text": { "korean": "지금은 봄이에요.", "learnerEnglish": "It is spring now.", "learnerTamil": "இப்போது வசந்த காலம்." } },
+                    { "id": "listening-5-b", "text": { "korean": "저는 가을을 좋아해요.", "learnerEnglish": "I like fall.", "learnerTamil": "எனக்கு இலையுதிர் காலம் பிடிக்கும்." } },
+                    { "id": "listening-5-c", "text": { "korean": "3월부터 5월까지예요.", "learnerEnglish": "It is from March to May.", "learnerTamil": "மார்ச் முதல் மே வரை." } },
+                    { "id": "listening-5-d", "text": { "korean": "따뜻하고 꽃이 많이 펴요.", "learnerEnglish": "It is warm and many flowers bloom.", "learnerTamil": "வெதுவெதுப்பாக இருக்கும்; மலர்களும் அதிகமாகப் பூக்கும்." } }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The page prints choices and a listening script but no marked answers or separate answer key. No answer is selected here."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": { "korean": "듣기 지문", "learnerEnglish": "Printed listening script", "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை" },
+          "source": { "pdfPage": 10, "printedPage": 119, "verification": "verified" },
+          "paragraphs": [
+            { "korean": "1. 남: 날씨가 너무 덥네요. 우리 바다에 갈까요? · 여: 좋아요. 바다에 가서 수영해요.", "learnerEnglish": "1. Man: It is very hot. Shall we go to the beach? · Woman: Sounds good. Let’s go to the beach and swim.", "learnerTamil": "1. ஆண்: மிகவும் வெப்பமாக இருக்கிறது. கடற்கரைக்குச் செல்லலாமா? · பெண்: சரி. கடற்கரைக்குச் சென்று நீந்தலாம்." },
+            { "korean": "2. 여: 비가 계속 오네요. · 남: 일기예보에서 밤까지 비가 올 거라고 했어요.", "learnerEnglish": "2. Woman: It keeps raining. · Man: The weather forecast said it would rain until night.", "learnerTamil": "2. பெண்: தொடர்ந்து மழை பெய்கிறது. · ஆண்: இரவு வரை மழை பெய்யும் என்று வானிலை அறிக்கையில் சொன்னார்கள்." },
+            { "korean": "3. 여: 커피가 많이 뜨거워요?", "learnerEnglish": "3. Woman: Is the coffee very hot?", "learnerTamil": "3. பெண்: காபி மிகவும் சூடாக இருக்கிறதா?" },
+            { "korean": "4. 남: 우산을 언제 샀어요?", "learnerEnglish": "4. Man: When did you buy the umbrella?", "learnerTamil": "4. ஆண்: குடையை எப்போது வாங்கினீர்கள்?" },
+            { "korean": "5. 여: 한국의 봄은 어때요?", "learnerEnglish": "5. Woman: How is spring in Korea?", "learnerTamil": "5. பெண்: கொரியாவில் வசந்த காலம் எப்படி இருக்கும்?" }
+          ]
+        }
+      ]
+    }
+  ]
+}

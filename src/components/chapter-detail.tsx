@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Compass, FileUp, 
 import { useMemo, useState } from "react";
 import { ChapterBookView } from "@/components/chapter-book";
 import { FlashcardStudy } from "@/components/flashcard-study";
+import { GrammarLessons } from "@/components/grammar-lessons";
 import { useLearningProgress } from "@/components/progress-provider";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { KoreanText } from "@/components/korean-text";
@@ -109,7 +110,11 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
               );
             })}
           </section>
-          <ClayCard className="chapter-grammar-note"><div className="grammar-note-icon"><Sparkles size={19} /></div><div><span className="eyebrow">A PATTERN TO TRY</span><h3>{practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`}</h3><p>{practicePattern ? <><span lang="ta">{practicePattern.tamilMeaning}</span> · {practicePattern.englishMeaning}{practicePattern.note && <small>{practicePattern.note}</small>}</> : <>“I am a …” · A guided practice pattern from this chapter, not a quoted textbook sentence.</>}</p></div><KoreanAudioButton text={practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`} label="Listen to the sample pattern" /></ClayCard>
+          {content.grammarLessons?.length ? (
+            <GrammarLessons lessons={content.grammarLessons} />
+          ) : (
+            <ClayCard className="chapter-grammar-note"><div className="grammar-note-icon"><Sparkles size={19} /></div><div><span className="eyebrow">A PATTERN TO TRY</span><h3>{practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`}</h3><p>{practicePattern ? <><span lang="ta">{practicePattern.tamilMeaning}</span> · {practicePattern.englishMeaning}{practicePattern.note && <small>{practicePattern.note}</small>}</> : <>“I am a …” · A guided practice pattern from this chapter, not a quoted textbook sentence.</>}</p></div><KoreanAudioButton text={practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`} label="Listen to the sample pattern" /></ClayCard>
+          )}
           <div className="chapter-source-callout"><Sparkles size={15} /><p><strong>About this set.</strong> {aboutSet}</p></div>
         </>
       )}

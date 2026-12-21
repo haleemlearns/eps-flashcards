@@ -1,0 +1,205 @@
+{
+  "chapter": 7,
+  "slug": "chapter-07",
+  "title": "계절과 날씨",
+  "englishTitle": "Seasons and the Weather",
+  "description": "Talk about the four seasons, describe the weather, and practice simple negative statements.",
+  "heroImage": "/images/chapter-07/hero-photo.webp",
+  "categoryDescriptions": {
+    "Seasons": "Spring, summer, fall & winter",
+    "Weather": "Weather and temperature words",
+    "Related words": "Useful describing and conversation words"
+  },
+  "grammarLessons": [
+    {
+      "id": "bieup-irregular",
+      "koreanPattern": "ㅂ 불규칙 활용",
+      "tamilTitle": "சில ㅂ சொற்களில் ஏற்படும் மாற்றம்",
+      "beginnerSummaryTamil": "சில கொரிய வினைச்சொற்கள் அல்லது பெயரடைகளின் அடியில் ㅂ இருக்கும். உயிரெழுத்தால் தொடங்கும் முடிவைச் சேர்க்கும்போது, அந்த ㅂ மாறலாம்: 춥다 → 추워요. ஆனால் ㅂ-இல் முடியும் எல்லாச் சொற்களும் இந்த விதியைப் பின்பற்றுவதில்லை.",
+      "rules": [
+        {
+          "titleTamil": "சில சொற்களில் ㅂ, 우-ஆக மாறும்",
+          "formula": "ㅂ + உயிரெழுத்தால் தொடங்கும் முடிவு → 우 + முடிவு",
+          "explanationTamil": "அகராதி வடிவத்தில் உள்ள -다-வை நீக்கி, சொல்லின் அடியைப் பாருங்கள். சில ㅂ-இறுதி அடிகளுடன் -어요 போன்ற உயிரெழுத்தால் தொடங்கும் முடிவைச் சேர்க்கும்போது ㅂ மாறும். அன்றாடப் பேச்சில் 춥다 → 추워요, 덥다 → 더워요 என்று வரும்."
+        },
+        {
+          "titleTamil": "சில சொற்கள் வழக்கமானபடி மாறும்",
+          "formula": "잡다 · 입다 · 좁다 → ㅂ-ஐ அப்படியே வைத்துக் கொள்ளுங்கள்",
+          "explanationTamil": "잡다 (பிடி), 입다 (அணி), 좁다 (குறுகிய) போன்றவை இந்த ㅂ மாற்றத்தைப் பின்பற்றாது. எடுத்துக்காட்டு: 입다 → 입었어요."
+        }
+      ],
+      "examples": [
+        { "korean": "날씨가 너무 더워요.", "romanization": "Nalssiga neomu deowoyo.", "tamilMeaning": "வானிலை மிகவும் வெப்பமாக இருக்கிறது.", "source": "textbook", "sourcePage": 112 },
+        { "korean": "날씨가 추워요.", "romanization": "Nalssiga chuwoyo.", "tamilMeaning": "வானிலை குளிராக இருக்கிறது.", "source": "textbook", "sourcePage": 112 },
+        { "korean": "영어 공부가 어때요? 조금 어려워요.", "romanization": "Yeongeo gongbuga eottaeyo? Jogeum eoryeowoyo.", "tamilMeaning": "ஆங்கிலம் படிப்பது எப்படி? சற்றுக் கடினமாக இருக்கிறது.", "source": "textbook", "sourcePage": 112 },
+        { "korean": "새 바지를 입었어요.", "romanization": "Sae bajireul ibeosseoyo.", "tamilMeaning": "நான் புதிய கால்சட்டை அணிந்தேன்.", "source": "textbook", "sourcePage": 112 }
+      ],
+      "tipTamil": "‘சில சொற்கள்’ என்பதைக் கவனியுங்கள்: ஒவ்வொரு ㅂ-இறுதி சொல்லும் ஒரே விதமாக மாறாது. பாடப்புத்தகத்தில் 입다 → 입었어요 என்பது வழக்கமான மாற்றத்துக்கான எடுத்துக்காட்டு.",
+      "sourcePages": [112]
+    },
+    {
+      "id": "an-negation",
+      "koreanPattern": "안 / -지 않다",
+      "tamilTitle": "ஒரு செயல் அல்லது நிலையை மறுப்பது",
+      "beginnerSummaryTamil": "ஒரு செயல் நடக்கவில்லை அல்லது ஒரு நிலை இல்லை என்று சொல்ல, 안-ஐ வினைச்சொல் அல்லது பெயரடைக்கு முன் வையுங்கள். பெயர் + 하다 என்ற கூட்டு வினையில், பெயருக்கும் 하다-க்கும் நடுவில் 안 வரும்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அல்லது பெயரடைக்கு முன் 안",
+          "formula": "안 + வினைச்சொல் / பெயரடை",
+          "explanationTamil": "வினைச்சொல்லுக்கு அல்லது பெயரடைக்கு உடனே முன் 안 சேர்த்து ‘இல்லை / செய்யவில்லை’ என்ற மறுப்பைச் சொல்லலாம்: 비가 안 와요 (மழை பெய்யவில்லை), 기분이 안 좋아요 (மனநிலை நன்றாக இல்லை)."
+        },
+        {
+          "titleTamil": "பெயர் + 하다 வினையில் 안 நடுவில் வரும்",
+          "formula": "பெயர் + 안 + 하다",
+          "explanationTamil": "일하다 (வேலை செய்), 운동하다 (உடற்பயிற்சி செய்) போன்றவற்றில், 안-ஐ பெயருக்கும் 하다-க்கும் நடுவில் வையுங்கள்: 일 안 해요; 운동 안 해요."
+        },
+        {
+          "titleTamil": "மற்றொரு வழி: -지 않다",
+          "formula": "வினை / பெயரடை + -지 않다",
+          "explanationTamil": "பாடப்புத்தகம் காட்டும் மற்றொரு மறுப்பு வடிவம் இது. 안-ஐ முன் வைப்பதற்குப் பதிலாக, வினைச்சொல் அல்லது பெயரடைக்குப் பின் -지 않다 சேர்க்கலாம்: 오지 않아요."
+        }
+      ],
+      "examples": [
+        { "korean": "비가 안 와요.", "romanization": "Biga an wayo.", "tamilMeaning": "மழை பெய்யவில்லை.", "source": "textbook", "sourcePage": 115 },
+        { "korean": "오늘은 일 안 해요.", "romanization": "Oneureun il an haeyo.", "tamilMeaning": "இன்று நான் வேலை செய்யவில்லை.", "source": "textbook", "sourcePage": 115 },
+        { "korean": "나는 운동 안 해요.", "romanization": "Naneun undong an haeyo.", "tamilMeaning": "நான் உடற்பயிற்சி செய்வதில்லை.", "source": "textbook", "sourcePage": 115 },
+        { "korean": "비가 오지 않아요.", "romanization": "Biga oji anayo.", "tamilMeaning": "மழை பெய்யவில்லை. (மற்றொரு மறுப்பு வடிவம்)", "source": "textbook", "sourcePage": 115 },
+        { "korean": "아니요, 날씨가 안 좋아요.", "romanization": "Aniyo, nalssiga an joayo.", "tamilMeaning": "இல்லை, வானிலை நன்றாக இல்லை.", "source": "textbook", "sourcePage": 116 }
+      ],
+      "tipTamil": "안-ஐ எங்கு வைக்கிறோம் என்று பாருங்கள்: சாதாரண வினை அல்லது பெயரடைக்கு முன்; பெயர் + 하다 வினையில் பெயருக்கும் 하다-க்கும் நடுவில்.",
+      "sourcePages": [115, 116]
+    }
+  ],
+  "source": {
+    "file": "7.pdf (user-provided source)",
+    "pages": "Printed pages 110–119 (PDF pages 1–10)",
+    "notes": "The ten supplied pages map in order to printed pages 110–119. The 29 vocabulary entries use the printed English glosses on pages 111 and 114, with local crops from the supplied pages. Chapter 7 Book Mode retains all ten page layouts and transcribes the visible chapter material. The Tamil grammar lessons are beginner-friendly supplementary explanations; textbook examples are cited by printed page and additional wording is labeled as learner support. The PDF references audio tracks 58–62 but does not contain playable recordings; no source audio or textbook answer keys have been added.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "limitations": [
+      "The supplied PDF references audio tracks 58–62 but contains no playable recordings. Original audio is marked unavailable; browser-generated speech is not presented as a textbook recording.",
+      "The pages do not include separate answer keys for the reading or listening test and leave practice responses blank. No textbook answers are added.",
+      "Tamil translations, romanization, and beginner grammar explanations that are not printed in the textbook are supplementary learner support."
+    ]
+  },
+  "categories": ["Seasons", "Weather", "Related words"],
+  "vocabulary": [
+    {
+      "id": "ch07-v001", "chapter": 7, "korean": "봄", "romanization": "Bom", "tamilMeaning": "வசந்த காலம்", "englishMeaning": "spring", "sourceEnglish": "spring", "category": "Seasons", "image": "/images/chapter-07/seasons/spring.webp", "audio": null,
+      "exampleSentence": { "korean": "가: 봄은 날씨가 어때요? 나: 따뜻해요.", "romanization": "Ga: Bomeun nalssiga eottaeyo? Na: Ttatteuthaeyo.", "tamilMeaning": "அ: வசந்த காலத்தில் வானிலை எப்படி? ஆ: வெதுவெதுப்பாக இருக்கிறது.", "englishMeaning": "A: How is the weather in spring? B: It is warm.", "source": "textbook" }, "tags": ["seasons", "spring"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v002", "chapter": 7, "korean": "여름", "romanization": "Yeoreum", "tamilMeaning": "கோடைக்காலம்", "englishMeaning": "summer", "sourceEnglish": "summer", "category": "Seasons", "image": "/images/chapter-07/seasons/summer.webp", "audio": null,
+      "exampleSentence": { "korean": "저는 여름을 좋아해요.", "romanization": "Jeoneun yeoreumeul joahaeyo.", "tamilMeaning": "எனக்கு கோடைக்காலம் பிடிக்கும்.", "englishMeaning": "I like summer.", "source": "textbook" }, "tags": ["seasons", "summer"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v003", "chapter": 7, "korean": "겨울", "romanization": "Gyeoul", "tamilMeaning": "குளிர்காலம்", "englishMeaning": "winter", "sourceEnglish": "winter", "category": "Seasons", "image": "/images/chapter-07/seasons/winter.webp", "audio": null,
+      "exampleSentence": { "korean": "몽골의 겨울은 너무 추워요.", "romanization": "Mongol-ui gyeoureun neomu chuwoyo.", "tamilMeaning": "மங்கோலியாவின் குளிர்காலம் மிகவும் குளிராக இருக்கிறது.", "englishMeaning": "Winter in Mongolia is very cold.", "source": "textbook" }, "tags": ["seasons", "winter"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v004", "chapter": 7, "korean": "가을", "romanization": "Gaeul", "tamilMeaning": "இலையுதிர் காலம்", "englishMeaning": "fall; autumn", "sourceEnglish": "fall/autumn", "category": "Seasons", "image": "/images/chapter-07/seasons/fall.webp", "audio": null,
+      "exampleSentence": { "korean": "가: 가을은 날씨가 어때요? 나: 시원해요.", "romanization": "Ga: Gaeureun nalssiga eottaeyo? Na: Siwonhaeyo.", "tamilMeaning": "அ: இலையுதிர் காலத்தில் வானிலை எப்படி? ஆ: இதமாகக் குளிர்ச்சியாக இருக்கிறது.", "englishMeaning": "A: How is the weather in fall? B: It is cool.", "source": "textbook" }, "tags": ["seasons", "fall", "autumn"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v005", "chapter": 7, "korean": "따뜻하다", "romanization": "Ttatteuthada", "tamilMeaning": "(வானிலை) வெதுவெதுப்பாக இருக்க", "englishMeaning": "to be warm", "sourceEnglish": "to be warm", "category": "Weather", "image": "/images/chapter-07/weather/warm.webp", "audio": null,
+      "exampleSentence": { "korean": "봄은 날씨가 어때요? 따뜻해요.", "romanization": "Bomeun nalssiga eottaeyo? Ttatteuthaeyo.", "tamilMeaning": "வசந்த காலத்தில் வானிலை எப்படி? வெதுவெதுப்பாக இருக்கிறது.", "englishMeaning": "How is the weather in spring? It is warm.", "source": "textbook" }, "tags": ["weather", "temperature", "warm"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v006", "chapter": 7, "korean": "덥다", "romanization": "Deopda", "tamilMeaning": "(வானிலை) வெப்பமாக இருக்க", "englishMeaning": "to be hot", "sourceEnglish": "to be hot", "category": "Weather", "image": "/images/chapter-07/weather/hot.webp", "audio": null,
+      "exampleSentence": { "korean": "오늘은 날씨가 어때요? 너무 더워요.", "romanization": "Oneureun nalssiga eottaeyo? Neomu deowoyo.", "tamilMeaning": "இன்று வானிலை எப்படி? மிகவும் வெப்பமாக இருக்கிறது.", "englishMeaning": "How is the weather today? It is very hot.", "source": "textbook" }, "tags": ["weather", "temperature", "hot"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v007", "chapter": 7, "korean": "춥다", "romanization": "Chupda", "tamilMeaning": "(வானிலை) குளிராக இருக்க", "englishMeaning": "to be cold", "sourceEnglish": "to be cold", "category": "Weather", "image": "/images/chapter-07/weather/cold.webp", "audio": null,
+      "exampleSentence": { "korean": "몽골의 겨울은 너무 추워요.", "romanization": "Mongol-ui gyeoureun neomu chuwoyo.", "tamilMeaning": "மங்கோலியாவின் குளிர்காலம் மிகவும் குளிராக இருக்கிறது.", "englishMeaning": "Winter in Mongolia is very cold.", "source": "textbook" }, "tags": ["weather", "temperature", "cold"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v008", "chapter": 7, "korean": "시원하다", "romanization": "Siwonhada", "tamilMeaning": "(வானிலை) இதமாகக் குளிர்ச்சியாக இருக்க", "englishMeaning": "to be cool", "sourceEnglish": "to be cool", "category": "Weather", "image": "/images/chapter-07/weather/cool.webp", "audio": null,
+      "exampleSentence": { "korean": "가을은 날씨가 어때요? 시원해요.", "romanization": "Gaeureun nalssiga eottaeyo? Siwonhaeyo.", "tamilMeaning": "இலையுதிர் காலத்தில் வானிலை எப்படி? இதமாகக் குளிர்ச்சியாக இருக்கிறது.", "englishMeaning": "How is the weather in fall? It is cool.", "source": "textbook" }, "tags": ["weather", "temperature", "cool"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v009", "chapter": 7, "korean": "쉽다", "romanization": "Swipda", "tamilMeaning": "எளிதாக இருக்க; சுலபமான", "englishMeaning": "to be easy", "sourceEnglish": "to be easy", "category": "Related words", "image": "/images/chapter-07/useful/easy.webp", "audio": null,
+      "exampleSentence": { "korean": "이 문제는 쉬워요.", "romanization": "I munjeneun swiwoyo.", "tamilMeaning": "இந்தக் கேள்வி எளிதாக இருக்கிறது.", "englishMeaning": "This question is easy.", "source": "guided-practice" }, "tags": ["descriptions", "easy"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v010", "chapter": 7, "korean": "어렵다", "romanization": "Eoryeopda", "tamilMeaning": "கடினமாக இருக்க; சிரமமான", "englishMeaning": "to be difficult", "sourceEnglish": "to be difficult", "category": "Related words", "image": "/images/chapter-07/useful/difficult.webp", "audio": null,
+      "exampleSentence": { "korean": "영어 공부가 어때요? 조금 어려워요.", "romanization": "Yeongeo gongbuga eottaeyo? Jogeum eoryeowoyo.", "tamilMeaning": "ஆங்கிலம் படிப்பது எப்படி? சற்றுக் கடினமாக இருக்கிறது.", "englishMeaning": "How is studying English? It is a little difficult.", "source": "textbook" }, "tags": ["descriptions", "difficult"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v011", "chapter": 7, "korean": "차갑다", "romanization": "Chagapda", "tamilMeaning": "(பொருள்/பானம்) குளிர்ந்த", "englishMeaning": "to be cold (for objects)", "sourceEnglish": "to be cold (for objects)", "category": "Related words", "image": "/images/chapter-07/useful/object-cold.webp", "audio": null,
+      "exampleSentence": { "korean": "음료가 차가워요.", "romanization": "Eumnyoga chagawoyo.", "tamilMeaning": "பானம் குளிர்ந்திருக்கிறது.", "englishMeaning": "The drink is cold.", "source": "guided-practice" }, "tags": ["temperature", "objects", "cold"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v012", "chapter": 7, "korean": "뜨겁다", "romanization": "Tteugeopda", "tamilMeaning": "(பொருள்/பானம்) சூடாக இருக்க", "englishMeaning": "to be hot (for objects)", "sourceEnglish": "to be hot (for objects)", "category": "Related words", "image": "/images/chapter-07/useful/object-hot.webp", "audio": null,
+      "exampleSentence": { "korean": "국이 뜨거워요.", "romanization": "Gugi tteugeowoyo.", "tamilMeaning": "சூப் சூடாக இருக்கிறது.", "englishMeaning": "The soup is hot.", "source": "guided-practice" }, "tags": ["temperature", "objects", "hot"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v013", "chapter": 7, "korean": "너무", "romanization": "Neomu", "tamilMeaning": "மிகவும்; அளவுக்கு அதிகமாக", "englishMeaning": "too (much)", "sourceEnglish": "too (much)", "category": "Related words", "image": "/images/chapter-07/useful/too.webp", "audio": null,
+      "exampleSentence": { "korean": "오늘은 날씨가 너무 더워요.", "romanization": "Oneureun nalssiga neomu deowoyo.", "tamilMeaning": "இன்று வானிலை மிகவும் வெப்பமாக இருக்கிறது.", "englishMeaning": "It is very hot today.", "source": "textbook" }, "tags": ["degree", "too", "weather"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v014", "chapter": 7, "korean": "조금", "romanization": "Jogeum", "tamilMeaning": "சிறிது; கொஞ்சம்", "englishMeaning": "a little", "sourceEnglish": "a little", "category": "Related words", "image": "/images/chapter-07/useful/little.webp", "audio": null,
+      "exampleSentence": { "korean": "조금 어려워요.", "romanization": "Jogeum eoryeowoyo.", "tamilMeaning": "சற்றுக் கடினமாக இருக்கிறது.", "englishMeaning": "It is a little difficult.", "source": "textbook" }, "tags": ["degree", "little"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v015", "chapter": 7, "korean": "영어", "romanization": "Yeongeo", "tamilMeaning": "ஆங்கில மொழி", "englishMeaning": "English", "sourceEnglish": "English", "category": "Related words", "image": "/images/chapter-07/useful/english.webp", "audio": null,
+      "exampleSentence": { "korean": "영어 공부가 어때요?", "romanization": "Yeongeo gongbuga eottaeyo?", "tamilMeaning": "ஆங்கிலம் படிப்பது எப்படி?", "englishMeaning": "How is studying English?", "source": "textbook" }, "tags": ["language", "English"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v016", "chapter": 7, "korean": "어때요?", "romanization": "Eottaeyo?", "tamilMeaning": "எப்படி இருக்கிறது?; எப்படியிருக்கிறது?", "englishMeaning": "How is it?", "sourceEnglish": "How is it?", "category": "Related words", "image": "/images/chapter-07/useful/how-is-it.webp", "audio": null,
+      "exampleSentence": { "korean": "영어 공부가 어때요?", "romanization": "Yeongeo gongbuga eottaeyo?", "tamilMeaning": "ஆங்கிலம் படிப்பது எப்படி?", "englishMeaning": "How is studying English?", "source": "textbook" }, "tags": ["question", "description"], "difficulty": "easy", "sourcePage": 111
+    },
+    {
+      "id": "ch07-v017", "chapter": 7, "korean": "날씨가 좋다", "romanization": "Nalssiga jota", "tamilMeaning": "வானிலை நன்றாக இருக்கிறது", "englishMeaning": "to have good weather", "sourceEnglish": "to have good weather", "category": "Weather", "image": "/images/chapter-07/weather/good.webp", "audio": null,
+      "exampleSentence": { "korean": "가: 날씨가 어때요? 나: 날씨가 좋아요.", "romanization": "Ga: Nalssiga eottaeyo? Na: Nalssiga joayo.", "tamilMeaning": "அ: வானிலை எப்படி? ஆ: வானிலை நன்றாக இருக்கிறது.", "englishMeaning": "A: How is the weather? B: The weather is good.", "source": "textbook" }, "tags": ["weather", "good"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v018", "chapter": 7, "korean": "날씨가 나쁘다", "romanization": "Nalssiga nappeuda", "tamilMeaning": "வானிலை மோசமாக இருக்கிறது", "englishMeaning": "to have bad weather", "sourceEnglish": "to have bad weather", "category": "Weather", "image": "/images/chapter-07/weather/cloudy.webp", "audio": null,
+      "exampleSentence": { "korean": "아니요, 날씨가 안 좋아요.", "romanization": "Aniyo, nalssiga an joayo.", "tamilMeaning": "இல்லை, வானிலை நன்றாக இல்லை.", "englishMeaning": "No, the weather is not good.", "source": "textbook" }, "tags": ["weather", "bad"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v019", "chapter": 7, "korean": "맑다", "romanization": "Malgda", "tamilMeaning": "(வானிலை/வானம்) தெளிவாக இருக்க", "englishMeaning": "to be clear", "sourceEnglish": "to be clear", "category": "Weather", "image": "/images/chapter-07/weather/clear.webp", "audio": null,
+      "exampleSentence": { "korean": "가을에는 맑고 시원한 날씨가 이어집니다.", "romanization": "Gaeureneun malgo siwonhan nalssiga ieojimnida.", "tamilMeaning": "இலையுதிர் காலத்தில் தெளிவான, இதமான குளிர்ச்சியான வானிலை தொடர்கிறது.", "englishMeaning": "Fall has clear, cool weather.", "source": "textbook" }, "tags": ["weather", "clear"], "difficulty": "medium", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v020", "chapter": 7, "korean": "흐리다", "romanization": "Heurida", "tamilMeaning": "மேகமூட்டமாக இருக்க", "englishMeaning": "to be cloudy", "sourceEnglish": "to be cloudy", "category": "Weather", "image": "/images/chapter-07/weather/cloudy.webp", "audio": null,
+      "exampleSentence": { "korean": "오늘은 흐려요.", "romanization": "Oneureun heuryeoyo.", "tamilMeaning": "இன்று வானம் மேகமூட்டமாக இருக்கிறது.", "englishMeaning": "It is cloudy today.", "source": "guided-practice" }, "tags": ["weather", "clouds"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v021", "chapter": 7, "korean": "바람이 불다", "romanization": "Barami bulda", "tamilMeaning": "காற்று வீசுகிறது", "englishMeaning": "to be windy", "sourceEnglish": "to be windy", "category": "Weather", "image": "/images/chapter-07/weather/windy.webp", "audio": null,
+      "exampleSentence": { "korean": "오늘은 바람이 불어요.", "romanization": "Oneureun barami bureoyo.", "tamilMeaning": "இன்று காற்று வீசுகிறது.", "englishMeaning": "It is windy today.", "source": "textbook" }, "tags": ["weather", "wind"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v022", "chapter": 7, "korean": "눈이 오다", "romanization": "Nuni oda", "tamilMeaning": "பனி பொழிகிறது", "englishMeaning": "to snow", "sourceEnglish": "to snow", "category": "Weather", "image": "/images/chapter-07/weather/snow.webp", "audio": null,
+      "exampleSentence": { "korean": "가: 눈이 와요? 나: 아니요, 눈이 안 와요.", "romanization": "Ga: Nuni wayo? Na: Aniyo, nuni an wayo.", "tamilMeaning": "அ: பனி பொழிகிறதா? ஆ: இல்லை, பனி பொழியவில்லை.", "englishMeaning": "A: Is it snowing? B: No, it is not snowing.", "source": "textbook" }, "tags": ["weather", "snow"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v023", "chapter": 7, "korean": "눈이 그치다", "romanization": "Nuni geuchida", "tamilMeaning": "பனிப்பொழிவு நின்றுவிடுகிறது", "englishMeaning": "to stop snowing", "sourceEnglish": "to stop snowing", "category": "Weather", "image": "/images/chapter-07/weather/snow.webp", "audio": null,
+      "exampleSentence": { "korean": "눈이 그쳤어요.", "romanization": "Nuni geuchyeosseoyo.", "tamilMeaning": "பனிப்பொழிவு நின்றுவிட்டது.", "englishMeaning": "The snow has stopped.", "source": "guided-practice" }, "tags": ["weather", "snow"], "difficulty": "medium", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v024", "chapter": 7, "korean": "비가 오다", "romanization": "Biga oda", "tamilMeaning": "மழை பெய்கிறது", "englishMeaning": "to rain", "sourceEnglish": "to rain", "category": "Weather", "image": "/images/chapter-07/weather/rain.webp", "audio": null,
+      "exampleSentence": { "korean": "비가 많이 와요.", "romanization": "Biga mani wayo.", "tamilMeaning": "மழை அதிகமாகப் பெய்கிறது.", "englishMeaning": "It is raining a lot.", "source": "textbook" }, "tags": ["weather", "rain"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v025", "chapter": 7, "korean": "비가 그치다", "romanization": "Biga geuchida", "tamilMeaning": "மழை நின்றுவிடுகிறது", "englishMeaning": "to stop raining", "sourceEnglish": "to stop raining", "category": "Weather", "image": "/images/chapter-07/weather/rain-stop.webp", "audio": null,
+      "exampleSentence": { "korean": "아침에 비가 왔는데 지금은 그쳤어요.", "romanization": "Achime biga wasneunde jigeumeun geuchyeosseoyo.", "tamilMeaning": "காலையில் மழை பெய்தது; ஆனால் இப்போது நின்றுவிட்டது.", "englishMeaning": "It rained in the morning, but now it has stopped.", "source": "textbook" }, "tags": ["weather", "rain"], "difficulty": "medium", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v026", "chapter": 7, "korean": "많이", "romanization": "Mani", "tamilMeaning": "அதிகம்; நிறைய", "englishMeaning": "many/much", "sourceEnglish": "many/much", "category": "Related words", "image": "/images/chapter-07/useful/many.webp", "audio": null,
+      "exampleSentence": { "korean": "비가 많이 와요.", "romanization": "Biga mani wayo.", "tamilMeaning": "மழை அதிகமாகப் பெய்கிறது.", "englishMeaning": "It is raining a lot.", "source": "textbook" }, "tags": ["degree", "quantity", "weather"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v027", "chapter": 7, "korean": "정말", "romanization": "Jeongmal", "tamilMeaning": "உண்மையாக; மிகவும்", "englishMeaning": "really/truly", "sourceEnglish": "really/truly", "category": "Related words", "image": "/images/chapter-07/useful/really.webp", "audio": null,
+      "exampleSentence": { "korean": "네, 커피를 정말 좋아해요.", "romanization": "Ne, keopireul jeongmal joahaeyo.", "tamilMeaning": "ஆம், எனக்குக் காபி மிகவும் பிடிக்கும்.", "englishMeaning": "Yes, I really like coffee.", "source": "textbook" }, "tags": ["degree", "emphasis"], "difficulty": "easy", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v028", "chapter": 7, "korean": "별로", "romanization": "Byeollo", "tamilMeaning": "அவ்வளவாக...இல்லை (மறுப்பு வாக்கியங்களில்)", "englishMeaning": "not really", "sourceEnglish": "not really", "category": "Related words", "image": "/images/chapter-07/useful/not-really.webp", "audio": null,
+      "exampleSentence": { "korean": "오늘은 바람이 불어요. 별로 안 더워요.", "romanization": "Oneureun barami bureoyo. Byeollo an deowoyo.", "tamilMeaning": "இன்று காற்று வீசுகிறது. அவ்வளவு வெப்பமாக இல்லை.", "englishMeaning": "It is windy today. It is not really hot.", "source": "textbook" }, "tags": ["degree", "negation"], "difficulty": "medium", "sourcePage": 114
+    },
+    {
+      "id": "ch07-v029", "chapter": 7, "korean": "여보세요?", "romanization": "Yeoboseyo?", "tamilMeaning": "ஹலோ? (தொலைபேசியில் பேசும்போது)", "englishMeaning": "hello? (on the phone)", "sourceEnglish": "hello? (on the phone)", "category": "Related words", "image": "/images/chapter-07/useful/phone-call.webp", "audio": null,
+      "exampleSentence": { "korean": "여보세요? 두이 씨, 하노이는 지금 날씨가 어때요?", "romanization": "Yeoboseyo? Dui ssineun Hanoi-neun jigeum nalssiga eottaeyo?", "tamilMeaning": "ஹலோ? தூய், ஹனோயில் இப்போது வானிலை எப்படி இருக்கிறது?", "englishMeaning": "Hello? Thuy, how is the weather in Hanoi now?", "source": "textbook" }, "tags": ["phone", "greetings", "weather"], "difficulty": "easy", "sourcePage": 114
+    }
+  ]
+}

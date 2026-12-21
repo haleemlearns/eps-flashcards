@@ -4,7 +4,7 @@ import { useKoreanSpeech } from "@/components/korean-speech-provider";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { cn } from "@/lib/utils";
 
-export function KoreanText({ text, id, label, className, audioSize = "small" }: { text: string; id: string; label?: string; className?: string; audioSize?: "small" | "normal" }) {
+export function KoreanText({ text, id, label, className, audioSize = "small", showAudioButton = true }: { text: string; id: string; label?: string; className?: string; audioSize?: "small" | "normal"; showAudioButton?: boolean }) {
   const speech = useKoreanSpeech();
   if (!text.trim()) return null;
   const isCurrent = speech.isCurrent(id);
@@ -39,7 +39,7 @@ export function KoreanText({ text, id, label, className, audioSize = "small" }: 
       >
         {text}
       </span>
-      <KoreanAudioButton text={text} playbackId={id} label={accessibleLabel} size={audioSize} />
+      {showAudioButton && <KoreanAudioButton text={text} playbackId={id} label={accessibleLabel} size={audioSize} />}
     </span>
   );
 }

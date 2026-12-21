@@ -6,7 +6,6 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Bookmark, BookmarkCheck, BookOpen, Check, CircleAlert, ExternalLink, FileText, Headphones, Languages, ListMusic, VolumeX } from "lucide-react";
 import { KoreanListenAllButton } from "@/components/korean-listen-all-button";
 import { KoreanText } from "@/components/korean-text";
-import { useKoreanSpeech } from "@/components/korean-speech-provider";
 import { useLearningProgress } from "@/components/progress-provider";
 import { ClayBadge, VocabularyImage } from "@/components/ui-kit";
 import { cn, formatChapter } from "@/lib/utils";
@@ -16,7 +15,7 @@ import type { KoreanSpeechItem } from "@/lib/korean-speech";
 function TextLine({ text, id, compact = false }: { text: BookText; id: string; compact?: boolean }) {
   return (
     <div className={cn("book-text-line", compact && "is-compact")}>
-      {text.korean && <KoreanText text={text.korean} id={id} label={text.korean} className="book-text-korean" />}
+      {text.korean && <KoreanText text={text.korean} id={id} label={text.korean} className="book-text-korean" showAudioButton={false} />}
       {text.sourceEnglish && <p className="book-text-translation book-text-source" lang="en"><span>Textbook English</span>{text.sourceEnglish}</p>}
       {text.learnerEnglish && <p className="book-text-translation" lang="en"><span>English learner support · supplementary</span>{text.learnerEnglish}</p>}
       {text.learnerTamil && <p className="book-text-translation book-text-tamil" lang="ta"><span lang="en">Tamil learner support · supplementary</span>{text.learnerTamil}</p>}
@@ -69,7 +68,7 @@ function VocabSet({ block, vocabulary, page }: { block: BookBlock; vocabulary: V
             <article className="book-word-card" key={item.id}>
               <VocabularyImage src={item.image} alt={`${item.englishMeaning} source illustration`} />
               <div className="book-word-copy">
-                <KoreanText text={item.korean} id={`book:p${page}:vocab:${item.id}`} label={`Vocabulary, ${item.korean}`} className="book-vocabulary-korean" />
+                <KoreanText text={item.korean} id={`book:p${page}:vocab:${item.id}`} label={`Vocabulary, ${item.korean}`} className="book-vocabulary-korean" showAudioButton={false} />
                 <small lang="ko-Latn">{item.romanization}</small>
                 {item.sourceEnglish ? <span className="book-word-source-gloss" lang="en"><b>Textbook English</b> · {item.sourceEnglish}</span> : <span className="book-word-learner-gloss" lang="en">English learner support · supplementary · {item.englishMeaning}</span>}
                 {item.sourceEnglish && item.englishMeaning.trim().toLocaleLowerCase() !== item.sourceEnglish.trim().toLocaleLowerCase() && <span className="book-word-learner-gloss" lang="en">Supplementary English note · {item.englishMeaning}</span>}
@@ -104,7 +103,7 @@ function BookBlockView({ block, vocabulary, printedPage }: { block: BookBlock; v
     <section id={domId} data-source-block={blockKey} className={cn("book-block", `book-block-${block.kind}`)} aria-label={title.sourceEnglish ?? title.learnerEnglish ?? title.korean ?? block.kind}>
       <div className="book-block-heading">
         <div>
-          {title.korean && <KoreanText text={title.korean} id={`book:p${printedPage}:${block.id}:title`} label={`Section heading: ${title.korean}`} className="book-block-korean" />}
+          {title.korean && <KoreanText text={title.korean} id={`book:p${printedPage}:${block.id}:title`} label={`Section heading: ${title.korean}`} className="book-block-korean" showAudioButton={false} />}
           {title.sourceEnglish && <p className="book-block-english" lang="en">{title.sourceEnglish}</p>}
           {title.learnerEnglish && <p className="book-block-english book-support-label" lang="en">{title.learnerEnglish}</p>}
           {title.learnerTamil && <p className="book-block-tamil" lang="ta">{title.learnerTamil}</p>}
@@ -132,7 +131,7 @@ function BookBlockView({ block, vocabulary, printedPage }: { block: BookBlock; v
 
       {block.dialogue?.map((turn, turnIndex) => (
         <div className="book-dialogue-turn" key={`${turn.speaker}-${turnIndex}`}>
-          <KoreanText text={turn.speaker} id={`book:p${printedPage}:${block.id}:speaker:${turnIndex}`} label={`Dialogue speaker ${turn.speaker}`} className="book-dialogue-speaker" />
+          <KoreanText text={turn.speaker} id={`book:p${printedPage}:${block.id}:speaker:${turnIndex}`} label={`Dialogue speaker ${turn.speaker}`} className="book-dialogue-speaker" showAudioButton={false} />
           <div>{turn.lines.map((line, index) => <TextLine key={index} text={line} id={`book:p${printedPage}:${block.id}:dialogue:${turnIndex}:${index}`} />)}</div>
         </div>
       ))}
@@ -258,7 +257,6 @@ export function ChapterBookView({ book, vocabulary, chapter }: { book: ChapterBo
   const pageMap = useMemo(() => new Map(pages.map((page) => [page.printedPage, page])), [pages]);
   const totalVerified = pages.filter((page) => page.verification === "verified").length;
   const storageKey = `malar-eps-book-reader-v1:chapter-${formatChapter(chapter)}`;
-  const speech = useKoreanSpeech();
   const [activePage, setActivePage] = useState(firstPage);
   const [bookmarkedPages, setBookmarkedPages] = useState<number[]>([]);
   const [completedPages, setCompletedPages] = useState<number[]>([]);
@@ -397,7 +395,6 @@ export function ChapterBookView({ book, vocabulary, chapter }: { book: ChapterBo
     ];
   }, [currentPage, vocabularyMap]);
   const pageQueueId = `book-page-${currentPage?.printedPage ?? firstPage}`;
-  const isPageSpeaking = speech.snapshot.sessionId === pageQueueId && speech.snapshot.status === "speaking";
   const chapterKey = `chapter-${formatChapter(chapter)}`;
   const currentPageIsBookmarked = bookmarkedPages.includes(activePage);
   const currentPageIsComplete = completedPages.includes(activePage);
@@ -410,7 +407,7 @@ export function ChapterBookView({ book, vocabulary, chapter }: { book: ChapterBo
           <div className="eyebrow"><Check size={13} /> BOOK MODE · SOURCE FIRST</div>
           <h2>Read in the textbook’s order.</h2>
           <p>{book.verificationNote}</p>
-          <div className="book-support-disclaimer"><Languages size={14} /> Tap any Korean text or speaker icon to hear browser-generated speech. Korean and printed English are source text; Tamil and any added English are supplementary learner translations.</div>
+          <div className="book-support-disclaimer"><Languages size={14} /> Tap any Korean text directly to hear browser-generated speech. Korean and printed English are source text; Tamil and any added English are supplementary learner translations.</div>
         </div>
         <div className="book-review-count"><strong>{totalVerified}/{pages.length}</strong><span>pages verified</span></div>
       </section>
@@ -442,13 +439,10 @@ export function ChapterBookView({ book, vocabulary, chapter }: { book: ChapterBo
             <Check size={15} />{currentPageIsComplete ? "Page complete" : "Mark page complete"}
           </button>
           <KoreanListenAllButton items={currentPageItems} sessionId={pageQueueId} label={`Korean text on printed page ${activePage}`} />
-          <button type="button" className="clay-button clay-button-soft" onClick={isPageSpeaking ? speech.pause : () => speech.playQueue(currentPageItems, { sessionId: pageQueueId })} disabled={!speech.supported || !currentPageItems.length} aria-label={isPageSpeaking ? `Pause Korean speech for page ${activePage}` : `Play Korean text on page ${activePage}`} title={speech.voiceFallbackMessage ?? "Browser-generated speech only; not original textbook audio."}>
-            {isPageSpeaking ? <span aria-hidden="true">Ⅱ</span> : <Headphones size={15} />}{isPageSpeaking ? "Pause page" : "Play current page"}
-          </button>
         </div>
         <details className="book-contents-disclosure">
           <summary><span><ListMusic size={15} /> Table of contents · {pages.length} source pages</span><span className="book-contents-current">Page {activePage}</span></summary>
-          <nav aria-label="Textbook table of contents"><ol>{pages.map((page) => <li key={page.printedPage} className="book-contents-entry"><button type="button" className={cn("book-contents-jump", page.printedPage === activePage && "is-current")} onClick={() => goToPage(page.printedPage)}><span className="book-contents-page">p. {page.printedPage}</span><span className="book-contents-title">{page.title.sourceEnglish ?? page.title.learnerEnglish ?? page.title.korean}</span>{bookmarkedPages.includes(page.printedPage) && <BookmarkCheck size={13} aria-label="Bookmarked" />}</button>{page.title.korean && <KoreanText text={page.title.korean} id={`book:toc:p${page.printedPage}:title`} label={`Table of contents title: ${page.title.korean}`} className="book-contents-korean" />}</li>)}</ol></nav>
+          <nav aria-label="Textbook table of contents"><ol>{pages.map((page) => <li key={page.printedPage} className="book-contents-entry"><button type="button" className={cn("book-contents-jump", page.printedPage === activePage && "is-current")} onClick={() => goToPage(page.printedPage)}><span className="book-contents-page">p. {page.printedPage}</span><span className="book-contents-title">{page.title.sourceEnglish ?? page.title.learnerEnglish ?? page.title.korean}</span>{bookmarkedPages.includes(page.printedPage) && <BookmarkCheck size={13} aria-label="Bookmarked" />}</button>{page.title.korean && <KoreanText text={page.title.korean} id={`book:toc:p${page.printedPage}:title`} label={`Table of contents title: ${page.title.korean}`} className="book-contents-korean" showAudioButton={false} />}</li>)}</ol></nav>
         </details>
         {bookmarkedPages.length > 0 && <div className="book-saved-pages" aria-label="Bookmarked pages"><strong>Bookmarks</strong>{bookmarkedPages.map((page) => <button key={page} type="button" onClick={() => goToPage(page)}>Page {page}</button>)}</div>}
         {progressLoaded && <p className="book-local-save-note" aria-live="polite">Reader position, bookmarks, and page completion are saved locally on this device.</p>}

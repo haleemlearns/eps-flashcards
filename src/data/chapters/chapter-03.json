@@ -1,0 +1,1069 @@
+{
+  "chapter": 3,
+  "slug": "chapter-03",
+  "title": "위치와 장소",
+  "englishTitle": "Locations and Places",
+  "description": "Talk about furniture, electronics, places, and where a person or object is.",
+  "heroImage": "/images/chapter-03/source-pages/page-70.webp",
+  "categoryDescriptions": {
+    "Furniture and Electronics": "Common furniture and household electronics",
+    "Places": "Rooms at home and places around town",
+    "Related words": "Here, there, and asking where"
+  },
+  "practicePattern": {
+    "korean": "텔레비전은 어디에 있어요?",
+    "romanization": "Tellebijeoneun eodie isseoyo?",
+    "tamilMeaning": "தொலைக்காட்சி எங்கே இருக்கிறது?",
+    "englishMeaning": "Where is the television?",
+    "note": "The question and the reply 거실에 있어요. are printed in the Chapter 3 opening dialogue (p. 70)."
+  },
+  "grammarLessons": [
+    {
+      "id": "existence-possession-i-ga-isseoyo-eopseoyo",
+      "koreanPattern": "이/가 있어요, 없어요",
+      "tamilTitle": "இருப்பு மற்றும் இல்லாமையைச் சொல்லுதல்",
+      "beginnerSummaryTamil": "ஒருவர் அல்லது பொருள் இருக்கிறதா, அல்லது யாரிடமாவது அது உள்ளதா என்பதைச் சொல்ல ‘이/가 있어요’ பயன்படுகிறது. இல்லாததைக் கூற ‘이/가 없어요’ பயன்படுகிறது. பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால் 이; இல்லாவிட்டால் 가 சேர்க்கவும்.",
+      "rules": [
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால்",
+          "formula": "பெயர்ச்சொல் + 이 있어요 / 이 없어요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதி அசைவில் 받침 இருந்தால் இவ்வடிவத்தைப் பயன்படுத்துங்கள். பாடப்புத்தக எடுத்துக்காட்டுகள்: 책상이 있어요, 텔레비전이 없어요."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால்",
+          "formula": "பெயர்ச்சொல் + 가 있어요 / 가 없어요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதி அசைவில் 받침 இல்லாவிட்டால் 가 பயன்படுத்துங்கள். எடுத்துக்காட்டுகள்: 소파가 있어요, 냉장고가 없어요."
+        },
+        {
+          "titleTamil": "இருக்கிறதா என்று கேட்கும்போது",
+          "formula": "이/가 있어요? · 네, 이/가 있어요. · 아니요, 이/가 없어요.",
+          "explanationTamil": "இருப்பு அல்லது உடைமையைப் பற்றிக் கேட்கும்போதும் பதிலளிக்கும்போதும் வடிவம் மாறாது; கேள்விக் குறியும் உரையாடல் சூழலும் கேள்வியை உணர்த்தும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "책상이 있어요.",
+          "romanization": "Chaeksangi isseoyo.",
+          "tamilMeaning": "எழுதுமேசை இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 72
+        },
+        {
+          "korean": "텔레비전이 없어요.",
+          "romanization": "Tellebijeoni eopseoyo.",
+          "tamilMeaning": "தொலைக்காட்சி இல்லை.",
+          "source": "textbook",
+          "sourcePage": 72
+        },
+        {
+          "korean": "소파가 있어요.",
+          "romanization": "Sopaga isseoyo.",
+          "tamilMeaning": "சோபா இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 72
+        },
+        {
+          "korean": "냉장고가 없어요.",
+          "romanization": "Naengjanggoga eopseoyo.",
+          "tamilMeaning": "குளிர்சாதனப் பெட்டி இல்லை.",
+          "source": "textbook",
+          "sourcePage": 72
+        },
+        {
+          "korean": "의자가 있어요.",
+          "romanization": "Uijaga isseoyo.",
+          "tamilMeaning": "நாற்காலி இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 72
+        },
+        {
+          "korean": "네, 침대가 있어요.",
+          "romanization": "Ne, chimdaega isseoyo.",
+          "tamilMeaning": "ஆம், படுக்கை இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 73
+        },
+        {
+          "korean": "옷장도 있어요?",
+          "romanization": "Otjangdo isseoyo?",
+          "tamilMeaning": "உடை அலமாரியும் இருக்கிறதா?",
+          "source": "textbook",
+          "sourcePage": 73
+        },
+        {
+          "korean": "아니요, 옷장은 없어요. 소파가 있어요.",
+          "romanization": "Aniyo, otjangeun eopseoyo. Sopaga isseoyo.",
+          "tamilMeaning": "இல்லை, உடை அலமாரி இல்லை. சோபா இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 73
+        }
+      ],
+      "tipTamil": "பக்கம் 73-இல் ‘도’ பெயர்ச்சொல்லுடன் சேர்ந்து ‘கூட / மேலும்’ என்ற பொருளில் வருகிறது: 옷장도 있어요? என்றால் ‘உடை அலமாரியும் இருக்கிறதா?’ என்று கேட்கிறது.",
+      "sourcePages": [
+        72,
+        73
+      ]
+    },
+    {
+      "id": "location-particle-e",
+      "koreanPattern": "에 (장소)",
+      "tamilTitle": "இருப்பிடத்தைக் குறிக்கும் 에",
+      "beginnerSummaryTamil": "‘에’ இடத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேர்ந்து, ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைச் சொல்கிறது. இந்தப் பாடத்தில், இடத்திற்குப் பின் 에 சேர்த்து இருப்பிடத்தைச் சொல்லுங்கள்.",
+      "rules": [
+        {
+          "titleTamil": "இடத்தின் பெயருக்குப் பின் 에",
+          "formula": "இடம் + 에",
+          "explanationTamil": "ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைச் சுட்ட, இடத்தைக் குறிக்கும் பெயர்ச்சொல்லுக்குப் பின் 에 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "ஒருவர் அல்லது பொருளின் இருப்பிடத்தைச் சொல்லுதல்",
+          "formula": "பெயர்/பொருள் + 은/는 + இடம் + 에 있어요",
+          "explanationTamil": "யார் அல்லது எது எங்கே இருக்கிறது என்று சொல்ல, எடுத்துக்காட்டைப் போல இடத்தின் பெயருடன் 에 பயன்படுத்துங்கள்: 침대는 방에 있어요."
+        },
+        {
+          "titleTamil": "ஒரு இடத்தில் என்ன இருக்கிறது என்று சொல்லுதல்",
+          "formula": "இடம் + 에 + பொருள் + 이/가 있어요",
+          "explanationTamil": "இடத்தை முதலில் சொல்லி, அங்கே இருக்கும் பொருளைக் குறிப்பிடலாம்: 거실에 소파가 있어요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "왕민은 사무실에 있어요.",
+          "romanization": "Wangmineun samusire isseoyo.",
+          "tamilMeaning": "வாங் மின் அலுவலகத்தில் இருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 75
+        },
+        {
+          "korean": "침대는 방에 있어요.",
+          "romanization": "Chimdaeneun bange isseoyo.",
+          "tamilMeaning": "படுக்கை அறையில் இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 75
+        },
+        {
+          "korean": "거실에 소파가 있어요.",
+          "romanization": "Geosire sopaga isseoyo.",
+          "tamilMeaning": "வரவேற்பறையில் சோபா இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 75
+        },
+        {
+          "korean": "사무실에 컴퓨터가 있어요.",
+          "romanization": "Samusire keompyuteoga isseoyo.",
+          "tamilMeaning": "அலுவலகத்தில் கணினி இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 75
+        },
+        {
+          "korean": "식당에 있어요.",
+          "romanization": "Sikdange isseoyo.",
+          "tamilMeaning": "அவர் உணவகத்தில் இருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 76
+        },
+        {
+          "korean": "아니요, 아지자 씨는 미용실에 있어요.",
+          "romanization": "Aniyo, Ajija ssineun miyongsire isseoyo.",
+          "tamilMeaning": "இல்லை, அசிசா முடி அலங்கார நிலையத்தில் இருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 76
+        }
+      ],
+      "tipTamil": "பாடப்புத்தகத்தின் இந்தப் பாடத்தில், 에 இருப்பிடத்தைக் குறிக்கிறது. இது ‘எங்கே?’ என்ற கேள்வி에 대한 பதில்களில் பயன்படுகிறது.",
+      "sourcePages": [
+        75,
+        76
+      ]
+    }
+  ],
+  "source": {
+    "file": "3.pdf (user-provided source)",
+    "pages": "Printed pages 70–79 (PDF pages 1–10)",
+    "notes": "Vocabulary preserves the printed Korean headwords and English glosses for all 12 furniture/electronics items (p. 71), 16 places, and five related words (p. 74); Tamil meanings are supplementary learner support. Grammar lessons summarize 이/가 있어요, 없어요 (p. 72) and 에 (장소) (p. 75), with examples cited to printed pages. The Chapter 3 Book sidecar transcribes and references all ten supplied pages (printed pp. 70–79). The PDF references audio tracks 38–42 but includes no playable recordings, and it supplies no answer keys; none are invented. English added where the book has no English translation and all Tamil translations are supplementary learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "limitations": [
+      "The supplied PDF references original audio tracks 38–42 but contains no playable recordings; browser or generated speech is not substituted for source audio.",
+      "The supplied activities do not include textbook answer keys; blank responses and all source choices remain unmarked.",
+      "Tamil translations and English explanations not printed in the book are supplementary learner support, not source text."
+    ]
+  },
+  "categories": [
+    "Furniture and Electronics",
+    "Places",
+    "Related words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch03-v001",
+      "chapter": 3,
+      "korean": "에어컨",
+      "romanization": "Eeokeon",
+      "tamilMeaning": "குளிரூட்டி",
+      "englishMeaning": "air conditioner",
+      "sourceEnglish": "air conditioner",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/air-conditioner.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "에어컨이 있어요?",
+        "romanization": "Eeokeoni isseoyo?",
+        "tamilMeaning": "குளிரூட்டி இருக்கிறதா?",
+        "englishMeaning": "Is there an air conditioner?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v002",
+      "chapter": 3,
+      "korean": "침대",
+      "romanization": "Chimdae",
+      "tamilMeaning": "படுக்கை",
+      "englishMeaning": "bed",
+      "sourceEnglish": "bed",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/bed.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 침대가 있어요.",
+        "romanization": "Ne, chimdaega isseoyo.",
+        "tamilMeaning": "ஆம், படுக்கை இருக்கிறது.",
+        "englishMeaning": "Yes, there is a bed.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v003",
+      "chapter": 3,
+      "korean": "의자",
+      "romanization": "Uija",
+      "tamilMeaning": "நாற்காலி",
+      "englishMeaning": "chair",
+      "sourceEnglish": "chair",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/chair.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "의자가 있어요.",
+        "romanization": "Uijaga isseoyo.",
+        "tamilMeaning": "நாற்காலி இருக்கிறது.",
+        "englishMeaning": "There is a chair.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v004",
+      "chapter": 3,
+      "korean": "책상",
+      "romanization": "Chaeksang",
+      "tamilMeaning": "எழுதுமேசை",
+      "englishMeaning": "desk",
+      "sourceEnglish": "desk",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/desk.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책상이 있어요.",
+        "romanization": "Chaeksangi isseoyo.",
+        "tamilMeaning": "எழுதுமேசை இருக்கிறது.",
+        "englishMeaning": "There is a desk.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v005",
+      "chapter": 3,
+      "korean": "옷장",
+      "romanization": "Otjang",
+      "tamilMeaning": "உடை அலமாரி",
+      "englishMeaning": "closet",
+      "sourceEnglish": "closet",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/closet.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 옷장은 없어요.",
+        "romanization": "Aniyo, otjangeun eopseoyo.",
+        "tamilMeaning": "இல்லை, உடை அலமாரி இல்லை.",
+        "englishMeaning": "No, there is no closet.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v006",
+      "chapter": 3,
+      "korean": "소파",
+      "romanization": "Sopa",
+      "tamilMeaning": "சோபா",
+      "englishMeaning": "sofa",
+      "sourceEnglish": "sofa",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/sofa.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소파가 있어요.",
+        "romanization": "Sopaga isseoyo.",
+        "tamilMeaning": "சோபா இருக்கிறது.",
+        "englishMeaning": "There is a sofa.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v007",
+      "chapter": 3,
+      "korean": "텔레비전",
+      "romanization": "Tellebijeon",
+      "tamilMeaning": "தொலைக்காட்சி",
+      "englishMeaning": "television",
+      "sourceEnglish": "television",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/television.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "텔레비전은 어디에 있어요?",
+        "romanization": "Tellebijeoneun eodie isseoyo?",
+        "tamilMeaning": "தொலைக்காட்சி எங்கே இருக்கிறது?",
+        "englishMeaning": "Where is the television?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v008",
+      "chapter": 3,
+      "korean": "전자레인지",
+      "romanization": "Jeonjareinji",
+      "tamilMeaning": "மைக்ரோவேவ் அடுப்பு",
+      "englishMeaning": "microwave",
+      "sourceEnglish": "microwave",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/microwave.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전자레인지가 있어요?",
+        "romanization": "Jeonjareinjiga isseoyo?",
+        "tamilMeaning": "மைக்ரோவேவ் அடுப்பு இருக்கிறதா?",
+        "englishMeaning": "Is there a microwave?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v009",
+      "chapter": 3,
+      "korean": "세탁기",
+      "romanization": "Setakgi",
+      "tamilMeaning": "துணி துவைக்கும் இயந்திரம்",
+      "englishMeaning": "washer",
+      "sourceEnglish": "washer",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/washer.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "세탁기가 있어요?",
+        "romanization": "Setakgiga isseoyo?",
+        "tamilMeaning": "துணி துவைக்கும் இயந்திரம் இருக்கிறதா?",
+        "englishMeaning": "Is there a washing machine?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v010",
+      "chapter": 3,
+      "korean": "냉장고",
+      "romanization": "Naengjanggo",
+      "tamilMeaning": "குளிர்சாதனப் பெட்டி",
+      "englishMeaning": "refrigerator",
+      "sourceEnglish": "refrigerator",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/refrigerator.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냉장고가 있어요.",
+        "romanization": "Naengjanggoga isseoyo.",
+        "tamilMeaning": "குளிர்சாதனப் பெட்டி இருக்கிறது.",
+        "englishMeaning": "There is a refrigerator.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v011",
+      "chapter": 3,
+      "korean": "청소기",
+      "romanization": "Cheongsogi",
+      "tamilMeaning": "தூசி உறிஞ்சி",
+      "englishMeaning": "vacuum cleaner",
+      "sourceEnglish": "vacuum cleaner",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/vacuum-cleaner.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소기가 있어요?",
+        "romanization": "Cheongsogiga isseoyo?",
+        "tamilMeaning": "தூசி உறிஞ்சி இருக்கிறதா?",
+        "englishMeaning": "Is there a vacuum cleaner?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v012",
+      "chapter": 3,
+      "korean": "식탁",
+      "romanization": "Siktak",
+      "tamilMeaning": "உணவு மேசை",
+      "englishMeaning": "table",
+      "sourceEnglish": "table",
+      "category": "Furniture and Electronics",
+      "image": "/images/chapter-03/furniture/table.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식탁이 있어요.",
+        "romanization": "Siktagi isseoyo.",
+        "tamilMeaning": "உணவு மேசை இருக்கிறது.",
+        "englishMeaning": "There is a dining table.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "furniture-and-electronics"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 71
+    },
+    {
+      "id": "ch03-v013",
+      "chapter": 3,
+      "korean": "회사",
+      "romanization": "Hoesa",
+      "tamilMeaning": "பணியிடம்",
+      "englishMeaning": "workplace",
+      "sourceEnglish": "workplace",
+      "category": "Places",
+      "image": "/images/chapter-03/places/workplace.jpeg",
+      "audio": null,
+      "exampleSentence": {
+    "korean": "여기에 회사가 있어요.",
+    "romanization": "Yeogie hoesaga isseoyo.",
+    "tamilMeaning": "இங்கே பணியிடம் இருக்கிறது.",
+    "englishMeaning": "There is a workplace here.",
+    "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v014",
+      "chapter": 3,
+      "korean": "식당",
+      "romanization": "Sikdang",
+      "tamilMeaning": "உணவகம்",
+      "englishMeaning": "restaurant",
+      "sourceEnglish": "restaurant",
+      "category": "Places",
+      "image": "/images/chapter-03/places/restaurant.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식당에 있어요.",
+        "romanization": "Sikdange isseoyo.",
+        "tamilMeaning": "அவர் உணவகத்தில் இருக்கிறார்.",
+        "englishMeaning": "She is at the restaurant.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v015",
+      "chapter": 3,
+      "korean": "은행",
+      "romanization": "Eunhaeng",
+      "tamilMeaning": "வங்கி",
+      "englishMeaning": "bank",
+      "sourceEnglish": "bank",
+      "category": "Places",
+      "image": "/images/chapter-03/places/bank.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기는 은행입니다.",
+        "romanization": "Yeogineun eunhaengimnida.",
+        "tamilMeaning": "இது ஒரு வங்கி.",
+        "englishMeaning": "This is a bank.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v016",
+      "chapter": 3,
+      "korean": "커피숍",
+      "romanization": "Keopisop",
+      "tamilMeaning": "காபிக்கடை",
+      "englishMeaning": "coffee shop",
+      "sourceEnglish": "coffee shop",
+      "category": "Places",
+      "image": "/images/chapter-03/places/coffee-shop.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "커피숍이 근처에 있어요.",
+        "romanization": "Keopisopi geuncheoe isseoyo.",
+        "tamilMeaning": "அருகில் ஒரு காபிக்கடை இருக்கிறது.",
+        "englishMeaning": "There is a coffee shop nearby.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v017",
+      "chapter": 3,
+      "korean": "편의점",
+      "romanization": "Pyeonuijeom",
+      "tamilMeaning": "வசதிக்கடை",
+      "englishMeaning": "convenience store",
+      "sourceEnglish": "convenience store",
+      "category": "Places",
+      "image": "/images/chapter-03/places/convenience-store.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기에 편의점이 있어요.",
+        "romanization": "Yeogie pyeonuijeomi isseoyo.",
+        "tamilMeaning": "இங்கே ஒரு வசதிக்கடை இருக்கிறது.",
+        "englishMeaning": "There is a convenience store here.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v018",
+      "chapter": 3,
+      "korean": "시장",
+      "romanization": "Sijang",
+      "tamilMeaning": "சந்தை",
+      "englishMeaning": "market",
+      "sourceEnglish": "market",
+      "category": "Places",
+      "image": "/images/chapter-03/places/market.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근처에 시장이 있어요?",
+        "romanization": "Geuncheoe sijangi isseoyo?",
+        "tamilMeaning": "அருகில் சந்தை இருக்கிறதா?",
+        "englishMeaning": "Is there a market nearby?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v019",
+      "chapter": 3,
+      "korean": "미용실",
+      "romanization": "Miyongsil",
+      "tamilMeaning": "முடி அலங்கார நிலையம்",
+      "englishMeaning": "hair salon",
+      "sourceEnglish": "hair salon",
+      "category": "Places",
+      "image": "/images/chapter-03/places/hair-salon.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 아지자 씨는 미용실에 있어요.",
+        "romanization": "Aniyo, Ajija ssineun miyongsire isseoyo.",
+        "tamilMeaning": "இல்லை, அசிசா முடி அலங்கார நிலையத்தில் இருக்கிறார்.",
+        "englishMeaning": "No, Aziza is at the hair salon.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v020",
+      "chapter": 3,
+      "korean": "슈퍼마켓",
+      "romanization": "Syupeomaket",
+      "tamilMeaning": "பல்பொருள் அங்காடி",
+      "englishMeaning": "supermarket",
+      "sourceEnglish": "supermarket",
+      "category": "Places",
+      "image": "/images/chapter-03/places/supermarket.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "슈퍼마켓이 어디에 있어요?",
+        "romanization": "Syupeomaketi eodie isseoyo?",
+        "tamilMeaning": "பல்பொருள் அங்காடி எங்கே இருக்கிறது?",
+        "englishMeaning": "Where is the supermarket?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v021",
+      "chapter": 3,
+      "korean": "약국",
+      "romanization": "Yakguk",
+      "tamilMeaning": "மருந்தகம்",
+      "englishMeaning": "pharmacy",
+      "sourceEnglish": "pharmacy",
+      "category": "Places",
+      "image": "/images/chapter-03/places/pharmacy.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "약국이 어디에 있어요?",
+        "romanization": "Yakgugi eodie isseoyo?",
+        "tamilMeaning": "மருந்தகம் எங்கே இருக்கிறது?",
+        "englishMeaning": "Where is the pharmacy?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v022",
+      "chapter": 3,
+      "korean": "병원",
+      "romanization": "Byeongwon",
+      "tamilMeaning": "மருத்துவமனை",
+      "englishMeaning": "hospital",
+      "sourceEnglish": "hospital",
+      "category": "Places",
+      "image": "/images/chapter-03/places/hospital.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "병원에 있어요.",
+        "romanization": "Byeongwone isseoyo.",
+        "tamilMeaning": "அவர் மருத்துவமனையில் இருக்கிறார்.",
+        "englishMeaning": "He is at the hospital.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v023",
+      "chapter": 3,
+      "korean": "우체국",
+      "romanization": "Ucheguk",
+      "tamilMeaning": "அஞ்சல் நிலையம்",
+      "englishMeaning": "post office",
+      "sourceEnglish": "post office",
+      "category": "Places",
+      "image": "/images/chapter-03/places/post-office.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우체국이 어디예요?",
+        "romanization": "Uchegugi eodiyeyo?",
+        "tamilMeaning": "அஞ்சல் நிலையம் எங்கே?",
+        "englishMeaning": "Where is the post office?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v024",
+      "chapter": 3,
+      "korean": "집",
+      "romanization": "Jip",
+      "tamilMeaning": "வீடு",
+      "englishMeaning": "house",
+      "sourceEnglish": "house",
+      "category": "Places",
+      "image": "/images/chapter-03/places/house.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에 에어컨이 있어요?",
+        "romanization": "Jibe eeokeoni isseoyo?",
+        "tamilMeaning": "வீட்டில் குளிரூட்டி இருக்கிறதா?",
+        "englishMeaning": "Is there an air conditioner at home?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v025",
+      "chapter": 3,
+      "korean": "방",
+      "romanization": "Bang",
+      "tamilMeaning": "அறை",
+      "englishMeaning": "room",
+      "sourceEnglish": "room",
+      "category": "Places",
+      "image": "/images/chapter-03/places/bedroom.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "침대는 방에 있어요.",
+        "romanization": "Chimdaeneun bange isseoyo.",
+        "tamilMeaning": "படுக்கை அறையில் இருக்கிறது.",
+        "englishMeaning": "The bed is in the room.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v026",
+      "chapter": 3,
+      "korean": "화장실",
+      "romanization": "Hwajangsil",
+      "tamilMeaning": "கழிப்பறை",
+      "englishMeaning": "restroom",
+      "sourceEnglish": "restroom",
+      "category": "Places",
+      "image": "/images/chapter-03/places/restroom.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화장실이 어디예요?",
+        "romanization": "Hwajangsiri eodiyeyo?",
+        "tamilMeaning": "கழிப்பறை எங்கே?",
+        "englishMeaning": "Where is the restroom?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v027",
+      "chapter": 3,
+      "korean": "거실",
+      "romanization": "Geosil",
+      "tamilMeaning": "வரவேற்பறை",
+      "englishMeaning": "living room",
+      "sourceEnglish": "living room",
+      "category": "Places",
+      "image": "/images/chapter-03/places/living-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "거실에 있어요.",
+        "romanization": "Geosire isseoyo.",
+        "tamilMeaning": "அது வரவேற்பறையில் இருக்கிறது.",
+        "englishMeaning": "It is in the living room.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v028",
+      "chapter": 3,
+      "korean": "부엌",
+      "romanization": "Bueok",
+      "tamilMeaning": "சமையலறை",
+      "englishMeaning": "kitchen",
+      "sourceEnglish": "kitchen",
+      "category": "Places",
+      "image": "/images/chapter-03/places/kitchen.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부엌에 있어요.",
+        "romanization": "Bueoge isseoyo.",
+        "tamilMeaning": "அது சமையலறையில் இருக்கிறது.",
+        "englishMeaning": "It is in the kitchen.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v029",
+      "chapter": 3,
+      "korean": "여기",
+      "romanization": "Yeogi",
+      "tamilMeaning": "இங்கே",
+      "englishMeaning": "here",
+      "sourceEnglish": "here",
+      "category": "Related words",
+      "image": "/images/chapter-03/related/here.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기는 어디예요?",
+        "romanization": "Yeogineun eodiyeyo?",
+        "tamilMeaning": "இது எந்த இடம்?",
+        "englishMeaning": "Where is this place?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v030",
+      "chapter": 3,
+      "korean": "거기",
+      "romanization": "Geogi",
+      "tamilMeaning": "அங்கே (கேட்பவருக்கு அருகில்)",
+      "englishMeaning": "there",
+      "sourceEnglish": "there",
+      "category": "Related words",
+      "image": "/images/chapter-03/related/there.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "거기는 어디예요?",
+        "romanization": "Geogineun eodiyeyo?",
+        "tamilMeaning": "அந்த இடம் எங்கே?",
+        "englishMeaning": "Where is that place near you?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v031",
+      "chapter": 3,
+      "korean": "저기",
+      "romanization": "Jeogi",
+      "tamilMeaning": "அங்கே (தூரத்தில்)",
+      "englishMeaning": "over there",
+      "sourceEnglish": "over there",
+      "category": "Related words",
+      "image": "/images/chapter-03/related/over-there.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저기는 어디예요?",
+        "romanization": "Jeogineun eodiyeyo?",
+        "tamilMeaning": "அங்குள்ள இடம் எங்கே?",
+        "englishMeaning": "Where is that place over there?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v032",
+      "chapter": 3,
+      "korean": "어디",
+      "romanization": "Eodi",
+      "tamilMeaning": "எங்கே",
+      "englishMeaning": "where",
+      "sourceEnglish": "where",
+      "category": "Related words",
+      "image": "/images/chapter-03/related/where.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닛찬난 씨는 어디에 있어요?",
+        "romanization": "Nitchannan ssineun eodie isseoyo?",
+        "tamilMeaning": "நிட்சனன் எங்கே இருக்கிறார்?",
+        "englishMeaning": "Where is Nitchanan?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    },
+    {
+      "id": "ch03-v033",
+      "chapter": 3,
+      "korean": "기숙사",
+      "romanization": "Gisuksa",
+      "tamilMeaning": "மாணவர் விடுதி",
+      "englishMeaning": "dorm (dormitory)",
+      "sourceEnglish": "dorm (dormitory)",
+      "category": "Related words",
+      "image": "/images/chapter-03/related/dormitory.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사에 있어요.",
+        "romanization": "Gisuksae isseoyo.",
+        "tamilMeaning": "அவர் மாணவர் விடுதியில் இருக்கிறார்.",
+        "englishMeaning": "He is in the dormitory.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-03",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 74
+    }
+  ]
+}

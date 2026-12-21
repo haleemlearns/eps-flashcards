@@ -1,0 +1,1857 @@
+{
+  "chapter": 3,
+  "sourceFile": "3.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. Printed page numbers 70–79 map in order to PDF pages 1–10. Book text reproduces Korean source content and source-printed English where present; English not printed and Tamil are explicitly supplementary learner support.",
+  "limitations": [
+    "The PDF references audio tracks 38–42 but contains no playable recordings; no generated or browser speech is presented as textbook audio.",
+    "The supplied chapter pages do not include answer keys for writing, speaking, reading, matching, or listening activities; no textbook answers are added and source choices remain unmarked.",
+    "Tamil translations and English translations absent from the source are supplementary learner support; source-printed English is kept in sourceEnglish fields."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 70,
+      "title": {
+        "korean": "위치와 장소",
+        "sourceEnglish": "Locations and Places"
+      },
+      "image": "/images/chapter-03/source-pages/page-70.webp",
+      "verification": "verified",
+      "verificationNote": "Chapter title, topic map, opening question and reply, and both learning objectives visually checked against the supplied scan.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "위치와 장소",
+            "sourceEnglish": "Locations and Places"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 70,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법",
+              "sourceEnglish": "GRAMMAR"
+            },
+            {
+              "korean": "이/가 있어요, 없어요 · 에(장소)"
+            },
+            {
+              "korean": "어휘",
+              "sourceEnglish": "VOCABULARY"
+            },
+            {
+              "korean": "가구와 전자제품 · 장소",
+              "sourceEnglish": "Furniture and Electronics · Places"
+            },
+            {
+              "korean": "문화와 정보",
+              "sourceEnglish": "CULTURE & INFORMATION"
+            },
+            {
+              "korean": "한국의 도시",
+              "sourceEnglish": "Korea's Cities"
+            },
+            {
+              "korean": "텔레비전은 어디에 있어요?",
+              "learnerEnglish": "Where is the television?",
+              "learnerTamil": "தொலைக்காட்சி எங்கே இருக்கிறது?"
+            },
+            {
+              "korean": "거실에 있어요.",
+              "learnerEnglish": "It is in the living room.",
+              "learnerTamil": "அது வரவேற்பறையில் இருக்கிறது."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 70,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "집에 있는 물건에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about items at home.",
+              "learnerTamil": "வீட்டில் உள்ள பொருட்களைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "사람이나 물건이 있는 장소에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about where a person or object is.",
+              "learnerTamil": "ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 71,
+      "title": {
+        "korean": "가구와 전자제품",
+        "sourceEnglish": "Furniture and Electronics"
+      },
+      "image": "/images/chapter-03/source-pages/page-71.webp",
+      "verification": "verified",
+      "verificationNote": "All 12 numbered furniture/electronics labels and the printed bed example were checked; the three remaining dialogue blanks are not filled.",
+      "blocks": [
+        {
+          "id": "furniture-electronics-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 1 · 가구와 전자제품",
+            "sourceEnglish": "VOCABULARY 1 · Furniture and Electronics"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 71,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch03-v001",
+            "ch03-v002",
+            "ch03-v003",
+            "ch03-v004",
+            "ch03-v005",
+            "ch03-v006",
+            "ch03-v007",
+            "ch03-v008",
+            "ch03-v009",
+            "ch03-v010",
+            "ch03-v011",
+            "ch03-v012"
+          ]
+        },
+        {
+          "id": "furniture-identification-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 71,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 이건 뭐예요?",
+              "learnerEnglish": "Example: A: What is this?",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: இது என்ன?"
+            },
+            {
+              "korean": "나: 침대예요.",
+              "learnerEnglish": "B: It is a bed.",
+              "learnerTamil": "ஆ: இது ஒரு படுக்கை."
+            }
+          ],
+          "activities": [
+            {
+              "id": "furniture-identification",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "furniture-identification-1",
+                  "prompt": {
+                    "korean": "(1) 가: 이건 뭐예요? · 나: ____________________.",
+                    "learnerEnglish": "(1) A: What is this? · B: ____________________.",
+                    "learnerTamil": "(1) அ: இது என்ன? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "furniture-identification-2",
+                  "prompt": {
+                    "korean": "(2) 가: 이건 뭐예요? · 나: ____________________.",
+                    "learnerEnglish": "(2) A: What is this? · B: ____________________.",
+                    "learnerTamil": "(2) அ: இது என்ன? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "furniture-identification-3",
+                  "prompt": {
+                    "korean": "(3) 가: 이건 뭐예요? · 나: ____________________.",
+                    "learnerEnglish": "(3) A: What is this? · B: ____________________.",
+                    "learnerTamil": "(3) அ: இது என்ன? · ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The source supplies one worked bed example; the other response lines are blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 72,
+      "title": {
+        "korean": "이/가 있어요, 없어요"
+      },
+      "image": "/images/chapter-03/source-pages/page-72.webp",
+      "verification": "verified",
+      "verificationNote": "The rule text, 받침 table, examples, subject-marker tip, and both writing/speaking activities were visually checked; only printed models are filled.",
+      "blocks": [
+        {
+          "id": "grammar-existence-possession",
+          "kind": "grammar",
+          "title": {
+            "korean": "이/가 있어요, 없어요"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘이/가 있어요’는 사람이나 물건의 존재, 소유를 나타낸다. ‘이/가 없어요’는 존재하지 않거나 소유하고 있지 않을 때 사용한다.",
+              "sourceEnglish": "‘이/가 있어요’ shows the existence or possession of a person or object. ‘이/가 없어요’ is used when something does not exist or is not possessed.",
+              "learnerTamil": "ஒருவர் அல்லது பொருள் இருப்பதையோ உடைமையில் இருப்பதையோ ‘이/가 있어요’ குறிக்கிறது. ஒன்று இல்லாதபோது அல்லது உடைமையில் இல்லாதபோது ‘이/가 없어요’ பயன்படுத்தப்படுகிறது."
+            },
+            {
+              "korean": "받침 ○ → 이 있어요, 없어요",
+              "learnerEnglish": "When the noun ends in a final consonant: 이 있어요 / 없어요.",
+              "learnerTamil": "பெயர்ச்சொல் 받침-இல் முடிந்தால்: 이 있어요 / 없어요."
+            },
+            {
+              "korean": "책상 → 책상이 있어요. · 텔레비전 → 텔레비전이 없어요.",
+              "learnerEnglish": "Desk → There is a desk. · Television → There is no television.",
+              "learnerTamil": "எழுதுமேசை → எழுதுமேசை இருக்கிறது. · தொலைக்காட்சி → தொலைக்காட்சி இல்லை."
+            },
+            {
+              "korean": "받침 × → 가 있어요, 없어요",
+              "learnerEnglish": "When the noun does not end in a final consonant: 가 있어요 / 없어요.",
+              "learnerTamil": "பெயர்ச்சொல் 받침 இல்லாமல் முடிந்தால்: 가 있어요 / 없어요."
+            },
+            {
+              "korean": "소파 → 소파가 있어요. · 냉장고 → 냉장고가 없어요.",
+              "learnerEnglish": "Sofa → There is a sofa. · Refrigerator → There is no refrigerator.",
+              "learnerTamil": "சோபா → சோபா இருக்கிறது. · குளிர்சாதனப் பெட்டி → குளிர்சாதனப் பெட்டி இல்லை."
+            },
+            {
+              "korean": "옷장이 있어요. · 의자가 있어요. · 컴퓨터가 없어요.",
+              "learnerEnglish": "There is a closet. · There is a chair. · There is no computer.",
+              "learnerTamil": "உடை அலமாரி இருக்கிறது. · நாற்காலி இருக்கிறது. · கணினி இல்லை."
+            },
+            {
+              "korean": "‘이/가’는 명사와 결합하여 문장의 주어임을 나타낸다.",
+              "sourceEnglish": "‘이/가’ combines with a noun to indicate the subject of a sentence.",
+              "learnerTamil": "‘이/가’ பெயர்ச்சொல்லுடன் சேர்ந்து, அது வாக்கியத்தின் எழுவாய் என்பதைக் குறிக்கிறது."
+            },
+            {
+              "korean": "예: 이름이 뭐예요?",
+              "learnerEnglish": "Example: What is your name?",
+              "learnerTamil": "எடுத்துக்காட்டு: உங்கள் பெயர் என்ன?"
+            },
+            {
+              "korean": "존재나 소유에 대하여 물을 때는 형태 변화 없이 ‘이/가 있어요?, 없어요?’를 사용한다.",
+              "sourceEnglish": "When asking about the existence or possession of something, ‘이/가 있어요?, 없어요?’ is used.",
+              "learnerTamil": "இருப்பு அல்லது உடைமையைப் பற்றிக் கேட்கும்போது, வடிவத்தை மாற்றாமல் ‘이/가 있어요?, 없어요?’ பயன்படுத்தப்படுகிறது."
+            }
+          ]
+        },
+        {
+          "id": "existence-writing-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "문장을 쓰세요.",
+            "sourceEnglish": "Write the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 책상, ○ → 책상이 있어요.",
+              "learnerEnglish": "Example: desk, present → There is a desk.",
+              "learnerTamil": "எடுத்துக்காட்டு: எழுதுமேசை, உள்ளது → எழுதுமேசை இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "existence-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 침대, ○",
+                  "learnerEnglish": "(1) bed, present"
+                },
+                {
+                  "korean": "(2) 소파, ×",
+                  "learnerEnglish": "(2) sofa, absent"
+                },
+                {
+                  "korean": "(3) 식탁, ○",
+                  "learnerEnglish": "(3) dining table, present"
+                },
+                {
+                  "korean": "(4) 옷장, ×",
+                  "learnerEnglish": "(4) closet, absent"
+                }
+              ],
+              "note": "The four source prompts are transcribed with their presence/absence marks; the answer lines are blank."
+            }
+          ]
+        },
+        {
+          "id": "existence-picture-dialogue-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the picture and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 청소기가 있어요?",
+              "learnerEnglish": "Example: A: Is there a vacuum cleaner?",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: தூசி உறிஞ்சி இருக்கிறதா?"
+            },
+            {
+              "korean": "나: 아니요, 청소기가 없어요.",
+              "learnerEnglish": "B: No, there is no vacuum cleaner.",
+              "learnerTamil": "ஆ: இல்லை, தூசி உறிஞ்சி இல்லை."
+            }
+          ],
+          "activities": [
+            {
+              "id": "existence-picture-dialogue",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the picture and complete the conversations as shown in the example.",
+                "learnerTamil": "படத்தைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "existence-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 에어컨이 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(1) A: Is there an air conditioner? · B: ____________________.",
+                    "learnerTamil": "(1) அ: குளிரூட்டி இருக்கிறதா? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "existence-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 냉장고가 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(2) A: Is there a refrigerator? · B: ____________________.",
+                    "learnerTamil": "(2) அ: குளிர்சாதனப் பெட்டி இருக்கிறதா? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "existence-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 텔레비전이 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(3) A: Is there a television? · B: ____________________.",
+                    "learnerTamil": "(3) அ: தொலைக்காட்சி இருக்கிறதா? · ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "Only the vacuum-cleaner model is answered in the source; the three pictured responses remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 73,
+      "title": {
+        "korean": "대화 · 발음",
+        "sourceEnglish": "CONVERSATION · PRONUNCIATION"
+      },
+      "image": "/images/chapter-03/source-pages/page-73.webp",
+      "verification": "verified",
+      "verificationNote": "The full four-turn conversation, answer-me prompts, printed guided-speaking model, and vowel-pronunciation note/examples were checked. Tracks 38–39 are referenced but absent.",
+      "blocks": [
+        {
+          "id": "conversation-1",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 73,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 38,
+            "status": "unavailable",
+            "note": "Track 38 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "침대가 있어요?",
+                  "sourceEnglish": "Is there a bed?",
+                  "learnerTamil": "படுக்கை இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "네, 침대가 있어요.",
+                  "sourceEnglish": "Yes, there is a bed.",
+                  "learnerTamil": "ஆம், படுக்கை இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "옷장도 있어요?",
+                  "sourceEnglish": "Is there also a closet?",
+                  "learnerTamil": "உடை அலமாரியும் இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "아니요, 옷장은 없어요. 소파가 있어요.",
+                  "sourceEnglish": "No, there is no closet. There is a sofa.",
+                  "learnerTamil": "இல்லை, உடை அலமாரி இல்லை. சோபா இருக்கிறது."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-me-1",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 73,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-me-existence",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "answer-me-closet",
+                  "prompt": {
+                    "korean": "① 옷장이 있어요?",
+                    "sourceEnglish": "① Is there a closet?",
+                    "learnerTamil": "① உடை அலமாரி இருக்கிறதா?"
+                  }
+                },
+                {
+                  "id": "answer-me-sofa",
+                  "prompt": {
+                    "korean": "② 소파가 있어요?",
+                    "sourceEnglish": "② Is there a sofa?",
+                    "learnerTamil": "② சோபா இருக்கிறதா?"
+                  }
+                }
+              ],
+              "note": "The source prints two questions but no answers."
+            }
+          ]
+        },
+        {
+          "id": "speaking-existence-model",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 73,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 전자레인지가 있어요?",
+              "learnerEnglish": "A: Is there a microwave?",
+              "learnerTamil": "அ: மைக்ரோவேவ் அடுப்பு இருக்கிறதா?"
+            },
+            {
+              "korean": "나: 아니요, 전자레인지가 없어요.",
+              "learnerEnglish": "B: No, there is no microwave.",
+              "learnerTamil": "ஆ: இல்லை, மைக்ரோவேவ் அடுப்பு இல்லை."
+            },
+            {
+              "korean": "가: 뭐가 있어요?",
+              "learnerEnglish": "A: What is there?",
+              "learnerTamil": "அ: என்ன இருக்கிறது?"
+            },
+            {
+              "korean": "나: 냉장고가 있어요.",
+              "learnerEnglish": "B: There is a refrigerator.",
+              "learnerTamil": "ஆ: குளிர்சாதனப் பெட்டி இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "speaking-existence",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "전자레인지, 냉장고"
+                },
+                {
+                  "korean": "책상, 의자"
+                }
+              ],
+              "note": "The first pair has a printed model dialogue; the second pair is shown as prompts only."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-oe-wi",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㅚ, ㅟ",
+            "sourceEnglish": "PRONUNCIATION"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 73,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 39,
+            "status": "unavailable",
+            "note": "Track 39 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅚ’, ‘ㅟ’는 각각 [ø], [y]로 발음하거나 이중모음인 [we]나 [wi]로 발음한다.",
+              "sourceEnglish": "‘ㅚ’ and ‘ㅟ’ are pronounced as [ø], [y] or as diphthongs [we] and [wi].",
+              "learnerTamil": "‘ㅚ’ மற்றும் ‘ㅟ’ ஆகியவை முறையே [ø], [y] எனவோ, இரட்டை உயிரொலிகளான [we], [wi] எனவோ உச்சரிக்கப்படுகின்றன."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 외 : 위",
+              "learnerEnglish": "(1) oe : wi",
+              "learnerTamil": "(1) ‘외’ / [we] மற்றும் ‘위’ / [wi] ஒலிகள்."
+            },
+            {
+              "korean": "(2) 외국, 외모, 해외 : 가위, 바위",
+              "learnerEnglish": "(2) foreign country, appearance, overseas : scissors, rock",
+              "learnerTamil": "(2) வெளிநாடு, தோற்றம், வெளிநாடு : கத்தரிக்கோல், பாறை"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 74,
+      "title": {
+        "korean": "장소",
+        "sourceEnglish": "Places"
+      },
+      "image": "/images/chapter-03/source-pages/page-74.webp",
+      "verification": "verified",
+      "verificationNote": "All 16 numbered place terms and the related-word box (여기, 거기, 저기, 어디, 기숙사) were visually checked, along with the completed office example and four blank prompts.",
+      "blocks": [
+        {
+          "id": "places-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 2 · 장소",
+            "sourceEnglish": "VOCABULARY 2 · Places"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 74,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch03-v013",
+            "ch03-v014",
+            "ch03-v015",
+            "ch03-v016",
+            "ch03-v017",
+            "ch03-v018",
+            "ch03-v019",
+            "ch03-v020",
+            "ch03-v021",
+            "ch03-v022",
+            "ch03-v023",
+            "ch03-v024",
+            "ch03-v025",
+            "ch03-v026",
+            "ch03-v027",
+            "ch03-v028"
+          ]
+        },
+        {
+          "id": "places-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related words"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 74,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch03-v029",
+            "ch03-v030",
+            "ch03-v031",
+            "ch03-v032",
+            "ch03-v033"
+          ]
+        },
+        {
+          "id": "place-identification-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 74,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 여기는 어디예요?",
+              "learnerEnglish": "Example: A: Where is this place?",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: இது எந்த இடம்?"
+            },
+            {
+              "korean": "나: 사무실이에요.",
+              "learnerEnglish": "B: It is an office.",
+              "learnerTamil": "ஆ: இது ஓர் அலுவலகம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "place-identification",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "place-identification-1",
+                  "prompt": {
+                    "korean": "(1) 가: 여기는 어디예요? · 나: ____________________.",
+                    "learnerEnglish": "(1) A: Where is this place? · B: ____________________.",
+                    "learnerTamil": "(1) அ: இது எந்த இடம்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "place-identification-2",
+                  "prompt": {
+                    "korean": "(2) 가: 여기는 어디예요? · 나: ____________________.",
+                    "learnerEnglish": "(2) A: Where is this place? · B: ____________________.",
+                    "learnerTamil": "(2) அ: இது எந்த இடம்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "place-identification-3",
+                  "prompt": {
+                    "korean": "(3) 가: 여기는 어디예요? · 나: ____________________.",
+                    "learnerEnglish": "(3) A: Where is this place? · B: ____________________.",
+                    "learnerTamil": "(3) அ: இது எந்த இடம்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "place-identification-4",
+                  "prompt": {
+                    "korean": "(4) 가: 여기는 어디예요? · 나: ____________________.",
+                    "learnerEnglish": "(4) A: Where is this place? · B: ____________________.",
+                    "learnerTamil": "(4) அ: இது எந்த இடம்? · ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The office example is printed; the four pictured response lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 75,
+      "title": {
+        "korean": "에(장소)"
+      },
+      "image": "/images/chapter-03/source-pages/page-75.webp",
+      "verification": "verified",
+      "verificationNote": "The 에 (place) explanation, all three printed examples, six word-pairs, hospital model, and four pictured location prompts were verified.",
+      "blocks": [
+        {
+          "id": "grammar-location-e",
+          "kind": "grammar",
+          "title": {
+            "korean": "에(장소)"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 75,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘에’는 장소를 나타내는 명사와 결합하여 사람이나 물건이 존재하는 장소를 나타낸다.",
+              "sourceEnglish": "‘에’ combines with a noun to show a place where a person or object is.",
+              "learnerTamil": "இடத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் ‘에’ சேர்ந்து, ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைக் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "왕민은 사무실에 있어요.",
+              "learnerEnglish": "Wang Min is in the office.",
+              "learnerTamil": "வாங் மின் அலுவலகத்தில் இருக்கிறார்."
+            },
+            {
+              "korean": "침대는 방에 있어요.",
+              "learnerEnglish": "The bed is in the room.",
+              "learnerTamil": "படுக்கை அறையில் இருக்கிறது."
+            },
+            {
+              "korean": "거실에 소파가 있어요.",
+              "learnerEnglish": "There is a sofa in the living room.",
+              "learnerTamil": "வரவேற்பறையில் சோபா இருக்கிறது."
+            }
+          ]
+        },
+        {
+          "id": "location-writing-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "문장을 쓰세요.",
+            "sourceEnglish": "Write the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 75,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 사무실, 컴퓨터 → 사무실에 컴퓨터가 있어요.",
+              "learnerEnglish": "Example: office, computer → There is a computer in the office.",
+              "learnerTamil": "எடுத்துக்காட்டு: அலுவலகம், கணினி → அலுவலகத்தில் கணினி இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "location-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 부엌, 냉장고"
+                },
+                {
+                  "korean": "(2) 기숙사, 침대"
+                },
+                {
+                  "korean": "(3) 거실, 텔레비전"
+                },
+                {
+                  "korean": "(4) 편의점, 전자레인지"
+                },
+                {
+                  "korean": "(5) 방, 옷장"
+                },
+                {
+                  "korean": "(6) 미용실, 의자"
+                }
+              ],
+              "note": "The six source word-pairs are transcribed; the sentence lines are blank."
+            }
+          ]
+        },
+        {
+          "id": "location-picture-dialogue-activity",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 75,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 닛찬난 씨는 어디에 있어요?",
+              "learnerEnglish": "Example: A: Where is Nitchanan?",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: நிட்சனன் எங்கே இருக்கிறார்?"
+            },
+            {
+              "korean": "나: 병원에 있어요.",
+              "learnerEnglish": "B: He is at the hospital.",
+              "learnerTamil": "ஆ: அவர் மருத்துவமனையில் இருக்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "location-picture-dialogue",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "location-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 다라 씨는 어디에 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(1) A: Where is Dara? · B: ____________________.",
+                    "learnerTamil": "(1) அ: தாரா எங்கே இருக்கிறார்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "location-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 아지자 씨는 어디에 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(2) A: Where is Aziza? · B: ____________________.",
+                    "learnerTamil": "(2) அ: அசிசா எங்கே இருக்கிறார்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "location-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 디안 씨는 어디에 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(3) A: Where is Dian? · B: ____________________.",
+                    "learnerTamil": "(3) அ: டியான் எங்கே இருக்கிறார்? · ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "location-picture-4",
+                  "prompt": {
+                    "korean": "(4) 가: 민민아웅 씨는 어디에 있어요? · 나: ____________________.",
+                    "learnerEnglish": "(4) A: Where is Min Min Aung? · B: ____________________.",
+                    "learnerTamil": "(4) அ: மின் மின் ஆங் எங்கே இருக்கிறார்? · ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "Only the hospital example is answered; no responses are supplied for the four location prompts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 76,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION"
+      },
+      "image": "/images/chapter-03/source-pages/page-76.webp",
+      "verification": "verified",
+      "verificationNote": "The four-turn conversation, both answer-me questions, the office speaking model/prompt pair, and useful expression 알겠습니다 were verified. Tracks 40–41 are absent.",
+      "blocks": [
+        {
+          "id": "conversation-2",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 76,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 40,
+            "status": "unavailable",
+            "note": "Track 40 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "닛찬난 씨는 어디에 있어요?",
+                  "sourceEnglish": "Where is Nitchanan?",
+                  "learnerTamil": "நிட்சனன் எங்கே இருக்கிறார்?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Jahara",
+              "lines": [
+                {
+                  "korean": "식당에 있어요.",
+                  "sourceEnglish": "She is at the restaurant.",
+                  "learnerTamil": "அவர் உணவகத்தில் இருக்கிறார்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아지자 씨도 식당에 있어요?",
+                  "sourceEnglish": "Is Aziza also at the restaurant?",
+                  "learnerTamil": "அசிசாவும் உணவகத்தில் இருக்கிறாரா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Jahara",
+              "lines": [
+                {
+                  "korean": "아니요, 아지자 씨는 미용실에 있어요.",
+                  "sourceEnglish": "No, Aziza is at the hair salon.",
+                  "learnerTamil": "இல்லை, அசிசா முடி அலங்கார நிலையத்தில் இருக்கிறார்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-me-2",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 76,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-me-locations",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "answer-me-nitchanan",
+                  "prompt": {
+                    "korean": "① 닛찬난 씨는 식당에 있어요?",
+                    "sourceEnglish": "① Is Nitchanan at the restaurant?",
+                    "learnerTamil": "① நிட்சனன் உணவகத்தில் இருக்கிறாரா?"
+                  }
+                },
+                {
+                  "id": "answer-me-aziza",
+                  "prompt": {
+                    "korean": "② 아지자 씨는 어디에 있어요?",
+                    "sourceEnglish": "② Where is Aziza?",
+                    "learnerTamil": "② அசிசா எங்கே இருக்கிறார்?"
+                  }
+                }
+              ],
+              "note": "The source prints two questions but no answers."
+            }
+          ]
+        },
+        {
+          "id": "speaking-location-model",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 76,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 여기는 어디예요?",
+              "learnerEnglish": "A: Where is this place?",
+              "learnerTamil": "அ: இது எந்த இடம்?"
+            },
+            {
+              "korean": "나: 여기는 사무실이에요.",
+              "learnerEnglish": "B: This is an office.",
+              "learnerTamil": "ஆ: இது ஓர் அலுவலகம்."
+            },
+            {
+              "korean": "가: 사무실에 뭐가 있어요?",
+              "learnerEnglish": "A: What is in the office?",
+              "learnerTamil": "அ: அலுவலகத்தில் என்ன இருக்கிறது?"
+            },
+            {
+              "korean": "나: 컴퓨터가 있어요.",
+              "learnerEnglish": "B: There is a computer.",
+              "learnerTamil": "ஆ: கணினி இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "speaking-location",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "사무실, 컴퓨터"
+                },
+                {
+                  "korean": "거실, 소파"
+                }
+              ],
+              "note": "The office/computer pair is the printed model; the living-room/sofa pair remains a prompt."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-understood",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 알겠습니다.",
+            "sourceEnglish": "USEFUL EXPRESSION · Understood."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 76,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 41,
+            "status": "unavailable",
+            "note": "Track 41 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "알겠습니다.",
+              "sourceEnglish": "Understood.",
+              "learnerTamil": "புரிந்துகொண்டேன்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 디안 씨, 이따 두 시에 전화하세요.",
+              "sourceEnglish": "Dian, please call me at two o'clock.",
+              "learnerTamil": "டியான், பிறகு இரண்டு மணிக்கு எனக்குத் தொலைபேசியில் அழைக்கவும்."
+            },
+            {
+              "korean": "나: 네, 반장님. 알겠습니다.",
+              "sourceEnglish": "Yes, Banjangnim. Understood.",
+              "learnerTamil": "ஆம், குழுத் தலைவரே. புரிந்துகொண்டேன்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 77,
+      "title": {
+        "korean": "한국의 도시",
+        "sourceEnglish": "Korea's Cities"
+      },
+      "image": "/images/chapter-03/source-pages/page-77.webp",
+      "verification": "verified",
+      "verificationNote": "All four Korean culture paragraphs and their printed English translations, city images, and the three self-assessment statements were visually checked. Tamil is supplementary.",
+      "blocks": [
+        {
+          "id": "culture-korea-cities",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 도시",
+            "sourceEnglish": "Korea's Cities"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 77,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국에는 한 개의 특별시(서울)와 한 개의 특별자치시(세종), 여섯 개의 광역시(인천, 대전, 부산, 울산, 대구, 광주)가 있습니다. 서울은 한국에서 가장 큰 도시로, 정치, 경제, 문화의 중심지입니다. 주변의 인천, 경기도와 함께 수도권을 이루며, 이 지역에는 50%가 넘는 한국 사람들이 거주합니다. 인천은 대한민국의 관문으로서, 인천국제공항과 인천항이 위치해 있습니다.",
+              "sourceEnglish": "Korea has one special city (Seoul), one special self-governing city (Sejong), and six metropolitan cities (Incheon, Daejeon, Busan, Ulsan, Daegu, Gwangju). Seoul is the largest city in Korea and the center of politics, economy, and culture. Along with Incheon and Gyeonggi Province, it forms the Seoul Capital Area, where over 50% of Koreans live. Incheon is the gateway to Korea, with Incheon International Airport and Incheon Port.",
+              "learnerTamil": "கொரியாவில் ஒரு சிறப்பு நகரம் (சியோல்), ஒரு சிறப்பு தன்னாட்சி நகரம் (செஜோங்), ஆறு பெருநகரங்கள் (இஞ்சியான், தேஜான், பூசான், உல்சான், தேகு, குவாங்ஜு) உள்ளன. சியோல் கொரியாவின் மிகப்பெரிய நகரமும் அரசியல், பொருளாதாரம், கலாச்சாரத்தின் மையமும் ஆகும். இஞ்சியான் மற்றும் கியோங்கி மாகாணத்துடன் சேர்ந்து அது சியோல் தலைநகர் மண்டலத்தை உருவாக்குகிறது; அங்கு கொரியர்களில் 50 சதவீதத்திற்கும் மேற்பட்டோர் வசிக்கிறார்கள். இஞ்சியான் கொரியாவின் நுழைவாயிலாகும்; அங்கு இஞ்சியான் சர்வதேச விமான நிலையமும் இஞ்சியான் துறைமுகமும் அமைந்துள்ளன."
+            },
+            {
+              "korean": "한편, 세종특별자치시는 2012년에 행정 업무를 효율적으로 수행하기 위해 만들어진 행정중심복합도시로, 교육부, 고용노동부 등 대부분의 정부 부처가 위치해 있습니다. 인근에는 경부선과 호남선이 지나가는 교통과 과학의 중심지인 대전이 있습니다.",
+              "sourceEnglish": "Sejong Special Self-Governing City was established in 2012 to efficiently conduct administrative work and is home to most government ministries such as the Ministry of Education and the Ministry of Employment and Labor. Nearby is Daejeon, a hub of transportation and science, through which the Gyeongbu Railway Line and the Honam Railway Line pass.",
+              "learnerTamil": "செஜோங் சிறப்பு தன்னாட்சி நகரம், நிர்வாகப் பணிகளைத் திறம்படச் செய்வதற்காக 2012-ஆம் ஆண்டு உருவாக்கப்பட்ட நிர்வாக மைய நகரமாகும். கல்வி அமைச்சகம், வேலைவாய்ப்பு மற்றும் தொழிலாளர் அமைச்சகம் உள்ளிட்ட பெரும்பாலான அரசுத் துறைகள் அங்கு அமைந்துள்ளன. அருகில், கியோங்பு மற்றும் ஹோனம் ரயில் பாதைகள் செல்லும் போக்குவரத்து மற்றும் அறிவியல் மையமான தேஜான் உள்ளது."
+            },
+            {
+              "korean": "부산은 한국에서 두 번째로 큰 도시로, 세계적인 규모의 부산항이 있으며, 아름다운 해변이 있어 많은 관광객들이 방문합니다. 인근에는 자동차, 조선, 중화학 산업이 발달한 공업 도시 울산이 있습니다.",
+              "sourceEnglish": "Busan is the second-largest city in Korea, with the world-renowned Busan Port and beautiful beaches that attract many tourists. Nearby is Ulsan, an industrial city with developed automobile, shipbuilding, and petrochemical industries.",
+              "learnerTamil": "பூசான் கொரியாவின் இரண்டாவது பெரிய நகரமாகும். உலகப் புகழ்பெற்ற பூசான் துறைமுகமும் அழகான கடற்கரைகளும் இருப்பதால் பல சுற்றுலாப் பயணிகள் அங்கு வருகிறார்கள். அருகிலுள்ள உல்சான், வாகனத் தயாரிப்பு, கப்பல் கட்டுதல், பெட்ரோவேதியியல் தொழில்கள் வளர்ந்த தொழில் நகரமாகும்."
+            },
+            {
+              "korean": "이 외에도 한국의 남동쪽인 경상도 지방에는 섬유 산업의 도시인 대구가 있고, 남서쪽의 전라도 지방에는 문화와 예술의 도시인 광주가 있습니다.",
+              "sourceEnglish": "In addition, in the Gyeongsang province in the southeast of Korea, there is Daegu, a city known for its textile industry, and in the Jeolla province in the southwest, there is Gwangju, a city of culture and arts.",
+              "learnerTamil": "மேலும், கொரியாவின் தென்கிழக்கில் உள்ள கியோங்சாங் மாகாணத்தில் நெசவுத் தொழிலுக்குப் பெயர்பெற்ற தேகு நகரம் உள்ளது. தென்மேற்கில் உள்ள ஜியோல்லா மாகாணத்தில் கலாச்சாரம் மற்றும் கலைகளின் நகரமான குவாங்ஜு உள்ளது."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "self assessment"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 77,
+            "verification": "verified"
+          },
+          "selfAssessmentIds": [
+            "ch03-self-home-items",
+            "ch03-self-location",
+            "ch03-self-places"
+          ],
+          "paragraphs": [
+            {
+              "korean": "집에 있는 물건의 이름을 말할 수 있다.",
+              "sourceEnglish": "I can talk about items at home.",
+              "learnerTamil": "வீட்டில் உள்ள பொருட்களின் பெயர்களைப் பேச முடியும்."
+            },
+            {
+              "korean": "사람이나 물건이 있는 장소를 말할 수 있다.",
+              "sourceEnglish": "I can say where a person or object is.",
+              "learnerTamil": "ஒருவர் அல்லது பொருள் இருக்கும் இடத்தைச் சொல்ல முடியும்."
+            },
+            {
+              "korean": "장소를 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about places.",
+              "learnerTamil": "இடங்களைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 78,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-03/source-pages/page-78.webp",
+      "verification": "verified",
+      "verificationNote": "All five reading prompts, the city passage, the four picture-choice descriptions, and every printed option were checked. No answers are marked or supplied.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 78,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Choose the picture that matches the following statement.",
+                "learnerTamil": "பின்வரும் வாக்கியத்துடன் பொருந்தும் படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-picture-1",
+                  "prompt": {
+                    "korean": "1. 의자입니다.",
+                    "learnerEnglish": "1. It is a chair.",
+                    "learnerTamil": "1. இது ஒரு நாற்காலி."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-picture-1-1",
+                      "text": {
+                        "korean": "①",
+                        "learnerEnglish": "Picture: a chair.",
+                        "learnerTamil": "படம்: நாற்காலி."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-2",
+                      "text": {
+                        "korean": "②",
+                        "learnerEnglish": "Picture: a table.",
+                        "learnerTamil": "படம்: மேசை."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-3",
+                      "text": {
+                        "korean": "③",
+                        "learnerEnglish": "Picture: a bed.",
+                        "learnerTamil": "படம்: படுக்கை."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-4",
+                      "text": {
+                        "korean": "④",
+                        "learnerEnglish": "Picture: a closet.",
+                        "learnerTamil": "படம்: உடை அலமாரி."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed illustration choices are described for learner access; no choice is marked."
+            },
+            {
+              "id": "reading-related-word-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "Which word is related to the following word?",
+                "learnerTamil": "பின்வரும் சொல்லுடன் தொடர்புடைய சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-related-word-2",
+                  "prompt": {
+                    "korean": "2. 소파",
+                    "learnerEnglish": "2. Sofa",
+                    "learnerTamil": "2. சோபா"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-related-word-2-1",
+                      "text": {
+                        "korean": "① 계절",
+                        "learnerEnglish": "① season",
+                        "learnerTamil": "① பருவம்"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-2-2",
+                      "text": {
+                        "korean": "② 날씨",
+                        "learnerEnglish": "② weather",
+                        "learnerTamil": "② வானிலை"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-2-3",
+                      "text": {
+                        "korean": "③ 가구",
+                        "learnerEnglish": "③ furniture",
+                        "learnerTamil": "③ தளவாடங்கள்"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-2-4",
+                      "text": {
+                        "korean": "④ 취미",
+                        "learnerEnglish": "④ hobby",
+                        "learnerTamil": "④ பொழுதுபோக்கு"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-correct-underlined-part",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-correct-underlined-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-correct-underlined-3-1",
+                      "text": {
+                        "korean": "① 방에 옷장가 없어요.",
+                        "learnerEnglish": "① There is no closet in the room.",
+                        "learnerTamil": "① அறையில் உடை அலமாரி இல்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-underlined-3-2",
+                      "text": {
+                        "korean": "② 저는 농부이 아니에요.",
+                        "learnerEnglish": "② I am not a farmer.",
+                        "learnerTamil": "② நான் விவசாயி அல்ல."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-underlined-3-3",
+                      "text": {
+                        "korean": "③ 다라 씨는 회사에 있어요.",
+                        "learnerEnglish": "③ Dara is at the workplace.",
+                        "learnerTamil": "③ தாரா பணியிடத்தில் இருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-correct-underlined-3-4",
+                      "text": {
+                        "korean": "④ 유수프는 식당에 밥을 먹어요.",
+                        "learnerEnglish": "④ Yusuf eats a meal at the restaurant.",
+                        "learnerTamil": "④ யூசுப் உணவகத்தில் உணவு சாப்பிடுகிறார்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-fill-place",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Choose the best word to fill in the blank.",
+                "learnerTamil": "இடைவெளிக்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-fill-place-4",
+                  "prompt": {
+                    "korean": "4. 머리가 너무 길어요. 내일 머리를 자르러 ______에 갈 거예요.",
+                    "learnerEnglish": "4. My hair is too long. Tomorrow I am going to go to ______ to have it cut.",
+                    "learnerTamil": "4. என் முடி மிகவும் நீளமாக உள்ளது. நாளை முடி வெட்ட ______ செல்லப் போகிறேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-fill-place-4-1",
+                      "text": {
+                        "korean": "① 커피숍",
+                        "learnerEnglish": "① coffee shop",
+                        "learnerTamil": "① காபிக்கடை"
+                      }
+                    },
+                    {
+                      "id": "reading-fill-place-4-2",
+                      "text": {
+                        "korean": "② 편의점",
+                        "learnerEnglish": "② convenience store",
+                        "learnerTamil": "② வசதிக்கடை"
+                      }
+                    },
+                    {
+                      "id": "reading-fill-place-4-3",
+                      "text": {
+                        "korean": "③ 우체국",
+                        "learnerEnglish": "③ post office",
+                        "learnerTamil": "③ அஞ்சல் நிலையம்"
+                      }
+                    },
+                    {
+                      "id": "reading-fill-place-4-4",
+                      "text": {
+                        "korean": "④ 미용실",
+                        "learnerEnglish": "④ hair salon",
+                        "learnerTamil": "④ முடி அலங்கார நிலையம்"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-city-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-city-passage-5",
+                  "prompt": {
+                    "korean": "5. 다음 글",
+                    "learnerEnglish": "5. Read the following passage.",
+                    "learnerTamil": "5. பின்வரும் உரையைப் படிக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-city-passage-5-1",
+                      "text": {
+                        "korean": "① 인천은 한국의 도시 중에서 두 번째로 큰 곳입니다.",
+                        "learnerEnglish": "① Incheon is the second-largest city in Korea.",
+                        "learnerTamil": "① இஞ்சியான் கொரியாவின் இரண்டாவது பெரிய நகரமாகும்."
+                      }
+                    },
+                    {
+                      "id": "reading-city-passage-5-2",
+                      "text": {
+                        "korean": "② 한국에는 특별시와 광역시가 모두 여섯 개 있습니다.",
+                        "learnerEnglish": "② Korea has six special cities and metropolitan cities in total.",
+                        "learnerTamil": "② கொரியாவில் சிறப்பு நகரங்களும் பெருநகரங்களும் சேர்த்து ஆறு உள்ளன."
+                      }
+                    },
+                    {
+                      "id": "reading-city-passage-5-3",
+                      "text": {
+                        "korean": "③ 관광객들은 아름다운 해변을 보려고 부산을 찾습니다.",
+                        "learnerEnglish": "③ Tourists visit Busan to see its beautiful beaches.",
+                        "learnerTamil": "③ அழகான கடற்கரைகளைக் காண சுற்றுலாப் பயணிகள் பூசானுக்குச் செல்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-city-passage-5-4",
+                      "text": {
+                        "korean": "④ 한국에서 가장 큰 도시인 서울은 대한민국의 관문입니다.",
+                        "learnerEnglish": "④ Seoul, Korea's largest city, is the gateway to Korea.",
+                        "learnerTamil": "④ கொரியாவின் மிகப்பெரிய நகரமான சியோல், கொரியாவின் நுழைவாயிலாகும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국에는 한 개의 특별시와 한 개의 특별자치시, 여섯 개의 광역시가 있습니다. 서울은 가장 큰 도시로 정치, 경제, 문화의 중심지입니다. 부산은 두 번째로 큰 도시로 아름다운 해변이 있어 많은 관광객이 방문합니다. 인천은 국제공항과 인천항이 있는 대한민국의 관문입니다.",
+                      "learnerEnglish": "Korea has one special city, one special self-governing city, and six metropolitan cities. Seoul is the largest city and the center of politics, economy, and culture. Busan is the second-largest city and attracts many tourists with its beautiful beaches. Incheon is Korea's gateway, with an international airport and Incheon Port.",
+                      "learnerTamil": "கொரியாவில் ஒரு சிறப்பு நகரமும் ஒரு சிறப்பு தன்னாட்சி நகரமும் ஆறு பெருநகரங்களும் உள்ளன. சியோல் மிகப்பெரிய நகரமாகவும் அரசியல், பொருளாதாரம், கலாச்சாரத்தின் மையமாகவும் உள்ளது. பூசான் இரண்டாவது பெரிய நகரம்; அழகான கடற்கரைகள் இருப்பதால் பல சுற்றுலாப் பயணிகள் அங்கு வருகிறார்கள். சர்வதேச விமான நிலையமும் இஞ்சியான் துறைமுகமும் உள்ள இஞ்சியான், கொரியாவின் நுழைவாயிலாகும்."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 79,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-03/source-pages/page-79.webp",
+      "verification": "verified",
+      "verificationNote": "Listening instructions, all five activities and options, track number, and all five printed script items were visually checked. No answers are selected; source recording is unavailable.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 79,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 42,
+            "status": "unavailable",
+            "note": "Track 42 is referenced on the page; the supplied PDF contains no playable recording. The printed script is retained separately below and is not an audio file."
+          },
+          "activities": [
+            {
+              "id": "listening-place-blank",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 빈칸에 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose the word that fits in the blank.",
+                "learnerTamil": "கேட்டு, இடைவெளிக்குப் பொருந்தும் சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-place-1",
+                  "prompt": {
+                    "korean": "1. 여기는 □입니다.",
+                    "learnerEnglish": "1. This is a _____.",
+                    "learnerTamil": "1. இது ஒரு _____."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-place-1-1",
+                      "text": {
+                        "korean": "① 은행",
+                        "learnerEnglish": "① bank",
+                        "learnerTamil": "① வங்கி"
+                      }
+                    },
+                    {
+                      "id": "listening-place-1-2",
+                      "text": {
+                        "korean": "② 식당",
+                        "learnerEnglish": "② restaurant",
+                        "learnerTamil": "② உணவகம்"
+                      }
+                    },
+                    {
+                      "id": "listening-place-1-3",
+                      "text": {
+                        "korean": "③ 시장",
+                        "learnerEnglish": "③ market",
+                        "learnerTamil": "③ சந்தை"
+                      }
+                    },
+                    {
+                      "id": "listening-place-1-4",
+                      "text": {
+                        "korean": "④ 약국",
+                        "learnerEnglish": "④ pharmacy",
+                        "learnerTamil": "④ மருந்தகம்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Track 42 is unavailable; all four printed choices are retained without a selection."
+            },
+            {
+              "id": "listening-response-2-3",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[2–3] Listen and choose the response that fits each question.",
+                "learnerTamil": "[2–3] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-2-1",
+                      "text": {
+                        "korean": "① 네, 의자를 사요.",
+                        "learnerEnglish": "① Yes, I buy a chair.",
+                        "learnerTamil": "① ஆம், நாற்காலி வாங்குகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-2-2",
+                      "text": {
+                        "korean": "② 네, 의자가 많아요.",
+                        "learnerEnglish": "② Yes, there are many chairs.",
+                        "learnerTamil": "② ஆம், நிறைய நாற்காலிகள் உள்ளன."
+                      }
+                    },
+                    {
+                      "id": "listening-response-2-3",
+                      "text": {
+                        "korean": "③ 아니요, 의자예요.",
+                        "learnerEnglish": "③ No, it is a chair.",
+                        "learnerTamil": "③ இல்லை, அது நாற்காலி."
+                      }
+                    },
+                    {
+                      "id": "listening-response-2-4",
+                      "text": {
+                        "korean": "④ 아니요, 의자가 높아요.",
+                        "learnerEnglish": "④ No, the chair is tall.",
+                        "learnerTamil": "④ இல்லை, நாற்காலி உயரமாக உள்ளது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-response-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-3-1",
+                      "text": {
+                        "korean": "① 어제 갔어요.",
+                        "learnerEnglish": "① I went yesterday.",
+                        "learnerTamil": "① நேற்று சென்றேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-2",
+                      "text": {
+                        "korean": "② 매일 갔어요.",
+                        "learnerEnglish": "② I went every day.",
+                        "learnerTamil": "② தினமும் சென்றேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-3",
+                      "text": {
+                        "korean": "③ 친구가 갔어요.",
+                        "learnerEnglish": "③ My friend went.",
+                        "learnerTamil": "③ என் நண்பர் சென்றார்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-4",
+                      "text": {
+                        "korean": "④ 지하철로 갔어요.",
+                        "learnerEnglish": "④ I went by subway.",
+                        "learnerTamil": "④ சுரங்க ரயிலில் சென்றேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source audio is unavailable. The printed script is preserved below; no response is selected."
+            },
+            {
+              "id": "listening-topic-4",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerEnglish": "What are the two people talking about?",
+                "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-topic-4-1",
+                      "text": {
+                        "korean": "① 집안일",
+                        "learnerEnglish": "① housework",
+                        "learnerTamil": "① வீட்டு வேலைகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-4-2",
+                      "text": {
+                        "korean": "② 조리법",
+                        "learnerEnglish": "② cooking methods",
+                        "learnerTamil": "② சமையல் முறைகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-4-3",
+                      "text": {
+                        "korean": "③ 대중교통",
+                        "learnerEnglish": "③ public transportation",
+                        "learnerTamil": "③ பொதுப் போக்குவரத்து"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-4-4",
+                      "text": {
+                        "korean": "④ 전자제품",
+                        "learnerEnglish": "④ electronic appliances",
+                        "learnerTamil": "④ மின்னணுப் பொருட்கள்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed topic choices remain unmarked."
+            },
+            {
+              "id": "listening-followup-5",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose the most appropriate follow-up response.",
+                "learnerTamil": "கேட்டு, தொடர்ந்து வரும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-followup-5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-followup-5-1",
+                      "text": {
+                        "korean": "① 네, 저는 시장에 자주 가요.",
+                        "learnerEnglish": "① Yes, I often go to the market.",
+                        "learnerTamil": "① ஆம், நான் அடிக்கடி சந்தைக்குச் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-followup-5-2",
+                      "text": {
+                        "korean": "② 네, 시장에서 과일을 살 거예요.",
+                        "learnerEnglish": "② Yes, I will buy fruit at the market.",
+                        "learnerTamil": "② ஆம், சந்தையில் பழம் வாங்குவேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-followup-5-3",
+                      "text": {
+                        "korean": "③ 아니요, 시장은 없고 마트는 있어요.",
+                        "learnerEnglish": "③ No, there is no market, but there is a supermarket.",
+                        "learnerTamil": "③ இல்லை, சந்தை இல்லை; பல்பொருள் அங்காடி இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-followup-5-4",
+                      "text": {
+                        "korean": "④ 아니요, 채소는 시장에서 사는 게 좋아요.",
+                        "learnerEnglish": "④ No, it is better to buy vegetables at the market.",
+                        "learnerTamil": "④ இல்லை, காய்கறிகளைச் சந்தையில் வாங்குவது நல்லது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed response choices remain unmarked."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 지문",
+            "sourceEnglish": "Printed listening script"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 79,
+            "verification": "verified",
+            "note": "Printed dialogue script only; it is not a supplied recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 여기는 은행입니다.",
+              "learnerEnglish": "1. Man: This is a bank.",
+              "learnerTamil": "1. ஆண்: இது ஒரு வங்கி."
+            },
+            {
+              "korean": "2. 남: 의자가 있어요?",
+              "learnerEnglish": "2. Man: Is there a chair?",
+              "learnerTamil": "2. ஆண்: நாற்காலி இருக்கிறதா?"
+            },
+            {
+              "korean": "3. 여: 시장에 어떻게 갔어요?",
+              "learnerEnglish": "3. Woman: How did you go to the market?",
+              "learnerTamil": "3. பெண்: சந்தைக்கு எப்படி சென்றீர்கள்?"
+            },
+            {
+              "korean": "4. 남: 집에 에어컨이 있어요?",
+              "learnerEnglish": "4. Man: Is there an air conditioner at home?",
+              "learnerTamil": "4. ஆண்: வீட்டில் குளிரூட்டி இருக்கிறதா?"
+            },
+            {
+              "korean": "여: 에어컨은 없어요. 선풍기가 있어요.",
+              "learnerEnglish": "Woman: There is no air conditioner. There is a fan.",
+              "learnerTamil": "பெண்: குளிரூட்டி இல்லை. மின்விசிறி இருக்கிறது."
+            },
+            {
+              "korean": "5. 남: 근처에 시장이 있어요?",
+              "learnerEnglish": "5. Man: Is there a market nearby?",
+              "learnerTamil": "5. ஆண்: அருகில் சந்தை இருக்கிறதா?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

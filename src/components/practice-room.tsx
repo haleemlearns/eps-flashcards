@@ -54,7 +54,7 @@ export function PracticeRoom({ items }: { items: VocabularyItem[] }) {
   return (
     <div className="practice-page page-stack">
       <section className="page-heading-row">
-        <div><div className="eyebrow"><Sparkles size={14} /> RETRIEVE · REVEAL · REVIEW</div><h1>Practice</h1><p>Study from the same vocabulary library used in Book Mode.</p></div>
+        <div><div className="eyebrow"><Sparkles size={14} /> RETRIEVE · REVEAL · REVIEW</div><h1>Practice</h1><p>Study from the shared vocabulary library.</p></div>
         <div className="practice-total clay-card"><strong>{items.length}</strong><span>words in library</span></div>
       </section>
 

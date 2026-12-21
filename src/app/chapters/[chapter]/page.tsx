@@ -23,8 +23,8 @@ export default async function ChapterPage({ params, searchParams }: PageProps) {
   const modeValue = Array.isArray(query.mode) ? query.mode[0] : query.mode;
   const initialMode = studyValue === "1"
     ? "flashcards"
-    : modeValue === "words" || modeValue === "flashcards" || modeValue === "revision" || modeValue === "overview" || (modeValue === "book" && content?.book?.pages.length)
+    : modeValue === "words" || modeValue === "flashcards" || modeValue === "revision" || modeValue === "overview"
       ? modeValue
-      : content?.book?.pages.length ? "book" : "overview";
+      : "overview";
   return <ChapterDetail key={chapterNumber} chapterNumber={chapterNumber} content={content} initialMode={initialMode} />;
 }

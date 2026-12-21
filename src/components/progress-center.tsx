@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { ArrowDownToLine, ArrowRight, ArrowUpFromLine, BookOpen, CalendarClock, Check, CircleAlert, Heart, RotateCcw, Sparkles, Target } from "lucide-react";
 import { useLearningProgress } from "@/components/progress-provider";
 import { createProgressBackup, isReviewDue, readProgressBackup, type LearningProgress } from "@/lib/progress-storage";
@@ -11,35 +11,6 @@ import type { ChapterSummary, VocabularyItem } from "@/types/vocabulary";
 
 type RestoreMode = "merge" | "replace";
 
-interface BookReaderSummary {
-  chapter: number;
-  activePage: number | null;
-  completedPages: number[];
-  bookmarkedPages: number[];
-}
-
-function readBookReaderSummaries(chapters: ChapterSummary[]): BookReaderSummary[] {
-  return chapters.filter((chapter) => chapter.bookAvailable).map((chapter) => {
-    const summary: BookReaderSummary = { chapter: chapter.chapter, activePage: null, completedPages: [], bookmarkedPages: [] };
-    try {
-      const raw = window.localStorage.getItem(`malar-eps-book-reader-v1:chapter-${formatChapter(chapter.chapter)}`);
-      if (!raw) return summary;
-      const value: unknown = JSON.parse(raw);
-      if (!value || typeof value !== "object" || Array.isArray(value)) return summary;
-      const reader = value as Record<string, unknown>;
-      if (typeof reader.activePage === "number" && Number.isFinite(reader.activePage) && reader.activePage > 0) summary.activePage = reader.activePage;
-      const safePages = (candidate: unknown) => Array.isArray(candidate)
-        ? [...new Set(candidate.filter((page): page is number => typeof page === "number" && Number.isInteger(page) && page > 0))]
-        : [];
-      summary.completedPages = safePages(reader.completedPages);
-      summary.bookmarkedPages = safePages(reader.bookmarkedPages);
-    } catch {
-      // Ignore invalid or inaccessible reader-only storage without affecting learning progress.
-    }
-    return summary;
-  });
-}
-
 export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSummary[]; vocabulary: VocabularyItem[] }) {
   const progress = useLearningProgress();
   const fileInput = useRef<HTMLInputElement>(null);
@@ -48,15 +19,6 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
   const [backupName, setBackupName] = useState("");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const [bookReaderSummaries, setBookReaderSummaries] = useState<BookReaderSummary[]>([]);
-
-  useEffect(() => {
-    const refreshReaderSummaries = () => setBookReaderSummaries(readBookReaderSummaries(chapters));
-    refreshReaderSummaries();
-    window.addEventListener("storage", refreshReaderSummaries);
-    return () => window.removeEventListener("storage", refreshReaderSummaries);
-  }, [chapters]);
-
   const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
   const todayCount = vocabulary.filter((item) => progress.todayLearnedIds.includes(item.id)).length;
   const dueCount = vocabulary.filter((item) => {
@@ -131,7 +93,7 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
   return (
     <div className="progress-page page-stack">
       <section className="page-heading-row">
-        <div><div className="eyebrow"><Target size={14} /> YOUR LEARNING, ON THIS DEVICE</div><h1>Progress</h1><p>Review your vocabulary, chapter check-ins, scheduled cards, and exam attempts.</p></div>
+        <div><div className="eyebrow"><Target size={14} /> YOUR LEARNING, ON THIS DEVICE</div><h1>Progress</h1><p>Review your vocabulary, scheduled cards, and exam attempts.</p></div>
         <ClayBadge tone="blue">No account · no sync</ClayBadge>
       </section>
 
@@ -146,38 +108,14 @@ export function ProgressCenter({ chapters, vocabulary }: { chapters: ChapterSumm
         <div className="progress-section-heading"><div><div className="eyebrow"><BookOpen size={13} /> CHAPTER MASTERY</div><h2>Your available chapters</h2><p>Progress counts learned vocabulary words; it does not mark source content as complete.</p></div><span className="progress-section-count">{chapterProgress.length} chapters</span></div>
         {chapterProgress.length ? <div className="progress-chapter-list">{chapterProgress.map((chapter) => <Link href={`/chapters/${chapter.chapter}`} className="progress-chapter-row" key={chapter.chapter}>
           <span className="progress-chapter-number">{formatChapter(chapter.chapter)}</span>
-          <span className="progress-chapter-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.learned} / {chapter.vocabularyCount} vocabulary words learned{chapter.bookAvailable ? ` · ${chapter.bookPageCount} Book pages` : ""}</small></span>
+          <span className="progress-chapter-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.learned} / {chapter.vocabularyCount} vocabulary words learned</small></span>
           <span className="progress-chapter-meter"><span style={{ width: `${chapter.progress}%` }} /></span><b>{chapter.progress}%</b><ArrowRight size={15} />
         </Link>)}</div> : <p className="progress-no-chapters">Chapter vocabulary appears here when source-based chapter data is added.</p>}
       </section>
 
-      {bookReaderSummaries.length > 0 && <section className="progress-section-card clay-card">
-        <div className="progress-section-heading"><div><div className="eyebrow"><BookOpen size={13} /> TEXTBOOK READING</div><h2>Pick up where you left off</h2><p>Saved page position, locally marked completion, and bookmarks for each available source reader.</p></div><span className="progress-section-count">{bookReaderSummaries.length} readers</span></div>
-        <div className="progress-reading-list">{bookReaderSummaries.map((summary) => {
-          const chapter = chapters.find((item) => item.chapter === summary.chapter);
-          if (!chapter) return null;
-          const pageCount = chapter.bookPageCount;
-          const completed = Math.min(summary.completedPages.length, pageCount);
-          const percent = pageCount ? Math.round(completed / pageCount * 100) : 0;
-          return <Link href={`/chapters/${chapter.chapter}?mode=book`} className="progress-reading-row" key={chapter.chapter}>
-            <span className="progress-chapter-number">{formatChapter(chapter.chapter)}</span>
-            <span className="progress-chapter-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{summary.activePage ? `Resume at printed page ${summary.activePage}` : "Not started"} · {completed}/{pageCount} pages complete · {summary.bookmarkedPages.length} bookmarks</small></span>
-            <span className="progress-chapter-meter"><span style={{ width: `${percent}%` }} /></span><b>{percent}%</b><ArrowRight size={15} />
-          </Link>;
-        })}</div>
-        <p className="progress-reader-storage-note">Reader progress uses a separate local storage key. Your existing learned-word and review backup format is unchanged.</p>
-      </section>}
-
-      <section className="progress-lower-grid">
-        <div className="progress-section-card clay-card">
-          <div className="progress-section-heading"><div><div className="eyebrow"><Check size={13} /> SELF-ASSESSMENT</div><h2>Chapter check-ins</h2><p>Ticked statements are self-reported learner progress.</p></div><span className="progress-section-count">{progress.selfAssessmentIds.length} checked</span></div>
-          {progress.selfAssessmentIds.length ? <ul className="progress-check-list">{progress.selfAssessmentIds.map((id) => <li key={id}><Check size={14} /><span>{id.replace(/^ch\d+-self-/, "").replaceAll("-", " ")}</span></li>)}</ul> : <p className="progress-empty-copy">No self-assessment boxes are checked yet. Open a chapter’s Book Mode when you’re ready to reflect.</p>}
-        </div>
-
-        <div className="progress-section-card clay-card">
-          <div className="progress-section-heading"><div><div className="eyebrow"><Sparkles size={13} /> SUPPLEMENTARY EXAMS</div><h2>Recent attempts</h2><p>Scores apply only to Malar’s separate supplementary quiz sets.</p></div><span className="progress-section-count">{progress.examAttempts.length} saved</span></div>
-          {lastAttempts.length ? <ul className="progress-attempt-list">{lastAttempts.map((attempt) => <li key={attempt.id}><span>Chapter {formatChapter(attempt.chapter)}</span><strong>{attempt.score}/{attempt.total}</strong><small>{new Date(attempt.completedAt).toLocaleDateString()}</small></li>)}</ul> : <p className="progress-empty-copy">No exam attempts yet. Start a clearly labeled supplementary set in Exam Mode.</p>}
-        </div>
+      <section className="progress-section-card clay-card">
+        <div className="progress-section-heading"><div><div className="eyebrow"><Sparkles size={13} /> SUPPLEMENTARY EXAMS</div><h2>Recent attempts</h2><p>Scores apply only to Malar’s separate supplementary quiz sets.</p></div><span className="progress-section-count">{progress.examAttempts.length} saved</span></div>
+        {lastAttempts.length ? <ul className="progress-attempt-list">{lastAttempts.map((attempt) => <li key={attempt.id}><span>Chapter {formatChapter(attempt.chapter)}</span><strong>{attempt.score}/{attempt.total}</strong><small>{new Date(attempt.completedAt).toLocaleDateString()}</small></li>)}</ul> : <p className="progress-empty-copy">No exam attempts yet. Start a clearly labeled supplementary set in Exam Mode.</p>}
       </section>
 
       <section className="backup-card clay-card">

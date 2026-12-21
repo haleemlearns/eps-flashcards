@@ -12,10 +12,6 @@ function chapterFile(chapter: number) {
   return path.join(CHAPTER_DIR, `chapter-${String(chapter).padStart(2, "0")}.json`);
 }
 
-function chapterBookFile(chapter: number) {
-  return path.join(CHAPTER_DIR, `chapter-${String(chapter).padStart(2, "0")}-book.json`);
-}
-
 function parseChapter(filePath: string): ChapterContent {
   const parsed = JSON.parse(readFileSync(filePath, "utf8")) as ChapterContent;
   if (!Array.isArray(parsed.vocabulary)) {
@@ -37,15 +33,6 @@ function parseChapter(filePath: string): ChapterContent {
       throw new Error(`Invalid example meanings in ${context}: keep Tamil-script and English/Latin text in their matching fields.`);
     }
   }
-
-  const bookPath = chapterBookFile(parsed.chapter);
-  if (existsSync(bookPath)) {
-    const book = JSON.parse(readFileSync(bookPath, "utf8")) as NonNullable<ChapterContent["book"]>;
-    if (book.chapter !== parsed.chapter || !Array.isArray(book.pages)) {
-      throw new Error(`Invalid book data in ${path.basename(bookPath)}: chapter number and pages are required.`);
-    }
-    parsed.book = book;
-  }
   return parsed;
 }
 
@@ -65,9 +52,7 @@ export function getChapters(): ChapterSummary[] {
       title: content?.title ?? null,
       englishTitle: content?.englishTitle ?? null,
       available: Boolean(content),
-      bookAvailable: Boolean(content?.book?.pages.length),
       vocabularyCount: content?.vocabulary.length ?? 0,
-      bookPageCount: content?.book?.pages.length ?? 0,
     };
   });
 }

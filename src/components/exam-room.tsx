@@ -5,9 +5,9 @@ import { ArrowRight, BadgeCheck, ClipboardList, RotateCcw, Sparkles } from "luci
 import { KoreanText } from "@/components/korean-text";
 import { useLearningProgress } from "@/components/progress-provider";
 import { ClayCard } from "@/components/ui-kit";
-import type { BookText, SupplementaryExamPack } from "@/types/vocabulary";
+import type { ExamText, SupplementaryExamPack } from "@/types/vocabulary";
 
-function SupplementaryText({ text, id }: { text: BookText; id: string }) {
+function SupplementaryText({ text, id }: { text: ExamText; id: string }) {
   return <div className="exam-text">
     {text.korean && <KoreanText text={text.korean} id={id} label={`Supplementary exam Korean: ${text.korean}`} className="exam-text-korean" />}
     {text.learnerEnglish && <p><span>Supplementary English</span>{text.learnerEnglish}</p>}

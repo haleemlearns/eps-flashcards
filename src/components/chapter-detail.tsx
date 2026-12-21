@@ -19,6 +19,7 @@ const EMPTY_CATEGORIES: string[] = [];
 const chapterTabs = [
   { id: "overview", label: "Overview", icon: Compass },
   { id: "words", label: "Vocabulary", icon: BookOpen },
+  { id: "grammar", label: "Grammar", icon: BookOpenCheck },
   { id: "conversation", label: "Conversation", icon: MessageCircle },
   { id: "culture", label: "Culture", icon: Globe },
   { id: "reading", label: "Reading Questions", icon: FileText },
@@ -39,8 +40,8 @@ function ChapterModeTabs({ mode, onChange }: { mode: Mode; onChange: (mode: Mode
   </div>;
 }
 
-function ChapterMaterialUnavailable({ chapter, title }: { chapter: number; title: string }) {
-  return <section className="chapter-material-empty clay-card"><div className="chapter-material-empty-icon"><BookOpen size={19} /></div><span className="eyebrow">CHAPTER {formatChapter(chapter)} · SOURCE MATERIAL</span><h2>{title}</h2><p>Textbook source material has not been added for this chapter yet. Content and answer keys are never invented.</p></section>;
+function ChapterMaterialUnavailable({ chapter, title, description }: { chapter: number; title: string; description?: string }) {
+  return <section className="chapter-material-empty clay-card"><div className="chapter-material-empty-icon"><BookOpen size={19} /></div><span className="eyebrow">CHAPTER {formatChapter(chapter)} · SOURCE MATERIAL</span><h2>{title}</h2><p>{description ?? "Textbook source material has not been added for this chapter yet. Content and answer keys are never invented."}</p></section>;
 }
 
 export function ChapterDetail({ chapterNumber, content }: { chapterNumber: number; content: ChapterContent | null }) {
@@ -59,7 +60,6 @@ export function ChapterDetail({ chapterNumber, content }: { chapterNumber: numbe
   const aboutSet = content?.source.notes;
   const sourceReviewLabel = content?.source.verificationStatus === "verified" ? "VOCABULARY SOURCE REVIEWED" : "VOCABULARY READY";
   const heroImage = content?.heroImage ?? vocabulary[0]?.image;
-  const practicePattern = content?.practicePattern;
   const selectedItems = useMemo(() => category === "All words" ? vocabulary : vocabulary.filter((item) => item.category === category), [category, vocabulary]);
   const categoryCounts = categoryNames.map((name) => ({ name, count: vocabulary.filter((item) => item.category === name).length }));
   const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
@@ -75,7 +75,7 @@ export function ChapterDetail({ chapterNumber, content }: { chapterNumber: numbe
     }
     if (mode === "book") {
       return content?.book
-        ? <ChapterBookView book={content.book} vocabulary={vocabulary} chapter={chapterNumber} />
+        ? <ChapterBookView book={content.book} chapter={chapterNumber} />
         : <ChapterMaterialUnavailable chapter={chapterNumber} title="Book pages" />;
     }
     return null;
@@ -96,8 +96,8 @@ export function ChapterDetail({ chapterNumber, content }: { chapterNumber: numbe
         <ChapterModeTabs mode={mode} onChange={changeMode} />
         {mode === "overview" ? (
           <div className="pending-note-row"><div><BookOpen size={18} /><span><strong>Data-first chapter system</strong><small>Each chapter loads from a separate JSON file when it’s added.</small></span></div><Link href="/chapters" className="text-link">See available chapter <ChevronRight size={15} /></Link></div>
-        ) : mode === "words" || mode === "flashcards" || mode === "revision" ? (
-          <ChapterMaterialUnavailable chapter={chapterNumber} title={mode === "words" ? "Vocabulary" : mode === "flashcards" ? "Practice" : "Revision"} />
+        ) : mode === "words" || mode === "grammar" || mode === "flashcards" || mode === "revision" ? (
+          <ChapterMaterialUnavailable chapter={chapterNumber} title={mode === "words" ? "Vocabulary" : mode === "grammar" ? "Grammar" : mode === "flashcards" ? "Practice" : "Revision"} />
         ) : renderSourceMode()}
       </div>
     );
@@ -140,11 +140,6 @@ export function ChapterDetail({ chapterNumber, content }: { chapterNumber: numbe
               );
             })}
           </section>
-          {content.grammarLessons?.length ? (
-            <GrammarLessons lessons={content.grammarLessons} />
-          ) : (
-            <ClayCard className="chapter-grammar-note"><div className="grammar-note-icon"><Sparkles size={19} /></div><div><span className="eyebrow">A PATTERN TO TRY</span><h3>{practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`}</h3><p>{practicePattern ? <><span lang="ta">{practicePattern.tamilMeaning}</span> · {practicePattern.englishMeaning}{practicePattern.note && <small>{practicePattern.note}</small>}</> : <>“I am a …” · A guided practice pattern from this chapter, not a quoted textbook sentence.</>}</p></div><KoreanAudioButton text={practicePattern?.korean ?? `저는 ${content.vocabulary.find((item) => item.category === "Occupations")?.korean ?? "학생"}입니다.`} label="Listen to the sample pattern" /></ClayCard>
-          )}
           <div className="chapter-source-callout"><Sparkles size={15} /><p><strong>About this set.</strong> {aboutSet}</p></div>
         </>
       )}
@@ -161,6 +156,16 @@ export function ChapterDetail({ chapterNumber, content }: { chapterNumber: numbe
           </div>
         </section>
       )}
+
+      {mode === "grammar" && (content.grammarLessons?.length ? (
+        <GrammarLessons lessons={content.grammarLessons} />
+      ) : (
+        <ChapterMaterialUnavailable
+          chapter={content.chapter}
+          title="Grammar"
+          description="No grammar lesson was supplied for this chapter. Grammar rules and examples are not invented."
+        />
+      ))}
 
       {renderSourceMode()}
     </div>

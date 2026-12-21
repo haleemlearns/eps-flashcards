@@ -25,7 +25,13 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   const [flipped, setFlipped] = useState(false);
   const [speed, setSpeed] = useState<0.75 | 1>(1);
 
-  const current = items.find((item) => item.id === order[index]);
+  // Resolve the whole card by stable ID so its Korean, meanings, and image stay paired.
+  const itemById = useMemo(() => {
+    const lookup = new Map<string, VocabularyItem>();
+    for (const item of items) lookup.set(item.id, item);
+    return lookup;
+  }, [items]);
+  const current = itemById.get(order[index] ?? "");
   const currentIndex = index + 1;
   const isLearned = current ? progress.learnedIds.includes(current.id) : false;
   const isDifficult = current ? progress.difficultIds.includes(current.id) : false;

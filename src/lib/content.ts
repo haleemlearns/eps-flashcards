@@ -4,6 +4,8 @@ import type { ChapterContent, ChapterSummary, VocabularyItem } from "@/types/voc
 
 const CHAPTER_DIR = path.join(process.cwd(), "src", "data", "chapters");
 const CHAPTER_LIMIT = 60;
+const TAMIL_SCRIPT = /\p{Script=Tamil}/u;
+const LATIN_SCRIPT = /\p{Script=Latin}/u;
 
 function chapterFile(chapter: number) {
   return path.join(CHAPTER_DIR, `chapter-${String(chapter).padStart(2, "0")}.json`);
@@ -15,8 +17,19 @@ function parseChapter(filePath: string): ChapterContent {
     throw new Error(`Invalid chapter data in ${path.basename(filePath)}: vocabulary must be an array.`);
   }
   for (const item of parsed.vocabulary) {
+    const context = `${path.basename(filePath)} / ${item.id ?? "(missing id)"}`;
     if (!item.id || !item.korean || !item.romanization || !item.tamilMeaning || !item.englishMeaning) {
-      throw new Error(`Invalid vocabulary entry in ${path.basename(filePath)}: required fields are missing.`);
+      throw new Error(`Invalid vocabulary entry in ${context}: required fields are missing.`);
+    }
+    if (!TAMIL_SCRIPT.test(item.tamilMeaning) || !LATIN_SCRIPT.test(item.englishMeaning) || TAMIL_SCRIPT.test(item.englishMeaning)) {
+      throw new Error(`Invalid meanings in ${context}: keep Tamil-script and English/Latin text in their matching fields.`);
+    }
+    const example = item.exampleSentence;
+    if (!example?.korean || !example.romanization || !example.tamilMeaning || !example.englishMeaning) {
+      throw new Error(`Invalid example sentence in ${context}: Korean, romanization, Tamil, and English are required.`);
+    }
+    if (!TAMIL_SCRIPT.test(example.tamilMeaning) || !LATIN_SCRIPT.test(example.englishMeaning) || TAMIL_SCRIPT.test(example.englishMeaning)) {
+      throw new Error(`Invalid example meanings in ${context}: keep Tamil-script and English/Latin text in their matching fields.`);
     }
   }
   return parsed;

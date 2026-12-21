@@ -1,0 +1,876 @@
+{
+  "chapter": 2,
+  "slug": "chapter-02",
+  "title": "생활용품",
+  "englishTitle": "Daily Necessities",
+  "description": "Name everyday objects and ask what things are using Korean demonstratives.",
+  "heroImage": "/images/chapter-02/source-pages/page-60.webp",
+  "categoryDescriptions": {
+    "Demonstratives": "This, that and asking what an object is",
+    "Office Supplies": "Common objects found on a desk",
+    "Daily Necessities": "Everyday personal and household items"
+  },
+  "practicePattern": {
+    "korean": "이건 뭐예요?",
+    "romanization": "Igeon mwoyeyo?",
+    "tamilMeaning": "இது என்ன?",
+    "englishMeaning": "What is this?",
+    "note": "The question is printed in the Chapter 2 opening dialogue (p. 60) and models asking for the name of an object."
+  },
+  "grammarLessons": [
+    {
+      "id": "noun-identification-ieyo-yeyo",
+      "koreanPattern": "이에요 / 예요",
+      "tamilTitle": "பெயர்ச்சொல்லால் பொருளை அடையாளம் காணுதல்",
+      "beginnerSummaryTamil": "பேச்சுவழக்கில் மரியாதையுடன் ஒருவரிடமும் பொருளைப் பற்றியும் சொல்ல, பெயர்ச்சொல்லுடன் 이에요 அல்லது 예요 சேர்க்கப்படுகிறது. பெயர்ச்சொல்லில் 받침 (இறுதி மெய்) இருந்தால் 이에요; 받침 இல்லாவிட்டால் 예요. கேள்வியாகச் சொல்லும்போது இறுதி ஒலியை உயர்த்துங்கள்.",
+      "rules": [
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால்",
+          "formula": "பெயர்ச்சொல் + 이에요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதி அசைவில் 받침 (இறுதி மெய்யெழுத்து) இருந்தால் 이에요 சேர்க்கவும். எடுத்துக்காட்டு: 컵 → 컵이에요."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால்",
+          "formula": "பெயர்ச்சொல் + 예요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதி அசைவில் 받침 இல்லாவிட்டால் 예요 சேர்க்கவும். எடுத்துக்காட்டு: 시계 → 시계예요."
+        },
+        {
+          "titleTamil": "கேள்வியாகக் கேட்கும்போது",
+          "formula": "이에요? / 예요? ↗",
+          "explanationTamil": "பெயர்ச்சொல்லுடன் சேர்ந்த அதே வடிவத்தைப் பயன்படுத்தி, கேள்வியின் இறுதியில் குரலை உயர்த்துங்கள்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "이건 계산기예요.",
+          "romanization": "Igeon gyesangiyeyo.",
+          "tamilMeaning": "இது ஒரு கணக்குப்பொறி.",
+          "source": "textbook",
+          "sourcePage": 62
+        },
+        {
+          "korean": "그건 안경이에요.",
+          "romanization": "Geugeon angyeongieyo.",
+          "tamilMeaning": "அது ஒரு கண்ணாடி.",
+          "source": "textbook",
+          "sourcePage": 62
+        },
+        {
+          "korean": "가: 어느 나라 사람이에요?",
+          "romanization": "Ga: Eoneu nara saramieyo?",
+          "tamilMeaning": "அ: நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?",
+          "source": "textbook",
+          "sourcePage": 62
+        },
+        {
+          "korean": "나: 베트남 사람이에요.",
+          "romanization": "Na: Beteunam saramieyo.",
+          "tamilMeaning": "ஆ: நான் வியட்நாமைச் சேர்ந்தவன் / சேர்ந்தவள்.",
+          "source": "textbook",
+          "sourcePage": 62
+        },
+        {
+          "korean": "네, 볼펜이에요.",
+          "romanization": "Ne, bolpenieyo.",
+          "tamilMeaning": "ஆம், இது ஒரு பால்பாயிண்ட் பேனா.",
+          "source": "textbook",
+          "sourcePage": 62
+        }
+      ],
+      "tipTamil": "이에요/예요 என்பது நட்பான, முறைசாராத உரையாடலில் பயன்படும். கூட்டம் அல்லது விளக்கவுரை போன்ற முறையான சூழல்களில் பாடப்புத்தகம் 입니다 வடிவத்தை ஒப்பிடுகிறது.",
+      "sourcePages": [
+        62
+      ]
+    },
+    {
+      "id": "noun-negation-i-ga-anio",
+      "koreanPattern": "이/가 아니에요",
+      "tamilTitle": "பெயர்ச்சொல்லை மறுத்துச் சொல்லுதல்",
+      "beginnerSummaryTamil": "ஒரு பண்பு உண்மையல்ல என்று மறுத்துச் சொல்ல, பெயர்ச்சொல்லுக்குப் பின் 이/가 아니에요 சேர்க்கப்படுகிறது. 받침 இருந்தால் 이 아니에요; 받침 இல்லாவிட்டால் 가 아니에요. முறையான சூழலில் 이/가 아닙니다 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால்",
+          "formula": "பெயர்ச்சொல் + 이 아니에요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இருந்தால் மறுப்பு வடிவத்தில் 이 아니에요 சேர்க்கவும். எடுத்துக்காட்டு: 지갑이 아니에요."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால்",
+          "formula": "பெயர்ச்சொல் + 가 아니에요",
+          "explanationTamil": "பெயர்ச்சொல்லின் இறுதியில் 받침 இல்லாவிட்டால் 가 아니에요 சேர்க்கவும். எடுத்துக்காட்டு: 의사가 아니에요."
+        },
+        {
+          "titleTamil": "முறையான மறுப்பு",
+          "formula": "이/가 아닙니다",
+          "explanationTamil": "முறையான சூழலில் 아니에요 என்பதற்குப் பதிலாக 이/가 아닙니다 என்ற வடிவத்தைப் பயன்படுத்தலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "저는 인도 사람이 아니에요.",
+          "romanization": "Jeoneun Indo sarami anieyo.",
+          "tamilMeaning": "நான் இந்தியர் அல்ல.",
+          "source": "textbook",
+          "sourcePage": 65
+        },
+        {
+          "korean": "그건 휴지가 아니에요.",
+          "romanization": "Geugeon hyujiga anieyo.",
+          "tamilMeaning": "அது கழிப்பறைக் காகிதம் அல்ல.",
+          "source": "textbook",
+          "sourcePage": 65
+        },
+        {
+          "korean": "가: 이건 유수프 씨 우산이에요? · 나: 아니요, 유수프 씨 우산이 아니에요.",
+          "romanization": "Ga: Igeon Yuseupeu ssi usan-ieyo? · Na: Aniyo, Yuseupeu ssi usani anieyo.",
+          "tamilMeaning": "அ: இது யூசுப்பின் குடையா? · ஆ: இல்லை, இது யூசுப்பின் குடை அல்ல.",
+          "source": "textbook",
+          "sourcePage": 65
+        },
+        {
+          "korean": "이것은 화장품이 아닙니다.",
+          "romanization": "Igeoseun hwajangpumi animnida.",
+          "tamilMeaning": "இது அழகுசாதனப் பொருள் அல்ல.",
+          "source": "textbook",
+          "sourcePage": 65
+        }
+      ],
+      "tipTamil": "아니에요 என்பது 이에요 என்பதன் மறுப்பு வடிவம். பெயர்ச்சொல்லின் 받침-ஐப் பார்த்து 이 அல்லது 가 என்பதைத் தேர்ந்தெடுக்கவும்.",
+      "sourcePages": [
+        65
+      ]
+    }
+  ],
+  "source": {
+    "file": "2.pdf (user-provided source)",
+    "pages": "Printed pages 60–69 (PDF pages 1–10)",
+    "notes": "The 27 vocabulary cards preserve the printed Korean headwords and English glosses on pages 61 and 64, with Tamil meanings kept as learner support. Vocabulary artwork is cropped from or extracted from the supplied PDF, and the ten full-page scans are retained in public/images/chapter-02/source-pages. Grammar lessons summarize 이에요/예요 (p. 62) and 이/가 아니에요 (p. 65), with printed examples cited by page; Tamil explanations are supplementary. The Chapter 2 Book sidecar transcribes and references all ten supplied pages (printed pp. 60–69). The PDF references audio tracks 33–37 but includes no playable recordings, and it supplies no answer keys; none are invented. English translations and Tamil not printed in the book are learner support, not source text.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "limitations": [
+      "The supplied PDF references audio tracks 33–37 but contains no playable recordings; generated speech is not substituted for source audio.",
+      "The supplied pages do not include answer keys for the reading, listening, grammar, matching, or speaking activities; no textbook answers are added.",
+      "Tamil translations and explanatory English not printed in the source are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "Demonstratives",
+    "Office Supplies",
+    "Daily Necessities"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch02-v001",
+      "chapter": 2,
+      "korean": "이것",
+      "romanization": "Igeot",
+      "tamilMeaning": "இது (பொருள்)",
+      "englishMeaning": "this (thing)",
+      "sourceEnglish": "this (thing)",
+      "category": "Demonstratives",
+      "image": "/images/chapter-02/demonstratives/this.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 뭐예요?",
+        "romanization": "Igeon mwoyeyo?",
+        "tamilMeaning": "இது என்ன?",
+        "englishMeaning": "What is this?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "demonstratives"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v003",
+      "chapter": 2,
+      "korean": "저것",
+      "romanization": "Jeogeot",
+      "tamilMeaning": "அங்குள்ள அது (பொருள்)",
+      "englishMeaning": "that (thing over there)",
+      "sourceEnglish": "that (thing over there)",
+      "category": "Demonstratives",
+      "image": "/images/chapter-02/demonstratives/that-over-there.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저건 뭐예요?",
+        "romanization": "Jeogeon mwoyeyo?",
+        "tamilMeaning": "அங்குள்ள அது என்ன?",
+        "englishMeaning": "What is that over there?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "demonstratives"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v002",
+      "chapter": 2,
+      "korean": "그것",
+      "romanization": "Geugeot",
+      "tamilMeaning": "அது (பொருள்)",
+      "englishMeaning": "that (thing)",
+      "sourceEnglish": "that (thing)",
+      "category": "Demonstratives",
+      "image": "/images/chapter-02/demonstratives/that.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그건 안경이에요.",
+        "romanization": "Geugeon angyeongieyo.",
+        "tamilMeaning": "அது ஒரு கண்ணாடி.",
+        "englishMeaning": "That is a pair of glasses.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "demonstratives"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v004",
+      "chapter": 2,
+      "korean": "무엇/뭐",
+      "romanization": "Mueot / mwo",
+      "tamilMeaning": "என்ன?",
+      "englishMeaning": "what",
+      "sourceEnglish": "what",
+      "category": "Demonstratives",
+      "image": "/images/chapter-02/demonstratives/what.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 뭐예요?",
+        "romanization": "Igeon mwoyeyo?",
+        "tamilMeaning": "இது என்ன?",
+        "englishMeaning": "What is this?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "demonstratives"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v005",
+      "chapter": 2,
+      "korean": "연필",
+      "romanization": "Yeonpil",
+      "tamilMeaning": "பென்சில்",
+      "englishMeaning": "pencil",
+      "sourceEnglish": "pencil",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/pencil.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "연필입니다.",
+        "romanization": "Yeonpilimnida.",
+        "tamilMeaning": "இது ஒரு பென்சில்.",
+        "englishMeaning": "It's a pencil.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v006",
+      "chapter": 2,
+      "korean": "볼펜",
+      "romanization": "Bolpen",
+      "tamilMeaning": "பால்பாயிண்ட் பேனா",
+      "englishMeaning": "ballpoint pen",
+      "sourceEnglish": "(ballpoint) pen",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/ballpoint-pen.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 볼펜이에요.",
+        "romanization": "Ne, bolpenieyo.",
+        "tamilMeaning": "ஆம், இது ஒரு பால்பாயிண்ட் பேனா.",
+        "englishMeaning": "Yes, it's a ballpoint pen.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v007",
+      "chapter": 2,
+      "korean": "가위",
+      "romanization": "Gawi",
+      "tamilMeaning": "கத்தரிக்கோல்",
+      "englishMeaning": "scissors",
+      "sourceEnglish": "scissors",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/scissors.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가: 이건 가위예요?",
+        "romanization": "Ga: Igeon gawiyeyo?",
+        "tamilMeaning": "அ: இது கத்தரிக்கோலா?",
+        "englishMeaning": "A: Is this a pair of scissors?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v008",
+      "chapter": 2,
+      "korean": "칼",
+      "romanization": "Kal",
+      "tamilMeaning": "கட்டர் கத்தி",
+      "englishMeaning": "box cutter",
+      "sourceEnglish": "boxcutter",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/boxcutter.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 칼이에요.",
+        "romanization": "Igeon karieyo.",
+        "tamilMeaning": "இது ஒரு கட்டர் கத்தி.",
+        "englishMeaning": "This is a box cutter.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v009",
+      "chapter": 2,
+      "korean": "시계",
+      "romanization": "Sigye",
+      "tamilMeaning": "கடிகாரம்",
+      "englishMeaning": "clock; watch",
+      "sourceEnglish": "clock/watch",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/clock.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시계예요.",
+        "romanization": "Sigyeyeyo.",
+        "tamilMeaning": "இது ஒரு கடிகாரம்.",
+        "englishMeaning": "It's a clock.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v010",
+      "chapter": 2,
+      "korean": "달력",
+      "romanization": "Dallyeok",
+      "tamilMeaning": "நாட்காட்டி",
+      "englishMeaning": "calendar",
+      "sourceEnglish": "calendar",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/calendar.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "달력이에요.",
+        "romanization": "Dallyeogieyo.",
+        "tamilMeaning": "இது ஒரு நாட்காட்டி.",
+        "englishMeaning": "It's a calendar.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v011",
+      "chapter": 2,
+      "korean": "컴퓨터",
+      "romanization": "Keompyuteo",
+      "tamilMeaning": "கணினி",
+      "englishMeaning": "computer",
+      "sourceEnglish": "computer",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/computer.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저건 컴퓨터예요.",
+        "romanization": "Jeogeon keompyuteoyeyo.",
+        "tamilMeaning": "அங்குள்ளது ஒரு கணினி.",
+        "englishMeaning": "That over there is a computer.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v012",
+      "chapter": 2,
+      "korean": "안경",
+      "romanization": "Angyeong",
+      "tamilMeaning": "கண்ணாடி",
+      "englishMeaning": "glasses",
+      "sourceEnglish": "glasses",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/glasses.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그건 안경이에요.",
+        "romanization": "Geugeon angyeongieyo.",
+        "tamilMeaning": "அது ஒரு கண்ணாடி.",
+        "englishMeaning": "That is a pair of glasses.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v013",
+      "chapter": 2,
+      "korean": "휴대폰/휴대 전화",
+      "romanization": "Hyudaepon / hyudae jeonhwa",
+      "tamilMeaning": "கைப்பேசி",
+      "englishMeaning": "cell phone",
+      "sourceEnglish": "cell phone",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/cell-phone.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이게 휴대폰이에요.",
+        "romanization": "Ige hyudaeponieyo.",
+        "tamilMeaning": "இதுதான் கைப்பேசி.",
+        "englishMeaning": "This is a cell phone.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v014",
+      "chapter": 2,
+      "korean": "계산기",
+      "romanization": "Gyesangi",
+      "tamilMeaning": "கணக்குப்பொறி",
+      "englishMeaning": "calculator",
+      "sourceEnglish": "calculator",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/calculator.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 계산기예요.",
+        "romanization": "Igeon gyesangiyeyo.",
+        "tamilMeaning": "இது ஒரு கணக்குப்பொறி.",
+        "englishMeaning": "This is a calculator.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v015",
+      "chapter": 2,
+      "korean": "컵",
+      "romanization": "Keop",
+      "tamilMeaning": "கோப்பை",
+      "englishMeaning": "cup",
+      "sourceEnglish": "cup",
+      "category": "Office Supplies",
+      "image": "/images/chapter-02/office-supplies/cup.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저건 컵이에요.",
+        "romanization": "Jeogeon keobieyo.",
+        "tamilMeaning": "அங்குள்ளது ஒரு கோப்பை.",
+        "englishMeaning": "That over there is a cup.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "office-supplies"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 61
+    },
+    {
+      "id": "ch02-v016",
+      "chapter": 2,
+      "korean": "휴지",
+      "romanization": "Hyuji",
+      "tamilMeaning": "கழிப்பறைக் காகிதம்",
+      "englishMeaning": "toilet paper",
+      "sourceEnglish": "toilet paper",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/toilet-paper.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그건 휴지가 아니에요.",
+        "romanization": "Geugeon hyujiga anieyo.",
+        "tamilMeaning": "அது கழிப்பறைக் காகிதம் அல்ல.",
+        "englishMeaning": "That isn't toilet paper.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v017",
+      "chapter": 2,
+      "korean": "가족사진",
+      "romanization": "Gajok sajin",
+      "tamilMeaning": "குடும்பப் புகைப்படம்",
+      "englishMeaning": "family picture",
+      "sourceEnglish": "family picture",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/family-picture.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마두 씨의 가족사진이에요.",
+        "romanization": "Madu ssie gajoksajinieyo.",
+        "tamilMeaning": "அது மாதுவின் குடும்பப் படம்.",
+        "englishMeaning": "It's Madhu's family picture.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v018",
+      "chapter": 2,
+      "korean": "여권",
+      "romanization": "Yeogwon",
+      "tamilMeaning": "கடவுச்சீட்டு",
+      "englishMeaning": "passport",
+      "sourceEnglish": "passport",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/passport.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 여권이에요.",
+        "romanization": "Igeon yeogwonieyo.",
+        "tamilMeaning": "இது ஒரு கடவுச்சீட்டு.",
+        "englishMeaning": "This is a passport.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v019",
+      "chapter": 2,
+      "korean": "지갑",
+      "romanization": "Jigap",
+      "tamilMeaning": "பணப்பை",
+      "englishMeaning": "wallet",
+      "sourceEnglish": "wallet",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/wallet.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "열쇠하고 지갑이 있어요.",
+        "romanization": "Yeolsoe-hago jigabi isseoyo.",
+        "tamilMeaning": "அங்கே ஒரு சாவியும் பணப்பையும் இருக்கின்றன.",
+        "englishMeaning": "There is a key and a wallet.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v020",
+      "chapter": 2,
+      "korean": "열쇠",
+      "romanization": "Yeolsoe",
+      "tamilMeaning": "சாவி",
+      "englishMeaning": "key",
+      "sourceEnglish": "key",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/key.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그건 제 열쇠예요.",
+        "romanization": "Geugeon je yeolsoeyeyo.",
+        "tamilMeaning": "அது என் சாவி.",
+        "englishMeaning": "That's my key.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v021",
+      "chapter": 2,
+      "korean": "가방",
+      "romanization": "Gabang",
+      "tamilMeaning": "பை",
+      "englishMeaning": "bag",
+      "sourceEnglish": "bag",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/bag.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아궁 씨, 이건 마두 씨의 가방이에요?",
+        "romanization": "Agung ssi, igeon Madu ssie gabangieyo?",
+        "tamilMeaning": "அகுங், இது மாதுவின் பையா?",
+        "englishMeaning": "Agung, is this Madhu's bag?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v022",
+      "chapter": 2,
+      "korean": "우산",
+      "romanization": "Usan",
+      "tamilMeaning": "குடை",
+      "englishMeaning": "umbrella",
+      "sourceEnglish": "umbrella",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/umbrella.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 유수프 씨 우산이에요?",
+        "romanization": "Igeon Yuseupeu ssi usan-ieyo?",
+        "tamilMeaning": "இது யூசுப்பின் குடையா?",
+        "englishMeaning": "Is this Yusuf's umbrella?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v023",
+      "chapter": 2,
+      "korean": "화장품",
+      "romanization": "Hwajangpum",
+      "tamilMeaning": "அழகுசாதனப் பொருட்கள் (தோல் பராமரிப்பு)",
+      "englishMeaning": "cosmetics; skin-care products",
+      "sourceEnglish": "cosmetics (skin care)",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/cosmetics.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가: 이건 화장품이에요?",
+        "romanization": "Ga: Igeon hwajangpumieyo?",
+        "tamilMeaning": "அ: இது அழகுசாதனப் பொருளா?",
+        "englishMeaning": "A: Are these cosmetics?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v024",
+      "chapter": 2,
+      "korean": "거울",
+      "romanization": "Geoul",
+      "tamilMeaning": "கண்ணாடி",
+      "englishMeaning": "mirror",
+      "sourceEnglish": "mirror",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/mirror.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 거울이에요.",
+        "romanization": "Igeon geourieyo.",
+        "tamilMeaning": "இது ஒரு முகம்பார்க்கும் கண்ணாடி.",
+        "englishMeaning": "This is a mirror.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v025",
+      "chapter": 2,
+      "korean": "빗",
+      "romanization": "Bit",
+      "tamilMeaning": "சீப்பு",
+      "englishMeaning": "brush; comb",
+      "sourceEnglish": "brush",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/brush.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빗이에요.",
+        "romanization": "Bisieyo.",
+        "tamilMeaning": "இது ஒரு சீப்பு.",
+        "englishMeaning": "It's a hairbrush/comb.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v026",
+      "chapter": 2,
+      "korean": "베개",
+      "romanization": "Begae",
+      "tamilMeaning": "தலையணை",
+      "englishMeaning": "pillow",
+      "sourceEnglish": "pillow",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/pillow.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "베개예요?",
+        "romanization": "Begaeyeyo?",
+        "tamilMeaning": "இது தலையணையா?",
+        "englishMeaning": "Is it a pillow?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    },
+    {
+      "id": "ch02-v027",
+      "chapter": 2,
+      "korean": "이불",
+      "romanization": "Ibul",
+      "tamilMeaning": "போர்வை",
+      "englishMeaning": "blanket",
+      "sourceEnglish": "blanket",
+      "category": "Daily Necessities",
+      "image": "/images/chapter-02/daily-necessities/blanket.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그건 이불이에요.",
+        "romanization": "Geugeon iburieyo.",
+        "tamilMeaning": "அது ஒரு போர்வை.",
+        "englishMeaning": "That is a blanket.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-02",
+        "daily-necessities"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 64
+    }
+  ]
+}

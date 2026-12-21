@@ -1,0 +1,1900 @@
+{
+  "chapter": 2,
+  "sourceFile": "2.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed in printed order (pages 60–69). The page scans retain the original layouts and illustrations. Printed English is recorded as source text; English and Tamil added for learners are labeled as support, not textbook text.",
+  "limitations": [
+    "The PDF references audio tracks 33–37 but includes no playable recordings. Original recordings are marked unavailable; no generated speech is presented as source audio.",
+    "The supplied pages do not include answer keys for reading, listening, matching, grammar, or speaking activities. No textbook answers are added.",
+    "Tamil translations and English explanations not printed in the source are supplementary learner support."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 60,
+      "title": {
+        "korean": "생활용품",
+        "sourceEnglish": "Daily Necessities"
+      },
+      "image": "/images/chapter-02/source-pages/page-60.webp",
+      "verification": "verified",
+      "verificationNote": "Chapter title, opening picture dialogue, topic overview, and both learning objectives visually checked against the supplied scan.",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "생활용품",
+            "sourceEnglish": "Daily Necessities"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 60,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "이건 뭐예요?",
+              "learnerEnglish": "What is this?",
+              "learnerTamil": "இது என்ன?"
+            },
+            {
+              "korean": "시계예요.",
+              "learnerEnglish": "It's a clock.",
+              "learnerTamil": "இது ஒரு கடிகாரம்."
+            },
+            {
+              "korean": "문법",
+              "sourceEnglish": "GRAMMAR"
+            },
+            {
+              "korean": "이에요/예요 · 이/가 아니에요"
+            },
+            {
+              "korean": "어휘",
+              "sourceEnglish": "VOCABULARY"
+            },
+            {
+              "korean": "사무실 물건",
+              "sourceEnglish": "Office Supplies"
+            },
+            {
+              "korean": "생활용품",
+              "sourceEnglish": "Daily Necessities"
+            },
+            {
+              "korean": "문화와 정보",
+              "sourceEnglish": "CULTURE & INFORMATION"
+            },
+            {
+              "korean": "한국에서 알뜰하게 생활용품을 구입하는 팁",
+              "sourceEnglish": "Tips for Buying Daily Necessities Cheaply in Korea"
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 60,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "물건의 이름을 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer the names of objects.",
+              "learnerTamil": "பொருட்களின் பெயர்களைக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "지시어로 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions using demonstratives.",
+              "learnerTamil": "சுட்டுச் சொற்களைப் பயன்படுத்திக் கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 61,
+      "title": {
+        "korean": "사무실 물건",
+        "sourceEnglish": "Office Supplies"
+      },
+      "image": "/images/chapter-02/source-pages/page-61.webp",
+      "verification": "verified",
+      "verificationNote": "The four demonstrative picture labels, all eleven office-supply headwords and English glosses, and the matching prompt and label order visually checked.",
+      "blocks": [
+        {
+          "id": "demonstratives",
+          "kind": "related-words",
+          "title": {
+            "korean": "지시어",
+            "learnerEnglish": "Demonstratives"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch02-v001",
+            "ch02-v002",
+            "ch02-v003",
+            "ch02-v004"
+          ]
+        },
+        {
+          "id": "office-supplies",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 1 · 사무실 물건",
+            "sourceEnglish": "VOCABULARY 1 · Office Supplies"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch02-v005",
+            "ch02-v006",
+            "ch02-v007",
+            "ch02-v008",
+            "ch02-v009",
+            "ch02-v010",
+            "ch02-v011",
+            "ch02-v012",
+            "ch02-v013",
+            "ch02-v014",
+            "ch02-v015"
+          ]
+        },
+        {
+          "id": "office-supplies-matching",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "office-supplies-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "office-supply-match",
+                  "prompt": {
+                    "korean": "관계있는 것끼리 연결하세요."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "(1) 컴퓨터 · (2) 볼펜 · (3) 달력 · (4) 안경",
+                  "learnerEnglish": "Numbered pictures: (1) computer · (2) ballpoint pen · (3) calendar · (4) glasses",
+                  "learnerTamil": "எண் குறிப்பிடப்பட்ட படங்கள்: (1) கணினி · (2) பால்பாயிண்ட் பேனா · (3) நாட்காட்டி · (4) கண்ணாடி"
+                },
+                {
+                  "korean": "달력 · 안경 · 볼펜 · 컴퓨터",
+                  "learnerEnglish": "Printed labels, in source order: calendar · glasses · ballpoint pen · computer",
+                  "learnerTamil": "அச்சிடப்பட்ட சொல் வரிசை: நாட்காட்டி · கண்ணாடி · பால்பாயிண்ட் பேனா · கணினி"
+                }
+              ],
+              "note": "The textbook shows four numbered pictures and four labels without completed connecting lines. The labels are transcribed in their printed order, not as a matching key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 62,
+      "title": {
+        "korean": "이에요/예요",
+        "sourceEnglish": "GRAMMAR 1"
+      },
+      "image": "/images/chapter-02/source-pages/page-62.webp",
+      "verification": "verified",
+      "verificationNote": "The 이에요/예요 rule, batchim table, formality tip, examples, four blank conversation prompts, and pictured speaking model visually checked.",
+      "blocks": [
+        {
+          "id": "grammar-ieyo-yeyo",
+          "kind": "grammar",
+          "title": {
+            "korean": "이에요/예요"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘이에요/예요’는 주어의 속성을 나타내는 명사와 결합하여, 비격식적 상황에서 듣는 사람을 높여 말하는 문장의 서술어가 된다. 주어의 속성에 대하여 물을 때는 ‘이에요/예요?’를 사용하고 문장의 끝 부분을 올려 발음한다.",
+              "sourceEnglish": "‘이에요/예요’ is combined with a noun that expresses the attribute of the subject and functions as the predicate in a sentence where the speaker elevates the listener in an informal setting. When asking about the subject’s attribute, ‘이에요/예요?’ is used, and the end of the sentence is pronounced with rising intonation.",
+              "learnerTamil": "‘이에요/예요’ என்பது பொருளின் பண்பைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேர்ந்து, முறைசாராத சூழலில் மரியாதையுடன் கூறும் வாக்கியத்தின் பயனிலையாக அமைகிறது. பண்பைக் கேட்கவும் இதே வடிவத்தைப் பயன்படுத்தி வாக்கியத்தின் இறுதியில் குரலை உயர்த்துங்கள்."
+            },
+            {
+              "korean": "받침 ○ · 이에요 · 컵 → 컵이에요",
+              "learnerEnglish": "With a final consonant (받침): 이에요 · 컵 → 컵이에요.",
+              "learnerTamil": "இறுதி மெய் (받침) இருந்தால் 이에요: 컵 → 컵이에요."
+            },
+            {
+              "korean": "받침 × · 예요 · 시계 → 시계예요",
+              "learnerEnglish": "Without a final consonant: 예요 · 시계 → 시계예요.",
+              "learnerTamil": "இறுதி மெய் (받침) இல்லாவிட்டால் 예요: 시계 → 시계예요."
+            },
+            {
+              "korean": "‘이에요/예요’는 격식을 차리지 않아도 되는 상황에서 친근하게 말할 때 사용한다. ‘입니다’는 회의나 발표와 같이 공식적인 자리에서 예의를 갖추고 말할 때 사용한다.",
+              "sourceEnglish": "‘이에요/예요’ is used in friendly, informal situations. ‘입니다’ is used in formal situations like meetings or presentations.",
+              "learnerTamil": "‘이에요/예요’ நட்பான, முறைசாராத சூழல்களில் பயன்படும். கூட்டம் அல்லது விளக்கவுரை போன்ற முறையான சூழல்களில் ‘입니다’ பயன்படும்."
+            },
+            {
+              "korean": "예 프엉 씨는 베트남 사람입니다.",
+              "learnerEnglish": "For example: Phuong is Vietnamese.",
+              "learnerTamil": "எடுத்துக்காட்டு: ஃபுவோங் வியட்நாமைச் சேர்ந்தவர்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "이건 계산기예요.",
+              "learnerEnglish": "This is a calculator.",
+              "learnerTamil": "இது ஒரு கணக்குப்பொறி."
+            },
+            {
+              "korean": "그건 안경이에요.",
+              "learnerEnglish": "That is a pair of glasses.",
+              "learnerTamil": "அது ஒரு கண்ணாடி."
+            },
+            {
+              "korean": "가: 어느 나라 사람이에요?",
+              "learnerEnglish": "A: Which country are you from?",
+              "learnerTamil": "அ: நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?"
+            },
+            {
+              "korean": "나: 베트남 사람이에요.",
+              "learnerEnglish": "B: I am from Vietnam.",
+              "learnerTamil": "ஆ: நான் வியட்நாமைச் சேர்ந்தவன் / சேர்ந்தவள்."
+            }
+          ]
+        },
+        {
+          "id": "complete-ieyo-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "complete-ieyo-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "ieyo-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 이건 휴대폰이에요? · 나: 네, __________.",
+                    "learnerEnglish": "(1) A: Is this a cell phone? · B: Yes, __________.",
+                    "learnerTamil": "(1) அ: இது கைப்பேசியா? · ஆ: ஆம், __________."
+                  }
+                },
+                {
+                  "id": "ieyo-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 태국 사람이에요? · 나: 네, __________.",
+                    "learnerEnglish": "(2) A: Are you Thai? · B: Yes, __________.",
+                    "learnerTamil": "(2) அ: நீங்கள் தாய்லாந்தைச் சேர்ந்தவரா? · ஆ: ஆம், __________."
+                  }
+                },
+                {
+                  "id": "ieyo-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 이건 가위예요? · 나: 아니요, __________.",
+                    "learnerEnglish": "(3) A: Is this a pair of scissors? · B: No, __________.",
+                    "learnerTamil": "(3) அ: இது கத்தரிக்கோலா? · ஆ: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "ieyo-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 요리사예요? · 나: 아니요, __________.",
+                    "learnerEnglish": "(4) A: Are you a cook? · B: No, __________.",
+                    "learnerTamil": "(4) அ: நீங்கள் சமையல்காரரா? · ஆ: இல்லை, __________."
+                  }
+                }
+              ],
+              "note": "The response lines are blank in the source; no answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "picture-speaking-ieyo",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이건 뭐예요?",
+              "learnerEnglish": "A: What is this?",
+              "learnerTamil": "அ: இது என்ன?"
+            },
+            {
+              "korean": "나: 계산기예요.",
+              "learnerEnglish": "B: It is a calculator.",
+              "learnerTamil": "ஆ: இது ஒரு கணக்குப்பொறி."
+            },
+            {
+              "korean": "가: 이건 볼펜이에요?",
+              "learnerEnglish": "A: Is this a ballpoint pen?",
+              "learnerTamil": "அ: இது பால்பாயிண்ட் பேனாவா?"
+            },
+            {
+              "korean": "나: 네, 볼펜이에요.",
+              "learnerEnglish": "B: Yes, it is a ballpoint pen.",
+              "learnerTamil": "ஆ: ஆம், இது பால்பாயிண்ட் பேனா."
+            }
+          ],
+          "activities": [
+            {
+              "id": "picture-speaking-ieyo",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "note": "The example dialogue is printed; the source illustration supplies the remaining objects as speaking prompts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 63,
+      "title": {
+        "korean": "대화 · 발음",
+        "sourceEnglish": "CONVERSATION · PRONUNCIATION"
+      },
+      "image": "/images/chapter-02/source-pages/page-63.webp",
+      "verification": "verified",
+      "verificationNote": "Conversation 1, answer-me questions, demonstrative-contraction tip, guided speaking prompt/model, and the vowel pronunciation note and examples visually checked.",
+      "blocks": [
+        {
+          "id": "conversation-demonstratives",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 33,
+            "status": "unavailable",
+            "note": "Track 33 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "유진 씨, 이건 뭐예요?",
+                  "sourceEnglish": "Yujin, what is this?",
+                  "learnerTamil": "யூஜின், இது என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "유진",
+              "speakerEnglish": "Yujin",
+              "lines": [
+                {
+                  "korean": "달력이에요.",
+                  "sourceEnglish": "It’s a calendar.",
+                  "learnerTamil": "இது ஒரு நாட்காட்டி."
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "저건 뭐예요?",
+                  "sourceEnglish": "What is that?",
+                  "learnerTamil": "அங்குள்ளது என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "유진",
+              "speakerEnglish": "Yujin",
+              "lines": [
+                {
+                  "korean": "아, 저건 시계예요.",
+                  "sourceEnglish": "Oh, that’s a clock.",
+                  "learnerTamil": "ஆ, அங்குள்ளது ஒரு கடிகாரம்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-me-demonstratives",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-me-demonstratives",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "demonstrative-answer-1",
+                  "prompt": {
+                    "korean": "① 이건 달력이에요?",
+                    "learnerEnglish": "① Is this a calendar?",
+                    "learnerTamil": "① இது நாட்காட்டியா?"
+                  }
+                },
+                {
+                  "id": "demonstrative-answer-2",
+                  "prompt": {
+                    "korean": "② 저건 뭐예요?",
+                    "learnerEnglish": "② What is that over there?",
+                    "learnerTamil": "② அங்குள்ளது என்ன?"
+                  }
+                }
+              ],
+              "note": "The source prints the questions but no separate answer key."
+            }
+          ]
+        },
+        {
+          "id": "demonstrative-contractions",
+          "kind": "grammar",
+          "title": {
+            "korean": "이건, 그건, 저건",
+            "learnerEnglish": "Demonstrative contractions"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘이것, 그것, 저것’이 ‘은/는’, ‘이/가’와 결합하는 경우, 쓸 때는 원래 형태로 쓰지만, 말할 때는 아래와 같은 줄임말을 주로 사용한다.",
+              "sourceEnglish": "When ‘이것, 그것, 저것’ combine with ‘은/는, 이/가’, they are written in their original form, but in speech the following shortened forms are commonly used.",
+              "learnerTamil": "‘이것, 그것, 저것’ என்பவை ‘은/는’, ‘이/가’ உடன் சேரும்போது எழுதுகையில் முழு வடிவம் பயன்படுத்தப்படுகிறது; பேசும்போது கீழே உள்ள சுருக்கமான வடிவங்கள் பொதுவாகப் பயன்படுகின்றன."
+            },
+            {
+              "korean": "이것은 → 이건 · 이것이 → 이게 · 그것은 → 그건 · 그것이 → 그게 · 저것은 → 저건 · 저것이 → 저게",
+              "learnerEnglish": "이것은 → 이건 · 이것이 → 이게 · 그것은 → 그건 · 그것이 → 그게 · 저것은 → 저건 · 저것이 → 저게",
+              "learnerTamil": "இவற்றின் பேசும் வழக்குச் சுருக்கங்கள்: 이것은 → 이건, 이것이 → 이게; 그것은 → 그건, 그것이 → 그게; 저것은 → 저건, 저것이 → 저게."
+            },
+            {
+              "korean": "예 이게 휴대폰이에요.",
+              "learnerEnglish": "For example: This is a cell phone.",
+              "learnerTamil": "எடுத்துக்காட்டு: இது ஒரு கைப்பேசி."
+            }
+          ]
+        },
+        {
+          "id": "guided-speaking-demonstratives",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이건 뭐예요?",
+              "learnerEnglish": "A: What is this?",
+              "learnerTamil": "அ: இது என்ன?"
+            },
+            {
+              "korean": "나: 이건 안경이에요.",
+              "learnerEnglish": "B: These are glasses.",
+              "learnerTamil": "ஆ: இது ஒரு கண்ணாடி."
+            },
+            {
+              "korean": "저건 뭐예요?",
+              "learnerEnglish": "What is that over there?",
+              "learnerTamil": "அங்குள்ளது என்ன?"
+            },
+            {
+              "korean": "가: 저건 컵이에요.",
+              "learnerEnglish": "A: That is a cup.",
+              "learnerTamil": "அ: அங்குள்ளது ஒரு கோப்பை."
+            }
+          ],
+          "activities": [
+            {
+              "id": "guided-speaking-demonstratives",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "이건 · 안경 · 저건 · 컵",
+                  "learnerEnglish": "this · glasses · that over there · cup",
+                  "learnerTamil": "இது · கண்ணாடி · அங்குள்ளது · கோப்பை"
+                },
+                {
+                  "korean": "저건 · 컴퓨터 · 이건 · 계산기",
+                  "learnerEnglish": "that over there · computer · this · calculator",
+                  "learnerTamil": "அங்குள்ளது · கணினி · இது · கணக்குப்பொறி"
+                }
+              ],
+              "note": "The word groups are printed prompts; only the glasses/cup dialogue is completed as a model."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-u-eu",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 34,
+            "status": "unavailable",
+            "note": "Track 34 is referenced for pronunciation, but the supplied PDF includes no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅜ’는 입술을 둥글게 하여 발음하고, ‘ㅡ’는 입술을 평평하게 펴서 발음한다.",
+              "sourceEnglish": "The vowel ‘ㅜ’ is pronounced with the lips rounded, and ‘ㅡ’ is pronounced with the lips spread flat.",
+              "learnerTamil": "‘ㅜ’ ஒலிக்கும்போது உதடுகளைக் குவிக்கவும்; ‘ㅡ’ ஒலிக்கும்போது உதடுகளைத் தட்டையாக விரிக்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 우 : 으",
+              "learnerEnglish": "(1) u : eu",
+              "learnerTamil": "(1) உ : எ (கொரிய உயிரொலி வேறுபாடு)"
+            },
+            {
+              "korean": "(2) 구름 : 그네, 구두 : 그림",
+              "learnerEnglish": "(2) cloud : swing, shoes : picture",
+              "learnerTamil": "(2) மேகம் : ஊஞ்சல், காலணி : படம்"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 64,
+      "title": {
+        "korean": "생활용품",
+        "sourceEnglish": "VOCABULARY 2 · Daily Necessities"
+      },
+      "image": "/images/chapter-02/source-pages/page-64.webp",
+      "verification": "verified",
+      "verificationNote": "All twelve daily-necessities labels and printed English glosses, the worked cosmetics example, and six unfinished picture prompts visually checked.",
+      "blocks": [
+        {
+          "id": "daily-necessities-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "어휘 2 · 생활용품",
+            "sourceEnglish": "VOCABULARY 2 · Daily Necessities"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 64,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch02-v016",
+            "ch02-v017",
+            "ch02-v018",
+            "ch02-v019",
+            "ch02-v020",
+            "ch02-v021",
+            "ch02-v022",
+            "ch02-v023",
+            "ch02-v024",
+            "ch02-v025",
+            "ch02-v026",
+            "ch02-v027"
+          ]
+        },
+        {
+          "id": "picture-conversations-daily-necessities",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 64,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이건 뭐예요?",
+              "learnerEnglish": "A: What is this?",
+              "learnerTamil": "அ: இது என்ன?"
+            },
+            {
+              "korean": "나: 화장품이에요.",
+              "learnerEnglish": "B: They are cosmetics.",
+              "learnerTamil": "ஆ: இவை அழகுசாதனப் பொருட்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "picture-conversations-daily-necessities",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "daily-object-1",
+                  "prompt": {
+                    "korean": "(1) 가: 이건 뭐예요? · 나: __________.",
+                    "learnerEnglish": "(1) A: What is this? · B: __________.",
+                    "learnerTamil": "(1) அ: இது என்ன? · ஆ: __________."
+                  }
+                },
+                {
+                  "id": "daily-object-2",
+                  "prompt": {
+                    "korean": "(2) 가: 이건 뭐예요? · 나: __________.",
+                    "learnerEnglish": "(2) A: What is this? · B: __________.",
+                    "learnerTamil": "(2) அ: இது என்ன? · ஆ: __________."
+                  }
+                },
+                {
+                  "id": "daily-object-3",
+                  "prompt": {
+                    "korean": "(3) 가: 이건 가족사진이에요? · 나: 아니요, __________.",
+                    "learnerEnglish": "(3) A: Is this a family picture? · B: No, __________.",
+                    "learnerTamil": "(3) அ: இது குடும்பப் படமா? · ஆ: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "daily-object-4",
+                  "prompt": {
+                    "korean": "(4) 가: 이건 이불이에요? · 나: 아니요, __________.",
+                    "learnerEnglish": "(4) A: Is this a blanket? · B: No, __________.",
+                    "learnerTamil": "(4) அ: இது போர்வையா? · ஆ: இல்லை, __________."
+                  }
+                },
+                {
+                  "id": "daily-object-5",
+                  "prompt": {
+                    "korean": "(5) 가: 이건 뭐예요? · 나: __________.",
+                    "learnerEnglish": "(5) A: What is this? · B: __________.",
+                    "learnerTamil": "(5) அ: இது என்ன? · ஆ: __________."
+                  }
+                },
+                {
+                  "id": "daily-object-6",
+                  "prompt": {
+                    "korean": "(6) 가: 이건 컴퓨터예요? · 나: 아니요, __________.",
+                    "learnerEnglish": "(6) A: Is this a computer? · B: No, __________.",
+                    "learnerTamil": "(6) அ: இது கணினியா? · ஆ: இல்லை, __________."
+                  }
+                }
+              ],
+              "note": "The source gives object pictures and blank response lines. The responses are not completed in the supplied page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 65,
+      "title": {
+        "korean": "이/가 아니에요",
+        "sourceEnglish": "GRAMMAR 2"
+      },
+      "image": "/images/chapter-02/source-pages/page-65.webp",
+      "verification": "verified",
+      "verificationNote": "The negative noun rule and batchim table, formal-style tip, examples, four unfinished sentence transformations, and three speaking prompts visually checked.",
+      "blocks": [
+        {
+          "id": "grammar-i-ga-anio",
+          "kind": "grammar",
+          "title": {
+            "korean": "이/가 아니에요"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 65,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘이/가 아니에요’는 주어의 속성을 나타내는 명사와 결합하여 그 속성이 사실이 아님을 나타낸다.",
+              "sourceEnglish": "‘이/가 아니에요’ combines with a noun that shows that an attribute of the subject is not true.",
+              "learnerTamil": "‘이/가 아니에요’ என்பது பொருளின் பண்பைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேர்ந்து, அந்தப் பண்பு உண்மையல்ல என்பதைக் காட்டுகிறது."
+            },
+            {
+              "korean": "받침 ○ · 이 아니에요 · 지갑 → 지갑이 아니에요",
+              "learnerEnglish": "With a final consonant (받침): 이 아니에요 · 지갑 → 지갑이 아니에요.",
+              "learnerTamil": "இறுதி மெய் (받침) இருந்தால் 이 아니에요: 지갑 → 지갑이 아니에요."
+            },
+            {
+              "korean": "받침 × · 가 아니에요 · 의사 → 의사가 아니에요",
+              "learnerEnglish": "Without a final consonant: 가 아니에요 · 의사 → 의사가 아니에요.",
+              "learnerTamil": "இறுதி மெய் (받침) இல்லாவிட்டால் 가 아니에요: 의사 → 의사가 아니에요."
+            },
+            {
+              "korean": "‘아니에요’는 ‘이에요’의 부정 표현이다. ‘이/가 아니에요’는 격식적인 상황에서는 ‘이/가 아닙니다’로 사용된다.",
+              "sourceEnglish": "‘아니에요’ is the negative form of ‘이에요’. In formal situations ‘이/가 아닙니다’ is used.",
+              "learnerTamil": "‘아니에요’ என்பது ‘이에요’ என்பதன் மறுப்பு வடிவம். முறையான சூழலில் ‘이/가 아닙니다’ பயன்படுத்தப்படுகிறது."
+            },
+            {
+              "korean": "예 이것은 화장품이 아닙니다.",
+              "learnerEnglish": "For example: This is not cosmetics.",
+              "learnerTamil": "எடுத்துக்காட்டு: இது அழகுசாதனப் பொருள் அல்ல."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "저는 인도 사람이 아니에요.",
+              "learnerEnglish": "I am not Indian.",
+              "learnerTamil": "நான் இந்தியர் அல்ல."
+            },
+            {
+              "korean": "그건 휴지가 아니에요.",
+              "learnerEnglish": "That is not toilet paper.",
+              "learnerTamil": "அது கழிப்பறைக் காகிதம் அல்ல."
+            },
+            {
+              "korean": "가: 이건 유수프 씨 우산이에요?",
+              "learnerEnglish": "A: Is this Yusuf’s umbrella?",
+              "learnerTamil": "அ: இது யூசுப்பின் குடையா?"
+            },
+            {
+              "korean": "나: 아니요, 유수프 씨 우산이 아니에요.",
+              "learnerEnglish": "B: No, it is not Yusuf’s umbrella.",
+              "learnerTamil": "ஆ: இல்லை, இது யூசுப்பின் குடை அல்ல."
+            }
+          ]
+        },
+        {
+          "id": "negative-sentence-writing",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 65,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "이것 ≠ 열쇠 → 이것은 열쇠가 아니에요.",
+              "learnerEnglish": "This is not a key.",
+              "learnerTamil": "இது சாவி அல்ல."
+            }
+          ],
+          "activities": [
+            {
+              "id": "negative-sentence-writing",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "negative-writing-1",
+                  "prompt": {
+                    "korean": "(1) 이것 ≠ 가방 → 이것은 ____________________.",
+                    "learnerEnglish": "(1) This is not a bag. Complete the Korean sentence.",
+                    "learnerTamil": "(1) இது பை அல்ல. கொரிய வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  }
+                },
+                {
+                  "id": "negative-writing-2",
+                  "prompt": {
+                    "korean": "(2) 그것 ≠ 휴지 → 그것은 ____________________.",
+                    "learnerEnglish": "(2) That is not toilet paper. Complete the Korean sentence.",
+                    "learnerTamil": "(2) அது கழிப்பறைக் காகிதம் அல்ல. கொரிய வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  }
+                },
+                {
+                  "id": "negative-writing-3",
+                  "prompt": {
+                    "korean": "(3) 다라 씨 ≠ 목수 → 다라 씨는 ____________________.",
+                    "learnerEnglish": "(3) Dara is not a carpenter. Complete the Korean sentence.",
+                    "learnerTamil": "(3) தாரா ஒரு தச்சர் அல்ல. கொரிய வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  }
+                },
+                {
+                  "id": "negative-writing-4",
+                  "prompt": {
+                    "korean": "(4) 저 ≠ 미얀마 사람 → 저는 ____________________.",
+                    "learnerEnglish": "(4) I am not from Myanmar. Complete the Korean sentence.",
+                    "learnerTamil": "(4) நான் மியான்மரைச் சேர்ந்தவர் அல்ல. கொரிய வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  }
+                }
+              ],
+              "note": "Only the source model is completed. The four exercise responses are left blank."
+            }
+          ]
+        },
+        {
+          "id": "negative-identification-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 65,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 달력이에요?",
+              "learnerEnglish": "A: Is it a calendar?",
+              "learnerTamil": "அ: இது நாட்காட்டியா?"
+            },
+            {
+              "korean": "나: 아니요, 달력이 아니에요. 가족사진이에요.",
+              "learnerEnglish": "B: No, it is not a calendar. It is a family picture.",
+              "learnerTamil": "ஆ: இல்லை, இது நாட்காட்டி அல்ல. இது குடும்பப் படம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "negative-identification-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 컵이에요?",
+                  "learnerEnglish": "(1) Is it a cup?",
+                  "learnerTamil": "(1) இது கோப்பையா?"
+                },
+                {
+                  "korean": "(2) 베개예요?",
+                  "learnerEnglish": "(2) Is it a pillow?",
+                  "learnerTamil": "(2) இது தலையணையா?"
+                },
+                {
+                  "korean": "(3) 경찰관이에요?",
+                  "learnerEnglish": "(3) Is it a police officer?",
+                  "learnerTamil": "(3) இவர் காவல்துறை அதிகாரியா?"
+                }
+              ],
+              "note": "The three pictures/questions are speaking prompts; no responses are printed for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 66,
+      "title": {
+        "korean": "대화 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION · USEFUL EXPRESSION"
+      },
+      "image": "/images/chapter-02/source-pages/page-66.webp",
+      "verification": "verified",
+      "verificationNote": "Conversation 2, possessive-particle tip, answer-me questions, guided dialogue and prompts, useful expression, and audio-track numbers 35–36 visually checked.",
+      "blocks": [
+        {
+          "id": "conversation-possessive-ui",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 35,
+            "status": "unavailable",
+            "note": "Track 35 is referenced on the page; the supplied PDF contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 이건 마두 씨의 가방이에요?",
+                  "sourceEnglish": "Agung, is this Madhu’s bag?",
+                  "learnerTamil": "அகுங், இது மாதுவின் பையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "아니요. 제 가방이에요.",
+                  "sourceEnglish": "No, it’s my bag.",
+                  "learnerTamil": "இல்லை. இது என் பை."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "이건 뭐예요?",
+                  "sourceEnglish": "What is this?",
+                  "learnerTamil": "இது என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "마두 씨의 가족사진이에요.",
+                  "sourceEnglish": "It’s Madhu’s family picture.",
+                  "learnerTamil": "இது மாதுவின் குடும்பப் படம்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "answer-me-possessive",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-me-possessive",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "possessive-answer-1",
+                  "prompt": {
+                    "korean": "① 이건 누구의 가방이에요?",
+                    "learnerEnglish": "① Whose bag is this?",
+                    "learnerTamil": "① இது யாருடைய பை?"
+                  }
+                },
+                {
+                  "id": "possessive-answer-2",
+                  "prompt": {
+                    "korean": "② 이건 아궁 씨의 가족사진이에요?",
+                    "learnerEnglish": "② Is this Agung’s family picture?",
+                    "learnerTamil": "② இது அகுங்கின் குடும்பப் படமா?"
+                  }
+                }
+              ],
+              "note": "The source prints the questions but no separate answer key."
+            }
+          ]
+        },
+        {
+          "id": "possessive-ui-tip",
+          "kind": "grammar",
+          "title": {
+            "korean": "의",
+            "learnerEnglish": "Possessive particle 의"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘의’는 ‘명사+의+명사’의 구조로 사용되는데 앞 명사가 뒤 명사의 소유주, 소속 기관임을 나타내거나 앞뒤 명사 간에 관계가 있음을 나타낸다. 대명사 ‘저, 나, 너’에 ‘의’가 결합하면 ‘제, 내, 네’의 형태로 주로 쓰인다.",
+              "sourceEnglish": "‘의’ is used in the structure of ‘noun+의+noun’, indicating that the preceding noun is the owner, affiliated organization of the following noun, or that there is a relationship between the two nouns. When the pronouns ‘저, 나, 너’ are combined with ‘의’, they are commonly used in the forms ‘제, 내, 네’.",
+              "learnerTamil": "‘의’ என்பது ‘பெயர்ச்சொல்+의+பெயர்ச்சொல்’ என்ற அமைப்பில் பயன்பட்டு, முதல் பெயர்ச்சொல் அடுத்த பெயர்ச்சொல்லின் உரிமையாளர்,சார்ந்த அமைப்பு அல்லது அதனுடன் தொடர்புடையது என்பதைக் காட்டுகிறது. ‘저, 나, 너’ என்ற பிரதிப்பெயர்களுடன் ‘의’ சேரும்போது பொதுவாக ‘제, 내, 네’ என்ற வடிவங்கள் பயன்படும்."
+            },
+            {
+              "korean": "저의 → 제 · 나의 → 내 · 너의 → 네",
+              "learnerEnglish": "저의 → 제 · 나의 → 내 · 너의 → 네",
+              "learnerTamil": "저의 → 제 · 나의 → 내 · 너의 → 네 (சுருக்கப்பட்ட உரிமை வடிவங்கள்)"
+            },
+            {
+              "korean": "예 그건 제 열쇠예요.",
+              "learnerEnglish": "For example: That is my key.",
+              "learnerTamil": "எடுத்துக்காட்டு: அது என் சாவி."
+            }
+          ]
+        },
+        {
+          "id": "guided-speaking-possessive",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이건 화장품이에요?",
+              "learnerEnglish": "A: Are these cosmetics?",
+              "learnerTamil": "அ: இவை அழகுசாதனப் பொருட்களா?"
+            },
+            {
+              "korean": "나: 아니요, 그건 화장품이 아니에요.",
+              "learnerEnglish": "B: No, those are not cosmetics.",
+              "learnerTamil": "ஆ: இல்லை, அவை அழகுசாதனப் பொருட்கள் அல்ல."
+            },
+            {
+              "korean": "가: 이건 뭐예요?",
+              "learnerEnglish": "A: What is this?",
+              "learnerTamil": "அ: இது என்ன?"
+            },
+            {
+              "korean": "나: 빗이에요.",
+              "learnerEnglish": "B: It is a brush.",
+              "learnerTamil": "ஆ: இது ஒரு சீப்பு."
+            }
+          ],
+          "activities": [
+            {
+              "id": "guided-speaking-possessive",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "화장품 · 빗",
+                  "learnerEnglish": "cosmetics · brush",
+                  "learnerTamil": "அழகுசாதனப் பொருட்கள் · சீப்பு"
+                },
+                {
+                  "korean": "볼펜 · 연필",
+                  "learnerEnglish": "ballpoint pen · pencil",
+                  "learnerTamil": "பால்பாயிண்ட் பேனா · பென்சில்"
+                }
+              ],
+              "note": "The first pair is shown with a completed sample dialogue; the second pair remains a speaking prompt."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-see-you-tomorrow",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현",
+            "sourceEnglish": "USEFUL EXPRESSION"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 36,
+            "status": "unavailable",
+            "note": "Track 36 is referenced for the useful expression; the supplied PDF contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "내일 뵙겠습니다.",
+              "sourceEnglish": "See you tomorrow.",
+              "learnerTamil": "நாளை சந்திப்போம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 지금 퇴근하세요? 조심해서 가요.",
+              "sourceEnglish": "A: Are you leaving work now? Go safely.",
+              "learnerTamil": "அ: இப்போது வேலையிலிருந்து செல்கிறீர்களா? கவனமாகச் செல்லுங்கள்."
+            },
+            {
+              "korean": "나: 네, 반장님. 내일 뵙겠습니다.",
+              "sourceEnglish": "Yes, Banjangnim. I’ll see you tomorrow.",
+              "learnerTamil": "ஆ: ஆம், மேற்பார்வையாளரே. நாளை சந்திப்போம்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 67,
+      "title": {
+        "korean": "한국에서 알뜰하게 생활용품을 구입하는 팁",
+        "sourceEnglish": "Tips for Buying Daily Necessities Cheaply in Korea"
+      },
+      "image": "/images/chapter-02/source-pages/page-67.webp",
+      "verification": "verified",
+      "verificationNote": "All three Korean culture paragraphs, their printed English translations, the title, and three self-assessment statements visually checked.",
+      "blocks": [
+        {
+          "id": "culture-buying-daily-necessities",
+          "kind": "culture",
+          "title": {
+            "korean": "한국에서 알뜰하게 생활용품을 구입하는 팁",
+            "sourceEnglish": "Tips for Buying Daily Necessities Cheaply in Korea"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 67,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "대형 마트에서는 종종 ‘1+1’, ‘2+1’ 또는 ‘주말 특가’와 같은 할인 행사를 열어 식료품부터 생활용품까지 다양한 상품을 싸게 판매합니다. 마트에서 나누어 주는 전단지를 통해 할인 상품 및 할인 금액, 추천 상품 등 할인 행사에 대한 정보를 얻을 수 있습니다.",
+              "sourceEnglish": "Large supermarkets often have discount events like ‘1+1’, ‘2+1’ or ‘weekend specials’, selling various products from food to daily necessities at lower prices. Information about discount items, discount prices, and product recommendations can be found in flyers at the supermarkets.",
+              "learnerTamil": "பெரிய பல்பொருள் அங்காடிகளில் ‘1+1’, ‘2+1’ அல்லது ‘வார இறுதி சிறப்புச் சலுகை’ போன்ற தள்ளுபடி நிகழ்வுகள் அடிக்கடி நடைபெறுகின்றன. உணவுப் பொருட்கள் முதல் அன்றாடத் தேவைகள் வரை பல பொருட்கள் குறைந்த விலையில் விற்கப்படுகின்றன. தள்ளுபடி பொருட்கள், விலைகள், பரிந்துரைக்கப்படும் பொருட்கள் பற்றிய தகவல்களை அங்காடி விளம்பரத் துண்டுப் பிரசுரங்களில் அறியலாம்."
+            },
+            {
+              "korean": "온라인 쇼핑몰을 통해서도 생활용품을 싸게 구매할 수 있습니다. 온라인 쇼핑몰에서는 정기적으로 할인 행사를 하거나 할인 쿠폰을 제공합니다. 이를 활용하여 특정 상품을 싸게 구매하거나 추가 할인을 받을 수 있습니다.",
+              "sourceEnglish": "You can also purchase daily necessities cheaply through online shopping malls. Online shopping malls regularly hold discount events or offer discount coupons. You can use these events or coupons to buy specific items cheaply or get additional discounts.",
+              "learnerTamil": "இணையக் கடைகள் மூலமும் அன்றாடத் தேவைகளை மலிவாக வாங்கலாம். இணையக் கடைகள் வழக்கமாகத் தள்ளுபடி நிகழ்வுகளையோ கூப்பன்களையோ வழங்குகின்றன. அவற்றைப் பயன்படுத்தி குறிப்பிட்ட பொருட்களை மலிவாக வாங்கவோ கூடுதல் தள்ளுபடி பெறவோ முடியும்."
+            },
+            {
+              "korean": "또한 ‘당근’과 같은 중고 거래 플랫폼을 통해서도 생활용품을 싸게 구할 수 있습니다. 다른 사람들이 더 이상 사용하지 않는 생활용품뿐만 아니라 가전제품, 가구에 이르기까지 다양한 물건을 살 수 있습니다. 이러한 중고 거래 플랫폼을 통하여 자신이 사용했던 물건을 팔 수도 있습니다. 플랫폼을 통한 거래는 대부분 같은 지역에 사는 사람들 사이에서 직거래로 이루어집니다.",
+              "sourceEnglish": "Moreover, you can buy daily necessities second-hand cheaply through apps like ‘Danggeun/Karrot’. You can find various items, from daily necessities to electronics and furniture that others no longer use. You can also sell items you have used through these second-hand apps. Sales through these apps are mostly made face-to-face between people living in the same area.",
+              "learnerTamil": "‘당근’ (Danggeun/Karrot) போன்ற இரண்டாம் கை விற்பனைச் செயலிகள் மூலமும் அன்றாடத் தேவைகளை மலிவாகப் பெறலாம். மற்றவர்கள் இனி பயன்படுத்தாத அன்றாடப் பொருட்கள் மட்டுமல்லாமல் மின்சாதனங்கள், மரச்சாமான்கள் போன்ற பல பொருட்களையும் வாங்கலாம். நாம் பயன்படுத்திய பொருட்களையும் விற்கலாம். ஒரே பகுதியில் வசிப்பவர்களுக்கிடையே நேரடியாகப் பொருட்களைப் பரிமாறுவது இத்தளங்களில் பொதுவானது."
+            }
+          ]
+        },
+        {
+          "id": "self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "self assessment"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 67,
+            "verification": "verified"
+          },
+          "selfAssessmentIds": [
+            "ch02-self-object-names",
+            "ch02-self-vocabulary",
+            "ch02-self-demonstratives"
+          ],
+          "paragraphs": [
+            {
+              "korean": "물건의 이름을 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer the names of an object.",
+              "learnerTamil": "பொருளின் பெயரைக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "사무실 물건, 생활용품과 관련된 어휘를 말할 수 있다.",
+              "sourceEnglish": "I can use vocabulary related to office supplies and daily necessities.",
+              "learnerTamil": "அலுவலகப் பொருட்கள் மற்றும் அன்றாடத் தேவைகள் தொடர்பான சொற்களைப் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "지시어로 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions using demonstratives.",
+              "learnerTamil": "சுட்டுச் சொற்களைப் பயன்படுத்திக் கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 68,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-02/source-pages/page-68.webp",
+      "verification": "verified",
+      "verificationNote": "All five reading questions, image-choice descriptions, printed statements, passage, and options visually checked; no answer is selected.",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 68,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "[1–2] Choose the picture that matches the following statement.",
+                "learnerTamil": "[1–2] பின்வரும் வாக்கியத்துடன் பொருந்தும் படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-picture-1",
+                  "prompt": {
+                    "korean": "1. 우산입니다.",
+                    "learnerEnglish": "1. It is an umbrella.",
+                    "learnerTamil": "1. இது ஒரு குடை."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-picture-1-1",
+                      "text": {
+                        "korean": "①",
+                        "learnerEnglish": "Picture: a window.",
+                        "learnerTamil": "படம்: ஜன்னல்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-2",
+                      "text": {
+                        "korean": "②",
+                        "learnerEnglish": "Picture: a chair.",
+                        "learnerTamil": "படம்: நாற்காலி."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-3",
+                      "text": {
+                        "korean": "③",
+                        "learnerEnglish": "Picture: shoes.",
+                        "learnerTamil": "படம்: காலணிகள்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-1-4",
+                      "text": {
+                        "korean": "④",
+                        "learnerEnglish": "Picture: an umbrella.",
+                        "learnerTamil": "படம்: குடை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-picture-2",
+                  "prompt": {
+                    "korean": "2. 연필입니다.",
+                    "learnerEnglish": "2. It is a pencil.",
+                    "learnerTamil": "2. இது ஒரு பென்சில்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-picture-2-1",
+                      "text": {
+                        "korean": "①",
+                        "learnerEnglish": "Picture: scissors.",
+                        "learnerTamil": "படம்: கத்தரிக்கோல்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-2",
+                      "text": {
+                        "korean": "②",
+                        "learnerEnglish": "Picture: a box cutter.",
+                        "learnerTamil": "படம்: கட்டர் கத்தி."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-3",
+                      "text": {
+                        "korean": "③",
+                        "learnerEnglish": "Picture: a pencil.",
+                        "learnerTamil": "படம்: பென்சில்."
+                      }
+                    },
+                    {
+                      "id": "reading-picture-2-4",
+                      "text": {
+                        "korean": "④",
+                        "learnerEnglish": "Picture: a book.",
+                        "learnerTamil": "படம்: புத்தகம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source uses illustrations for answer choices. Brief picture descriptions are learner support only; no choice is selected."
+            },
+            {
+              "id": "reading-related-word-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "3. 다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "3. Which item is related to the following word?",
+                "learnerTamil": "3. பின்வரும் சொல்லுடன் தொடர்புடையது எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-related-word-3",
+                  "prompt": {
+                    "korean": "가방",
+                    "learnerEnglish": "bag",
+                    "learnerTamil": "பை"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-related-word-3-1",
+                      "text": {
+                        "korean": "① 나라",
+                        "learnerEnglish": "① country",
+                        "learnerTamil": "① நாடு"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-3-2",
+                      "text": {
+                        "korean": "② 물건",
+                        "learnerEnglish": "② object",
+                        "learnerTamil": "② பொருள்"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-3-3",
+                      "text": {
+                        "korean": "③ 장소",
+                        "learnerEnglish": "③ place",
+                        "learnerTamil": "③ இடம்"
+                      }
+                    },
+                    {
+                      "id": "reading-related-word-3-4",
+                      "text": {
+                        "korean": "④ 음식",
+                        "learnerEnglish": "④ food",
+                        "learnerTamil": "④ உணவு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four source choices are recorded; no answer is marked."
+            },
+            {
+              "id": "reading-underlined-sentences",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "4. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "4. Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "4. அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-underlined-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4. Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "4. அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-underlined-4-1",
+                      "text": {
+                        "korean": "① 지갑는 없어요.",
+                        "learnerEnglish": "① I do not have a wallet.",
+                        "learnerTamil": "① என்னிடம் பணப்பை இல்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-underlined-4-2",
+                      "text": {
+                        "korean": "② 달력이 아니에요.",
+                        "learnerEnglish": "② It is not a calendar.",
+                        "learnerTamil": "② அது நாட்காட்டி அல்ல."
+                      }
+                    },
+                    {
+                      "id": "reading-underlined-4-3",
+                      "text": {
+                        "korean": "③ 동생가 운전기사예요.",
+                        "learnerEnglish": "③ My younger sibling is a driver.",
+                        "learnerTamil": "③ என் இளைய உடன்பிறப்பு ஓட்டுநர்."
+                      }
+                    },
+                    {
+                      "id": "reading-underlined-4-4",
+                      "text": {
+                        "korean": "④ 열쇠는 책상 위에 있어요.",
+                        "learnerEnglish": "④ The key is on the desk.",
+                        "learnerTamil": "④ சாவி மேசையின் மேல் இருக்கிறது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source scan preserves the underlining in each printed choice. No choice is marked."
+            },
+            {
+              "id": "reading-secondhand-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "5. Read the passage and choose the statement that matches its content.",
+                "learnerTamil": "5. உரையைப் படித்து அதன் உள்ளடக்கத்துடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-passage-5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "Choose the statement that matches the passage.",
+                    "learnerTamil": "உரையுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-passage-5-1",
+                      "text": {
+                        "korean": "① 중고 거래 플랫폼으로 새 물건을 구입할 수 있습니다.",
+                        "learnerEnglish": "① You can buy new items through second-hand trading platforms.",
+                        "learnerTamil": "① இரண்டாம் கை விற்பனைத் தளங்களில் புதிய பொருட்களையும் வாங்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-passage-5-2",
+                      "text": {
+                        "korean": "② 중고 거래 플랫폼에서 비싼 가격에 물건이 거래됩니다.",
+                        "learnerEnglish": "② Items are traded at high prices on second-hand platforms.",
+                        "learnerTamil": "② இரண்டாம் கைத் தளங்களில் பொருட்கள் அதிக விலைக்கு விற்கப்படுகின்றன."
+                      }
+                    },
+                    {
+                      "id": "reading-passage-5-3",
+                      "text": {
+                        "korean": "③ 물건을 거래할 때 대부분 택배를 이용해서 물건을 받습니다.",
+                        "learnerEnglish": "③ Most items are received by delivery when trading.",
+                        "learnerTamil": "③ பொருட்களைப் பரிமாறும்போது பெரும்பாலும் அஞ்சல் விநியோகத்தில் பெறுகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-passage-5-4",
+                      "text": {
+                        "korean": "④ 중고 거래 플랫폼에서 가구와 같은 물건은 구할 수 없습니다.",
+                        "learnerEnglish": "④ You cannot find items such as furniture on second-hand trading platforms.",
+                        "learnerTamil": "④ இரண்டாம் கை விற்பனைத் தளங்களில் மரச்சாமான்கள் போன்ற பொருட்களைப் பெற முடியாது."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "중고 거래 플랫폼을 이용하면 생활용품을 싸게 구할 수 있습니다. 생활용품뿐만 아니라 가전제품, 가구에 이르기까지 다양한 물건을 살 수 있습니다. 사용하지 않은 새 물건을 파는 경우도 있습니다. 플랫폼을 통해 물건을 사고팔 때는 주로 같은 지역에 사는 사람들 사이에서 직거래로 이루어집니다.",
+                      "learnerEnglish": "You can get daily necessities cheaply using second-hand trading platforms. You can buy a variety of items, including daily necessities, home appliances and furniture. Sometimes unused new items are sold as well. Buying and selling through the platforms is mostly done directly between people who live in the same area.",
+                      "learnerTamil": "இரண்டாம் கை விற்பனைத் தளங்களைப் பயன்படுத்தி அன்றாடத் தேவைகளை மலிவாகப் பெறலாம். அன்றாடப் பொருட்கள் மட்டுமல்லாமல் மின்சாதனங்கள், மரச்சாமான்கள் உள்ளிட்ட பல பொருட்களையும் வாங்கலாம். பயன்படுத்தப்படாத புதிய பொருட்களும் சில நேரங்களில் விற்கப்படுகின்றன. இத்தளங்களில் வாங்குவதும் விற்பதும் பெரும்பாலும் ஒரே பகுதியில் வசிப்பவர்களுக்கிடையே நேரடியாக நடைபெறுகிறது."
+                    }
+                  ]
+                }
+              ],
+              "note": "The supplied reading page does not include an answer key. All four choices are transcribed without identifying a correct option."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 69,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-02/source-pages/page-69.webp",
+      "verification": "verified",
+      "verificationNote": "All listening instructions, blank-fill choices, response choices, final question, and the five printed script lines visually checked. Track 37 is unavailable and no answers are supplied.",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 37,
+            "status": "unavailable",
+            "note": "Track 37 is referenced on the page, but the supplied PDF contains no playable audio. The printed script below is not a recording."
+          },
+          "activities": [
+            {
+              "id": "listening-fill-blanks",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음을 듣고 빈칸에 알맞은 것을 고르십시오.",
+                "learnerEnglish": "[1–2] Listen and choose the item that fits in each blank.",
+                "learnerTamil": "[1–2] கேட்டு, ஒவ்வொரு இடைவெளிக்கும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-blank-1",
+                  "prompt": {
+                    "korean": "1. 시□",
+                    "learnerEnglish": "1. Complete the word beginning with 시.",
+                    "learnerTamil": "1. 시 என்று தொடங்கும் சொல்லை நிறைவு செய்யுங்கள்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-blank-1-1",
+                      "text": {
+                        "korean": "① 도"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-1-2",
+                      "text": {
+                        "korean": "② 계"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-1-3",
+                      "text": {
+                        "korean": "③ 내"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-1-4",
+                      "text": {
+                        "korean": "④ 차"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-blank-2",
+                  "prompt": {
+                    "korean": "2. 이것은 □입니다.",
+                    "learnerEnglish": "2. This is a _____.",
+                    "learnerTamil": "2. இது ஒரு _____."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-blank-2-1",
+                      "text": {
+                        "korean": "① 침대",
+                        "learnerEnglish": "① bed",
+                        "learnerTamil": "① படுக்கை"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-2-2",
+                      "text": {
+                        "korean": "② 달력",
+                        "learnerEnglish": "② calendar",
+                        "learnerTamil": "② நாட்காட்டி"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-2-3",
+                      "text": {
+                        "korean": "③ 지폐",
+                        "learnerEnglish": "③ banknote",
+                        "learnerTamil": "③ காகிதப் பணம்"
+                      }
+                    },
+                    {
+                      "id": "listening-blank-2-4",
+                      "text": {
+                        "korean": "④ 여권",
+                        "learnerEnglish": "④ passport",
+                        "learnerTamil": "④ கடவுச்சீட்டு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source audio is unavailable. Choices are reproduced in source order; none is selected."
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[3–4] Listen and choose the answer that fits each question.",
+                "learnerTamil": "[3–4] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-3-1",
+                      "text": {
+                        "korean": "① 네, 휴대폰을 사요.",
+                        "learnerEnglish": "① Yes, I buy a cell phone.",
+                        "learnerTamil": "① ஆம், கைப்பேசி வாங்குகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-2",
+                      "text": {
+                        "korean": "② 네, 휴대폰을 주세요.",
+                        "learnerEnglish": "② Yes, please give me the cell phone.",
+                        "learnerTamil": "② ஆம், கைப்பேசியைக் கொடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-3",
+                      "text": {
+                        "korean": "③ 아니요, 휴대폰이 없어요.",
+                        "learnerEnglish": "③ No, I do not have a cell phone.",
+                        "learnerTamil": "③ இல்லை, என்னிடம் கைப்பேசி இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-response-3-4",
+                      "text": {
+                        "korean": "④ 아니요, 휴대폰이 아니에요.",
+                        "learnerEnglish": "④ No, it is not a cell phone.",
+                        "learnerTamil": "④ இல்லை, அது கைப்பேசி அல்ல."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-response-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-response-4-1",
+                      "text": {
+                        "korean": "① 한국에서 왔어요.",
+                        "learnerEnglish": "① I came from Korea.",
+                        "learnerTamil": "① நான் கொரியாவிலிருந்து வந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-2",
+                      "text": {
+                        "korean": "② 그건 이불이에요.",
+                        "learnerEnglish": "② That is a blanket.",
+                        "learnerTamil": "② அது ஒரு போர்வை."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-3",
+                      "text": {
+                        "korean": "③ 제 것이 아니에요.",
+                        "learnerEnglish": "③ It is not mine.",
+                        "learnerTamil": "③ அது என்னுடையது அல்ல."
+                      }
+                    },
+                    {
+                      "id": "listening-response-4-4",
+                      "text": {
+                        "korean": "④ 책상 위에 있어요.",
+                        "learnerEnglish": "④ It is on the desk.",
+                        "learnerTamil": "④ அது மேசையின் மேல் இருக்கிறது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source audio is unavailable. Choices are reproduced without a selected response."
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerEnglish": "5. What are the two people talking about?",
+                "learnerTamil": "5. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic-5",
+                  "prompt": {
+                    "korean": "5. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-topic-5-1",
+                      "text": {
+                        "korean": "① 국적",
+                        "learnerEnglish": "① nationality",
+                        "learnerTamil": "① தேசியம்"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-5-2",
+                      "text": {
+                        "korean": "② 나이",
+                        "learnerEnglish": "② age",
+                        "learnerTamil": "② வயது"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-5-3",
+                      "text": {
+                        "korean": "③ 물건",
+                        "learnerEnglish": "③ objects",
+                        "learnerTamil": "③ பொருட்கள்"
+                      }
+                    },
+                    {
+                      "id": "listening-topic-5-4",
+                      "text": {
+                        "korean": "④ 직업",
+                        "learnerEnglish": "④ occupation",
+                        "learnerTamil": "④ தொழில்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source audio is unavailable. No response is selected."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்கும் பயிற்சி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 시계",
+              "learnerEnglish": "1. Man: A clock.",
+              "learnerTamil": "1. ஆண்: கடிகாரம்."
+            },
+            {
+              "korean": "2. 여: 이것은 달력입니다.",
+              "learnerEnglish": "2. Woman: This is a calendar.",
+              "learnerTamil": "2. பெண்: இது ஒரு நாட்காட்டி."
+            },
+            {
+              "korean": "3. 남: 이건 휴대폰이에요?",
+              "learnerEnglish": "3. Man: Is this a cell phone?",
+              "learnerTamil": "3. ஆண்: இது கைப்பேசியா?"
+            },
+            {
+              "korean": "4. 여: 이건 한국어로 뭐예요?",
+              "learnerEnglish": "4. Woman: What is this in Korean?",
+              "learnerTamil": "4. பெண்: இதைக் கொரிய மொழியில் என்ன என்று சொல்வார்கள்?"
+            },
+            {
+              "korean": "5. 남: 가방에 뭐가 있어요? · 여: 열쇠하고 지갑이 있어요. 그리고 여권도 있어요.",
+              "learnerEnglish": "5. Man: What is in the bag? · Woman: There is a key and a wallet. And there is a passport, too.",
+              "learnerTamil": "5. ஆண்: பையில் என்ன இருக்கிறது? · பெண்: ஒரு சாவியும் பணப்பையும் இருக்கின்றன. மேலும் கடவுச்சீட்டும் இருக்கிறது."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

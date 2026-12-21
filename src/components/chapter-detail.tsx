@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Compass, FileUp, Flame, Layers3, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
-import { ChapterBookView } from "@/components/chapter-book";
 import { FlashcardStudy } from "@/components/flashcard-study";
 import { GrammarLessons } from "@/components/grammar-lessons";
 import { useLearningProgress } from "@/components/progress-provider";
@@ -16,7 +15,7 @@ import type { ChapterContent, VocabularyItem } from "@/types/vocabulary";
 const EMPTY_VOCABULARY: VocabularyItem[] = [];
 const EMPTY_CATEGORIES: string[] = [];
 
-type Mode = "overview" | "book" | "flashcards" | "revision" | "words";
+type Mode = "overview" | "flashcards" | "revision" | "words";
 
 export function ChapterDetail({ chapterNumber, content, initialMode = "overview" }: { chapterNumber: number; content: ChapterContent | null; initialMode?: Mode }) {
   const [mode, setMode] = useState<Mode>(initialMode);
@@ -32,9 +31,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
     ? "Introduce yourself with the words for countries, occupations, and the essential expressions in between."
     : "Explore this chapter’s Korean vocabulary and build confidence one card at a time.");
   const aboutSet = content?.source.notes;
-  const sourceReviewLabel = content?.book
-    ? content.book.verificationStatus === "verified" ? `SOURCE REVIEWED · ${content.book.pages.length} PAGES` : "SOURCE REVIEW IN PROGRESS"
-    : content?.source.verificationStatus === "verified" ? "VOCABULARY SOURCE REVIEWED" : "VOCABULARY AVAILABLE · BOOK PAGES NOT ADDED";
+  const sourceReviewLabel = content?.source.verificationStatus === "verified" ? "VOCABULARY SOURCE REVIEWED" : "VOCABULARY READY";
   const heroImage = content?.heroImage ?? vocabulary[0]?.image;
   const practicePattern = content?.practicePattern;
   const selectedItems = useMemo(() => category === "All words" ? vocabulary : vocabulary.filter((item) => item.category === category), [category, vocabulary]);
@@ -83,15 +80,13 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
       <div className="chapter-mode-tabs" role="tablist" aria-label="Chapter view">
         {[
           { id: "overview", label: "Overview", icon: Compass },
-          ...(content.book?.pages.length ? [{ id: "book", label: "Book", icon: BookOpen }] : []),
           { id: "words", label: "Vocabulary", icon: BookOpen },
           { id: "flashcards", label: "Practice", icon: Sparkles },
           { id: "revision", label: "Revision", icon: Flame },
         ].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
       </div>
 
-      {mode === "book" && content.book && <ChapterBookView book={content.book} vocabulary={content.vocabulary} chapter={content.chapter} />}
-      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} practice`} onExit={() => setMode(content.book ? "book" : "overview")} />}
+      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} practice`} onExit={() => setMode("overview")} />}
 
       {mode === "overview" && (
         <>

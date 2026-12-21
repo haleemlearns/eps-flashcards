@@ -23,7 +23,6 @@ type ProgressContextValue = LearningProgress & {
   markSeen: (id: string) => void;
   setDailyGoal: (goal: number) => void;
   rateReview: (id: string, rating: ReviewRating) => void;
-  toggleSelfAssessment: (id: string) => void;
   recordExamAttempt: (attempt: ExamAttempt) => void;
   restoreProgress: (value: unknown, mode: "merge" | "replace") => void;
 };
@@ -105,15 +104,6 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     }));
   }, []);
 
-  const toggleSelfAssessment = useCallback((id: string) => {
-    setProgress((current) => ({
-      ...current,
-      selfAssessmentIds: current.selfAssessmentIds.includes(id)
-        ? current.selfAssessmentIds.filter((value) => value !== id)
-        : [...current.selfAssessmentIds, id],
-    }));
-  }, []);
-
   const recordExamAttempt = useCallback((attempt: ExamAttempt) => {
     setProgress((current) => ({
       ...current,
@@ -134,10 +124,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     markSeen,
     setDailyGoal,
     rateReview,
-    toggleSelfAssessment,
     recordExamAttempt,
     restoreProgress,
-  }), [progress, hydrated, toggleLearned, toggleDifficult, toggleFavorite, markSeen, setDailyGoal, rateReview, toggleSelfAssessment, recordExamAttempt, restoreProgress]);
+  }), [progress, hydrated, toggleLearned, toggleDifficult, toggleFavorite, markSeen, setDailyGoal, rateReview, recordExamAttempt, restoreProgress]);
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }

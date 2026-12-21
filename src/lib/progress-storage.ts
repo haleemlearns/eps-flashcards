@@ -29,7 +29,6 @@ export interface LearningProgress {
   todayLearnedIds: string[];
   dailyGoal: number;
   reviewSchedule: Record<string, ReviewScheduleEntry>;
-  selfAssessmentIds: string[];
   examAttempts: ExamAttempt[];
 }
 
@@ -49,7 +48,6 @@ export const EMPTY_PROGRESS: LearningProgress = {
   todayLearnedIds: [],
   dailyGoal: 10,
   reviewSchedule: {},
-  selfAssessmentIds: [],
   examAttempts: [],
 };
 
@@ -130,7 +128,6 @@ export function normalizeProgress(value: unknown, now = new Date()): LearningPro
     todayLearnedIds: sameDay ? safeStringArray(raw.todayLearnedIds) : [],
     dailyGoal: Math.max(5, Math.min(30, rawGoal)),
     reviewSchedule: normalizeReviewSchedule(raw.reviewSchedule),
-    selfAssessmentIds: safeStringArray(raw.selfAssessmentIds),
     examAttempts: normalizeExamAttempts(raw.examAttempts),
   };
 }
@@ -184,7 +181,6 @@ export function createProgressBackup(progress: LearningProgress, now = new Date(
     todayLearnedIds: [...progress.todayLearnedIds],
     dailyGoal: progress.dailyGoal,
     reviewSchedule: { ...progress.reviewSchedule },
-    selfAssessmentIds: [...progress.selfAssessmentIds],
     examAttempts: progress.examAttempts.map((attempt) => ({ ...attempt })),
   };
   return {
@@ -206,7 +202,7 @@ export function readProgressBackup(value: unknown, now = new Date()): LearningPr
   }
   const raw = unwrapProgress(value);
   if (!isRecord(raw)) throw new Error("This file is not a Malar progress backup.");
-  const recognizedKeys = ["learnedIds", "difficultIds", "favoriteIds", "seenIds", "todayLearnedIds", "dailyGoal", "reviewSchedule", "selfAssessmentIds", "examAttempts"];
+  const recognizedKeys = ["learnedIds", "difficultIds", "favoriteIds", "seenIds", "todayLearnedIds", "dailyGoal", "reviewSchedule", "examAttempts"];
   if (!recognizedKeys.some((key) => Object.hasOwn(raw, key))) throw new Error("The file does not contain recognizable Malar progress data.");
   return normalizeProgress(raw, now);
 }
@@ -229,7 +225,6 @@ export function restoreProgress(current: LearningProgress, backupValue: unknown,
     todayLearnedIds: unique([...current.todayLearnedIds, ...restored.todayLearnedIds]),
     dailyGoal: current.dailyGoal,
     reviewSchedule,
-    selfAssessmentIds: unique([...current.selfAssessmentIds, ...restored.selfAssessmentIds]),
     examAttempts: Array.from(examAttempts.values()).sort((a, b) => Date.parse(a.completedAt) - Date.parse(b.completedAt)).slice(-50),
   };
 }

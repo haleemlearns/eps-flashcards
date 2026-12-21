@@ -108,9 +108,9 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
         <div className="section-heading-row"><div><span className="eyebrow">YOUR 60-CHAPTER PATH</span><h2>Learn at your own pace.</h2><p>New chapters unlock as source vocabulary is added.</p></div><Link href="/chapters" className="text-link">See all chapters <ArrowRight size={16} /></Link></div>
         <div className="chapter-preview-grid">
           {chapters.slice(0, 3).map((chapter) => (
-            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}${chapter.bookAvailable ? "?mode=book" : ""}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
+            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
               <span className={`chapter-preview-number ${chapter.available ? "number-current" : ""}`}>{formatChapter(chapter.chapter)}</span>
-              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · ${chapter.bookAvailable ? `${chapter.bookPageCount} source pages · Book Mode` : "Ready to study"}` : "Awaiting source material"}</small></span>
+              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · Ready to study` : "Awaiting source material"}</small></span>
               <ChevronRight size={17} />
             </Link>
           ))}

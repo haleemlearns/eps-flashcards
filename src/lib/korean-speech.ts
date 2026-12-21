@@ -8,7 +8,7 @@ export interface KoreanSpeechItem {
   text: string;
   label?: string;
   speed?: KoreanSpeechSpeed;
-  /** Source text id keeps multi-sentence speech highlighted in the rendered reader. */
+  /** Source text id keeps multi-sentence speech highlighted in rendered text. */
   sourceId?: string;
 }
 

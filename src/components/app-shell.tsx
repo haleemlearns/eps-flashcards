@@ -25,7 +25,7 @@ import type { ChapterSummary } from "@/types/vocabulary";
 
 const navigation = [
   { href: "/", label: "Home", icon: Home },
-  { href: "/chapters", label: "Book", icon: LibraryBig },
+  { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
   { href: "/vocabulary", label: "Vocabulary library", icon: Search },
@@ -34,7 +34,7 @@ const navigation = [
 ];
 
 const mobileNavigation = [
-  { href: "/chapters", label: "Book", icon: LibraryBig },
+  { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
   { href: "/revision", label: "Review", icon: RotateCcw },
@@ -43,7 +43,7 @@ const mobileNavigation = [
 
 const routeLabels: Record<string, string> = {
   "/": "Your learning space",
-  "/chapters": "Book & chapters",
+  "/chapters": "Chapters",
   "/practice": "Practice",
   "/exam": "Exam mode",
   "/vocabulary": "Vocabulary library",
@@ -85,11 +85,11 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
     return () => window.removeEventListener("keydown", handleSearchShortcut);
   }, [pathname, router]);
 
-  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter Book Mode" : routeLabels[pathname] ?? "Malar Korean";
+  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter study" : routeLabels[pathname] ?? "Malar Korean";
   const chapterPrefix = primaryChapter ? `ch${formatChapter(primaryChapter.chapter)}-` : "";
   const chapterLearned = primaryChapter ? progress.learnedIds.filter((id) => id.startsWith(chapterPrefix)).length : 0;
   const chapterPercent = primaryChapter?.vocabularyCount ? Math.round(chapterLearned / primaryChapter.vocabularyCount * 100) : 0;
-  const primaryChapterHref = primaryChapter ? `/chapters/${primaryChapter.chapter}${primaryChapter.bookAvailable ? "?mode=book" : ""}` : "/chapters";
+  const primaryChapterHref = primaryChapter ? `/chapters/${primaryChapter.chapter}` : "/chapters";
 
   return (
     <MotionConfig reducedMotion="user">
@@ -111,11 +111,11 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
           </nav>
 
           {primaryChapter && <div className="sidebar-chapter-card clay-inset">
-            <div className="sidebar-chapter-kicker"><span className="tiny-live-dot" /> {primaryChapter.bookAvailable ? "SOURCE BOOK READY" : "VOCABULARY READY"}</div>
+            <div className="sidebar-chapter-kicker"><span className="tiny-live-dot" /> VOCABULARY READY</div>
             <div className="sidebar-chapter-title">Chapter {formatChapter(primaryChapter.chapter)}</div>
             <div className="sidebar-chapter-subtitle">{primaryChapter.englishTitle ?? "Chapter study"}</div>
             <div className="sidebar-mini-progress"><span style={{ width: `${chapterPercent}%` }} /></div>
-            <Link href={primaryChapterHref} className="sidebar-continue">{primaryChapter.bookAvailable ? "Open Book Mode" : "Open chapter"}<ArrowUpRight size={15} /></Link>
+            <Link href={primaryChapterHref} className="sidebar-continue">Open chapter<ArrowUpRight size={15} /></Link>
           </div>}
 
           <div className="sidebar-spacer" />

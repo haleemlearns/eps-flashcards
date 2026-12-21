@@ -63,107 +63,16 @@ export interface GrammarLesson {
 
 export type SourceVerificationStatus = "verified" | "needs-review" | "unavailable";
 
-/**
- * `sourceEnglish` is copied from the supplied textbook. `learnerEnglish` and
- * `learnerTamil` are clearly supplementary translations when the textbook has
- * no English equivalent; they must never be presented as source quotations.
- */
-export interface BookText {
+export interface ExamText {
   korean?: string;
   sourceEnglish?: string;
   learnerEnglish?: string;
   learnerTamil?: string;
 }
 
-export interface BookSourceReference {
-  pdfPage: number;
-  printedPage: number;
-  verification: SourceVerificationStatus;
-  note?: string;
-}
-
-export interface BookOption {
+export interface ExamOption {
   id: string;
-  text: BookText;
-}
-
-export interface BookQuestion {
-  id: string;
-  prompt: BookText;
-  options?: BookOption[];
-  stimulus?: BookText[];
-}
-
-export interface BookActivity {
-  id: string;
-  kind: "open-response" | "select-one" | "matching" | "speaking" | "writing";
-  instructions: BookText;
-  questions?: BookQuestion[];
-  /** Printed labels or matching terms. Their order is the source order, not an answer key. */
-  promptItems?: BookText[];
-  answerKeyStatus: "not-provided" | "unavailable";
-  note?: string;
-}
-
-export interface BookAudioReference {
-  track?: number;
-  status: "unavailable";
-  note: string;
-}
-
-export type BookBlockKind =
-  | "chapter-intro"
-  | "learning-objectives"
-  | "vocabulary"
-  | "related-words"
-  | "grammar"
-  | "conversation"
-  | "pronunciation"
-  | "culture"
-  | "self-assessment"
-  | "reading"
-  | "listening"
-  | "useful-expression"
-  | "activity";
-
-export interface BookDialogueTurn {
-  speaker: string;
-  speakerEnglish?: string;
-  lines: BookText[];
-}
-
-export interface BookBlock {
-  id: string;
-  kind: BookBlockKind;
-  title: BookText;
-  source: BookSourceReference;
-  paragraphs?: BookText[];
-  examples?: BookText[];
-  dialogue?: BookDialogueTurn[];
-  vocabularyIds?: string[];
-  activities?: BookActivity[];
-  audio?: BookAudioReference;
-  selfAssessmentIds?: string[];
-}
-
-export interface BookPage {
-  pdfPage: number;
-  printedPage: number;
-  title: BookText;
-  image: string;
-  verification: SourceVerificationStatus;
-  verificationNote?: string;
-  blocks: BookBlock[];
-}
-
-export interface ChapterBook {
-  chapter: number;
-  sourceFile: string;
-  verificationStatus: SourceVerificationStatus;
-  reviewedAt?: string;
-  verificationNote: string;
-  limitations?: string[];
-  pages: BookPage[];
+  text: ExamText;
 }
 
 export interface ChapterContent {
@@ -187,15 +96,14 @@ export interface ChapterContent {
   };
   categories: string[];
   vocabulary: VocabularyItem[];
-  book?: ChapterBook;
 }
 
 export interface SupplementaryExamQuestion {
   id: string;
-  prompt: BookText;
-  options: BookOption[];
+  prompt: ExamText;
+  options: ExamOption[];
   correctOptionId: string;
-  explanation: BookText;
+  explanation: ExamText;
 }
 
 export interface SupplementaryExamPack {
@@ -212,7 +120,5 @@ export interface ChapterSummary {
   title: string | null;
   englishTitle: string | null;
   available: boolean;
-  bookAvailable: boolean;
   vocabularyCount: number;
-  bookPageCount: number;
 }

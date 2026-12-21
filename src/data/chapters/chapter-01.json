@@ -1,0 +1,1127 @@
+{
+  "chapter": 1,
+  "slug": "chapter-01",
+  "title": "자기소개",
+  "englishTitle": "Self Introduction",
+  "source": {
+    "file": "1.pdf (user-provided source)",
+    "pages": "Printed pages 50–59 (PDF pages 1–10)",
+    "notes": "Vocabulary cards transcribe the two dedicated vocabulary spreads (countries, printed p. 51; occupations, printed p. 54) and the related-word strips on those spreads. Practice sentences are learner-friendly examples built from Chapter 1 patterns, not textbook quotations. Chapter 2–60 content is intentionally left empty until its source is provided."
+  },
+  "categories": [
+    "Countries",
+    "Occupations",
+    "Related words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch01-v001",
+      "chapter": 1,
+      "korean": "한국",
+      "romanization": "Hanguk",
+      "tamilMeaning": "தென் கொரியா",
+      "englishMeaning": "Republic of Korea",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/hanguk-south-korea.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 한국 사람입니다.",
+        "romanization": "Jeoneun Hanguk saramimnida.",
+        "tamilMeaning": "நான் தென் கொரியாவை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from South Korea.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v002",
+      "chapter": 1,
+      "korean": "네팔",
+      "romanization": "Nepal",
+      "tamilMeaning": "நேபாளம்",
+      "englishMeaning": "Nepal",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/nepal-nepal.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 네팔 사람입니다.",
+        "romanization": "Jeoneun Nepal saramimnida.",
+        "tamilMeaning": "நான் நேபாளத்தை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Nepal.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v003",
+      "chapter": 1,
+      "korean": "동티모르",
+      "romanization": "Dongtimoreu",
+      "tamilMeaning": "கிழக்கு திமோர்",
+      "englishMeaning": "East Timor",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/dongtimoreu-east-timor.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 동티모르 사람입니다.",
+        "romanization": "Jeoneun Dongtimoreu saramimnida.",
+        "tamilMeaning": "நான் கிழக்கு திமோரை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from East Timor.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v004",
+      "chapter": 1,
+      "korean": "라오스",
+      "romanization": "Raoseu",
+      "tamilMeaning": "லாவோஸ்",
+      "englishMeaning": "Laos",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/raoseu-laos.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 라오스 사람입니다.",
+        "romanization": "Jeoneun Raoseu saramimnida.",
+        "tamilMeaning": "நான் லாவோஸை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Laos.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v005",
+      "chapter": 1,
+      "korean": "몽골",
+      "romanization": "Mongol",
+      "tamilMeaning": "மங்கோலியா",
+      "englishMeaning": "Mongolia",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/mongol-mongolia.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 몽골 사람입니다.",
+        "romanization": "Jeoneun Mongol saramimnida.",
+        "tamilMeaning": "நான் மங்கோலியாவை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Mongolia.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v006",
+      "chapter": 1,
+      "korean": "미얀마",
+      "romanization": "Miyanma",
+      "tamilMeaning": "மியான்மர்",
+      "englishMeaning": "Myanmar",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/miyanma-myanmar.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 미얀마 사람입니다.",
+        "romanization": "Jeoneun Miyanma saramimnida.",
+        "tamilMeaning": "நான் மியான்மரை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Myanmar.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v007",
+      "chapter": 1,
+      "korean": "방글라데시",
+      "romanization": "Banggeulladesi",
+      "tamilMeaning": "பங்களாதேஷ்",
+      "englishMeaning": "Bangladesh",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/banggeulladesi-bangladesh.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 방글라데시 사람입니다.",
+        "romanization": "Jeoneun Banggeulladesi saramimnida.",
+        "tamilMeaning": "நான் பங்களாதேஷை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Bangladesh.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v008",
+      "chapter": 1,
+      "korean": "베트남",
+      "romanization": "Beteunam",
+      "tamilMeaning": "வியட்நாம்",
+      "englishMeaning": "Vietnam",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/beteunam-vietnam.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 베트남 사람입니다.",
+        "romanization": "Jeoneun Beteunam saramimnida.",
+        "tamilMeaning": "நான் வியட்நாமை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Vietnam.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v009",
+      "chapter": 1,
+      "korean": "스리랑카",
+      "romanization": "Seurirangka",
+      "tamilMeaning": "இலங்கை",
+      "englishMeaning": "Sri Lanka",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/seurirangka-sri-lanka.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 스리랑카 사람입니다.",
+        "romanization": "Jeoneun Seurirangka saramimnida.",
+        "tamilMeaning": "நான் இலங்கையை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Sri Lanka.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v010",
+      "chapter": 1,
+      "korean": "우즈베키스탄",
+      "romanization": "Ujeubekiseutan",
+      "tamilMeaning": "உஸ்பெகிஸ்தான்",
+      "englishMeaning": "Uzbekistan",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/ujeubekiseutan-uzbekistan.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 우즈베키스탄 사람입니다.",
+        "romanization": "Jeoneun Ujeubekiseutan saramimnida.",
+        "tamilMeaning": "நான் உஸ்பெகிஸ்தானை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Uzbekistan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v011",
+      "chapter": 1,
+      "korean": "인도네시아",
+      "romanization": "Indonesia",
+      "tamilMeaning": "இந்தோனேசியா",
+      "englishMeaning": "Indonesia",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/indonesia-indonesia.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 인도네시아 사람입니다.",
+        "romanization": "Jeoneun Indonesia saramimnida.",
+        "tamilMeaning": "நான் இந்தோனேசியாவை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Indonesia.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v012",
+      "chapter": 1,
+      "korean": "중국",
+      "romanization": "Jungguk",
+      "tamilMeaning": "சீனா",
+      "englishMeaning": "China",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/jungguk-china.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 중국 사람입니다.",
+        "romanization": "Jeoneun Jungguk saramimnida.",
+        "tamilMeaning": "நான் சீனாவை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from China.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v013",
+      "chapter": 1,
+      "korean": "캄보디아",
+      "romanization": "Kambodia",
+      "tamilMeaning": "கம்போடியா",
+      "englishMeaning": "Cambodia",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/kambodia-cambodia.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 캄보디아 사람입니다.",
+        "romanization": "Jeoneun Kambodia saramimnida.",
+        "tamilMeaning": "நான் கம்போடியாவை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Cambodia.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v014",
+      "chapter": 1,
+      "korean": "키르기스스탄",
+      "romanization": "Kireugiseuseutan",
+      "tamilMeaning": "கிர்கிஸ்தான்",
+      "englishMeaning": "Kyrgyzstan",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/kireugiseuseutan-kyrgyzstan.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 키르기스스탄 사람입니다.",
+        "romanization": "Jeoneun Kireugiseuseutan saramimnida.",
+        "tamilMeaning": "நான் கிர்கிஸ்தானை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Kyrgyzstan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v015",
+      "chapter": 1,
+      "korean": "타지키스탄",
+      "romanization": "Tajikiseutan",
+      "tamilMeaning": "தஜிகிஸ்தான்",
+      "englishMeaning": "Tajikistan",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/tajikiseutan-tajikistan.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 타지키스탄 사람입니다.",
+        "romanization": "Jeoneun Tajikiseutan saramimnida.",
+        "tamilMeaning": "நான் தஜிகிஸ்தானை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Tajikistan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v016",
+      "chapter": 1,
+      "korean": "태국",
+      "romanization": "Taeguk",
+      "tamilMeaning": "தாய்லாந்து",
+      "englishMeaning": "Thailand",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/taeguk-thailand.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 태국 사람입니다.",
+        "romanization": "Jeoneun Taeguk saramimnida.",
+        "tamilMeaning": "நான் தாய்லாந்தை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Thailand.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v017",
+      "chapter": 1,
+      "korean": "파키스탄",
+      "romanization": "Pakiseutan",
+      "tamilMeaning": "பாகிஸ்தான்",
+      "englishMeaning": "Pakistan",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/pakiseutan-pakistan.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 파키스탄 사람입니다.",
+        "romanization": "Jeoneun Pakiseutan saramimnida.",
+        "tamilMeaning": "நான் பாகிஸ்தானை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Pakistan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v018",
+      "chapter": 1,
+      "korean": "필리핀",
+      "romanization": "Pillipin",
+      "tamilMeaning": "பிலிப்பைன்ஸ்",
+      "englishMeaning": "The Philippines",
+      "category": "Countries",
+      "image": "/images/chapter-01/countries/pillipin-philippines.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 필리핀 사람입니다.",
+        "romanization": "Jeoneun Pillipin saramimnida.",
+        "tamilMeaning": "நான் பிலிப்பைன்ஸை சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from The Philippines.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "country",
+        "nationality"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v019",
+      "chapter": 1,
+      "korean": "학생",
+      "romanization": "Haksaeng",
+      "tamilMeaning": "மாணவர் / மாணவி",
+      "englishMeaning": "Student",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/haksaeng-student.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 학생입니다.",
+        "romanization": "Jeoneun haksaengimnida.",
+        "tamilMeaning": "I am a student.",
+        "englishMeaning": "நான் ஒரு மாணவர் / மாணவி.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v020",
+      "chapter": 1,
+      "korean": "선생님",
+      "romanization": "Seonsaengnim",
+      "tamilMeaning": "ஆசிரியர்",
+      "englishMeaning": "Teacher (honorific)",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/seonsaengnim-teacher.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 선생님입니다.",
+        "romanization": "Jeoneun seonsaengnimimnida.",
+        "tamilMeaning": "I am a teacher.",
+        "englishMeaning": "நான் ஆசிரியர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v021",
+      "chapter": 1,
+      "korean": "회사원",
+      "romanization": "Hoesawon",
+      "tamilMeaning": "நிறுவன ஊழியர்",
+      "englishMeaning": "Company employee",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/hoesawon-company-employee.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 회사원입니다.",
+        "romanization": "Jeoneun hoesawonimnida.",
+        "tamilMeaning": "I am a company employee.",
+        "englishMeaning": "நான் ஒரு நிறுவன ஊழியர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v022",
+      "chapter": 1,
+      "korean": "근로자",
+      "romanization": "Geulloja",
+      "tamilMeaning": "தொழிலாளர்",
+      "englishMeaning": "Worker",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/geulloja-worker.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 근로자입니다.",
+        "romanization": "Jeoneun geullojaimnida.",
+        "tamilMeaning": "I am a worker.",
+        "englishMeaning": "நான் ஒரு தொழிலாளர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v023",
+      "chapter": 1,
+      "korean": "경찰관",
+      "romanization": "Gyeongchalgwan",
+      "tamilMeaning": "காவல்துறை அதிகாரி",
+      "englishMeaning": "Police officer",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/gyeongchalgwan-police-officer.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 경찰관입니다.",
+        "romanization": "Jeoneun gyeongchalgwanimnida.",
+        "tamilMeaning": "I am a police officer.",
+        "englishMeaning": "நான் காவல்துறை அதிகாரி.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v024",
+      "chapter": 1,
+      "korean": "소방관",
+      "romanization": "Sobanggwan",
+      "tamilMeaning": "தீயணைப்பு வீரர்",
+      "englishMeaning": "Firefighter",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/sobanggwan-firefighter.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 소방관입니다.",
+        "romanization": "Jeoneun sobanggwanimnida.",
+        "tamilMeaning": "I am a firefighter.",
+        "englishMeaning": "நான் தீயணைப்பு வீரர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v025",
+      "chapter": 1,
+      "korean": "공무원",
+      "romanization": "Gongmuwon",
+      "tamilMeaning": "அரசு ஊழியர்",
+      "englishMeaning": "Public official",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/gongmuwon-public-official.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 공무원입니다.",
+        "romanization": "Jeoneun gongmuwonimnida.",
+        "tamilMeaning": "I am a public official.",
+        "englishMeaning": "நான் அரசு ஊழியர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v026",
+      "chapter": 1,
+      "korean": "점원",
+      "romanization": "Jeomwon",
+      "tamilMeaning": "கடை ஊழியர்",
+      "englishMeaning": "Clerk",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/jeomwon-clerk.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 점원입니다.",
+        "romanization": "Jeoneun jeomwonimnida.",
+        "tamilMeaning": "I am a clerk.",
+        "englishMeaning": "நான் கடை ஊழியர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v027",
+      "chapter": 1,
+      "korean": "의사",
+      "romanization": "Uisa",
+      "tamilMeaning": "மருத்துவர்",
+      "englishMeaning": "Doctor",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/uisa-doctor.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 의사입니다.",
+        "romanization": "Jeoneun uisaimnida.",
+        "tamilMeaning": "I am a doctor.",
+        "englishMeaning": "நான் மருத்துவர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v028",
+      "chapter": 1,
+      "korean": "간호사",
+      "romanization": "Ganhosa",
+      "tamilMeaning": "செவிலியர்",
+      "englishMeaning": "Nurse",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/ganhosa-nurse.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 간호사입니다.",
+        "romanization": "Jeoneun ganhosaimnida.",
+        "tamilMeaning": "I am a nurse.",
+        "englishMeaning": "நான் செவிலியர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v029",
+      "chapter": 1,
+      "korean": "요리사",
+      "romanization": "Yorisa",
+      "tamilMeaning": "சமையல்காரர்",
+      "englishMeaning": "Cook",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/yorisa-cook.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 요리사입니다.",
+        "romanization": "Jeoneun yorisaimnida.",
+        "tamilMeaning": "I am a cook.",
+        "englishMeaning": "நான் சமையல்காரர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v030",
+      "chapter": 1,
+      "korean": "운전기사",
+      "romanization": "Unjeongisa",
+      "tamilMeaning": "ஓட்டுநர்",
+      "englishMeaning": "Driver",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/unjeongisa-driver.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 운전기사입니다.",
+        "romanization": "Jeoneun unjeongisaimnida.",
+        "tamilMeaning": "I am a driver.",
+        "englishMeaning": "நான் ஓட்டுநர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v031",
+      "chapter": 1,
+      "korean": "기술자",
+      "romanization": "Gisulja",
+      "tamilMeaning": "தொழில்நுட்ப நிபுணர்",
+      "englishMeaning": "Technician",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/gisulja-technician.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 기술자입니다.",
+        "romanization": "Jeoneun gisuljaimnida.",
+        "tamilMeaning": "I am a technician.",
+        "englishMeaning": "நான் ஒரு தொழில்நுட்ப நிபுணர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v032",
+      "chapter": 1,
+      "korean": "목수",
+      "romanization": "Moksu",
+      "tamilMeaning": "தச்சர்",
+      "englishMeaning": "Carpenter",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/moksu-carpenter.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 목수입니다.",
+        "romanization": "Jeoneun moksuimnida.",
+        "tamilMeaning": "I am a carpenter.",
+        "englishMeaning": "நான் தச்சர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v033",
+      "chapter": 1,
+      "korean": "농부",
+      "romanization": "Nongbu",
+      "tamilMeaning": "விவசாயி",
+      "englishMeaning": "Farmer",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/nongbu-farmer.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 농부입니다.",
+        "romanization": "Jeoneun nongbuimnida.",
+        "tamilMeaning": "I am a farmer.",
+        "englishMeaning": "நான் விவசாயி.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v034",
+      "chapter": 1,
+      "korean": "어부",
+      "romanization": "Eobu",
+      "tamilMeaning": "மீனவர்",
+      "englishMeaning": "Fisherperson",
+      "category": "Occupations",
+      "image": "/images/chapter-01/occupations/eobu-fisherperson.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 어부입니다.",
+        "romanization": "Jeoneun eobuimnida.",
+        "tamilMeaning": "I am a fisher.",
+        "englishMeaning": "நான் மீனவர்.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "occupation",
+        "work"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v035",
+      "chapter": 1,
+      "korean": "어느",
+      "romanization": "Eoneu",
+      "tamilMeaning": "எந்த",
+      "englishMeaning": "Which",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/eoneu-which.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어느 나라 사람입니까?",
+        "romanization": "Eoneu nara saramimnikka?",
+        "tamilMeaning": "நீங்கள் எந்த நாட்டைச் சேர்ந்தவர்?",
+        "englishMeaning": "Which country are you from?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v036",
+      "chapter": 1,
+      "korean": "사람",
+      "romanization": "Saram",
+      "tamilMeaning": "நபர் / மனிதர்",
+      "englishMeaning": "Person",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/saram-person.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 네팔 사람입니다.",
+        "romanization": "Jeoneun Nepal saramimnida.",
+        "tamilMeaning": "நான் நேபாளத்தைச் சேர்ந்தவன் / சேர்ந்தவள்.",
+        "englishMeaning": "I am from Nepal.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v037",
+      "chapter": 1,
+      "korean": "이름",
+      "romanization": "Ireum",
+      "tamilMeaning": "பெயர்",
+      "englishMeaning": "Name",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/ireum-name.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름은 아궁입니다.",
+        "romanization": "Ireumeun Agungimnida.",
+        "tamilMeaning": "பெயர் அகுங்.",
+        "englishMeaning": "The name is Agung.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v038",
+      "chapter": 1,
+      "korean": "국적",
+      "romanization": "Gukjeok",
+      "tamilMeaning": "தேசியம்",
+      "englishMeaning": "Nationality",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/gukjeok-nationality.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국적은 동티모르입니다.",
+        "romanization": "Gukjeogeun Dongtimoreuimnida.",
+        "tamilMeaning": "தேசியம் கிழக்கு திமோர்.",
+        "englishMeaning": "The nationality is East Timorese.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v039",
+      "chapter": 1,
+      "korean": "누구",
+      "romanization": "Nugu",
+      "tamilMeaning": "யார்",
+      "englishMeaning": "Who",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/nugu-who.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "누구입니까?",
+        "romanization": "Nuguimnikka?",
+        "tamilMeaning": "அவர் யார்?",
+        "englishMeaning": "Who is it?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 51
+    },
+    {
+      "id": "ch01-v040",
+      "chapter": 1,
+      "korean": "씨",
+      "romanization": "Ssi",
+      "tamilMeaning": "பெயருக்குப் பின் வரும் மரியாதைச் சொல்",
+      "englishMeaning": "Mr./Ms. (name suffix)",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/ssi-honorific.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "리리 씨는 학생입니다.",
+        "romanization": "Riri ssineun haksaengimnida.",
+        "tamilMeaning": "ரிரி ஒரு மாணவர் / மாணவி.",
+        "englishMeaning": "Lili is a student.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v041",
+      "chapter": 1,
+      "korean": "저",
+      "romanization": "Jeo",
+      "tamilMeaning": "நான் (பணிவான வடிவம்)",
+      "englishMeaning": "I (humble)",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/jeo-i-humble.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 근로자입니다.",
+        "romanization": "Jeoneun geullojaimnida.",
+        "tamilMeaning": "நான் ஒரு தொழிலாளர்.",
+        "englishMeaning": "I am a worker.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v042",
+      "chapter": 1,
+      "korean": "아니요",
+      "romanization": "Aniyo",
+      "tamilMeaning": "இல்லை",
+      "englishMeaning": "No",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/aniyo-no.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 저는 근로자입니다.",
+        "romanization": "Aniyo, jeoneun geullojaimnida.",
+        "tamilMeaning": "இல்லை, நான் ஒரு தொழிலாளர்.",
+        "englishMeaning": "No, I am a worker.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    },
+    {
+      "id": "ch01-v043",
+      "chapter": 1,
+      "korean": "네",
+      "romanization": "Ne",
+      "tamilMeaning": "ஆம்",
+      "englishMeaning": "Yes",
+      "category": "Related words",
+      "image": "/images/chapter-01/related/ne-yes.svg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 회사원입니다.",
+        "romanization": "Ne, hoesawonimnida.",
+        "tamilMeaning": "ஆம், நான் நிறுவன ஊழியர்.",
+        "englishMeaning": "Yes, I am a company employee.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-01",
+        "core-expression"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 54
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
+import {
+  ArrowUpRight,
+  ChevronRight,
+  Flower2,
+  Home,
+  LibraryBig,
+  Moon,
+  RotateCcw,
+  Search,
+  Sparkles,
+  Sun,
+} from "lucide-react";
+import { MotionConfig } from "framer-motion";
+import { useEffect, useState } from "react";
+import { cn } from "@/lib/utils";
+
+const navigation = [
+  { href: "/", label: "Home", icon: Home },
+  { href: "/chapters", label: "Chapters", icon: LibraryBig },
+  { href: "/vocabulary", label: "Word explorer", icon: Search },
+  { href: "/revision", label: "Revision room", icon: RotateCcw },
+];
+
+const routeLabels: Record<string, string> = {
+  "/": "Your learning space",
+  "/chapters": "The chapter path",
+  "/vocabulary": "Word explorer",
+  "/revision": "Revision room",
+};
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const router = useRouter();
+  const [dark, setDark] = useState(false);
+
+  useEffect(() => {
+    const stored = window.localStorage.getItem("malar-theme");
+    const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate the theme preference from browser storage after SSR.
+    setDark(stored ? stored === "dark" : Boolean(prefersDark));
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", dark);
+    window.localStorage.setItem("malar-theme", dark ? "dark" : "light");
+  }, [dark]);
+
+  useEffect(() => {
+    const handleSearchShortcut = (event: KeyboardEvent) => {
+      if (!(event.metaKey || event.ctrlKey) || event.key.toLowerCase() !== "k") return;
+      event.preventDefault();
+      const search = document.querySelector<HTMLInputElement>(".explorer-search-panel input");
+      if (pathname.startsWith("/vocabulary") && search) search.focus();
+      else router.push("/vocabulary?focus=search");
+    };
+    window.addEventListener("keydown", handleSearchShortcut);
+    return () => window.removeEventListener("keydown", handleSearchShortcut);
+  }, [pathname, router]);
+
+  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter study" : routeLabels[pathname] ?? "Malar Korean";
+
+  return (
+    <MotionConfig reducedMotion="user">
+    <div className="app-frame">
+      <aside className="desktop-sidebar" aria-label="Main navigation">
+        <Link href="/" className="brand-lockup" aria-label="Malar Korean home">
+          <span className="brand-mark"><Flower2 size={25} strokeWidth={2.2} /></span>
+          <span className="brand-name-wrap">
+            <strong className="brand-name">malar</strong>
+            <span className="brand-caption">EPS-TOPIK KOREAN</span>
+          </span>
+        </Link>
+
+        <div className="sidebar-section-label">LEARN</div>
+        <nav className="side-nav">
+          {navigation.map(({ href, label, icon: Icon }) => {
+            const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+            return (
+              <Link key={href} href={href} className={cn("side-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
+                <span className="nav-icon"><Icon size={19} strokeWidth={2} /></span>
+                <span>{label}</span>
+                {active && <span className="nav-active-dot" aria-hidden="true" />}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="sidebar-chapter-card clay-inset">
+          <div className="sidebar-chapter-kicker"><span className="tiny-live-dot" /> CURRENTLY OPEN</div>
+          <div className="sidebar-chapter-title">Chapter 01</div>
+          <div className="sidebar-chapter-subtitle">Self Introduction</div>
+          <div className="sidebar-mini-progress"><span style={{ width: "22%" }} /></div>
+          <Link href="/chapters/1?study=1" className="sidebar-continue">
+            Pick up learning <ArrowUpRight size={15} />
+          </Link>
+        </div>
+
+        <div className="sidebar-spacer" />
+        <div className="sidebar-footnote">
+          <span className="sidebar-foot-icon"><Sparkles size={15} /></span>
+          <span><strong>One word at a time.</strong><small>Made for Tamil learners</small></span>
+        </div>
+      </aside>
+
+      <div className="main-column">
+        <header className="topbar">
+          <div className="topbar-heading">
+            <span className="topbar-brand-mobile"><span className="brand-mark small"><Flower2 size={19} /></span><b>malar</b></span>
+            <div className="breadcrumb">
+              <span>LEARNING SPACE</span><ChevronRight size={13} /><strong>{routeLabel}</strong>
+            </div>
+          </div>
+          <div className="topbar-actions">
+            <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary">
+              <Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd>
+            </Link>
+            <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>
+              {dark ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
+            <div className="profile-chip" aria-label="Learner profile">
+              <span className="profile-avatar">M</span><span className="profile-name">My learning</span>
+            </div>
+          </div>
+        </header>
+
+        <main className="page-content">{children}</main>
+      </div>
+
+      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+        {navigation.map(({ href, label, icon: Icon }) => {
+          const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+          const shortLabel = label === "Word explorer" ? "Words" : label === "Revision room" ? "Review" : label;
+          return (
+            <Link key={href} href={href} className={cn("mobile-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
+              <Icon size={20} strokeWidth={active ? 2.5 : 2} />
+              <span>{shortLabel}</span>
+            </Link>
+          );
+        })}
+      </nav>
+    </div>
+    </MotionConfig>
+  );
+}

@@ -1,0 +1,33 @@
+import type { Metadata, Viewport } from "next";
+import { AppShell } from "@/components/app-shell";
+import { ProgressProvider } from "@/components/progress-provider";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: {
+    default: "Malar — EPS-TOPIK Korean",
+    template: "%s · Malar",
+  },
+  description:
+    "A calm, visual Korean vocabulary practice space for Tamil-speaking EPS-TOPIK learners.",
+  applicationName: "Malar Korean",
+  appleWebApp: { capable: true, title: "Malar Korean", statusBarStyle: "default" },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f4f0ff",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body>
+        <ProgressProvider>
+          <AppShell>{children}</AppShell>
+        </ProgressProvider>
+      </body>
+    </html>
+  );
+}

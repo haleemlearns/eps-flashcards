@@ -1,0 +1,118 @@
+"use client";
+
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronRight, CircleDot, Flame, Heart, Languages, Sparkles, Target } from "lucide-react";
+import { motion } from "framer-motion";
+import { useLearningProgress } from "@/components/progress-provider";
+import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
+import { formatChapter } from "@/lib/utils";
+import type { ChapterSummary, VocabularyItem } from "@/types/vocabulary";
+
+export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]; vocabulary: VocabularyItem[] }) {
+  const progress = useLearningProgress();
+  const total = vocabulary.length;
+  const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
+  const learnedPercent = total ? Math.round((learnedCount / total) * 100) : 0;
+  const dailyCount = progress.todayLearnedIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
+  const goalPercent = Math.min(100, Math.round((dailyCount / progress.dailyGoal) * 100));
+  const readyChapters = chapters.filter((chapter) => chapter.available).length;
+
+  const loadedDifficult = progress.difficultIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
+  const loadedFavorites = progress.favoriteIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
+  const stats = [
+    { label: "Chapters on path", value: chapters.length, note: `${readyChapters} source-ready`, icon: BookOpen, tone: "lavender" },
+    { label: "Vocabulary words", value: total, note: "from supplied chapters", icon: Languages, tone: "blue" },
+    { label: "Learned words", value: learnedCount, note: `${learnedPercent}% of this chapter`, icon: Check, tone: "mint" },
+    { label: "In your focus list", value: loadedDifficult, note: "ready for revision", icon: Flame, tone: "peach" },
+    { label: "Saved favorites", value: loadedFavorites, note: "your personal collection", icon: Heart, tone: "pink" },
+  ] as const;
+
+  return (
+    <div className="dashboard-page page-stack">
+      <motion.section className="welcome-row" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
+        <div>
+          <div className="eyebrow"><Sparkles size={14} /> A SOFTER WAY TO STUDY</div>
+          <h1>Good to see you, <span>learner.</span></h1>
+          <p>Your next small step in Korean starts right here.</p>
+        </div>
+        <div className="welcome-tag"><span className="welcome-tag-icon"><Languages size={19} /></span><span><strong>தமிழ் · 한국어</strong><small>Your study languages</small></span></div>
+      </motion.section>
+
+      <motion.section className="hero-clay" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.05 }}>
+        <div className="hero-orb hero-orb-one" /><div className="hero-orb hero-orb-two" />
+        <div className="hero-copy">
+          <ClayBadge tone="lavender"><span className="tiny-live-dot" /> YOUR LEARNING JOURNEY</ClayBadge>
+          <h2>A little Korean,<br /><em>every day.</em></h2>
+          <p>Meet people, introduce yourself, and grow your vocabulary one tactile flashcard at a time.</p>
+          <Link href="/chapters/1?study=1" className="clay-button clay-button-primary hero-cta">
+            <span>Continue Chapter 01</span><ArrowRight size={17} />
+          </Link>
+          <div className="hero-meta"><span><CircleDot size={13} /> {readyChapters} {readyChapters === 1 ? "chapter" : "chapters"} available</span><span className="hero-meta-dot">·</span><span>{total} source-based words</span></div>
+        </div>
+        <div className="hero-art" aria-hidden="true">
+          <div className="hero-sunburst"><Sparkles size={17} /></div>
+          <div className="hero-sticker hero-sticker-top"><span>가</span><small>say it gently</small></div>
+          <div className="hero-illustration-wrap">
+            <VocabularyImage src="/images/chapter-01/occupations/seonsaengnim-teacher.svg" alt="" className="hero-person-image" priority />
+          </div>
+          <div className="hero-word-pop"><strong>안녕하세요</strong><span>annyeonghaseyo</span></div>
+          <div className="hero-sticker hero-sticker-bottom">நல்வரவு <span>✦</span></div>
+        </div>
+        <div className="hero-bottom-note"><span className="hero-bottom-icon"><BookOpen size={15} /></span><span><b>Chapter 01 · Self Introduction</b><small>Countries · Occupations · First words</small></span><ArrowUpRight size={17} /></div>
+      </motion.section>
+
+      <section className="stats-grid" aria-label="Your learning statistics">
+        {stats.map(({ label, value, note, icon: Icon, tone }, index) => (
+          <motion.div key={label} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: 0.08 + index * 0.06 }}>
+            <ClayCard className={`stat-card stat-${tone}`}>
+              <div className="stat-top"><span>{label}</span><span className="stat-icon"><Icon size={17} /></span></div>
+              <div className="stat-number">{value.toLocaleString()}</div>
+              <div className="stat-note">{note}</div>
+              <div className="stat-bottom-line"><span style={{ width: `${Math.max(8, Math.min(100, value ? 18 + value * 2 : 8))}%` }} /></div>
+            </ClayCard>
+          </motion.div>
+        ))}
+      </section>
+
+      <section className="dashboard-lower-grid">
+        <ClayCard className="daily-card">
+          <div className="section-card-heading">
+            <div><span className="eyebrow">YOUR DAILY RHYTHM</span><h3>Small steps add up.</h3></div>
+            <span className="daily-icon"><Target size={20} /></span>
+          </div>
+          <div className="daily-progress-row">
+            <div className="daily-ring" style={{ ["--progress" as string]: `${goalPercent}%` }}>
+              <div><strong>{dailyCount}</strong><span>of {progress.dailyGoal}</span></div>
+            </div>
+            <div className="daily-copy"><strong>{goalPercent >= 100 ? "Goal reached — lovely work!" : "Today's word goal"}</strong><p>{goalPercent >= 100 ? "You showed up for your Korean today." : "Learn a few new words and give them time to settle."}</p><div className="goal-adjust"><span>Daily goal</span><button type="button" onClick={() => progress.setDailyGoal(progress.dailyGoal - 5)} aria-label="Decrease daily goal" disabled={progress.dailyGoal <= 5}>−</button><b>{progress.dailyGoal}</b><button type="button" onClick={() => progress.setDailyGoal(progress.dailyGoal + 5)} aria-label="Increase daily goal" disabled={progress.dailyGoal >= 30}>+</button><span>words</span></div></div>
+          </div>
+          <div className="daily-track"><span style={{ width: `${goalPercent}%` }} /></div>
+          <p className="daily-footnote"><span className="footnote-spark">✦</span> Gentle consistency beats a perfect study day.</p>
+        </ClayCard>
+
+        <ClayCard className="chapter-snapshot">
+          <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · 자기소개</p></div><div className="chapter-number-bubble">01</div></div>
+          <div className="chapter-snapshot-content">
+            <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.svg" alt="Nepal flag illustration" /></div>
+            <div className="snapshot-text"><ClayBadge tone="blue">{total} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter mastery</span><b>{learnedPercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${learnedPercent}%` }} /></div></div>
+          </div>
+          <Link href="/chapters/1" className="text-link">Explore this chapter <ChevronRight size={16} /></Link>
+        </ClayCard>
+      </section>
+
+      <section className="path-section">
+        <div className="section-heading-row"><div><span className="eyebrow">YOUR 60-CHAPTER PATH</span><h2>Learn at your own pace.</h2><p>New chapters unlock as source vocabulary is added.</p></div><Link href="/chapters" className="text-link">See all chapters <ArrowRight size={16} /></Link></div>
+        <div className="chapter-preview-grid">
+          {chapters.slice(0, 3).map((chapter) => (
+            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
+              <span className={`chapter-preview-number ${chapter.available ? "number-current" : ""}`}>{formatChapter(chapter.chapter)}</span>
+              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · Ready to study` : "Awaiting source material"}</small></span>
+              <ChevronRight size={17} />
+            </Link>
+          ))}
+        </div>
+      </section>
+      <div className="source-note"><Sparkles size={14} /><span>Chapter 01 vocabulary is based on the PDF you shared. Chapters without source files are kept empty—no guessed textbook words.</span></div>
+    </div>
+  );
+}

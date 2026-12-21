@@ -1,0 +1,166 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { ArrowLeft, ArrowRight, Check, Heart, HelpCircle, Repeat2, RotateCw, Shuffle, Sparkles, Volume2 } from "lucide-react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { useLearningProgress } from "@/components/progress-provider";
+import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
+import { KoreanAudioButton } from "@/components/korean-audio-button";
+import type { VocabularyItem } from "@/types/vocabulary";
+
+function shuffled<T>(values: T[]) {
+  const result = [...values];
+  for (let index = result.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [result[index], result[swapIndex]] = [result[swapIndex], result[index]];
+  }
+  return result;
+}
+
+export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: { items: VocabularyItem[]; title?: string; onExit?: () => void }) {
+  const progress = useLearningProgress();
+  const originalOrder = useMemo(() => items.map((item) => item.id), [items]);
+  const [order, setOrder] = useState<string[]>(originalOrder);
+  const [index, setIndex] = useState(0);
+  const [flipped, setFlipped] = useState(false);
+  const [speed, setSpeed] = useState<0.75 | 1>(1);
+
+  const current = items.find((item) => item.id === order[index]);
+  const currentIndex = index + 1;
+  const isLearned = current ? progress.learnedIds.includes(current.id) : false;
+  const isDifficult = current ? progress.difficultIds.includes(current.id) : false;
+  const isFavorite = current ? progress.favoriteIds.includes(current.id) : false;
+  const percent = items.length ? (currentIndex / items.length) * 100 : 0;
+  const currentId = current?.id;
+  const { markSeen } = progress;
+
+  useEffect(() => {
+    if (currentId) markSeen(currentId);
+  }, [currentId, markSeen]);
+
+  const next = useCallback(() => {
+    if (!items.length) return;
+    setFlipped(false);
+    setIndex((value) => (value + 1) % items.length);
+  }, [items.length]);
+
+  const previous = useCallback(() => {
+    if (!items.length) return;
+    setFlipped(false);
+    setIndex((value) => (value - 1 + items.length) % items.length);
+  }, [items.length]);
+
+  const flip = useCallback(() => setFlipped((value) => !value), []);
+
+  useEffect(() => {
+    const handleKeys = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.matches("input, textarea, select, [contenteditable='true']")) return;
+      if (event.key === "ArrowRight") { event.preventDefault(); next(); }
+      if (event.key === "ArrowLeft") { event.preventDefault(); previous(); }
+      if (event.code === "Space" && !target?.closest("button, a")) { event.preventDefault(); flip(); }
+    };
+    window.addEventListener("keydown", handleKeys);
+    return () => window.removeEventListener("keydown", handleKeys);
+  }, [flip, next, previous]);
+
+  const randomize = () => {
+    setOrder(shuffled(originalOrder));
+    setIndex(0);
+    setFlipped(false);
+  };
+
+  if (!items.length) {
+    return (
+      <div className="study-empty-state">
+        <div className="study-empty-orb"><Sparkles size={24} /></div>
+        <h2>Nothing to revise just yet.</h2>
+        <p>As you study, mark unfamiliar words as difficult and they’ll gather here for a focused review.</p>
+        {onExit && <button type="button" className="text-link" onClick={onExit}>Back to chapter <ArrowRight size={16} /></button>}
+      </div>
+    );
+  }
+
+  if (!current) return null;
+
+  return (
+    <section className="study-area" aria-label={title}>
+      <div className="study-heading-row">
+        <div className="study-heading-copy">
+          {onExit && <button className="study-back-link" onClick={onExit} type="button"><ArrowLeft size={15} /> Back to chapter</button>}
+          <div className="eyebrow"><Sparkles size={14} /> MAKE THE WORDS YOURS</div>
+          <h2>{title}</h2>
+          <p>Listen, recall, then reveal the meaning. Little by little, it sticks.</p>
+        </div>
+        <div className="study-tools">
+          <button type="button" className={`speed-toggle ${speed === 0.75 ? "is-slow" : ""}`} onClick={() => setSpeed((value) => value === 1 ? 0.75 : 1)} aria-label={`Speech speed is ${speed === 1 ? "normal" : "slow"}; switch speed`} title="Switch between slow and normal Korean speech">
+            <span className="speed-toggle-dot" />{speed === 1 ? "1× Normal" : "0.75× Slow"}
+          </button>
+          <button type="button" className="study-tool-button" onClick={randomize}><Shuffle size={15} /> Shuffle</button>
+        </div>
+      </div>
+
+      <div className="study-progress-row">
+        <div className="study-progress-track"><span style={{ width: `${percent}%` }} /></div>
+        <div className="study-counter"><strong>{String(currentIndex).padStart(2, "0")}</strong><span> / {String(items.length).padStart(2, "0")}</span></div>
+      </div>
+
+      <div className="flashcard-stage">
+        <div className="card-side-decoration card-side-left" aria-hidden="true"><span>{items.length > 1 ? items[(index - 1 + items.length) % items.length].korean : "말"}</span></div>
+        <motion.div className="flashcard-rotator" animate={{ rotateY: flipped ? 180 : 0 }} transition={{ duration: 0.54, ease: [0.22, 1, 0.36, 1] }} style={{ transformStyle: "preserve-3d" }}>
+          <ClayCard className="flashcard-surface" aria-label={`Flashcard ${currentIndex} of ${items.length}`}>
+            <div className="flashcard-front flashcard-face" style={{ backfaceVisibility: "hidden" }}>
+              <button className="card-tap-layer" type="button" onClick={() => setFlipped(true)} aria-label="Reveal the meaning" />
+              <div className="flashcard-topline">
+                <ClayBadge tone={current.category === "Countries" ? "blue" : current.category === "Occupations" ? "mint" : "lavender"}>{current.category}</ClayBadge>
+                <div className="flashcard-top-actions">
+                  <button type="button" className={`tiny-action ${isFavorite ? "is-saved" : ""}`} onClick={() => progress.toggleFavorite(current.id)} aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"} title={isFavorite ? "Remove favorite" : "Add to favorites"}><Heart size={17} fill={isFavorite ? "currentColor" : "none"} /></button>
+                  <span className="card-chapter-label">CH. {String(current.chapter).padStart(2, "0")}</span>
+                </div>
+              </div>
+              <div className="flashcard-image-wrap"><VocabularyImage src={current.image} alt={`${current.englishMeaning} illustration`} className="flashcard-image" /></div>
+              <div className="flashcard-korean-row">
+                <div><h3 lang="ko">{current.korean}</h3><span className="flashcard-romanization">{current.romanization}</span></div>
+                <KoreanAudioButton text={current.korean} label={`Listen to ${current.korean}`} speed={speed} className="flashcard-audio" />
+              </div>
+              <div className="flashcard-footer"><span><RotateCw size={14} /> Tap card to reveal meaning</span><span className="flashcard-card-num">{currentIndex} / {items.length}</span></div>
+            </div>
+
+            <div className="flashcard-back flashcard-face" style={{ transform: "rotateY(180deg)", backfaceVisibility: "hidden" }}>
+              <button className="card-tap-layer" type="button" onClick={() => setFlipped(false)} aria-label="Show the Korean word" />
+              <div className="flashcard-topline">
+                <ClayBadge tone="pink">MEANING</ClayBadge>
+                <button type="button" className={`tiny-action ${isFavorite ? "is-saved" : ""}`} onClick={() => progress.toggleFavorite(current.id)} aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}><Heart size={17} fill={isFavorite ? "currentColor" : "none"} /></button>
+              </div>
+              <div className="meaning-block">
+                <span className="meaning-label">தமிழ்</span><strong className="meaning-tamil" lang="ta">{current.tamilMeaning}</strong>
+                <span className="meaning-divider" />
+                <span className="meaning-label">ENGLISH</span><strong className="meaning-english">{current.englishMeaning}</strong>
+                <span className="meaning-romanization">{current.romanization}</span>
+              </div>
+              <div className="example-block">
+                <div className="example-heading"><span>IN A SENTENCE</span><KoreanAudioButton text={current.exampleSentence.korean} label={`Listen to example: ${current.exampleSentence.korean}`} speed={speed} size="small" /></div>
+                <p className="example-korean" lang="ko">{current.exampleSentence.korean}</p>
+                <p className="example-romanization">{current.exampleSentence.romanization}</p>
+                <p className="example-tamil" lang="ta">{current.exampleSentence.tamilMeaning}</p>
+                <p className="example-english">{current.exampleSentence.englishMeaning}</p>
+              </div>
+              <div className="flashcard-footer"><span><Volume2 size={14} /> Browser Korean speech · ko-KR</span><button type="button" className="back-to-word" onClick={() => setFlipped(false)}>Korean side <RotateCw size={13} /></button></div>
+            </div>
+          </ClayCard>
+        </motion.div>
+        <div className="card-side-decoration card-side-right" aria-hidden="true"><span>{items.length > 1 ? items[(index + 1) % items.length].korean : "안"}</span></div>
+      </div>
+
+      <div className="flashcard-controls">
+        <button className="control-previous" onClick={previous} type="button" aria-label="Previous flashcard"><ArrowLeft size={18} /><span>Previous</span></button>
+        <div className="flashcard-mark-actions">
+          <button type="button" className={`mark-button mark-difficult ${isDifficult ? "is-marked" : ""}`} onClick={() => progress.toggleDifficult(current.id)}><HelpCircle size={17} /><span>{isDifficult ? "On focus list" : "Difficult"}</span></button>
+          <button type="button" className={`mark-button mark-learned ${isLearned ? "is-marked" : ""}`} onClick={() => progress.toggleLearned(current.id)}><Check size={17} /><span>{isLearned ? "Learned" : "Mark learned"}</span></button>
+        </div>
+        <button className="control-next" onClick={next} type="button" aria-label="Next flashcard"><span>Next</span><ArrowRight size={18} /></button>
+      </div>
+      <div className="study-shortcuts"><span><kbd>←</kbd><kbd>→</kbd> move between cards</span><span><kbd>space</kbd> flip card</span><span><Repeat2 size={13} /> progress saves on this device</span></div>
+    </section>
+  );
+}

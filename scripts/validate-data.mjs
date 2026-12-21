@@ -278,6 +278,25 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 6) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 100 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 6 Book Mode must preserve printed pages 100–109 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 6 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 6 page must remain explicitly source-verified.`);
+    }
+    if (chapter) {
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![101, 104].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 6 vocabulary ${item.id} needs its printed English gloss and source page 101 or 104.`);
+        }
+      }
+    }
+  }
   validateNoSourceAnswerKeys(book, file);
 }
 

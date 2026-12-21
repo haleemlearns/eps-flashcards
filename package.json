@@ -9,6 +9,7 @@
     "start": "next start --hostname 0.0.0.0",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
+    "test:speech": "node scripts/test-korean-speech.mjs",
     "validate:data": "node scripts/validate-data.mjs"
   },
   "dependencies": {

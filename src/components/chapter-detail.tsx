@@ -7,6 +7,7 @@ import { ChapterBookView } from "@/components/chapter-book";
 import { FlashcardStudy } from "@/components/flashcard-study";
 import { useLearningProgress } from "@/components/progress-provider";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
+import { KoreanText } from "@/components/korean-text";
 import { ClayBadge, ClayButton, ClayCard, VocabularyImage } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
 import type { ChapterContent, VocabularyItem } from "@/types/vocabulary";
@@ -69,7 +70,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
         <div className="chapter-hero-copy">
           <div className="eyebrow"><span className="tiny-live-dot" /> CHAPTER {formatChapter(content.chapter)} · {sourceReviewLabel}</div>
           <h1>{content.englishTitle}</h1>
-          <p className="chapter-title-korean" lang="ko">{content.title}</p>
+          <KoreanText text={content.title} id={`chapter:${content.chapter}:title`} label={`Chapter title: ${content.title}`} className="chapter-title-korean" audioSize="normal" />
           <p className="chapter-hero-description">{chapterDescription}</p>
           <div className="chapter-hero-badges"><ClayBadge tone="blue"><BookOpen size={13} /> {content.vocabulary.length} vocabulary cards</ClayBadge><ClayBadge tone="mint"><Layers3 size={13} /> {categoryCounts.length} learning groups</ClayBadge></div>
           <div className="chapter-hero-actions"><ClayButton icon={<Sparkles size={16} />} onClick={() => changeMode("flashcards")}>Start learning</ClayButton><button className="chapter-secondary-action" onClick={() => { setCategory("All words"); changeMode("revision"); }}><Flame size={16} /> Review focus words <span>{progress.difficultIds.filter((id) => id.startsWith(chapterPrefix)).length}</span></button></div>
@@ -88,7 +89,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
         ].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
       </div>
 
-      {mode === "book" && content.book && <ChapterBookView book={content.book} vocabulary={content.vocabulary} />}
+      {mode === "book" && content.book && <ChapterBookView book={content.book} vocabulary={content.vocabulary} chapter={content.chapter} />}
       {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} practice`} onExit={() => setMode(content.book ? "book" : "overview")} />}
 
       {mode === "overview" && (

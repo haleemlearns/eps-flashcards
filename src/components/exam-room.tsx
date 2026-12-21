@@ -2,13 +2,14 @@
 
 import { useState } from "react";
 import { ArrowRight, BadgeCheck, ClipboardList, RotateCcw, Sparkles } from "lucide-react";
+import { KoreanText } from "@/components/korean-text";
 import { useLearningProgress } from "@/components/progress-provider";
 import { ClayCard } from "@/components/ui-kit";
 import type { BookText, SupplementaryExamPack } from "@/types/vocabulary";
 
-function SupplementaryText({ text }: { text: BookText }) {
+function SupplementaryText({ text, id }: { text: BookText; id: string }) {
   return <div className="exam-text">
-    {text.korean && <p className="exam-text-korean" lang="ko">{text.korean}</p>}
+    {text.korean && <KoreanText text={text.korean} id={id} label={`Supplementary exam Korean: ${text.korean}`} className="exam-text-korean" />}
     {text.learnerEnglish && <p><span>Supplementary English</span>{text.learnerEnglish}</p>}
     {text.learnerTamil && <p className="exam-text-tamil" lang="ta"><span>தமிழ் ஆதரவு · supplementary</span>{text.learnerTamil}</p>}
   </div>;
@@ -71,7 +72,7 @@ export function ExamRoom({ packs }: { packs: SupplementaryExamPack[] }) {
             <ClayCard className="exam-question-card" key={question.id}>
               <div className="exam-question-number">{String(index + 1).padStart(2, "0")}</div>
               <div className="exam-question-content">
-                <SupplementaryText text={question.prompt} />
+                <SupplementaryText text={question.prompt} id={`exam:${pack.chapter}:${question.id}:prompt`} />
                 <div className="exam-options">
                   {question.options.map((option) => {
                     const chosen = selected === option.id;
@@ -79,11 +80,11 @@ export function ExamRoom({ packs }: { packs: SupplementaryExamPack[] }) {
                     const wrongChoice = submitted && chosen && !correctOption;
                     return <label className={`exam-option ${chosen ? "is-selected" : ""} ${correctOption ? "is-correct" : ""} ${wrongChoice ? "is-wrong" : ""}`} key={option.id}>
                       <input type="radio" name={question.id} value={option.id} checked={chosen} disabled={submitted} onChange={() => setAnswers((current) => ({ ...current, [question.id]: option.id }))} />
-                      <SupplementaryText text={option.text} />
+                      <SupplementaryText text={option.text} id={`exam:${pack.chapter}:${question.id}:option:${option.id}`} />
                     </label>;
                   })}
                 </div>
-                {submitted && <div className="exam-explanation"><strong>{isCorrect ? "Correct" : `Correct answer: ${question.options.find((option) => option.id === question.correctOptionId)?.text.korean ?? question.options.find((option) => option.id === question.correctOptionId)?.text.learnerEnglish}`}</strong><SupplementaryText text={question.explanation} /></div>}
+                {submitted && <div className="exam-explanation"><strong>{isCorrect ? "Correct" : `Correct answer: ${question.options.find((option) => option.id === question.correctOptionId)?.text.korean ?? question.options.find((option) => option.id === question.correctOptionId)?.text.learnerEnglish}`}</strong><SupplementaryText text={question.explanation} id={`exam:${pack.chapter}:${question.id}:explanation`} /></div>}
               </div>
             </ClayCard>
           );

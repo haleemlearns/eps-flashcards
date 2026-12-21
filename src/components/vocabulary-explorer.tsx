@@ -32,7 +32,7 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
     return items.filter((item) => {
-      const matchesQuery = !normalizedQuery || [item.korean, item.romanization, item.tamilMeaning, item.englishMeaning, item.category].some((value) => value.toLocaleLowerCase().includes(normalizedQuery));
+      const matchesQuery = !normalizedQuery || [item.korean, item.romanization, item.tamilMeaning, item.englishMeaning, item.sourceEnglish ?? "", item.category].some((value) => value.toLocaleLowerCase().includes(normalizedQuery));
       const matchesCollection = collection === "all" ||
         (collection === "favorites" && progress.favoriteIds.includes(item.id)) ||
         (collection === "learned" && progress.learnedIds.includes(item.id)) ||
@@ -57,7 +57,7 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
     <div className="vocabulary-page page-stack">
       <section className="page-heading-row explorer-heading-row">
         <div><div className="eyebrow"><Search size={14} /> YOUR WORD COLLECTION</div><h1>Explore vocabulary</h1><p>Search by Korean, Tamil, English, or romanization.</p></div>
-        <div className="explorer-total"><strong>{items.length}</strong><span>words in your library</span><div className="explorer-tiny-line"><span style={{ width: `${Math.min(100, chapters.filter((item) => item.available).length / 60 * 100)}%` }} /></div><small>Chapter 01 source set</small></div>
+        <div className="explorer-total"><strong>{items.length}</strong><span>words in your library</span><div className="explorer-tiny-line"><span style={{ width: `${Math.min(100, chapters.filter((item) => item.available).length / 60 * 100)}%` }} /></div><small>{chapters.filter((item) => item.available).length} available chapters</small></div>
       </section>
 
       <section className="explorer-search-panel">
@@ -91,8 +91,8 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
                   <div className="vocab-card-topline"><ClayBadge tone={tone}>{item.category}</ClayBadge>{learned && <span className="learned-marker"><Check size={12} /> Learned</span>}</div>
                   <div className="vocabulary-korean" lang="ko">{item.korean}</div>
                   <div className="vocabulary-romaji">{item.romanization}</div>
-                  <div className="vocabulary-tamil" lang="ta">{item.tamilMeaning}</div>
-                  <div className="vocabulary-english">{item.englishMeaning}</div>
+                  <div className="vocabulary-tamil"><span>தமிழ் · LEARNER SUPPORT</span><strong lang="ta">{item.tamilMeaning}</strong></div>
+                  <div className="vocabulary-english"><span>{item.sourceEnglish ? "TEXTBOOK ENGLISH" : "ENGLISH"}</span><strong>{item.sourceEnglish ?? item.englishMeaning}</strong></div>
                 </div>
                 <span className="vocabulary-card-arrow"><ChevronRight size={16} /></span>
               </button>
@@ -109,7 +109,7 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
       <ClayModal open={Boolean(selectedWord)} onClose={closeModal} label={selectedWord ? `${selectedWord.korean} vocabulary details` : "Vocabulary details"} className="word-detail-modal">
         {selectedWord && <VocabularyDetails item={selectedWord} onClose={closeModal} />}
       </ClayModal>
-      <div className="explorer-source-note"><Sparkles size={14} /><span>Only words present in the provided Chapter 1 source are listed. More chapters can be added as separate JSON data files.</span></div>
+      <div className="explorer-source-note"><Sparkles size={14} /><span>Words come from the available chapter data. Chapter 1’s printed English glosses are identified separately from its supplementary learner translations.</span></div>
     </div>
   );
 }
@@ -127,8 +127,17 @@ function VocabularyDetails({ item, onClose }: { item: VocabularyItem; onClose: (
       <div className="word-detail-copy">
         <div className="word-detail-top"><ClayBadge tone={tone}>{item.category}</ClayBadge><button type="button" className={`tile-action ${favorite ? "is-favorite" : ""}`} onClick={() => progress.toggleFavorite(item.id)} aria-label={favorite ? "Remove from favorites" : "Add to favorites"}><Heart size={17} fill={favorite ? "currentColor" : "none"} /></button></div>
         <div className="word-detail-korean-row"><div><h2 lang="ko">{item.korean}</h2><p>{item.romanization}</p></div><KoreanAudioButton text={item.korean} label={`Listen to ${item.korean}`} /></div>
-        <div className="word-detail-translations"><div><span>தமிழ் · TAMIL</span><strong lang="ta">{item.tamilMeaning}</strong></div><div><span>ENGLISH</span><strong>{item.englishMeaning}</strong></div></div>
-        <div className="word-detail-example"><div className="example-heading"><span>GUIDED PRACTICE</span><KoreanAudioButton text={item.exampleSentence.korean} label={`Listen to example ${item.exampleSentence.korean}`} size="small" /></div><p className="example-korean" lang="ko">{item.exampleSentence.korean}</p><p className="example-romanization">{item.exampleSentence.romanization}</p><p className="example-tamil" lang="ta">{item.exampleSentence.tamilMeaning}</p><p className="example-english">{item.exampleSentence.englishMeaning}</p></div>
+        <div className="word-detail-translations">
+          <div><span>தமிழ் · LEARNER SUPPORT</span><strong lang="ta">{item.tamilMeaning}</strong></div>
+          <div><span>{item.sourceEnglish ? "ENGLISH · TEXTBOOK GLOSS" : "ENGLISH"}</span><strong>{item.sourceEnglish ?? item.englishMeaning}</strong></div>
+          {item.sourceEnglish && item.englishMeaning.trim().toLocaleLowerCase() !== item.sourceEnglish.trim().toLocaleLowerCase() && <div><span>ENGLISH LEARNER NOTE · SUPPLEMENTARY</span><strong>{item.englishMeaning}</strong></div>}
+        </div>
+        <div className="word-detail-example">
+          <div className="example-heading"><span>{item.exampleSentence.source === "textbook" ? "TEXTBOOK KOREAN EXAMPLE" : "SUPPLEMENTARY GUIDED PRACTICE · NOT A TEXTBOOK QUOTE"}</span><KoreanAudioButton text={item.exampleSentence.korean} label={`Listen to example ${item.exampleSentence.korean}`} size="small" /></div>
+          <p className="example-korean" lang="ko">{item.exampleSentence.korean}</p><p className="example-romanization">{item.exampleSentence.romanization}</p>
+          <div className="example-translation-row"><span className="example-translation-label">{item.exampleSentence.source === "textbook" ? "Tamil translation" : "Tamil learner support · supplementary"}</span><p className="example-tamil" lang="ta">{item.exampleSentence.tamilMeaning}</p></div>
+          <div className="example-translation-row"><span className="example-translation-label">{item.exampleSentence.source === "textbook" ? "English translation" : "English learner support · supplementary"}</span><p className="example-english">{item.exampleSentence.englishMeaning}</p></div>
+        </div>
         <div className="word-detail-actions"><button type="button" className={`mark-button mark-learned ${learned ? "is-marked" : ""}`} onClick={() => progress.toggleLearned(item.id)}>{learned ? <Check size={16} /> : <Bookmark size={16} />}{learned ? "Learned" : "Mark learned"}</button><button type="button" className={`mark-button mark-difficult ${difficult ? "is-marked" : ""}`} onClick={() => progress.toggleDifficult(item.id)}><Flame size={16} />{difficult ? "On focus list" : "Mark difficult"}</button><button type="button" className="clay-button clay-button-soft detail-done" onClick={onClose}>Done <ArrowRight size={15} /></button></div>
       </div>
     </div>

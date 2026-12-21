@@ -58,10 +58,10 @@ export function KoreanAudioButton({ text, label, size = "normal", speed = 1, cla
   };
 
   const title = !supported
-    ? "Korean speech is unavailable in this browser"
+    ? "Browser-generated Korean speech is unavailable in this browser; original textbook audio is not included"
     : voice
-      ? `Play Korean pronunciation using ${voice.name}`
-      : "Play Korean pronunciation (the browser will use its ko-KR fallback voice if available)";
+      ? `Browser-generated Korean speech using ${voice.name}; this is not original textbook audio`
+      : "Browser-generated Korean speech using a ko-KR voice if available; this is not original textbook audio";
 
   return (
     <button
@@ -69,7 +69,7 @@ export function KoreanAudioButton({ text, label, size = "normal", speed = 1, cla
       onClick={speak}
       disabled={!supported || !text.trim()}
       className={cn("clay-icon-button audio-button", size === "small" && "audio-button-small", speaking && "is-speaking", className)}
-      aria-label={label ?? `Listen to ${text}`}
+      aria-label={`Play browser-generated Korean speech (not textbook audio): ${label ?? text}`}
       title={title}
     >
       {speaking ? <AudioLines size={size === "small" ? 15 : 18} className="audio-wave-icon" /> : <Volume2 size={size === "small" ? 15 : 18} />}

@@ -13,6 +13,9 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
   const total = vocabulary.length;
   const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
   const learnedPercent = total ? Math.round((learnedCount / total) * 100) : 0;
+  const chapterOneItems = vocabulary.filter((item) => item.chapter === 1);
+  const chapterOneLearned = chapterOneItems.filter((item) => progress.learnedIds.includes(item.id)).length;
+  const chapterOnePercent = chapterOneItems.length ? Math.round((chapterOneLearned / chapterOneItems.length) * 100) : 0;
   const dailyCount = progress.todayLearnedIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
   const goalPercent = Math.min(100, Math.round((dailyCount / progress.dailyGoal) * 100));
   const readyChapters = chapters.filter((chapter) => chapter.available).length;
@@ -22,7 +25,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
   const stats = [
     { label: "Chapters on path", value: chapters.length, note: `${readyChapters} source-ready`, icon: BookOpen, tone: "lavender" },
     { label: "Vocabulary words", value: total, note: "from supplied chapters", icon: Languages, tone: "blue" },
-    { label: "Learned words", value: learnedCount, note: `${learnedPercent}% of this chapter`, icon: Check, tone: "mint" },
+    { label: "Learned words", value: learnedCount, note: `${learnedPercent}% of your library`, icon: Check, tone: "mint" },
     { label: "In your focus list", value: loadedDifficult, note: "ready for revision", icon: Flame, tone: "peach" },
     { label: "Saved favorites", value: loadedFavorites, note: "your personal collection", icon: Heart, tone: "pink" },
   ] as const;
@@ -94,7 +97,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · 자기소개</p></div><div className="chapter-number-bubble">01</div></div>
           <div className="chapter-snapshot-content">
             <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.webp" alt="Nepal flag illustration" /></div>
-            <div className="snapshot-text"><ClayBadge tone="blue">{total} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter mastery</span><b>{learnedPercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${learnedPercent}%` }} /></div></div>
+            <div className="snapshot-text"><ClayBadge tone="blue">{chapterOneItems.length} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter 01 mastery</span><b>{chapterOnePercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${chapterOnePercent}%` }} /></div></div>
           </div>
           <Link href="/chapters/1" className="text-link">Explore this chapter <ChevronRight size={16} /></Link>
         </ClayCard>
@@ -104,9 +107,9 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
         <div className="section-heading-row"><div><span className="eyebrow">YOUR 60-CHAPTER PATH</span><h2>Learn at your own pace.</h2><p>New chapters unlock as source vocabulary is added.</p></div><Link href="/chapters" className="text-link">See all chapters <ArrowRight size={16} /></Link></div>
         <div className="chapter-preview-grid">
           {chapters.slice(0, 3).map((chapter) => (
-            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
+            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}${chapter.bookAvailable ? "?mode=book" : ""}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
               <span className={`chapter-preview-number ${chapter.available ? "number-current" : ""}`}>{formatChapter(chapter.chapter)}</span>
-              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · Ready to study` : "Awaiting source material"}</small></span>
+              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · ${chapter.bookAvailable ? `${chapter.bookPageCount} source pages · Book Mode` : "Ready to study"}` : "Awaiting source material"}</small></span>
               <ChevronRight size={17} />
             </Link>
           ))}

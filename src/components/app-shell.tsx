@@ -4,7 +4,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowUpRight,
+  BarChart3,
   ChevronRight,
+  ClipboardList,
   Flower2,
   Home,
   LibraryBig,
@@ -16,25 +18,46 @@ import {
 } from "lucide-react";
 import { MotionConfig } from "framer-motion";
 import { useEffect, useState } from "react";
-import { cn } from "@/lib/utils";
+import { useLearningProgress } from "@/components/progress-provider";
+import { cn, formatChapter } from "@/lib/utils";
+import type { ChapterSummary } from "@/types/vocabulary";
 
 const navigation = [
   { href: "/", label: "Home", icon: Home },
-  { href: "/chapters", label: "Chapters", icon: LibraryBig },
-  { href: "/vocabulary", label: "Word explorer", icon: Search },
-  { href: "/revision", label: "Revision room", icon: RotateCcw },
+  { href: "/chapters", label: "Book", icon: LibraryBig },
+  { href: "/practice", label: "Practice", icon: Sparkles },
+  { href: "/exam", label: "Exam", icon: ClipboardList },
+  { href: "/vocabulary", label: "Vocabulary library", icon: Search },
+  { href: "/revision", label: "Revision", icon: RotateCcw },
+  { href: "/progress", label: "Progress", icon: BarChart3 },
+];
+
+const mobileNavigation = [
+  { href: "/chapters", label: "Book", icon: LibraryBig },
+  { href: "/practice", label: "Practice", icon: Sparkles },
+  { href: "/exam", label: "Exam", icon: ClipboardList },
+  { href: "/revision", label: "Review", icon: RotateCcw },
+  { href: "/progress", label: "Progress", icon: BarChart3 },
 ];
 
 const routeLabels: Record<string, string> = {
   "/": "Your learning space",
-  "/chapters": "The chapter path",
-  "/vocabulary": "Word explorer",
+  "/chapters": "Book & chapters",
+  "/practice": "Practice",
+  "/exam": "Exam mode",
+  "/vocabulary": "Vocabulary library",
   "/revision": "Revision room",
+  "/progress": "Progress & backup",
 };
 
-export function AppShell({ children }: { children: React.ReactNode }) {
+function isActiveRoute(pathname: string, href: string) {
+  return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+}
+
+export function AppShell({ children, primaryChapter }: { children: React.ReactNode; primaryChapter: ChapterSummary | null }) {
   const pathname = usePathname();
   const router = useRouter();
+  const progress = useLearningProgress();
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
@@ -61,88 +84,67 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     return () => window.removeEventListener("keydown", handleSearchShortcut);
   }, [pathname, router]);
 
-  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter study" : routeLabels[pathname] ?? "Malar Korean";
+  const routeLabel = pathname.startsWith("/chapters/") ? "Chapter Book Mode" : routeLabels[pathname] ?? "Malar Korean";
+  const chapterPrefix = primaryChapter ? `ch${formatChapter(primaryChapter.chapter)}-` : "";
+  const chapterLearned = primaryChapter ? progress.learnedIds.filter((id) => id.startsWith(chapterPrefix)).length : 0;
+  const chapterPercent = primaryChapter?.vocabularyCount ? Math.round(chapterLearned / primaryChapter.vocabularyCount * 100) : 0;
+  const primaryChapterHref = primaryChapter ? `/chapters/${primaryChapter.chapter}${primaryChapter.bookAvailable ? "?mode=book" : ""}` : "/chapters";
 
   return (
     <MotionConfig reducedMotion="user">
-    <div className="app-frame">
-      <aside className="desktop-sidebar" aria-label="Main navigation">
-        <Link href="/" className="brand-lockup" aria-label="Malar Korean home">
-          <span className="brand-mark"><Flower2 size={25} strokeWidth={2.2} /></span>
-          <span className="brand-name-wrap">
-            <strong className="brand-name">malar</strong>
-            <span className="brand-caption">EPS-TOPIK KOREAN</span>
-          </span>
-        </Link>
+      <div className="app-frame">
+        <aside className="desktop-sidebar" aria-label="Main navigation">
+          <Link href="/" className="brand-lockup" aria-label="Malar Korean home">
+            <span className="brand-mark"><Flower2 size={25} strokeWidth={2.2} /></span>
+            <span className="brand-name-wrap"><strong className="brand-name">malar</strong><span className="brand-caption">EPS-TOPIK KOREAN</span></span>
+          </Link>
 
-        <div className="sidebar-section-label">LEARN</div>
-        <nav className="side-nav">
-          {navigation.map(({ href, label, icon: Icon }) => {
-            const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
-            return (
-              <Link key={href} href={href} className={cn("side-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
-                <span className="nav-icon"><Icon size={19} strokeWidth={2} /></span>
-                <span>{label}</span>
-                {active && <span className="nav-active-dot" aria-hidden="true" />}
-              </Link>
-            );
+          <div className="sidebar-section-label">LEARN</div>
+          <nav className="side-nav">
+            {navigation.map(({ href, label, icon: Icon }) => {
+              const active = isActiveRoute(pathname, href);
+              return <Link key={href} href={href} className={cn("side-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
+                <span className="nav-icon"><Icon size={19} strokeWidth={2} /></span><span>{label}</span>{active && <span className="nav-active-dot" aria-hidden="true" />}
+              </Link>;
+            })}
+          </nav>
+
+          {primaryChapter && <div className="sidebar-chapter-card clay-inset">
+            <div className="sidebar-chapter-kicker"><span className="tiny-live-dot" /> {primaryChapter.bookAvailable ? "SOURCE BOOK READY" : "VOCABULARY READY"}</div>
+            <div className="sidebar-chapter-title">Chapter {formatChapter(primaryChapter.chapter)}</div>
+            <div className="sidebar-chapter-subtitle">{primaryChapter.englishTitle ?? "Chapter study"}</div>
+            <div className="sidebar-mini-progress"><span style={{ width: `${chapterPercent}%` }} /></div>
+            <Link href={primaryChapterHref} className="sidebar-continue">{primaryChapter.bookAvailable ? "Open Book Mode" : "Open chapter"}<ArrowUpRight size={15} /></Link>
+          </div>}
+
+          <div className="sidebar-spacer" />
+          <div className="sidebar-footnote"><span className="sidebar-foot-icon"><Sparkles size={15} /></span><span><strong>One word at a time.</strong><small>Made for Tamil learners</small></span></div>
+        </aside>
+
+        <div className="main-column">
+          <header className="topbar">
+            <div className="topbar-heading">
+              <Link href="/" className="topbar-brand-mobile" aria-label="Malar home"><span className="brand-mark small"><Flower2 size={19} /></span><b>malar</b></Link>
+              <div className="breadcrumb"><span>LEARNING SPACE</span><ChevronRight size={13} /><strong>{routeLabel}</strong></div>
+            </div>
+            <div className="topbar-actions">
+              <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary"><Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd></Link>
+              <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
+              <div className="profile-chip" aria-label="Learner profile"><span className="profile-avatar">M</span><span className="profile-name">My learning</span></div>
+            </div>
+          </header>
+          <main className="page-content">{children}</main>
+        </div>
+
+        <nav className="mobile-bottom-nav" aria-label="Learning modes">
+          {mobileNavigation.map(({ href, label, icon: Icon }) => {
+            const active = isActiveRoute(pathname, href);
+            return <Link key={href} href={href} className={cn("mobile-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
+              <Icon size={20} strokeWidth={active ? 2.5 : 2} /><span>{label}</span>
+            </Link>;
           })}
         </nav>
-
-        <div className="sidebar-chapter-card clay-inset">
-          <div className="sidebar-chapter-kicker"><span className="tiny-live-dot" /> CURRENTLY OPEN</div>
-          <div className="sidebar-chapter-title">Chapter 01</div>
-          <div className="sidebar-chapter-subtitle">Self Introduction</div>
-          <div className="sidebar-mini-progress"><span style={{ width: "22%" }} /></div>
-          <Link href="/chapters/1?study=1" className="sidebar-continue">
-            Pick up learning <ArrowUpRight size={15} />
-          </Link>
-        </div>
-
-        <div className="sidebar-spacer" />
-        <div className="sidebar-footnote">
-          <span className="sidebar-foot-icon"><Sparkles size={15} /></span>
-          <span><strong>One word at a time.</strong><small>Made for Tamil learners</small></span>
-        </div>
-      </aside>
-
-      <div className="main-column">
-        <header className="topbar">
-          <div className="topbar-heading">
-            <span className="topbar-brand-mobile"><span className="brand-mark small"><Flower2 size={19} /></span><b>malar</b></span>
-            <div className="breadcrumb">
-              <span>LEARNING SPACE</span><ChevronRight size={13} /><strong>{routeLabel}</strong>
-            </div>
-          </div>
-          <div className="topbar-actions">
-            <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary">
-              <Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd>
-            </Link>
-            <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>
-              {dark ? <Sun size={18} /> : <Moon size={18} />}
-            </button>
-            <div className="profile-chip" aria-label="Learner profile">
-              <span className="profile-avatar">M</span><span className="profile-name">My learning</span>
-            </div>
-          </div>
-        </header>
-
-        <main className="page-content">{children}</main>
       </div>
-
-      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
-        {navigation.map(({ href, label, icon: Icon }) => {
-          const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
-          const shortLabel = label === "Word explorer" ? "Words" : label === "Revision room" ? "Review" : label;
-          return (
-            <Link key={href} href={href} className={cn("mobile-nav-link", active && "is-active")} aria-current={active ? "page" : undefined}>
-              <Icon size={20} strokeWidth={active ? 2.5 : 2} />
-              <span>{shortLabel}</span>
-            </Link>
-          );
-        })}
-      </nav>
-    </div>
     </MotionConfig>
   );
 }

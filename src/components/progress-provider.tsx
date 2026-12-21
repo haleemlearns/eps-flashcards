@@ -1,17 +1,19 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import {
+  EMPTY_PROGRESS,
+  PROGRESS_STORAGE_KEY,
+  localDayKey,
+  normalizeProgress,
+  restoreProgress as restoreSavedProgress,
+  scheduleReview,
+  type ExamAttempt,
+  type LearningProgress,
+  type ReviewRating,
+} from "@/lib/progress-storage";
 
-const STORAGE_KEY = "malar-eps-progress-v1";
-
-type LearningProgress = {
-  learnedIds: string[];
-  difficultIds: string[];
-  favoriteIds: string[];
-  seenIds: string[];
-  todayLearnedIds: string[];
-  dailyGoal: number;
-};
+export type { ExamAttempt, LearningProgress, ReviewRating, ReviewScheduleEntry } from "@/lib/progress-storage";
 
 type ProgressContextValue = LearningProgress & {
   hydrated: boolean;
@@ -20,43 +22,16 @@ type ProgressContextValue = LearningProgress & {
   toggleFavorite: (id: string) => void;
   markSeen: (id: string) => void;
   setDailyGoal: (goal: number) => void;
-};
-
-const EMPTY_PROGRESS: LearningProgress = {
-  learnedIds: [],
-  difficultIds: [],
-  favoriteIds: [],
-  seenIds: [],
-  todayLearnedIds: [],
-  dailyGoal: 10,
+  rateReview: (id: string, rating: ReviewRating) => void;
+  toggleSelfAssessment: (id: string) => void;
+  recordExamAttempt: (attempt: ExamAttempt) => void;
+  restoreProgress: (value: unknown, mode: "merge" | "replace") => void;
 };
 
 const ProgressContext = createContext<ProgressContextValue | null>(null);
 
-function todayKey() {
-  const now = new Date();
-  const month = String(now.getMonth() + 1).padStart(2, "0");
-  const day = String(now.getDate()).padStart(2, "0");
-  return `${now.getFullYear()}-${month}-${day}`;
-}
-
 function unique(values: string[]) {
   return Array.from(new Set(values));
-}
-
-function normalize(value: unknown): LearningProgress {
-  if (!value || typeof value !== "object") return EMPTY_PROGRESS;
-  const raw = value as Partial<LearningProgress> & { day?: string };
-  const arrayValue = (items: unknown) => (Array.isArray(items) ? items.filter((item): item is string => typeof item === "string") : []);
-  const sameDay = raw.day === todayKey();
-  return {
-    learnedIds: unique(arrayValue(raw.learnedIds)),
-    difficultIds: unique(arrayValue(raw.difficultIds)),
-    favoriteIds: unique(arrayValue(raw.favoriteIds)),
-    seenIds: unique(arrayValue(raw.seenIds)),
-    todayLearnedIds: sameDay ? unique(arrayValue(raw.todayLearnedIds)) : [],
-    dailyGoal: typeof raw.dailyGoal === "number" ? Math.max(5, Math.min(30, raw.dailyGoal)) : 10,
-  };
 }
 
 export function ProgressProvider({ children }: { children: React.ReactNode }) {
@@ -65,9 +40,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      const saved = window.localStorage.getItem(STORAGE_KEY);
-      // eslint-disable-next-line react-hooks/set-state-in-effect -- this is client-only persisted learning state, unavailable during SSR.
-      if (saved) setProgress(normalize(JSON.parse(saved)));
+      const saved = window.localStorage.getItem(PROGRESS_STORAGE_KEY);
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- this client-only state is unavailable during SSR.
+      if (saved) setProgress(normalizeProgress(JSON.parse(saved)));
     } catch {
       // Learning should remain usable when storage is disabled or contains stale data.
     }
@@ -77,7 +52,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!hydrated) return;
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...progress, day: todayKey() }));
+      window.localStorage.setItem(PROGRESS_STORAGE_KEY, JSON.stringify({ ...progress, day: localDayKey() }));
     } catch {
       // Private browsing can deny writes; the in-memory session still works.
     }
@@ -122,15 +97,47 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setProgress((current) => ({ ...current, dailyGoal: Math.max(5, Math.min(30, goal)) }));
   }, []);
 
-  const value = useMemo(() => ({ ...progress, hydrated, toggleLearned, toggleDifficult, toggleFavorite, markSeen, setDailyGoal }), [
-    progress,
+  const rateReview = useCallback((id: string, rating: ReviewRating) => {
+    setProgress((current) => ({
+      ...current,
+      seenIds: unique([...current.seenIds, id]),
+      reviewSchedule: { ...current.reviewSchedule, [id]: scheduleReview(current.reviewSchedule[id], rating) },
+    }));
+  }, []);
+
+  const toggleSelfAssessment = useCallback((id: string) => {
+    setProgress((current) => ({
+      ...current,
+      selfAssessmentIds: current.selfAssessmentIds.includes(id)
+        ? current.selfAssessmentIds.filter((value) => value !== id)
+        : [...current.selfAssessmentIds, id],
+    }));
+  }, []);
+
+  const recordExamAttempt = useCallback((attempt: ExamAttempt) => {
+    setProgress((current) => ({
+      ...current,
+      examAttempts: [...current.examAttempts.filter((item) => item.id !== attempt.id), attempt].slice(-50),
+    }));
+  }, []);
+
+  const restoreProgress = useCallback((value: unknown, mode: "merge" | "replace") => {
+    setProgress((current) => restoreSavedProgress(current, value, mode));
+  }, []);
+
+  const value = useMemo(() => ({
+    ...progress,
     hydrated,
     toggleLearned,
     toggleDifficult,
     toggleFavorite,
     markSeen,
     setDailyGoal,
-  ]);
+    rateReview,
+    toggleSelfAssessment,
+    recordExamAttempt,
+    restoreProgress,
+  }), [progress, hydrated, toggleLearned, toggleDifficult, toggleFavorite, markSeen, setDailyGoal, rateReview, toggleSelfAssessment, recordExamAttempt, restoreProgress]);
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }

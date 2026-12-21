@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, Compass, FileUp, Flame, Layers3, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
+import { ChapterBookView } from "@/components/chapter-book";
 import { FlashcardStudy } from "@/components/flashcard-study";
 import { useLearningProgress } from "@/components/progress-provider";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
@@ -13,7 +14,7 @@ import type { ChapterContent, VocabularyItem } from "@/types/vocabulary";
 const EMPTY_VOCABULARY: VocabularyItem[] = [];
 const EMPTY_CATEGORIES: string[] = [];
 
-type Mode = "overview" | "flashcards" | "revision" | "words";
+type Mode = "overview" | "book" | "flashcards" | "revision" | "words";
 
 export function ChapterDetail({ chapterNumber, content, initialMode = "overview" }: { chapterNumber: number; content: ChapterContent | null; initialMode?: Mode }) {
   const [mode, setMode] = useState<Mode>(initialMode);
@@ -28,9 +29,10 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
   const chapterDescription = content?.description ?? (content?.chapter === 1
     ? "Introduce yourself with the words for countries, occupations, and the essential expressions in between."
     : "Explore this chapter’s Korean vocabulary and build confidence one card at a time.");
-  const aboutSet = content?.chapter === 1
-    ? "The 43 headwords come from the two vocabulary spreads and their related-word strips in the supplied PDF. Example sentences are clearly labeled guided practice."
-    : content?.source.notes;
+  const aboutSet = content?.source.notes;
+  const sourceReviewLabel = content?.book
+    ? content.book.verificationStatus === "verified" ? `SOURCE REVIEWED · ${content.book.pages.length} PAGES` : "SOURCE REVIEW IN PROGRESS"
+    : content?.source.verificationStatus === "verified" ? "VOCABULARY SOURCE REVIEWED" : "VOCABULARY AVAILABLE · BOOK PAGES NOT ADDED";
   const heroImage = content?.heroImage ?? vocabulary[0]?.image;
   const practicePattern = content?.practicePattern;
   const selectedItems = useMemo(() => category === "All words" ? vocabulary : vocabulary.filter((item) => item.category === category), [category, vocabulary]);
@@ -65,7 +67,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
       <Link href="/chapters" className="study-back-link"><ArrowLeft size={15} /> All chapters</Link>
       <section className="chapter-detail-hero">
         <div className="chapter-hero-copy">
-          <div className="eyebrow"><span className="tiny-live-dot" /> CHAPTER {formatChapter(content.chapter)} · SOURCE VERIFIED</div>
+          <div className="eyebrow"><span className="tiny-live-dot" /> CHAPTER {formatChapter(content.chapter)} · {sourceReviewLabel}</div>
           <h1>{content.englishTitle}</h1>
           <p className="chapter-title-korean" lang="ko">{content.title}</p>
           <p className="chapter-hero-description">{chapterDescription}</p>
@@ -77,10 +79,17 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
       </section>
 
       <div className="chapter-mode-tabs" role="tablist" aria-label="Chapter view">
-        {[{ id: "overview", label: "Overview", icon: Compass }, { id: "words", label: "Vocabulary", icon: BookOpen }, { id: "flashcards", label: "Flashcards", icon: Sparkles }, { id: "revision", label: "Revision", icon: Flame }].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
+        {[
+          { id: "overview", label: "Overview", icon: Compass },
+          ...(content.book?.pages.length ? [{ id: "book", label: "Book", icon: BookOpen }] : []),
+          { id: "words", label: "Vocabulary", icon: BookOpen },
+          { id: "flashcards", label: "Practice", icon: Sparkles },
+          { id: "revision", label: "Revision", icon: Flame },
+        ].map(({ id, label, icon: Icon }) => <button key={id} type="button" role="tab" aria-selected={mode === id} className={mode === id ? "is-active" : ""} onClick={() => changeMode(id as Mode)}><Icon size={16} /> {label}</button>)}
       </div>
 
-      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} flashcards`} onExit={() => setMode("overview")} />}
+      {mode === "book" && content.book && <ChapterBookView book={content.book} vocabulary={content.vocabulary} />}
+      {(mode === "flashcards" || mode === "revision") && <FlashcardStudy key={`${mode}-${category}`} items={studyItems} title={mode === "revision" ? `${chapterLabel} focus review` : `${category === "All words" ? chapterLabel : category} practice`} onExit={() => setMode(content.book ? "book" : "overview")} />}
 
       {mode === "overview" && (
         <>
@@ -111,7 +120,7 @@ export function ChapterDetail({ chapterNumber, content, initialMode = "overview"
           <div className="chapter-word-grid">
             {selectedItems.map((item) => {
               const learned = progress.learnedIds.includes(item.id);
-              return <ClayCard className="chapter-word-card" key={item.id}><VocabularyImage src={item.image} alt={`${item.englishMeaning} illustration`} /><div className="chapter-word-card-main"><ClayBadge tone={item.category === "Countries" ? "blue" : item.category === "Occupations" ? "mint" : "lavender"}>{item.category}</ClayBadge><div className="chapter-word-korean" lang="ko">{item.korean}</div><div className="chapter-word-romanization">{item.romanization}</div><div className="chapter-word-tamil" lang="ta">{item.tamilMeaning}</div><div className="chapter-word-english">{item.englishMeaning}</div></div><div className="chapter-word-actions"><KoreanAudioButton text={item.korean} label={`Listen to ${item.korean}`} size="small" /><button type="button" className={`tiny-action ${learned ? "is-learned" : ""}`} onClick={() => progress.toggleLearned(item.id)} aria-label={learned ? "Mark as not learned" : "Mark as learned"}>{learned ? <Check size={16} /> : <span className="word-check-empty" />}</button></div></ClayCard>;
+              return <ClayCard className="chapter-word-card" key={item.id}><VocabularyImage src={item.image} alt={`${item.englishMeaning} illustration`} /><div className="chapter-word-card-main"><ClayBadge tone={item.category === "Countries" ? "blue" : item.category === "Occupations" ? "mint" : "lavender"}>{item.category}</ClayBadge><div className="chapter-word-korean" lang="ko">{item.korean}</div><div className="chapter-word-romanization">{item.romanization}</div><div className="chapter-word-tamil"><span>தமிழ் · LEARNER SUPPORT</span><strong lang="ta">{item.tamilMeaning}</strong></div><div className="chapter-word-english"><span>{item.sourceEnglish ? "TEXTBOOK ENGLISH" : "ENGLISH"}</span><strong>{item.sourceEnglish ?? item.englishMeaning}</strong>{item.sourceEnglish && item.englishMeaning.trim().toLocaleLowerCase() !== item.sourceEnglish.trim().toLocaleLowerCase() && <small>Supplementary English note: {item.englishMeaning}</small>}</div></div><div className="chapter-word-actions"><KoreanAudioButton text={item.korean} label={`Listen to ${item.korean}`} size="small" /><button type="button" className={`tiny-action ${learned ? "is-learned" : ""}`} onClick={() => progress.toggleLearned(item.id)} aria-label={learned ? "Mark as not learned" : "Mark as learned"}>{learned ? <Check size={16} /> : <span className="word-check-empty" />}</button></div></ClayCard>;
             })}
           </div>
         </section>

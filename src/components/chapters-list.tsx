@@ -16,6 +16,11 @@ export function ChaptersList({ chapters }: { chapters: ChapterSummary[] }) {
   const [filter, setFilter] = useState<Filter>("All chapters");
   const progress = useLearningProgress();
   const ready = chapters.filter((chapter) => chapter.available).length;
+  const chapterOne = chapters.find((chapter) => chapter.chapter === 1);
+  const otherReady = chapters.filter((chapter) => chapter.available && chapter.chapter !== 1);
+  const otherReadySummary = otherReady.length
+    ? `Also available: ${otherReady.map((chapter) => `${chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`} (${chapter.bookAvailable ? `${chapter.bookPageCount} Book pages` : "vocabulary only"})`).join(", ")}.`
+    : "More chapters will appear when their source vocabulary is reviewed.";
   const filtered = useMemo(() => {
     return chapters.filter((chapter) => {
       const matchesFilter = filter === "All chapters" || (filter === "Ready to study" ? chapter.available : !chapter.available);
@@ -33,7 +38,7 @@ export function ChaptersList({ chapters }: { chapters: ChapterSummary[] }) {
 
       <ClayCard className="chapters-intro-card">
         <div className="chapters-intro-icon"><BookOpen size={23} /></div>
-        <div className="chapters-intro-copy"><strong>Start with Chapter 01: Self Introduction</strong><p>Its 43 word cards are transcribed from your Chapter 1 source PDF. Other chapters will appear here when their textbook materials are added.</p></div>
+        <div className="chapters-intro-copy"><strong>Start with Chapter 01: Self Introduction</strong><p>Chapter 01 has {chapterOne?.vocabularyCount ?? 0} vocabulary cards and {chapterOne?.bookPageCount ?? 0} reviewed source pages in Book Mode. {otherReadySummary}</p></div>
         <div className="chapters-intro-progress"><span>{ready} / 60</span><small>chapters published</small><div className="tiny-progress"><span style={{ width: `${(ready / 60) * 100}%` }} /></div></div>
       </ClayCard>
 
@@ -60,10 +65,10 @@ export function ChaptersList({ chapters }: { chapters: ChapterSummary[] }) {
                 <div className="chapter-tile-body">
                   <div className="chapter-tile-title"><span>Chapter {formatChapter(chapter.chapter)}</span><ChevronRight size={16} /></div>
                   <h3>{chapter.englishTitle ?? "Waiting for source"}</h3>
-                  <p>{chapter.available ? `${chapter.title} · ${chapter.vocabularyCount} vocabulary cards` : "Add this chapter’s source PDF to open its vocabulary."}</p>
+                  <p>{chapter.available ? `${chapter.title} · ${chapter.vocabularyCount} vocabulary cards${chapter.bookAvailable ? ` · ${chapter.bookPageCount} source pages in Book Mode` : ""}` : "Add this chapter’s source PDF to open its vocabulary."}</p>
                   {chapter.available ? <div className="chapter-tile-progress"><span><span style={{ width: `${completion}%` }} /></span><small>{completion}% learned</small></div> : <div className="pending-foot"><Clock3 size={14} /> Content not added yet</div>}
                 </div>
-                <div className="chapter-tile-bottom">{chapter.available ? <><span>Open study space</span><ArrowRight size={15} /></> : <><span>View source status</span><ArrowRight size={15} /></>}</div>
+                <div className="chapter-tile-bottom">{chapter.available ? <><span>{chapter.bookAvailable ? "Open Book Mode" : "Open study space"}</span><ArrowRight size={15} /></> : <><span>View source status</span><ArrowRight size={15} /></>}</div>
               </ClayCard>
             </Link>
           );

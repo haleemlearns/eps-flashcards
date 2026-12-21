@@ -1,4 +1,4 @@
-# Malar — EPS-TOPIK Korean vocabulary
+# EPS TOPIK in Tamil — Korean vocabulary
 
 A mobile-first, Tamil-friendly Korean vocabulary learning app built around a soft claymorphism design system. It is a working learning product—not a static mockup—with chapter-based content, animated flashcards, Korean browser speech, search, revision collections, and locally saved progress.
 
@@ -94,7 +94,7 @@ interface VocabularyItem {
 
 ## Progress and speech notes
 
-- Learning data is stored under `malar-eps-progress-v1` in `localStorage`; it is not synced across browsers or devices.
+- Learning data is stored under `eps-topik-in-tamil-progress-v1` in `localStorage`; it is not synced across browsers or devices. Progress from the previous storage key is migrated automatically, and existing progress backups remain importable.
 - Korean speech quality and available voices vary by operating system/browser. The app requests `ko-KR`, listens for voices that load asynchronously, prefers a natural Korean voice when found, and still attempts speech with the language fallback.
 - Browsers can require a user gesture before speaking. Use the speaker control after tapping/clicking; if speech synthesis is not supported, the control is disabled with an explanatory title.
 - Dark mode preference is stored locally. The layout honors reduced-motion preferences.

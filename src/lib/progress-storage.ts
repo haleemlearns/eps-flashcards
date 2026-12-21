@@ -1,5 +1,7 @@
-export const PROGRESS_STORAGE_KEY = "malar-eps-progress-v1";
-export const PROGRESS_BACKUP_FORMAT = "malar-eps-progress";
+import { LEGACY_STORAGE_KEYS, STORAGE_KEYS } from "./storage-keys";
+
+export const PROGRESS_STORAGE_KEY = STORAGE_KEYS.progress;
+export const PROGRESS_BACKUP_FORMAT = STORAGE_KEYS.progressBackupFormat;
 
 export type ReviewRating = "again" | "hard" | "good" | "easy";
 
@@ -108,7 +110,7 @@ function normalizeExamAttempts(value: unknown): ExamAttempt[] {
 
 function unwrapProgress(value: unknown): unknown {
   if (!isRecord(value)) return value;
-  if (value.format === PROGRESS_BACKUP_FORMAT) {
+  if (value.format === PROGRESS_BACKUP_FORMAT || value.format === LEGACY_STORAGE_KEYS.progressBackupFormat) {
     if (value.version !== 1) throw new Error("This backup version is not supported by this app.");
     return value.progress;
   }
@@ -130,6 +132,19 @@ export function normalizeProgress(value: unknown, now = new Date()): LearningPro
     reviewSchedule: normalizeReviewSchedule(raw.reviewSchedule),
     examAttempts: normalizeExamAttempts(raw.examAttempts),
   };
+}
+
+/** Load current progress, falling back to the previous key for a one-time migration. */
+export function loadProgressFromStorage(storage: Pick<Storage, "getItem">, now = new Date()): LearningProgress {
+  for (const key of [PROGRESS_STORAGE_KEY, LEGACY_STORAGE_KEYS.progress]) {
+    try {
+      const stored = storage.getItem(key);
+      if (stored) return normalizeProgress(JSON.parse(stored), now);
+    } catch {
+      // A corrupt current value should not prevent recovery from the previous key.
+    }
+  }
+  return normalizeProgress(EMPTY_PROGRESS, now);
 }
 
 export function scheduleReview(previous: ReviewScheduleEntry | undefined, rating: ReviewRating, now = new Date()): ReviewScheduleEntry {
@@ -194,16 +209,18 @@ export function createProgressBackup(progress: LearningProgress, now = new Date(
 
 export function readProgressBackup(value: unknown, now = new Date()): LearningProgress {
   if (isRecord(value) && Object.hasOwn(value, "format")) {
-    if (value.format !== PROGRESS_BACKUP_FORMAT) throw new Error("This JSON file was created by a different app.");
+    const recognizedFormats: readonly unknown[] = [PROGRESS_BACKUP_FORMAT, LEGACY_STORAGE_KEYS.progressBackupFormat];
+    if (!recognizedFormats.includes(value.format)) throw new Error("This JSON file was created by a different app.");
     if (value.version !== 1) throw new Error("This backup version is not supported by this app.");
-    if (value.storageKey !== undefined && value.storageKey !== PROGRESS_STORAGE_KEY) {
-      throw new Error("This backup uses an unexpected Malar progress-storage version.");
+    const recognizedStorageKeys: readonly unknown[] = [PROGRESS_STORAGE_KEY, LEGACY_STORAGE_KEYS.progress];
+    if (value.storageKey !== undefined && !recognizedStorageKeys.includes(value.storageKey)) {
+      throw new Error("This backup uses an unexpected EPS TOPIK in Tamil progress-storage version.");
     }
   }
   const raw = unwrapProgress(value);
-  if (!isRecord(raw)) throw new Error("This file is not a Malar progress backup.");
+  if (!isRecord(raw)) throw new Error("This file is not an EPS TOPIK in Tamil progress backup.");
   const recognizedKeys = ["learnedIds", "difficultIds", "favoriteIds", "seenIds", "todayLearnedIds", "dailyGoal", "reviewSchedule", "examAttempts"];
-  if (!recognizedKeys.some((key) => Object.hasOwn(raw, key))) throw new Error("The file does not contain recognizable Malar progress data.");
+  if (!recognizedKeys.some((key) => Object.hasOwn(raw, key))) throw new Error("The file does not contain recognizable progress data.");
   return normalizeProgress(raw, now);
 }
 

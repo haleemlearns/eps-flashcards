@@ -344,6 +344,26 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 4) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 80 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 4 Book section must preserve printed pages 80–89 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 4 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 4 page must remain explicitly source-verified.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 29) errors.push(`${file}: Chapter 4 must include all 29 vocabulary entries transcribed from pages 81 and 84.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![81, 84].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 4 vocabulary ${item.id} needs its printed English gloss and printed source page 81 or 84.`);
+        }
+      }
+    }
+  }
   if (expectedNumber === 6) {
     const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 100 + index);
     const actualPrintedPages = book.pages.map((page) => page.printedPage);

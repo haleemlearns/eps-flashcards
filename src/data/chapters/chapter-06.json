@@ -1,0 +1,1382 @@
+{
+  "chapter": 6,
+  "slug": "chapter-06",
+  "title": "하루 일과",
+  "englishTitle": "Daily Routine",
+  "description": "Learn to tell the time and talk about everyday routines, from getting up and going to work to meeting a friend.",
+  "heroImage": "/images/chapter-06/time/morning.jpeg",
+  "categoryDescriptions": {
+    "Time": "Hours, minutes & asking the time",
+    "Times of day": "From dawn until night",
+    "Daily routines": "Everyday actions and habits",
+    "Useful words": "Time and places in daily life"
+  },
+  "practicePattern": {
+    "korean": "휴게실에서 쉬어요.",
+    "romanization": "Hyugesil-eseo swieoyo.",
+    "tamilMeaning": "நான் ஓய்வறையில் ஓய்வெடுக்கிறேன்.",
+    "englishMeaning": "I rest in the lounge.",
+    "note": "The chapter’s -에서 pattern marks the place where an action happens. This example appears on the grammar page."
+  },
+  "source": {
+    "file": "6.pdf (user-provided source)",
+    "pages": "Printed pages 101–109 (PDF pages 2–10)",
+    "notes": "The 52 cards transcribe the Time vocabulary and related-word strip on printed p. 101 and the Daily Routines vocabulary and related-word strip on printed p. 104. Korean hour readings follow the native-number forms printed in the source; minute readings follow the Sino-Korean forms. All card illustrations are original embedded JPEG resources extracted directly from the supplied PDF without replacement or visual edits. Example sentences are marked as guided practice unless identified as textbook text."
+  },
+  "categories": [
+    "Time",
+    "Times of day",
+    "Daily routines",
+    "Useful words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch06-v001",
+      "chapter": 6,
+      "korean": "시",
+      "romanization": "Si",
+      "tamilMeaning": "மணி (மணிநேரக் குறியீடு)",
+      "englishMeaning": "hour; o’clock marker",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 7시에 일어납니다.",
+        "romanization": "Jeoneun ilgop sie ireonamnida.",
+        "tamilMeaning": "நான் காலை 7 மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at 7 o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v002",
+      "chapter": 6,
+      "korean": "분",
+      "romanization": "Bun",
+      "tamilMeaning": "நிமிடம் (நிமிடக் குறியீடு)",
+      "englishMeaning": "minute marker",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 10분입니다.",
+        "romanization": "Swineun siganeun sip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் 10 நிமிடங்கள்.",
+        "englishMeaning": "The break is ten minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v003",
+      "chapter": 6,
+      "korean": "1시",
+      "romanization": "Han si",
+      "tamilMeaning": "ஒரு மணி",
+      "englishMeaning": "One o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 한 시에 일어납니다.",
+        "romanization": "Jeoneun han sie ireonamnida.",
+        "tamilMeaning": "நான் ஒரு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at one o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v004",
+      "chapter": 6,
+      "korean": "2시",
+      "romanization": "Du si",
+      "tamilMeaning": "இரண்டு மணி",
+      "englishMeaning": "Two o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 두 시에 일어납니다.",
+        "romanization": "Jeoneun du sie ireonamnida.",
+        "tamilMeaning": "நான் இரண்டு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at two o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v005",
+      "chapter": 6,
+      "korean": "3시",
+      "romanization": "Se si",
+      "tamilMeaning": "மூன்று மணி",
+      "englishMeaning": "Three o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 세 시에 일어납니다.",
+        "romanization": "Jeoneun se sie ireonamnida.",
+        "tamilMeaning": "நான் மூன்று மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at three o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v006",
+      "chapter": 6,
+      "korean": "4시",
+      "romanization": "Ne si",
+      "tamilMeaning": "நான்கு மணி",
+      "englishMeaning": "Four o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 네 시에 일어납니다.",
+        "romanization": "Jeoneun ne sie ireonamnida.",
+        "tamilMeaning": "நான் நான்கு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at four o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v007",
+      "chapter": 6,
+      "korean": "5시",
+      "romanization": "Daseot si",
+      "tamilMeaning": "ஐந்து மணி",
+      "englishMeaning": "Five o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 다섯 시에 일어납니다.",
+        "romanization": "Jeoneun daseot sie ireonamnida.",
+        "tamilMeaning": "நான் ஐந்து மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at five o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v008",
+      "chapter": 6,
+      "korean": "6시",
+      "romanization": "Yeoseot si",
+      "tamilMeaning": "ஆறு மணி",
+      "englishMeaning": "Six o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 여섯 시에 일어납니다.",
+        "romanization": "Jeoneun yeoseot sie ireonamnida.",
+        "tamilMeaning": "நான் ஆறு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at six o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v009",
+      "chapter": 6,
+      "korean": "7시",
+      "romanization": "Ilgop si",
+      "tamilMeaning": "ஏழு மணி",
+      "englishMeaning": "Seven o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 일곱 시에 일어납니다.",
+        "romanization": "Jeoneun ilgop sie ireonamnida.",
+        "tamilMeaning": "நான் ஏழு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at seven o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v010",
+      "chapter": 6,
+      "korean": "8시",
+      "romanization": "Yeodeol si",
+      "tamilMeaning": "எட்டு மணி",
+      "englishMeaning": "Eight o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 여덟 시에 일어납니다.",
+        "romanization": "Jeoneun yeodeol sie ireonamnida.",
+        "tamilMeaning": "நான் எட்டு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at eight o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v011",
+      "chapter": 6,
+      "korean": "9시",
+      "romanization": "Ahop si",
+      "tamilMeaning": "ஒன்பது மணி",
+      "englishMeaning": "Nine o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 아홉 시에 일어납니다.",
+        "romanization": "Jeoneun ahop sie ireonamnida.",
+        "tamilMeaning": "நான் ஒன்பது மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at nine o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v012",
+      "chapter": 6,
+      "korean": "10시",
+      "romanization": "Yeol si",
+      "tamilMeaning": "பத்து மணி",
+      "englishMeaning": "Ten o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 열 시에 일어납니다.",
+        "romanization": "Jeoneun yeol sie ireonamnida.",
+        "tamilMeaning": "நான் பத்து மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at ten o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v013",
+      "chapter": 6,
+      "korean": "11시",
+      "romanization": "Yeolhan si",
+      "tamilMeaning": "பதினொன்று மணி",
+      "englishMeaning": "Eleven o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 열한 시에 일어납니다.",
+        "romanization": "Jeoneun yeolhan sie ireonamnida.",
+        "tamilMeaning": "நான் பதினொன்று மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at eleven o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v014",
+      "chapter": 6,
+      "korean": "12시",
+      "romanization": "Yeoldu si",
+      "tamilMeaning": "பன்னிரண்டு மணி",
+      "englishMeaning": "Twelve o’clock",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 열두 시에 일어납니다.",
+        "romanization": "Jeoneun yeoldu sie ireonamnida.",
+        "tamilMeaning": "நான் பன்னிரண்டு மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at twelve o’clock.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "hour"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v015",
+      "chapter": 6,
+      "korean": "5분",
+      "romanization": "O bun",
+      "tamilMeaning": "ஐந்து நிமிடங்கள்",
+      "englishMeaning": "Five minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 5분입니다.",
+        "romanization": "Swineun siganeun o bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் ஐந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is five minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v016",
+      "chapter": 6,
+      "korean": "10분",
+      "romanization": "Sip bun",
+      "tamilMeaning": "பத்து நிமிடங்கள்",
+      "englishMeaning": "Ten minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 10분입니다.",
+        "romanization": "Swineun siganeun sip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் பத்து நிமிடங்கள்.",
+        "englishMeaning": "The break is ten minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v017",
+      "chapter": 6,
+      "korean": "15분",
+      "romanization": "Sibo bun",
+      "tamilMeaning": "பதினைந்து நிமிடங்கள்",
+      "englishMeaning": "Fifteen minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 15분입니다.",
+        "romanization": "Swineun siganeun sibo bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் பதினைந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is fifteen minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v018",
+      "chapter": 6,
+      "korean": "20분",
+      "romanization": "Isip bun",
+      "tamilMeaning": "இருபது நிமிடங்கள்",
+      "englishMeaning": "Twenty minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 20분입니다.",
+        "romanization": "Swineun siganeun isip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் இருபது நிமிடங்கள்.",
+        "englishMeaning": "The break is twenty minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v019",
+      "chapter": 6,
+      "korean": "25분",
+      "romanization": "Isibo bun",
+      "tamilMeaning": "இருபத்தைந்து நிமிடங்கள்",
+      "englishMeaning": "Twenty-Five minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 25분입니다.",
+        "romanization": "Swineun siganeun isibo bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் இருபத்தைந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is twenty-five minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v020",
+      "chapter": 6,
+      "korean": "30분",
+      "romanization": "Samsip bun (ban)",
+      "tamilMeaning": "முப்பது நிமிடங்கள் (அரை மணி)",
+      "englishMeaning": "Thirty minutes (half an hour)",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 30분입니다.",
+        "romanization": "Swineun siganeun samsip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் முப்பது நிமிடங்கள்.",
+        "englishMeaning": "The break is thirty minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v021",
+      "chapter": 6,
+      "korean": "35분",
+      "romanization": "Samsibo bun",
+      "tamilMeaning": "முப்பத்தைந்து நிமிடங்கள்",
+      "englishMeaning": "Thirty-Five minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 35분입니다.",
+        "romanization": "Swineun siganeun samsibo bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் முப்பத்தைந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is thirty-five minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v022",
+      "chapter": 6,
+      "korean": "40분",
+      "romanization": "Sasip bun",
+      "tamilMeaning": "நாற்பது நிமிடங்கள்",
+      "englishMeaning": "Forty minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 40분입니다.",
+        "romanization": "Swineun siganeun sasip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் நாற்பது நிமிடங்கள்.",
+        "englishMeaning": "The break is forty minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v023",
+      "chapter": 6,
+      "korean": "45분",
+      "romanization": "Sasibo bun",
+      "tamilMeaning": "நாற்பத்தைந்து நிமிடங்கள்",
+      "englishMeaning": "Forty-Five minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 45분입니다.",
+        "romanization": "Swineun siganeun sasibo bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் நாற்பத்தைந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is forty-five minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v024",
+      "chapter": 6,
+      "korean": "50분",
+      "romanization": "Osip bun",
+      "tamilMeaning": "ஐம்பது நிமிடங்கள்",
+      "englishMeaning": "Fifty minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 50분입니다.",
+        "romanization": "Swineun siganeun osip bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் ஐம்பது நிமிடங்கள்.",
+        "englishMeaning": "The break is fifty minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v025",
+      "chapter": 6,
+      "korean": "55분",
+      "romanization": "Osibo bun",
+      "tamilMeaning": "ஐம்பத்தைந்து நிமிடங்கள்",
+      "englishMeaning": "Fifty-Five minutes",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쉬는 시간은 55분입니다.",
+        "romanization": "Swineun siganeun osibo bunimnida.",
+        "tamilMeaning": "ஓய்வு நேரம் ஐம்பத்தைந்து நிமிடங்கள்.",
+        "englishMeaning": "The break is fifty-five minutes long.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "minute"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v026",
+      "chapter": 6,
+      "korean": "오전",
+      "romanization": "Ojeon",
+      "tamilMeaning": "முற்பகல் (AM)",
+      "englishMeaning": "AM; before noon",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오전 8시에 출근합니다.",
+        "romanization": "Ojeon yeodeol sie chulgeunhamnida.",
+        "tamilMeaning": "நான் காலை 8 மணிக்குப் பணிக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to work at 8 AM.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "am-pm"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v027",
+      "chapter": 6,
+      "korean": "오후",
+      "romanization": "Ohu",
+      "tamilMeaning": "பிற்பகல் (PM)",
+      "englishMeaning": "PM; after noon",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오후 6시에 퇴근합니다.",
+        "romanization": "Ohu yeoseot sie toegeunhamnida.",
+        "tamilMeaning": "நான் மாலை 6 மணிக்கு வேலையிலிருந்து கிளம்புகிறேன்.",
+        "englishMeaning": "I leave work at 6 PM.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "am-pm"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v028",
+      "chapter": 6,
+      "korean": "몇 시",
+      "romanization": "Myeot si",
+      "tamilMeaning": "மணி என்ன?",
+      "englishMeaning": "What time",
+      "category": "Time",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지금 몇 시예요?",
+        "romanization": "Jigeum myeot siyeyo?",
+        "tamilMeaning": "இப்போது மணி என்ன?",
+        "englishMeaning": "What time is it now?",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "question"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v029",
+      "chapter": 6,
+      "korean": "아침",
+      "romanization": "Achim",
+      "tamilMeaning": "காலை",
+      "englishMeaning": "morning",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/morning.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침에 일어납니다.",
+        "romanization": "Achime ireonamnida.",
+        "tamilMeaning": "நான் காலையில் எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up in the morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v030",
+      "chapter": 6,
+      "korean": "점심",
+      "romanization": "Jeomsim",
+      "tamilMeaning": "மதிய நேரம்",
+      "englishMeaning": "Afternoon (lunchtime)",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/afternoon.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "점심에 식사합니다.",
+        "romanization": "Jeomsime siksahamnida.",
+        "tamilMeaning": "நான் மதிய நேரத்தில் உணவருந்துகிறேன்.",
+        "englishMeaning": "I have a meal at lunchtime.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v031",
+      "chapter": 6,
+      "korean": "저녁",
+      "romanization": "Jeonyeok",
+      "tamilMeaning": "மாலை",
+      "englishMeaning": "evening",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/evening.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저녁에 친구를 만납니다.",
+        "romanization": "Jeonyeoge chingureul mannamnida.",
+        "tamilMeaning": "நான் மாலையில் ஒரு நண்பரைச் சந்திக்கிறேன்.",
+        "englishMeaning": "I meet a friend in the evening.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v032",
+      "chapter": 6,
+      "korean": "새벽",
+      "romanization": "Saebyeok",
+      "tamilMeaning": "விடியற்காலை",
+      "englishMeaning": "dawn",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/dawn.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새벽 6시에 일어납니다.",
+        "romanization": "Saebyeok yeoseot sie ireonamnida.",
+        "tamilMeaning": "நான் விடியற்காலை 6 மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at 6 at dawn.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v033",
+      "chapter": 6,
+      "korean": "낮",
+      "romanization": "Nat",
+      "tamilMeaning": "பகல்",
+      "englishMeaning": "daytime",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/daytime.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "낮에 산책합니다.",
+        "romanization": "Naje sanchaekhamnida.",
+        "tamilMeaning": "நான் பகலில் நடைப்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I take a walk in the daytime.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v034",
+      "chapter": 6,
+      "korean": "밤",
+      "romanization": "Bam",
+      "tamilMeaning": "இரவு",
+      "englishMeaning": "night",
+      "category": "Times of day",
+      "image": "/images/chapter-06/time/night.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밤 10시에 잡니다.",
+        "romanization": "Bam yeol sie jamnida.",
+        "tamilMeaning": "நான் இரவு 10 மணிக்குத் தூங்கச் செல்கிறேன்.",
+        "englishMeaning": "I go to bed at 10 at night.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "part-of-day"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v035",
+      "chapter": 6,
+      "korean": "일어나다",
+      "romanization": "Ireonada",
+      "tamilMeaning": "எழுந்திருப்பது",
+      "englishMeaning": "to get up",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/get-up.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 오전 7시에 일어납니다.",
+        "romanization": "Jeoneun ojeon ilgop sie ireonamnida.",
+        "tamilMeaning": "நான் காலை 7 மணிக்கு எழுந்திருப்பேன்.",
+        "englishMeaning": "I get up at 7 AM.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v036",
+      "chapter": 6,
+      "korean": "씻다",
+      "romanization": "Ssitda",
+      "tamilMeaning": "கழுவுதல்",
+      "englishMeaning": "to wash",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/wash.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 아침에 씻습니다.",
+        "romanization": "Jeoneun achime ssitseumnida.",
+        "tamilMeaning": "நான் காலையில் கழுவுகிறேன்.",
+        "englishMeaning": "I wash in the morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v037",
+      "chapter": 6,
+      "korean": "이를 닦다",
+      "romanization": "Ireul dakda",
+      "tamilMeaning": "பல் துலக்குதல்",
+      "englishMeaning": "to brush one’s teeth",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/brush-teeth.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 아침마다 이를 닦습니다.",
+        "romanization": "Jeoneun achimmada ireul dakseumnida.",
+        "tamilMeaning": "நான் தினமும் காலையில் பல் துலக்குகிறேன்.",
+        "englishMeaning": "I brush my teeth every morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v038",
+      "chapter": 6,
+      "korean": "식사하다",
+      "romanization": "Siksahada",
+      "tamilMeaning": "உணவருந்துதல்",
+      "englishMeaning": "to have a meal",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/have-a-meal.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 보통 12시에 식사합니다.",
+        "romanization": "Jeoneun botong yeoldu sie siksaham-nida.",
+        "tamilMeaning": "நான் பொதுவாக நண்பகல் 12 மணிக்கு உணவருந்துகிறேன்.",
+        "englishMeaning": "I usually have a meal at noon.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v039",
+      "chapter": 6,
+      "korean": "출근하다",
+      "romanization": "Chulgeunhada",
+      "tamilMeaning": "வேலைக்குச் செல்லுதல்",
+      "englishMeaning": "to go to work",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/go-to-work.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 오전 8시 30분에 출근합니다.",
+        "romanization": "Jeoneun ojeon yeodeol si samsip bune chulgeunhamnida.",
+        "tamilMeaning": "நான் காலை 8.30 மணிக்கு வேலைக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to work at 8:30 AM.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v040",
+      "chapter": 6,
+      "korean": "퇴근하다",
+      "romanization": "Toegeunhada",
+      "tamilMeaning": "வேலையிலிருந்து கிளம்புதல்",
+      "englishMeaning": "to leave work",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/leave-work.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 보통 오후 6시에 퇴근합니다.",
+        "romanization": "Jeoneun botong ohu yeoseot sie toegeunhamnida.",
+        "tamilMeaning": "நான் பொதுவாக மாலை 6 மணிக்கு வேலையிலிருந்து கிளம்புகிறேன்.",
+        "englishMeaning": "I usually leave work at 6 PM.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v041",
+      "chapter": 6,
+      "korean": "게임하다",
+      "romanization": "Geim-hada",
+      "tamilMeaning": "விளையாட்டு விளையாடுதல்",
+      "englishMeaning": "to play a game",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/play-a-game.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 저녁에 게임을 합니다.",
+        "romanization": "Jeoneun jeonyeoge geimeul hamnida.",
+        "tamilMeaning": "நான் மாலையில் ஒரு விளையாட்டை விளையாடுகிறேன்.",
+        "englishMeaning": "I play a game in the evening.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v042",
+      "chapter": 6,
+      "korean": "청소하다",
+      "romanization": "Cheongsohada",
+      "tamilMeaning": "சுத்தம் செய்தல்",
+      "englishMeaning": "to clean",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/clean.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 주말에 집을 청소합니다.",
+        "romanization": "Jeoneun jumare jibeul cheongsohamnida.",
+        "tamilMeaning": "நான் வார இறுதியில் வீட்டைச் சுத்தம் செய்கிறேன்.",
+        "englishMeaning": "I clean the house on weekends.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v043",
+      "chapter": 6,
+      "korean": "장을 보다",
+      "romanization": "Jang-eul boda",
+      "tamilMeaning": "மளிகைப் பொருட்கள் வாங்கச் செல்லுதல்",
+      "englishMeaning": "to go grocery shopping",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/grocery-shopping.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 시장에서 장을 봅니다.",
+        "romanization": "Jeoneun sijangeseo jangeul bomnida.",
+        "tamilMeaning": "நான் சந்தையில் மளிகைப் பொருட்கள் வாங்குகிறேன்.",
+        "englishMeaning": "I do grocery shopping at the market.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v044",
+      "chapter": 6,
+      "korean": "산책하다",
+      "romanization": "Sanchaekhada",
+      "tamilMeaning": "உலா செல்லுதல்",
+      "englishMeaning": "to take a walk",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/take-a-walk.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 공원에서 산책합니다.",
+        "romanization": "Jeoneun gongwoneseo sanchaekhamnida.",
+        "tamilMeaning": "நான் பூங்காவில் நடைப்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I take a walk in the park.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v045",
+      "chapter": 6,
+      "korean": "샤워하다",
+      "romanization": "Syawohada",
+      "tamilMeaning": "குளித்தல்",
+      "englishMeaning": "to take a shower",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/take-a-shower.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매일 저녁 샤워합니다.",
+        "romanization": "Jeoneun maeil jeonyeok syawohamnida.",
+        "tamilMeaning": "நான் தினமும் மாலையில் குளிக்கிறேன்.",
+        "englishMeaning": "I take a shower every evening.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v046",
+      "chapter": 6,
+      "korean": "친구를 만나다",
+      "romanization": "Chingureul mannada",
+      "tamilMeaning": "நண்பரைச் சந்தித்தல்",
+      "englishMeaning": "to meet a friend",
+      "category": "Daily routines",
+      "image": "/images/chapter-06/daily-routines/meet-a-friend.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 주말에 친구를 만납니다.",
+        "romanization": "Jeoneun jumare chingureul mannamnida.",
+        "tamilMeaning": "நான் வார இறுதியில் ஒரு நண்பரைச் சந்திக்கிறேன்.",
+        "englishMeaning": "I meet a friend on the weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "routine",
+        "daily-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v047",
+      "chapter": 6,
+      "korean": "보통",
+      "romanization": "Botong",
+      "tamilMeaning": "பொதுவாக",
+      "englishMeaning": "usually",
+      "category": "Useful words",
+      "image": "/images/chapter-06/time/digital-clock.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보통 10시에 잡니다.",
+        "romanization": "Botong yeol sie jamnida.",
+        "tamilMeaning": "நான் பொதுவாக இரவு 10 மணிக்குத் தூங்கச் செல்கிறேன்.",
+        "englishMeaning": "I usually go to bed at 10.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "frequency"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v048",
+      "chapter": 6,
+      "korean": "요즘",
+      "romanization": "Yojeum",
+      "tamilMeaning": "இந்த நாட்களில்",
+      "englishMeaning": "these days",
+      "category": "Useful words",
+      "image": "/images/chapter-06/time/daytime.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요즘 한국어를 공부합니다.",
+        "romanization": "Yojeum hangugeoreul gongbuhamnida.",
+        "tamilMeaning": "இந்த நாட்களில் நான் கொரிய மொழியைப் படிக்கிறேன்.",
+        "englishMeaning": "These days, I am studying Korean.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "time",
+        "frequency"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 101
+    },
+    {
+      "id": "ch06-v049",
+      "chapter": 6,
+      "korean": "휴게실",
+      "romanization": "Hyugesil",
+      "tamilMeaning": "ஓய்வறை",
+      "englishMeaning": "lounge; break room",
+      "category": "Useful words",
+      "image": "/images/chapter-06/places/lounge.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴게실에서 쉬어요.",
+        "romanization": "Hyugesil-eseo swieoyo.",
+        "tamilMeaning": "நான் ஓய்வறையில் ஓய்வெடுக்கிறேன்.",
+        "englishMeaning": "I rest in the lounge.",
+        "source": "textbook"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "place"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v050",
+      "chapter": 6,
+      "korean": "매점",
+      "romanization": "Maejeom",
+      "tamilMeaning": "சிற்றுண்டிக் கடை",
+      "englishMeaning": "Park",
+      "category": "Useful words",
+      "image": "/images/chapter-06/daily-routines/grocery-shopping.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매점에서 간식을 삽니다.",
+        "romanization": "Jeoneun maejeomeseo gansigeul samnida.",
+        "tamilMeaning": "நான் சிற்றுண்டிக் கடையில் தின்பண்டம் வாங்குகிறேன்.",
+        "englishMeaning": "I buy a snack at the snack bar.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "place"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v051",
+      "chapter": 6,
+      "korean": "공원",
+      "romanization": "Gongwon",
+      "tamilMeaning": "பூங்கா",
+      "englishMeaning": "park",
+      "category": "Useful words",
+      "image": "/images/chapter-06/daily-routines/take-a-walk.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공원에서 산책합니다.",
+        "romanization": "Gongwoneseo sanchaekhamnida.",
+        "tamilMeaning": "நான் பூங்காவில் நடைப்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I take a walk in the park.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "place"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    },
+    {
+      "id": "ch06-v052",
+      "chapter": 6,
+      "korean": "사다",
+      "romanization": "Sada",
+      "tamilMeaning": "வாங்குதல்",
+      "englishMeaning": "to buy",
+      "category": "Useful words",
+      "image": "/images/chapter-06/daily-routines/grocery-shopping.jpeg",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매점에서 물을 삽니다.",
+        "romanization": "Jeoneun maejeomeseo mureul samnida.",
+        "tamilMeaning": "நான் சிற்றுண்டிக் கடையில் தண்ணீர் வாங்குகிறேன்.",
+        "englishMeaning": "I buy water at the snack bar.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "beginner",
+        "chapter-06",
+        "verb"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 104
+    }
+  ]
+}

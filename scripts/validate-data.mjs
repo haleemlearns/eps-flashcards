@@ -6,6 +6,7 @@ const files = readdirSync(chapterDirectory).filter((file) => /^chapter-\d{2}\.js
 const allIds = new Set();
 const tamilScript = /\p{Script=Tamil}/u;
 const latinScript = /\p{Script=Latin}/u;
+const hangulScript = /\p{Script=Hangul}/u;
 let total = 0;
 const errors = [];
 
@@ -42,6 +43,19 @@ for (const file of files) {
     continue;
   }
   if (!Array.isArray(chapter.categories)) errors.push(`${file}: categories must be an array.`);
+  if (chapter.heroImage) {
+    const heroImage = path.join(process.cwd(), "public", chapter.heroImage.replace(/^\/+/, ""));
+    if (!existsSync(heroImage)) errors.push(`${file}: missing hero image at ${chapter.heroImage}.`);
+  }
+  if (chapter.practicePattern) {
+    const pattern = chapter.practicePattern;
+    const context = `${file} / practicePattern`;
+    if (!pattern.korean || !pattern.romanization) errors.push(`${context}: Korean and romanization are required.`);
+    if (typeof pattern.romanization === "string" && (!latinScript.test(pattern.romanization) || hangulScript.test(pattern.romanization))) {
+      errors.push(`${context}: romanization must use Latin script only.`);
+    }
+    validateMeanings(pattern, context);
+  }
 
   for (const item of chapter.vocabulary) {
     total += 1;
@@ -55,6 +69,13 @@ for (const file of files) {
     }
 
     if (item.chapter !== expectedNumber) errors.push(`${context}: item chapter does not match ${file}.`);
+    if (typeof item.romanization !== "string" || !latinScript.test(item.romanization) || hangulScript.test(item.romanization)) {
+      errors.push(`${context}: romanization must use Latin script only.`);
+    }
+    const exampleRomanization = item.exampleSentence?.romanization;
+    if (typeof exampleRomanization !== "string" || !latinScript.test(exampleRomanization) || hangulScript.test(exampleRomanization)) {
+      errors.push(`${context}: example sentence romanization must use Latin script only.`);
+    }
     if (allIds.has(item.id)) errors.push(`${file}: duplicate vocabulary id ${item.id}.`);
     allIds.add(item.id);
     if (Array.isArray(chapter.categories) && !chapter.categories.includes(item.category)) {

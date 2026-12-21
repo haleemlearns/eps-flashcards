@@ -25,11 +25,23 @@ export interface VocabularyItem {
   sourcePage?: number;
 }
 
+export interface PracticePattern {
+  korean: string;
+  romanization: string;
+  tamilMeaning: string;
+  englishMeaning: string;
+  note?: string;
+}
+
 export interface ChapterContent {
   chapter: number;
   slug: string;
   title: string;
   englishTitle: string;
+  description?: string;
+  heroImage?: string;
+  categoryDescriptions?: Record<string, string>;
+  practicePattern?: PracticePattern;
   source: {
     file: string;
     pages: string;

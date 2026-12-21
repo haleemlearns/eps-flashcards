@@ -59,7 +59,7 @@ function VocabSet({ block, vocabulary, page }: { block: BookBlock; vocabulary: V
 
   return (
     <>
-      <p className="book-vocabulary-note"><Languages size={14} /> The Korean headwords and any <strong>Textbook English</strong> glosses come from the printed spread. Tamil meanings are supplementary learner translations.</p>
+      <p className="book-vocabulary-note"><Languages size={14} /> Each card shows English and Tamil meanings for the Korean headword. Printed English glosses are kept where supplied; Tamil is supplementary learner support.</p>
       <div className="book-word-grid">
         {words.map((item) => {
           const learned = progress.learnedIds.includes(item.id);
@@ -70,9 +70,8 @@ function VocabSet({ block, vocabulary, page }: { block: BookBlock; vocabulary: V
               <div className="book-word-copy">
                 <KoreanText text={item.korean} id={`book:p${page}:vocab:${item.id}`} label={`Vocabulary, ${item.korean}`} className="book-vocabulary-korean" showAudioButton={false} />
                 <small lang="ko-Latn">{item.romanization}</small>
-                {item.sourceEnglish ? <span className="book-word-source-gloss" lang="en"><b>Textbook English</b> · {item.sourceEnglish}</span> : <span className="book-word-learner-gloss" lang="en">English learner support · supplementary · {item.englishMeaning}</span>}
-                {item.sourceEnglish && item.englishMeaning.trim().toLocaleLowerCase() !== item.sourceEnglish.trim().toLocaleLowerCase() && <span className="book-word-learner-gloss" lang="en">Supplementary English note · {item.englishMeaning}</span>}
-                <span className="book-word-tamil-gloss" lang="ta">Tamil learner support · <span>{item.tamilMeaning}</span></span>
+                <span className="book-word-gloss" lang="en"><b>English</b><span>{item.englishMeaning}</span></span>
+                <span className="book-word-gloss book-word-tamil-gloss" lang="ta"><b lang="en">Tamil</b><span>{item.tamilMeaning}</span></span>
               </div>
               <div className="book-word-actions">
                 <button type="button" className={cn("tiny-action", learned && "is-learned")} onClick={() => progress.toggleLearned(item.id)} aria-label={learned ? `Mark ${item.korean} not learned` : `Mark ${item.korean} learned`} title={learned ? "Mark not learned" : "Mark learned"}>{learned ? <Check size={15} /> : <BookOpen size={15} />}</button>

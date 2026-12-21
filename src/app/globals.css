@@ -1032,16 +1032,21 @@ html.dark .book-text-source { color: #e1c08e; }
 .book-editorial-note svg, .book-pronunciation-note svg { flex: none; margin-top: 1px; color: #b18350; }
 .book-pronunciation-note { color: #64579c; }
 .book-save-note { padding-left: 25px; font-style: italic; }
-.book-vocabulary-note { display: flex; align-items: flex-start; gap: 6px; margin: 0; color: var(--muted); font-size: 8px; line-height: 1.5; }
+.book-vocabulary-note { display: flex; align-items: flex-start; gap: 7px; margin: 0; color: var(--muted); font-size: 9px; line-height: 1.55; }
 .book-vocabulary-note svg { flex: none; margin-top: 1px; color: var(--primary-strong); }
-.book-word-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 208px), 1fr)); gap: 8px; }
-.book-word-card { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 8px; min-width: 0; padding: 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.book-word-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.book-word-card { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 9px; min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .book-word-card > .vocab-image-frame { width: 52px; border-radius: 12px; }
-.book-word-copy { display: flex; min-width: 0; flex-direction: column; gap: 1px; }
+.book-word-copy { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
 .book-word-copy strong { overflow: hidden; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
-.book-word-copy small { color: var(--muted); font-size: 7px; }
-.book-word-copy > span { overflow: hidden; color: var(--muted); font-size: 8px; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap; }
-.book-word-copy > span[lang="ta"] { color: var(--ink); font-family: "Noto Sans Tamil", Inter, sans-serif; font-size: 9px; }
+.book-word-copy small { color: var(--muted); font-size: 8px; }
+.book-word-copy > span { min-width: 0; color: var(--muted); font-size: 8px; line-height: 1.45; }
+.book-word-copy > .korean-audio-line { overflow: visible; white-space: normal; }
+.book-word-gloss { display: flex; min-width: 0; flex-direction: column; gap: 1px; overflow: visible; color: var(--ink); font-size: 10px; line-height: 1.4; text-overflow: clip; white-space: normal; overflow-wrap: anywhere; }
+.book-word-gloss > b { color: var(--muted); font-family: Inter, sans-serif; font-size: 8px; font-weight: 800; letter-spacing: .45px; }
+.book-word-gloss > span { color: var(--ink); font-size: 11px; font-weight: 650; line-height: 1.4; overflow-wrap: anywhere; }
+.book-word-tamil-gloss, .book-word-tamil-gloss > span { font-family: "Noto Sans Tamil", Inter, sans-serif; }
+.book-word-tamil-gloss > b { font-family: Inter, sans-serif; }
 .book-word-actions { display: flex; flex-direction: column; gap: 4px; }
 .book-word-actions .tiny-action { width: 31px; height: 31px; }
 .book-activity { display: flex; flex-direction: column; gap: 8px; padding: 10px; border: 1px dashed color-mix(in srgb, var(--primary) 30%, var(--line)); border-radius: 14px; background: color-mix(in srgb, var(--primary-wash) 52%, var(--surface)); }
@@ -1142,10 +1147,6 @@ html.dark .review-rating { filter: saturate(.8) brightness(.82); }
 .revision-word-gloss { max-width: 100%; }
 .revision-word-gloss > span[lang="ta"] { font-family: "Noto Sans Tamil", Inter, sans-serif; }
 .revision-learner-note { max-width: 100%; overflow: hidden; color: var(--muted); font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
-.book-word-source-gloss, .book-word-learner-gloss, .book-word-tamil-gloss { line-height: 1.5; }
-.book-word-source-gloss b, .book-word-tamil-gloss { color: var(--muted); font-weight: 650; }
-.book-word-learner-gloss { color: var(--muted) !important; font-size: 7px !important; }
-.book-word-tamil-gloss > span[lang="ta"] { color: var(--ink); font-family: "Noto Sans Tamil", Inter, sans-serif; }
 .example-translation-row { display: flex; flex-direction: column; gap: 1px; margin-top: 3px; }
 .example-translation-label { color: var(--faint); font-size: 6px; font-weight: 780; letter-spacing: .45px; text-transform: uppercase; }
 .example-translation-row .example-tamil, .example-translation-row .example-english { margin: 0; }
@@ -1627,4 +1628,8 @@ html.dark .speech-fallback-message { color: #f0d09e; }
   .revision-collection .section-heading-row { align-items: center; }
   .study-tools { align-self: center; }
   .book-source-order-heading .listen-all-button { width: 100%; }
+}
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .book-word-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

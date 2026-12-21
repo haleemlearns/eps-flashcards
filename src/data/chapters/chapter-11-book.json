@@ -1,0 +1,1838 @@
+{
+  "chapter": 11,
+  "sourceFile": "11.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 150–159. The page scans preserve the original layout and artwork; printed exercises remain unanswered.",
+  "limitations": [
+    "The source references audio tracks 78–82 but does not include playable recordings. Original audio is marked unavailable and no recording has been fabricated.",
+    "Reading, listening, writing, speaking, and matching exercises are transcribed without answer keys or selected options. The printed listening script is reproduced only where it appears on page 159.",
+    "Tamil translations and any learner English not printed in the source are supplementary learner support; vocabulary thumbnails, page scans, and the culture illustration are source-derived."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 150,
+      "title": {
+        "korean": "집안일",
+        "sourceEnglish": "Household Chores"
+      },
+      "image": "/images/chapter-11/source-pages/page-150.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "집안일",
+            "sourceEnglish": "Household Chores"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 150,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 150,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "쓰레기 버리는 법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about waste disposal.",
+              "learnerTamil": "பொருட்களை எப்படிக் குப்பையில் போடுவது என்று கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "집안일에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about household chores.",
+              "learnerTamil": "வீட்டு வேலைகளைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        },
+        {
+          "id": "opening-recycling-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "learnerEnglish": "Opening picture dialogue",
+            "learnerTamil": "தொடக்கப் பட உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 150,
+            "verification": "verified",
+            "note": "The source page shows these two speech bubbles in an opening photograph; speaker names are not printed."
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "캔하고 유리병을 같이 버려요?",
+                  "learnerTamil": "கேன்களையும் கண்ணாடிப் பாட்டில்களையும் ஒன்றாக அகற்றுகிறோமா?",
+                  "learnerEnglish": "Do I throw away cans and glass bottles together?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "따로 버려야 돼요.",
+                  "learnerTamil": "அவற்றைத் தனித்தனியாக அகற்ற வேண்டும்.",
+                  "learnerEnglish": "They have to be thrown away separately."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 151,
+      "title": {
+        "korean": "어휘 1 · 쓰레기 분리배출 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Waste Separation and Disposal"
+      },
+      "image": "/images/chapter-11/source-pages/page-151.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "waste-types-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "쓰레기 종류",
+            "learnerTamil": "குப்பை வகைகள்",
+            "learnerEnglish": "Waste types"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 151,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v001",
+            "ch11-v002",
+            "ch11-v003",
+            "ch11-v004",
+            "ch11-v005",
+            "ch11-v006",
+            "ch11-v007",
+            "ch11-v008"
+          ]
+        },
+        {
+          "id": "waste-disposal-expressions",
+          "kind": "related-words",
+          "title": {
+            "korean": "쓰레기 버리는 표현",
+            "learnerEnglish": "Disposal expressions printed with the illustrations",
+            "learnerTamil": "படங்களுடன் அச்சிடப்பட்ட குப்பை அகற்றும் சொற்றொடர்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 151,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v009",
+            "ch11-v010",
+            "ch11-v011",
+            "ch11-v012",
+            "ch11-v013",
+            "ch11-v014"
+          ]
+        },
+        {
+          "id": "waste-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerTamil": "தொடர்புடைய சொற்கள்",
+            "learnerEnglish": "Related words"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 151,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v015",
+            "ch11-v016",
+            "ch11-v017",
+            "ch11-v018"
+          ]
+        },
+        {
+          "id": "waste-picture-matching",
+          "kind": "activity",
+          "title": {
+            "korean": "그림과 표현 연결하기",
+            "learnerEnglish": "Match pictures with the expressions",
+            "learnerTamil": "படங்களைச் சொற்றொடர்களுடன் பொருத்துங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 151,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "waste-picture-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 재활용품 그림",
+                  "learnerTamil": "(1) படம்: மறுசுழற்சி பொருட்கள்.",
+                  "learnerEnglish": "(1) Picture: recyclable materials."
+                },
+                {
+                  "korean": "(2) 일반 쓰레기 그림",
+                  "learnerTamil": "(2) படம்: சாதாரணக் கழிவு.",
+                  "learnerEnglish": "(2) Picture: general waste."
+                },
+                {
+                  "korean": "(3) 음식물 쓰레기 그림",
+                  "learnerTamil": "(3) படம்: உணவுக் கழிவு.",
+                  "learnerEnglish": "(3) Picture: food waste."
+                },
+                {
+                  "korean": "(4) 헌 옷 그림",
+                  "learnerTamil": "(4) படம்: பழைய ஆடைகள்.",
+                  "learnerEnglish": "(4) Picture: old clothes."
+                },
+                {
+                  "korean": "수거함에 버려요.",
+                  "learnerTamil": "சேகரிப்புத் தொட்டியில் போடுங்கள்.",
+                  "learnerEnglish": "Throw it in a collection bin."
+                },
+                {
+                  "korean": "따로 버려요.",
+                  "learnerTamil": "தனியாக அகற்றுங்கள்.",
+                  "learnerEnglish": "Throw it away separately."
+                },
+                {
+                  "korean": "쓰레기봉투에 넣어요.",
+                  "learnerTamil": "குப்பைப் பையில் போடுங்கள்.",
+                  "learnerEnglish": "Put it in a trash bag."
+                },
+                {
+                  "korean": "음식물 쓰레기통에 버려요.",
+                  "learnerTamil": "உணவுக் கழிவுத் தொட்டியில் போடுங்கள்.",
+                  "learnerEnglish": "Throw it in the food waste bin."
+                }
+              ],
+              "note": "The printed activity leaves the matches unmarked; no pairs are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 152,
+      "title": {
+        "korean": "-아야/어야 되다",
+        "sourceEnglish": "GRAMMAR 1 · -아야/어야 되다"
+      },
+      "image": "/images/chapter-11/source-pages/page-152.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "necessity-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아야/어야 되다",
+            "sourceEnglish": "GRAMMAR 1"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 152,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아야/어야 되다’는 동사, 형용사에 붙어 문장의 주체가 지니는 의무를 나타내거나 어떤 일이 당연히 그렇게 되어야 한다는 당위성이나 필요성을 나타낸다.",
+              "sourceEnglish": "‘-아야/어야 되다’ is attached to verbs and adjectives to show that the subject of the sentence must do something or that it is necessary for something to be done in a certain way.",
+              "learnerTamil": "இந்த வடிவம் வினைச்சொற்கள் மற்றும் பெயரடைகளுடன் சேர்ந்து, ஒருவர் செய்ய வேண்டிய கடமையையோ ஒரு செயல் அவசியமாக இருக்க வேண்டிய நிலையையோ குறிக்கிறது."
+            },
+            {
+              "korean": "활용: ㅏ, ㅗ → -아야 되다 · 그 밖의 모음 → -어야 되다 · -하다 → -해야 되다.",
+              "learnerTamil": "மாற்றம்: ㅏ அல்லது ㅗ வந்தால் -아야 되다; பிற உயிரெழுத்துகளுக்குப் பிறகு -어야 되다; -하다 வினைச்சொற்களுக்கு -해야 되다 சேர்க்கவும்.",
+              "learnerEnglish": "Conjugation: ㅏ or ㅗ → -아야 되다; other vowels → -어야 되다; -하다 → -해야 되다."
+            },
+            {
+              "korean": "‘-아야/어야 하다’는 ‘-아야/어야 되다’를 대신할 수 있으며, 주로 문어적이고 격식적인 상황에서 사용한다.",
+              "sourceEnglish": "‘-아야/어야 되다’ can be replaced with ‘-아야/어야 하다.’ The latter is more often used in formal or literary contexts.",
+              "learnerTamil": "-아야/어야 되다 என்பதற்குப் பதிலாக -아야/어야 하다 என்பதையும் பயன்படுத்தலாம்; இது பொதுவாக முறையான அல்லது எழுத்து நடையில் வரும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "회사에 가야 돼요.",
+              "learnerTamil": "வேலைக்குச் செல்ல வேண்டும்.",
+              "learnerEnglish": "I have to go to work."
+            },
+            {
+              "korean": "책을 읽어야 돼요.",
+              "learnerTamil": "புத்தகம் படிக்க வேண்டும்.",
+              "learnerEnglish": "I have to read a book."
+            },
+            {
+              "korean": "가: 주말에 일해야 돼요? 나: 네, 주말에 일해야 돼요.",
+              "learnerTamil": "A: வார இறுதியில் வேலை செய்ய வேண்டுமா? B: ஆம், வார இறுதியில் வேலை செய்ய வேண்டும்.",
+              "learnerEnglish": "A: Do you have to work on the weekend? B: Yes, I have to work on the weekend."
+            },
+            {
+              "korean": "[보기] 1:00 PM · 일을 시작해야 돼요.",
+              "learnerTamil": "எடுத்துக்காட்டு: பிற்பகல் 1 மணி · வேலையைத் தொடங்க வேண்டும்.",
+              "learnerEnglish": "Example: 1:00 PM · I have to start work."
+            }
+          ],
+          "activities": [
+            {
+              "id": "necessity-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "necessity-time-1",
+                  "prompt": {
+                    "korean": "(1) 8:00 AM · ____________.",
+                    "sourceEnglish": "(1) 8:00 AM · ____________.",
+                    "learnerTamil": "(1) காலை 8 மணி · ____________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "그림 (1)",
+                      "learnerTamil": "படம் (1).",
+                      "learnerEnglish": "Picture (1)."
+                    }
+                  ]
+                },
+                {
+                  "id": "necessity-time-2",
+                  "prompt": {
+                    "korean": "(2) 12:00 PM · ____________.",
+                    "sourceEnglish": "(2) 12:00 PM · ____________.",
+                    "learnerTamil": "(2) மதியம் 12 மணி · ____________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "그림 (2)",
+                      "learnerTamil": "படம் (2).",
+                      "learnerEnglish": "Picture (2)."
+                    }
+                  ]
+                },
+                {
+                  "id": "necessity-time-3",
+                  "prompt": {
+                    "korean": "(3) 6:00 PM · ____________.",
+                    "sourceEnglish": "(3) 6:00 PM · ____________.",
+                    "learnerTamil": "(3) மாலை 6 மணி · ____________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "그림 (3)",
+                      "learnerTamil": "படம் (3).",
+                      "learnerEnglish": "Picture (3)."
+                    }
+                  ]
+                },
+                {
+                  "id": "necessity-time-4",
+                  "prompt": {
+                    "korean": "(4) 10:00 PM · ____________.",
+                    "sourceEnglish": "(4) 10:00 PM · ____________.",
+                    "learnerTamil": "(4) இரவு 10 மணி · ____________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "그림 (4)",
+                      "learnerTamil": "படம் (4).",
+                      "learnerEnglish": "Picture (4)."
+                    }
+                  ]
+                }
+              ],
+              "note": "The source supplies picture cues and blank lines; the four responses are intentionally left unanswered."
+            },
+            {
+              "id": "waste-sorting-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "waste-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 헌 옷은 어디에 버려야 돼요? 나: ____________________.",
+                    "learnerTamil": "(1) A: பழைய ஆடைகளை எங்கே போட வேண்டும்? B: ____________________.",
+                    "learnerEnglish": "(1) A: Where should old clothes be thrown away? B: ____________________."
+                  }
+                },
+                {
+                  "id": "waste-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 캔하고 유리병을 같이 버려야 돼요? 나: ____________________.",
+                    "learnerTamil": "(2) A: கேன்களையும் கண்ணாடிப் பாட்டில்களையும் ஒன்றாக அகற்ற வேண்டுமா? B: ____________________.",
+                    "learnerEnglish": "(2) A: Do cans and glass bottles have to be thrown away together? B: ____________________."
+                  }
+                },
+                {
+                  "id": "waste-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 일반 쓰레기는 어디에 넣어야 돼요? 나: ____________________.",
+                    "learnerTamil": "(3) A: சாதாரணக் கழிவை எங்கே போட வேண்டும்? B: ____________________.",
+                    "learnerEnglish": "(3) A: Where should general waste be put? B: ____________________."
+                  }
+                },
+                {
+                  "id": "waste-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 음식물 쓰레기는 어디에 버려야 돼요? 나: ____________________.",
+                    "learnerTamil": "(4) A: உணவுக் கழிவை எங்கே போட வேண்டும்? B: ____________________.",
+                    "learnerEnglish": "(4) A: Where should food waste be thrown away? B: ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "따로 버리다",
+                  "learnerTamil": "தனியாக அகற்றுதல்",
+                  "learnerEnglish": "throw away separately"
+                },
+                {
+                  "korean": "수거함에 버리다",
+                  "learnerTamil": "சேகரிப்புத் தொட்டியில் போடுதல்",
+                  "learnerEnglish": "throw in a collection bin"
+                },
+                {
+                  "korean": "쓰레기봉투에 넣다",
+                  "learnerTamil": "குப்பைப் பையில் போடுதல்",
+                  "learnerEnglish": "put in a trash bag"
+                },
+                {
+                  "korean": "음식물 쓰레기통에 버리다",
+                  "learnerTamil": "உணவுக் கழிவுத் தொட்டியில் போடுதல்",
+                  "learnerEnglish": "throw in the food waste bin"
+                }
+              ],
+              "note": "The printed exercise supplies choices and empty response lines only; no choices are matched to the questions here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 153,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION"
+      },
+      "image": "/images/chapter-11/source-pages/page-153.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "trash-disposal-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 153,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 78,
+            "status": "unavailable",
+            "note": "The source PDF references track 78 but contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "푸캄 씨, 쓰레기가 많네요.",
+                  "sourceEnglish": "Pukham, that’s a lot of trash!",
+                  "learnerTamil": "புகாம், குப்பை நிறைய இருக்கிறதே!"
+                }
+              ]
+            },
+            {
+              "speaker": "푸캄",
+              "lines": [
+                {
+                  "korean": "네. 어제 집에서 친구들하고 저녁을 먹었어요.",
+                  "sourceEnglish": "Yes, I had dinner with friends at home yesterday,",
+                  "learnerTamil": "ஆம். நேற்று வீட்டில் நண்பர்களுடன் இரவு உணவு சாப்பிட்டேன்."
+                },
+                {
+                  "korean": "그래서 쓰레기가 많아요.",
+                  "sourceEnglish": "so there’s a lot of trash.",
+                  "learnerTamil": "அதனால் குப்பை அதிகமாக இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "푸캄 씨, 쓰레기봉투가 없어요?",
+                  "sourceEnglish": "Pukham, don’t you have trash bags?",
+                  "learnerTamil": "புகாம், குப்பைப் பைகள் இல்லையா?"
+                },
+                {
+                  "korean": "쓰레기는 쓰레기봉투에 넣어야 돼요.",
+                  "sourceEnglish": "You need to put the trash in a trash bag.",
+                  "learnerTamil": "குப்பையை குப்பைப் பையில் போட வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "푸캄",
+              "lines": [
+                {
+                  "korean": "아, 네. 캔도 쓰레기봉투에 넣어요?",
+                  "sourceEnglish": "Oh, okay. Do I put the cans in the trash bag too?",
+                  "learnerTamil": "ஆ, சரி. கேன்களையும் குப்பைப் பையில் போட வேண்டுமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "그건 따로 버려야 돼요.",
+                  "sourceEnglish": "Those need to be thrown away separately.",
+                  "learnerTamil": "அவற்றைத் தனியாக அகற்ற வேண்டும்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "trash-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "trash-q1",
+                  "prompt": {
+                    "korean": "푸캄 씨는 어제 무엇을 했어요?",
+                    "sourceEnglish": "What did Pukham do yesterday?",
+                    "learnerTamil": "புகாம் நேற்று என்ன செய்தார்?"
+                  }
+                },
+                {
+                  "id": "trash-q2",
+                  "prompt": {
+                    "korean": "캔은 어떻게 버려야 돼요?",
+                    "sourceEnglish": "How must cans be thrown away?",
+                    "learnerTamil": "கேன்களை எப்படிக் கழிக்க வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "These printed comprehension questions are unanswered."
+            },
+            {
+              "id": "trash-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "쓰레기를 버리다",
+                  "learnerTamil": "குப்பையை அகற்றுதல்",
+                  "learnerEnglish": "to throw away trash"
+                },
+                {
+                  "korean": "청소를 하다",
+                  "learnerTamil": "சுத்தம் செய்தல்",
+                  "learnerEnglish": "to clean"
+                }
+              ],
+              "note": "The source model is shown as an example; no additional responses are supplied."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 이제 뭐 해야 돼요? 나: 쓰레기를 버려야 돼요.",
+              "learnerTamil": "A: இப்போது நான் என்ன செய்ய வேண்டும்? B: குப்பையை அகற்ற வேண்டும்.",
+              "learnerEnglish": "A: What should I do now? B: You have to throw away the trash."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-ㄱ",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㄱ",
+            "sourceEnglish": "PRONUNCIATION · ㄱ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 153,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 79,
+            "status": "unavailable",
+            "note": "The source PDF references track 79 but contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄱ’는 어두의 초성에 올 때는 무성음으로 [k]와 비슷하게 발음되고 모음 사이에 올 때는 유성음으로 [g]와 비슷하게 발음된다.",
+              "sourceEnglish": "When ‘ㄱ’ appears at the initial position of a syllable, it is pronounced as a voiceless sound similar to [k], and when it occurs between vowels, it is pronounced as a voiced velar sound similar to [g].",
+              "learnerTamil": "‘ㄱ’ ஒரு அசையின் தொடக்கத்தில் வரும்போது [k] போன்ற ஒலியுடனும், உயிரெழுத்துகளுக்கு இடையில் வரும்போது [g] போன்ற ஒலியுடனும் உச்சரிக்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 가구, 고기, 가게",
+              "learnerTamil": "எடுத்துக்காட்டுகள்: 가구, 고기, 가게.",
+              "learnerEnglish": "Examples: 가구, 고기, 가게."
+            },
+            {
+              "korean": "(2) 기다 : 아기",
+              "learnerTamil": "ஒப்பீடு: 기다 : 아기.",
+              "learnerEnglish": "Contrast: 기다 : 아기."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 154,
+      "title": {
+        "korean": "어휘 2 · 집안일",
+        "sourceEnglish": "VOCABULARY 2 · Household Chores"
+      },
+      "image": "/images/chapter-11/source-pages/page-154.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "laundry-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "빨래",
+            "sourceEnglish": "Laundry",
+            "learnerTamil": "துணி துவைக்கும் வேலை"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 154,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v019",
+            "ch11-v020",
+            "ch11-v021",
+            "ch11-v022",
+            "ch11-v023",
+            "ch11-v024",
+            "ch11-v025"
+          ]
+        },
+        {
+          "id": "cleaning-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "청소",
+            "sourceEnglish": "Cleaning",
+            "learnerTamil": "சுத்தம் செய்தல்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 154,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v026",
+            "ch11-v027",
+            "ch11-v028",
+            "ch11-v029",
+            "ch11-v030",
+            "ch11-v031",
+            "ch11-v032",
+            "ch11-v033"
+          ]
+        },
+        {
+          "id": "cooking-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "요리",
+            "sourceEnglish": "Cooking",
+            "learnerTamil": "சமையல்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 154,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v034",
+            "ch11-v035",
+            "ch11-v036",
+            "ch11-v037",
+            "ch11-v038",
+            "ch11-v039",
+            "ch11-v040"
+          ]
+        },
+        {
+          "id": "related-household-vocabulary",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerTamil": "தொடர்புடைய சொற்கள்",
+            "learnerEnglish": "Related words"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 154,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch11-v041",
+            "ch11-v042",
+            "ch11-v043",
+            "ch11-v044",
+            "ch11-v045",
+            "ch11-v046",
+            "ch11-v047",
+            "ch11-v048",
+            "ch11-v049"
+          ]
+        },
+        {
+          "id": "chores-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "learnerEnglish": "Complete the conversations using the pictures.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 154,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "chores-picture-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "chores-q1",
+                  "prompt": {
+                    "korean": "(1) 가: 지금 뭐 해요? 나: ____________을/를 해요.",
+                    "learnerTamil": "(1) A: இப்போது என்ன செய்கிறீர்கள்? B: ____________ செய்கிறேன்.",
+                    "learnerEnglish": "(1) A: What are you doing now? B: I am doing ____________."
+                  }
+                },
+                {
+                  "id": "chores-q2",
+                  "prompt": {
+                    "korean": "(2) 가: 지금 뭐 해요? 나: ____________을/를 만들어요.",
+                    "learnerTamil": "(2) A: இப்போது என்ன செய்கிறீர்கள்? B: ____________ தயாரிக்கிறேன்.",
+                    "learnerEnglish": "(2) A: What are you doing now? B: I am making ____________."
+                  }
+                },
+                {
+                  "id": "chores-q3",
+                  "prompt": {
+                    "korean": "(3) 가: 이제 뭐 해야 돼요? 나: 책을 ____________________.",
+                    "learnerTamil": "(3) A: இப்போது நான் என்ன செய்ய வேண்டும்? B: புத்தகங்களை ____________________.",
+                    "learnerEnglish": "(3) A: What should I do now? B: ____________________ the books."
+                  }
+                },
+                {
+                  "id": "chores-q4",
+                  "prompt": {
+                    "korean": "(4) 가: 어제 뭐 했어요? 나: ____________을/를 했어요.",
+                    "learnerTamil": "(4) A: நேற்று என்ன செய்தீர்கள்? B: ____________ செய்தேன்.",
+                    "learnerEnglish": "(4) A: What did you do yesterday? B: I did ____________."
+                  }
+                }
+              ],
+              "note": "The source leaves each picture-based response blank; no actions are filled in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 155,
+      "title": {
+        "korean": "-(으)ㄹ게요",
+        "sourceEnglish": "GRAMMAR 2 · -(으)ㄹ게요"
+      },
+      "image": "/images/chapter-11/source-pages/page-155.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "intention-promise-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ게요",
+            "sourceEnglish": "GRAMMAR 2 · -(으)ㄹ게요"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 155,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ게요’는 동사에 붙어 어떤 일을 하겠다는 화자의 의지나 약속을 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄹ게요’ is attached to verbs to express the speaker’s intention or promise to do something.",
+              "learnerTamil": "ஒரு செயலைச் செய்வதாகப் பேசுபவர் தெரிவிக்கும் விருப்பம் அல்லது வாக்குறுதியைக் குறிக்க -(으)ㄹ게요 வினைச்சொல்லுடன் சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "받침이 있으면 -을게요, 받침이 없거나 받침 ‘ㄹ’이면 -ㄹ게요를 쓴다.",
+              "learnerTamil": "வேர்ச்சொல் மெய்யில் முடிந்தால் -을게요 சேர்க்கவும்; மெய்யில் முடிவடையாவிட்டாலோ அல்லது ㄹ-இல் முடிந்தாலோ -ㄹ게요 சேர்க்கவும்.",
+              "learnerEnglish": "Use -을게요 after a verb stem ending in a consonant; use -ㄹ게요 after a stem with no final consonant or a final ㄹ."
+            },
+            {
+              "korean": "주어가 1인칭일 때만 사용할 수 있으며, 의문문에는 사용할 수 없다. 상대방의 명령이나 요구에 대한 답으로 사용하는 경우가 많다.",
+              "sourceEnglish": "It can only be used when the subject is the first person and cannot be used in questions. It is often used in response to someone else’s request or command.",
+              "learnerTamil": "இது முதல் நபர் தம்மைப் பற்றிச் சொல்லும்போது மட்டுமே பயன்படும்; கேள்வி வாக்கியத்தில் வராது. மற்றவரின் வேண்டுகோள் அல்லது கட்டளைக்குப் பதிலாக அடிக்கடி பயன்படுத்தப்படுகிறது."
+            },
+            {
+              "korean": "‘ㅅ’ 불규칙 활용: 일부 어간은 모음으로 시작하는 어미와 결합할 때 ‘ㅅ’이 탈락하지만, 웃다, 빗다, 벗다, 씻다 등은 규칙 활용을 한다.",
+              "sourceEnglish": "Some verbs and adjectives with a stem ending in ‘ㅅ’ drop that consonant before a vowel-initial ending. Other ㅅ-final verbs, including 웃다 (to laugh), 빗다 (to comb), 벗다 (to take off), and 씻다 (to wash), follow regular conjugation.",
+              "learnerTamil": "‘ㅅ’ இறுதியில் வரும் சில வேர்கள் உயிரெழுத்தால் தொடங்கும் முடிவுடன் சேரும்போது ㅅ நீங்கும். ஆனால் 웃다 (சிரித்தல்), 빗다 (சீவுதல்), 벗다 (கழற்றுதல்), 씻다 (கழுவுதல்) போன்றவை வழக்கமான மாற்றத்தைப் பின்பற்றும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "제가 음식을 만들게요.",
+              "learnerTamil": "நான் உணவு தயாரிக்கிறேன்.",
+              "learnerEnglish": "I will make food."
+            },
+            {
+              "korean": "오후에 빨래를 걷을게요.",
+              "learnerTamil": "இன்று மதியம் உலர்ந்த துணிகளை எடுத்துவிடுகிறேன்.",
+              "learnerEnglish": "I will take the laundry down this afternoon."
+            },
+            {
+              "korean": "제가 휴게실을 청소할게요.",
+              "learnerTamil": "நான் ஓய்வறையைச் சுத்தம் செய்கிறேன்.",
+              "learnerEnglish": "I will clean the lounge."
+            },
+            {
+              "korean": "[보기] 밥을 지어야 돼요. → 제가 밥을 지을게요.",
+              "learnerTamil": "எடுத்துக்காட்டு: சாதம் சமைக்க வேண்டும். → நான் சாதம் சமைக்கிறேன்.",
+              "learnerEnglish": "Example: I have to cook rice. → I will cook rice."
+            },
+            {
+              "korean": "제가 빨래를 할게요. (O) · 이반 씨가 빨래를 할게요. (X) · 가: 먼저 갈게요? (X) 나: 네, 내일 일찍 올게요. (O)",
+              "learnerTamil": "நான் துணி துவைக்கிறேன். (சரி) · இவன் துணி துவைக்கிறேன். (தவறு) · A: முதலில் போகலாமா? (தவறு) B: ஆம், நாளை சீக்கிரம் வருகிறேன். (சரி)",
+              "learnerEnglish": "I will do the laundry. (O) · Ivan will do the laundry. (X) · A: Shall I leave first? (X) B: Yes, I will come early tomorrow. (O)"
+            }
+          ],
+          "activities": [
+            {
+              "id": "promise-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "promise-q1",
+                  "prompt": {
+                    "korean": "(1) 제가 바닥을 ____________________.",
+                    "learnerTamil": "(1) நான் தரையை ____________________.",
+                    "learnerEnglish": "(1) I will ____________________ the floor."
+                  }
+                },
+                {
+                  "id": "promise-q2",
+                  "prompt": {
+                    "korean": "(2) 제가 ____________________.",
+                    "learnerTamil": "(2) நான் ____________________.",
+                    "learnerEnglish": "(2) I will ____________________."
+                  }
+                },
+                {
+                  "id": "promise-q3",
+                  "prompt": {
+                    "korean": "(3) 제가 창문을 ____________________.",
+                    "learnerTamil": "(3) நான் ஜன்னலை ____________________.",
+                    "learnerEnglish": "(3) I will ____________________ the window."
+                  }
+                },
+                {
+                  "id": "promise-q4",
+                  "prompt": {
+                    "korean": "(4) 제가 ____________________.",
+                    "learnerTamil": "(4) நான் ____________________.",
+                    "learnerEnglish": "(4) I will ____________________."
+                  }
+                }
+              ],
+              "note": "The printed picture prompts are preserved with their blanks; no sentences are completed."
+            },
+            {
+              "id": "promise-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 그림",
+                  "learnerTamil": "(1) படக் குறிப்பு.",
+                  "learnerEnglish": "(1) Picture cue."
+                },
+                {
+                  "korean": "(2) 그림",
+                  "learnerTamil": "(2) படக் குறிப்பு.",
+                  "learnerEnglish": "(2) Picture cue."
+                },
+                {
+                  "korean": "(3) 그림",
+                  "learnerTamil": "(3) படக் குறிப்பு.",
+                  "learnerEnglish": "(3) Picture cue."
+                },
+                {
+                  "korean": "(4) 그림",
+                  "learnerTamil": "(4) படக் குறிப்பு.",
+                  "learnerEnglish": "(4) Picture cue."
+                }
+              ],
+              "note": "The four source picture prompts are left for the learner to answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 156,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION"
+      },
+      "image": "/images/chapter-11/source-pages/page-156.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "laundry-help-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 156,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 80,
+            "status": "unavailable",
+            "note": "The source PDF references track 80 but contains no playable recording."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 저 마두예요. 지금 기숙사에 있어요?",
+                  "sourceEnglish": "Agung, it’s Madhu. Are you at the dorms now?",
+                  "learnerTamil": "அகுங், நான் மாது. இப்போது விடுதியில் இருக்கிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "lines": [
+                {
+                  "korean": "네, 기숙사예요. 그런데 갑자기 왜 전화했어요?",
+                  "sourceEnglish": "Yes, I’m at the dorm. Why did you call so suddenly?",
+                  "learnerTamil": "ஆம், விடுதியில் இருக்கிறேன். ஆனால் ஏன் திடீரென்று அழைத்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 제가 지금 시내에 있어요. 그런데 비가 와요.",
+                  "sourceEnglish": "Agung, I’m in the city right now, and it’s raining.",
+                  "learnerTamil": "அகுங், நான் இப்போது நகரத்தில் இருக்கிறேன். ஆனால் மழை பெய்கிறது."
+                },
+                {
+                  "korean": "빨래 좀 걷어 주세요.",
+                  "sourceEnglish": "Please take my laundry down for me.",
+                  "learnerTamil": "துவைத்த துணிகளைச் சற்று எடுத்துக் கொடுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "lines": [
+                {
+                  "korean": "그래요? 제가 빨리 빨래를 걷을게요. 천천히 오세요.",
+                  "sourceEnglish": "Oh, I’ll take your laundry down. Don’t worry.",
+                  "learnerTamil": "அப்படியா? நான் விரைவாகத் துணிகளை எடுத்துவிடுகிறேன். நீங்கள் மெதுவாக வாருங்கள்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "laundry-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "laundry-q1",
+                  "prompt": {
+                    "korean": "아궁 씨는 지금 어디에 있어요?",
+                    "sourceEnglish": "Where is Agung now?",
+                    "learnerTamil": "அகுங் இப்போது எங்கே இருக்கிறார்?"
+                  }
+                },
+                {
+                  "id": "laundry-q2",
+                  "prompt": {
+                    "korean": "마두 씨는 아궁 씨에게 무엇을 부탁했어요?",
+                    "sourceEnglish": "What did Madhu ask Agung to do?",
+                    "learnerTamil": "மாது, அகுஙிடம் என்ன செய்யுமாறு கேட்டார்?"
+                  }
+                }
+              ],
+              "note": "These printed comprehension questions are unanswered."
+            },
+            {
+              "id": "household-help-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "음식을 만들다",
+                  "learnerTamil": "உணவு தயாரித்தல்",
+                  "learnerEnglish": "to make food"
+                },
+                {
+                  "korean": "설거지를 하다",
+                  "learnerTamil": "பாத்திரம் கழுவுதல்",
+                  "learnerEnglish": "to wash the dishes"
+                },
+                {
+                  "korean": "청소기를 돌리다",
+                  "learnerTamil": "தூசி உறிஞ்சியை இயக்குதல்",
+                  "learnerEnglish": "to run the vacuum cleaner"
+                },
+                {
+                  "korean": "창문을 닦다",
+                  "learnerTamil": "ஜன்னலைத் துடைத்தல்",
+                  "learnerEnglish": "to wipe the window"
+                }
+              ],
+              "note": "The source contains one model exchange; the remaining picture prompts are left open."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 제가 음식을 만들게요. 유수프 씨는 설거지를 해 주세요. 나: 네. 제가 설거지를 할게요.",
+              "learnerTamil": "A: நான் உணவு தயாரிக்கிறேன். யூசுப், பாத்திரங்களைக் கழுவிக் கொடுங்கள். B: சரி. நான் பாத்திரங்களைக் கழுவுகிறேன்.",
+              "learnerEnglish": "A: I will make food. Yusuf, please wash the dishes. B: Okay. I will wash the dishes."
+            }
+          ]
+        },
+        {
+          "id": "safe-trip-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 조심해서 들어가세요.",
+            "sourceEnglish": "USEFUL EXPRESSION · Have a safe trip home."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 156,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 81,
+            "status": "unavailable",
+            "note": "The source PDF references track 81 but contains no playable recording."
+          },
+          "examples": [
+            {
+              "korean": "가: 유수프 씨, 먼저 갑니다. 내일 봐요.",
+              "sourceEnglish": "A: Yusuf, I am going to leave first. See you tomorrow.",
+              "learnerTamil": "A: யூசுப், நான் முதலில் கிளம்புகிறேன். நாளை சந்திப்போம்."
+            },
+            {
+              "korean": "나: 네, 과장님. 조심해서 들어가세요.",
+              "sourceEnglish": "B: Yes, Gwajangnim. Have a safe trip home.",
+              "learnerTamil": "B: சரி, மேலாளர் அவர்களே. பாதுகாப்பாக வீட்டிற்குச் செல்லுங்கள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 157,
+      "title": {
+        "korean": "문화와 정보 · 쓰레기 분리배출",
+        "sourceEnglish": "CULTURE & INFORMATION · Waste Separation and Disposal"
+      },
+      "image": "/images/chapter-11/source-pages/page-157.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "waste-separation-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "쓰레기 분리배출",
+            "sourceEnglish": "Waste Separation and Disposal"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 157,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국에서는 쓰레기를 버릴 때 쓰레기의 종류에 따라 분리해서 버려야 합니다. 쓰레기의 종류에는 일반쓰레기, 음식물 쓰레기, 재활용품, 헌 옷, 그리고 대형 쓰레기가 있습니다.",
+              "sourceEnglish": "In Korea, waste must be separated by type when it is thrown away. The types of waste include general waste, food waste, recyclable materials, old clothes, and large waste items.",
+              "learnerTamil": "கொரியாவில் குப்பையை அகற்றும்போது அதன் வகைக்கு ஏற்ப பிரித்துப் போட வேண்டும். குப்பை வகைகளில் சாதாரணக் கழிவு, உணவுக் கழிவு, மறுசுழற்சி பொருட்கள், பழைய ஆடைகள் மற்றும் பெரிய அளவிலான கழிவுகள் அடங்கும்."
+            },
+            {
+              "korean": "일반쓰레기는 종량제 봉투에 넣어서 버립니다. 버리는 날짜와 장소는 정해져 있는데 지역마다 다릅니다. 종량제 봉투는 마트나 편의점, 슈퍼마켓에서 살 수 있는데 5ℓ, 10ℓ, 20ℓ, 30ℓ, 50ℓ, 75ℓ짜리가 있습니다.",
+              "sourceEnglish": "General waste is disposed of in special waste bags. The dates and locations for disposal are set, and they vary by region. Special waste bags can be purchased at supermarkets or convenience stores, and they come in 5ℓ, 10ℓ, 20ℓ, 30ℓ, 50ℓ, and 75ℓ sizes.",
+              "learnerTamil": "சாதாரணக் கழிவுகளை அளவுக்கேற்ற கட்டணக் குப்பைப் பைகளில் போட்டு அகற்றுகிறார்கள். அகற்றும் நாட்களும் இடங்களும் நிர்ணயிக்கப்பட்டிருந்தாலும், அவை பகுதிக்கு பகுதியாக மாறுபடும். இத்தகைய பைகளை பல்பொருள் அங்காடி அல்லது வசதிக் கடைகளில் வாங்கலாம்; அவை 5, 10, 20, 30, 50, 75 லிட்டர் அளவுகளில் கிடைக்கும்."
+            },
+            {
+              "korean": "음식물 쓰레기는 최대한 물기를 제거한 후 버려야 합니다. 닭 뼈나 달걀 껍데기와 같이 동물이 먹을 수 없는 것은 일반쓰레기로 분리해서 버려야 합니다. 음식물 쓰레기는 음식물 쓰레기 수거통에 버리거나, 수거통이 없을 경우 음식물 쓰레기봉투에 담아서 버리면 됩니다.",
+              "sourceEnglish": "Food waste should have as much liquid as possible removed before being disposed of. Items like chicken bones or eggshells that animals cannot eat should be separated as general waste. Food waste should be thrown in food waste bins or, if there are no bins, in food waste bags.",
+              "learnerTamil": "உணவுக் கழிவுகளை அகற்றுவதற்கு முன், முடிந்தவரை அதிலுள்ள திரவத்தை வடிக்க வேண்டும். கோழி எலும்பு அல்லது முட்டை ஓடு போன்ற விலங்குகள் உண்ண முடியாதவற்றைச் சாதாரணக் கழிவாகப் பிரித்து அகற்ற வேண்டும். உணவுக் கழிவுகளை அதற்கான தொட்டியில் போடலாம்; தொட்டி இல்லாவிட்டால் உணவுக் கழிவுப் பையில் போட்டு அகற்றலாம்."
+            },
+            {
+              "korean": "재활용품의 종류로는 플라스틱, 비닐, 종이, 캔, 빈 병이 있습니다. 재활용품은 종류별로 분리해서 버리면 됩니다.",
+              "sourceEnglish": "Recyclables include plastic, vinyl, paper, cans, and empty bottles. These should be separated by type when being thrown away.",
+              "learnerTamil": "மறுசுழற்சி பொருட்களில் பிளாஸ்டிக், வினைல், காகிதம், கேன்கள், காலி பாட்டில்கள் ஆகியவை அடங்கும். அவற்றை வகை வாரியாகப் பிரித்து அகற்ற வேண்டும்."
+            },
+            {
+              "korean": "헌 옷이나 신발, 가방, 담요와 같은 것은 의류 수거함에 버려야 하는데, 의류 수거함은 보통 행정복지센터 앞이나 주택가의 골목, 아파트의 쓰레기 수거장 안에 있습니다.",
+              "sourceEnglish": "Old clothes, shoes, bags, and blankets should be disposed of in clothing collection bins, which are usually found in front of community centers, in residential alleys, or in apartment complex waste disposal areas.",
+              "learnerTamil": "பழைய ஆடைகள், காலணிகள், பைகள், போர்வைகள் போன்றவற்றை ஆடை சேகரிப்புத் தொட்டியில் போட வேண்டும். இத்தொட்டிகள் பொதுவாக சமூக நல மையங்களின் முன்புறம், குடியிருப்புப் பகுதிகளின் சந்துகள் அல்லது அடுக்குமாடிக் குடியிருப்புகளின் குப்பை சேகரிப்பு இடங்களில் இருக்கும்."
+            },
+            {
+              "korean": "대형 쓰레기는 책상이나 침대, 냉장고, 텔레비전과 같이 큰 쓰레기를 말합니다. 대형 쓰레기를 버릴 때는 폐기물 스티커를 붙인 후 집 안에 내놓아야 합니다. 스티커 비용은 쓰레기의 크기와 무게에 따라 다르며, 행정복지센터에서 구매할 수 있습니다.",
+              "sourceEnglish": "Large waste items like desks, beds, refrigerators, and televisions are considered bulky waste. When disposing of bulky waste, a disposal sticker must be attached before placing it outside the house. The cost of the sticker varies based on the size and weight of the item and can be purchased at the community center.",
+              "learnerTamil": "மேசை, படுக்கை, குளிர்சாதனப் பெட்டி, தொலைக்காட்சி போன்ற பெரிய பொருட்கள் பெருங்கழிவாகக் கருதப்படுகின்றன. அவற்றை அகற்றுவதற்கு முன், கழிவு அகற்றும் ஸ்டிக்கரை ஒட்டி வீட்டுக்கு வெளியே வைக்க வேண்டும். ஸ்டிக்கர் கட்டணம் பொருளின் அளவும் எடையும் பொறுத்து மாறும்; அதை சமூக நல மையத்தில் வாங்கலாம்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-11/culture/recycling-stations.webp",
+            "alt": "Four recycling bins labelled glass, paper, cans, and plastic.",
+            "width": 706,
+            "height": 335,
+            "caption": {
+              "learnerEnglish": "Source photo of recycling bins labelled for glass, paper, cans, and plastic.",
+              "learnerTamil": "மூலப் படம்: கண்ணாடி, காகிதம், கேன்கள், பிளாஸ்டிக் எனக் குறிக்கப்பட்ட மறுசுழற்சி தொட்டிகள்."
+            }
+          }
+        },
+        {
+          "id": "household-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 157,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "쓰레기 버리는 법에 대해 묻고 답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about waste disposal.",
+              "learnerTamil": "குப்பையை அகற்றும் முறையைப் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "해야 하는 일에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about tasks that need to be done.",
+              "learnerTamil": "செய்ய வேண்டிய வேலைகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "집안일에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about household chores.",
+              "learnerTamil": "வீட்டு வேலைகளைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 158,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-11/source-pages/page-158.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 158,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-match",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "பின்வரும் உரையுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the picture related to the following."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q1-rice-cooker",
+                  "prompt": {
+                    "korean": "전기밥솥입니다.",
+                    "learnerTamil": "இது மின்சார சாதக் குக்கர்.",
+                    "learnerEnglish": "It is an electric rice cooker."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 그림: 전기밥솥",
+                        "learnerTamil": "① படம்: மின்சார சாதக் குக்கர்.",
+                        "learnerEnglish": "① Picture: electric rice cooker."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 그림: 프라이팬",
+                        "learnerTamil": "② படம்: வறுக்கும் சட்டி.",
+                        "learnerEnglish": "② Picture: frying pan."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 그림: 다리미",
+                        "learnerTamil": "③ படம்: இஸ்திரி.",
+                        "learnerEnglish": "③ Picture: iron."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 그림: 냄비",
+                        "learnerTamil": "④ படம்: பாத்திரம்.",
+                        "learnerEnglish": "④ Picture: pot."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-q2-dishes",
+                  "prompt": {
+                    "korean": "설거지를 하고 있습니다.",
+                    "learnerTamil": "ஒருவர் பாத்திரம் கழுவிக்கொண்டிருக்கிறார்.",
+                    "learnerEnglish": "Someone is washing the dishes."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 그림: 빨래를 널다",
+                        "learnerTamil": "① படம்: துணிகளை உலரப் போடுதல்.",
+                        "learnerEnglish": "① Picture: hanging laundry."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 그림: 먼지를 털다",
+                        "learnerTamil": "② படம்: தூசி தட்டுதல்.",
+                        "learnerEnglish": "② Picture: dusting."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 그림: 청소기를 돌리다",
+                        "learnerTamil": "③ படம்: தூசி உறிஞ்சியை இயக்குதல்.",
+                        "learnerEnglish": "③ Picture: running a vacuum cleaner."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 그림: 설거지를 하다",
+                        "learnerTamil": "④ படம்: பாத்திரம் கழுவுதல்.",
+                        "learnerEnglish": "④ Picture: washing the dishes."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The two source picture-choice items are reproduced without selected pictures."
+            },
+            {
+              "id": "reading-underlined-sentence",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the sentence in which the underlined part is correct."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q3-sentence",
+                  "prompt": {
+                    "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "Choose the sentence in which the underlined part is correct."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 어머니는 옷을 입었어요.",
+                        "learnerTamil": "① அம்மா ஆடைகளை அணிந்தார்.",
+                        "learnerEnglish": "① Mother put on clothes."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 어제 청소기를 널었어요.",
+                        "learnerTamil": "② நேற்று தூசி உறிஞ்சியை உலரப் போட்டேன்.",
+                        "learnerEnglish": "② I hung the vacuum cleaner yesterday."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 친구는 창문을 쓸었어요.",
+                        "learnerTamil": "③ நண்பர் ஜன்னலைப் பெருக்கினார்.",
+                        "learnerEnglish": "③ My friend swept the window."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 오전에 세탁기를 돌렸어요.",
+                        "learnerTamil": "④ காலையில் சலவை இயந்திரத்தை இயக்கினேன்.",
+                        "learnerEnglish": "④ I ran the washing machine in the morning."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source underlines the relevant verb phrase in each option; no choice is marked."
+            },
+            {
+              "id": "reading-fill-in",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the most appropriate word for the blank."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q4-trash-verb",
+                  "prompt": {
+                    "korean": "요즘 회사 일이 바빠서 청소를 하지 못했습니다. 오늘은 청소도 하고 쓰레기도 ____________.",
+                    "learnerTamil": "சமீபத்தில் வேலை அதிகமாக இருந்ததால் சுத்தம் செய்ய முடியவில்லை. இன்று சுத்தம் செய்வதுடன் குப்பையையும் ____________.",
+                    "learnerEnglish": "Work has been busy lately, so I could not clean. Today, I will clean and also ____________ the trash."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 만들 겁니다",
+                        "learnerTamil": "① செய்வேன்",
+                        "learnerEnglish": "① will make"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 버릴 겁니다",
+                        "learnerTamil": "② அகற்றுவேன்",
+                        "learnerEnglish": "② will throw away"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 보낼 겁니다",
+                        "learnerTamil": "③ அனுப்புவேன்",
+                        "learnerEnglish": "③ will send"
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 바꿀 겁니다",
+                        "learnerTamil": "④ மாற்றுவேன்",
+                        "learnerEnglish": "④ will change"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-waste-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Read the passage and choose the statement that matches it."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q5-passage",
+                  "prompt": {
+                    "korean": "한국에서는 쓰레기를 버릴 때 종류에 따라 분리해서 버립니다. 먼저 일반 쓰레기는 쓰레기봉투에 넣어서 버려야 합니다. 그리고 음식물은 음식물 쓰레기봉투에 담아서 버려야 합니다. 책상이나 텔레비전과 같이 큰 쓰레기를 버릴 때는 폐기물 스티커를 붙인 후 버리고, 헌 옷이나 신발 같은 것은 의류 수거함에 버립니다.",
+                    "learnerTamil": "கொரியாவில் குப்பை வகைக்கு ஏற்ப பிரித்துப் போடப்படுகிறது. சாதாரணக் கழிவை குப்பைப் பையில் போட வேண்டும். உணவுக் கழிவை உணவுக் கழிவுப் பையில் போட வேண்டும். மேசை அல்லது தொலைக்காட்சி போன்ற பெரிய பொருட்களுக்கு கழிவு அகற்றும் ஸ்டிக்கர் தேவை; பழைய ஆடைகள், காலணிகள் ஆகியவை ஆடை சேகரிப்புத் தொட்டியில் போடப்படுகின்றன.",
+                    "learnerEnglish": "In Korea, waste is separated by type. General waste must be put in a trash bag. Food waste must be put in a food waste bag. Large items such as desks and televisions require a disposal sticker, while old clothes and shoes go in clothing collection bins."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 큰 쓰레기는 의류 수거함에 버리면 됩니다.",
+                        "learnerTamil": "① பெரிய கழிவுகளை ஆடை சேகரிப்புத் தொட்டியில் போடலாம்.",
+                        "learnerEnglish": "① Large waste items can be thrown in clothing collection bins."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 쓰레기는 정해진 봉투에 넣어서 버려야 합니다.",
+                        "learnerTamil": "② குப்பையை நிர்ணயிக்கப்பட்ட பைகளில் போட்டு அகற்ற வேண்டும்.",
+                        "learnerEnglish": "② Waste must be put in the designated bags before disposal."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 음식물 쓰레기는 일반 쓰레기와 함께 버립니다.",
+                        "learnerTamil": "③ உணவுக் கழிவைச் சாதாரணக் கழிவுடன் சேர்த்து அகற்றுகிறார்கள்.",
+                        "learnerEnglish": "③ Food waste is thrown away with general waste."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 헌 옷을 버릴 때는 폐기물 스티커를 붙여야 합니다.",
+                        "learnerTamil": "④ பழைய ஆடைகளை அகற்றும்போது கழிவு அகற்றும் ஸ்டிக்கர் ஒட்ட வேண்டும்.",
+                        "learnerEnglish": "④ A disposal sticker must be attached when throwing away old clothes."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five source reading items are preserved without selected options or answer keys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 159,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK"
+      },
+      "image": "/images/chapter-11/source-pages/page-159.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 159,
+            "verification": "verified",
+            "note": "Track 82 is referenced by the source but no recording was supplied; only the printed script is transcribed."
+          },
+          "audio": {
+            "track": 82,
+            "status": "unavailable",
+            "note": "The source PDF references track 82 but contains no playable recording."
+          },
+          "activities": [
+            {
+              "id": "listening-picture-match",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Listen and choose the picture related to what you hear."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q1-picture",
+                  "prompt": {
+                    "korean": "(1)",
+                    "learnerTamil": "(1) படத் தேர்வு.",
+                    "learnerEnglish": "(1) Picture choice."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 그림: 세탁기를 돌리다",
+                        "learnerTamil": "① படம்: சலவை இயந்திரத்தை இயக்குதல்.",
+                        "learnerEnglish": "① Picture: running the washing machine."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 그림: 책을 정리하다",
+                        "learnerTamil": "② படம்: புத்தகங்களை ஒழுங்குபடுத்துதல்.",
+                        "learnerEnglish": "② Picture: organizing books."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 그림: 먼지를 털다",
+                        "learnerTamil": "③ படம்: தூசி தட்டுதல்.",
+                        "learnerEnglish": "③ Picture: dusting."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 그림: 설거지를 하다",
+                        "learnerTamil": "④ படம்: பாத்திரம் கழுவுதல்.",
+                        "learnerEnglish": "④ Picture: washing the dishes."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The listening recording is not supplied, so the printed picture choices remain unanswered."
+            },
+            {
+              "id": "listening-content-answer",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerTamil": "[2–3] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "[2–3] Listen and choose the answer that fits each question."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q2-trash-disposal",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "2. Choose the appropriate answer."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 따로 버렸어요.",
+                        "learnerTamil": "① தனியாக அகற்றினேன்.",
+                        "learnerEnglish": "① I threw it away separately."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 수거함에 버렸어요.",
+                        "learnerTamil": "② சேகரிப்புத் தொட்டியில் போட்டேன்.",
+                        "learnerEnglish": "② I threw it in the collection bin."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 유수프 씨가 버렸어요.",
+                        "learnerTamil": "③ யூசுப் அகற்றினார்.",
+                        "learnerEnglish": "③ Yusuf threw it away."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 어제 오전에 버렸어요.",
+                        "learnerTamil": "④ நேற்று காலையில் அகற்றினேன்.",
+                        "learnerEnglish": "④ I threw it away yesterday morning."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-q3-cleaning-time",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "3. Choose the appropriate answer."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 화장실을 청소해요.",
+                        "learnerTamil": "① குளியலறையைச் சுத்தம் செய்கிறேன்.",
+                        "learnerEnglish": "① I clean the bathroom."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 주말 저녁에 청소해요.",
+                        "learnerTamil": "② வார இறுதி மாலையில் சுத்தம் செய்கிறேன்.",
+                        "learnerEnglish": "② I clean on weekend evenings."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 닛차난 씨가 청소해요.",
+                        "learnerTamil": "③ நிட்சனன் சுத்தம் செய்கிறார்.",
+                        "learnerEnglish": "③ Nitchanan cleans."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 한 시간 동안 청소해요.",
+                        "learnerTamil": "④ ஒரு மணி நேரம் சுத்தம் செய்கிறேன்.",
+                        "learnerEnglish": "④ I clean for one hour."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The listening recording is not supplied; no response has been selected."
+            },
+            {
+              "id": "listening-response-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "[4–5] கேட்டு, தொடர்ந்து சொல்ல மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "[4–5] Listen and choose the most appropriate response."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q4-recycling-response",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4. மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "4. Choose the most appropriate response."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 따로 버려야 돼요.",
+                        "learnerTamil": "① அதைத் தனியாக அகற்ற வேண்டும்.",
+                        "learnerEnglish": "① It has to be thrown away separately."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 쓰레기통에 버리세요.",
+                        "learnerTamil": "② குப்பைத் தொட்டியில் போடுங்கள்.",
+                        "learnerEnglish": "② Throw it in the trash bin."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 쓰레기봉투가 없어요.",
+                        "learnerTamil": "③ குப்பைப் பைகள் இல்லை.",
+                        "learnerEnglish": "③ There are no trash bags."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 쓰레기가 많이 있어요.",
+                        "learnerTamil": "④ குப்பை நிறைய இருக்கிறது.",
+                        "learnerEnglish": "④ There is a lot of trash."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-q5-window-response",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5. மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                    "learnerEnglish": "5. Choose the most appropriate response."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 방이 아주 넓어요.",
+                        "learnerTamil": "① அறை மிகவும் விசாலமாக இருக்கிறது.",
+                        "learnerEnglish": "① The room is very spacious."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 창문을 열어 주세요.",
+                        "learnerTamil": "② ஜன்னலைத் திறந்து கொடுங்கள்.",
+                        "learnerEnglish": "② Please open the window."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 방 청소를 해야 돼요.",
+                        "learnerTamil": "③ அறையைச் சுத்தம் செய்ய வேண்டும்.",
+                        "learnerEnglish": "③ I have to clean the room."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 제가 창문을 닦을게요.",
+                        "learnerTamil": "④ நான் ஜன்னலைத் துடைக்கிறேன்.",
+                        "learnerEnglish": "④ I will wipe the window."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The listening recording is not supplied; no response has been selected."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "듣기 지문 · 1. 여: 세탁기를 돌려야 돼요. 남: 제가 세탁기를 돌릴게요.",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பயிற்சி உரை · 1. பெண்: சலவை இயந்திரத்தை இயக்க வேண்டும். ஆண்: நான் அதை இயக்குகிறேன்.",
+              "learnerEnglish": "Printed listening script · 1. Woman: We have to run the washing machine. Man: I will run the washing machine."
+            },
+            {
+              "korean": "2. 남: 누가 쓰레기를 버렸어요?",
+              "learnerTamil": "2. ஆண்: குப்பையை யார் அகற்றினார்?",
+              "learnerEnglish": "2. Man: Who threw away the trash?"
+            },
+            {
+              "korean": "3. 여: 언제 청소해요?",
+              "learnerTamil": "3. பெண்: எப்போது சுத்தம் செய்கிறீர்கள்?",
+              "learnerEnglish": "3. Woman: When do you clean?"
+            },
+            {
+              "korean": "4. 여: 캔하고 유리병을 같이 버려요?",
+              "learnerTamil": "4. பெண்: கேன்களையும் கண்ணாடிப் பாட்டில்களையும் ஒன்றாக அகற்றுகிறோமா?",
+              "learnerEnglish": "4. Woman: Do we throw away cans and glass bottles together?"
+            },
+            {
+              "korean": "5. 남: 방 청소가 끝났네요. 이제 창문을 닦아야 돼요.",
+              "learnerTamil": "5. ஆண்: அறையைச் சுத்தம் செய்து முடித்துவிட்டோம். இப்போது ஜன்னலைத் துடைக்க வேண்டும்.",
+              "learnerEnglish": "5. Man: The room cleaning is finished. Now I have to wipe the window."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

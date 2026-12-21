@@ -1,0 +1,1330 @@
+{
+  "chapter": 11,
+  "slug": "chapter-11",
+  "title": "집안일",
+  "englishTitle": "Household Chores",
+  "description": "Talk about household chores, explain what needs to be done, and offer to help in Korean.",
+  "heroImage": "/images/chapter-11/hero-household-chores.webp",
+  "categoryDescriptions": {
+    "Waste types": "Waste categories and recyclable materials shown on printed page 151.",
+    "Waste disposal": "Verbs and expressions for sorting and disposing of waste on page 151.",
+    "Related words": "Four supporting words printed with the waste-disposal vocabulary on page 151.",
+    "Laundry": "Laundry actions and tools printed on page 154.",
+    "Cleaning": "Cleaning activities and tools printed on page 154.",
+    "Cooking": "Cooking, dishes, and kitchen appliances printed on page 154.",
+    "Household words": "Detergents and related household words printed on page 154."
+  },
+  "grammarLessons": [
+    {
+      "id": "necessity-아어야되다",
+      "koreanPattern": "-아야/어야 되다",
+      "tamilTitle": "கட்டாயம் அல்லது தேவையைச் சொல்ல -아/어야 되다",
+      "beginnerSummaryTamil": "ஒருவர் செய்ய வேண்டிய செயல் அல்லது அவசியமான நிலையைச் சொல்ல வினைச்சொல்/பெயரடை வேருடன் -아/어야 되다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உள்ள வேருக்கு -아야 되다 சேர்க்கவும்",
+          "formula": "ㅏ / ㅗ + 아야 되다",
+          "explanationTamil": "வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ ஆக இருந்தால் -아야 되다 சேர்க்கவும். உதாரணம்: 가다 → 가야 돼요 (செல்ல வேண்டும்)."
+        },
+        {
+          "titleTamil": "மற்ற உயிர்களுக்கு -어야 되다 சேர்க்கவும்",
+          "formula": "மற்ற உயிர்கள் + 어야 되다",
+          "explanationTamil": "வேரின் கடைசி உயிர் ㅏ அல்லது ㅗ அல்லாதபோது -어야 되다 சேர்க்கவும். உதாரணம்: 읽다 → 읽어야 돼요 (படிக்க வேண்டும்)."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொற்கள் -해야 되다 ஆகும்",
+          "formula": "-하다 → -해야 되다",
+          "explanationTamil": "-하다 வினைச்சொல்லின் வேண்டிய செயல் வடிவம் -해야 되다. உதாரணம்: 일하다 → 일해야 돼요 (வேலை செய்ய வேண்டும்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "회사에 가야 돼요.",
+          "romanization": "Hoesae-e gaya dwaeyo.",
+          "tamilMeaning": "வேலைக்குச் செல்ல வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 152
+        },
+        {
+          "korean": "책을 읽어야 돼요.",
+          "romanization": "Chaeg-eul ilgeoya dwaeyo.",
+          "tamilMeaning": "புத்தகம் படிக்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 152
+        },
+        {
+          "korean": "주말에 일해야 돼요? 네, 주말에 일해야 돼요.",
+          "romanization": "Jumare ilhaeya dwaeyo? Ne, jumare ilhaeya dwaeyo.",
+          "tamilMeaning": "வார இறுதியில் வேலை செய்ய வேண்டுமா? ஆம், வார இறுதியில் வேலை செய்ய வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 152
+        }
+      ],
+      "tipTamil": "-아/어야 되다 என்பதற்குப் பதிலாக -아/어야 하다 வடிவத்தையும் பயன்படுத்தலாம். இது முறையான அல்லது எழுத்து நடையில் அதிகம் வரும்: 가야 해요 / 가야 합니다.",
+      "sourcePages": [
+        152
+      ]
+    },
+    {
+      "id": "intention-promise-을게요",
+      "koreanPattern": "-(으)ㄹ게요",
+      "tamilTitle": "வாக்குறுதி அல்லது முடிவைச் சொல்ல -(으)ㄹ게요",
+      "beginnerSummaryTamil": "பேசுபவர் தாம் செய்ய முடிவு செய்ததை அல்லது செய்வதாக அளிக்கும் வாக்குறுதியை -(으)ㄹ게요 மூலம் சொல்கிறார். பொதுவாக மற்றவரின் வேண்டுகோளுக்குப் பதிலாகப் பயன்படும்.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வேருக்கு -을게요 சேர்க்கவும்",
+          "formula": "மெய் + 을게요",
+          "explanationTamil": "வேர்ச்சொல் இறுதி மெய்யில் முடிந்தால் -을게요 சேர்க்கவும். உதாரணம்: 먹다 → 먹을게요 (சாப்பிடுகிறேன் / சாப்பிடுவேன்)."
+        },
+        {
+          "titleTamil": "உயிர் அல்லது ㄹ-இல் முடியும் வேருக்கு -ㄹ게요 சேர்க்கவும்",
+          "formula": "உயிர் / ㄹ + ㄹ게요",
+          "explanationTamil": "வேர்ச்சொல் உயிரில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ게요 சேர்க்கவும். உதாரணம்: 가다 → 갈게요 (செல்கிறேன் / செல்வேன்)."
+        },
+        {
+          "titleTamil": "முதல் நபர் தன் செயலைச் சொல்லப் பயன்படுத்தவும்",
+          "formula": "(நான்) + வினைச்சொல் + -(으)ㄹ게요",
+          "explanationTamil": "இந்த வடிவம் பேசுபவர் தாமே செய்வதைச் சொல்லும்; கேள்வியில் பயன்படுத்த முடியாது. மற்றவரின் வேண்டுகோள் அல்லது கட்டளைக்குப் பதிலாக அடிக்கடி வரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "제가 음식을 만들게요.",
+          "romanization": "Jega eumsigeul mandeulgeyo.",
+          "tamilMeaning": "நான் உணவு தயாரிக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 155
+        },
+        {
+          "korean": "오후에 빨래를 걷을게요.",
+          "romanization": "Ohu-e ppallaereul geodeulgeyo.",
+          "tamilMeaning": "மதியம் துணிகளை உலர்த்துக் கயிற்றிலிருந்து எடுக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 155
+        },
+        {
+          "korean": "제가 휴게실을 청소할게요.",
+          "romanization": "Jega hyugesireul cheongsohalgeyo.",
+          "tamilMeaning": "நான் ஓய்வறையைச் சுத்தம் செய்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 155
+        }
+      ],
+      "tipTamil": "‘ㅅ’ இறுதி மெய்யில் முடியும் சில வேர்களில், உயிரெழுத்தால் தொடங்கும் முடிவு சேரும்போது ㅅ நீங்கும். ஆனால் 웃다, 빗다, 벗다, 씻다 போன்றவை வழக்கமான மாற்றத்தைப் பின்பற்றும்.",
+      "sourcePages": [
+        155
+      ]
+    }
+  ],
+  "source": {
+    "file": "11.pdf (user-provided source)",
+    "pages": "150–159",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 150–159. The 49 vocabulary entries transcribe printed English glosses and terms from pp. 151 and 154. Both grammar lessons, conversations, pronunciation guidance, culture text, self-assessment, reading and listening prompts, and the printed listening script are preserved in the Book sidecar. Source-page scans and extracted textbook artwork are included. Tamil meanings and any English not printed in the textbook are supplementary learner support; guided-practice examples are labeled as such.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "limitations": [
+      "The supplied PDF references audio tracks 78–82 but contains no playable recordings. Original audio is marked unavailable; no recording has been fabricated.",
+      "Reading, listening, writing, speaking, and matching exercises are preserved without answer keys. The printed listening script contains only the lines shown on page 159.",
+      "Tamil translations and any English not printed in the source are supplementary learner support. Vocabulary thumbnails, page scans, and the culture illustration are source-derived."
+    ]
+  },
+  "categories": [
+    "Waste types",
+    "Waste disposal",
+    "Related words",
+    "Laundry",
+    "Cleaning",
+    "Cooking",
+    "Household words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch11-v001",
+      "chapter": 11,
+      "korean": "일반쓰레기",
+      "romanization": "ilban sseuregi",
+      "tamilMeaning": "சாதாரணக் கழிவு",
+      "englishMeaning": "general waste",
+      "sourceEnglish": "general waste",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-general.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일반쓰레기는 종량제 봉투에 넣어서 버립니다.",
+        "romanization": "Ilban sseuregineun jongnyangje bongtue neoeoseo beorimnida.",
+        "tamilMeaning": "சாதாரணக் கழிவுகளை அளவுக்கேற்ற கட்டணக் குப்பைப் பையில் போட்டு அகற்றுகிறார்கள்.",
+        "englishMeaning": "General waste is disposed of in special waste bags.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v002",
+      "chapter": 11,
+      "korean": "음식물쓰레기",
+      "romanization": "eumsikmul sseuregi",
+      "tamilMeaning": "உணவுக் கழிவு",
+      "englishMeaning": "food waste",
+      "sourceEnglish": "food waste",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-food.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음식물 쓰레기를 버릴 때는 물기를 빼요.",
+        "romanization": "Eumsikmul sseuregireul beoril ttaeneun mulgireul ppaeyo.",
+        "tamilMeaning": "உணவுக் கழிவை அகற்றும்போது அதிலுள்ள திரவத்தை வடிக்கிறோம்.",
+        "englishMeaning": "Remove as much liquid as possible before disposing of food waste.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v003",
+      "chapter": 11,
+      "korean": "재활용품",
+      "romanization": "jaehwalyongpum",
+      "tamilMeaning": "மறுசுழற்சி பொருட்கள்",
+      "englishMeaning": "recyclable materials",
+      "sourceEnglish": "recyclable materials",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-recyclables.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "재활용품은 종류별로 분리해서 버리면 됩니다.",
+        "romanization": "Jaehwalyongpumeun jongnyubyeollo bunrihaeseo beorimyeon doemnida.",
+        "tamilMeaning": "மறுசுழற்சி பொருட்களை வகை வாரியாகப் பிரித்து அகற்றலாம்.",
+        "englishMeaning": "Recyclable materials should be separated by type when discarded.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v004",
+      "chapter": 11,
+      "korean": "헌 옷",
+      "romanization": "heon ot",
+      "tamilMeaning": "பழைய ஆடைகள்",
+      "englishMeaning": "old clothes",
+      "sourceEnglish": "old clothes",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-old-clothes.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "헌 옷을 모아서 정리해요.",
+        "romanization": "Heon oseul moaseo jeongnihaeyo.",
+        "tamilMeaning": "பழைய ஆடைகளைச் சேர்த்து ஒழுங்குபடுத்துகிறோம்.",
+        "englishMeaning": "We gather and sort old clothes.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v005",
+      "chapter": 11,
+      "korean": "유리",
+      "romanization": "yuri",
+      "tamilMeaning": "கண்ணாடி",
+      "englishMeaning": "glass",
+      "sourceEnglish": "glass",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-recyclables.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유리병은 재활용품입니다.",
+        "romanization": "Yuribyeongeun jaehwalyongpumimnida.",
+        "tamilMeaning": "கண்ணாடிப் பாட்டில் மறுசுழற்சி செய்யக்கூடிய பொருள்.",
+        "englishMeaning": "Glass bottles are recyclable materials.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v006",
+      "chapter": 11,
+      "korean": "종이",
+      "romanization": "jongi",
+      "tamilMeaning": "காகிதம்",
+      "englishMeaning": "paper",
+      "sourceEnglish": "paper",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-recyclables.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "종이는 종류별로 분리해요.",
+        "romanization": "Jongineun jongnyubyeollo bunrihaeyo.",
+        "tamilMeaning": "காகிதத்தை வகை வாரியாகப் பிரிக்கிறோம்.",
+        "englishMeaning": "We separate paper by type.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v007",
+      "chapter": 11,
+      "korean": "캔",
+      "romanization": "kaen",
+      "tamilMeaning": "கேன்கள்",
+      "englishMeaning": "cans",
+      "sourceEnglish": "cans",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-recyclables.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "캔하고 유리병을 같이 버려요?",
+        "romanization": "Kaenhago yuribyeongeul gachi beoryeoyo?",
+        "tamilMeaning": "கேன்களையும் கண்ணாடிப் பாட்டில்களையும் ஒன்றாக அகற்றுகிறோமா?",
+        "englishMeaning": "Do we throw away cans and glass bottles together?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v008",
+      "chapter": 11,
+      "korean": "플라스틱",
+      "romanization": "peullaseutik",
+      "tamilMeaning": "பிளாஸ்டிக்",
+      "englishMeaning": "plastic",
+      "sourceEnglish": "plastic",
+      "category": "Waste types",
+      "image": "/images/chapter-11/vocabulary/waste-recyclables.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "플라스틱은 재활용품으로 분리해요.",
+        "romanization": "Peullaseutigeun jaehwalyongpumeuro bunrihaeyo.",
+        "tamilMeaning": "பிளாஸ்டிக்கை மறுசுழற்சி பொருளாகப் பிரிக்கிறோம்.",
+        "englishMeaning": "We sort plastic as recyclable material.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v009",
+      "chapter": 11,
+      "korean": "쓰레기봉투에 넣다",
+      "romanization": "sseuregi bongtue neotda",
+      "tamilMeaning": "குப்பைப் பையில் போடுதல்",
+      "englishMeaning": "to put in a trash bag",
+      "sourceEnglish": "to put in a trash bag",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-trash-bag.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쓰레기는 쓰레기봉투에 넣어야 돼요.",
+        "romanization": "Sseuregineun sseuregi bongtue neoeoya dwaeyo.",
+        "tamilMeaning": "குப்பையை குப்பைப் பையில் போட வேண்டும்.",
+        "englishMeaning": "Trash needs to be put in a trash bag.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v010",
+      "chapter": 11,
+      "korean": "음식물 쓰레기통에 버리다",
+      "romanization": "eumsikmul sseuregitong-e beorida",
+      "tamilMeaning": "உணவுக் கழிவுத் தொட்டியில் போடுதல்",
+      "englishMeaning": "to throw away in the food waste bin",
+      "sourceEnglish": "to throw away in the food waste bin",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-food-bin.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음식물 쓰레기는 음식물 쓰레기통에 버려요.",
+        "romanization": "Eumsikmul sseuregineun eumsikmul sseuregitong-e beoryeoyo.",
+        "tamilMeaning": "உணவுக் கழிவை உணவுக் கழிவுத் தொட்டியில் போடுகிறோம்.",
+        "englishMeaning": "We throw food waste in the food waste bin.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v011",
+      "chapter": 11,
+      "korean": "따로 버리다",
+      "romanization": "ttaro beorida",
+      "tamilMeaning": "தனியாக அகற்றுதல்",
+      "englishMeaning": "to throw away separately",
+      "sourceEnglish": "to throw away separately",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-sort-bins.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "재활용품은 종류별로 따로 버려요.",
+        "romanization": "Jaehwalyongpumeun jongnyubyeollo ttaro beoryeoyo.",
+        "tamilMeaning": "மறுசுழற்சி பொருட்களை ஒவ்வொரு வகையாகத் தனித்தனியே அகற்றுகிறோம்.",
+        "englishMeaning": "We throw away recyclable materials separately by type.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v012",
+      "chapter": 11,
+      "korean": "수거함에 버리다",
+      "romanization": "sugeoham-e beorida",
+      "tamilMeaning": "சேகரிப்புத் தொட்டியில் போடுதல்",
+      "englishMeaning": "to throw in a collection bin",
+      "sourceEnglish": "to throw in a collection bin",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-clothes-bin.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수거함이 건물 앞에 있어요.",
+        "romanization": "Sugeohami geonmul ape isseoyo.",
+        "tamilMeaning": "சேகரிப்புத் தொட்டி கட்டிடத்தின் முன்புறத்தில் இருக்கிறது.",
+        "englishMeaning": "There is a collection bin in front of the building.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v013",
+      "chapter": 11,
+      "korean": "음식물 쓰레기봉투에 넣다",
+      "romanization": "eumsikmul sseuregi bongtue neotda",
+      "tamilMeaning": "உணவுக் கழிவுப் பையில் போடுதல்",
+      "englishMeaning": "to put in a food waste bag",
+      "sourceEnglish": "to put in a food waste bag",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-food-bag.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음식물 쓰레기봉투에 담아서 버리면 됩니다.",
+        "romanization": "Eumsikmul sseuregi bongtue damaseo beorimyeon doemnida.",
+        "tamilMeaning": "உணவுக் கழிவுப் பையில் போட்டு அகற்றலாம்.",
+        "englishMeaning": "Put it in a food waste bag before throwing it away.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v014",
+      "chapter": 11,
+      "korean": "쓰레기를 버리다",
+      "romanization": "sseuregireul beorida",
+      "tamilMeaning": "குப்பையை அகற்றுதல்",
+      "englishMeaning": "to throw away trash",
+      "sourceEnglish": "to throw away trash",
+      "category": "Waste disposal",
+      "image": "/images/chapter-11/vocabulary/disposal-trash.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쓰레기를 버리는 날을 확인하세요.",
+        "romanization": "Sseuregireul beorineun nareul hwaginhaseyo.",
+        "tamilMeaning": "குப்பையை அகற்றும் நாளைச் சரிபாருங்கள்.",
+        "englishMeaning": "Please check the day for throwing away trash.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v015",
+      "chapter": 11,
+      "korean": "같이",
+      "romanization": "gachi",
+      "tamilMeaning": "ஒன்றாக",
+      "englishMeaning": "together",
+      "sourceEnglish": "together",
+      "category": "Related words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "캔하고 유리병을 같이 버려요?",
+        "romanization": "Kaenhago yuribyeongeul gachi beoryeoyo?",
+        "tamilMeaning": "கேன்களையும் கண்ணாடிப் பாட்டில்களையும் ஒன்றாக அகற்றுகிறோமா?",
+        "englishMeaning": "Do we throw away cans and glass bottles together?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v016",
+      "chapter": 11,
+      "korean": "일",
+      "romanization": "il",
+      "tamilMeaning": "வேலை",
+      "englishMeaning": "work",
+      "sourceEnglish": "work",
+      "category": "Related words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 일해야 돼요?",
+        "romanization": "Jumare ilhaeya dwaeyo?",
+        "tamilMeaning": "வார இறுதியில் வேலை செய்ய வேண்டுமா?",
+        "englishMeaning": "Do you have to work on the weekend?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v017",
+      "chapter": 11,
+      "korean": "시작하다",
+      "romanization": "sijakhada",
+      "tamilMeaning": "தொடங்குதல்",
+      "englishMeaning": "to start",
+      "sourceEnglish": "to start",
+      "category": "Related words",
+      "image": "/images/chapter-11/vocabulary/laundry-washing-machine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오후 한 시에 일을 시작해야 돼요.",
+        "romanization": "Ohu han sie ireul sijakhaeya dwaeyo.",
+        "tamilMeaning": "மதியம் ஒரு மணிக்கு வேலையைத் தொடங்க வேண்டும்.",
+        "englishMeaning": "I have to start work at one in the afternoon.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v018",
+      "chapter": 11,
+      "korean": "그래서",
+      "romanization": "geuraeseo",
+      "tamilMeaning": "அதனால்",
+      "englishMeaning": "so",
+      "sourceEnglish": "so",
+      "category": "Related words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 집에서 저녁을 먹었어요. 그래서 쓰레기가 많아요.",
+        "romanization": "Eoje jibeseo jeonyeogeul meogeosseoyo. Geuraeseo sseuregi-ga manayo.",
+        "tamilMeaning": "நேற்று வீட்டில் இரவு உணவு சாப்பிட்டோம். அதனால் குப்பை அதிகமாக இருக்கிறது.",
+        "englishMeaning": "We had dinner at home yesterday, so there is a lot of trash.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 151
+    },
+    {
+      "id": "ch11-v019",
+      "chapter": 11,
+      "korean": "빨래",
+      "romanization": "ppallae",
+      "tamilMeaning": "துவைக்க வேண்டிய துணிகள் / சலவை",
+      "englishMeaning": "laundry",
+      "sourceEnglish": "laundry",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-hang.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빨래 좀 걷어 주세요.",
+        "romanization": "Ppallae jom geodeo juseyo.",
+        "tamilMeaning": "துவைத்த துணிகளைச் சற்று எடுத்துக் கொடுங்கள்.",
+        "englishMeaning": "Please take the laundry down for me.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v020",
+      "chapter": 11,
+      "korean": "세탁기를 돌리다",
+      "romanization": "setakgireul dollida",
+      "tamilMeaning": "சலவை இயந்திரத்தை இயக்குதல்",
+      "englishMeaning": "to run the washing machine",
+      "sourceEnglish": "to run the washing machine",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-washing-machine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "세탁기를 돌려야 돼요.",
+        "romanization": "Setakgireul dollyeoya dwaeyo.",
+        "tamilMeaning": "சலவை இயந்திரத்தை இயக்க வேண்டும்.",
+        "englishMeaning": "I have to run the washing machine.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v021",
+      "chapter": 11,
+      "korean": "빨래를 널다",
+      "romanization": "ppallaereul neolda",
+      "tamilMeaning": "துவைத்த துணிகளை உலரப் போடுதல்",
+      "englishMeaning": "to hang the laundry",
+      "sourceEnglish": "to hang the laundry",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-hang.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빨래를 밖에 널어요.",
+        "romanization": "Ppallaereul bakke neoreoyo.",
+        "tamilMeaning": "துவைத்த துணிகளை வெளியே உலரப் போடுகிறோம்.",
+        "englishMeaning": "We hang the laundry outside.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v022",
+      "chapter": 11,
+      "korean": "빨래를 걷다",
+      "romanization": "ppallaereul geotda",
+      "tamilMeaning": "உலர்ந்த துணிகளை எடுப்பது",
+      "englishMeaning": "to take down the laundry",
+      "sourceEnglish": "to take down the laundry",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-take-down.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빨래 좀 걷어 주세요.",
+        "romanization": "Ppallae jom geodeo juseyo.",
+        "tamilMeaning": "துவைத்த துணிகளைச் சற்று எடுத்துக் கொடுங்கள்.",
+        "englishMeaning": "Please take the laundry down for me.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v023",
+      "chapter": 11,
+      "korean": "다리미",
+      "romanization": "darimi",
+      "tamilMeaning": "இஸ்திரி",
+      "englishMeaning": "iron",
+      "sourceEnglish": "iron",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-iron.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다리미로 셔츠를 다려요.",
+        "romanization": "Darimiro syeocheureul daryeoyo.",
+        "tamilMeaning": "இஸ்திரியால் சட்டையைத் தேய்க்கிறோம்.",
+        "englishMeaning": "We iron the shirt with an iron.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v024",
+      "chapter": 11,
+      "korean": "옷을 다리다",
+      "romanization": "oseul darida",
+      "tamilMeaning": "ஆடைகளை இஸ்திரி செய்தல்",
+      "englishMeaning": "to iron clothes",
+      "sourceEnglish": "to iron clothes",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-iron.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "옷을 다린 후에 옷장에 넣어요.",
+        "romanization": "Oseul darin hue otjang-e neoeoyo.",
+        "tamilMeaning": "ஆடைகளை இஸ்திரி செய்த பிறகு அலமாரியில் வைக்கிறோம்.",
+        "englishMeaning": "After ironing the clothes, we put them in the wardrobe.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v025",
+      "chapter": 11,
+      "korean": "옷을 개다",
+      "romanization": "oseul gaeda",
+      "tamilMeaning": "ஆடைகளை மடித்தல்",
+      "englishMeaning": "to fold clothes",
+      "sourceEnglish": "to fold clothes",
+      "category": "Laundry",
+      "image": "/images/chapter-11/vocabulary/laundry-fold.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "깨끗한 옷을 개요.",
+        "romanization": "Kkaekkeuthan oseul gaeyo.",
+        "tamilMeaning": "சுத்தமான ஆடைகளை மடிக்கிறோம்.",
+        "englishMeaning": "We fold the clean clothes.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v026",
+      "chapter": 11,
+      "korean": "청소",
+      "romanization": "cheongso",
+      "tamilMeaning": "சுத்தம் செய்தல்",
+      "englishMeaning": "cleaning",
+      "sourceEnglish": "cleaning",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-dust.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말마다 청소를 해요.",
+        "romanization": "Jumal-mada cheongsoreul haeyo.",
+        "tamilMeaning": "ஒவ்வொரு வார இறுதியிலும் சுத்தம் செய்கிறோம்.",
+        "englishMeaning": "We clean every weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v027",
+      "chapter": 11,
+      "korean": "먼지를 털다",
+      "romanization": "meonjireul teolda",
+      "tamilMeaning": "தூசியைத் தட்டுதல்",
+      "englishMeaning": "to dust off",
+      "sourceEnglish": "to dust off",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-dust.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책장의 먼지를 털어요.",
+        "romanization": "Chaekjang-ui meonjireul teoreoyo.",
+        "tamilMeaning": "புத்தக அலமாரியில் உள்ள தூசியைத் தட்டுகிறோம்.",
+        "englishMeaning": "We dust the bookshelf.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v028",
+      "chapter": 11,
+      "korean": "정리하다",
+      "romanization": "jeongnihada",
+      "tamilMeaning": "ஒழுங்குபடுத்துதல்",
+      "englishMeaning": "to organize",
+      "sourceEnglish": "to organize",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-organize.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방을 깨끗하게 정리해요.",
+        "romanization": "Bangeul kkaekkeuthage jeongnihaeyo.",
+        "tamilMeaning": "அறையைச் சுத்தமாக ஒழுங்குபடுத்துகிறோம்.",
+        "englishMeaning": "We organize the room neatly.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v029",
+      "chapter": 11,
+      "korean": "빗자루",
+      "romanization": "bitjaru",
+      "tamilMeaning": "துடைப்பம்",
+      "englishMeaning": "broom",
+      "sourceEnglish": "broom",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-sweep.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빗자루가 문 옆에 있어요.",
+        "romanization": "Bitjaruga mun yeope isseoyo.",
+        "tamilMeaning": "துடைப்பம் கதவுக்கு அருகில் இருக்கிறது.",
+        "englishMeaning": "The broom is next to the door.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v030",
+      "chapter": 11,
+      "korean": "쓸다",
+      "romanization": "sseulda",
+      "tamilMeaning": "பெருக்குதல்",
+      "englishMeaning": "to sweep",
+      "sourceEnglish": "to sweep",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-sweep.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침마다 마당을 쓸어요.",
+        "romanization": "Achim-mada madangeul sseureoyo.",
+        "tamilMeaning": "ஒவ்வொரு காலையிலும் முற்றத்தைப் பெருக்குகிறோம்.",
+        "englishMeaning": "We sweep the yard every morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v031",
+      "chapter": 11,
+      "korean": "청소기를 돌리다",
+      "romanization": "cheongsogireul dollida",
+      "tamilMeaning": "தூசி உறிஞ்சியை இயக்குதல்",
+      "englishMeaning": "to run the vacuum cleaner",
+      "sourceEnglish": "to run the vacuum cleaner",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-vacuum.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저녁에 거실에서 청소기를 돌려요.",
+        "romanization": "Jeonyeoge geosil-eseo cheongsogireul dollyeoyo.",
+        "tamilMeaning": "மாலையில் வரவேற்பறையில் தூசி உறிஞ்சியை இயக்குகிறோம்.",
+        "englishMeaning": "We run the vacuum cleaner in the living room in the evening.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v032",
+      "chapter": 11,
+      "korean": "걸레",
+      "romanization": "geolle",
+      "tamilMeaning": "துடைப்புத் துணி",
+      "englishMeaning": "cleaning cloth",
+      "sourceEnglish": "cleaning cloth",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-wipe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "걸레로 식탁을 닦아요.",
+        "romanization": "Geollero siktag-eul dakkayo.",
+        "tamilMeaning": "துடைப்புத் துணியால் உணவு மேசையைத் துடைக்கிறோம்.",
+        "englishMeaning": "We wipe the dining table with a cleaning cloth.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v033",
+      "chapter": 11,
+      "korean": "닦다",
+      "romanization": "dakda",
+      "tamilMeaning": "துடைத்தல்",
+      "englishMeaning": "to wipe",
+      "sourceEnglish": "to wipe",
+      "category": "Cleaning",
+      "image": "/images/chapter-11/vocabulary/cleaning-wipe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식탁을 깨끗하게 닦아요.",
+        "romanization": "Siktag-eul kkaekkeuthage dakkayo.",
+        "tamilMeaning": "உணவு மேசையைச் சுத்தமாகத் துடைக்கிறோம்.",
+        "englishMeaning": "We wipe the dining table clean.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v034",
+      "chapter": 11,
+      "korean": "요리",
+      "romanization": "yori",
+      "tamilMeaning": "சமையல்",
+      "englishMeaning": "cooking",
+      "sourceEnglish": "cooking",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-food.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에는 요리를 해요.",
+        "romanization": "Jumare-neun yorireul haeyo.",
+        "tamilMeaning": "வார இறுதியில் சமையல் செய்கிறோம்.",
+        "englishMeaning": "We cook on the weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v035",
+      "chapter": 11,
+      "korean": "밥솥",
+      "romanization": "bapsot",
+      "tamilMeaning": "சாதம் சமைக்கும் பாத்திரம்",
+      "englishMeaning": "rice cooker",
+      "sourceEnglish": "rice cooker",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-rice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥솥이 부엌에 있어요.",
+        "romanization": "Bapsoti bueok-e isseoyo.",
+        "tamilMeaning": "சாதம் சமைக்கும் பாத்திரம் சமையலறையில் இருக்கிறது.",
+        "englishMeaning": "The rice cooker is in the kitchen.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v036",
+      "chapter": 11,
+      "korean": "밥을 하다/짓다",
+      "romanization": "babeul hada/jitda",
+      "tamilMeaning": "சாதம் சமைத்தல்",
+      "englishMeaning": "to cook rice",
+      "sourceEnglish": "to cook rice",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-rice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥을 지어야 돼요.",
+        "romanization": "Babeul jieoya dwaeyo.",
+        "tamilMeaning": "சாதம் சமைக்க வேண்டும்.",
+        "englishMeaning": "I have to cook rice.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v037",
+      "chapter": 11,
+      "korean": "음식을 만들다",
+      "romanization": "eumsigeul mandeulda",
+      "tamilMeaning": "உணவு தயாரித்தல்",
+      "englishMeaning": "to make food",
+      "sourceEnglish": "to make food",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-food.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제가 음식을 만들게요.",
+        "romanization": "Jega eumsigeul mandeulgeyo.",
+        "tamilMeaning": "நான் உணவு தயாரிக்கிறேன்.",
+        "englishMeaning": "I will make the food.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v038",
+      "chapter": 11,
+      "korean": "설거지를 하다",
+      "romanization": "seolgeojireul hada",
+      "tamilMeaning": "பாத்திரம் கழுவுதல்",
+      "englishMeaning": "to wash the dishes",
+      "sourceEnglish": "to wash the dishes",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-dishes.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설거지를 해 주세요.",
+        "romanization": "Seolgeojireul hae juseyo.",
+        "tamilMeaning": "பாத்திரங்களைக் கழுவிக் கொடுங்கள்.",
+        "englishMeaning": "Please wash the dishes.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v039",
+      "chapter": 11,
+      "korean": "전기밥솥",
+      "romanization": "jeongi bapsot",
+      "tamilMeaning": "மின்சார சாதக் குக்கர்",
+      "englishMeaning": "electric rice cooker",
+      "sourceEnglish": "electric rice cooker",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-rice-cooker.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기밥솥입니다.",
+        "romanization": "Jeongi bapsotimnida.",
+        "tamilMeaning": "இது மின்சார சாதக் குக்கர்.",
+        "englishMeaning": "It is an electric rice cooker.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v040",
+      "chapter": 11,
+      "korean": "프라이팬",
+      "romanization": "peuraipaen",
+      "tamilMeaning": "வறுக்கும் சட்டி",
+      "englishMeaning": "frying pan",
+      "sourceEnglish": "frying pan",
+      "category": "Cooking",
+      "image": "/images/chapter-11/vocabulary/cooking-pan.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프라이팬으로 계란을 만들어요.",
+        "romanization": "Peuraipaeneuro gyeraneul mandeureoyo.",
+        "tamilMeaning": "வறுக்கும் சட்டியில் முட்டை சமைக்கிறோம்.",
+        "englishMeaning": "We cook eggs in a frying pan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v041",
+      "chapter": 11,
+      "korean": "세탁 세제",
+      "romanization": "setak seje",
+      "tamilMeaning": "துணி துவைக்கும் சோப்பு",
+      "englishMeaning": "laundry detergent",
+      "sourceEnglish": "laundry detergent",
+      "category": "Household words",
+      "image": "/images/chapter-11/vocabulary/laundry-washing-machine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "세탁 세제를 조금 넣어요.",
+        "romanization": "Setak sejereul jogeum neoeoyo.",
+        "tamilMeaning": "துணி துவைக்கும் சோப்பைச் சிறிது சேர்க்கிறோம்.",
+        "englishMeaning": "We add a little laundry detergent.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v042",
+      "chapter": 11,
+      "korean": "주방 세제",
+      "romanization": "jubang seje",
+      "tamilMeaning": "பாத்திரம் கழுவும் திரவம்",
+      "englishMeaning": "dish-soap",
+      "sourceEnglish": "dish-soap",
+      "category": "Household words",
+      "image": "/images/chapter-11/vocabulary/cooking-dishes.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주방 세제로 그릇을 씻어요.",
+        "romanization": "Jubang sejero geureuseul ssiseoyo.",
+        "tamilMeaning": "பாத்திரம் கழுவும் திரவத்தால் பாத்திரங்களைச் சுத்தம் செய்கிறோம்.",
+        "englishMeaning": "We wash the dishes with dish soap.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v043",
+      "chapter": 11,
+      "korean": "바닥",
+      "romanization": "badak",
+      "tamilMeaning": "தரை",
+      "englishMeaning": "floor",
+      "sourceEnglish": "floor",
+      "category": "Household words",
+      "image": "/images/chapter-11/vocabulary/cleaning-sweep.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥이 깨끗해요.",
+        "romanization": "Badagi kkaekkeuthaeyo.",
+        "tamilMeaning": "தரை சுத்தமாக இருக்கிறது.",
+        "englishMeaning": "The floor is clean.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v044",
+      "chapter": 11,
+      "korean": "창문",
+      "romanization": "changmun",
+      "tamilMeaning": "ஜன்னல்",
+      "englishMeaning": "window",
+      "sourceEnglish": "window",
+      "category": "Household words",
+      "image": "/images/chapter-11/vocabulary/cleaning-wipe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창문이 열려 있어요.",
+        "romanization": "Changmuni yeollyeo isseoyo.",
+        "tamilMeaning": "ஜன்னல் திறந்திருக்கிறது.",
+        "englishMeaning": "The window is open.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v045",
+      "chapter": 11,
+      "korean": "갑자기",
+      "romanization": "gapjagi",
+      "tamilMeaning": "திடீரென்று",
+      "englishMeaning": "suddenly",
+      "sourceEnglish": "suddenly",
+      "category": "Household words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "갑자기 비가 와요.",
+        "romanization": "Gapjagi biga wayo.",
+        "tamilMeaning": "திடீரென்று மழை பெய்கிறது.",
+        "englishMeaning": "It suddenly starts to rain.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v046",
+      "chapter": 11,
+      "korean": "왜",
+      "romanization": "wae",
+      "tamilMeaning": "ஏன்",
+      "englishMeaning": "why",
+      "sourceEnglish": "why",
+      "category": "Household words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왜 갑자기 전화했어요?",
+        "romanization": "Wae gapjagi jeonhwahaesseoyo?",
+        "tamilMeaning": "ஏன் திடீரென்று தொலைபேசியில் அழைத்தீர்கள்?",
+        "englishMeaning": "Why did you call so suddenly?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v047",
+      "chapter": 11,
+      "korean": "도와주다",
+      "romanization": "dowajuda",
+      "tamilMeaning": "உதவுதல்",
+      "englishMeaning": "to help",
+      "sourceEnglish": "to help",
+      "category": "Household words",
+      "image": "/images/chapter-11/vocabulary/cleaning-organize.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구가 집안일을 도와줘요.",
+        "romanization": "Chinguga jibannireul dowajwoyo.",
+        "tamilMeaning": "நண்பர் வீட்டு வேலைகளில் உதவுகிறார்.",
+        "englishMeaning": "A friend helps with the household chores.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v048",
+      "chapter": 11,
+      "korean": "그러면",
+      "romanization": "geureomyeon",
+      "tamilMeaning": "அப்படியானால்",
+      "englishMeaning": "then",
+      "sourceEnglish": "then",
+      "category": "Household words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그러면 천천히 오세요.",
+        "romanization": "Geureomyeon cheoncheonhi oseyo.",
+        "tamilMeaning": "அப்படியானால் மெதுவாக வாருங்கள்.",
+        "englishMeaning": "Then, take your time coming.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    },
+    {
+      "id": "ch11-v049",
+      "chapter": 11,
+      "korean": "천천히",
+      "romanization": "cheoncheonhi",
+      "tamilMeaning": "மெதுவாக",
+      "englishMeaning": "slowly",
+      "sourceEnglish": "slowly",
+      "category": "Household words",
+      "image": "/images/chapter-11/hero-household-chores.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "천천히 오세요.",
+        "romanization": "Cheoncheonhi oseyo.",
+        "tamilMeaning": "மெதுவாக வாருங்கள்.",
+        "englishMeaning": "Take your time coming.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-11"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 154
+    }
+  ]
+}

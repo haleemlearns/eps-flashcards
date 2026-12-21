@@ -1,0 +1,638 @@
+{
+  "chapter": 9,
+  "sourceFile": "9.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 130–139. The scans preserve the original page layout and artwork; transcribed exercises remain unanswered unless a response was already printed as an example.",
+  "limitations": [
+    "The PDF references audio tracks 68–72 but contains no playable recordings. Original audio is marked unavailable; browser-generated speech is supplementary only.",
+    "Reading, listening, writing, and speaking activities are preserved without textbook answer keys. No answers have been inferred from the prompts or audio labels.",
+    "Tamil translations and any English not printed in the textbook are supplementary learner support. The five pictograms for abstract vocabulary on page 131 are supplementary artwork."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 130,
+      "title": {"korean": "음식 주문", "sourceEnglish": "Ordering Food"},
+      "image": "/images/chapter-09/source-pages/page-130.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {"korean": "음식 주문", "sourceEnglish": "Ordering Food"},
+          "source": {"pdfPage": 1, "printedPage": 130, "verification": "verified"}
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {"korean": "학습 목표", "sourceEnglish": "LEARNING OBJECTIVES"},
+          "source": {"pdfPage": 1, "printedPage": 130, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "음식을 주문할 수 있다.", "sourceEnglish": "Can order food.", "learnerTamil": "உணவை ஆர்டர் செய்ய முடியும்."},
+            {"korean": "물건의 개수를 말할 수 있다.", "sourceEnglish": "Can say how many items there are.", "learnerTamil": "பொருட்களின் எண்ணிக்கையைச் சொல்ல முடியும்."}
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 131,
+      "title": {"korean": "어휘 1 · 음식", "sourceEnglish": "VOCABULARY 1 · Food"},
+      "image": "/images/chapter-09/source-pages/page-131.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "food-vocabulary",
+          "kind": "vocabulary",
+          "title": {"korean": "어휘 1 · 음식", "sourceEnglish": "VOCABULARY 1 · Food"},
+          "source": {"pdfPage": 2, "printedPage": 131, "verification": "verified"},
+          "vocabularyIds": ["ch09-v001", "ch09-v002", "ch09-v003", "ch09-v004", "ch09-v005", "ch09-v006", "ch09-v007", "ch09-v008", "ch09-v009", "ch09-v010", "ch09-v011", "ch09-v012"]
+        },
+        {
+          "id": "food-related-words",
+          "kind": "related-words",
+          "title": {"korean": "관련 어휘", "learnerEnglish": "Related words printed beneath the food pictures", "learnerTamil": "உணவுப் படங்களின் கீழே அச்சிடப்பட்ட தொடர்புடைய சொற்கள்"},
+          "source": {"pdfPage": 2, "printedPage": 131, "verification": "verified"},
+          "vocabularyIds": ["ch09-v013", "ch09-v014", "ch09-v015", "ch09-v016", "ch09-v017"]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 132,
+      "title": {"korean": "주세요", "sourceEnglish": "GRAMMAR 1"},
+      "image": "/images/chapter-09/source-pages/page-132.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grammar-juseyo-source",
+          "kind": "grammar",
+          "title": {"korean": "주세요"},
+          "source": {"pdfPage": 3, "printedPage": 132, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "‘주세요’는 명사 뒤에 쓰여 그 명사가 지시하는 대상을 달라는 요청이나 명령을 나타낸다.", "sourceEnglish": "The phrase ‘주세요’ is placed after a noun to express a request or command for the item indicated by the noun.", "learnerTamil": "‘주세요’ என்பது பெயர்ச்சொல்லுக்குப் பிறகு வந்து, அந்தப் பெயர்ச்சொல் குறிக்கும் பொருளைக் கேட்கும் வேண்டுகோள் அல்லது கட்டளையைக் குறிக்கிறது."}
+          ],
+          "examples": [
+            {"korean": "물 주세요.", "learnerEnglish": "Water, please.", "learnerTamil": "தண்ணீர் கொடுங்கள்."},
+            {"korean": "비빔밥 주세요.", "learnerEnglish": "Bibimbap, please.", "learnerTamil": "பிபிம்பாப் கொடுங்கள்."},
+            {"korean": "김치찌개 주세요.", "learnerEnglish": "Kimchi stew, please.", "learnerTamil": "கிம்ச்சி ஸ்டூ கொடுங்கள்."}
+          ]
+        },
+        {
+          "id": "request-sentence-writing",
+          "kind": "activity",
+          "title": {"korean": "1. 그림을 보고 [보기]와 같이 문장을 쓰세요.", "sourceEnglish": "1. Look at the pictures and write the sentences as shown in the example."},
+          "source": {"pdfPage": 3, "printedPage": 132, "verification": "verified"},
+          "examples": [{"korean": "돈가스 주세요.", "learnerEnglish": "Pork cutlet, please.", "learnerTamil": "பன்றி இறைச்சிக் கட்லெட் கொடுங்கள்."}],
+          "activities": [
+            {
+              "id": "request-picture-sentences",
+              "kind": "writing",
+              "instructions": {"korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.", "sourceEnglish": "Look at the pictures and write the sentences as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "request-picture-1", "prompt": {"korean": "(1) ____________________."}, "stimulus": [{"learnerEnglish": "Picture cue: a carton of milk.", "learnerTamil": "படக் குறிப்பு: பால் பெட்டி."}]},
+                {"id": "request-picture-2", "prompt": {"korean": "(2) ____________________."}, "stimulus": [{"learnerEnglish": "Picture cue: sliced bread.", "learnerTamil": "படக் குறிப்பு: நறுக்கிய ரொட்டி."}]},
+                {"id": "request-picture-3", "prompt": {"korean": "(3) ____________________."}, "stimulus": [{"learnerEnglish": "Picture cue: bulgogi.", "learnerTamil": "படக் குறிப்பு: புல்கோகி."}]},
+                {"id": "request-picture-4", "prompt": {"korean": "(4) ____________________."}, "stimulus": [{"learnerEnglish": "Picture cue: sweet and sour pork.", "learnerTamil": "படக் குறிப்பு: இனிப்பு-புளிப்பு பன்றி இறைச்சி."}]}
+              ],
+              "note": "The source gives four picture cues and blank answer lines. No sentences are supplied for them."
+            }
+          ]
+        },
+        {
+          "id": "availability-speaking-practice",
+          "kind": "activity",
+          "title": {"korean": "2. 그림을 보고 [보기]와 같이 대화해 보세요.", "sourceEnglish": "2. Look at the pictures and practice speaking as shown in the example."},
+          "source": {"pdfPage": 3, "printedPage": 132, "verification": "verified"},
+          "examples": [
+            {"korean": "가: 비빔밥 있어요? · 나: 아니요, 비빔밥은 없어요. · 가: 김밥은 있어요? · 나: 네, 있어요. · 가: 그럼 김밥 주세요.", "learnerEnglish": "A: Do you have bibimbap? · B: No, we do not. · A: Do you have gimbap? · B: Yes, we do. · A: Then, gimbap, please.", "learnerTamil": "அ: பிபிம்பாப் இருக்கிறதா? · ஆ: இல்லை, பிபிம்பாப் இல்லை. · அ: கிம்பாப் இருக்கிறதா? · ஆ: ஆம், இருக்கிறது. · அ: அப்படியானால் கிம்பாப் கொடுங்கள்."}
+          ],
+          "activities": [
+            {
+              "id": "availability-picture-dialogues",
+              "kind": "speaking",
+              "instructions": {"korean": "그림을 보고 [보기]와 같이 대화해 보세요.", "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "availability-dialogue-1", "prompt": {"korean": "(1)"}, "stimulus": [{"learnerEnglish": "Picture cues: jajangmyeon is marked available (○); udon is marked unavailable (×).", "learnerTamil": "படக் குறிப்புகள்: ஜாஜாங்மியான் உள்ளது (○); உடோன் இல்லை (×)."}]},
+                {"id": "availability-dialogue-2", "prompt": {"korean": "(2)"}, "stimulus": [{"learnerEnglish": "Picture cues: kimchi stew is marked available (○); pork cutlet is marked unavailable (×).", "learnerTamil": "படக் குறிப்புகள்: கிம்ச்சி ஸ்டூ உள்ளது (○); பன்றி இறைச்சிக் கட்லெட் இல்லை (×)."}]},
+                {"id": "availability-dialogue-3", "prompt": {"korean": "(3)"}, "stimulus": [{"learnerEnglish": "Picture cues: bulgogi is marked available (○); sweet and sour pork is marked unavailable (×).", "learnerTamil": "படக் குறிப்புகள்: புல்கோகி உள்ளது (○); இனிப்பு-புளிப்பு பன்றி இறைச்சி இல்லை (×)."}]}
+              ],
+              "note": "The first availability dialogue is printed as an example. The three picture pairs are open speaking prompts; no additional dialogue is filled in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 133,
+      "title": {"korean": "대화 1", "sourceEnglish": "CONVERSATION 1"},
+      "image": "/images/chapter-09/source-pages/page-133.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "restaurant-order-conversation",
+          "kind": "conversation",
+          "title": {"korean": "대화 1", "sourceEnglish": "CONVERSATION 1"},
+          "source": {"pdfPage": 4, "printedPage": 133, "verification": "verified"},
+          "audio": {"track": 68, "status": "unavailable", "note": "Track 68 is referenced on the page, but the supplied PDF contains no playable recording."},
+          "dialogue": [
+            {"speaker": "점원", "speakerEnglish": "Server", "lines": [{"korean": "어서 오세요. 뭐 드시겠어요?", "sourceEnglish": "Welcome! What would you like to eat?", "learnerTamil": "வரவேற்கிறோம். என்ன சாப்பிட விரும்புகிறீர்கள்?"}]},
+            {"speaker": "아궁", "speakerEnglish": "Agung", "lines": [{"korean": "저는 비빔밥 주세요.", "sourceEnglish": "I would like bibimbap, please.", "learnerTamil": "எனக்கு பிபிம்பாப் கொடுங்கள்."}]},
+            {"speaker": "아미나", "speakerEnglish": "Amina", "lines": [{"korean": "저는 김치찌개 주세요.", "sourceEnglish": "I would like kimchi stew, please.", "learnerTamil": "எனக்கு கிம்ச்சி ஸ்டூ கொடுங்கள்."}]},
+            {"speaker": "점원", "speakerEnglish": "Server", "lines": [{"korean": "네, 알겠습니다.", "sourceEnglish": "Okay, understood.", "learnerTamil": "சரி, புரிந்துகொண்டேன்."}]},
+            {"speaker": "아궁", "speakerEnglish": "Agung", "lines": [{"korean": "물도 좀 주세요.", "sourceEnglish": "Please give us some water as well.", "learnerTamil": "தண்ணீரும் கொஞ்சம் கொடுங்கள், தயவுசெய்து."}]}
+          ]
+        },
+        {
+          "id": "restaurant-order-answer-me",
+          "kind": "activity",
+          "title": {"korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!"},
+          "source": {"pdfPage": 4, "printedPage": 133, "verification": "verified"},
+          "activities": [
+            {
+              "id": "restaurant-order-comprehension",
+              "kind": "open-response",
+              "instructions": {"korean": "대답해 봐요!", "sourceEnglish": "Answer me!", "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "restaurant-order-q1", "prompt": {"korean": "두 사람은 어디에 있어요?", "sourceEnglish": "Where are the two people?", "learnerTamil": "இருவரும் எங்கே இருக்கிறார்கள்?"}},
+                {"id": "restaurant-order-q2", "prompt": {"korean": "아미나 씨는 무엇을 먹어요?", "sourceEnglish": "What is Amina eating?", "learnerTamil": "அமினா என்ன சாப்பிடுகிறார்?"}}
+              ],
+              "note": "The source prints questions only; no answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "restaurant-order-speaking",
+          "kind": "activity",
+          "title": {"korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions."},
+          "source": {"pdfPage": 4, "printedPage": 133, "verification": "verified"},
+          "activities": [
+            {
+              "id": "restaurant-order-guided-speaking",
+              "kind": "speaking",
+              "instructions": {"korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions.", "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "promptItems": [{"korean": "김밥, 라면"}, {"korean": "탕수육, 자장면"}],
+              "note": "The first pair is used in the printed sample dialogue; the second pair remains an open speaking prompt."
+            }
+          ],
+          "examples": [
+            {"korean": "가: 어서 오세요. 뭐 드시겠어요? · 나: 김밥 주세요. 라면도 주세요. · 가: 네, 알겠습니다.", "learnerEnglish": "A: Welcome. What would you like? · B: Gimbap, please. Ramen as well, please. · A: Okay, understood.", "learnerTamil": "அ: வரவேற்கிறோம். என்ன வேண்டும்? · ஆ: கிம்பாப் கொடுங்கள். ராம்யானும் கொடுங்கள். · அ: சரி, புரிந்துகொண்டேன்."}
+          ]
+        },
+        {
+          "id": "pronunciation-b",
+          "kind": "pronunciation",
+          "title": {"korean": "발음 · ㅂ", "sourceEnglish": "PRONUNCIATION · ㅂ"},
+          "source": {"pdfPage": 4, "printedPage": 133, "verification": "verified"},
+          "audio": {"track": 69, "status": "unavailable", "note": "Track 69 is referenced on the page, but the supplied PDF contains no playable pronunciation recording."},
+          "paragraphs": [
+            {"korean": "‘ㅂ’는 어두의 초성에 올 때는 무성음으로 [p]와 비슷하게 발음되고, 모음 사이에 올 때는 유성음으로 [b]와 비슷하게 발음된다.", "sourceEnglish": "When ‘ㅂ’ appears as the initial consonant of a word, it is pronounced as a voiceless sound similar to [p]. When it appears between vowels, it is pronounced as a voiced sound similar to [b].", "learnerTamil": "ஒரு சொல்லின் தொடக்கத்தில் ㅂ வந்தால் [p]-ஐ ஒத்த ஒலியாகவும், உயிரொலிகளுக்கு இடையில் வந்தால் [b]-ஐ ஒத்த ஒலியாகவும் உச்சரிக்கப்படுகிறது."},
+            {"korean": "(1) 바보, 부부", "learnerEnglish": "Examples: 바보 (babo), 부부 (bubu)."},
+            {"korean": "(2) 보기: 시비", "learnerEnglish": "Example: 시비 (sibi)."}
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 134,
+      "title": {"korean": "숫자와 분류사", "sourceEnglish": "Numbers and Classifiers"},
+      "image": "/images/chapter-09/source-pages/page-134.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "native-numbers-vocabulary",
+          "kind": "vocabulary",
+          "title": {"korean": "숫자", "sourceEnglish": "Numbers"},
+          "source": {"pdfPage": 5, "printedPage": 134, "verification": "verified"},
+          "vocabularyIds": ["ch09-v018", "ch09-v019", "ch09-v020", "ch09-v021", "ch09-v022", "ch09-v023", "ch09-v024", "ch09-v025", "ch09-v026", "ch09-v027"]
+        },
+        {
+          "id": "food-classifier-vocabulary",
+          "kind": "vocabulary",
+          "title": {"korean": "분류사", "sourceEnglish": "Classifiers"},
+          "source": {"pdfPage": 5, "printedPage": 134, "verification": "verified"},
+          "vocabularyIds": ["ch09-v028", "ch09-v029", "ch09-v030", "ch09-v031", "ch09-v032", "ch09-v033", "ch09-v034", "ch09-v035", "ch09-v036", "ch09-v037"],
+          "paragraphs": [
+            {"korean": "※ ‘그릇’은 음식을 담는 용기를 가리키는 넓은 범주의 말로, 그릇뿐 아니라 접시와 여러 종류의 용기를 포함한다.", "sourceEnglish": "The term ‘그릇’ refers to a broad category of containers used for holding food, which includes not only bowls but also plates and various other types of dishes.", "learnerTamil": "‘그릇’ என்பது உணவை வைக்கும் பாத்திரங்களுக்கான பொதுச் சொல்; கிண்ணம், தட்டு மற்றும் பல வகைப் பாத்திரங்களையும் குறிக்கலாம்."}
+          ]
+        },
+        {
+          "id": "classifier-counting-note",
+          "kind": "related-words",
+          "title": {"korean": "숫자와 분류사 사용법", "learnerEnglish": "Using numbers with classifiers", "learnerTamil": "எண்ணிக்கைச் சொற்களுடன் எண்களைப் பயன்படுத்துதல்"},
+          "source": {"pdfPage": 5, "printedPage": 134, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.", "sourceEnglish": "When counting people or objects, use the order ‘noun + number + classifier.’", "learnerTamil": "நபர்கள் அல்லது பொருட்களை எண்ணும்போது ‘பெயர்ச்சொல் + எண் + எண்ணிக்கைச் சொல்’ என்ற வரிசையைப் பயன்படுத்துங்கள்."},
+            {"korean": "예: 학생 다섯 명", "learnerEnglish": "Example: five students."},
+            {"korean": "‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.", "sourceEnglish": "The numbers ‘하나, 둘, 셋, 넷’ change to ‘한, 두, 세, 네’ before a classifier.", "learnerTamil": "‘하나, 둘, 셋, 넷’ என்பவை எண்ணிக்கைச் சொல்லுக்கு முன் ‘한, 두, 세, 네’ என மாறும்."},
+            {"korean": "커피 하나 잔 (×) → 커피 한 잔 (○) · 커피 둘 잔 (×) → 커피 두 잔 (○) · 커피 셋 잔 (×) → 커피 세 잔 (○) · 커피 넷 잔 (×) → 커피 네 잔 (○)", "learnerEnglish": "Incorrect → correct: 커피 한 잔, 커피 두 잔, 커피 세 잔, 커피 네 잔.", "learnerTamil": "சரியற்ற வடிவம் → சரியான வடிவம்: காபி ஒரு கப், இரண்டு கப், மூன்று கப், நான்கு கப்."}
+          ]
+        },
+        {
+          "id": "classifier-picture-writing",
+          "kind": "activity",
+          "title": {"korean": "그림을 보고 문장을 완성하세요.", "sourceEnglish": "Look at the pictures and complete the sentences."},
+          "source": {"pdfPage": 5, "printedPage": 134, "verification": "verified"},
+          "activities": [
+            {
+              "id": "number-classifier-picture-prompts",
+              "kind": "writing",
+              "instructions": {"korean": "그림을 보고 문장을 완성하세요.", "sourceEnglish": "Look at the pictures and complete the sentences.", "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "classifier-write-1", "prompt": {"korean": "(1) ____________________을/를 먹어요."}, "stimulus": [{"learnerEnglish": "Picture cue: two bowls of rice.", "learnerTamil": "படக் குறிப்பு: இரண்டு கிண்ணம் சோறு."}]},
+                {"id": "classifier-write-2", "prompt": {"korean": "(2) ____________________을/를 사요."}, "stimulus": [{"learnerEnglish": "Picture cue: three pieces of bread.", "learnerTamil": "படக் குறிப்பு: மூன்று ரொட்டித் துண்டுகள்."}]},
+                {"id": "classifier-write-3", "prompt": {"korean": "(3) ____________________이/가 있어요."}, "stimulus": [{"learnerEnglish": "Picture cue: four people.", "learnerTamil": "படக் குறிப்பு: நான்கு நபர்கள்."}]},
+                {"id": "classifier-write-4", "prompt": {"korean": "(4) ____________________을/를 마셔요."}, "stimulus": [{"learnerEnglish": "Picture cue: a glass of water.", "learnerTamil": "படக் குறிப்பு: ஒரு குவளை தண்ணீர்."}]}
+              ],
+              "note": "The four picture prompts have blank lines in the source. No completed sentences are added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 135,
+      "title": {"korean": "하고", "sourceEnglish": "GRAMMAR 2"},
+      "image": "/images/chapter-09/source-pages/page-135.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "noun-connector-hago-source",
+          "kind": "grammar",
+          "title": {"korean": "하고"},
+          "source": {"pdfPage": 6, "printedPage": 135, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "‘하고’는 명사와 결합하여 그 명사를 다른 명사와 연결하거나 그 명사가 지시하는 대상이 어떤 일을 함께 하는 대상임을 나타낸다.", "sourceEnglish": "‘하고’ combines with nouns to link them to other nouns or to show that the noun it is attached to is participating in an action with another noun.", "learnerTamil": "‘하고’ பெயர்ச்சொற்களுடன் சேர்ந்து அவற்றை மற்ற பெயர்ச்சொற்களுடன் இணைக்கிறது; அல்லது ஒரு செயலை மற்றொருவருடன் சேர்ந்து செய்வதைக் குறிக்கிறது."},
+            {"korean": "우유하고 빵을 사요.", "learnerEnglish": "I buy milk and bread."},
+            {"korean": "연필하고 지우개가 있어요.", "learnerEnglish": "There is a pencil and an eraser."},
+            {"korean": "토요일에 친구하고 축구했어요.", "learnerEnglish": "I played soccer with a friend on Saturday."}
+          ]
+        },
+        {
+          "id": "formal-connector-tip",
+          "kind": "related-words",
+          "title": {"korean": "과/와"},
+          "source": {"pdfPage": 6, "printedPage": 135, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "주로 구어에서 사용하는 ‘하고’와 달리 ‘과/와’는 대개 격식적 상황이나 문어에서 사용한다. 앞에 오는 명사의 마지막 음절에 받침이 있으면 ‘과’, 받침이 없으면 ‘와’를 붙인다.", "sourceEnglish": "Unlike the colloquial ‘하고’, ‘와/과’ is used in formal situations or written language. If the last syllable of the preceding noun has a final consonant, use ‘과’. If it does not, use ‘와’.", "learnerTamil": "பேச்சு வழக்கிலுள்ள ‘하고’வை விட, ‘과/와’ பெரும்பாலும் முறையான சூழலிலும் எழுத்து நடையிலும் பயன்படும். முன் வரும் பெயர்ச்சொல்லின் இறுதியில் மெய் இருந்தால் ‘과’, இல்லையெனில் ‘와’ சேர்க்கவும்."},
+            {"korean": "빵과 우유 · 날씨와 계절", "learnerEnglish": "Bread and milk · weather and seasons.", "learnerTamil": "ரொட்டியும் பாலும் · வானிலையும் பருவங்களும்."}
+          ]
+        },
+        {
+          "id": "hago-sentence-practice",
+          "kind": "activity",
+          "title": {"korean": "1. 그림을 보고 [보기]와 같이 문장을 완성하세요.", "sourceEnglish": "1. Look at the pictures and complete the sentences as shown in the example."},
+          "source": {"pdfPage": 6, "printedPage": 135, "verification": "verified"},
+          "examples": [{"korean": "사과하고 과자를 먹어요.", "learnerEnglish": "I eat an apple and snacks.", "learnerTamil": "ஆப்பிளும் சிற்றுண்டியும் சாப்பிடுகிறேன்."}],
+          "activities": [
+            {
+              "id": "hago-picture-sentences",
+              "kind": "writing",
+              "instructions": {"korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.", "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "hago-write-1", "prompt": {"korean": "(1) ____________________에 가요."}, "stimulus": [{"learnerEnglish": "Picture cues: a restaurant and a convenience store.", "learnerTamil": "படக் குறிப்புகள்: உணவகமும் வசதிக் கடையும்."}]},
+                {"id": "hago-write-2", "prompt": {"korean": "(2) ____________________이/가 맛있어요."}, "stimulus": [{"learnerEnglish": "Picture cues: pizza and fried chicken.", "learnerTamil": "படக் குறிப்புகள்: பீட்சாவும் வறுத்த கோழியும்."}]},
+                {"id": "hago-write-3", "prompt": {"korean": "(3) ____________________이/가 있어요."}, "stimulus": [{"learnerEnglish": "Picture cues: a bag and an umbrella.", "learnerTamil": "படக் குறிப்புகள்: பையும் குடையும்."}]},
+                {"id": "hago-write-4", "prompt": {"korean": "(4) ____________________이/가 계세요."}, "stimulus": [{"learnerEnglish": "Picture cues: a grandfather and a grandmother.", "learnerTamil": "படக் குறிப்புகள்: தாத்தாவும் பாட்டியும்."}]}
+              ],
+              "note": "The source gives four picture prompts and blank spaces; no completed sentences are added."
+            }
+          ]
+        },
+        {
+          "id": "hago-order-practice",
+          "kind": "activity",
+          "title": {"korean": "2. 그림을 보고 [보기]와 같이 문장을 완성하세요.", "sourceEnglish": "2. Look at the pictures and complete the sentences as shown in the example."},
+          "source": {"pdfPage": 6, "printedPage": 135, "verification": "verified"},
+          "examples": [{"korean": "커피 한 잔하고 빵 한 개 주세요.", "learnerEnglish": "One cup of coffee and one piece of bread, please.", "learnerTamil": "ஒரு கப் காபியும் ஒரு ரொட்டித் துண்டும் கொடுங்கள்."}],
+          "activities": [
+            {
+              "id": "hago-order-picture-prompts",
+              "kind": "writing",
+              "instructions": {"korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.", "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.", "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "hago-order-1", "prompt": {"korean": "(1) ____________________ 주세요."}, "stimulus": [{"learnerEnglish": "Picture cues: one bowl of rice and udon.", "learnerTamil": "படக் குறிப்புகள்: ஒரு கிண்ணம் சோறும் உடோனும்."}]},
+                {"id": "hago-order-2", "prompt": {"korean": "(2) ____________________ 주세요."}, "stimulus": [{"learnerEnglish": "Picture cues: three glasses of orange juice and two glasses of water.", "learnerTamil": "படக் குறிப்புகள்: மூன்று குவளை ஆரஞ்சுச் சாறும் இரண்டு குவளை தண்ணீரும்."}]},
+                {"id": "hago-order-3", "prompt": {"korean": "(3) ____________________ 주세요."}, "stimulus": [{"learnerEnglish": "Picture cues: two bowls of ramen and a bottle of cola.", "learnerTamil": "படக் குறிப்புகள்: இரண்டு கிண்ணம் ராம்யானும் ஒரு பாட்டில் கோலாவும்."}]},
+                {"id": "hago-order-4", "prompt": {"korean": "(4) ____________________ 주세요."}, "stimulus": [{"learnerEnglish": "Picture cues: one book and two pencils.", "learnerTamil": "படக் குறிப்புகள்: ஒரு புத்தகமும் இரண்டு பென்சில்களும்."}]}
+              ],
+              "note": "The four picture prompts remain unanswered as in the supplied source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 136,
+      "title": {"korean": "대화 2", "sourceEnglish": "CONVERSATION 2"},
+      "image": "/images/chapter-09/source-pages/page-136.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "cafe-order-conversation",
+          "kind": "conversation",
+          "title": {"korean": "대화 2", "sourceEnglish": "CONVERSATION 2"},
+          "source": {"pdfPage": 7, "printedPage": 136, "verification": "verified"},
+          "audio": {"track": 70, "status": "unavailable", "note": "Track 70 is referenced on the page, but the supplied PDF contains no playable recording."},
+          "dialogue": [
+            {"speaker": "점원", "speakerEnglish": "Server", "lines": [{"korean": "어서 오세요. 뭐 드시겠어요?", "sourceEnglish": "Welcome! What would you like?", "learnerTamil": "வரவேற்கிறோம். என்ன வேண்டும்?"}]},
+            {"speaker": "민민아웅", "speakerEnglish": "Min Min Aung", "lines": [{"korean": "커피 두 잔 주세요. 빵 있어요?", "sourceEnglish": "Two cups of coffee, please. Do you have bread?", "learnerTamil": "இரண்டு கப் காபி கொடுங்கள். ரொட்டி இருக்கிறதா?"}]},
+            {"speaker": "점원", "speakerEnglish": "Server", "lines": [{"korean": "아니요, 없어요. 케이크는 있어요.", "sourceEnglish": "No, we don’t. We have cake.", "learnerTamil": "இல்லை, இல்லை. கேக் இருக்கிறது."}]},
+            {"speaker": "민민아웅", "speakerEnglish": "Min Min Aung", "lines": [{"korean": "그럼 커피 두 잔하고 케이크 주세요.", "sourceEnglish": "Then, two cups of coffee and some cake, please.", "learnerTamil": "அப்படியானால் இரண்டு கப் காபியும் கேக்கும் கொடுங்கள்."}]},
+            {"speaker": "점원", "speakerEnglish": "Server", "lines": [{"korean": "네, 알겠습니다.", "sourceEnglish": "Okay, understood.", "learnerTamil": "சரி, புரிந்துகொண்டேன்."}]}
+          ]
+        },
+        {
+          "id": "cafe-order-answer-me",
+          "kind": "activity",
+          "title": {"korean": "대답해 봐요!", "sourceEnglish": "ANSWER ME!"},
+          "source": {"pdfPage": 7, "printedPage": 136, "verification": "verified"},
+          "activities": [
+            {
+              "id": "cafe-order-comprehension",
+              "kind": "open-response",
+              "instructions": {"korean": "대답해 봐요!", "sourceEnglish": "Answer me!", "learnerTamil": "கேள்விகளுக்குப் பதிலளிக்கவும்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {"id": "cafe-order-q1", "prompt": {"korean": "민민아웅 씨는 어디에 갔어요?", "sourceEnglish": "Where did Min Min Aung go?", "learnerTamil": "மின் மின் ஆங் எங்கே சென்றார்?"}},
+                {"id": "cafe-order-q2", "prompt": {"korean": "민민아웅 씨는 무엇을 주문했어요?", "sourceEnglish": "What did Min Min Aung order?", "learnerTamil": "மின் மின் ஆங் என்ன ஆர்டர் செய்தார்?"}}
+              ],
+              "note": "The source prints questions only; no answers are supplied."
+            }
+          ]
+        },
+        {
+          "id": "cafe-order-speaking-practice",
+          "kind": "activity",
+          "title": {"korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions."},
+          "source": {"pdfPage": 7, "printedPage": 136, "verification": "verified"},
+          "examples": [
+            {"korean": "가: 어서 오세요. 뭐 드시겠어요? · 나: 이 빵 두 개 주세요. 우유 있어요? · 가: 네, 있어요. · 나: 그럼 빵 두 개하고 우유 세 잔 주세요.", "learnerEnglish": "A: Welcome. What would you like? · B: These two pieces of bread, please. Do you have milk? · A: Yes. · B: Then, two pieces of bread and three cups of milk, please.", "learnerTamil": "அ: வரவேற்கிறோம். என்ன வேண்டும்? · ஆ: இந்த இரண்டு ரொட்டித் துண்டுகள் கொடுங்கள். பால் இருக்கிறதா? · அ: ஆம். · ஆ: அப்படியானால் இரண்டு ரொட்டித் துண்டுகளும் மூன்று கப் பாலும் கொடுங்கள்."}
+          ],
+          "activities": [
+            {
+              "id": "cafe-order-guided-speaking",
+              "kind": "speaking",
+              "instructions": {"korean": "제시된 표현을 활용하여 대화해 보세요.", "sourceEnglish": "Practice speaking using the provided expressions.", "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."},
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {"korean": "빵 2, 우유 · 빵 2, 우유 3"},
+                {"korean": "케이크 1, 주스 · 케이크 1, 주스 2"}
+              ],
+              "note": "The source provides quantity cues and a sample dialogue. No alternate dialogue is supplied."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-enjoy-meal",
+          "kind": "useful-expression",
+          "title": {"korean": "유용한 표현 · 맛있게 드세요.", "sourceEnglish": "USEFUL EXPRESSION · Enjoy your meal."},
+          "source": {"pdfPage": 7, "printedPage": 136, "verification": "verified"},
+          "audio": {"track": 71, "status": "unavailable", "note": "Track 71 is referenced on the page, but the supplied PDF contains no playable recording."},
+          "paragraphs": [
+            {"korean": "맛있게 드세요.", "sourceEnglish": "Enjoy your meal.", "learnerTamil": "சுவையாகச் சாப்பிடுங்கள்."},
+            {"korean": "가: 자, 식사합시다. 맛있게 드세요.", "sourceEnglish": "A: Let’s eat. Enjoy your meal.", "learnerTamil": "அ: வாருங்கள், சாப்பிடுவோம். சுவையாகச் சாப்பிடுங்கள்."},
+            {"korean": "나: 네, 반장님도 맛있게 드세요.", "sourceEnglish": "B: Yes, enjoy your meal too, Banjangnim.", "learnerTamil": "ஆ: ஆம், வகுப்புத் தலைவரே, நீங்களும் சுவையாகச் சாப்பிடுங்கள்."}
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 137,
+      "title": {"korean": "한국인의 식사", "sourceEnglish": "Korean Meals"},
+      "image": "/images/chapter-09/source-pages/page-137.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "culture-korean-meals-and-kiosks",
+          "kind": "culture",
+          "title": {"korean": "한국인의 식사", "sourceEnglish": "Korean Meals"},
+          "source": {"pdfPage": 8, "printedPage": 137, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "한국 사람들은 주로 밥, 국, 반찬으로 구성된 식사를 합니다. 밥은 한국 사람들의 주식으로 쌀로 짓습니다. 국은 국물이 있는 음식으로, 된장국이나 미역국 등 다양한 종류가 있습니다. 반찬은 김치나 나물과 같이 밥에 곁들여 먹는 음식으로, 함께 식사하는 사람들 간에 나누어 먹는 것이 일반적입니다. 식당에서 식사할 때는 보통 반찬이 무료로 제공됩니다. 한국 사람들은 가족과 함께 식사하는 것을 중요하게 생각하며, 함께 음식을 나누는 것을 소중히 여깁니다.", "sourceEnglish": "Korean people usually have meals consisting of rice, soup, and side dishes. Rice is the staple food of the meal. There are various kinds of soups like soybean paste soup or seaweed soup made with broth. Side dishes, such as kimchi or vegetables, are served alongside the rice and are typically shared among the people dining together. Side dishes are usually provided for free at restaurants. Koreans value eating with their family and cherish sharing food together.", "learnerTamil": "கொரியர்கள் பொதுவாக சாதம், சூப், துணை உணவுகள் ஆகியவற்றைக் கொண்ட உணவைச் சாப்பிடுகிறார்கள். சாதம் அவர்களின் முக்கிய உணவு; அது அரிசியிலிருந்து தயாரிக்கப்படுகிறது. குழம்புள்ள உணவுகளான சோயாபீன் விழுது சூப், கடற்பாசி சூப் போன்ற பல வகைகள் உள்ளன. கிம்ச்சி, கீரை போன்ற துணை உணவுகள் சாதத்துடன் பரிமாறப்பட்டு, ஒன்றாகச் சாப்பிடுபவர்களிடையே பகிரப்படுவது வழக்கம். உணவகங்களில் இத்துணை உணவுகள் பொதுவாக இலவசமாக வழங்கப்படுகின்றன. குடும்பத்துடன் உணவருந்துவதையும் உணவைப் பகிர்வதையும் கொரியர்கள் மதிக்கிறார்கள்."},
+            {"korean": "최근에는 외식이 증가하면서 다양한 음식을 제공하는 식당이 많아지고, 편의를 위해 키오스크를 사용하여 음식을 주문하는 가게가 늘어나고 있습니다.", "sourceEnglish": "Recently, eating out has increased, leading to a variety of restaurants offering different foods. For convenience, more places are using kiosks for ordering food.", "learnerTamil": "சமீபத்தில் வெளியே உணவருந்துவது அதிகரித்ததால், பலவகை உணவுகளை வழங்கும் உணவகங்கள் அதிகரித்துள்ளன. வசதிக்காக உணவை ஆர்டர் செய்ய கியோஸ்க் பயன்படுத்தும் இடங்களும் பெருகுகின்றன."},
+            {"korean": "키오스크를 이용하면 터치스크린을 통해 메뉴를 선택하고 결제까지 한 번에 할 수 있어 매우 편리합니다. 키오스크를 이용하는 방법은 간단합니다. 원하는 메뉴와 개수, 옵션을 선택한 후 결제 버튼을 누르고, 카드나 모바일 결제를 통해 결제하면 됩니다. 주문이 완료되면 영수증이 출력됩니다.", "sourceEnglish": "Kiosks allow customers to choose their menu items and pay at the same time via touchscreen, making the process very convenient. The process of using a kiosk is simple. You select your desired menu items, quantity, and options, then press the payment button and pay with a card or mobile payment. Once the order is completed, a receipt is printed.", "learnerTamil": "கியோஸ்க் மூலம் தொடுதிரையில் உணவுப் பட்டியலைத் தேர்ந்தெடுத்து, ஒரே முறையில் பணமும் செலுத்தலாம்; இது மிகவும் வசதியானது. பயன்படுத்தும் முறையும் எளிது. விரும்பிய உணவு, எண்ணிக்கை, விருப்பங்களைத் தேர்ந்தெடுத்து, கட்டணப் பொத்தானை அழுத்தி, அட்டை அல்லது கைப்பேசி வழியாகப் பணம் செலுத்த வேண்டும். ஆர்டர் முடிந்ததும் ரசீது அச்சிடப்படும்."},
+            {"korean": "키오스크를 이용하면 메뉴를 자세히 볼 수 있고, 주문을 빠르게 할 수 있습니다. 키오스크 덕분에 사람들이 간편하게 음식을 주문할 수 있게 되었습니다.", "sourceEnglish": "Using a kiosk allows you to view the menu in detail and place orders quickly. Thanks to kiosks, people can order food conveniently.", "learnerTamil": "கியோஸ்க் மூலம் உணவுப் பட்டியலை விரிவாகப் பார்த்து விரைவாக ஆர்டர் செய்யலாம். இதனால் மக்கள் வசதியாக உணவை ஆர்டர் செய்ய முடிகிறது."}
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {"korean": "확인해요", "sourceEnglish": "SELF ASSESSMENT"},
+          "source": {"pdfPage": 8, "printedPage": 137, "verification": "verified"},
+          "paragraphs": [
+            {"korean": "음식을 주문할 수 있다.", "sourceEnglish": "I can order food.", "learnerTamil": "உணவை ஆர்டர் செய்ய முடியும்."},
+            {"korean": "물건의 개수를 말할 수 있다.", "sourceEnglish": "I can say how many items there are.", "learnerTamil": "பொருட்களின் எண்ணிக்கையைச் சொல்ல முடியும்."},
+            {"korean": "두 개 이상의 물건을 나열해서 말할 수 있다.", "sourceEnglish": "I can list two or more items.", "learnerTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட பொருட்களைப் பட்டியலிட்டுச் சொல்ல முடியும்."}
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 138,
+      "title": {"korean": "읽기", "sourceEnglish": "READING · EPS-TOPIK"},
+      "image": "/images/chapter-09/source-pages/page-138.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "reading-eps-topik",
+          "kind": "reading",
+          "title": {"korean": "읽기", "sourceEnglish": "READING · EPS-TOPIK"},
+          "source": {"pdfPage": 9, "printedPage": 138, "verification": "verified"},
+          "activities": [
+            {
+              "id": "reading-comprehension",
+              "kind": "select-one",
+              "instructions": {"learnerEnglish": "Read each prompt and choose the related picture or answer. The source page prints the prompts in Korean.", "learnerTamil": "ஒவ்வொரு குறிப்பையும் படித்து, தொடர்புடைய படத்தை அல்லது பதிலைத் தேர்ந்தெடுக்கவும். மூலப் பக்கத்தில் குறிப்புகள் கொரிய மொழியில் உள்ளன."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q1-picture",
+                  "prompt": {"korean": "김밥입니다.", "learnerEnglish": "It is gimbap.", "learnerTamil": "இது கிம்பாப்."},
+                  "options": [
+                    {"id": "reading-q1-option-1", "text": {"learnerEnglish": "① Picture: pork cutlet meal.", "learnerTamil": "① படம்: பன்றி இறைச்சிக் கட்லெட் உணவு."}},
+                    {"id": "reading-q1-option-2", "text": {"learnerEnglish": "② Picture: bibimbap.", "learnerTamil": "② படம்: பிபிம்பாப்."}},
+                    {"id": "reading-q1-option-3", "text": {"learnerEnglish": "③ Picture: soybean paste stew.", "learnerTamil": "③ படம்: சோயாபீன் விழுது ஸ்டூ."}},
+                    {"id": "reading-q1-option-4", "text": {"learnerEnglish": "④ Picture: gimbap.", "learnerTamil": "④ படம்: கிம்பாப்."}}
+                  ]
+                },
+                {
+                  "id": "reading-q2-word-category",
+                  "prompt": {"korean": "다음 단어와 관계있는 것은 무엇입니까? · 김치찌개", "learnerEnglish": "Which word is related to the following? · kimchi stew", "learnerTamil": "பின்வரும் சொல்லுடன் தொடர்புடையது எது? · கிம்ச்சி ஸ்டூ"},
+                  "options": [
+                    {"id": "reading-q2-option-1", "text": {"korean": "① 날씨", "learnerEnglish": "① weather", "learnerTamil": "① வானிலை"}},
+                    {"id": "reading-q2-option-2", "text": {"korean": "② 가구", "learnerEnglish": "② furniture", "learnerTamil": "② மரச்சாமான்கள்"}},
+                    {"id": "reading-q2-option-3", "text": {"korean": "③ 음식", "learnerEnglish": "③ food", "learnerTamil": "③ உணவு"}},
+                    {"id": "reading-q2-option-4", "text": {"korean": "④ 도시", "learnerEnglish": "④ city", "learnerTamil": "④ நகரம்"}}
+                  ]
+                },
+                {
+                  "id": "reading-q3-particle-choice",
+                  "prompt": {"korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.", "learnerEnglish": "Choose the sentence in which the underlined part is correct.", "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."},
+                  "options": [
+                    {"id": "reading-q3-option-1", "text": {"korean": "① 주스와 우유를 마셔요.", "learnerEnglish": "① I drink juice and milk.", "learnerTamil": "① ஜூஸும் பாலும் குடிக்கிறேன்."}},
+                    {"id": "reading-q3-option-2", "text": {"korean": "② 김밥와 라면을 주세요.", "learnerEnglish": "② Gimbap and ramen, please.", "learnerTamil": "② கிம்பாபும் ராம்யானும் கொடுங்கள்."}},
+                    {"id": "reading-q3-option-3", "text": {"korean": "③ 편의점과 식당이 있어요.", "learnerEnglish": "③ There is a convenience store and a restaurant.", "learnerTamil": "③ வசதிக் கடையும் உணவகமும் உள்ளன."}},
+                    {"id": "reading-q3-option-4", "text": {"korean": "④ 우동와 돈가스를 먹어요.", "learnerEnglish": "④ I eat udon and pork cutlet.", "learnerTamil": "④ உடோனும் பன்றி இறைச்சிக் கட்லெட்டும் சாப்பிடுகிறேன்."}}
+                  ]
+                },
+                {
+                  "id": "reading-q4-counter-blank",
+                  "prompt": {"korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오. · 커피숍에 갔어요. 커피를 한 ______ 마셨어요.", "learnerEnglish": "Choose the best word for the blank. · I went to a coffee shop. I drank one ______ of coffee.", "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும். · காபிக் கடைக்குச் சென்றேன். ஒரு ______ காபி குடித்தேன்."},
+                  "options": [
+                    {"id": "reading-q4-option-1", "text": {"korean": "① 명", "learnerEnglish": "① counter for people", "learnerTamil": "① நபர்களுக்கான எண்ணிக்கைச் சொல்"}},
+                    {"id": "reading-q4-option-2", "text": {"korean": "② 권", "learnerEnglish": "② counter for books or volumes", "learnerTamil": "② புத்தகங்கள் அல்லது தொகுதிகளுக்கான எண்ணிக்கைச் சொல்"}},
+                    {"id": "reading-q4-option-3", "text": {"korean": "③ 잔", "learnerEnglish": "③ cup counter", "learnerTamil": "③ கப் எண்ணிக்கைச் சொல்"}},
+                    {"id": "reading-q4-option-4", "text": {"korean": "④ 개", "learnerEnglish": "④ general counter for things", "learnerTamil": "④ பொருட்களுக்கான பொதுவான எண்ணிக்கைச் சொல்"}}
+                  ]
+                },
+                {
+                  "id": "reading-q5-kiosk-text",
+                  "prompt": {"korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.", "learnerEnglish": "Read the passage and choose the statement that matches it.", "learnerTamil": "பின்வரும் பகுதியைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."},
+                  "stimulus": [
+                    {"korean": "최근에는 키오스크를 이용해 음식을 주문하는 가게가 많아지고 있습니다. 키오스크를 사용하면 메뉴 선택과 결제를 한 번에 할 수 있어서 매우 편리합니다. 터치스크린을 통해 원하는 메뉴와 개수를 고르고, 카드나 모바일 결제 시스템을 이용해 결제하면 됩니다. 키오스크 덕분에 사람들은 음식을 빠르고 간편하게 주문할 수 있습니다.", "learnerEnglish": "Recently, more stores use kiosks to order food. A kiosk is convenient because menu selection and payment can be done at the same time. Choose the desired menu and quantity on the touchscreen, then pay by card or mobile payment. Kiosks let people order food quickly and conveniently.", "learnerTamil": "சமீபத்தில் கியோஸ்க் மூலம் உணவை ஆர்டர் செய்யும் கடைகள் அதிகரித்துள்ளன. மெனுவையும் கட்டணத்தையும் ஒரே முறையில் தேர்வு செய்ய முடிவதால் இது வசதியானது. தொடுதிரையில் விரும்பிய உணவையும் எண்ணிக்கையையும் தேர்ந்தெடுத்து, அட்டை அல்லது கைப்பேசி மூலம் பணம் செலுத்தலாம். கியோஸ்க் மூலம் விரைவாகவும் எளிதாகவும் ஆர்டர் செய்யலாம்."}
+                  ],
+                  "options": [
+                    {"id": "reading-q5-option-1", "text": {"korean": "① 키오스크는 현금 결제만 가능합니다.", "learnerEnglish": "A kiosk accepts cash payment only.", "learnerTamil": "கியோஸ்கில் பணமாக மட்டும் செலுத்த முடியும்."}},
+                    {"id": "reading-q5-option-2", "text": {"korean": "② 키오스크를 이용하면 주문이 편리합니다.", "learnerEnglish": "Ordering is convenient when using a kiosk.", "learnerTamil": "கியோஸ்கைப் பயன்படுத்தினால் ஆர்டர் செய்வது வசதியாக இருக்கும்."}},
+                    {"id": "reading-q5-option-3", "text": {"korean": "③ 키오스크에서는 메뉴를 선택할 수 없습니다.", "learnerEnglish": "You cannot choose menu items at a kiosk.", "learnerTamil": "கியோஸ்கில் உணவுப் பட்டியலைத் தேர்ந்தெடுக்க முடியாது."}},
+                    {"id": "reading-q5-option-4", "text": {"korean": "④ 키오스크를 모든 가게에서 이용할 수 있습니다.", "learnerEnglish": "Kiosks are available in every store.", "learnerTamil": "எல்லா கடைகளிலும் கியோஸ்கைப் பயன்படுத்தலாம்."}}
+                  ]
+                }
+              ],
+              "note": "All five source questions and choices are transcribed; no answer is selected. Picture choices in item 1 are described in supplementary English and Tamil because the source uses images rather than printed labels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 139,
+      "title": {"korean": "듣기", "sourceEnglish": "LISTENING · EPS-TOPIK"},
+      "image": "/images/chapter-09/source-pages/page-139.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "listening-eps-topik",
+          "kind": "listening",
+          "title": {"korean": "듣기", "sourceEnglish": "LISTENING · EPS-TOPIK"},
+          "source": {"pdfPage": 10, "printedPage": 139, "verification": "verified"},
+          "audio": {"track": 72, "status": "unavailable", "note": "Track 72 is referenced on the page, but the supplied PDF contains no playable recording."},
+          "activities": [
+            {
+              "id": "listening-food-items",
+              "kind": "select-one",
+              "instructions": {"korean": "다음을 듣고 빈칸에 알맞은 것을 고르십시오.", "learnerEnglish": "Listen and choose what belongs in the blank.", "learnerTamil": "கேட்டு, காலியிடத்திற்குப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-food-q1",
+                  "prompt": {"korean": "1. 이것은 ______입니다.", "learnerEnglish": "1. This is ______.", "learnerTamil": "1. இது ______."},
+                  "options": [
+                    {"id": "listening-food-q1-option-1", "text": {"korean": "① 탕수육", "learnerEnglish": "① sweet and sour pork", "learnerTamil": "① இனிப்பு-புளிப்பு பன்றி இறைச்சி"}},
+                    {"id": "listening-food-q1-option-2", "text": {"korean": "② 비빔밥", "learnerEnglish": "② bibimbap", "learnerTamil": "② பிபிம்பாப்"}},
+                    {"id": "listening-food-q1-option-3", "text": {"korean": "③ 자장면", "learnerEnglish": "③ black-bean-sauce noodles", "learnerTamil": "③ கருப்புப் பீன்ஸ் சாஸ் நூடுல்ஸ்"}},
+                    {"id": "listening-food-q1-option-4", "text": {"korean": "④ 불고기", "learnerEnglish": "④ bulgogi", "learnerTamil": "④ புல்கோகி"}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-picture-choice",
+              "kind": "select-one",
+              "instructions": {"korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.", "learnerEnglish": "Listen and choose the picture related to what you hear.", "learnerTamil": "கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-food-q2",
+                  "prompt": {"korean": "2.", "learnerEnglish": "2. Choose the related food picture.", "learnerTamil": "2. தொடர்புடைய உணவுப் படத்தைத் தேர்ந்தெடுக்கவும்."},
+                  "options": [
+                    {"id": "listening-food-q2-option-1", "text": {"learnerEnglish": "① Picture: sweet and sour pork.", "learnerTamil": "① படம்: இனிப்பு-புளிப்பு பன்றி இறைச்சி."}},
+                    {"id": "listening-food-q2-option-2", "text": {"learnerEnglish": "② Picture: ramen.", "learnerTamil": "② படம்: ராம்யான்."}},
+                    {"id": "listening-food-q2-option-3", "text": {"learnerEnglish": "③ Picture: fried chicken.", "learnerTamil": "③ படம்: வறுத்த கோழி."}},
+                    {"id": "listening-food-q2-option-4", "text": {"learnerEnglish": "④ Picture: kimchi stew.", "learnerTamil": "④ படம்: கிம்ச்சி ஸ்டூ."}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {"korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오.", "learnerEnglish": "[3–4] Listen and choose the response that fits each question.", "learnerTamil": "[3–4] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-q3",
+                  "prompt": {"korean": "3.", "learnerEnglish": "3. Choose the appropriate response.", "learnerTamil": "3. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."},
+                  "options": [
+                    {"id": "listening-response-q3-option-1", "text": {"korean": "① 네, 피자가 있어요.", "learnerEnglish": "① Yes, there is pizza.", "learnerTamil": "① ஆம், பீட்சா இருக்கிறது."}},
+                    {"id": "listening-response-q3-option-2", "text": {"korean": "② 네, 피자를 좋아해요.", "learnerEnglish": "② Yes, I like pizza.", "learnerTamil": "② ஆம், எனக்கு பீட்சா பிடிக்கும்."}},
+                    {"id": "listening-response-q3-option-3", "text": {"korean": "③ 아니요, 피자가 커요.", "learnerEnglish": "③ No, the pizza is big.", "learnerTamil": "③ இல்லை, பீட்சா பெரியது."}},
+                    {"id": "listening-response-q3-option-4", "text": {"korean": "④ 아니요, 피자를 사요.", "learnerEnglish": "④ No, I buy pizza.", "learnerTamil": "④ இல்லை, நான் பீட்சா வாங்குகிறேன்."}}
+                  ]
+                },
+                {
+                  "id": "listening-response-q4",
+                  "prompt": {"korean": "4.", "learnerEnglish": "4. Choose the appropriate response.", "learnerTamil": "4. பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."},
+                  "options": [
+                    {"id": "listening-response-q4-option-1", "text": {"korean": "① 생일에 먹었어요.", "learnerEnglish": "① I ate it on my birthday.", "learnerTamil": "① பிறந்தநாளன்று சாப்பிட்டேன்."}},
+                    {"id": "listening-response-q4-option-2", "text": {"korean": "② 두 그릇 먹었어요.", "learnerEnglish": "② I ate two bowls.", "learnerTamil": "② இரண்டு கிண்ணம் சாப்பிட்டேன்."}},
+                    {"id": "listening-response-q4-option-3", "text": {"korean": "③ 식당에서 먹었어요.", "learnerEnglish": "③ I ate at a restaurant.", "learnerTamil": "③ உணவகத்தில் சாப்பிட்டேன்."}},
+                    {"id": "listening-response-q4-option-4", "text": {"korean": "④ 김밥하고 라면을 먹었어요.", "learnerEnglish": "④ I ate gimbap and ramen.", "learnerTamil": "④ கிம்பாபும் ராம்யானும் சாப்பிட்டேன்."}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {"korean": "5. 두 사람은 무엇에 대해 말하고 있습니까?", "learnerEnglish": "What are the two people talking about?", "learnerTamil": "இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?"},
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic-q5",
+                  "prompt": {"korean": "두 사람은 무엇에 대해 말하고 있습니까?", "learnerEnglish": "What are the two people talking about?", "learnerTamil": "இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?"},
+                  "options": [
+                    {"id": "listening-topic-q5-option-1", "text": {"korean": "① 운동", "learnerEnglish": "① exercise", "learnerTamil": "① உடற்பயிற்சி"}},
+                    {"id": "listening-topic-q5-option-2", "text": {"korean": "② 쇼핑", "learnerEnglish": "② shopping", "learnerTamil": "② ஷாப்பிங்"}},
+                    {"id": "listening-topic-q5-option-3", "text": {"korean": "③ 취미", "learnerEnglish": "③ hobbies", "learnerTamil": "③ பொழுதுபோக்கு"}},
+                    {"id": "listening-topic-q5-option-4", "text": {"korean": "④ 음식", "learnerEnglish": "④ food", "learnerTamil": "④ உணவு"}}
+                  ]
+                }
+              ],
+              "note": "All printed choices remain unmarked; the original listening recording is unavailable."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {"korean": "듣기 지문", "sourceEnglish": "Printed listening script"},
+          "source": {"pdfPage": 10, "printedPage": 139, "verification": "verified", "note": "This is the printed script only; the corresponding track 72 audio was not supplied."},
+          "paragraphs": [
+            {"korean": "1. 여: 이것은 비빔밥입니다.", "learnerEnglish": "1. Woman: This is bibimbap.", "learnerTamil": "1. பெண்: இது பிபிம்பாப்."},
+            {"korean": "2. 남: 뭐 드시겠어요? · 여: 치킨 주세요.", "learnerEnglish": "2. Man: What would you like? · Woman: Chicken, please.", "learnerTamil": "2. ஆண்: என்ன வேண்டும்? · பெண்: கோழி உணவு கொடுங்கள்."},
+            {"korean": "3. 남: 피자를 좋아해요?", "learnerEnglish": "3. Man: Do you like pizza?", "learnerTamil": "3. ஆண்: பீட்சாவை விரும்புகிறீர்களா?"},
+            {"korean": "4. 여: 어제 뭐 먹었어요?", "learnerEnglish": "4. Woman: What did you eat yesterday?", "learnerTamil": "4. பெண்: நேற்று என்ன சாப்பிட்டீர்கள்?"},
+            {"korean": "5. 남: 뭐가 맛있어요? · 여: 불고기가 맛있어요.", "learnerEnglish": "5. Man: What is delicious? · Woman: Bulgogi is delicious.", "learnerTamil": "5. ஆண்: எது சுவையாக இருக்கிறது? · பெண்: புல்கோகி சுவையாக இருக்கிறது."}
+          ]
+        }
+      ]
+    }
+  ]
+}

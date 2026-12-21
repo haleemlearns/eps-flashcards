@@ -1,0 +1,2122 @@
+{
+  "chapter": 12,
+  "sourceFile": "12.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 160–169. The page scans preserve the original layout; source activities remain unanswered.",
+  "limitations": [
+    "The source references audio tracks 83–87 but the supplied PDF contains no playable recordings. Original audio is marked unavailable; no recording has been fabricated.",
+    "Printed matching, writing, speaking, reading, and listening activities are transcribed without answer keys or selected choices. Completed examples are reproduced only where they are printed as examples; the listening script appears only where printed on page 169.",
+    "Tamil translations and any English learner support not printed in the source are supplementary. Vocabulary thumbnails, page scans, and cropped photographs are source-derived."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 160,
+      "title": {
+        "korean": "대중교통",
+        "sourceEnglish": "Public Transportation",
+        "learnerTamil": "பொதுப் போக்குவரத்து"
+      },
+      "image": "/images/chapter-12/source-pages/page-160.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "대중교통",
+            "sourceEnglish": "Public Transportation",
+            "learnerTamil": "பொதுப் போக்குவரத்து"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 160,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 160,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "대중교통 이용에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about using public transportation.",
+              "learnerTamil": "பொதுப் போக்குவரத்தைப் பயன்படுத்துவது பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "행동의 이유를 말할 수 있다.",
+              "sourceEnglish": "Can express the reason for an action.",
+              "learnerTamil": "ஒரு செயலுக்கான காரணத்தைச் சொல்ல முடியும்."
+            }
+          ]
+        },
+        {
+          "id": "opening-transport-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "learnerEnglish": "Opening picture dialogue",
+            "learnerTamil": "தொடக்கப் பட உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 160,
+            "verification": "verified",
+            "note": "The opening photograph has two speech bubbles; speaker names are not printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-12/hero-public-transportation.webp",
+            "alt": "A woman and a man talk beside a city bus at a bus stop.",
+            "width": 1394,
+            "height": 757,
+            "caption": {
+              "learnerEnglish": "Opening scene from the supplied textbook page.",
+              "learnerTamil": "வழங்கப்பட்ட பாடநூல் பக்கத்தின் தொடக்கக் காட்சி."
+            }
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "회사에서 시내까지 어떻게 가요?",
+                  "learnerTamil": "அலுவலகத்திலிருந்து நகர மையத்துக்கு எப்படி செல்வது?",
+                  "learnerEnglish": "How do I get to downtown from the office?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "버스로 가요.",
+                  "learnerTamil": "பேருந்தில் செல்லலாம்.",
+                  "learnerEnglish": "You can go by bus."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 161,
+      "title": {
+        "korean": "어휘 1 · 교통수단 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Transportation",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · போக்குவரத்து"
+      },
+      "image": "/images/chapter-12/source-pages/page-161.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "transport-modes-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "교통수단 관련 어휘",
+            "sourceEnglish": "Transportation",
+            "learnerTamil": "போக்குவரத்து தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 161,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch12-v001",
+            "ch12-v002",
+            "ch12-v003",
+            "ch12-v004",
+            "ch12-v005",
+            "ch12-v006",
+            "ch12-v007",
+            "ch12-v008",
+            "ch12-v009",
+            "ch12-v010",
+            "ch12-v011",
+            "ch12-v012"
+          ]
+        },
+        {
+          "id": "transport-places-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "learnerEnglish": "Transport places shown with the pictures",
+            "learnerTamil": "படங்களுடன் காட்டப்பட்ட போக்குவரத்து இடங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 161,
+            "verification": "verified",
+            "note": "Editorial grouping of five illustrated places; the printed page does not give this group a separate heading."
+          },
+          "vocabularyIds": [
+            "ch12-v013",
+            "ch12-v014",
+            "ch12-v015",
+            "ch12-v016",
+            "ch12-v017"
+          ]
+        },
+        {
+          "id": "travel-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Travel words printed in the vocabulary strip",
+            "learnerTamil": "சொற்களஞ்சியப் பட்டையில் அச்சிடப்பட்ட பயணத் தொடர்புச் சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 161,
+            "verification": "verified",
+            "note": "The six source words are presented together in a blue strip."
+          },
+          "vocabularyIds": [
+            "ch12-v018",
+            "ch12-v019",
+            "ch12-v020",
+            "ch12-v021",
+            "ch12-v022",
+            "ch12-v023"
+          ]
+        },
+        {
+          "id": "travel-picture-matching",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 161,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "transport-picture-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "promptItems": [
+                {
+                  "korean": "① 그림: KTX(고속 열차)",
+                  "learnerEnglish": "Picture 1: KTX high-speed train",
+                  "learnerTamil": "படம் 1: KTX அதிவேகத் தொடர்வண்டி"
+                },
+                {
+                  "korean": "② 그림: 시내버스",
+                  "learnerEnglish": "Picture 2: city bus",
+                  "learnerTamil": "படம் 2: நகரப் பேருந்து"
+                },
+                {
+                  "korean": "③ 그림: 비행기",
+                  "learnerEnglish": "Picture 3: airplane",
+                  "learnerTamil": "படம் 3: விமானம்"
+                },
+                {
+                  "korean": "④ 그림: 지하철",
+                  "learnerEnglish": "Picture 4: subway",
+                  "learnerTamil": "படம் 4: மெட்ரோ"
+                },
+                {
+                  "korean": "공항",
+                  "sourceEnglish": "airport",
+                  "learnerTamil": "விமான நிலையம்"
+                },
+                {
+                  "korean": "역",
+                  "sourceEnglish": "station",
+                  "learnerTamil": "நிலையம்"
+                },
+                {
+                  "korean": "정류장",
+                  "sourceEnglish": "stop",
+                  "learnerTamil": "நிறுத்தம்"
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The four source pictures and three printed place labels are left unmatched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 162,
+      "title": {
+        "korean": "문법 1 · (으)로(수단)",
+        "sourceEnglish": "GRAMMAR 1",
+        "learnerTamil": "இலக்கணம் 1 · (으)로 (வழிமுறை)",
+        "learnerEnglish": "(으)로 (means/method)"
+      },
+      "image": "/images/chapter-12/source-pages/page-162.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "means-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "(으)로(수단)",
+            "learnerTamil": "முறை அல்லது கருவியைக் குறிக்கும் (으)로",
+            "learnerEnglish": "(으)로 (means/method)"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 162,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘(으)로’는 명사와 결합하여 어떤 행위에 대한 수단이나 방법, 또는 사용되는 도구나 재료를 나타낸다.",
+              "sourceEnglish": "‘(으)로’ combines with nouns to show the means or method of an action, or the tool or material used.",
+              "learnerTamil": "ஒரு செயலுக்கான வழி அல்லது முறை, அல்லது பயன்படுத்தப்படும் கருவி/பொருளைக் குறிக்க ‘(으)로’ பெயர்ச்சொற்களுடன் சேர்கிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "받침 O → 으로 → 트럭으로",
+              "learnerEnglish": "A noun ending in a consonant (except ㄹ) takes 으로; example: 트럭으로.",
+              "learnerTamil": "ㄹ அல்லாத மெய்யில் முடியும் பெயர்ச்சொல்லுடன் 으로 சேர்க்கவும்; உதாரணம்: 트럭으로."
+            },
+            {
+              "korean": "받침 ×, 받침 ㄹ → 로 → 기차로, 지하철로",
+              "learnerEnglish": "A noun ending in a vowel or ㄹ takes 로; examples: 기차로, 지하철로.",
+              "learnerTamil": "உயிர் அல்லது ㄹ-இல் முடியும் பெயர்ச்சொல்லுடன் 로 சேர்க்கவும்; உதாரணம்: 기차로, 지하철로."
+            },
+            {
+              "korean": "여기까지 마을버스로 왔어요.",
+              "learnerTamil": "இங்கே வரை உள்ளூர்ப் பேருந்தில் வந்தேன்.",
+              "learnerEnglish": "I came here by local bus."
+            },
+            {
+              "korean": "회사에 지하철로 가요.",
+              "learnerTamil": "வேலைக்குச் செல்ல மெட்ரோவைப் பயன்படுத்துகிறேன்.",
+              "learnerEnglish": "I go to work by subway."
+            },
+            {
+              "korean": "가: 한국에서 중국까지 어떻게 갔어요? 나: 배로 갔어요.",
+              "learnerTamil": "அ: கொரியாவிலிருந்து சீனா வரை எப்படி சென்றீர்கள்? ஆ: கப்பலில் சென்றேன்.",
+              "learnerEnglish": "A: How did you go from Korea to China? B: I went by ship."
+            },
+            {
+              "korean": "보기: 회사에 어떻게 와요? 오토바이로 와요.",
+              "learnerTamil": "எடுத்துக்காட்டு: வேலைக்கு எப்படி வருகிறீர்கள்? மோட்டார் சைக்கிளில் வருகிறேன்.",
+              "learnerEnglish": "Example: How do you come to work? I come by motorcycle."
+            },
+            {
+              "korean": "보기: 서울에서 부산까지 KTX로 2시간 40분 걸려요.",
+              "learnerEnglish": "Example: It takes 2 hours and 40 minutes from Seoul to Busan by KTX.",
+              "learnerTamil": "எடுத்துக்காட்டு: சியோலிலிருந்து பூசான் வரை KTX-இல் 2 மணி 40 நிமிடங்கள் ஆகும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "means-complete-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "கொடுக்கப்பட்ட எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "questions": [
+                {
+                  "id": "means-q1-market",
+                  "prompt": {
+                    "korean": "(1) 가: 시장에 어떻게 가요?",
+                    "learnerEnglish": "A: How do I get to the market?",
+                    "learnerTamil": "அ: சந்தைக்கு எப்படி செல்வது?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: ____________________________.",
+                      "learnerEnglish": "B: ____________________________.",
+                      "learnerTamil": "ஆ: ____________________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "means-q2-home",
+                  "prompt": {
+                    "korean": "(2) 가: 집에 어떻게 와요?",
+                    "learnerEnglish": "A: How do you come home?",
+                    "learnerTamil": "அ: வீட்டுக்கு எப்படி வருகிறீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: ____________________________.",
+                      "learnerEnglish": "B: ____________________________.",
+                      "learnerTamil": "ஆ: ____________________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "means-q3-airport",
+                  "prompt": {
+                    "korean": "(3) 가: 공항에 어떻게 갔어요?",
+                    "learnerEnglish": "A: How did you go to the airport?",
+                    "learnerTamil": "அ: விமான நிலையத்துக்கு எப்படி சென்றீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: ____________________________.",
+                      "learnerEnglish": "B: ____________________________.",
+                      "learnerTamil": "ஆ: ____________________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "means-q4-korea",
+                  "prompt": {
+                    "korean": "(4) 가: 한국에 어떻게 왔어요?",
+                    "learnerEnglish": "A: How did you come to Korea?",
+                    "learnerTamil": "அ: கொரியாவுக்கு எப்படி வந்தீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: ____________________________.",
+                      "learnerEnglish": "B: ____________________________.",
+                      "learnerTamil": "ஆ: ____________________________."
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The four picture-cued response lines are blank, as in the supplied source."
+            },
+            {
+              "id": "means-write-travel-times",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+              },
+              "questions": [
+                {
+                  "id": "means-time-q1",
+                  "prompt": {
+                    "korean": "(1)",
+                    "learnerEnglish": "Picture 1",
+                    "learnerTamil": "படம் 1"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "회사 → 기숙사",
+                      "learnerEnglish": "Office to dormitory",
+                      "learnerTamil": "அலுவலகத்திலிருந்து விடுதி வரை"
+                    },
+                    {
+                      "korean": "자전거 · 15분",
+                      "learnerEnglish": "Bicycle · 15 minutes",
+                      "learnerTamil": "மிதிவண்டி · 15 நிமிடங்கள்"
+                    }
+                  ]
+                },
+                {
+                  "id": "means-time-q2",
+                  "prompt": {
+                    "korean": "(2)",
+                    "learnerEnglish": "Picture 2",
+                    "learnerTamil": "படம் 2"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한국 → 태국",
+                      "learnerEnglish": "Korea to Thailand",
+                      "learnerTamil": "கொரியாவிலிருந்து தாய்லாந்து வரை"
+                    },
+                    {
+                      "korean": "비행기 · 5시간 반",
+                      "learnerEnglish": "Airplane · 5 hours 30 minutes",
+                      "learnerTamil": "விமானம் · 5 மணி 30 நிமிடங்கள்"
+                    }
+                  ]
+                },
+                {
+                  "id": "means-time-q3",
+                  "prompt": {
+                    "korean": "(3)",
+                    "learnerEnglish": "Picture 3",
+                    "learnerTamil": "படம் 3"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "집 → 병원",
+                      "learnerEnglish": "Home to hospital",
+                      "learnerTamil": "வீட்டிலிருந்து மருத்துவமனை வரை"
+                    },
+                    {
+                      "korean": "택시 · 20분",
+                      "learnerEnglish": "Taxi · 20 minutes",
+                      "learnerTamil": "டாக்ஸி · 20 நிமிடங்கள்"
+                    }
+                  ]
+                },
+                {
+                  "id": "means-time-q4",
+                  "prompt": {
+                    "korean": "(4)",
+                    "learnerEnglish": "Picture 4",
+                    "learnerTamil": "படம் 4"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "회사 → 시내",
+                      "learnerEnglish": "Office to downtown",
+                      "learnerTamil": "அலுவலகத்திலிருந்து நகர மையம் வரை"
+                    },
+                    {
+                      "korean": "버스 · 30분",
+                      "learnerEnglish": "Bus · 30 minutes",
+                      "learnerTamil": "பேருந்து · 30 நிமிடங்கள்"
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The four writing prompts remain unanswered; the printed example is reproduced in the grammar block."
+            }
+          ]
+        },
+        {
+          "id": "location-range-tip",
+          "kind": "grammar",
+          "title": {
+            "korean": "~에서 ~까지",
+            "learnerEnglish": "Starting point and destination",
+            "learnerTamil": "தொடக்க இடமும் சேருமிடமும்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 162,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘~에서 ~까지’는 장소를 나타내는 명사와 결합하여 시작점과 종착점을 나타낸다.",
+              "sourceEnglish": "‘~에서 ~까지’ combines with nouns indicating places that show the starting point and destination.",
+              "learnerTamil": "தொடக்க இடத்தையும் சேருமிடத்தையும் குறிக்கும் இடப்பெயர்களுடன் ‘~에서 ~까지’ சேர்கிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 여기에서 약국까지 얼마나 걸려요?",
+              "learnerTamil": "அ: இங்கிருந்து மருந்தகம் வரை எவ்வளவு நேரம் ஆகும்?",
+              "learnerEnglish": "A: How long does it take from here to the pharmacy?"
+            },
+            {
+              "korean": "나: 15분쯤 걸려요.",
+              "learnerTamil": "ஆ: சுமார் 15 நிமிடங்கள் ஆகும்.",
+              "learnerEnglish": "B: It takes about 15 minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 163,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-12/source-pages/page-163.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "airport-route-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1 · 공항 가는 길",
+            "learnerTamil": "உரையாடல் 1 · விமான நிலையத்துக்குச் செல்லும் வழி",
+            "learnerEnglish": "Conversation 1 · Getting to the airport"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 163,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-12/conversation/airport-bus.webp",
+            "alt": "An airport limousine bus at a bus terminal.",
+            "width": 524,
+            "height": 458
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "내일 공항에 가야 돼요. 회사에서 공항까지 어떻게 가요?",
+                  "sourceEnglish": "I need to go to the airport tomorrow. How do I get to the airport from the office?",
+                  "learnerTamil": "நாளை விமான நிலையத்திற்குச் செல்ல வேண்டும். அலுவலகத்திலிருந்து விமான நிலையத்துக்கு எப்படி செல்வது?"
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "버스로 가요.",
+                  "sourceEnglish": "You can go by bus.",
+                  "learnerTamil": "பேருந்தில் செல்லலாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "몇 번 버스를 타야 돼요?",
+                  "sourceEnglish": "Which bus should I take?",
+                  "learnerTamil": "எந்த எண் பேருந்தில் ஏற வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "회사 앞 버스 정류장에서 100번 버스를 타세요.",
+                  "sourceEnglish": "Take bus number 100 at the bus stop in front of the office.",
+                  "learnerTamil": "அலுவலகத்தின் முன் உள்ள பேருந்து நிறுத்தத்தில் 100ஆம் எண் பேருந்தில் ஏறுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "공항까지 버스로 얼마나 걸려요?",
+                  "sourceEnglish": "How long does it take to get to the airport by bus?",
+                  "learnerTamil": "விமான நிலையம் வரை பேருந்தில் செல்ல எவ்வளவு நேரம் ஆகும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "1시간쯤 걸려요.",
+                  "sourceEnglish": "It takes about an hour.",
+                  "learnerTamil": "சுமார் ஒரு மணி நேரம் ஆகும்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 83,
+            "status": "unavailable",
+            "note": "The supplied PDF shows track 83 but includes no playable recording."
+          },
+          "activities": [
+            {
+              "id": "airport-route-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "questions": [
+                {
+                  "id": "airport-answer-q1",
+                  "prompt": {
+                    "korean": "마두 씨는 공항까지 어떻게 갈 거예요?",
+                    "sourceEnglish": "How will Madhu get to the airport?",
+                    "learnerTamil": "மது விமான நிலையத்துக்கு எப்படிச் செல்வார்?"
+                  }
+                },
+                {
+                  "id": "airport-answer-q2",
+                  "prompt": {
+                    "korean": "회사에서 공항까지 버스로 얼마나 걸려요?",
+                    "sourceEnglish": "How long does it take from the office to the airport by bus?",
+                    "learnerTamil": "அலுவலகத்திலிருந்து விமான நிலையம் வரை பேருந்தில் செல்ல எவ்வளவு நேரம் ஆகும்?"
+                  }
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "These source comprehension prompts are preserved without written answers."
+            }
+          ]
+        },
+        {
+          "id": "transport-practice-dialogue",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 163,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-12/conversation/bus-stop-speaking-pair.webp",
+            "alt": "Two people speak beside a bus stop.",
+            "width": 336,
+            "height": 303
+          },
+          "activities": [
+            {
+              "id": "travel-route-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்.",
+                "sourceEnglish": "Practice speaking using the provided expressions."
+              },
+              "promptItems": [
+                {
+                  "korean": "시내, 버스, 20분",
+                  "learnerEnglish": "Downtown · bus · 20 minutes",
+                  "learnerTamil": "நகர மையம் · பேருந்து · 20 நிமிடங்கள்"
+                },
+                {
+                  "korean": "우체국, 오토바이, 5분",
+                  "learnerEnglish": "Post office · motorcycle · 5 minutes",
+                  "learnerTamil": "அஞ்சலகம் · மோட்டார் சைக்கிள் · 5 நிமிடங்கள்"
+                }
+              ],
+              "answerKeyStatus": "not-provided"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 시내에 어떻게 가요?",
+              "learnerTamil": "அ: நகர மையத்துக்கு எப்படி செல்வது?",
+              "learnerEnglish": "A: How do I get to downtown?"
+            },
+            {
+              "korean": "나: 버스로 가요.",
+              "learnerTamil": "ஆ: பேருந்தில் செல்கிறேன்.",
+              "learnerEnglish": "B: I go by bus."
+            },
+            {
+              "korean": "가: 시내까지 버스로 얼마나 걸려요?",
+              "learnerTamil": "அ: நகர மையம் வரை பேருந்தில் செல்ல எவ்வளவு நேரம் ஆகும்?",
+              "learnerEnglish": "A: How long does it take to get downtown by bus?"
+            },
+            {
+              "korean": "나: 20분쯤 걸려요.",
+              "learnerTamil": "ஆ: சுமார் 20 நிமிடங்கள் ஆகும்.",
+              "learnerEnglish": "B: It takes about 20 minutes."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-ㄷㄸㅌ",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㄷ, ㄸ, ㅌ",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · ㄷ, ㄸ, ㅌ",
+            "learnerEnglish": "ㄷ, ㄸ, ㅌ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 163,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄷ, ㄸ, ㅌ’는 치조 파열음이다. ‘ㄸ’는 공기의 세기가 가장 약한 자음이고, ‘ㅌ’는 공기의 세기가 가장 센 자음이다. ‘ㄷ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+              "sourceEnglish": "‘ㄷ, ㄸ, ㅌ’ are alveolar plosive consonants. ‘ㄸ’ is pronounced with the weakest aspiration, ‘ㅌ’ with the strongest, and ‘ㄷ’ with moderate aspiration.",
+              "learnerTamil": "ㄷ, ㄸ, ㅌ ஆகியவை பல்-ஈறு வெடிப்பொலிகள். அச்சிடப்பட்ட விளக்கத்தின்படி, ㄸ-இல் காற்று வெளிப்பாடு குறைவாகவும், ㅌ-இல் அதிகமாகவும், ㄷ-இல் இடைநிலையாகவும் இருக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 다, 따, 타 : 도, 또, 토",
+              "learnerTamil": "(1) த, த்த, தா · தொ, த்தொ, தோ என ஒலிகளை ஒப்பிட்டுப் பயிற்சி செய்யுங்கள்.",
+              "learnerEnglish": "(1) da, tta, ta · do, tto, to"
+            },
+            {
+              "korean": "(2) 다리, 또래, 타조",
+              "learnerTamil": "(2) 다리, 또래, 타조 ஆகிய சொற்களை ஒலித்துப் பயிற்சி செய்யுங்கள்.",
+              "learnerEnglish": "(2) leg/bridge · peer · ostrich (pronunciation examples)"
+            }
+          ],
+          "audio": {
+            "track": 84,
+            "status": "unavailable",
+            "note": "The supplied PDF shows track 84 but includes no playable pronunciation recording."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 164,
+      "title": {
+        "korean": "어휘 2 · 이동 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Movement",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · நகர்வு"
+      },
+      "image": "/images/chapter-12/source-pages/page-164.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "movement-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "이동 관련 어휘",
+            "sourceEnglish": "Movement",
+            "learnerTamil": "நகர்வு தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 164,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch12-v024",
+            "ch12-v025",
+            "ch12-v026",
+            "ch12-v027",
+            "ch12-v028",
+            "ch12-v029",
+            "ch12-v030",
+            "ch12-v031",
+            "ch12-v032",
+            "ch12-v033",
+            "ch12-v034",
+            "ch12-v035"
+          ]
+        },
+        {
+          "id": "movement-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words printed with the movement pictures",
+            "learnerTamil": "நகர்வு படங்களுடன் அச்சிடப்பட்ட தொடர்புச் சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 164,
+            "verification": "verified",
+            "note": "Editorial label for the four unillustrated words printed in the source strip."
+          },
+          "vocabularyIds": [
+            "ch12-v036",
+            "ch12-v037",
+            "ch12-v038",
+            "ch12-v039"
+          ]
+        },
+        {
+          "id": "movement-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 164,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 공원에 어떻게 가요?",
+              "learnerTamil": "அ: பூங்காவுக்கு எப்படி செல்வது?",
+              "learnerEnglish": "A: How do I get to the park?"
+            },
+            {
+              "korean": "나: 걸어가요.",
+              "learnerTamil": "ஆ: நடந்து செல்கிறேன்.",
+              "learnerEnglish": "B: I go on foot."
+            }
+          ],
+          "activities": [
+            {
+              "id": "movement-complete-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+              },
+              "questions": [
+                {
+                  "id": "movement-q1-work",
+                  "prompt": {
+                    "korean": "(1) 가: 회사에 어떻게 와요?",
+                    "learnerEnglish": "A: How do you come to work?",
+                    "learnerTamil": "அ: வேலைக்கு எப்படி வருகிறீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: 버스를 _____________________.",
+                      "learnerEnglish": "B: __________________ by bus.",
+                      "learnerTamil": "ஆ: பேருந்தில் _____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "movement-q2-jeju",
+                  "prompt": {
+                    "korean": "(2) 가: 제주도까지 어떻게 갔어요?",
+                    "learnerEnglish": "A: How did you go to Jeju Island?",
+                    "learnerTamil": "அ: ஜெஜு தீவுக்கு எப்படி சென்றீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: 비행기를 _____________________.",
+                      "learnerEnglish": "B: __________________ by airplane.",
+                      "learnerTamil": "ஆ: விமானத்தில் _____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "movement-q3-here",
+                  "prompt": {
+                    "korean": "(3) 가: 여기에 어떻게 왔어요?",
+                    "learnerEnglish": "A: How did you come here?",
+                    "learnerTamil": "அ: இங்கே எப்படி வந்தீர்கள்?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: ____________________________.",
+                      "learnerEnglish": "B: ____________________________.",
+                      "learnerTamil": "ஆ: ____________________________."
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The three picture-cued conversation responses remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 165,
+      "title": {
+        "korean": "문법 2 · -아/어서(이유)",
+        "sourceEnglish": "GRAMMAR 2",
+        "learnerTamil": "இலக்கணம் 2 · -아/어서 (காரணம்)",
+        "learnerEnglish": "-아/어서 (reason)"
+      },
+      "image": "/images/chapter-12/source-pages/page-165.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "reason-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어서(이유)",
+            "learnerTamil": "காரணத்தைக் குறிக்கும் -아/어서",
+            "learnerEnglish": "-아/어서 (reason)"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 165,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어서’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 이유가 됨을 나타낸다.",
+              "sourceEnglish": "‘-아/어서’ is attached to verbs and adjectives to show that the preceding content is the reason for the following content.",
+              "learnerTamil": "முன்னதாக வரும் செயல் அல்லது நிலை, அடுத்ததற்கான காரணம் என்பதைச் சொல்ல -아/어서 வினைச்சொல் அல்லது பெயரடையுடன் சேர்கிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "ㅏ, ㅗ → -아서 · 싸다 → 싸서",
+              "learnerEnglish": "With ㅏ or ㅗ, use -아서; 싸다 becomes 싸서.",
+              "learnerTamil": "ㅏ அல்லது ㅗ வந்தால் -아서 சேர்க்கவும்; 싸다 → 싸서."
+            },
+            {
+              "korean": "그 밖의 모음 → -어서 · 읽다 → 읽어서",
+              "learnerEnglish": "With other vowels, use -어서; 읽다 becomes 읽어서.",
+              "learnerTamil": "மற்ற உயிர்களுக்கு -어서 சேர்க்கவும்; 읽다 → 읽어서."
+            },
+            {
+              "korean": "-하다 → -해서 · 청소하다 → 청소해서",
+              "learnerEnglish": "-하다 verbs change to -해서; 청소하다 becomes 청소해서.",
+              "learnerTamil": "-하다 வினைச்சொற்கள் -해서 ஆகும்; 청소하다 → 청소해서."
+            },
+            {
+              "korean": "비가 와서 우산을 샀어요.",
+              "learnerTamil": "மழை பெய்ததால் குடை வாங்கினேன்.",
+              "learnerEnglish": "It rained, so I bought an umbrella."
+            },
+            {
+              "korean": "할머니께서 편찮으셔서 병원에 모시고 갔어요.",
+              "learnerTamil": "பாட்டிக்கு உடல்நலம் சரியில்லாததால் அவரை மருத்துவமனைக்கு அழைத்துச் சென்றேன்.",
+              "learnerEnglish": "My grandmother was unwell, so I took her to the hospital."
+            },
+            {
+              "korean": "과일이 싱싱해서 몇 개 샀어요.",
+              "learnerTamil": "பழங்கள் புதியதாக இருந்ததால் சிலவற்றை வாங்கினேன்.",
+              "learnerEnglish": "The fruit was fresh, so I bought some."
+            },
+            {
+              "korean": "보기: 회사가 멀어서 차를 타고 가야 합니다.",
+              "learnerTamil": "எடுத்துக்காட்டு: அலுவலகம் தொலைவில் இருப்பதால் காரில் செல்ல வேண்டும்.",
+              "learnerEnglish": "Example: The office is far, so I have to go by car."
+            },
+            {
+              "korean": "보기: 가: 왜 자전거를 타고 가요? 나: 날씨가 좋아서 자전거를 타고 가요.",
+              "learnerTamil": "எடுத்துக்காட்டு: அ: ஏன் மிதிவண்டியில் செல்கிறீர்கள்? ஆ: வானிலை நன்றாக இருப்பதால் மிதிவண்டியில் செல்கிறேன்.",
+              "learnerEnglish": "Example: A: Why are you going by bicycle? B: I am going by bicycle because the weather is nice."
+            }
+          ],
+          "activities": [
+            {
+              "id": "reason-complete-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொற்களைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "promptItems": [
+                {
+                  "korean": "멀다 · 좋다 · 비싸다 · 친절하다 · 좋아하다",
+                  "learnerEnglish": "far · good · expensive · kind · like",
+                  "learnerTamil": "தொலைவு · நல்ல · விலையுயர்ந்த · அன்பான · விரும்பு"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "reason-q1-coffee",
+                  "prompt": {
+                    "korean": "(1) 저는 커피를 __________ 매일 마십니다.",
+                    "learnerEnglish": "(1) I __________ coffee, so I drink it every day.",
+                    "learnerTamil": "(1) நான் காபியை __________ தினமும் குடிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "reason-q2-weather",
+                  "prompt": {
+                    "korean": "(2) 날씨가 __________ 집까지 걸어갔습니다.",
+                    "learnerEnglish": "(2) The weather was __________, so I walked home.",
+                    "learnerTamil": "(2) வானிலை __________ இருந்ததால் வீட்டுக்கு நடந்து சென்றேன்."
+                  }
+                },
+                {
+                  "id": "reason-q3-watermelon",
+                  "prompt": {
+                    "korean": "(3) 수박이 너무 __________ 사지 않았습니다.",
+                    "learnerEnglish": "(3) The watermelon was too __________, so I did not buy it.",
+                    "learnerTamil": "(3) தர்பூசணி மிகவும் __________ இருந்ததால் வாங்கவில்லை."
+                  }
+                },
+                {
+                  "id": "reason-q4-dara",
+                  "prompt": {
+                    "korean": "(4) 다라 씨는 __________ 사람들이 다라 씨를 좋아합니다.",
+                    "learnerEnglish": "(4) People like Dara because she is __________.",
+                    "learnerTamil": "(4) தாரா __________ இருப்பதால் மக்கள் அவரை விரும்புகிறார்கள்."
+                  }
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The printed word bank and four blanks are preserved; no choices are inserted."
+            },
+            {
+              "id": "reason-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொற்களைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "promptItems": [
+                {
+                  "korean": "값이 싸다",
+                  "learnerEnglish": "prices are cheap",
+                  "learnerTamil": "விலை மலிவாக இருக்கிறது"
+                },
+                {
+                  "korean": "날씨가 덥다",
+                  "learnerEnglish": "the weather is hot",
+                  "learnerTamil": "வானிலை வெப்பமாக இருக்கிறது"
+                },
+                {
+                  "korean": "차가 막히다",
+                  "learnerEnglish": "there is a traffic jam",
+                  "learnerTamil": "வாகன நெரிசல் இருக்கிறது"
+                },
+                {
+                  "korean": "날씨가 좋다",
+                  "learnerEnglish": "the weather is nice",
+                  "learnerTamil": "வானிலை நன்றாக இருக்கிறது"
+                },
+                {
+                  "korean": "회사에 늦다",
+                  "learnerEnglish": "be late to work",
+                  "learnerTamil": "வேலைக்கு தாமதமாக வருதல்"
+                },
+                {
+                  "korean": "집이 가깝다",
+                  "learnerEnglish": "home is close",
+                  "learnerTamil": "வீடு அருகில் இருக்கிறது"
+                },
+                {
+                  "korean": "음식이 맛있다",
+                  "learnerEnglish": "the food is delicious",
+                  "learnerTamil": "உணவு சுவையாக இருக்கிறது"
+                },
+                {
+                  "korean": "비가 많이 오다",
+                  "learnerEnglish": "it rains a lot",
+                  "learnerTamil": "மழை அதிகமாகப் பெய்கிறது"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "reason-speaking-q1-subway",
+                  "prompt": {
+                    "korean": "(1) 왜 지하철을 타고 왔어요?",
+                    "learnerEnglish": "(1) Why did you come by subway?",
+                    "learnerTamil": "(1) ஏன் மெட்ரோவில் வந்தீர்கள்?"
+                  }
+                },
+                {
+                  "id": "reason-speaking-q2-restaurant",
+                  "prompt": {
+                    "korean": "(2) 왜 저 식당에는 사람이 많아요?",
+                    "learnerEnglish": "(2) Why are there many people at that restaurant?",
+                    "learnerTamil": "(2) அந்த உணவகத்தில் ஏன் நிறைய பேர் இருக்கிறார்கள்?"
+                  }
+                },
+                {
+                  "id": "reason-speaking-q3-summer",
+                  "prompt": {
+                    "korean": "(3) 왜 여름을 안 좋아해요?",
+                    "learnerEnglish": "(3) Why do you not like summer?",
+                    "learnerTamil": "(3) கோடைக்காலத்தை ஏன் விரும்பவில்லை?"
+                  }
+                },
+                {
+                  "id": "reason-speaking-q4-outdoor",
+                  "prompt": {
+                    "korean": "(4) 왜 오늘은 밖에서 운동을 안 해요?",
+                    "learnerEnglish": "(4) Why are you not exercising outside today?",
+                    "learnerTamil": "(4) இன்று ஏன் வெளியே உடற்பயிற்சி செய்யவில்லை?"
+                  }
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The four source questions are open speaking prompts; no sample answers are added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 166,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-12/source-pages/page-166.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "rush-hour-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 166,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-12/conversation/rush-hour-dialogue.webp",
+            "alt": "Agung and Zahara meet beside a bus stop.",
+            "width": 525,
+            "height": 458
+          },
+          "dialogue": [
+            {
+              "speaker": "아공",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "늦어서 미안해요. 퇴근 시간이라서 차가 조금 막혔어요.",
+                  "sourceEnglish": "Sorry for being late. The traffic was a bit heavy because it was rush hour.",
+                  "learnerTamil": "தாமதமானதற்கு மன்னிக்கவும். வேலை முடியும் நேரம் என்பதால் போக்குவரத்து சற்றே நெரிசலாக இருந்தது."
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "괜찮아요. 여기까지 버스를 타고 왔어요?",
+                  "sourceEnglish": "It’s okay. Did you come here by bus?",
+                  "learnerTamil": "பரவாயில்லை. இங்கே வரை பேருந்தில் வந்தீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아공",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네. 자하라 씨는 어떻게 왔어요?",
+                  "sourceEnglish": "Yes. How did you come, Zahara?",
+                  "learnerTamil": "ஆம். ஜஹாரா, நீங்கள் எப்படி வந்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "저는 회사가 가까워서 걸어왔어요.",
+                  "sourceEnglish": "My workplace is close, so I walked.",
+                  "learnerTamil": "என் அலுவலகம் அருகில் இருப்பதால் நடந்து வந்தேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "아공",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "회사에서 얼마나 걸렸어요?",
+                  "sourceEnglish": "How long did it take from work?",
+                  "learnerTamil": "அலுவலகத்திலிருந்து வர எவ்வளவு நேரம் ஆனது?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "20분쯤 걸렸어요.",
+                  "sourceEnglish": "It took about 20 minutes.",
+                  "learnerTamil": "சுமார் 20 நிமிடங்கள் ஆனது."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 85,
+            "status": "unavailable",
+            "note": "The supplied PDF shows track 85 but includes no playable recording."
+          },
+          "activities": [
+            {
+              "id": "rush-hour-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "questions": [
+                {
+                  "id": "rush-hour-answer-q1",
+                  "prompt": {
+                    "korean": "아공 씨는 왜 약속 시간에 늦었어요?",
+                    "sourceEnglish": "Why was Agung late for the appointment?",
+                    "learnerTamil": "அகுங் ஏன் சந்திப்பு நேரத்துக்குத் தாமதமாக வந்தார்?"
+                  }
+                },
+                {
+                  "id": "rush-hour-answer-q2",
+                  "prompt": {
+                    "korean": "자하라 씨는 시내까지 어떻게 왔어요?",
+                    "sourceEnglish": "How did Zahara get to downtown?",
+                    "learnerTamil": "ஜஹாரா நகர மையத்துக்கு எப்படி வந்தார்?"
+                  }
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The source comprehension questions are left unanswered."
+            }
+          ]
+        },
+        {
+          "id": "transport-reason-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்.",
+            "sourceEnglish": "Practice speaking using the provided expressions."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 166,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-12/conversation/taxi-dialogue.webp",
+            "alt": "A person hails a yellow taxi.",
+            "width": 338,
+            "height": 305
+          },
+          "activities": [
+            {
+              "id": "transport-reason-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்.",
+                "sourceEnglish": "Practice speaking using the provided expressions."
+              },
+              "promptItems": [
+                {
+                  "korean": "택시를 타고 오다 · 회사에 늦다",
+                  "learnerEnglish": "come by taxi · be late to work",
+                  "learnerTamil": "டாக்ஸியில் வருதல் · வேலைக்கு தாமதமாக வருதல்"
+                },
+                {
+                  "korean": "지하철을 타고 오다 · 날씨가 너무 좋다",
+                  "learnerEnglish": "come by subway · the weather is very nice",
+                  "learnerTamil": "மெட்ரோவில் வருதல் · வானிலை மிகவும் நன்றாக இருக்கிறது"
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The first expression set is accompanied by the following completed textbook example; the second set remains a learner prompt."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 오늘도 회사에 걸어왔어요?",
+              "learnerTamil": "அ: இன்றும் வேலைக்கு நடந்து வந்தீர்களா?",
+              "learnerEnglish": "A: Did you walk to work today too?"
+            },
+            {
+              "korean": "나: 아니요, 택시를 타고 왔어요.",
+              "learnerTamil": "ஆ: இல்லை, டாக்ஸியில் வந்தேன்.",
+              "learnerEnglish": "B: No, I came by taxi."
+            },
+            {
+              "korean": "가: 왜 택시를 타고 왔어요?",
+              "learnerTamil": "அ: ஏன் டாக்ஸியில் வந்தீர்கள்?",
+              "learnerEnglish": "A: Why did you come by taxi?"
+            },
+            {
+              "korean": "나: 회사에 늦어서 택시로 왔어요.",
+              "learnerTamil": "ஆ: வேலைக்கு தாமதமானதால் டாக்ஸியில் வந்தேன்.",
+              "learnerEnglish": "B: I was late to work, so I came by taxi."
+            }
+          ]
+        },
+        {
+          "id": "slow-speech-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "좀 천천히 말씀해 주세요.",
+            "sourceEnglish": "Please speak slowly.",
+            "learnerTamil": "தயவுசெய்து கொஞ்சம் மெதுவாகப் பேசுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 166,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 천오백 원이에요.",
+              "sourceEnglish": "A: It’s 1,500 won.",
+              "learnerTamil": "அ: இது 1,500 வோன்."
+            },
+            {
+              "korean": "나: 죄송하지만 좀 천천히 말씀해 주세요.",
+              "sourceEnglish": "B: I’m sorry, but please speak slowly.",
+              "learnerTamil": "ஆ: மன்னிக்கவும், தயவுசெய்து கொஞ்சம் மெதுவாகப் பேசுங்கள்."
+            }
+          ],
+          "audio": {
+            "track": 86,
+            "status": "unavailable",
+            "note": "The supplied PDF shows track 86 but includes no playable recording."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 167,
+      "title": {
+        "korean": "문화와 정보 · 한국의 대중교통",
+        "sourceEnglish": "CULTURE & INFORMATION · Public Transportation in Korea",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரியாவின் பொதுப் போக்குவரத்து"
+      },
+      "image": "/images/chapter-12/source-pages/page-167.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "public-transportation-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 대중교통",
+            "sourceEnglish": "Public Transportation in Korea",
+            "learnerTamil": "கொரியாவின் பொதுப் போக்குவரத்து"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 167,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-12/culture/public-transportation.webp",
+            "alt": "Three source photographs show intercity coach buses, a KTX train, and a taxi.",
+            "width": 993,
+            "height": 230,
+            "caption": {
+              "learnerEnglish": "Source photographs printed above the culture reading.",
+              "learnerTamil": "கலாசாரப் பகுதியின் மேல் அச்சிடப்பட்ட மூலப் புகைப்படங்கள்."
+            }
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 대중교통이 잘 발달되어 있는 나라입니다. 대중교통을 이용하여 가까운 곳뿐만 아니라 먼 곳으로도 편리하게 이동할 수 있습니다.",
+              "sourceEnglish": "Korea has a well-developed public transportation system. It is convenient to travel not only to places nearby but also to places far away using public transportation.",
+              "learnerTamil": "கொரியாவில் பொதுப் போக்குவரத்து நன்கு வளர்ந்துள்ளது. பொதுப் போக்குவரத்தைப் பயன்படுத்தி அருகிலுள்ள இடங்களுக்கும் தொலைவான இடங்களுக்கும் வசதியாகச் செல்லலாம்."
+            },
+            {
+              "korean": "도시 간 이동에 가장 널리 이용되는 교통수단은 고속버스입니다. 서울이나 부산 등의 대도시와 중소도시를 연결하는 노선들이 많이 있으며, 주요 노선들은 심야 시간에도 운행됩니다. 가까운 도시 간의 짧은 거리를 이동할 때는 시외버스를 이용하면 됩니다. 그리고 도시 내에서는 시내버스를 이용하면 도시 곳곳을 쉽게 갈 수 있습니다.",
+              "sourceEnglish": "The most widely used transportation for intercity travel is the express bus. There are many routes connecting major cities like Seoul and Busan to smaller cities, and major routes also operate during late night hours. For short distances between nearby cities, you can use an intercity bus. Within cities, you can easily get around using city buses.",
+              "learnerTamil": "நகரங்களுக்கு இடையிலான பயணத்தில் மிகப் பரவலாகப் பயன்படுத்தப்படும் போக்குவரத்து விரைவுப் பேருந்து. சியோல், பூசான் போன்ற பெருநகரங்களையும் சிறிய நகரங்களையும் இணைக்கும் பல வழித்தடங்கள் உள்ளன; முக்கிய வழித்தடங்கள் நள்ளிரவிலும் இயங்குகின்றன. அருகிலுள்ள நகரங்களுக்கு இடையே குறுகிய தூரம் செல்ல நகரங்களுக்கு இடையிலான பேருந்தைப் பயன்படுத்தலாம். நகரத்துக்குள் நகரப் பேருந்தில் பல இடங்களுக்கு எளிதாகச் செல்லலாம்."
+            },
+            {
+              "korean": "주요 대도시에는 기차역이 있어 철도를 이용한 도시 간 이동도 가능합니다. 열차에는 KTX, SRT와 같은 고속 열차와 새마을호, 무궁화호 등과 같은 일반 열차가 있습니다. 고속 열차는 요금이 좀 비싸지만 빠르고 편리합니다. 서울에서부터 한국의 최남단 도시인 부산까지 2시간 반쯤 걸립니다. 고속버스나 기차 등 장거리 대중교통을 이용할 때는 인터넷이나 모바일 앱을 통해 표를 예매하는 것이 좋습니다.",
+              "sourceEnglish": "There are train stations in major cities, making it possible to travel between cities by rail. There are highspeed trains like KTX and SRT, as well as normal trains like Saemaeul and Mugunghwa. Highspeed trains are more expensive but fast and convenient. It takes about 2.5 hours from Seoul to Busan, the southernmost city in Korea. When using long-distance public transportation like express buses or trains, it is better to book tickets online or via mobile apps.",
+              "learnerTamil": "முக்கியப் பெருநகரங்களில் தொடர்வண்டி நிலையங்கள் உள்ளதால் ரயில் வழியாக நகரங்களுக்கு இடையே பயணிக்கலாம். KTX, SRT போன்ற அதிவேக ரயில்களும், சேமுல், முகுங்க்வா போன்ற சாதாரண ரயில்களும் உள்ளன. அதிவேக ரயில்கள் கட்டணத்தில் சற்றே அதிகமானவை என்றாலும் வேகமாகவும் வசதியாகவும் இருக்கும். சியோலிலிருந்து கொரியாவின் தென்முனை நகரமான பூசான் வரை சுமார் இரண்டரை மணி நேரம் ஆகும். விரைவுப் பேருந்து அல்லது ரயில் போன்ற நீண்டதூரப் போக்குவரத்தைப் பயன்படுத்தும்போது இணையம் அல்லது கைப்பேசி செயலி மூலம் பயணச்சீட்டுகளை முன்பதிவு செய்வது நல்லது."
+            },
+            {
+              "korean": "서울, 부산, 대구, 대전, 광주 등과 같은 대도시에는 지하철이 있습니다. 지하철을 이용하면 도시 안에서는 빨리 이동할 수 있습니다.",
+              "sourceEnglish": "Cities like Seoul, Busan, Daegu, Daejeon, and Gwangju have subway systems. Subways are a quick way to travel within the city.",
+              "learnerTamil": "சியோல், பூசான், டேகு, டேஜியோன், குவாங்ஜு போன்ற பெருநகரங்களில் மெட்ரோ உள்ளது. நகருக்குள் விரைவாகச் செல்ல மெட்ரோ உதவுகிறது."
+            },
+            {
+              "korean": "택시는 24시간 이용할 수 있는 편리한 교통수단입니다. 손을 들어 지나가는 빈 택시를 잡을 수도 있지만 모바일 앱을 통해 편리하게 택시를 부를 수도 있습니다.",
+              "sourceEnglish": "Taxis are a convenient transportation method available 24 hours a day. You can hail an empty taxi on the street or conveniently call a taxi via a mobile app.",
+              "learnerTamil": "டாக்ஸி 24 மணி நேரமும் கிடைக்கும் வசதியான போக்குவரத்து. சாலையில் செல்லும் காலியான டாக்ஸியை கைகாட்டி நிறுத்தலாம்; கைப்பேசி செயலி மூலமாகவும் எளிதாக டாக்ஸியை அழைக்கலாம்."
+            }
+          ]
+        },
+        {
+          "id": "transport-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 167,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "교통수단과 관련된 어휘들을 말할 수 있다.",
+              "sourceEnglish": "I can use vocabulary related to transportation.",
+              "learnerTamil": "போக்குவரத்து தொடர்பான சொற்களைப் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "대중교통 이용에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about using public transportation.",
+              "learnerTamil": "பொதுப் போக்குவரத்தைப் பயன்படுத்துவது பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "행동의 이유를 말할 수 있다.",
+              "sourceEnglish": "I can express the reason for an action.",
+              "learnerTamil": "ஒரு செயலுக்கான காரணத்தைச் சொல்ல முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 168,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-12/source-pages/page-168.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 168,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-picture-identification",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "பின்வரும் உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the picture related to the following."
+              },
+              "questions": [
+                {
+                  "id": "reading-q1-bus",
+                  "prompt": {
+                    "korean": "버스입니다.",
+                    "learnerTamil": "இது ஒரு பேருந்து.",
+                    "learnerEnglish": "It is a bus."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 그림: 택시",
+                        "learnerEnglish": "Picture 1: taxi",
+                        "learnerTamil": "படம் 1: டாக்ஸி"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 그림: 비행기",
+                        "learnerEnglish": "Picture 2: airplane",
+                        "learnerTamil": "படம் 2: விமானம்"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 그림: 버스",
+                        "learnerEnglish": "Picture 3: bus",
+                        "learnerTamil": "படம் 3: பேருந்து"
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 그림: 배",
+                        "learnerEnglish": "Picture 4: ship",
+                        "learnerTamil": "படம் 4: கப்பல்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "Four source picture choices are described for accessibility; no choice is selected."
+            },
+            {
+              "id": "reading-reason-form",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 것을 고르십시오.",
+                "learnerTamil": "கீழ்க்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the sentence with the correctly underlined part."
+              },
+              "questions": [
+                {
+                  "id": "reading-q2-underlined-form",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "Question 2",
+                    "learnerTamil": "கேள்வி 2"
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 집이 가까서 걸어왔어요.",
+                        "learnerEnglish": "① I walked because my home is close.",
+                        "learnerTamil": "① வீடு அருகில் இருந்ததால் நடந்து வந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 오늘 피곤해서 일찍 잤어요.",
+                        "learnerEnglish": "② I went to bed early because I was tired today.",
+                        "learnerTamil": "② இன்று சோர்வாக இருந்ததால் சீக்கிரம் தூங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 친구를 만나아서 즐거웠어요.",
+                        "learnerEnglish": "③ I had fun because I met a friend.",
+                        "learnerTamil": "③ நண்பரைச் சந்தித்ததால் மகிழ்ச்சியாக இருந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 눈이 많이 와서 차가 막혔어요.",
+                        "learnerEnglish": "④ It snowed a lot, so there was a traffic jam.",
+                        "learnerTamil": "④ அதிகமாகப் பனி பெய்ததால் போக்குவரத்து நெரிசல் ஏற்பட்டது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "Printed underlines are represented as plain text; the option list is not marked."
+            },
+            {
+              "id": "reading-fill-distance",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Choose the most appropriate word for the blank."
+              },
+              "questions": [
+                {
+                  "id": "reading-q3-distance",
+                  "prompt": {
+                    "korean": "회사가 집에서 아주 __________. 그래서 저는 매일 걸어서 출근합니다.",
+                    "learnerTamil": "அலுவலகம் வீட்டிலிருந்து மிகவும் __________. அதனால் நான் தினமும் நடந்து வேலைக்குச் செல்கிறேன்.",
+                    "learnerEnglish": "The office is very __________ from my home. So I walk to work every day."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 바쁩니다",
+                        "learnerEnglish": "① busy",
+                        "learnerTamil": "① வேலையாக இருக்கிறது"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 가깝습니다",
+                        "learnerEnglish": "② close",
+                        "learnerTamil": "② அருகில் இருக்கிறது"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 멋있습니다",
+                        "learnerEnglish": "③ stylish",
+                        "learnerTamil": "③ அழகாக இருக்கிறது"
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 괜찮습니다",
+                        "learnerEnglish": "④ fine",
+                        "learnerTamil": "④ பரவாயில்லை"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided"
+            },
+            {
+              "id": "reading-ticket-details",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerTamil": "பின்வரும் தகவலைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Read the following and choose the statement that matches."
+              },
+              "questions": [
+                {
+                  "id": "reading-q4-train-ticket",
+                  "prompt": {
+                    "korean": "4. 다음 열차 승차권을 읽으십시오.",
+                    "learnerEnglish": "4. Read the train ticket.",
+                    "learnerTamil": "4. தொடர்வண்டிப் பயணச்சீட்டைப் படிக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "열차 승차권",
+                      "learnerTamil": "தொடர்வண்டிப் பயணச்சீட்டு",
+                      "learnerEnglish": "Train ticket"
+                    },
+                    {
+                      "korean": "승차 일자: 2025년 7월 8일(화)",
+                      "learnerTamil": "பயண நாள்: 2025 ஜூலை 8, செவ்வாய்க்கிழமை",
+                      "learnerEnglish": "Date of travel: Tuesday, July 8, 2025"
+                    },
+                    {
+                      "korean": "서울 11:50 → 부산 14:30",
+                      "learnerTamil": "சியோல் 11:50 → பூசான் 14:30",
+                      "learnerEnglish": "Seoul 11:50 → Busan 14:30"
+                    },
+                    {
+                      "korean": "열차 정보: KTX 123",
+                      "learnerTamil": "ரயில்: KTX 123",
+                      "learnerEnglish": "Train: KTX 123"
+                    },
+                    {
+                      "korean": "호차 번호: 5호차 · 좌석 번호: 7A",
+                      "learnerTamil": "பெட்டி எண்: 5 · இருக்கை: 7A",
+                      "learnerEnglish": "Car number: 5 · Seat: 7A"
+                    },
+                    {
+                      "korean": "타는 곳 번호는 역에서 확인하시기 바랍니다.",
+                      "learnerTamil": "ஏறும் நடைமேடை எண்ணை நிலையத்தில் சரிபார்க்கவும்.",
+                      "learnerEnglish": "Please check the boarding platform number at the station."
+                    },
+                    {
+                      "korean": "승차 요금: 59,800원",
+                      "learnerTamil": "கட்டணம்: 59,800 வோன்",
+                      "learnerEnglish": "Fare: 59,800 won"
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 기차 타는 곳은 5번입니다.",
+                        "learnerEnglish": "① The train boarding place is number 5.",
+                        "learnerTamil": "① ரயிலில் ஏறும் இடம் எண் 5."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 화요일에 부산으로 가는 기차입니다.",
+                        "learnerEnglish": "② This is a train to Busan on Tuesday.",
+                        "learnerTamil": "② இது செவ்வாய்க்கிழமை பூசானுக்குச் செல்லும் ரயில்."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 기차는 오후 2시 30분에 출발합니다.",
+                        "learnerEnglish": "③ The train departs at 2:30 p.m.",
+                        "learnerTamil": "③ ரயில் பிற்பகல் 2:30 மணிக்குப் புறப்படுகிறது."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 기차표의 가격은 육만 원이 넘습니다.",
+                        "learnerEnglish": "④ The ticket costs more than 60,000 won.",
+                        "learnerTamil": "④ பயணச்சீட்டின் விலை 60,000 வோனை விட அதிகம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The ticket details and four printed statements are transcribed; no statement is chosen."
+            },
+            {
+              "id": "reading-public-transport-text",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerTamil": "பின்வரும் உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Read the following and choose the statement that matches."
+              },
+              "questions": [
+                {
+                  "id": "reading-q5-rail",
+                  "prompt": {
+                    "korean": "한국에는 KTX, SRT와 같은 고속 열차와 새마을호, 무궁화호 등과 같은 일반 열차가 있습니다. 고속 열차는 요금이 좀 비싸지만 일반 열차보다 빠르고 편리합니다. 서울에서부터 한국의 최남단 도시인 부산까지 2시간 반쯤 걸립니다. 기차를 이용할 때는 인터넷이나 모바일 앱을 통해 표를 예매할 수 있습니다.",
+                    "learnerTamil": "கொரியாவில் KTX, SRT போன்ற அதிவேக ரயில்களும், சேமுல், முகுங்க்வா போன்ற சாதாரண ரயில்களும் உள்ளன. அதிவேக ரயில்கள் சற்றே விலை அதிகமானவை; ஆனால் சாதாரண ரயில்களை விட வேகமாகவும் வசதியாகவும் இருக்கும். சியோலிலிருந்து கொரியாவின் தென்முனை நகரமான பூசான் வரை சுமார் இரண்டரை மணி நேரம் ஆகும். ரயிலில் பயணிக்கும்போது இணையம் அல்லது கைப்பேசி செயலி மூலம் பயணச்சீட்டுகளை முன்பதிவு செய்யலாம்.",
+                    "learnerEnglish": "Korea has high-speed trains such as KTX and SRT, and regular trains such as Saemaeul and Mugunghwa. High-speed trains cost a little more but are faster and more convenient than regular trains. It takes about two and a half hours from Seoul to Busan, Korea’s southernmost city. Train tickets can be booked online or through a mobile app."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 새마을호의 요금은 KTX보다 비쌉니다.",
+                        "learnerEnglish": "① Saemaeul fares are more expensive than KTX fares.",
+                        "learnerTamil": "① சேமுல் ரயில் கட்டணம் KTX-ஐ விட அதிகம்."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 새마을호와 무궁화호는 고속 열차입니다.",
+                        "learnerEnglish": "② Saemaeul and Mugunghwa are high-speed trains.",
+                        "learnerTamil": "② சேமுல் மற்றும் முகுங்க்வா அதிவேக ரயில்கள்."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 모바일 앱을 이용해서 기차표를 살 수 있습니다.",
+                        "learnerEnglish": "③ You can buy train tickets using a mobile app.",
+                        "learnerTamil": "③ கைப்பேசி செயலியைப் பயன்படுத்தி ரயில் பயணச்சீட்டு வாங்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 서울에서 일반 열차를 타면 3시간 안에 부산에 도착합니다.",
+                        "learnerEnglish": "④ If you take a regular train from Seoul, you arrive in Busan within three hours.",
+                        "learnerTamil": "④ சியோலிலிருந்து சாதாரண ரயிலில் சென்றால் மூன்று மணி நேரத்திற்குள் பூசானை அடையலாம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The reading passage and answer choices are preserved without an answer key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 169,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-12/source-pages/page-169.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 169,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 87,
+            "status": "unavailable",
+            "note": "The supplied PDF shows track 87 but contains no playable recording."
+          },
+          "activities": [
+            {
+              "id": "listening-detail-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 물음에 답하십시오.",
+                "learnerTamil": "கேட்டு கேள்விகளுக்குப் பதிலளிக்கவும்.",
+                "learnerEnglish": "Listen and answer the questions."
+              },
+              "questions": [
+                {
+                  "id": "listening-q1-origin",
+                  "prompt": {
+                    "korean": "1. 이 기차는 어디에서 출발합니까?",
+                    "learnerTamil": "1. இந்த ரயில் எங்கிருந்து புறப்படுகிறது?",
+                    "learnerEnglish": "1. Where does this train depart from?"
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 광주역",
+                        "learnerEnglish": "① Gwangju Station",
+                        "learnerTamil": "① குவாங்ஜு நிலையம்"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 대구역",
+                        "learnerEnglish": "② Daegu Station",
+                        "learnerTamil": "② டேகு நிலையம்"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 대전역",
+                        "learnerEnglish": "③ Daejeon Station",
+                        "learnerTamil": "③ டேஜியோன் நிலையம்"
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 서울역",
+                        "learnerEnglish": "④ Seoul Station",
+                        "learnerTamil": "④ சியோல் நிலையம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-q2-flight-time",
+                  "prompt": {
+                    "korean": "2. 목적지까지 비행 시간은 얼마나 됩니까?",
+                    "learnerTamil": "2. சேருமிடத்துக்கான விமானப் பயண நேரம் எவ்வளவு?",
+                    "learnerEnglish": "2. How long is the flight to the destination?"
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 3시간 10분",
+                        "learnerEnglish": "① 3 hours 10 minutes",
+                        "learnerTamil": "① 3 மணி 10 நிமிடங்கள்"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 3시간 20분",
+                        "learnerEnglish": "② 3 hours 20 minutes",
+                        "learnerTamil": "② 3 மணி 20 நிமிடங்கள்"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 4시간 10분",
+                        "learnerEnglish": "③ 4 hours 10 minutes",
+                        "learnerTamil": "③ 4 மணி 10 நிமிடங்கள்"
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 4시간 20분",
+                        "learnerEnglish": "④ 4 hours 20 minutes",
+                        "learnerTamil": "④ 4 மணி 20 நிமிடங்கள்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "The original recording is unavailable; both listening questions remain unanswered."
+            },
+            {
+              "id": "listening-response-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerTamil": "கேட்டு கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "Listen and choose the answer that fits the question."
+              },
+              "questions": [
+                {
+                  "id": "listening-q3-response",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "3. Choose the answer that fits the question.",
+                    "learnerTamil": "3. கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 회사가 집에서 멀어요.",
+                        "learnerEnglish": "① The office is far from my home.",
+                        "learnerTamil": "① அலுவலகம் என் வீட்டிலிருந்து தொலைவில் உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 기차역에서 버스를 탔어요.",
+                        "learnerEnglish": "② I took a bus at the train station.",
+                        "learnerTamil": "② தொடர்வண்டி நிலையத்தில் பேருந்தில் ஏறினேன்."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 지하철 2호선을 타고 가요.",
+                        "learnerEnglish": "③ I take subway line 2.",
+                        "learnerTamil": "③ மெட்ரோ 2ஆம் வழித்தடத்தில் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 날씨가 좋아서 걸어왔어요.",
+                        "learnerEnglish": "④ I walked because the weather was nice.",
+                        "learnerTamil": "④ வானிலை நன்றாக இருந்ததால் நடந்து வந்தேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "No choice is selected because the source recording is not supplied."
+            },
+            {
+              "id": "listening-follow-up-choice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "[4–5] கேட்டு, தொடர்ந்து சொல்ல மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்.",
+                "learnerEnglish": "[4–5] Listen and choose the most appropriate follow-up."
+              },
+              "questions": [
+                {
+                  "id": "listening-q4-follow-up",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "Question 4",
+                    "learnerTamil": "கேள்வி 4"
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 오늘도 버스를 타고 왔어요.",
+                        "learnerEnglish": "① I came by bus today too.",
+                        "learnerTamil": "① இன்றும் பேருந்தில் வந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 저는 매일 지하철로 출근해요.",
+                        "learnerEnglish": "② I commute by subway every day.",
+                        "learnerTamil": "② நான் தினமும் மெட்ரோவில் வேலைக்குச் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 여기에서 잠깐만 기다려 주세요.",
+                        "learnerEnglish": "③ Please wait here for a moment.",
+                        "learnerTamil": "③ தயவுசெய்து இங்கே சிறிது நேரம் காத்திருங்கள்."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 지하철역은 없고 버스 정류장은 있어요.",
+                        "learnerEnglish": "④ There is no subway station, but there is a bus stop.",
+                        "learnerTamil": "④ மெட்ரோ நிலையம் இல்லை; பேருந்து நிறுத்தம் இருக்கிறது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-q5-follow-up",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "Question 5",
+                    "learnerTamil": "கேள்வி 5"
+                  },
+                  "options": [
+                    {
+                      "id": "option-1",
+                      "text": {
+                        "korean": "① 회사까지 어떻게 와요?",
+                        "learnerEnglish": "① How do you get to work?",
+                        "learnerTamil": "① வேலைக்கு எப்படி வருகிறீர்கள்?"
+                      }
+                    },
+                    {
+                      "id": "option-2",
+                      "text": {
+                        "korean": "② 내일 일찍 올 수 있어요?",
+                        "learnerEnglish": "② Can you come early tomorrow?",
+                        "learnerTamil": "② நாளை சீக்கிரம் வர முடியுமா?"
+                      }
+                    },
+                    {
+                      "id": "option-3",
+                      "text": {
+                        "korean": "③ 비가 와서 차가 막혔어요.",
+                        "learnerEnglish": "③ It rained, so traffic was heavy.",
+                        "learnerTamil": "③ மழை பெய்ததால் போக்குவரத்து நெரிசல் ஏற்பட்டது."
+                      }
+                    },
+                    {
+                      "id": "option-4",
+                      "text": {
+                        "korean": "④ 지하철로 갈아타고 왔어요.",
+                        "learnerEnglish": "④ I transferred to the subway and came.",
+                        "learnerTamil": "④ மெட்ரோவுக்கு மாறி வந்தேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "answerKeyStatus": "not-provided",
+              "note": "Questions 4–5 and all choices remain unmarked; no listening answer key was supplied."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "듣기 지문 1 · 남: 우리 열차는 6시 57분에 서울역을 출발해 대전역까지 가는 KTX 233호 열차입니다. 가지고 계신 승차권을 확인해 주시기 바랍니다.",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பயிற்சி உரை 1 · ஆண்: 6:57 மணிக்கு சியோல் நிலையத்திலிருந்து புறப்பட்டு டேஜியோன் நிலையம் செல்லும் KTX 233ஆம் எண் ரயில் இதுவாகும். உங்களிடம் உள்ள பயணச்சீட்டைச் சரிபார்க்கவும்.",
+              "learnerEnglish": "Printed listening script 1 · Man: This is KTX train 233, departing Seoul Station at 6:57 and going to Daejeon Station. Please check your ticket."
+            },
+            {
+              "korean": "2 · 여: 이 비행기는 하노이에서 인천까지 가는 한국항공 754편입니다. 목적지인 인천공항까지 약 4시간 20분 걸릴 것으로 예상됩니다.",
+              "learnerTamil": "2 · பெண்: இந்த விமானம் ஹனோயிலிருந்து இன்சோன் செல்லும் கொரியன் ஏர் விமானம் 754 ஆகும். இன்சோன் விமான நிலையம் வரை சுமார் 4 மணி 20 நிமிடங்கள் ஆகும் என எதிர்பார்க்கப்படுகிறது.",
+              "learnerEnglish": "2 · Woman: This is Korean Air flight 754 from Hanoi to Incheon. The flight to Incheon Airport is expected to take about 4 hours 20 minutes."
+            },
+            {
+              "korean": "3 · 남: 회사에서 기차역까지 어떻게 가요?",
+              "learnerTamil": "3 · ஆண்: அலுவலகத்திலிருந்து தொடர்வண்டி நிலையத்துக்கு எப்படி செல்வது?",
+              "learnerEnglish": "3 · Man: How do you get from the office to the train station?"
+            },
+            {
+              "korean": "4 · 여: 근처에 지하철역이 있어요?",
+              "learnerTamil": "4 · பெண்: அருகில் மெட்ரோ நிலையம் இருக்கிறதா?",
+              "learnerEnglish": "4 · Woman: Is there a subway station nearby?"
+            },
+            {
+              "korean": "5 · 남: 다라 씨, 오늘 회사에 왜 늦었어요?",
+              "learnerTamil": "5 · ஆண்: தாரா, இன்று வேலைக்கு ஏன் தாமதமாக வந்தீர்கள்?",
+              "learnerEnglish": "5 · Man: Dara, why were you late to work today?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

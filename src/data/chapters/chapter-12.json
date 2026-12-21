@@ -1,0 +1,1081 @@
+{
+  "chapter": 12,
+  "slug": "chapter-12",
+  "title": "대중교통",
+  "englishTitle": "Public Transportation",
+  "description": "Ask about public-transport routes, describe ways of getting around, and explain reasons for actions in Korean.",
+  "heroImage": "/images/chapter-12/hero-public-transportation.webp",
+  "categoryDescriptions": {
+    "Transport modes": "Buses, rail, taxis, aircraft, ships, and other ways to travel on printed page 161.",
+    "Transport places": "Bus stops and terminals, train and subway stations, and airports on page 161.",
+    "Travel question words": "Question and time expressions printed alongside the transportation pictures on page 161.",
+    "Movement": "Travel directions, commuting times, transfers, and traffic expressions on page 164.",
+    "Related movement words": "Distance, lateness, and apology words printed with the movement vocabulary on page 164."
+  },
+  "grammarLessons": [
+    {
+      "id": "means-method-(으)로",
+      "koreanPattern": "(으)로",
+      "tamilTitle": "பயண அல்லது செயல் முறையைக் குறிக்கும் -(으)로",
+      "beginnerSummaryTamil": "ஒரு செயலை எப்படிச் செய்கிறோம், அல்லது எந்தக் கருவி/பொருளைப் பயன்படுத்துகிறோம் என்பதைப் பெயர்ச்சொல்லுடன் -(으)로 சேர்த்துச் சொல்கிறோம்.",
+      "rules": [
+        {
+          "titleTamil": "ㄹ அல்லாத மெய்யில் முடியும் பெயர்ச்சொல்லுக்கு -으로 சேர்க்கவும்",
+          "formula": "மெய் (ㄹ அல்ல) + 으로",
+          "explanationTamil": "பெயர்ச்சொல் இறுதி மெய்யில் முடிந்தால் -으로 சேர்க்கவும். உதாரணம்: 트럭 → 트럭으로 (சரக்கு வண்டியில்/மூலம்)."
+        },
+        {
+          "titleTamil": "உயிர் அல்லது ㄹ-இல் முடியும் பெயர்ச்சொல்லுக்கு -로 சேர்க்கவும்",
+          "formula": "உயிர் / ㄹ + 로",
+          "explanationTamil": "பெயர்ச்சொல் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -로 சேர்க்கவும். உதாரணம்: 기차 → 기차로, 지하철 → 지하철로."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "여기까지 마을버스로 왔어요.",
+          "romanization": "Yeogikkaji maeulbeoseuro wasseoyo.",
+          "tamilMeaning": "இங்கே வரை உள்ளூர்ப் பேருந்தில் வந்தேன்.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "korean": "회사에 지하철로 가요.",
+          "romanization": "Hoesae jihacheollo gayo.",
+          "tamilMeaning": "வேலைக்குச் செல்ல மெட்ரோவைப் பயன்படுத்துகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 162
+        },
+        {
+          "korean": "한국에서 중국까지 어떻게 갔어요? 배로 갔어요.",
+          "romanization": "Hangugeseo Junggukkaji eotteoke gasseoyo? Baero gasseoyo.",
+          "tamilMeaning": "கொரியாவிலிருந்து சீனா வரை எப்படி சென்றீர்கள்? கப்பலில் சென்றேன்.",
+          "source": "textbook",
+          "sourcePage": 162
+        }
+      ],
+      "tipTamil": "-에서 தொடக்க இடத்தையும் -까지 சேருமிடத்தையும் குறிக்கலாம்: 여기에서 약국까지 얼마나 걸려요? — இங்கிருந்து மருந்தகம் வரை எவ்வளவு நேரம் ஆகும்? 15분쯤 걸려요. — சுமார் 15 நிமிடங்கள் ஆகும்.",
+      "sourcePages": [
+        162
+      ]
+    },
+    {
+      "id": "reason-아서어서",
+      "koreanPattern": "-아/어서",
+      "tamilTitle": "செயலுக்கான காரணத்தைச் சொல்ல -아/어서",
+      "beginnerSummaryTamil": "முன்னதாக வரும் செயல் அல்லது நிலை, அடுத்த செயலுக்கான காரணம் என்பதை வினைச்சொல் அல்லது பெயரடை வேருடன் -아/어서 சேர்த்துக் காட்டுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிர் உள்ள வேருக்கு -아서 சேர்க்கவும்",
+          "formula": "ㅏ / ㅗ + 아서",
+          "explanationTamil": "கடைசி உயிர் ㅏ அல்லது ㅗ என்றால் -아서 சேர்க்கவும். உதாரணம்: 오다 → 와서 (வந்து/வந்ததால்)."
+        },
+        {
+          "titleTamil": "மற்ற உயிர்களுக்கு -어서 சேர்க்கவும்",
+          "formula": "மற்ற உயிர்கள் + 어서",
+          "explanationTamil": "கடைசி உயிர் ㅏ அல்லது ㅗ அல்லாதபோது -어서 சேர்க்கவும். உதாரணம்: 읽다 → 읽어서 (படித்து/படித்ததால்)."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொற்கள் -해서 ஆகும்",
+          "formula": "-하다 → -해서",
+          "explanationTamil": "-하다 வினைச்சொல்லின் காரண வடிவம் -해서. உதாரணம்: 청소하다 → 청소해서 (சுத்தம் செய்து/செய்ததால்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "비가 와서 우산을 샀어요.",
+          "romanization": "Biga waseo usaneul sasseoyo.",
+          "tamilMeaning": "மழை பெய்ததால் குடை வாங்கினேன்.",
+          "source": "textbook",
+          "sourcePage": 165
+        },
+        {
+          "korean": "할머니께서 편찮으셔서 병원에 모시고 갔어요.",
+          "romanization": "Halmeonikkeseo pyeonchaneusyeoseo byeongwone mosigo gasseoyo.",
+          "tamilMeaning": "பாட்டிக்கு உடல்நலம் சரியில்லாததால் அவரை மருத்துவமனைக்கு அழைத்துச் சென்றேன்.",
+          "source": "textbook",
+          "sourcePage": 165
+        },
+        {
+          "korean": "과일이 싱싱해서 몇 개 샀어요.",
+          "romanization": "Gwaili singsinghaeseo myeot gae sasseoyo.",
+          "tamilMeaning": "பழங்கள் புதியதாக இருந்ததால் சிலவற்றை வாங்கினேன்.",
+          "source": "textbook",
+          "sourcePage": 165
+        }
+      ],
+      "tipTamil": "காரணத்தைக் கூறும் பகுதியை -아/어서 மூலம் இணைக்கவும்; தமிழ் மொழிபெயர்ப்பில் “ஏனெனில்”, “...ஆகையால்” போன்ற பொருள் வரலாம்.",
+      "sourcePages": [
+        165
+      ]
+    }
+  ],
+  "source": {
+    "file": "12.pdf (user-provided source)",
+    "pages": "160–169",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 160–169. The 39 vocabulary entries transcribe the illustrated transportation and movement words and printed English glosses on pp. 161 and 164. Both grammar lessons, source dialogues, pronunciation guidance, Korean public-transportation reading, self-assessment, reading and listening prompts, and the printed listening script are represented in the Book sidecar. Page scans, vocabulary crops, the chapter photo, conversation photographs, and culture photographs are source-derived. Tamil translations and English learner notes not printed in the source are supplementary; guided-practice examples are identified as such.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169
+    ],
+    "limitations": [
+      "The PDF references original audio tracks 83–87 but contains no playable recordings. The Book sidecar marks each original track unavailable; no recording has been fabricated.",
+      "Matching, writing, speaking, reading, and listening activities are transcribed without answer keys or selected choices. Only examples already completed in print are reproduced as examples; the listening script is included only where printed on page 169.",
+      "Tamil translations and any English not printed in the source are supplementary learner support. Vocabulary thumbnails, page scans, and cropped photographs are source-derived."
+    ]
+  },
+  "categories": [
+    "Transport modes",
+    "Transport places",
+    "Travel question words",
+    "Movement",
+    "Related movement words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch12-v001",
+      "chapter": 12,
+      "korean": "타다",
+      "romanization": "tada",
+      "tamilMeaning": "ஏறிப் பயணிக்க",
+      "englishMeaning": "to ride",
+      "sourceEnglish": "to ride",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-bus-local.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "버스를 타고 공항에 가요.",
+        "romanization": "Beoseureul tago gonghange gayo.",
+        "tamilMeaning": "பேருந்தில் ஏறி விமான நிலையத்திற்குச் செல்கிறேன்.",
+        "englishMeaning": "I take the bus to the airport.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v002",
+      "chapter": 12,
+      "korean": "마을버스",
+      "romanization": "maeul beoseu",
+      "tamilMeaning": "உள்ளூர்ப் பேருந்து",
+      "englishMeaning": "local bus",
+      "sourceEnglish": "local bus",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-bus-local.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기까지 마을버스로 왔어요.",
+        "romanization": "Yeogikkaji maeulbeoseuro wasseoyo.",
+        "tamilMeaning": "இங்கே வரை உள்ளூர்ப் பேருந்தில் வந்தேன்.",
+        "englishMeaning": "I came here by local bus.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v003",
+      "chapter": 12,
+      "korean": "시내버스",
+      "romanization": "sinae beoseu",
+      "tamilMeaning": "நகரப் பேருந்து",
+      "englishMeaning": "city bus",
+      "sourceEnglish": "city bus",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-bus-city.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도시 안에서는 시내버스로 쉽게 이동할 수 있어요.",
+        "romanization": "Dosi aneseoneun sinae beoseuro swipge idonghal su isseoyo.",
+        "tamilMeaning": "நகருக்குள் நகரப் பேருந்தில் எளிதாகச் செல்லலாம்.",
+        "englishMeaning": "You can travel around the city easily by city bus.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v004",
+      "chapter": 12,
+      "korean": "시외/고속버스",
+      "romanization": "sioe/gosok beoseu",
+      "tamilMeaning": "நகரங்களுக்கு இடையிலான / விரைவுப் பேருந்து",
+      "englishMeaning": "intercity/express bus",
+      "sourceEnglish": "intercity/express bus",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-bus-express.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도시 간 이동에 가장 널리 이용되는 교통수단은 고속버스입니다.",
+        "romanization": "Dosi gan idonge gajang neolri iyongdoeneun gyotongsudaneun gosok-beoseuimnida.",
+        "tamilMeaning": "நகரங்களுக்கு இடையிலான பயணத்தில் மிகப் பரவலாகப் பயன்படுத்தப்படும் போக்குவரத்து விரைவுப் பேருந்தாகும்.",
+        "englishMeaning": "The most widely used transportation for intercity travel is the express bus.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v005",
+      "chapter": 12,
+      "korean": "택시",
+      "romanization": "taeksi",
+      "tamilMeaning": "டாக்ஸி",
+      "englishMeaning": "taxi",
+      "sourceEnglish": "taxi",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-taxi.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 택시를 타고 왔어요.",
+        "romanization": "Aniyo, taeksireul tago wasseoyo.",
+        "tamilMeaning": "இல்லை, டாக்ஸியில் வந்தேன்.",
+        "englishMeaning": "No, I came by taxi.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v006",
+      "chapter": 12,
+      "korean": "기차",
+      "romanization": "gicha",
+      "tamilMeaning": "தொடர்வண்டி",
+      "englishMeaning": "train",
+      "sourceEnglish": "train",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-train.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기차를 이용해서 부산에 가요.",
+        "romanization": "Gichareul iyonghaeseo Busane gayo.",
+        "tamilMeaning": "தொடர்வண்டியில் பூசானுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to Busan by train.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v007",
+      "chapter": 12,
+      "korean": "KTX(고속 열차)",
+      "romanization": "KTX (gosok yeolcha)",
+      "tamilMeaning": "KTX அதிவேகத் தொடர்வண்டி",
+      "englishMeaning": "Highspeed train\nKorea Train Express",
+      "sourceEnglish": "Highspeed train\nKorea Train Express",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-ktx.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "KTX를 타고 부산에 가요.",
+        "romanization": "KTXreul tago Busane gayo.",
+        "tamilMeaning": "KTX அதிவேகத் தொடர்வண்டியில் பூசானுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I take the KTX to Busan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v008",
+      "chapter": 12,
+      "korean": "지하철",
+      "romanization": "jihacheol",
+      "tamilMeaning": "மெட்ரோ / நிலத்தடி ரயில்",
+      "englishMeaning": "subway",
+      "sourceEnglish": "subway",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-subway.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에 지하철로 가요.",
+        "romanization": "Hoesae jihacheollo gayo.",
+        "tamilMeaning": "வேலைக்குச் செல்ல மெட்ரோவைப் பயன்படுத்துகிறேன்.",
+        "englishMeaning": "I go to work by subway.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v009",
+      "chapter": 12,
+      "korean": "비행기",
+      "romanization": "bihaenggi",
+      "tamilMeaning": "விமானம்",
+      "englishMeaning": "airplane",
+      "sourceEnglish": "airplane",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-airplane.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 비행기는 하노이에서 인천까지 가는 한국항공 754편입니다.",
+        "romanization": "I bihaenggineun Hanoi-eseo Incheon-kkaji ganeun Hanguk Hanggong 754-pyeonimnida.",
+        "tamilMeaning": "இந்த விமானம் ஹனோயிலிருந்து இன்சோன் வரை செல்லும் கொரிய ஏர்லைன்ஸ் விமானம் 754 ஆகும்.",
+        "englishMeaning": "This is Korean Air flight 754 from Hanoi to Incheon.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v010",
+      "chapter": 12,
+      "korean": "배",
+      "romanization": "bae",
+      "tamilMeaning": "கப்பல்",
+      "englishMeaning": "ship",
+      "sourceEnglish": "ship",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-ship.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서 중국까지 배로 갔어요.",
+        "romanization": "Hangugeseo Junggukkaji baero gasseoyo.",
+        "tamilMeaning": "கொரியாவிலிருந்து சீனா வரை கப்பலில் சென்றேன்.",
+        "englishMeaning": "I went from Korea to China by ship.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v011",
+      "chapter": 12,
+      "korean": "자전거",
+      "romanization": "jajeongeo",
+      "tamilMeaning": "மிதிவண்டி",
+      "englishMeaning": "bicycle",
+      "sourceEnglish": "bicycle",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-bicycle.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "날씨가 좋아서 자전거를 타고 가요.",
+        "romanization": "Nalssiga joaseo jajeongeoreul tago gayo.",
+        "tamilMeaning": "வானிலை நன்றாக இருப்பதால் மிதிவண்டியில் செல்கிறேன்.",
+        "englishMeaning": "I ride my bicycle because the weather is nice.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v012",
+      "chapter": 12,
+      "korean": "오토바이",
+      "romanization": "otobai",
+      "tamilMeaning": "மோட்டார் சைக்கிள்",
+      "englishMeaning": "motorcycle",
+      "sourceEnglish": "motorcycle",
+      "category": "Transport modes",
+      "image": "/images/chapter-12/vocabulary/transport-motorcycle.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우체국까지 오토바이로 5분쯤 걸려요.",
+        "romanization": "Uchegukkkaji otobairo obunjjeum geollyeoyo.",
+        "tamilMeaning": "அஞ்சலகத்துக்கு மோட்டார் சைக்கிளில் செல்ல சுமார் ஐந்து நிமிடங்கள் ஆகும்.",
+        "englishMeaning": "It takes about five minutes to get to the post office by motorcycle.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v013",
+      "chapter": 12,
+      "korean": "버스 정류장",
+      "romanization": "beoseu jeongnyujang",
+      "tamilMeaning": "பேருந்து நிறுத்தம்",
+      "englishMeaning": "bus stop",
+      "sourceEnglish": "bus stop",
+      "category": "Transport places",
+      "image": "/images/chapter-12/vocabulary/place-bus-stop.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 앞 버스 정류장에서 100번 버스를 타세요.",
+        "romanization": "Hoesa ap beoseu jeongnyujangeseo baekbeon beoseureul taseyo.",
+        "tamilMeaning": "அலுவலகத்தின் முன் உள்ள பேருந்து நிறுத்தத்தில் 100ஆம் எண் பேருந்தில் ஏறுங்கள்.",
+        "englishMeaning": "Take bus number 100 at the bus stop in front of the office.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v014",
+      "chapter": 12,
+      "korean": "버스 터미널",
+      "romanization": "beoseu teomineol",
+      "tamilMeaning": "பேருந்து முனையம்",
+      "englishMeaning": "bus terminal",
+      "sourceEnglish": "bus terminal",
+      "category": "Transport places",
+      "image": "/images/chapter-12/vocabulary/place-bus-terminal.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "버스 터미널에서 표를 샀어요.",
+        "romanization": "Beoseu teomineoreseo pyoreul sasseoyo.",
+        "tamilMeaning": "பேருந்து முனையத்தில் பயணச்சீட்டு வாங்கினேன்.",
+        "englishMeaning": "I bought a ticket at the bus terminal.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v015",
+      "chapter": 12,
+      "korean": "기차역",
+      "romanization": "gichayeok",
+      "tamilMeaning": "தொடர்வண்டி நிலையம்",
+      "englishMeaning": "train station",
+      "sourceEnglish": "train station",
+      "category": "Transport places",
+      "image": "/images/chapter-12/vocabulary/place-train-station.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근처에 기차역이 있어요.",
+        "romanization": "Geuncheoe gichayeogi isseoyo.",
+        "tamilMeaning": "அருகில் தொடர்வண்டி நிலையம் இருக்கிறது.",
+        "englishMeaning": "There is a train station nearby.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v016",
+      "chapter": 12,
+      "korean": "지하철역",
+      "romanization": "jihacheolyeok",
+      "tamilMeaning": "மெட்ரோ நிலையம்",
+      "englishMeaning": "subway station",
+      "sourceEnglish": "subway station",
+      "category": "Transport places",
+      "image": "/images/chapter-12/vocabulary/place-subway-station.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근처에 지하철역이 있어요?",
+        "romanization": "Geuncheoe jihacheolyeogi isseoyo?",
+        "tamilMeaning": "அருகில் மெட்ரோ நிலையம் இருக்கிறதா?",
+        "englishMeaning": "Is there a subway station nearby?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v017",
+      "chapter": 12,
+      "korean": "공항",
+      "romanization": "gonghang",
+      "tamilMeaning": "விமான நிலையம்",
+      "englishMeaning": "airport",
+      "sourceEnglish": "airport",
+      "category": "Transport places",
+      "image": "/images/chapter-12/vocabulary/place-airport.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 공항에 가야 돼요.",
+        "romanization": "Naeil gonghange gaya dwaeyo.",
+        "tamilMeaning": "நாளை விமான நிலையத்திற்குச் செல்ல வேண்டும்.",
+        "englishMeaning": "I have to go to the airport tomorrow.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v018",
+      "chapter": 12,
+      "korean": "어떻게",
+      "romanization": "eotteoke",
+      "tamilMeaning": "எப்படி",
+      "englishMeaning": "how",
+      "sourceEnglish": "how",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-how.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 공항까지 어떻게 가요?",
+        "romanization": "Hoesaeseo gonghangkkaji eotteoke gayo?",
+        "tamilMeaning": "அலுவலகத்திலிருந்து விமான நிலையம் வரை எப்படி செல்வது?",
+        "englishMeaning": "How do I get to the airport from the office?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v019",
+      "chapter": 12,
+      "korean": "번",
+      "romanization": "beon",
+      "tamilMeaning": "எண் / முறை எண்ணும் சொல்",
+      "englishMeaning": "times",
+      "sourceEnglish": "times",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-times.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "몇 번 버스를 타야 돼요?",
+        "romanization": "Myeot beon beoseureul taya dwaeyo?",
+        "tamilMeaning": "எந்த எண் பேருந்தில் ஏற வேண்டும்?",
+        "englishMeaning": "Which bus should I take?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v020",
+      "chapter": 12,
+      "korean": "얼마나",
+      "romanization": "eolmana",
+      "tamilMeaning": "எவ்வளவு",
+      "englishMeaning": "how much",
+      "sourceEnglish": "how much",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-how-much.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공항까지 버스로 얼마나 걸려요?",
+        "romanization": "Gonghangkkaji beoseuro eolmana geollyeoyo?",
+        "tamilMeaning": "விமான நிலையம் வரை பேருந்தில் செல்ல எவ்வளவு நேரம் ஆகும்?",
+        "englishMeaning": "How long does it take to get to the airport by bus?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v021",
+      "chapter": 12,
+      "korean": "걸리다",
+      "romanization": "geollida",
+      "tamilMeaning": "(நேரம்) பிடிக்க / எடுத்துக்கொள்ள",
+      "englishMeaning": "to take (time)",
+      "sourceEnglish": "to take (time)",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-take-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "1시간쯤 걸려요.",
+        "romanization": "Hansiganjjeum geollyeoyo.",
+        "tamilMeaning": "சுமார் ஒரு மணி நேரம் ஆகும்.",
+        "englishMeaning": "It takes about an hour.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v022",
+      "chapter": 12,
+      "korean": "트럭",
+      "romanization": "teureok",
+      "tamilMeaning": "சரக்கு வண்டி",
+      "englishMeaning": "truck",
+      "sourceEnglish": "truck",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-truck.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "트럭으로 짐을 옮겨요.",
+        "romanization": "Teureogeuro jimeul omgyeoyo.",
+        "tamilMeaning": "சரக்கு வண்டியில் சுமைகளை எடுத்துச் செல்கிறார்கள்.",
+        "englishMeaning": "They move the load by truck.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v023",
+      "chapter": 12,
+      "korean": "쯤",
+      "romanization": "jjeum",
+      "tamilMeaning": "சுமார் / ஏறத்தாழ",
+      "englishMeaning": "about/approximately",
+      "sourceEnglish": "about/approximately",
+      "category": "Travel question words",
+      "image": "/images/chapter-12/vocabulary/travel-approximately.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "20분쯤 걸렸어요.",
+        "romanization": "Isibunjjeum geollyeosseoyo.",
+        "tamilMeaning": "சுமார் 20 நிமிடங்கள் ஆனது.",
+        "englishMeaning": "It took about 20 minutes.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 161
+    },
+    {
+      "id": "ch12-v024",
+      "chapter": 12,
+      "korean": "타고 가다",
+      "romanization": "tago gada",
+      "tamilMeaning": "(வாகனத்தில்) ஏறிச் செல்ல",
+      "englishMeaning": "to go by (mode of transportation)",
+      "sourceEnglish": "to go by (mode of transportation)",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-ride-go.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "KTX를 타고 부산에 가요.",
+        "romanization": "KTXreul tago Busane gayo.",
+        "tamilMeaning": "KTX அதிவேகத் தொடர்வண்டியில் பூசானுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to Busan by KTX.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v025",
+      "chapter": 12,
+      "korean": "타고 오다",
+      "romanization": "tago oda",
+      "tamilMeaning": "(வாகனத்தில்) ஏறி வர",
+      "englishMeaning": "to come by (mode of transportation)",
+      "sourceEnglish": "to come by (mode of transportation)",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-ride-come.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기까지 버스를 타고 왔어요?",
+        "romanization": "Yeogikkaji beoseureul tago wasseoyo?",
+        "tamilMeaning": "இங்கே வரை பேருந்தில் வந்தீர்களா?",
+        "englishMeaning": "Did you come here by bus?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v026",
+      "chapter": 12,
+      "korean": "걸어가다",
+      "romanization": "georeogada",
+      "tamilMeaning": "நடந்து செல்ல",
+      "englishMeaning": "to go on foot",
+      "sourceEnglish": "to go on foot",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-walk-go.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 집에서 회사까지 걸어가요.",
+        "romanization": "Jeoneun jibeseo hoesakkaji georeogayo.",
+        "tamilMeaning": "வீட்டிலிருந்து அலுவலகம் வரை நடந்து செல்கிறேன்.",
+        "englishMeaning": "I walk from home to work.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v027",
+      "chapter": 12,
+      "korean": "걸어오다",
+      "romanization": "georeooda",
+      "tamilMeaning": "நடந்து வர",
+      "englishMeaning": "to come on foot",
+      "sourceEnglish": "to come on foot",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-walk-come.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사가 가까워서 걸어왔어요.",
+        "romanization": "Hoesaga gakkawoseo georeowasseoyo.",
+        "tamilMeaning": "அலுவலகம் அருகில் இருப்பதால் நடந்து வந்தேன்.",
+        "englishMeaning": "I walked because my workplace is close.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v028",
+      "chapter": 12,
+      "korean": "내리다",
+      "romanization": "naerida",
+      "tamilMeaning": "இறங்க",
+      "englishMeaning": "to get off",
+      "sourceEnglish": "to get off",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-get-off.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 역에서 내려요.",
+        "romanization": "Daeum yeogeseo naeryeoyo.",
+        "tamilMeaning": "அடுத்த நிலையத்தில் இறங்குங்கள்.",
+        "englishMeaning": "Get off at the next station.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v029",
+      "chapter": 12,
+      "korean": "갈아타다/환승하다",
+      "romanization": "garatada/hwanseunghada",
+      "tamilMeaning": "(பேருந்து/ரயில்/மெட்ரோ) மாறிப் பயணிக்க",
+      "englishMeaning": "to transfer (bus/train/subway)",
+      "sourceEnglish": "to transfer (bus/train/subway)",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-transfer.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지하철로 갈아타고 왔어요.",
+        "romanization": "Jihacheollo garatago wasseoyo.",
+        "tamilMeaning": "மெட்ரோவுக்கு மாறி வந்தேன்.",
+        "englishMeaning": "I transferred to the subway and came.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v030",
+      "chapter": 12,
+      "korean": "지나다",
+      "romanization": "jinada",
+      "tamilMeaning": "கடந்து செல்ல",
+      "englishMeaning": "to pass",
+      "sourceEnglish": "to pass",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-pass.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "버스가 정류장을 지나가요.",
+        "romanization": "Beoseuga jeongnyujangeul jinagayo.",
+        "tamilMeaning": "பேருந்து நிறுத்தத்தைக் கடந்து செல்கிறது.",
+        "englishMeaning": "The bus passes the stop.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v031",
+      "chapter": 12,
+      "korean": "걷다",
+      "romanization": "geotda",
+      "tamilMeaning": "நட",
+      "englishMeaning": "to walk",
+      "sourceEnglish": "to walk",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-walk.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매일 걸어서 출근합니다.",
+        "romanization": "Jeoneun maeil georeoseo chulgeunhamnida.",
+        "tamilMeaning": "நான் தினமும் நடந்து வேலைக்குச் செல்கிறேன்.",
+        "englishMeaning": "I walk to work every day.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v032",
+      "chapter": 12,
+      "korean": "출근 시간",
+      "romanization": "chulgeun sigan",
+      "tamilMeaning": "வேலைக்குச் செல்லும் நேரம்",
+      "englishMeaning": "work start time",
+      "sourceEnglish": "work start time",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-work-start-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출근 시간에는 지하철이 복잡해요.",
+        "romanization": "Chulgeun siganeneun jihacheori bokjaphaeyo.",
+        "tamilMeaning": "வேலைக்குச் செல்லும் நேரத்தில் மெட்ரோவில் கூட்டம் அதிகம்.",
+        "englishMeaning": "The subway is crowded during the morning commute.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v033",
+      "chapter": 12,
+      "korean": "퇴근 시간",
+      "romanization": "toegeun sigan",
+      "tamilMeaning": "வேலை முடிந்து திரும்பும் நேரம்",
+      "englishMeaning": "work end time",
+      "sourceEnglish": "work end time",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-work-end-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퇴근 시간이라서 차가 조금 막혔어요.",
+        "romanization": "Toegeun siganiraseo chaga jogeum makhyeosseoyo.",
+        "tamilMeaning": "வேலை முடியும் நேரம் என்பதால் வாகன நெரிசல் சற்றே அதிகமாக இருந்தது.",
+        "englishMeaning": "There was a little traffic because it was rush hour.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v034",
+      "chapter": 12,
+      "korean": "출퇴근 시간",
+      "romanization": "chultoegeun sigan",
+      "tamilMeaning": "வேலைக்குச் செல்லும்/திரும்பும் பரபரப்பு நேரம்",
+      "englishMeaning": "rush hour",
+      "sourceEnglish": "rush hour",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-rush-hour.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출퇴근 시간에는 도로가 붐벼요.",
+        "romanization": "Chultoegeun siganeneun doroga bumbyeoyo.",
+        "tamilMeaning": "வேலைக்குச் சென்று திரும்பும் நேரத்தில் சாலைகளில் நெரிசல் இருக்கும்.",
+        "englishMeaning": "Roads are busy during rush hour.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v035",
+      "chapter": 12,
+      "korean": "차가 막히다",
+      "romanization": "chaga makhida",
+      "tamilMeaning": "வாகன நெரிசல் ஏற்பட",
+      "englishMeaning": "to have a traffic jam",
+      "sourceEnglish": "to have a traffic jam",
+      "category": "Movement",
+      "image": "/images/chapter-12/vocabulary/movement-traffic-jam.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "차가 조금 막혔어요.",
+        "romanization": "Chaga jogeum makhyeosseoyo.",
+        "tamilMeaning": "போக்குவரத்து சற்றே நெரிசலாக இருந்தது.",
+        "englishMeaning": "Traffic was a bit heavy.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v036",
+      "chapter": 12,
+      "korean": "가깝다",
+      "romanization": "gakkapda",
+      "tamilMeaning": "அருகில் இருக்க",
+      "englishMeaning": "to be close",
+      "sourceEnglish": "to be close",
+      "category": "Related movement words",
+      "image": "/images/chapter-12/vocabulary/movement-related-close.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사가 가까워서 걸어왔어요.",
+        "romanization": "Hoesaga gakkawoseo georeowasseoyo.",
+        "tamilMeaning": "அலுவலகம் அருகில் இருப்பதால் நடந்து வந்தேன்.",
+        "englishMeaning": "I walked because my workplace is close.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v037",
+      "chapter": 12,
+      "korean": "멀다",
+      "romanization": "meolda",
+      "tamilMeaning": "தொலைவில் இருக்க",
+      "englishMeaning": "to be far",
+      "sourceEnglish": "to be far",
+      "category": "Related movement words",
+      "image": "/images/chapter-12/vocabulary/movement-related-far.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사가 멀어서 차를 타고 가야 합니다.",
+        "romanization": "Hoesaga meoreoseo chareul tago gaya hamnida.",
+        "tamilMeaning": "அலுவலகம் தொலைவில் இருப்பதால் காரில் செல்ல வேண்டும்.",
+        "englishMeaning": "The office is far, so I have to go by car.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v038",
+      "chapter": 12,
+      "korean": "늦다",
+      "romanization": "neutda",
+      "tamilMeaning": "தாமதமாக இருக்க",
+      "englishMeaning": "to be late",
+      "sourceEnglish": "to be late",
+      "category": "Related movement words",
+      "image": "/images/chapter-12/vocabulary/movement-related-late.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다라 씨, 오늘 회사에 왜 늦었어요?",
+        "romanization": "Dara ssi, oneul hoesae wae neujeosseoyo?",
+        "tamilMeaning": "தாரா, இன்று வேலைக்கு ஏன் தாமதமாக வந்தீர்கள்?",
+        "englishMeaning": "Dara, why were you late to work today?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    },
+    {
+      "id": "ch12-v039",
+      "chapter": 12,
+      "korean": "미안하다",
+      "romanization": "mianhada",
+      "tamilMeaning": "மன்னிக்கவும் / வருந்த",
+      "englishMeaning": "to be sorry",
+      "sourceEnglish": "to be sorry",
+      "category": "Related movement words",
+      "image": "/images/chapter-12/vocabulary/movement-related-sorry.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "늦어서 미안해요.",
+        "romanization": "Neujeoseo mianhaeyo.",
+        "tamilMeaning": "தாமதமானதற்கு மன்னிக்கவும்.",
+        "englishMeaning": "I am sorry for being late.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-12"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 164
+    }
+  ]
+}

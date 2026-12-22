@@ -1,0 +1,986 @@
+{
+  "chapter": 23,
+  "slug": "chapter-23",
+  "title": "우체국",
+  "englishTitle": "Post Office",
+  "description": "Ask about sending packages, compare postal services and delivery times, and use -는데/(으)ㄴ데 and -지요? to give background and seek confirmation.",
+  "heroImage": "/images/chapter-23/hero-post-office.webp",
+  "categoryDescriptions": {
+    "Postal Mail": "Envelope labels, mail types, delivery options, and delivery-time words printed on page 271.",
+    "The Post Office": "Postal actions, postage, package weight, and scale expressions printed on page 274."
+  },
+  "practicePattern": {
+    "korean": "주소를 쓰셨지요? — 네, 썼어요.",
+    "romanization": "Jusoreul sseusyeotjiyo? — Ne, sseosseoyo.",
+    "tamilMeaning": "முகவரியை எழுதிவிட்டீர்களா? — ஆம், எழுதினேன்.",
+    "englishMeaning": "You wrote the address, right? — Yes, I did.",
+    "note": "Printed in the post-office speaking practice on page 276; source audio track 140 was not supplied."
+  },
+  "grammarLessons": [
+    {
+      "id": "background--neunde-eunde",
+      "koreanPattern": "-는데/(으)ㄴ데(배경)",
+      "tamilTitle": "பின்னணியைக் குறிக்கும் -는데/(으)ㄴ데",
+      "beginnerSummaryTamil": "முன் வரும் செயல் அல்லது நிலை, அடுத்த தகவலுக்குப் பின்னணியாக இருப்பதைச் சொல்ல வினைச்சொல் அல்லது பெயரடையுடன் -는데/(으)ㄴ데 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்கள் மற்றும் 있다/없다 உடன் -는데",
+          "formula": "먹다 → 먹는데 · 오다 → 오는데 · 있다 → 있는데",
+          "explanationTamil": "வினைச்சொல், 있다 அல்லது 없다 அடிவேருக்குப் பிறகு -는데 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய்யுடன் முடியும் பெயரடைக்கு -은데",
+          "formula": "많다 → 많은데",
+          "explanationTamil": "பெயரடை அடிவேரில் இறுதி மெய் இருந்தால் -은데 பயன்படுத்தப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாத அல்லது ㄹ-இல் முடியும் பெயரடைக்கு -ㄴ데",
+          "formula": "크다 → 큰데 · 길다 → 긴데",
+          "explanationTamil": "இறுதி மெய் இல்லாத அடிவேருக்கு -ㄴ데 சேர்க்கவும்; ㄹ-இல் முடியும் அடிவேரில் ㄹ நீங்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "퇴근하는데 비가 왔어요.",
+          "romanization": "Toegeunhaneunde biga wasseoyo.",
+          "tamilMeaning": "வேலை முடிந்து வீடு திரும்பும்போது மழை பெய்தது.",
+          "source": "textbook",
+          "sourcePage": 272
+        },
+        {
+          "korean": "배가 아픈데 약이 있어요?",
+          "romanization": "Baega apeunde yagi isseoyo?",
+          "tamilMeaning": "வயிறு வலிக்கிறது; மருந்து இருக்கிறதா?",
+          "source": "textbook",
+          "sourcePage": 272
+        },
+        {
+          "korean": "가: 월요일인데 회사에 안 가요? 나: 네, 오늘부터 휴가예요.",
+          "romanization": "Ga: Woryoirinde hoesae an gayo? Na: Ne, oneulbuteo hyugayeyo.",
+          "tamilMeaning": "அ: திங்கட்கிழமையன்று அலுவலகத்துக்குப் போகவில்லையா? ஆ: ஆம், இன்று முதல் விடுமுறை.",
+          "source": "textbook",
+          "sourcePage": 272
+        }
+      ],
+      "tipTamil": "இந்த இணைப்பு அடுத்த கருத்துக்கு முன்னணித் தகவலை வழங்குகிறது; வினைச்சொல் மற்றும் பெயரடையின் இறுதி எழுத்தைப் பார்த்து வடிவத்தைத் தேர்ந்தெடுக்கவும்.",
+      "sourcePages": [
+        272
+      ]
+    },
+    {
+      "id": "confirmation--jiyo",
+      "koreanPattern": "-지요?",
+      "tamilTitle": "உறுதிப்படுத்தல் அல்லது ஒப்புதலைக் கேட்கும் -지요?",
+      "beginnerSummaryTamil": "கேட்பவருக்கும் தெரிந்திருக்கலாம் என்று பேசுபவர் கருதும் தகவலை உறுதிப்படுத்தவோ ஒப்புதல் பெறவோ வினைச்சொல் அல்லது பெயரடையுடன் -지요? சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அல்லது பெயரடையுடன் -지요? சேர்க்கவும்",
+          "formula": "அடிவேர் + -지요?",
+          "explanationTamil": "கேட்பவருக்குத் தகவல் தெரியும் என்று கருதி, உறுதி அல்லது ஒப்புதல் கேட்க இந்த வடிவத்தைப் பயன்படுத்தவும்."
+        },
+        {
+          "titleTamil": "உரையாடலில் -죠? என்று சுருக்கலாம்",
+          "formula": "-지요? → -죠?",
+          "explanationTamil": "பேசும்போது -지요? என்பதன் சுருக்கமான -죠? வடிவமும் பயன்படும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "매운 음식을 좋아하지요?",
+          "romanization": "Maeun eumsigeul joahajiyo?",
+          "tamilMeaning": "காரமான உணவை விரும்புகிறீர்கள், இல்லையா?",
+          "source": "textbook",
+          "sourcePage": 275
+        },
+        {
+          "korean": "한국은 겨울에 춥지요?",
+          "romanization": "Hangugeun gyeoure chupjiyo?",
+          "tamilMeaning": "கொரியாவில் குளிர்காலத்தில் குளிராக இருக்கும், இல்லையா?",
+          "source": "textbook",
+          "sourcePage": 275
+        },
+        {
+          "korean": "가: 아궁 씨 생일이 내일이지요? 나: 아니요, 토요일이에요.",
+          "romanization": "Ga: Agung-ssi saengiri naeirijiyo? Na: Aniyo, toyoirieyo.",
+          "tamilMeaning": "அ: அகுங் அவர்களின் பிறந்தநாள் நாளைதானே? ஆ: இல்லை, சனிக்கிழமை.",
+          "source": "textbook",
+          "sourcePage": 275
+        },
+        {
+          "korean": "등기 우편으로 보내면 내일 도착하지요?",
+          "romanization": "Deunggi upyeoneuro bonaemyeon naeil dochakajiyo?",
+          "tamilMeaning": "பதிவு அஞ்சலில் அனுப்பினால் நாளை சேரும், இல்லையா?",
+          "source": "textbook",
+          "sourcePage": 275
+        }
+      ],
+      "tipTamil": "உரையாடலில் -죠? என்பது -지요? என்பதன் இயல்பான சுருக்கம். கேள்வி உண்மையான தகவலை மட்டும் அல்ல, உறுதியையும் கேட்கிறது.",
+      "sourcePages": [
+        275
+      ]
+    }
+  ],
+  "source": {
+    "file": "23.pdf (user-provided source)",
+    "pages": "Printed pages 270–279",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 270–279. The chapter objectives, postal-mail and post-office vocabulary, both grammar lessons and activities, two post-office conversations, pronunciation, useful expression, Korean postal-services text, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279
+    ],
+    "limitations": [
+      "Audio tracks 138–142 are printed in the supplied pages, but no playable recordings were supplied. Each is marked unavailable; browser-generated speech is not presented as textbook audio.",
+      "No answer key appears in the supplied pages. Grammar and picture-practice blanks, EPS-TOPIK choices, and self-assessment boxes remain unanswered or unmarked.",
+      "Tamil translations and romanization are supplementary learner support. Source English labels and dialogue translations are kept separate where available.",
+      "Postage rates, delivery estimates, and mailing restrictions printed in the textbook are reproduced as source material and are not independently verified as current postal guidance."
+    ]
+  },
+  "categories": [
+    "Postal Mail",
+    "The Post Office"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch23-v001",
+      "chapter": 23,
+      "korean": "편지 봉투",
+      "romanization": "pyeonji bongtu",
+      "tamilMeaning": "கடித உறை",
+      "englishMeaning": "letter envelope",
+      "sourceEnglish": "letter envelope",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "봉투에 주소와 우편번호를 쓰세요.",
+        "romanization": "Bongtue juso-wa upyeonbeonhoreul sseuseyo.",
+        "tamilMeaning": "உறையில் முகவரியையும் அஞ்சல் குறியீட்டையும் எழுதுங்கள்.",
+        "englishMeaning": "Write the address and postal code on the envelope.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v002",
+      "chapter": 23,
+      "korean": "보내는 사람/발신인",
+      "romanization": "bonaeneun saram / balsinin",
+      "tamilMeaning": "அனுப்புநர்",
+      "englishMeaning": "sender",
+      "sourceEnglish": "sender",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보내는 사람의 주소를 확인하세요.",
+        "romanization": "Bonaeneun saram-ui jusoreul hwaginhaseyo.",
+        "tamilMeaning": "அனுப்புநரின் முகவரியைச் சரிபாருங்கள்.",
+        "englishMeaning": "Check the sender’s address.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v003",
+      "chapter": 23,
+      "korean": "주소",
+      "romanization": "juso",
+      "tamilMeaning": "முகவரி",
+      "englishMeaning": "address",
+      "sourceEnglish": "address",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "봉투에 이름과 주소를 쓰셨어요?",
+        "romanization": "Bongtue ireumgwa jusoreul sseusyeosseoyo?",
+        "tamilMeaning": "உறையில் பெயரும் முகவரியும் எழுதினீர்களா?",
+        "englishMeaning": "Did you write your name and address on the envelope?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v004",
+      "chapter": 23,
+      "korean": "우편번호",
+      "romanization": "upyeonbeonho",
+      "tamilMeaning": "அஞ்சல் குறியீடு",
+      "englishMeaning": "post code",
+      "sourceEnglish": "post code",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우편번호를 정확히 써 주세요.",
+        "romanization": "Upyeonbeonhoreul jeonghwakhi sseo juseyo.",
+        "tamilMeaning": "அஞ்சல் குறியீட்டைத் தெளிவாக எழுதுங்கள்.",
+        "englishMeaning": "Did you also write the postal code on the envelope?",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v005",
+      "chapter": 23,
+      "korean": "우표",
+      "romanization": "upyo",
+      "tamilMeaning": "அஞ்சல் தலை",
+      "englishMeaning": "stamp",
+      "sourceEnglish": "stamp",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우표를 봉투에 붙였어요.",
+        "romanization": "Upyoreul bongtue buchyeosseoyo.",
+        "tamilMeaning": "உறையில் அஞ்சல் தலையை ஒட்டினேன்.",
+        "englishMeaning": "I attached a stamp to the envelope.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v006",
+      "chapter": 23,
+      "korean": "받는 사람/수취인",
+      "romanization": "banneun saram / suchwiin",
+      "tamilMeaning": "பெறுநர்",
+      "englishMeaning": "recipient",
+      "sourceEnglish": "recipient",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "받는 사람의 주소를 확인해 주세요.",
+        "romanization": "Banneun saram-ui jusoreul hwaginhae juseyo.",
+        "tamilMeaning": "பெறுநரின் முகவரியைச் சரிபாருங்கள்.",
+        "englishMeaning": "Please check the recipient’s address.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v007",
+      "chapter": 23,
+      "korean": "우편물",
+      "romanization": "upyeonmul",
+      "tamilMeaning": "அஞ்சல் பொருள்",
+      "englishMeaning": "mail",
+      "sourceEnglish": "mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/mail-types.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우편물을 등기 우편으로 보낼 수 있어요.",
+        "romanization": "Upyeonmureul deunggi upyeoneuro bonael su isseoyo.",
+        "tamilMeaning": "அஞ்சல் பொருளைப் பதிவு அஞ்சலாக அனுப்பலாம்.",
+        "englishMeaning": "You can send mail by registered mail.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v008",
+      "chapter": 23,
+      "korean": "일반 우편",
+      "romanization": "ilban upyeon",
+      "tamilMeaning": "சாதாரண அஞ்சல்",
+      "englishMeaning": "standard mail",
+      "sourceEnglish": "standard mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/standard-mail.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일반 우편은 사흘쯤 걸리고 등기 우편은 이틀쯤 걸려요.",
+        "romanization": "Ilban upyeoneun saheul-jjeum geolligo deunggi upyeoneun iteul-jjeum geollyeoyo.",
+        "tamilMeaning": "சாதாரண அஞ்சலுக்கு சுமார் மூன்று நாட்களும் பதிவு அஞ்சலுக்கு சுமார் இரண்டு நாட்களும் ஆகும்.",
+        "englishMeaning": "Standard mail takes about three days, and registered mail takes about two days.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v009",
+      "chapter": 23,
+      "korean": "등기 우편",
+      "romanization": "deunggi upyeon",
+      "tamilMeaning": "பதிவு அஞ்சல்",
+      "englishMeaning": "registered mail",
+      "sourceEnglish": "registered mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/registered-mail.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서류를 등기 우편으로 보냈습니다.",
+        "romanization": "Seoryureul deunggi upyeoneuro bonaetseumnida.",
+        "tamilMeaning": "ஆவணத்தைப் பதிவு அஞ்சலில் அனுப்பினேன்.",
+        "englishMeaning": "I sent the documents by registered mail.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v010",
+      "chapter": 23,
+      "korean": "국내 소포",
+      "romanization": "gungnae sopho",
+      "tamilMeaning": "உள்நாட்டு பார்சல்",
+      "englishMeaning": "domestic package",
+      "sourceEnglish": "domestic package",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 소포를 부산으로 보내고 싶은데 지금 보내면 언제 도착해요?",
+        "romanization": "I soporeul Busaneuro bonaego sipeunde jigeum bonaemyeon eonje dochakaeyo?",
+        "tamilMeaning": "இந்தப் பார்சலை பூசானுக்கு அனுப்ப விரும்புகிறேன்; இப்போது அனுப்பினால் எப்போது சேரும்?",
+        "englishMeaning": "I want to send this package to Busan. If I send it now, when will it arrive?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v011",
+      "chapter": 23,
+      "korean": "국제 우편",
+      "romanization": "gukje upyeon",
+      "tamilMeaning": "சர்வதேச அஞ்சல்",
+      "englishMeaning": "international mail",
+      "sourceEnglish": "international mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/international-mail.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "태국으로 국제 우편을 보내고 싶은데 얼마나 걸려요?",
+        "romanization": "Taegugeuro gukje upyeoneul bonaego sipeunde eolmana geollyeoyo?",
+        "tamilMeaning": "தாய்லாந்துக்கு சர்வதேச அஞ்சல் அனுப்ப விரும்புகிறேன்; எவ்வளவு நேரம் ஆகும்?",
+        "englishMeaning": "I want to send international mail to Thailand. How long will it take?",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v012",
+      "chapter": 23,
+      "korean": "우체통",
+      "romanization": "uchetong",
+      "tamilMeaning": "அஞ்சல் பெட்டி",
+      "englishMeaning": "mailbox",
+      "sourceEnglish": "mailbox",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/mailbox.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편지를 우체통에 넣었어요.",
+        "romanization": "Pyeonjireul uchethonge neoeosseoyo.",
+        "tamilMeaning": "கடிதத்தை அஞ்சல் பெட்டியில் போட்டேன்.",
+        "englishMeaning": "I put the letter in the mailbox.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v013",
+      "chapter": 23,
+      "korean": "택배",
+      "romanization": "taekbae",
+      "tamilMeaning": "பொதி விநியோகச் சேவை",
+      "englishMeaning": "package delivery service",
+      "sourceEnglish": "package delivery service",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/services/deliver-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "택배를 언제 받을 수 있어요?",
+        "romanization": "Taekbaereul eonje badeul su isseoyo?",
+        "tamilMeaning": "பொதியை எப்போது பெறலாம்?",
+        "englishMeaning": "When can I receive the package?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v014",
+      "chapter": 23,
+      "korean": "등기 소포",
+      "romanization": "deunggi sopho",
+      "tamilMeaning": "பதிவு செய்யப்பட்ட பார்சல்",
+      "englishMeaning": "registered package",
+      "sourceEnglish": "registered package",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "중요한 물건은 등기 소포로 보내세요.",
+        "romanization": "Jungyohan mulgeoneun deunggi sophoneuro bonaeseyo.",
+        "tamilMeaning": "முக்கியமான பொருளைப் பதிவு செய்யப்பட்ட பார்சலாக அனுப்புங்கள்.",
+        "englishMeaning": "Please send important items as a registered package.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v015",
+      "chapter": 23,
+      "korean": "익일 특급",
+      "romanization": "igil teukgeup",
+      "tamilMeaning": "அடுத்த நாள் விரைவு விநியோகம்",
+      "englishMeaning": "next-day delivery",
+      "sourceEnglish": "next-day delivery",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/next-day-delivery.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 익일 특급으로 보내 주세요.",
+        "romanization": "Geureom igil teukgeubeuro bonae juseyo.",
+        "tamilMeaning": "அப்படியானால் அடுத்த நாள் விரைவு சேவையில் அனுப்புங்கள்.",
+        "englishMeaning": "Then please send it by next-day delivery.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v016",
+      "chapter": 23,
+      "korean": "일반 소포",
+      "romanization": "ilban sopho",
+      "tamilMeaning": "சாதாரண பார்சல்",
+      "englishMeaning": "regular package",
+      "sourceEnglish": "regular package",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일반 소포는 보통 3일이 걸려요.",
+        "romanization": "Ilban sophoneun botong samiri geollyeoyo.",
+        "tamilMeaning": "சாதாரண பார்சலுக்கு பொதுவாக மூன்று நாட்கள் ஆகும்.",
+        "englishMeaning": "Regular packages usually take three days.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v017",
+      "chapter": 23,
+      "korean": "항공 우편",
+      "romanization": "hanggong upyeon",
+      "tamilMeaning": "விமான அஞ்சல்",
+      "englishMeaning": "air mail",
+      "sourceEnglish": "air mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/international-mail.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일반 항공 우편으로 보내면 27,000원이에요.",
+        "romanization": "Ilban hanggong upyeoneuro bonaemyeon isimchilcheon wonieyo.",
+        "tamilMeaning": "சாதாரண விமான அஞ்சலில் அனுப்பினால் 27,000 வான் ஆகும்.",
+        "englishMeaning": "It costs 27,000 won to send it by regular air mail.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v018",
+      "chapter": 23,
+      "korean": "선박 우편",
+      "romanization": "seonbak upyeon",
+      "tamilMeaning": "கப்பல் அஞ்சல்",
+      "englishMeaning": "surface mail",
+      "sourceEnglish": "surface mail",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/surface-mail.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필리핀으로 선박 우편을 보내고 싶어요.",
+        "romanization": "Pillipineuro seonbak upyeoneul bonaego sipeoyo.",
+        "tamilMeaning": "பிலிப்பைன்ஸுக்கு கப்பல் அஞ்சலில் அனுப்ப விரும்புகிறேன்.",
+        "englishMeaning": "I want to send it to the Philippines by surface mail.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v019",
+      "chapter": 23,
+      "korean": "국제 특급 우편(EMS)",
+      "romanization": "gukje teukgeup upyeon (EMS)",
+      "tamilMeaning": "சர்வதேச விரைவு அஞ்சல் சேவை (EMS)",
+      "englishMeaning": "Express Mail Service (EMS)",
+      "sourceEnglish": "Express Mail Service (EMS)",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/conversation/ems-on-scale.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 EMS로 보내 주세요.",
+        "romanization": "Geureom EMS-ro bonae juseyo.",
+        "tamilMeaning": "அப்படியானால் EMS மூலம் அனுப்புங்கள்.",
+        "englishMeaning": "Then please send it by EMS.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v020",
+      "chapter": 23,
+      "korean": "하루",
+      "romanization": "haru",
+      "tamilMeaning": "ஒரு நாள்",
+      "englishMeaning": "one day",
+      "sourceEnglish": "one day",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "익일 특급으로 보내면 하루 만에 도착해요.",
+        "romanization": "Igil teukgeubeuro bonaemyeon haru mane dochakaeyo.",
+        "tamilMeaning": "அடுத்த நாள் விரைவு சேவையில் அனுப்பினால் ஒரே நாளில் சேரும்.",
+        "englishMeaning": "This mail takes one day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v021",
+      "chapter": 23,
+      "korean": "이틀",
+      "romanization": "iteul",
+      "tamilMeaning": "இரண்டு நாட்கள்",
+      "englishMeaning": "two days",
+      "sourceEnglish": "two days",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "등기 우편은 이틀쯤 걸려요.",
+        "romanization": "Deunggi upyeoneun iteul-jjeum geollyeoyo.",
+        "tamilMeaning": "பதிவு அஞ்சலுக்கு சுமார் இரண்டு நாட்கள் ஆகும்.",
+        "englishMeaning": "Registered mail takes about two days.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v022",
+      "chapter": 23,
+      "korean": "사흘",
+      "romanization": "saheul",
+      "tamilMeaning": "மூன்று நாட்கள்",
+      "englishMeaning": "three days",
+      "sourceEnglish": "three days",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일반 소포는 보통 사흘이 걸려요.",
+        "romanization": "Ilban soponeun botong saheuri geollyeoyo.",
+        "tamilMeaning": "சாதாரண பார்சலுக்கு பொதுவாக மூன்று நாட்கள் ஆகும்.",
+        "englishMeaning": "Regular packages usually take three days.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v023",
+      "chapter": 23,
+      "korean": "나흘",
+      "romanization": "naheul",
+      "tamilMeaning": "நான்கு நாட்கள்",
+      "englishMeaning": "four days",
+      "sourceEnglish": "four days",
+      "category": "Postal Mail",
+      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나흘 후에 우편물이 도착했어요.",
+        "romanization": "Naheul hue upyeonmuri dochakaesseoyo.",
+        "tamilMeaning": "நான்கு நாட்களுக்குப் பிறகு அஞ்சல் பொருள் சேர்ந்தது.",
+        "englishMeaning": "The mail arrived after four days.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "postal-mail"
+      ],
+      "sourcePage": 271
+    },
+    {
+      "id": "ch23-v024",
+      "chapter": 23,
+      "korean": "부치다",
+      "romanization": "buchida",
+      "tamilMeaning": "அஞ்சலில் அனுப்பு",
+      "englishMeaning": "to send",
+      "sourceEnglish": "to send",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/send-letter.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편지를 우체국에서 부쳤어요.",
+        "romanization": "Pyeonjireul uchegugeseo buchyeosseoyo.",
+        "tamilMeaning": "கடிதத்தை அஞ்சலகத்தில் அனுப்பினேன்.",
+        "englishMeaning": "I sent the letter at the post office.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v025",
+      "chapter": 23,
+      "korean": "배송하다",
+      "romanization": "baesonghada",
+      "tamilMeaning": "விநியோகிக்க",
+      "englishMeaning": "to deliver",
+      "sourceEnglish": "to deliver",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/deliver-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에는 배송을 안 해요.",
+        "romanization": "Jumareneneun baesongeul an haeyo.",
+        "tamilMeaning": "வார இறுதியில் விநியோகம் செய்யமாட்டார்கள்.",
+        "englishMeaning": "They do not deliver on weekends.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v026",
+      "chapter": 23,
+      "korean": "받다",
+      "romanization": "batda",
+      "tamilMeaning": "பெற",
+      "englishMeaning": "to receive",
+      "sourceEnglish": "to receive",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/receive-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에서 택배를 받았어요.",
+        "romanization": "Jibeseo taekbaereul badasseoyo.",
+        "tamilMeaning": "வீட்டில் பொதியைப் பெற்றேன்.",
+        "englishMeaning": "Yes, I received the package.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v027",
+      "chapter": 23,
+      "korean": "주소를 쓰다",
+      "romanization": "jusoreul sseuda",
+      "tamilMeaning": "முகவரியை எழுத",
+      "englishMeaning": "to write an address",
+      "sourceEnglish": "to write an address",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/write-address.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "봉투에 이름과 주소를 쓰셨어요?",
+        "romanization": "Bongtue ireumgwa jusoreul sseusyeosseoyo?",
+        "tamilMeaning": "உறையில் பெயரும் முகவரியும் எழுதினீர்களா?",
+        "englishMeaning": "Did you write your name and address on the envelope?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v028",
+      "chapter": 23,
+      "korean": "포장하다",
+      "romanization": "pojanghada",
+      "tamilMeaning": "பொதி கட்ட",
+      "englishMeaning": "to pack",
+      "sourceEnglish": "to pack",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/pack-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 포장했어요.",
+        "romanization": "Sangjareul pojanghaesseoyo.",
+        "tamilMeaning": "பெட்டியைப் பொதி செய்தேன்.",
+        "englishMeaning": "I packed the box.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v029",
+      "chapter": 23,
+      "korean": "요금을 내다",
+      "romanization": "yogeumeul naeda",
+      "tamilMeaning": "கட்டணம் செலுத்த",
+      "englishMeaning": "to pay a fee",
+      "sourceEnglish": "to pay a fee",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/pay-fee.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다라 씨는 우편 요금을 얼마 내야 돼요?",
+        "romanization": "Dara-ssi-neun upyeon yogeumeul eolma naeya dwaeyo?",
+        "tamilMeaning": "தாரா எவ்வளவு அஞ்சல் கட்டணம் செலுத்த வேண்டும்?",
+        "englishMeaning": "How much postage does Dara need to pay?",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v030",
+      "chapter": 23,
+      "korean": "킬로그램 (kg)",
+      "romanization": "killogeuraem (kg)",
+      "tamilMeaning": "கிலோகிராம் (kg)",
+      "englishMeaning": "kilogram (kg)",
+      "sourceEnglish": "kilogram (kg)",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/kilogram.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무게가 4kg이니까 항공 우편 요금이 달라요.",
+        "romanization": "Mugega sa-kilogeuraem-inikka hanggong upyeon yogeumi dallayo.",
+        "tamilMeaning": "எடை 4 கிலோகிராம் என்பதால் விமான அஞ்சல் கட்டணம் வேறுபடும்.",
+        "englishMeaning": "The postage depends on the package weighing four kilograms.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v031",
+      "chapter": 23,
+      "korean": "저울에 올리다",
+      "romanization": "jeoure ollida",
+      "tamilMeaning": "தராசில் வைக்க",
+      "englishMeaning": "to place on a scale",
+      "sourceEnglish": "to place on a scale",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/place-on-scale.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저울 위에 올려 주세요.",
+        "romanization": "Jeoul wie ollyeo juseyo.",
+        "tamilMeaning": "தராசின் மேல் வையுங்கள்.",
+        "englishMeaning": "Please place it on the scale.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    },
+    {
+      "id": "ch23-v032",
+      "chapter": 23,
+      "korean": "무게를 재다",
+      "romanization": "mugereul jaeda",
+      "tamilMeaning": "எடையை அளக்க",
+      "englishMeaning": "to weigh",
+      "sourceEnglish": "to weigh",
+      "category": "The Post Office",
+      "image": "/images/chapter-23/services/weigh-package.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저울로 소포의 무게를 재요.",
+        "romanization": "Jeoullo sopoui mugereul jaeyo.",
+        "tamilMeaning": "தராசில் பார்சலின் எடையை அளக்கிறார்கள்.",
+        "englishMeaning": "Weigh the package on a scale.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-23",
+        "post-office",
+        "post-office"
+      ],
+      "sourcePage": 274
+    }
+  ]
+}

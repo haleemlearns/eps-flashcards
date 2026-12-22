@@ -1,0 +1,1013 @@
+{
+  "chapter": 15,
+  "slug": "chapter-15",
+  "title": "옷차림",
+  "englishTitle": "Clothing",
+  "description": "Ask and answer about clothing, describe colors and what people are wearing, and study -고 있다 (state) and -(으)ㄴ.",
+  "heroImage": "/images/chapter-15/hero-clothing.webp",
+  "categoryDescriptions": {
+    "Clothing": "Clothing vocabulary and the verb 입다, printed page 191.",
+    "Footwear": "Shoes and socks, with the verb 신다, printed page 191.",
+    "Headwear & accessories": "Headwear and glasses, with the verb 쓰다, printed page 191.",
+    "Colors": "Twelve color words printed page 194.",
+    "Related words": "Shopping mall, wedding, bright, and dark, printed page 194."
+  },
+  "practicePattern": {
+    "korean": "무슨 옷을 입고 있어요? — 셔츠하고 반바지를 입고 있어요.",
+    "romanization": "Museun oseul ipgo isseoyo? — Syeocheuhago banbajireul ipgo isseoyo.",
+    "tamilMeaning": "என்ன ஆடை அணிந்திருக்கிறீர்கள்? — சட்டையும் குறுகிய கால்சட்டையும் அணிந்திருக்கிறேன்.",
+    "englishMeaning": "What are you wearing? — I am wearing a shirt and shorts.",
+    "note": "Textbook conversation, printed page 193."
+  },
+  "grammarLessons": [
+    {
+      "id": "state--go-issda",
+      "koreanPattern": "-고 있다 (state)",
+      "tamilTitle": "செயல் முடிந்தபின் தொடரும் நிலையைச் சொல்லும் -고 있다",
+      "beginnerSummaryTamil": "சில வினைச்சொற்களுடன் -고 있다 சேரும்போது, செயல் முடிந்த பின்பும் அதன் விளைவு அல்லது உணர்வு தொடர்ந்து இருக்கும் நிலையைக் காட்டுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "செயலின் விளைவு தொடர்ந்து இருப்பதைக் குறிக்கவும்",
+          "formula": "வினைவேர் + -고 있다",
+          "explanationTamil": "입다, 신다, 쓰다 போன்ற சில வினைச்சொற்களுடன் -고 있다 சேரும்போது, அணிந்திருக்கும் நிலை போன்ற செயல் முடிந்த பின்வரும் விளைவைக் காட்டுகிறது."
+        },
+        {
+          "titleTamil": "மரியாதைக்குரிய எழுவாயுடன் -고 계시다 பயன்படுத்தவும்",
+          "formula": "மரியாதைக்குரிய நபர் + -고 계시다",
+          "explanationTamil": "மரியாதை பெறும் நபரைப் பற்றிப் பேசும்போது -고 있다 என்பதற்குப் பதிலாக -고 계시다 பயன்படுத்தப்படுகிறது. எடுத்துக்காட்டு: 할머니께서 안경을 쓰고 계세요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "바지를 입고 있어요.",
+          "romanization": "Bajireul ipgo isseoyo.",
+          "tamilMeaning": "கால்சட்டை அணிந்திருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 192
+        },
+        {
+          "korean": "안경을 쓰고 있어요.",
+          "romanization": "Angyeongeul sseugo isseoyo.",
+          "tamilMeaning": "கண்ணாடி அணிந்திருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 192
+        },
+        {
+          "korean": "운동화를 신고 있어요.",
+          "romanization": "Undonghwareul singo isseoyo.",
+          "tamilMeaning": "விளையாட்டுக் காலணிகளை அணிந்திருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 192
+        },
+        {
+          "korean": "할머니께서 안경을 쓰고 계세요.",
+          "romanization": "Halmeonikkeseo angyeongeul sseugo gyeseyo.",
+          "tamilMeaning": "பாட்டி கண்ணாடி அணிந்திருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 192
+        }
+      ],
+      "tipTamil": "இது வெறும் செயல் இப்போது நடைபெறுகிறது என்பதைக் குறிக்காமல், செயல் முடிந்த பின் நிலை தொடர்வதையும் குறிக்கலாம். மரியாதை வடிவமான -고 계시다-ஐ நினைவில் கொள்ளுங்கள்.",
+      "sourcePages": [
+        192
+      ]
+    },
+    {
+      "id": "adjective-modifier--eun",
+      "koreanPattern": "-(으)ㄴ",
+      "tamilTitle": "பெயர்ச்சொல்லை விவரிக்கும் உரிச்சொல் வடிவம் -(으)ㄴ",
+      "beginnerSummaryTamil": "உரிச்சொல்லுடன் -(으)ㄴ சேர்த்து, அதற்குப் பின் வரும் பெயர்ச்சொல்லின் தற்போதைய நிலை அல்லது பண்பை விவரிக்கலாம்.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள உரிச்சொல்லுக்கு -은 சேர்க்கவும்",
+          "formula": "받침 O + -은",
+          "explanationTamil": "உரிச்சொல் வேர் இறுதி மெய்யில் முடிந்தால் -은 சேர்க்கவும். எடுத்துக்காட்டு: 작다 → 작은."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ 받침ில் முடியும் வேருக்கு -ㄴ சேர்க்கவும்",
+          "formula": "받침 X / 받침 ㄹ + -ㄴ",
+          "explanationTamil": "உரிச்சொல் வேர் உயிரெழுத்தில் அல்லது ㄹ 받침ில் முடிந்தால் -ㄴ சேர்க்கவும். எடுத்துக்காட்டு: 예쁘다 → 예쁜."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "예쁜 바지를 샀어요.",
+          "romanization": "Yebbeun bajireul sasseoyo.",
+          "tamilMeaning": "அழகான கால்சட்டையை வாங்கினேன்.",
+          "source": "textbook",
+          "sourcePage": 195
+        },
+        {
+          "korean": "따뜻한 잠바를 입어요.",
+          "romanization": "Ttatteuthan jambareul ibeoyo.",
+          "tamilMeaning": "சூடான ஜாக்கெட்டை அணிகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 195
+        },
+        {
+          "korean": "책상 위에 작은 가방이 있어요.",
+          "romanization": "Chaeksang wie jageun gabangi isseoyo.",
+          "tamilMeaning": "மேசையின் மேல் சிறிய பை இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 195
+        }
+      ],
+      "tipTamil": "재미있다, 재미없다, 맛있다, 맛없다 போன்ற சில உரிச்சொற்களுடன் -는 பயன்படுத்தப்படுகிறது: 재미있는 책, 맛있는 빵.",
+      "sourcePages": [
+        195
+      ]
+    }
+  ],
+  "source": {
+    "file": "15.pdf (user-provided source)",
+    "pages": "190–199",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 190–199. The 33 displayed vocabulary entries, both grammar lessons, opening dialogue, conversations, pronunciation, color and clothing activities, useful expression, traditional-clothing culture text, self-assessment, all reading/listening questions and the printed partial listening script are represented. Full source-page scans and source-derived artwork crops are included. Tamil translations, romanization, and selected guided-practice examples are supplementary. No blank activity response, reading/listening answer, or missing audio has been invented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "limitations": [
+      "The PDF references original audio tracks 98, 99, 100, 101, and 102, but no separate playable audio files were supplied and no audio assets are present in the repository. Each track is marked unavailable; browser-generated speech is not represented as textbook audio.",
+      "The supplied pages contain no answer key. All fill-in, speaking, reading, and listening activities are preserved without selecting or adding answers. The printed listening script is partial; missing dialogue is not reconstructed.",
+      "Tamil translations, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations remain identified as source text.",
+      "The small lead-in text before the first picture-based adjective blank on printed page 195 is unclear in the supplied raster. The full page scan is preserved and the prompt has not been guessed."
+    ]
+  },
+  "categories": [
+    "Clothing",
+    "Footwear",
+    "Headwear & accessories",
+    "Colors",
+    "Related words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch15-v001",
+      "chapter": 15,
+      "korean": "입다",
+      "romanization": "ipda",
+      "tamilMeaning": "ஆடைகளை அணிதல்",
+      "englishMeaning": "to wear (clothes)",
+      "sourceEnglish": "to wear (clothes)",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/t-shirt.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바지를 입고 있어요.",
+        "romanization": "Bajireul ipgo isseoyo.",
+        "tamilMeaning": "கால்சட்டை அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing pants.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v002",
+      "chapter": 15,
+      "korean": "청바지",
+      "romanization": "cheongbaji",
+      "tamilMeaning": "ஜீன்ஸ்",
+      "englishMeaning": "jeans",
+      "sourceEnglish": "jeans",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/jeans.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청바지를 입어요.",
+        "romanization": "Cheongbajireul ibeoyo.",
+        "tamilMeaning": "நான் ஜீன்ஸ் அணிகிறேன்.",
+        "englishMeaning": "I wear jeans.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v003",
+      "chapter": 15,
+      "korean": "티셔츠",
+      "romanization": "tisyeocheu",
+      "tamilMeaning": "டி-ஷர்ட்",
+      "englishMeaning": "t-shirt",
+      "sourceEnglish": "t-shirt",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/t-shirt.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 노란색 티셔츠 어때요?",
+        "romanization": "I noransaek tisyeocheu eottaeyo?",
+        "tamilMeaning": "இந்த மஞ்சள் நிற டி-ஷர்ட் எப்படி இருக்கிறது?",
+        "englishMeaning": "What do you think of this yellow T-shirt?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v004",
+      "chapter": 15,
+      "korean": "잠바(점퍼)",
+      "romanization": "jamba (jeompeo)",
+      "tamilMeaning": "ஜாக்கெட்",
+      "englishMeaning": "jacket",
+      "sourceEnglish": "jacket",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/jacket.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 잠바 어때요?",
+        "romanization": "I jamba eottaeyo?",
+        "tamilMeaning": "இந்த ஜாக்கெட் எப்படி இருக்கிறது?",
+        "englishMeaning": "How about this jacket?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v005",
+      "chapter": 15,
+      "korean": "원피스",
+      "romanization": "wonpiseu",
+      "tamilMeaning": "ஒற்றைத் துணி உடை",
+      "englishMeaning": "dress",
+      "sourceEnglish": "dress",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/dress.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 이 파란색 원피스는 어때요?",
+        "romanization": "Geureom i paransaek wonpiseuneun eottaeyo?",
+        "tamilMeaning": "அப்படியானால் இந்த நீல நிற உடை எப்படி இருக்கிறது?",
+        "englishMeaning": "Then how about this blue dress?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v006",
+      "chapter": 15,
+      "korean": "치마",
+      "romanization": "chima",
+      "tamilMeaning": "பாவாடை",
+      "englishMeaning": "skirt",
+      "sourceEnglish": "skirt",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/skirt.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 짧은 치마를 안 좋아해요.",
+        "romanization": "Jeoneun jjareun chimareul an joahaeyo.",
+        "tamilMeaning": "எனக்கு குட்டையான பாவாடைகள் பிடிக்காது.",
+        "englishMeaning": "I do not like short skirts.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v007",
+      "chapter": 15,
+      "korean": "반바지",
+      "romanization": "banbaji",
+      "tamilMeaning": "குறுகிய கால்சட்டை",
+      "englishMeaning": "shorts",
+      "sourceEnglish": "shorts",
+      "category": "Clothing",
+      "image": "/images/chapter-15/vocabulary/shorts.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "셔츠하고 반바지를 입고 있어요.",
+        "romanization": "Syeocheuhago banbajireul ipgo isseoyo.",
+        "tamilMeaning": "சட்டையும் குறுகிய கால்சட்டையும் அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing a shirt and shorts.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "clothing-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v008",
+      "chapter": 15,
+      "korean": "신다",
+      "romanization": "sinda",
+      "tamilMeaning": "காலணிகளை அணிதல்",
+      "englishMeaning": "to wear (shoes)",
+      "sourceEnglish": "to wear (shoes)",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/sneakers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운동화를 신고 있어요.",
+        "romanization": "Undonghwareul singo isseoyo.",
+        "tamilMeaning": "விளையாட்டுக் காலணிகளை அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing sneakers.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v009",
+      "chapter": 15,
+      "korean": "운동화",
+      "romanization": "undonghwa",
+      "tamilMeaning": "விளையாட்டுக் காலணிகள்",
+      "englishMeaning": "sneakers",
+      "sourceEnglish": "sneakers",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/sneakers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운동화를 신고 있어요.",
+        "romanization": "Undonghwareul singo isseoyo.",
+        "tamilMeaning": "விளையாட்டுக் காலணிகளை அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing sneakers.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v010",
+      "chapter": 15,
+      "korean": "슬리퍼",
+      "romanization": "seullipeo",
+      "tamilMeaning": "ஸ்லிப்பர்கள்",
+      "englishMeaning": "slippers",
+      "sourceEnglish": "slippers",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/slippers.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "슬리퍼를 신어요.",
+        "romanization": "Seullipeoreul sineoyo.",
+        "tamilMeaning": "நான் ஸ்லிப்பர்களை அணிகிறேன்.",
+        "englishMeaning": "I wear slippers.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v011",
+      "chapter": 15,
+      "korean": "구두",
+      "romanization": "gudu",
+      "tamilMeaning": "முறைசார் காலணிகள்",
+      "englishMeaning": "(formal) shoes",
+      "sourceEnglish": "(formal) shoes",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/formal-shoes.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "구두가 작아요?",
+        "romanization": "Guduga jagayo?",
+        "tamilMeaning": "காலணிகள் சிறியதாக இருக்கிறதா?",
+        "englishMeaning": "Are the shoes small?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v012",
+      "chapter": 15,
+      "korean": "양말",
+      "romanization": "yangmal",
+      "tamilMeaning": "காலுறைகள்",
+      "englishMeaning": "socks",
+      "sourceEnglish": "socks",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/socks.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양말을 신어요.",
+        "romanization": "Yangmareul sineoyo.",
+        "tamilMeaning": "நான் காலுறைகளை அணிகிறேன்.",
+        "englishMeaning": "I put on socks.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v013",
+      "chapter": 15,
+      "korean": "장화",
+      "romanization": "janghwa",
+      "tamilMeaning": "மழைக்கால பூட்ஸ்",
+      "englishMeaning": "rain boots",
+      "sourceEnglish": "rain boots",
+      "category": "Footwear",
+      "image": "/images/chapter-15/vocabulary/rain-boots.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 올 때 장화를 신어요.",
+        "romanization": "Biga ol ttae janghwareul sineoyo.",
+        "tamilMeaning": "மழை பெய்யும்போது மழைக்கால பூட்ஸை அணிகிறேன்.",
+        "englishMeaning": "I wear rain boots when it rains.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "footwear"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v014",
+      "chapter": 15,
+      "korean": "쓰다",
+      "romanization": "sseuda",
+      "tamilMeaning": "தலையில் அணிதல்",
+      "englishMeaning": "to wear (on the head)",
+      "sourceEnglish": "to wear (on the head)",
+      "category": "Headwear & accessories",
+      "image": "/images/chapter-15/vocabulary/cap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안경을 쓰고 있어요.",
+        "romanization": "Angyeongeul sseugo isseoyo.",
+        "tamilMeaning": "கண்ணாடி அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing glasses.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "headwear-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v015",
+      "chapter": 15,
+      "korean": "안경",
+      "romanization": "angyeong",
+      "tamilMeaning": "கண்ணாடி",
+      "englishMeaning": "glasses",
+      "sourceEnglish": "glasses",
+      "category": "Headwear & accessories",
+      "image": "/images/chapter-15/vocabulary/glasses.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안경을 쓰고 있어요.",
+        "romanization": "Angyeongeul sseugo isseoyo.",
+        "tamilMeaning": "கண்ணாடி அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing glasses.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "headwear-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v016",
+      "chapter": 15,
+      "korean": "선글라스",
+      "romanization": "seongeullaseu",
+      "tamilMeaning": "சன்-கிளாஸ்",
+      "englishMeaning": "sunglasses",
+      "sourceEnglish": "sunglasses",
+      "category": "Headwear & accessories",
+      "image": "/images/chapter-15/vocabulary/sunglasses.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선글라스를 쓰고 있어요.",
+        "romanization": "Seongeullaseureul sseugo isseoyo.",
+        "tamilMeaning": "சன்-கிளாஸ் அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am wearing sunglasses.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "headwear-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v017",
+      "chapter": 15,
+      "korean": "모자",
+      "romanization": "moja",
+      "tamilMeaning": "தொப்பி",
+      "englishMeaning": "cap",
+      "sourceEnglish": "cap",
+      "category": "Headwear & accessories",
+      "image": "/images/chapter-15/vocabulary/cap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그리고 모자를 쓰고 있어요.",
+        "romanization": "Geurigo mojareul sseugo isseoyo.",
+        "tamilMeaning": "மேலும் தொப்பி அணிந்திருக்கிறேன்.",
+        "englishMeaning": "I am also wearing a cap.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "headwear-and-accessories"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 191
+    },
+    {
+      "id": "ch15-v018",
+      "chapter": 15,
+      "korean": "빨간색",
+      "romanization": "ppalgansaek",
+      "tamilMeaning": "சிவப்பு நிறம்",
+      "englishMeaning": "red",
+      "sourceEnglish": "red",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-red.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모자가 빨간색이에요?",
+        "romanization": "Mojaga ppalgansaegieyo?",
+        "tamilMeaning": "தொப்பி சிவப்பு நிறமா?",
+        "englishMeaning": "Is the cap red?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v019",
+      "chapter": 15,
+      "korean": "주황색",
+      "romanization": "juhwangsaek",
+      "tamilMeaning": "ஆரஞ்சு நிறம்",
+      "englishMeaning": "orange",
+      "sourceEnglish": "orange",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-orange.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주황색 가방이 있어요.",
+        "romanization": "Juhwangsaek gabangi isseoyo.",
+        "tamilMeaning": "ஆரஞ்சு நிறப் பை இருக்கிறது.",
+        "englishMeaning": "There is an orange bag.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v020",
+      "chapter": 15,
+      "korean": "노란색",
+      "romanization": "noransaek",
+      "tamilMeaning": "மஞ்சள் நிறம்",
+      "englishMeaning": "yellow",
+      "sourceEnglish": "yellow",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-yellow.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 노란색 치마가 예쁘네요.",
+        "romanization": "I noransaek chimaga yeppeuneyo.",
+        "tamilMeaning": "இந்த மஞ்சள் நிறப் பாவாடை அழகாக இருக்கிறது.",
+        "englishMeaning": "This yellow skirt is pretty.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v021",
+      "chapter": 15,
+      "korean": "초록색",
+      "romanization": "choroksaek",
+      "tamilMeaning": "பச்சை நிறம்",
+      "englishMeaning": "green",
+      "sourceEnglish": "green",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-green.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 초록색 운동화는 어때요?",
+        "romanization": "I choroksaek undonghwaneun eottaeyo?",
+        "tamilMeaning": "இந்தப் பச்சை நிற விளையாட்டுக் காலணிகள் எப்படி இருக்கின்றன?",
+        "englishMeaning": "What do you think of these green sneakers?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v022",
+      "chapter": 15,
+      "korean": "하늘색",
+      "romanization": "haneulsaek",
+      "tamilMeaning": "வான்நீல நிறம்",
+      "englishMeaning": "sky blue",
+      "sourceEnglish": "sky blue",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-sky-blue.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하늘색 셔츠를 좋아해요.",
+        "romanization": "Haneulsaek syeocheureul joahaeyo.",
+        "tamilMeaning": "வான்நீல நிறச் சட்டை எனக்குப் பிடிக்கும்.",
+        "englishMeaning": "I like sky-blue shirts.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v023",
+      "chapter": 15,
+      "korean": "파란색",
+      "romanization": "paransaek",
+      "tamilMeaning": "நீல நிறம்",
+      "englishMeaning": "blue",
+      "sourceEnglish": "blue",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-blue.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 파란색을 좋아해요.",
+        "romanization": "Aniyo, paransaeg-eul joahaeyo.",
+        "tamilMeaning": "இல்லை, நீல நிறம் பிடிக்கும்.",
+        "englishMeaning": "No, I like blue.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v024",
+      "chapter": 15,
+      "korean": "보라색",
+      "romanization": "borasaek",
+      "tamilMeaning": "ஊதா நிறம்",
+      "englishMeaning": "violet",
+      "sourceEnglish": "violet",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-violet.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보라색 티셔츠가 예뻐요.",
+        "romanization": "Borasaek tisyeocheuga yeppeoyo.",
+        "tamilMeaning": "ஊதா நிற டி-ஷர்ட் அழகாக இருக்கிறது.",
+        "englishMeaning": "The violet T-shirt is pretty.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v025",
+      "chapter": 15,
+      "korean": "분홍색",
+      "romanization": "bunhongsaek",
+      "tamilMeaning": "இளஞ்சிவப்பு நிறம்",
+      "englishMeaning": "pink",
+      "sourceEnglish": "pink",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-pink.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "분홍색 모자를 써요.",
+        "romanization": "Bunhongsaek mojareul sseoyo.",
+        "tamilMeaning": "இளஞ்சிவப்பு நிறத் தொப்பியை அணிகிறேன்.",
+        "englishMeaning": "I wear a pink cap.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v026",
+      "chapter": 15,
+      "korean": "회색",
+      "romanization": "hoesaek",
+      "tamilMeaning": "சாம்பல் நிறம்",
+      "englishMeaning": "gray",
+      "sourceEnglish": "gray",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-gray.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회색 양말을 신어요.",
+        "romanization": "Hoesaek yangmareul sineoyo.",
+        "tamilMeaning": "சாம்பல் நிறக் காலுறைகளை அணிகிறேன்.",
+        "englishMeaning": "I wear gray socks.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v027",
+      "chapter": 15,
+      "korean": "까만색",
+      "romanization": "kkamansaek",
+      "tamilMeaning": "கருப்பு நிறம்",
+      "englishMeaning": "black",
+      "sourceEnglish": "black",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-black.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "까만색 잠바를 입어요.",
+        "romanization": "Kkamansaek jambareul ibeoyo.",
+        "tamilMeaning": "கருப்பு நிற ஜாக்கெட்டை அணிகிறேன்.",
+        "englishMeaning": "I wear a black jacket.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v028",
+      "chapter": 15,
+      "korean": "하얀색",
+      "romanization": "hayansaek",
+      "tamilMeaning": "வெள்ளை நிறம்",
+      "englishMeaning": "white",
+      "sourceEnglish": "white",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-white.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하얀색 운동화를 신어요.",
+        "romanization": "Hayansaek undonghwareul sineoyo.",
+        "tamilMeaning": "வெள்ளை நிற விளையாட்டுக் காலணிகளை அணிகிறேன்.",
+        "englishMeaning": "I wear white sneakers.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v029",
+      "chapter": 15,
+      "korean": "갈색",
+      "romanization": "galsaek",
+      "tamilMeaning": "பழுப்பு நிறம்",
+      "englishMeaning": "brown",
+      "sourceEnglish": "brown",
+      "category": "Colors",
+      "image": "/images/chapter-15/vocabulary/color-brown.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "갈색 가방이 있어요.",
+        "romanization": "Galsaek gabangi isseoyo.",
+        "tamilMeaning": "பழுப்பு நிறப் பை இருக்கிறது.",
+        "englishMeaning": "There is a brown bag.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "colors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v030",
+      "chapter": 15,
+      "korean": "쇼핑몰",
+      "romanization": "syopingmol",
+      "tamilMeaning": "வணிக வளாகம்",
+      "englishMeaning": "shopping mall",
+      "sourceEnglish": "shopping mall",
+      "category": "Related words",
+      "image": "/images/chapter-15/vocabulary/related-shopping-mall.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인터넷 쇼핑몰에서 옷을 봐요.",
+        "romanization": "Inteonet syopingmolleseo oseul bwayo.",
+        "tamilMeaning": "இணைய வணிக வளாகத்தில் ஆடைகளைப் பார்க்கிறேன்.",
+        "englishMeaning": "I look at clothes on an online shopping mall.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v031",
+      "chapter": 15,
+      "korean": "결혼식",
+      "romanization": "gyeolhonsik",
+      "tamilMeaning": "திருமண விழா",
+      "englishMeaning": "wedding",
+      "sourceEnglish": "wedding",
+      "category": "Related words",
+      "image": "/images/chapter-15/vocabulary/related-wedding.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주 일요일에 친구 결혼식이 있어요.",
+        "romanization": "Ibeon ju iryoire chingu gyeolhonsigi isseoyo.",
+        "tamilMeaning": "இந்த ஞாயிற்றுக்கிழமை நண்பரின் திருமணம் இருக்கிறது.",
+        "englishMeaning": "I have a friend’s wedding this Sunday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v032",
+      "chapter": 15,
+      "korean": "밝다",
+      "romanization": "bakda",
+      "tamilMeaning": "பிரகாசமாக / ஒளிமயமாக இருத்தல்",
+      "englishMeaning": "to be bright",
+      "sourceEnglish": "to be bright",
+      "category": "Related words",
+      "image": "/images/chapter-15/vocabulary/related-bright.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "색깔이 너무 밝아요.",
+        "romanization": "Saekkkari neomu balgayo.",
+        "tamilMeaning": "நிறம் மிகவும் பிரகாசமாக இருக்கிறது.",
+        "englishMeaning": "The color is very bright.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 194
+    },
+    {
+      "id": "ch15-v033",
+      "chapter": 15,
+      "korean": "어둡다",
+      "romanization": "eodupda",
+      "tamilMeaning": "இருண்டதாக இருத்தல்",
+      "englishMeaning": "to be dark",
+      "sourceEnglish": "to be dark",
+      "category": "Related words",
+      "image": "/images/chapter-15/vocabulary/related-dark.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 색깔은 조금 어두워요.",
+        "romanization": "I saekkareun jogeum eoduwo-yo.",
+        "tamilMeaning": "இந்த நிறம் சற்றே இருண்டுள்ளது.",
+        "englishMeaning": "This color is a little dark.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-15",
+        "clothing",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 194
+    }
+  ]
+}

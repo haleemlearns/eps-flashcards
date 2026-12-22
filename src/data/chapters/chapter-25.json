@@ -111,7 +111,7 @@
   "source": {
     "file": "25.pdf (user-provided source)",
     "pages": "Printed pages 290–299",
-    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 290–299. Educational-program and program-participation vocabulary, both grammar lessons and exercises, the application and singing-contest conversations, pronunciation, useful expression, Foreign Workers Counseling Center information, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented.",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 290–299. Educational-program and program-participation vocabulary, both grammar lessons and exercises, the application and singing-contest conversations, pronunciation, useful expression, Foreign Workers Counseling Center information, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented. Each vocabulary entry now has its own focused image crop. The related-word strips for ch25-v007–v010 and ch25-v017–v019 are text-only in the printed source; their images are representative crops from nearby support-center, class, and conversation artwork.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -147,7 +147,7 @@
       "englishMeaning": "Korean language education",
       "sourceEnglish": "Korean language education",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국어 교육을 신청하러 센터에 왔어요.",
@@ -173,7 +173,7 @@
       "englishMeaning": "computer education",
       "sourceEnglish": "computer education",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "컴퓨터 교육은 언제까지 해요?",
@@ -200,7 +200,7 @@
       "englishMeaning": "legal education",
       "sourceEnglish": "legal education",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "법률 교육을 들으러 왔습니다.",
@@ -227,7 +227,7 @@
       "englishMeaning": "job training",
       "sourceEnglish": "job training",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 다음 달부터 무료 직업 훈련을 받으려고 합니다.",
@@ -254,7 +254,7 @@
       "englishMeaning": "safety education",
       "sourceEnglish": "safety education",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "안전 교육을 받으러 센터에 왔어요.",
@@ -280,7 +280,7 @@
       "englishMeaning": "cultural experience",
       "sourceEnglish": "cultural experience",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "센터에서 문화 체험을 할 수 있어요.",
@@ -306,7 +306,7 @@
       "englishMeaning": "Foreign Workers Support Center",
       "sourceEnglish": "Foreign Workers Support Center",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "외국인근로자지원센터에 전화했어요.",
@@ -332,7 +332,7 @@
       "englishMeaning": "to be right/correct",
       "sourceEnglish": "to be right/correct",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이 답이 맞아요.",
@@ -358,7 +358,7 @@
       "englishMeaning": "several",
       "sourceEnglish": "several",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "센터에 여러 프로그램이 있어요.",
@@ -384,7 +384,7 @@
       "englishMeaning": "all",
       "sourceEnglish": "all",
       "category": "Educational Programs",
-      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "프로그램을 다 신청했어요.",
@@ -410,7 +410,7 @@
       "englishMeaning": "to take a class",
       "sourceEnglish": "to take a class",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "오늘 한국어 수업을 들어요.",
@@ -436,7 +436,7 @@
       "englishMeaning": "to receive counseling",
       "sourceEnglish": "to receive counseling",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "상담을 받으러 상담센터에 갔어요.",
@@ -463,7 +463,7 @@
       "englishMeaning": "to use interpretation services",
       "sourceEnglish": "to use interpretation services",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "필요하면 통역 서비스를 이용해 보세요.",
@@ -490,7 +490,7 @@
       "englishMeaning": "to participate in an event",
       "sourceEnglish": "to participate in an event",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "노래 대회에 참여하고 싶어요.",
@@ -516,7 +516,7 @@
       "englishMeaning": "to receive free medical treatment",
       "sourceEnglish": "to receive free medical treatment",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "무료 진료를 받으러 센터에 갔어요.",
@@ -542,7 +542,7 @@
       "englishMeaning": "to volunteer",
       "sourceEnglish": "to volunteer",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "주말에 자원봉사를 해요.",
@@ -568,7 +568,7 @@
       "englishMeaning": "to be nervous",
       "sourceEnglish": "to be nervous",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "많은 사람들 앞에서 노래하면 떨려요.",
@@ -595,7 +595,7 @@
       "englishMeaning": "to be worried",
       "sourceEnglish": "to be worried",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아직 시간이 많으니까 걱정하지 마세요.",
@@ -622,7 +622,7 @@
       "englishMeaning": "to bring (something to someone)",
       "sourceEnglish": "to bring (something to someone)",
       "category": "Program Participation",
-      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "image": "/images/chapter-25/vocabulary/items/ch25-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그럼 얼른 신청서를 갖다줄게요.",

@@ -41,8 +41,6 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   const dragControls = useDragControls();
   const suppressCardTapRef = useRef(false);
   const suppressCardTapTimerRef = useRef<number | null>(null);
-  const touchScrollLockRef = useRef(false);
-  const touchScrollPositionRef = useRef<{ x: number; y: number } | null>(null);
   const speed = speech.defaultSpeed;
 
   // Resolve the whole card by stable ID so its Korean, meanings, and image stay paired.
@@ -71,40 +69,6 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
     if (suppressCardTapTimerRef.current !== null) window.clearTimeout(suppressCardTapTimerRef.current);
   }, []);
 
-  useEffect(() => {
-    const preventTouchScroll = (event: TouchEvent) => {
-      if (touchScrollLockRef.current && event.cancelable) event.preventDefault();
-    };
-    const restoreViewportPosition = () => {
-      const position = touchScrollPositionRef.current;
-      if (!touchScrollLockRef.current || !position) return;
-      if (window.scrollX !== position.x || window.scrollY !== position.y) {
-        window.scrollTo({ left: position.x, top: position.y, behavior: "instant" });
-      }
-    };
-    const releaseTouchScrollLock = () => {
-      touchScrollLockRef.current = false;
-      touchScrollPositionRef.current = null;
-    };
-
-    document.addEventListener("touchmove", preventTouchScroll, { passive: false });
-    document.addEventListener("pointerup", releaseTouchScrollLock);
-    document.addEventListener("pointercancel", releaseTouchScrollLock);
-    document.addEventListener("touchend", releaseTouchScrollLock);
-    document.addEventListener("touchcancel", releaseTouchScrollLock);
-    window.addEventListener("scroll", restoreViewportPosition, { passive: true });
-    window.addEventListener("blur", releaseTouchScrollLock);
-    return () => {
-      document.removeEventListener("touchmove", preventTouchScroll);
-      document.removeEventListener("pointerup", releaseTouchScrollLock);
-      document.removeEventListener("pointercancel", releaseTouchScrollLock);
-      document.removeEventListener("touchend", releaseTouchScrollLock);
-      document.removeEventListener("touchcancel", releaseTouchScrollLock);
-      window.removeEventListener("scroll", restoreViewportPosition);
-      window.removeEventListener("blur", releaseTouchScrollLock);
-    };
-  }, []);
-
   const next = useCallback(() => {
     if (!items.length) return;
     setSlideDirection(1);
@@ -120,12 +84,6 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   }, [items.length]);
 
   const flip = useCallback(() => setFlipped((value) => !value), []);
-
-  const handleTouchPointerDown = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType !== "touch") return;
-    touchScrollPositionRef.current = { x: window.scrollX, y: window.scrollY };
-    touchScrollLockRef.current = true;
-  }, []);
 
   const handleDragStart = useCallback(() => {
     suppressCardTapRef.current = true;
@@ -224,7 +182,6 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
           <motion.div
             key={current.id}
             className="flashcard-slide"
-            onPointerDownCapture={handleTouchPointerDown}
             custom={slideDirection}
             variants={flashcardSlideVariants}
             initial="enter"

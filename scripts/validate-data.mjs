@@ -967,7 +967,16 @@ for (const file of files) {
     if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
       errors.push(`${file}: vocabulary must match the printed Korean labels, English glosses, and page sequence from pp. 331 and 334.`);
     }
+    const chapter29ImagePaths = new Set();
     for (const item of chapter.vocabulary) {
+      const expectedImage = `/images/chapter-29/vocabulary/items/${item.id}.webp`;
+      if (item.image !== expectedImage) {
+        errors.push(`${file}: Chapter 29 vocabulary ${item.id} must use its own item-level image crop (${expectedImage}).`);
+      }
+      if (chapter29ImagePaths.has(item.image)) {
+        errors.push(`${file}: Chapter 29 vocabulary ${item.id} reuses another item's image crop.`);
+      }
+      chapter29ImagePaths.add(item.image);
       if (!item.sourceEnglish || ![331, 334].includes(item.sourcePage)) {
         errors.push(`${file}: Chapter 29 vocabulary ${item.id} needs its printed English gloss and source page 331 or 334.`);
       }

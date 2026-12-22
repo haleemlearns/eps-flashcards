@@ -111,7 +111,7 @@
   "source": {
     "file": "29.pdf (user-provided source)",
     "pages": "Printed pages 330–339",
-    "notes": "All ten supplied PDF pages were rendered and visually checked against the original scans. PDF pages 1–10 map in order to printed pages 330–339. The chapter opening and objectives, both vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Printed English glosses and source translations are retained; Tamil meanings, romanization, and learner translations are supplementary support.",
+    "notes": "All ten supplied PDF pages were rendered and visually checked against the original scans. PDF pages 1–10 map in order to printed pages 330–339. The chapter opening and objectives, both vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Printed English glosses and source translations are retained; Tamil meanings, romanization, and learner translations are supplementary support. Vocabulary-card artwork is cropped to one illustration per item. The 12 related-word entries without dedicated printed illustrations use the closest relevant illustration from the chapter’s pictured vocabulary; no new artwork was invented.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -146,7 +146,7 @@
       "englishMeaning": "to make noise",
       "sourceEnglish": "to make noise",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "도서관에서 떠들면 안 돼요.",
@@ -172,7 +172,7 @@
       "englishMeaning": "to run around",
       "sourceEnglish": "to run around",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "마트에서 뛰어다니면 안 돼요.",
@@ -198,7 +198,7 @@
       "englishMeaning": "to cut in line",
       "sourceEnglish": "to cut in line",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "줄에서 새치기하면 안 돼요.",
@@ -224,7 +224,7 @@
       "englishMeaning": "to spit",
       "sourceEnglish": "to spit",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "길에 침을 뱉으면 안 돼요.",
@@ -250,7 +250,7 @@
       "englishMeaning": "to smoke (a cigarette)",
       "sourceEnglish": "to smoke (a cigarette)",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "금연 구역에서 담배를 피우면 안 돼요.",
@@ -276,7 +276,7 @@
       "englishMeaning": "to toss away cigarette butts",
       "sourceEnglish": "to toss away cigarette butts",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "담배꽁초를 쓰레기통에 버려요.",
@@ -302,7 +302,7 @@
       "englishMeaning": "to jaywalk",
       "sourceEnglish": "to jaywalk",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "길을 무단 횡단하면 안 돼요.",
@@ -328,7 +328,7 @@
       "englishMeaning": "to violate traffic signals",
       "sourceEnglish": "to violate traffic signals",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "신호를 위반하면 안 돼요.",
@@ -354,7 +354,7 @@
       "englishMeaning": "to park (in a no-parking zone)",
       "sourceEnglish": "to park (in a no-parking zone)",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "주차 금지 구역에 주차하면 안 돼요.",
@@ -380,7 +380,7 @@
       "englishMeaning": "to bring food or drinks",
       "sourceEnglish": "to bring food or drinks",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "박물관에 음식물을 반입할 수 없어요.",
@@ -406,7 +406,7 @@
       "englishMeaning": "to touch exhibits",
       "sourceEnglish": "to touch exhibits",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "박물관에서 전시품을 만지면 안 돼요.",
@@ -432,7 +432,7 @@
       "englishMeaning": "library",
       "sourceEnglish": "library",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "도서관에서 책을 읽어요.",
@@ -459,7 +459,7 @@
       "englishMeaning": "museum",
       "sourceEnglish": "museum",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "내일 박물관에 가요.",
@@ -486,7 +486,7 @@
       "englishMeaning": "street",
       "sourceEnglish": "street",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "길에서 뛰어다니면 안 돼요.",
@@ -513,7 +513,7 @@
       "englishMeaning": "smoking area",
       "sourceEnglish": "smoking area",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "흡연 구역에서 담배를 피워도 돼요.",
@@ -540,7 +540,7 @@
       "englishMeaning": "non-smoking area",
       "sourceEnglish": "non-smoking area",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "여기는 금연 구역이에요.",
@@ -567,7 +567,7 @@
       "englishMeaning": "for a moment",
       "sourceEnglish": "for a moment",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "여기에서 잠깐 기다려 주세요.",
@@ -594,7 +594,7 @@
       "englishMeaning": "first",
       "sourceEnglish": "first",
       "category": "Public Etiquette",
-      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "먼저 들어가세요.",
@@ -621,7 +621,7 @@
       "englishMeaning": "to wave (one's) hands",
       "sourceEnglish": "to wave (one's) hands",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른께 손을 흔들면 안 돼요.",
@@ -647,7 +647,7 @@
       "englishMeaning": "to speak using non-honorific language",
       "sourceEnglish": "to speak using non-honorific language",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른들께 반말을 하면 안 돼요.",
@@ -673,7 +673,7 @@
       "englishMeaning": "to sit cross-legged",
       "sourceEnglish": "to sit cross-legged",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른 앞에서 다리를 꼬고 앉으면 안 돼요.",
@@ -699,7 +699,7 @@
       "englishMeaning": "to call by name",
       "sourceEnglish": "to call by name",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른의 이름을 부르면 안 돼요.",
@@ -725,7 +725,7 @@
       "englishMeaning": "to give things with one hand",
       "sourceEnglish": "to give things with one hand",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른께 물건을 한 손으로 드리면 안 돼요.",
@@ -751,7 +751,7 @@
       "englishMeaning": "to make noise",
       "sourceEnglish": "to make noise",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "식사할 때 큰 소리를 내면 안 돼요.",
@@ -777,7 +777,7 @@
       "englishMeaning": "to hold the rice bowl while eating",
       "sourceEnglish": "to hold the rice bowl while eating",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국에서는 밥그릇을 들고 먹으면 안 돼요.",
@@ -803,7 +803,7 @@
       "englishMeaning": "to blow (one's) nose",
       "sourceEnglish": "to blow (one's) nose",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "식사할 때 코를 풀면 안 돼요.",
@@ -829,7 +829,7 @@
       "englishMeaning": "to hold the spoon and chopsticks together",
       "sourceEnglish": "to hold the spoon and chopsticks together",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "수저를 같이 들면 안 돼요.",
@@ -855,7 +855,7 @@
       "englishMeaning": "to start eating before the elders",
       "sourceEnglish": "to start eating before the elders",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른보다 먼저 식사하면 안 돼요.",
@@ -881,7 +881,7 @@
       "englishMeaning": "to greet",
       "sourceEnglish": "to greet",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "만나면 먼저 인사해요.",
@@ -908,7 +908,7 @@
       "englishMeaning": "also",
       "sourceEnglish": "also",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v030.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "또 다른 예절이 있어요.",
@@ -935,7 +935,7 @@
       "englishMeaning": "mistake",
       "sourceEnglish": "mistake",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v031.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국에서 실수를 했어요.",
@@ -962,7 +962,7 @@
       "englishMeaning": "to follow (rules)",
       "sourceEnglish": "to follow (rules)",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v032.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "공공장소에서 예절을 지켜요.",
@@ -989,7 +989,7 @@
       "englishMeaning": "place",
       "sourceEnglish": "place",
       "category": "Disrespectful Actions",
-      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "image": "/images/chapter-29/vocabulary/items/ch29-v033.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "교통 약자를 위한 자리가 있어요.",

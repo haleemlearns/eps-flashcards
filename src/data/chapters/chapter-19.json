@@ -1,0 +1,1228 @@
+{
+  "chapter": 19,
+  "slug": "chapter-19",
+  "title": "요리",
+  "englishTitle": "Cooking",
+  "description": "Talk about food tastes, ingredients, and cooking methods, and recommend trying something with -아/어 보다 and describing linked actions with -아/어서.",
+  "heroImage": "/images/chapter-19/hero-cooking.webp",
+  "categoryDescriptions": {
+    "Taste of Food": "Taste adjectives and expressions printed on page 231.",
+    "Related Words": "Related cooking and food words printed alongside the taste vocabulary on page 231.",
+    "Meat & Fish": "Meat and fish ingredients shown on page 234.",
+    "Vegetables": "Vegetable ingredients shown on page 234.",
+    "Seasonings": "Seasonings shown on page 234.",
+    "Cooking Methods": "Cooking verbs and illustrated methods printed on page 234.",
+    "Related Cooking Words": "Related cooking words printed alongside the ingredients and methods on page 234."
+  },
+  "practicePattern": {
+    "korean": "불고기 맛이 어때요? — 안 싱거워요. 아주 맛있어요.",
+    "romanization": "Bulgogi masi eottaeyo? — An singgeowoyo. Aju masisseoyo.",
+    "tamilMeaning": "புல்கோகியின் சுவை எப்படி இருக்கிறது? — சுவை குறைவாக இல்லை. மிகவும் சுவையாக இருக்கிறது.",
+    "englishMeaning": "How does the bulgogi taste? — It is not bland. It is very delicious.",
+    "note": "Source dialogue on printed page 233; this is a model exchange, not an answer to a blank exercise."
+  },
+  "grammarLessons": [
+    {
+      "id": "trying-something--a-eo-boda",
+      "koreanPattern": "-아/어 보다",
+      "tamilTitle": "ஒரு செயலை முயற்சி செய்து பார்க்கும் -아/어 보다",
+      "beginnerSummaryTamil": "ஒரு செயலை முயற்சி செய்து பார்ப்பதைக் குறிக்க வினைச்சொல்லுடன் -아/어 보다 சேர்க்கப்படுகிறது. மற்றவருக்குப் பரிந்துரைக்கும் போது -아/어 보세요 என்ற வடிவம் பொதுவாகப் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிரொலியுடன் முடியும் வேர்களுக்கு -아 보다",
+          "formula": "가다 → 가 보다",
+          "explanationTamil": "வினைச்சொல் வேரில் ㅏ அல்லது ㅗ இருந்தால் -아 보다 சேர்க்கவும். எடுத்துக்காட்டு: 가다 → 가 보다."
+        },
+        {
+          "titleTamil": "மற்ற உயிரொலிகளுக்குப் பொதுவாக -어 보다",
+          "formula": "읽다 → 읽어 보다",
+          "explanationTamil": "மற்ற உயிரொலிகளுக்குப் பிறகு -어 보다 சேர்க்கப்படுகிறது. எடுத்துக்காட்டு: 읽다 → 읽어 보다."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்களுக்கு -해 보다",
+          "formula": "전화하다 → 전화해 보다",
+          "explanationTamil": "하다 வினைச்சொல் -해 보다 என மாறுகிறது. எடுத்துக்காட்டு: 전화하다 → 전화해 보다."
+        },
+        {
+          "titleTamil": "பரிந்துரைக்கும் போது -아/어 보세요 பயன்படுத்தவும்",
+          "formula": "வினைவேர் + -아/어 보세요",
+          "explanationTamil": "மற்றவரை ஏதாவது முயற்சி செய்து பார்க்கச் சொல்லும்போது மரியாதையான -아/어 보세요 வடிவத்தைப் பயன்படுத்தலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "가다 → 가 보다",
+          "romanization": "Gada → ga boda",
+          "tamilMeaning": "செல் → சென்று முயற்சி செய்து பார்.",
+          "source": "textbook",
+          "sourcePage": 232
+        },
+        {
+          "korean": "읽다 → 읽어 보다",
+          "romanization": "Ikda → ilgeo boda",
+          "tamilMeaning": "வாசி → வாசித்துப் பார்.",
+          "source": "textbook",
+          "sourcePage": 232
+        },
+        {
+          "korean": "전화하다 → 전화해 보다",
+          "romanization": "Jeonhwahada → jeonhwahae boda",
+          "tamilMeaning": "தொலைபேசியில் பேசு → தொலைபேசியில் பேசிப் பார்.",
+          "source": "textbook",
+          "sourcePage": 232
+        },
+        {
+          "korean": "된장찌개가 조금 맵지만 맛있어요. 된장찌개를 만들어 보세요.",
+          "romanization": "Doenjangjjigaega jogeum maepjiman masisseoyo. Doenjangjjigaereul mandeureo boseyo.",
+          "tamilMeaning": "தென்ஜாங் குழம்பு கொஞ்சம் காரமாக இருந்தாலும் சுவையாக இருக்கிறது. தென்ஜாங் குழம்பு செய்து பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 232
+        },
+        {
+          "korean": "이 게임이 정말 재미있어요. 한번 해 보세요.",
+          "romanization": "I geimi jeongmal jaemiisseoyo. Hanbeon hae boseyo.",
+          "tamilMeaning": "இந்த விளையாட்டு மிகவும் சுவாரஸ்யமாக இருக்கிறது. ஒருமுறை விளையாடிப் பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 232
+        },
+        {
+          "korean": "가: 집을 구하는 것이 쉽지 않아요. 나: 그럼 부동산에 가 보세요.",
+          "romanization": "Ga: Jibeul guhaneun geosi swipji anayo. Na: Geureom budongsane ga boseyo.",
+          "tamilMeaning": "அ: வீடு தேடுவது எளிதல்ல. ஆ: அப்படியானால் ரியல் எஸ்டேட் அலுவலகத்திற்குச் சென்று பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 232
+        }
+      ],
+      "tipTamil": "இந்தப் பாடத்தில் பரிந்துரை செய்யும் -아/어 보세요 வடிவமும் வலியுறுத்தப்படுகிறது.",
+      "sourcePages": [
+        232
+      ]
+    },
+    {
+      "id": "sequential-actions--a-eoseo",
+      "koreanPattern": "-아/어서(순차)",
+      "tamilTitle": "முதலில் ஒரு செயலும் பின்னர் அடுத்த செயலும் நிகழ்வதைக் குறிக்கும் -아/어서",
+      "beginnerSummaryTamil": "ஒரு செயல் முதலில் நடந்து, அதன்பின் தொடர்புடைய மற்றொரு செயல் நிகழ்வதைக் காட்ட வினைச்சொல்லுடன் -아/어서 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிரொலியுடன் முடியும் வேர்களுக்கு -아서",
+          "formula": "가다 → 가서",
+          "explanationTamil": "வினைச்சொல் வேரில் ㅏ அல்லது ㅗ இருந்தால் -아서 சேர்க்கவும். எடுத்துக்காட்டு: 가다 → 가서."
+        },
+        {
+          "titleTamil": "மற்ற உயிரொலிகளுக்குப் பொதுவாக -어서",
+          "formula": "찍다 → 찍어서",
+          "explanationTamil": "மற்ற உயிரொலிகளுக்குப் பிறகு -어서 சேர்க்கப்படுகிறது. எடுத்துக்காட்டு: 찍다 → 찍어서."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்களுக்கு -해서",
+          "formula": "도착하다 → 도착해서",
+          "explanationTamil": "하다 வினைச்சொல் -해서 என மாறுகிறது. எடுத்துக்காட்டு: 도착하다 → 도착해서."
+        },
+        {
+          "titleTamil": "செயல்களுக்கிடையிலான தொடர்பைக் கவனிக்கவும்",
+          "formula": "நெருக்கமான தொடர்பு: -아/어서 · தொடர்பில்லாதவை: -고",
+          "explanationTamil": "முன்னும் பின்னும் வரும் செயல்கள் நெருக்கமாகத் தொடர்புடையதாக இருக்கும்போது -아/어서 பயன்படுத்தப்படுகிறது. அத்தகைய தொடர்பு இல்லாதபோது -고 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "가다 → 가서",
+          "romanization": "Gada → gaseo",
+          "tamilMeaning": "செல் → சென்று.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "찍다 → 찍어서",
+          "romanization": "Jjikda → jjigeoseo",
+          "tamilMeaning": "புகைப்படம் எடு → புகைப்படம் எடுத்து.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "도착하다 → 도착해서",
+          "romanization": "Dochakhada → dochakhaeseo",
+          "tamilMeaning": "வந்து சேர் → வந்து சேர்ந்து.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "집에 와서 쉬었어요.",
+          "romanization": "Jibe waseo swieosseoyo.",
+          "tamilMeaning": "வீட்டிற்கு வந்து ஓய்வெடுத்தேன்.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "김밥을 만들어서 친구들하고 먹을 거예요.",
+          "romanization": "Gimbabeul mandeureoseo chingudeulhago meogeul geoyeyo.",
+          "tamilMeaning": "கிம்பாப் செய்து நண்பர்களுடன் சாப்பிடுவேன்.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "가: 사무실은 어디에 있어요? 나: 2층으로 올라가서 오른쪽으로 가세요.",
+          "romanization": "Ga: Samusireun eodie isseoyo? Na: Icheungeuro ollagaseo oreunjjogeuro gaseyo.",
+          "tamilMeaning": "அ: அலுவலகம் எங்கே இருக்கிறது? ஆ: இரண்டாம் மாடிக்குச் சென்று வலப்புறம் செல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "옷을 벗어서 옷장에 걸었어요.",
+          "romanization": "Oseul beoseoseo otjange georeosseoyo.",
+          "tamilMeaning": "உடையை கழற்றி அலமாரியில் தொங்கவிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 235
+        },
+        {
+          "korean": "다라 씨한테 전화하고 저녁을 먹었어요.",
+          "romanization": "Dara ssihante jeonhwahago jeonyeogeul meogeosseoyo.",
+          "tamilMeaning": "தாராவுக்கு தொலைபேசியில் பேசிய பிறகு இரவு உணவு சாப்பிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 235
+        }
+      ],
+      "tipTamil": "முன்னும் பின்னும் வரும் செயல்கள் நெருக்கமாகத் தொடர்புடையதாக இருந்தால் -아/어서 பயன்படுத்தப்படுகிறது. தொடர்பு இல்லாத செயல்களுக்கு -고 பயன்படுத்தலாம்.",
+      "sourcePages": [
+        235
+      ]
+    }
+  ],
+  "source": {
+    "file": "19.pdf (user-provided source)",
+    "pages": "Printed pages 230–239",
+    "notes": "All ten supplied pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 230–239. The chapter opening and objectives, taste and ingredient vocabulary, both grammar lessons, conversations, pronunciation, source exercises, culture, self-assessment, five reading questions, five listening questions, and the printed listening script are represented. Source exercises remain unanswered; Tamil translations, romanization, and guided-practice examples are supplementary learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239
+    ],
+    "limitations": [
+      "The PDF references audio tracks 118–122, but no playable source recordings were supplied or found in the repository. They are marked unavailable; browser-generated speech is not presented as textbook audio.",
+      "No answer key is included in the supplied pages. Source exercise blanks, dialogue-comprehension questions, self-assessment checkboxes, reading items, and listening items remain unanswered and unmarked.",
+      "Tamil translations, romanization, and vocabulary-card examples marked guided-practice are supplementary learner support, not printed textbook content.",
+      "The printed listening script on page 239 is transcribed. No missing audio dialogue or answer key is reconstructed."
+    ]
+  },
+  "categories": [
+    "Taste of Food",
+    "Related Words",
+    "Meat & Fish",
+    "Vegetables",
+    "Seasonings",
+    "Cooking Methods",
+    "Related Cooking Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch19-v001",
+      "chapter": 19,
+      "korean": "맛이 좋다",
+      "romanization": "masi jota",
+      "tamilMeaning": "சுவையாக இரு",
+      "englishMeaning": "to be tasty",
+      "sourceEnglish": "to be tasty",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-good.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 음식은 맛이 좋아요.",
+        "romanization": "I eumsigeun masi joayo.",
+        "tamilMeaning": "இந்த உணவு சுவையாக இருக்கிறது.",
+        "englishMeaning": "This food tastes good.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v002",
+      "chapter": 19,
+      "korean": "맵다",
+      "romanization": "maepda",
+      "tamilMeaning": "காரமாக இரு",
+      "englishMeaning": "to be spicy",
+      "sourceEnglish": "to be spicy",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-spicy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고추가 매워요.",
+        "romanization": "Gochuga maewoyo.",
+        "tamilMeaning": "மிளகாய் காரமாக இருக்கிறது.",
+        "englishMeaning": "The chili pepper is spicy.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v003",
+      "chapter": 19,
+      "korean": "달다",
+      "romanization": "dalda",
+      "tamilMeaning": "இனிப்பாக இரு",
+      "englishMeaning": "to be sweet",
+      "sourceEnglish": "to be sweet",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-sweet.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포도가 달아요.",
+        "romanization": "Podoga darayo.",
+        "tamilMeaning": "திராட்சை இனிப்பாக இருக்கிறது.",
+        "englishMeaning": "Grapes are sweet.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v004",
+      "chapter": 19,
+      "korean": "짜다",
+      "romanization": "jjada",
+      "tamilMeaning": "உப்பாக இரு",
+      "englishMeaning": "to be salty",
+      "sourceEnglish": "to be salty",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-salty.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장아찌가 짜요.",
+        "romanization": "Jangajjiga jjayo.",
+        "tamilMeaning": "ஊறுகாய் உப்பாக இருக்கிறது.",
+        "englishMeaning": "The pickled vegetables are salty.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v005",
+      "chapter": 19,
+      "korean": "싱겁다",
+      "romanization": "singgeopda",
+      "tamilMeaning": "உப்பு குறைவாக / சுவை குறைவாக இரு",
+      "englishMeaning": "to be bland",
+      "sourceEnglish": "to be bland",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-bland.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국이 조금 싱거워요.",
+        "romanization": "Gugi jogeum singgeowoyo.",
+        "tamilMeaning": "சூப்பில் உப்பு கொஞ்சம் குறைவாக இருக்கிறது.",
+        "englishMeaning": "The soup is a little bland.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v006",
+      "chapter": 19,
+      "korean": "쓰다",
+      "romanization": "sseuda",
+      "tamilMeaning": "கசப்பாக இரு",
+      "englishMeaning": "to be bitter",
+      "sourceEnglish": "to be bitter",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-bitter.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 차는 써요.",
+        "romanization": "I chaneun sseoyo.",
+        "tamilMeaning": "இந்தத் தேநீர் கசப்பாக இருக்கிறது.",
+        "englishMeaning": "This tea is bitter.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v007",
+      "chapter": 19,
+      "korean": "시다",
+      "romanization": "sida",
+      "tamilMeaning": "புளிப்பாக இரு",
+      "englishMeaning": "to be sour",
+      "sourceEnglish": "to be sour",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-sour.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자몽은 셔요.",
+        "romanization": "Jamongeun syeoyo.",
+        "tamilMeaning": "திராட்சைப்பழம் புளிப்பாக இருக்கிறது.",
+        "englishMeaning": "Grapefruit is sour.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v008",
+      "chapter": 19,
+      "korean": "고소하다",
+      "romanization": "gosohada",
+      "tamilMeaning": "கொட்டைச் சுவையுடன் இரு",
+      "englishMeaning": "to be nutty",
+      "sourceEnglish": "to be nutty",
+      "category": "Taste of Food",
+      "image": "/images/chapter-19/vocabulary/taste-nutty.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "참기름은 고소해요.",
+        "romanization": "Chamgireumeun gosohaeyo.",
+        "tamilMeaning": "எள்ளெண்ணெயில் கொட்டைச் சுவை உள்ளது.",
+        "englishMeaning": "Sesame oil has a nutty flavor.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "taste"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v009",
+      "chapter": 19,
+      "korean": "레몬",
+      "romanization": "remon",
+      "tamilMeaning": "எலுமிச்சை",
+      "englishMeaning": "lemon",
+      "sourceEnglish": "lemon",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/lemon.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "레몬을 넣어요.",
+        "romanization": "Remoneul neoeoyo.",
+        "tamilMeaning": "எலுமிச்சையைச் சேர்க்கிறேன்.",
+        "englishMeaning": "I add lemon.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v010",
+      "chapter": 19,
+      "korean": "한번",
+      "romanization": "hanbeon",
+      "tamilMeaning": "ஒரு முறை",
+      "englishMeaning": "once",
+      "sourceEnglish": "once",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/once.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한번 맛을 보세요.",
+        "romanization": "Hanbeon maseul boseyo.",
+        "tamilMeaning": "ஒருமுறை சுவைத்துப் பாருங்கள்.",
+        "englishMeaning": "Try tasting it once.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v011",
+      "chapter": 19,
+      "korean": "요리법",
+      "romanization": "yoribeop",
+      "tamilMeaning": "சமையல் முறை",
+      "englishMeaning": "cooking method",
+      "sourceEnglish": "cooking method",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/cooking-method.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요리법을 찾았어요.",
+        "romanization": "Yoribeobeul chajasseoyo.",
+        "tamilMeaning": "சமையல் முறையைத் தேடிக் கண்டேன்.",
+        "englishMeaning": "I found a cooking method.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v012",
+      "chapter": 19,
+      "korean": "요리 교실",
+      "romanization": "yori gyosil",
+      "tamilMeaning": "சமையல் வகுப்பு",
+      "englishMeaning": "cooking class",
+      "sourceEnglish": "cooking class",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/cooking-class.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요리 교실에서 배웠어요.",
+        "romanization": "Yori gyosireseo baewosseoyo.",
+        "tamilMeaning": "சமையல் வகுப்பில் கற்றுக்கொண்டேன்.",
+        "englishMeaning": "I learned at a cooking class.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v013",
+      "chapter": 19,
+      "korean": "다니다",
+      "romanization": "danida",
+      "tamilMeaning": "சென்று வரு / கலந்துகொள்",
+      "englishMeaning": "to attend",
+      "sourceEnglish": "to attend",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/attend.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요리 교실에 다녀요.",
+        "romanization": "Yori gyosireul danyeoyo.",
+        "tamilMeaning": "சமையல் வகுப்பிற்குச் சென்று வருகிறேன்.",
+        "englishMeaning": "I attend a cooking class.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v014",
+      "chapter": 19,
+      "korean": "떡볶이",
+      "romanization": "tteokbokki",
+      "tamilMeaning": "கொரிய காரமான அரிசி கேக் உணவு",
+      "englishMeaning": "tteokbokki",
+      "sourceEnglish": "tteokbokki",
+      "category": "Related Words",
+      "image": "/images/chapter-19/vocabulary/tteokbokki.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "떡볶이를 자주 만들어서 먹어요.",
+        "romanization": "Tteokbokkireul jaju mandeureoseo meogeoyo.",
+        "tamilMeaning": "தொக்‌பொக்கியை அடிக்கடி செய்து சாப்பிடுகிறேன்.",
+        "englishMeaning": "I often make and eat tteokbokki.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 231
+    },
+    {
+      "id": "ch19-v015",
+      "chapter": 19,
+      "korean": "소고기",
+      "romanization": "sogogi",
+      "tamilMeaning": "மாட்டிறைச்சி",
+      "englishMeaning": "beef",
+      "sourceEnglish": "beef",
+      "category": "Meat & Fish",
+      "image": "/images/chapter-19/vocabulary/beef.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소고기는 아주 부드러워요.",
+        "romanization": "Sogogineun aju budeureowoyo.",
+        "tamilMeaning": "மாட்டிறைச்சி மிகவும் மென்மையாக இருக்கிறது.",
+        "englishMeaning": "Beef is very tender.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "meat-and-fish"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v016",
+      "chapter": 19,
+      "korean": "돼지고기",
+      "romanization": "dwaejigogi",
+      "tamilMeaning": "பன்றியிறைச்சி",
+      "englishMeaning": "pork",
+      "sourceEnglish": "pork",
+      "category": "Meat & Fish",
+      "image": "/images/chapter-19/vocabulary/pork.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "돼지고기를 사요.",
+        "romanization": "Dwaejigogireul sayo.",
+        "tamilMeaning": "பன்றியிறைச்சி வாங்குகிறேன்.",
+        "englishMeaning": "I buy pork.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "meat-and-fish"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v017",
+      "chapter": 19,
+      "korean": "닭고기",
+      "romanization": "dakgogi",
+      "tamilMeaning": "கோழியிறைச்சி",
+      "englishMeaning": "chicken",
+      "sourceEnglish": "chicken",
+      "category": "Meat & Fish",
+      "image": "/images/chapter-19/vocabulary/chicken.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삼계탕은 닭고기로 만들어요.",
+        "romanization": "Samgyetangeun dakgogiro mandeureoyo.",
+        "tamilMeaning": "சம்க்யேதாங்கை கோழியிறைச்சியால் செய்கிறார்கள்.",
+        "englishMeaning": "Samgyetang is made with chicken.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "meat-and-fish"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v018",
+      "chapter": 19,
+      "korean": "생선",
+      "romanization": "saengseon",
+      "tamilMeaning": "மீன்",
+      "englishMeaning": "fish",
+      "sourceEnglish": "fish",
+      "category": "Meat & Fish",
+      "image": "/images/chapter-19/vocabulary/fish.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 생선이 있어요.",
+        "romanization": "Oneureun saengseoni isseoyo.",
+        "tamilMeaning": "இன்று மீன் இருக்கிறது.",
+        "englishMeaning": "There is fish today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "meat-and-fish"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v019",
+      "chapter": 19,
+      "korean": "파",
+      "romanization": "pa",
+      "tamilMeaning": "வெங்காயத்தாள்",
+      "englishMeaning": "green onion",
+      "sourceEnglish": "green onion",
+      "category": "Vegetables",
+      "image": "/images/chapter-19/vocabulary/green-onion.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파를 씻어요.",
+        "romanization": "Pareul ssiseoyo.",
+        "tamilMeaning": "வெங்காயத்தாளைக் கழுவுகிறேன்.",
+        "englishMeaning": "I wash the green onion.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "vegetables"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v020",
+      "chapter": 19,
+      "korean": "양파",
+      "romanization": "yangpa",
+      "tamilMeaning": "வெங்காயம்",
+      "englishMeaning": "onion",
+      "sourceEnglish": "onion",
+      "category": "Vegetables",
+      "image": "/images/chapter-19/vocabulary/onion.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양파를 잘라요.",
+        "romanization": "Yangpareul jallayo.",
+        "tamilMeaning": "வெங்காயத்தை வெட்டுகிறேன்.",
+        "englishMeaning": "I cut the onion.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "vegetables"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v021",
+      "chapter": 19,
+      "korean": "마늘",
+      "romanization": "maneul",
+      "tamilMeaning": "பூண்டு",
+      "englishMeaning": "garlic",
+      "sourceEnglish": "garlic",
+      "category": "Vegetables",
+      "image": "/images/chapter-19/vocabulary/garlic.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마늘이 필요해요.",
+        "romanization": "Maneuri piryohaeyo.",
+        "tamilMeaning": "பூண்டு தேவைப்படுகிறது.",
+        "englishMeaning": "I need garlic.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "vegetables"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v022",
+      "chapter": 19,
+      "korean": "당근",
+      "romanization": "danggeun",
+      "tamilMeaning": "கேரட்",
+      "englishMeaning": "carrot",
+      "sourceEnglish": "carrot",
+      "category": "Vegetables",
+      "image": "/images/chapter-19/vocabulary/carrot.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "당근은 주황색이에요.",
+        "romanization": "Danggeuneun juhwangsaegieyo.",
+        "tamilMeaning": "கேரட் ஆரஞ்சு நிறத்தில் இருக்கும்.",
+        "englishMeaning": "Carrots are orange.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "vegetables"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v023",
+      "chapter": 19,
+      "korean": "소금",
+      "romanization": "sogeum",
+      "tamilMeaning": "உப்பு",
+      "englishMeaning": "salt",
+      "sourceEnglish": "salt",
+      "category": "Seasonings",
+      "image": "/images/chapter-19/vocabulary/salt.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소금을 조금 넣어요.",
+        "romanization": "Sogeumeul jogeum neoeoyo.",
+        "tamilMeaning": "கொஞ்சம் உப்பு சேர்க்கிறேன்.",
+        "englishMeaning": "I add a little salt.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "seasonings"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v024",
+      "chapter": 19,
+      "korean": "설탕",
+      "romanization": "seoltang",
+      "tamilMeaning": "சர்க்கரை",
+      "englishMeaning": "sugar",
+      "sourceEnglish": "sugar",
+      "category": "Seasonings",
+      "image": "/images/chapter-19/vocabulary/sugar.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "차에 설탕을 조금 넣어요.",
+        "romanization": "Chae seoltangeul jogeum neoeoyo.",
+        "tamilMeaning": "தேநீரில் கொஞ்சம் சர்க்கரை சேர்க்கிறேன்.",
+        "englishMeaning": "I add a little sugar to tea.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "seasonings"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v025",
+      "chapter": 19,
+      "korean": "후추",
+      "romanization": "huchu",
+      "tamilMeaning": "மிளகு",
+      "englishMeaning": "pepper",
+      "sourceEnglish": "pepper",
+      "category": "Seasonings",
+      "image": "/images/chapter-19/vocabulary/pepper.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "후추를 뿌려요.",
+        "romanization": "Huchureul ppuryeoyo.",
+        "tamilMeaning": "மிளகைத் தூவுகிறேன்.",
+        "englishMeaning": "I sprinkle pepper.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "seasonings"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v026",
+      "chapter": 19,
+      "korean": "간장",
+      "romanization": "ganjang",
+      "tamilMeaning": "சோயா சாஸ்",
+      "englishMeaning": "soy sauce",
+      "sourceEnglish": "soy sauce",
+      "category": "Seasonings",
+      "image": "/images/chapter-19/vocabulary/soy-sauce.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "간장을 조금 넣어요.",
+        "romanization": "Ganjangeul jogeum neoeoyo.",
+        "tamilMeaning": "கொஞ்சம் சோயா சாஸ் சேர்க்கிறேன்.",
+        "englishMeaning": "I add a little soy sauce.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "ingredients",
+        "seasonings"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v027",
+      "chapter": 19,
+      "korean": "깎다",
+      "romanization": "kkakda",
+      "tamilMeaning": "தோல் சீவி அகற்று",
+      "englishMeaning": "to peel",
+      "sourceEnglish": "to peel",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/peel.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감자를 깎아요.",
+        "romanization": "Gamjareul kkakkayo.",
+        "tamilMeaning": "உருளைக்கிழங்கின் தோலைச் சீவுகிறேன்.",
+        "englishMeaning": "I peel a potato.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v028",
+      "chapter": 19,
+      "korean": "썰다",
+      "romanization": "sseolda",
+      "tamilMeaning": "துண்டுகளாக நறுக்கு",
+      "englishMeaning": "to slice",
+      "sourceEnglish": "to slice",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/slice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양파를 썰어요.",
+        "romanization": "Yangpareul sseoreoyo.",
+        "tamilMeaning": "வெங்காயத்தைத் துண்டுகளாக நறுக்குகிறேன்.",
+        "englishMeaning": "I slice an onion.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v029",
+      "chapter": 19,
+      "korean": "끓이다",
+      "romanization": "kkeurida",
+      "tamilMeaning": "குழம்பில் கொதிக்கவிடு",
+      "englishMeaning": "to boil (in broth)",
+      "sourceEnglish": "to boil (in broth)",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/boil-in-broth.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냄비에서 국을 끓여요.",
+        "romanization": "Naembieseo gugeul kkeuryeoyo.",
+        "tamilMeaning": "பாத்திரத்தில் சூப்பைக் கொதிக்கவிடுகிறேன்.",
+        "englishMeaning": "I boil soup in a pot.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v030",
+      "chapter": 19,
+      "korean": "삶다",
+      "romanization": "salmda",
+      "tamilMeaning": "நீரில் வேகவிடு",
+      "englishMeaning": "to boil (in water)",
+      "sourceEnglish": "to boil (in water)",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/boil-in-water.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감자를 삶아요.",
+        "romanization": "Gamjareul salmayo.",
+        "tamilMeaning": "உருளைக்கிழங்கை நீரில் வேகவைக்கிறேன்.",
+        "englishMeaning": "I boil potatoes in water.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v031",
+      "chapter": 19,
+      "korean": "찌다",
+      "romanization": "jjida",
+      "tamilMeaning": "ஆவியில் வேகவிடு",
+      "englishMeaning": "to steam",
+      "sourceEnglish": "to steam",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/steam.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고구마를 쪄요.",
+        "romanization": "Gogumareul jjyeoyo.",
+        "tamilMeaning": "சர்க்கரைவள்ளிக் கிழங்கை ஆவியில் வேகவைக்கிறேன்.",
+        "englishMeaning": "I steam a sweet potato.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v032",
+      "chapter": 19,
+      "korean": "굽다",
+      "romanization": "gupda",
+      "tamilMeaning": "வாட்டு / தீயில் சுடு",
+      "englishMeaning": "to grill",
+      "sourceEnglish": "to grill",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/grill.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고기를 구워요.",
+        "romanization": "Gogireul guwoyo.",
+        "tamilMeaning": "இறைச்சியை வாட்டுகிறேன்.",
+        "englishMeaning": "I grill meat.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v033",
+      "chapter": 19,
+      "korean": "볶다",
+      "romanization": "bokda",
+      "tamilMeaning": "வதக்கு",
+      "englishMeaning": "to stir fry",
+      "sourceEnglish": "to stir fry",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/stir-fry.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양파를 볶아요.",
+        "romanization": "Yangpareul bokkayo.",
+        "tamilMeaning": "வெங்காயத்தை வதக்குகிறேன்.",
+        "englishMeaning": "I stir-fry onions.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v034",
+      "chapter": 19,
+      "korean": "튀기다",
+      "romanization": "twigida",
+      "tamilMeaning": "எண்ணெயில் பொரி",
+      "englishMeaning": "to deep fry",
+      "sourceEnglish": "to deep fry",
+      "category": "Cooking Methods",
+      "image": "/images/chapter-19/vocabulary/deep-fry.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감자를 튀겨요.",
+        "romanization": "Gamjareul twigyeoyo.",
+        "tamilMeaning": "உருளைக்கிழங்கை எண்ணெயில் பொரிக்கிறேன்.",
+        "englishMeaning": "I deep-fry potatoes.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "cooking-methods"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v035",
+      "chapter": 19,
+      "korean": "만두",
+      "romanization": "mandu",
+      "tamilMeaning": "கொரிய மண்டூ உருண்டைகள்",
+      "englishMeaning": "dumplings",
+      "sourceEnglish": "dumplings",
+      "category": "Related Cooking Words",
+      "image": "/images/chapter-19/vocabulary/dumplings.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "만두가 따뜻해요.",
+        "romanization": "Manduga ttatteutaeyo.",
+        "tamilMeaning": "மண்டூ உருண்டைகள் சூடாக இருக்கின்றன.",
+        "englishMeaning": "The dumplings are warm.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v036",
+      "chapter": 19,
+      "korean": "데우다",
+      "romanization": "deuda",
+      "tamilMeaning": "மீண்டும் சூடாக்கு",
+      "englishMeaning": "to reheat",
+      "sourceEnglish": "to reheat",
+      "category": "Related Cooking Words",
+      "image": "/images/chapter-19/vocabulary/reheat.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국을 다시 데워요.",
+        "romanization": "Gugeul dasi dewoyo.",
+        "tamilMeaning": "சூப்பை மீண்டும் சூடாக்குகிறேன்.",
+        "englishMeaning": "I reheat the soup.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v037",
+      "chapter": 19,
+      "korean": "계란",
+      "romanization": "gyeran",
+      "tamilMeaning": "முட்டை",
+      "englishMeaning": "egg",
+      "sourceEnglish": "egg",
+      "category": "Related Cooking Words",
+      "image": "/images/chapter-19/vocabulary/egg.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계란을 냉장고에 넣어요.",
+        "romanization": "Gyeraneul naengjanggoe neoeoyo.",
+        "tamilMeaning": "முட்டையை குளிர்சாதனப் பெட்டியில் வைக்கிறேன்.",
+        "englishMeaning": "I put the egg in the refrigerator.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    },
+    {
+      "id": "ch19-v038",
+      "chapter": 19,
+      "korean": "떡",
+      "romanization": "tteok",
+      "tamilMeaning": "அரிசி மாவு கேக்",
+      "englishMeaning": "rice cake",
+      "sourceEnglish": "rice cake",
+      "category": "Related Cooking Words",
+      "image": "/images/chapter-19/vocabulary/rice-cake.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "떡국을 만들어요.",
+        "romanization": "Tteokgugeul mandeureoyo.",
+        "tamilMeaning": "தொக்‌குக் சூப் செய்கிறேன்.",
+        "englishMeaning": "I make tteokguk.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-19",
+        "cooking",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 234
+    }
+  ]
+}

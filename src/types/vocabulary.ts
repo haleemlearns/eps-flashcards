@@ -106,6 +106,7 @@ export interface BookActivity {
   promptItems?: BookText[];
   answerKeyStatus: "not-provided" | "unavailable";
   note?: string;
+  illustration?: BookIllustration;
 }
 
 export interface BookAudioReference {

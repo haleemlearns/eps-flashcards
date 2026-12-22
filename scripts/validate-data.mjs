@@ -1151,6 +1151,58 @@ for (const file of files) {
     }
     if (chapter.source?.verificationStatus !== "verified") errors.push(`${file}: Chapter 31 source data must remain explicitly source-verified.`);
   }
+  if (expectedNumber === 32) {
+    if (chapter.vocabulary.length !== 30) errors.push(`${file}: Chapter 32 must include all 30 vocabulary and related-word entries from pages 27 and 30.`);
+    const expectedCategoryCounts = { Dormitory: 14, Cafeteria: 16 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 32 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["방", "room", 27], ["복도", "hallway", 27], ["계단", "stairs", 27], ["출입문", "entrance", 27],
+      ["세탁실", "laundry room", 27], ["샤워실", "shower room", 27], ["조리실", "kitchen", 27], ["공용", "communal", 27],
+      ["관리인", "caretaker", 27], ["규칙을 지키다", "to follow rules and regulations", 27], ["규칙을 어기다", "to break rules and regulations", 27],
+      ["다른", "other/different", 27], ["데려오다", "to bring (someone)", 27], ["혼자", "alone", 27],
+      ["구내식당", "cafeteria", 30], ["배식대", "serving station", 30], ["식수대", "water station", 30], ["퇴식구", "tray return area", 30],
+      ["식단표", "menu board", 30], ["식권", "meal ticket", 30], ["식판", "food tray", 30], ["담다", "to put on (a plate)", 30],
+      ["놓다", "to place", 30], ["도시락", "lunchbox", 30], ["미리", "in advance", 30], ["할인되다", "to be discounted", 30],
+      ["나오다", "to come out", 30], ["쓰다", "to use", 30], ["끼리", "together (between group members)", 30], ["가지다", "to have", 30]
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the printed Korean labels, English glosses, and page sequence from pp. 27 and 30.`);
+    }
+    const chapter32ImagePaths = new Set();
+    for (const item of chapter.vocabulary) {
+      const expectedImage = `/images/chapter-32/vocabulary/items/${item.id}.webp`;
+      if (item.image !== expectedImage) errors.push(`${file}: Chapter 32 vocabulary ${item.id} must use its own item-level source crop (${expectedImage}).`);
+      if (chapter32ImagePaths.has(item.image)) errors.push(`${file}: Chapter 32 vocabulary ${item.id} reuses another item's image crop.`);
+      chapter32ImagePaths.add(item.image);
+      if (!item.sourceEnglish || ![27, 30].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 32 vocabulary ${item.id} needs its printed English gloss and source page 27 or 30.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 32 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+      if (hangulScript.test(item.tamilMeaning ?? "") || hangulScript.test(item.exampleSentence?.tamilMeaning ?? "")) {
+        errors.push(`${file}: Chapter 32 vocabulary ${item.id} Tamil fields must not contain Hangul text.`);
+      }
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-잖아요", "-아/어 놓다"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 32 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedGrammarPages = new Map([["-잖아요", 28], ["-아/어 놓다", 31]]);
+    for (const [pattern, printedPage] of expectedGrammarPages) {
+      const lessons = (chapter.grammarLessons ?? []).filter((lesson) => lesson.koreanPattern === pattern);
+      if (lessons.length !== 1 || JSON.stringify(lessons[0].sourcePages) !== JSON.stringify([printedPage])) {
+        errors.push(`${file}: Chapter 32 grammar ${pattern} must be sourced exactly once from printed page ${printedPage}.`);
+      }
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 26 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 32 source review must list printed pages 26–35 in order.`);
+    }
+    if (chapter.source?.verificationStatus !== "verified") errors.push(`${file}: Chapter 32 source data must remain explicitly source-verified.`);
+  }
   if (expectedNumber === 17) {
     if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 17 must include all 36 vocabulary items from printed pages 211 and 214.`);
     const expectedCategoryCounts = { "Travel Actions": 8, Accommodation: 6, "Travel Expressions": 3, "Travel Destinations": 15, "Related Words": 4 };
@@ -2271,6 +2323,74 @@ for (const file of bookFiles) {
       const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 16 + index);
       if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
         errors.push(`${file}: Chapter 31 source review must list printed pages 16–25 in order.`);
+      }
+    }
+  }
+  if (expectedNumber === 32) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 26 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 32 Book section must preserve printed pages 26–35 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 32 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 32 page must remain explicitly source-verified.`);
+    }
+    if (book.sourceFile !== "32.pdf (user-provided source)") errors.push(`${file}: Chapter 32 must identify the supplied 32.pdf source file.`);
+    if (book.pages.some((page) => page.image !== `/images/chapter-32/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 32 source scans must use the verified page-26–35 WebP sequence.`);
+    }
+    const chapter32BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter32BlockKinds.has(kind)) errors.push(`${file}: Chapter 32 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([183, 184, 185, 186, 187])) {
+      errors.push(`${file}: Chapter 32 must record unavailable source tracks 183–187 exactly once each.`);
+    }
+    const chapter32Activities = book.pages.flatMap((page) => page.blocks.flatMap((block) => block.activities ?? []));
+    if (chapter32Activities.some((activity) => activity.answerKeyStatus !== "not-provided")) {
+      errors.push(`${file}: Chapter 32 activities must remain unanswered because the source supplies no answer key.`);
+    }
+    const page33 = book.pages.find((page) => page.printedPage === 33);
+    const selfAssessment = page33?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 32 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page34 = book.pages.find((page) => page.printedPage === 34);
+    const readingActivity = page34?.blocks.find((block) => block.id === "eps-topik-reading")?.activities?.find((activity) => activity.id === "eps-topik-reading-questions");
+    if (readingActivity?.questions?.length !== 5 || readingActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 32 must preserve all five unanswered reading questions.`);
+    }
+    const readingQuestion3 = readingActivity?.questions?.find((question) => question.id === "reading-question-3");
+    if (!/underlin/i.test(readingQuestion3?.note ?? "")) {
+      errors.push(`${file}: Chapter 32 reading question 3 must note that printed underlining remains visible in the source illustration.`);
+    }
+    const page35 = book.pages.find((page) => page.printedPage === 35);
+    const listeningBlock = page35?.blocks.find((block) => block.id === "eps-topik-listening");
+    const listeningActivity = listeningBlock?.activities?.find((activity) => activity.id === "eps-topik-listening-questions");
+    if (listeningActivity?.questions?.length !== 5 || listeningActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 32 must preserve all five unanswered listening questions.`);
+    }
+    const listeningScript = page35?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 32 must preserve all five printed listening-script items after the listening questions.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 30) errors.push(`${file}: Chapter 32 Book section must reference all 30 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![27, 30].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 32 vocabulary ${item.id} needs its printed English gloss and source page 27 or 30.`);
+        }
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-잖아요", "-아/어 놓다"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 32 Book section needs the source grammar pattern ${pattern}.`);
+      }
+      const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 26 + index);
+      if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+        errors.push(`${file}: Chapter 32 source review must list printed pages 26–35 in order.`);
       }
     }
   }

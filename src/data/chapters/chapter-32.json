@@ -1,0 +1,938 @@
+{
+  "chapter": 32,
+  "slug": "chapter-32",
+  "title": "회사 시설 이용",
+  "englishTitle": "Use of Company Facilities",
+  "description": "Talk about dormitory rules and cafeteria use with -잖아요 and -아/어 놓다.",
+  "heroImage": "/images/chapter-32/hero-company-facilities.webp",
+  "categoryDescriptions": {
+    "Dormitory": "Dormitory facilities, house rules, and related words transcribed from printed page 27.",
+    "Cafeteria": "Cafeteria equipment, meal tickets, actions, and related words transcribed from printed page 30."
+  },
+  "practicePattern": {
+    "korean": "오늘은 불고기를 만들어 놓았네요.",
+    "romanization": "Oneureun bulgogireul mandeureo noanneyo.",
+    "tamilMeaning": "இன்று புல்கோகியைச் செய்து வைத்திருக்கிறார்கள்.",
+    "englishMeaning": "They have prepared bulgogi today.",
+    "note": "Printed speaking model from page 32; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "reaffirmation-janyayo",
+      "koreanPattern": "-잖아요",
+      "tamilTitle": "கேட்பவருக்கு ஏற்கெனவே தெரியும் என்று கருதும் தகவலை உறுதிப்படுத்தும் -잖아요",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடை வேருடன் -잖아요 சேர்த்து, கேட்பவருக்கு ஏற்கெனவே தெரியும் என்று நினைக்கும் தகவலை உறுதிப்படுத்திக் கூறலாம். கேள்வியில் வந்தால், கேட்பவர் உடன்படுவார் என்ற எதிர்பார்ப்பையும் காட்டலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினை அல்லது பெயரடை வேருடன் சேர்த்தல்",
+          "formula": "동사/형용사 어간 + -잖아요 · 많다 → 많잖아요 · 가다 → 가잖아요",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேருடன் -잖아요 சேர்த்து, பகிரப்பட்ட தகவலை உறுதிப்படுத்திக் கூறுங்கள்."
+        },
+        {
+          "titleTamil": "ஏற்கெனவே தெரிந்த தகவலை நினைவூட்டுதல்",
+          "formula": "이미 알고 있다고 생각하는 내용 + -잖아요",
+          "explanationTamil": "கேட்பவருக்கும் தெரியும் என்று கருதும் காரணம் அல்லது உண்மையை மீண்டும் சுட்டிக்காட்ட இந்த வடிவம் பயன்படுகிறது."
+        },
+        {
+          "titleTamil": "கேள்வியில் உடன்பாட்டை எதிர்பார்த்தல்",
+          "formula": "늦으면 전화해야 되잖아요?",
+          "explanationTamil": "கேள்வியாகப் பயன்படுத்தும்போது, கேட்பவர் பேச்சாளரின் கருத்துடன் உடன்படுவார் என்ற எதிர்பார்ப்பை வெளிப்படுத்துகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "밤에는 세탁기를 돌리지 마세요. 시끄럽잖아요.",
+          "romanization": "Bameneun setakgireul dolliji maseyo. Sikkeureopjanayo.",
+          "tamilMeaning": "இரவில் துணி துவைக்கும் இயந்திரத்தை இயக்காதீர்கள். சத்தமாக இருக்கிறதே.",
+          "source": "textbook",
+          "sourcePage": 28
+        },
+        {
+          "korean": "좀 이따 나갈까요? 퇴근 시간에는 사람이 많잖아요.",
+          "romanization": "Jom itta nagalkkayo? Toegeun siganeneun sarami manjanayo.",
+          "tamilMeaning": "சிறிது நேரம் கழித்துச் செல்லலாமா? வேலை முடியும் நேரத்தில் மக்கள் அதிகமாக இருப்பார்கள் அல்லவா.",
+          "source": "textbook",
+          "sourcePage": 28
+        },
+        {
+          "korean": "가: 반장님이 안 보이시네요. 나: 아까 창고에 가셨잖아요.",
+          "romanization": "Ga: Banjangnimi an boisineyo. Na: Akka changgo-e gasyeotjanayo.",
+          "tamilMeaning": "அ: குழுத் தலைவர் தெரியவில்லையே. ஆ: சற்று முன் கிடங்குக்குச் சென்றாரே.",
+          "source": "textbook",
+          "sourcePage": 28
+        },
+        {
+          "korean": "가: 늦으면 전화해야 되잖아요? 나: 네, 맞아요.",
+          "romanization": "Ga: Neujeumyeon jeonhwahaeya doejanayo? Na: Ne, majayo.",
+          "tamilMeaning": "அ: தாமதமானால் தொலைபேசி செய்ய வேண்டும் அல்லவா? ஆ: ஆம், சரிதான்.",
+          "source": "textbook",
+          "sourcePage": 28
+        }
+      ],
+      "tipTamil": "-잖아요 என்பது பேச்சாளருக்கும் கேட்பவருக்கும் பகிரப்பட்ட தகவலை உறுதிப்படுத்துகிறது. கேள்வி வடிவில் வரும் போது உடன்பாட்டை எதிர்பார்க்கலாம்.",
+      "sourcePages": [
+        28
+      ]
+    },
+    {
+      "id": "resultative-keep-state-아어놓다",
+      "koreanPattern": "-아/어 놓다",
+      "tamilTitle": "செயல் முடிந்த பிறகும் அதன் விளைவு தொடர்வதைக் குறிக்கும் -아/어 놓다",
+      "beginnerSummaryTamil": "செயலை முடித்துவிட்டு, அதன் விளைவு தொடர்ந்து இருக்கும் நிலையைச் சொல்ல, பொருளைப் பெறும் வினைச்சொற்களுடன் -아/어 놓다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ கொண்ட வினைச்சொற்கள்",
+          "formula": "ㅏ, ㅗ → -아 놓다 · 사다 → 사 놓다",
+          "explanationTamil": "வினை வேரில் ㅏ அல்லது ㅗ இருந்தால் -아 놓다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பிற உயிரெழுத்து வகைகள்",
+          "formula": "ㅓ, ㅜ, ㅣ … → -어 놓다 · 열다 → 열어 놓다",
+          "explanationTamil": "ㅏ அல்லது ㅗ அல்லாத உயிரெழுத்தில் முடியும் வினை வேர்களுடன் -어 놓다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொற்கள்",
+          "formula": "-하다 → -해 놓다 · 하다 → 해 놓다",
+          "explanationTamil": "-하다 வினைச்சொற்களில் -하다 பகுதியை -해 ஆக மாற்றி -놓다 உடன் சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "밥을 먹은 후에 식탁을 닦아 놓았어요.",
+          "romanization": "Babeul meogeun hue siktageul dakka noasseoyo.",
+          "tamilMeaning": "சாப்பிட்ட பிறகு உணவு மேசையைத் துடைத்து வைத்தேன்.",
+          "source": "textbook",
+          "sourcePage": 31
+        },
+        {
+          "korean": "식사 후에는 창문을 좀 열어 놓으세요.",
+          "romanization": "Siksa hueneun changmuneul jom yeoreo noeuseyo.",
+          "tamilMeaning": "சாப்பிட்ட பிறகு ஜன்னலைச் சிறிது திறந்து வையுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 31
+        },
+        {
+          "korean": "고향에 가려고 비행기 표를 예약해 놓았어요.",
+          "romanization": "Gohyang-e garyeogo bihaenggi pyoreul yeyakhae noasseoyo.",
+          "tamilMeaning": "சொந்த ஊருக்குச் செல்ல விமானச் சீட்டை முன்பதிவு செய்து வைத்தேன்.",
+          "source": "textbook",
+          "sourcePage": 31
+        }
+      ],
+      "tipTamil": "-아/어 놓다 என்பது செயலை முடித்ததையும், முடிவின் நிலை தொடர்ந்து இருப்பதையும் சேர்த்துக் காட்டுகிறது. பொருளைப் பெறும் வினைச்சொற்களுடன் பயன்படுத்தப்படுகிறது.",
+      "sourcePages": [
+        31
+      ]
+    }
+  ],
+  "source": {
+    "file": "32.pdf (user-provided source)",
+    "pages": "Printed pages 26–35",
+    "notes": "All ten supplied PDF pages were rendered as source scans and visually reviewed. PDF pages 1–10 map in order to printed pages 26–35. The chapter opening and objectives, dormitory and cafeteria vocabulary (including related-word strips), both grammar lessons and unanswered activities, both conversations, pronunciation, speaking models, useful expression, shared-facilities article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English are source content; Tamil meanings, romanization, grammar explanations, and flashcard example sentences are supplementary learner support. Related-word card images are unique crops of the printed Korean/English word strips because those entries have no separate pictograms. No source answer or recording was added.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "limitations": [
+      "Printed audio tracks 183–187 appear in the supplied pages, but no playable source recordings were supplied or found among repository media files. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Vocabulary/grammar exercise blanks and EPS-TOPIK reading/listening choices remain unanswered, and all three self-assessment boxes remain unmarked.",
+      "Tamil meanings and translations, romanization, grammar explanations, and vocabulary example sentences are supplementary learner support, distinct from printed Korean and English source content."
+    ]
+  },
+  "categories": [
+    "Dormitory",
+    "Cafeteria"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch32-v001",
+      "chapter": 32,
+      "korean": "방",
+      "romanization": "bang",
+      "tamilMeaning": "அறை.",
+      "englishMeaning": "room",
+      "sourceEnglish": "room",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사 방이 깨끗해요.",
+        "romanization": "Gisuksa bangi kkaekkeuthaeyo.",
+        "tamilMeaning": "தங்குமிட அறை சுத்தமாக உள்ளது.",
+        "englishMeaning": "The dormitory room is clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v002",
+      "chapter": 32,
+      "korean": "복도",
+      "romanization": "bokdo",
+      "tamilMeaning": "நடைபாதை; வழித்தடம்.",
+      "englishMeaning": "hallway",
+      "sourceEnglish": "hallway",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "복도에서 뛰지 마세요.",
+        "romanization": "Bokdoeseo ttwiji maseyo.",
+        "tamilMeaning": "வழித்தடத்தில் ஓடாதீர்கள்.",
+        "englishMeaning": "Do not run in the hallway.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v003",
+      "chapter": 32,
+      "korean": "계단",
+      "romanization": "gyedan",
+      "tamilMeaning": "படிக்கட்டு.",
+      "englishMeaning": "stairs",
+      "sourceEnglish": "stairs",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계단을 깨끗하게 청소해요.",
+        "romanization": "Gyedaneul kkaekkeuthage cheongsohaeyo.",
+        "tamilMeaning": "படிக்கட்டுகளைச் சுத்தமாகத் துடைக்கிறேன்.",
+        "englishMeaning": "I clean the stairs carefully.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v004",
+      "chapter": 32,
+      "korean": "출입문",
+      "romanization": "churimmun",
+      "tamilMeaning": "நுழைவாயில்.",
+      "englishMeaning": "entrance",
+      "sourceEnglish": "entrance",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사 출입문을 닫아 주세요.",
+        "romanization": "Gisuksa churimuneul dada juseyo.",
+        "tamilMeaning": "தங்குமிட நுழைவாயிலை மூடுங்கள்.",
+        "englishMeaning": "Please close the dormitory entrance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v005",
+      "chapter": 32,
+      "korean": "세탁실",
+      "romanization": "setaksil",
+      "tamilMeaning": "துணி துவைக்கும் அறை.",
+      "englishMeaning": "laundry room",
+      "sourceEnglish": "laundry room",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밤늦게 세탁실을 사용하지 마세요.",
+        "romanization": "Bamneutge setaksireul sayonghaji maseyo.",
+        "tamilMeaning": "இரவு வெகுநேரத்தில் துணி துவைக்கும் அறையைப் பயன்படுத்தாதீர்கள்.",
+        "englishMeaning": "Do not use the laundry room late at night.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v006",
+      "chapter": 32,
+      "korean": "샤워실",
+      "romanization": "syawosil",
+      "tamilMeaning": "குளியலறை.",
+      "englishMeaning": "shower room",
+      "sourceEnglish": "shower room",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "샤워실을 깨끗하게 사용해요.",
+        "romanization": "Syawosireul kkaekkeuthage sayonghaeyo.",
+        "tamilMeaning": "குளியலறையைச் சுத்தமாகப் பயன்படுத்துகிறேன்.",
+        "englishMeaning": "I keep the shower room clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v007",
+      "chapter": 32,
+      "korean": "조리실",
+      "romanization": "jorisil",
+      "tamilMeaning": "சமையலறை.",
+      "englishMeaning": "kitchen",
+      "sourceEnglish": "kitchen",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조리실에서 음식을 만들어요.",
+        "romanization": "Jorisireseo eumsigeul mandeureoyo.",
+        "tamilMeaning": "சமையலறையில் உணவு தயாரிக்கிறேன்.",
+        "englishMeaning": "I prepare food in the kitchen.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v008",
+      "chapter": 32,
+      "korean": "공용",
+      "romanization": "gongyong",
+      "tamilMeaning": "பொதுப் பயன்பாட்டிற்கான.",
+      "englishMeaning": "communal",
+      "sourceEnglish": "communal",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조리실과 세탁실은 공용이에요.",
+        "romanization": "Jorisilgwa setaksireun gongyongieyo.",
+        "tamilMeaning": "சமையலறையும் துணி துவைக்கும் அறையும் பொதுப் பயன்பாட்டிற்கானவை.",
+        "englishMeaning": "The kitchen and laundry room are communal.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v009",
+      "chapter": 32,
+      "korean": "관리인",
+      "romanization": "gwanriin",
+      "tamilMeaning": "பராமரிப்பாளர்.",
+      "englishMeaning": "caretaker",
+      "sourceEnglish": "caretaker",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문제가 있으면 관리인에게 말하세요.",
+        "romanization": "Munjega isseumyeon gwanriinege malhaseyo.",
+        "tamilMeaning": "பிரச்சினை இருந்தால் பராமரிப்பாளரிடம் சொல்லுங்கள்.",
+        "englishMeaning": "If there is a problem, tell the caretaker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v010",
+      "chapter": 32,
+      "korean": "규칙을 지키다",
+      "romanization": "gyuchigeul jikida",
+      "tamilMeaning": "விதிகளைப் பின்பற்றுதல்.",
+      "englishMeaning": "to follow rules and regulations",
+      "sourceEnglish": "to follow rules and regulations",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사 규칙을 잘 지켜요.",
+        "romanization": "Gisuksa gyuchigeul jal jikyeoyo.",
+        "tamilMeaning": "தங்குமிட விதிகளை நன்றாகப் பின்பற்றுகிறேன்.",
+        "englishMeaning": "I follow the dormitory rules.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v011",
+      "chapter": 32,
+      "korean": "규칙을 어기다",
+      "romanization": "gyuchigeul eogida",
+      "tamilMeaning": "விதிகளை மீறுதல்.",
+      "englishMeaning": "to break rules and regulations",
+      "sourceEnglish": "to break rules and regulations",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사 규칙을 어기면 안 돼요.",
+        "romanization": "Gisuksa gyuchigeul eogimyeon an dwaeyo.",
+        "tamilMeaning": "தங்குமிட விதிகளை மீறக்கூடாது.",
+        "englishMeaning": "You must not break the dormitory rules.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v012",
+      "chapter": 32,
+      "korean": "다른",
+      "romanization": "dareun",
+      "tamilMeaning": "மற்ற; வேறுபட்ட.",
+      "englishMeaning": "other/different",
+      "sourceEnglish": "other/different",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 방은 다른 방과 달라요.",
+        "romanization": "Je bang-eun dareun banggwa dallayo.",
+        "tamilMeaning": "என் அறை மற்ற அறைகளிலிருந்து வேறுபட்டது.",
+        "englishMeaning": "My room is different from the other rooms.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v013",
+      "chapter": 32,
+      "korean": "데려오다",
+      "romanization": "deryeooda",
+      "tamilMeaning": "ஒருவரை அழைத்து வருதல்.",
+      "englishMeaning": "to bring (someone)",
+      "sourceEnglish": "to bring (someone)",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구를 기숙사에 데려오면 안 돼요.",
+        "romanization": "Chingureul gisuksaye deryeo-omyeon an dwaeyo.",
+        "tamilMeaning": "நண்பரைத் தங்குமிடத்திற்கு அழைத்து வரக்கூடாது.",
+        "englishMeaning": "You must not bring a friend to the dormitory.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v014",
+      "chapter": 32,
+      "korean": "혼자",
+      "romanization": "honja",
+      "tamilMeaning": "தனியாக.",
+      "englishMeaning": "alone",
+      "sourceEnglish": "alone",
+      "category": "Dormitory",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 기숙사 방을 혼자 써요.",
+        "romanization": "Jeoneun gisuksa bangeul honja sseoyo.",
+        "tamilMeaning": "நான் தங்குமிட அறையைத் தனியாகப் பயன்படுத்துகிறேன்.",
+        "englishMeaning": "I use the dormitory room alone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "dormitory"
+      ],
+      "sourcePage": 27
+    },
+    {
+      "id": "ch32-v015",
+      "chapter": 32,
+      "korean": "구내식당",
+      "romanization": "gunaesikdang",
+      "tamilMeaning": "நிறுவன உணவகம்.",
+      "englishMeaning": "cafeteria",
+      "sourceEnglish": "cafeteria",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "점심은 구내식당에서 먹어요.",
+        "romanization": "Jeomsimeun gunaesikdangeseo meogeoyo.",
+        "tamilMeaning": "மதிய உணவை நிறுவன உணவகத்தில் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat lunch at the cafeteria.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v016",
+      "chapter": 32,
+      "korean": "배식대",
+      "romanization": "baesikdae",
+      "tamilMeaning": "உணவு வழங்கும் மேசை.",
+      "englishMeaning": "serving station",
+      "sourceEnglish": "serving station",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배식대에서 음식을 받아요.",
+        "romanization": "Baesikdaeseo eumsigeul badayo.",
+        "tamilMeaning": "உணவு வழங்கும் மேசையிலிருந்து உணவைப் பெறுகிறேன்.",
+        "englishMeaning": "I get food at the serving station.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v017",
+      "chapter": 32,
+      "korean": "식수대",
+      "romanization": "siksudae",
+      "tamilMeaning": "குடிநீர் வழங்கும் இடம்.",
+      "englishMeaning": "water station",
+      "sourceEnglish": "water station",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식수대에서 물을 마셔요.",
+        "romanization": "Siksudaeseo mureul masyeoyo.",
+        "tamilMeaning": "குடிநீர் வழங்கும் இடத்தில் தண்ணீர் குடிக்கிறேன்.",
+        "englishMeaning": "I drink water at the water station.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v018",
+      "chapter": 32,
+      "korean": "퇴식구",
+      "romanization": "toesikgu",
+      "tamilMeaning": "பயன்படுத்திய தட்டுகளைத் திருப்பி வைக்கும் இடம்.",
+      "englishMeaning": "tray return area",
+      "sourceEnglish": "tray return area",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식사를 마친 후 식판을 퇴식구에 놓아요.",
+        "romanization": "Siksareul machin hu sikpaneul toesikgue noayo.",
+        "tamilMeaning": "சாப்பிட்ட பிறகு உணவுத் தட்டைத் திருப்பி வைக்கும் இடத்தில் வைக்கிறேன்.",
+        "englishMeaning": "I return my food tray after the meal.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v019",
+      "chapter": 32,
+      "korean": "식단표",
+      "romanization": "sikdanpyo",
+      "tamilMeaning": "உணவுப் பட்டியல்.",
+      "englishMeaning": "menu board",
+      "sourceEnglish": "menu board",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "게시판에서 식단표를 확인해요.",
+        "romanization": "Gesipan-eseo sikdanpyoreul hwaginhaeyo.",
+        "tamilMeaning": "அறிவிப்புப் பலகையில் உணவுப் பட்டியலைப் பார்க்கிறேன்.",
+        "englishMeaning": "I check the menu board.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v020",
+      "chapter": 32,
+      "korean": "식권",
+      "romanization": "sikgwon",
+      "tamilMeaning": "உணவுச் சீட்டு.",
+      "englishMeaning": "meal ticket",
+      "sourceEnglish": "meal ticket",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "구내식당 식권을 미리 사요.",
+        "romanization": "Gunaesikdang sikgwoneul miri sayo.",
+        "tamilMeaning": "நிறுவன உணவகத்திற்கான உணவுச் சீட்டை முன்கூட்டியே வாங்குகிறேன்.",
+        "englishMeaning": "I buy a cafeteria meal ticket in advance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v021",
+      "chapter": 32,
+      "korean": "식판",
+      "romanization": "sikpan",
+      "tamilMeaning": "உணவுத் தட்டு.",
+      "englishMeaning": "food tray",
+      "sourceEnglish": "food tray",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식판에 밥과 반찬을 담아요.",
+        "romanization": "Sikpane bapgwa banchaneul damayo.",
+        "tamilMeaning": "உணவுத் தட்டில் சாதத்தையும் பக்க உணவுகளையும் வைக்கிறேன்.",
+        "englishMeaning": "I put rice and side dishes on the food tray.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v022",
+      "chapter": 32,
+      "korean": "담다",
+      "romanization": "damda",
+      "tamilMeaning": "ஒரு தட்டில் வைத்து நிரப்புதல்.",
+      "englishMeaning": "to put on (a plate)",
+      "sourceEnglish": "to put on (a plate)",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그릇에 반찬을 담아요.",
+        "romanization": "Geureuse banchaneul damayo.",
+        "tamilMeaning": "கிண்ணத்தில் பக்க உணவுகளை வைக்கிறேன்.",
+        "englishMeaning": "I put the side dishes on a plate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v023",
+      "chapter": 32,
+      "korean": "놓다",
+      "romanization": "nota",
+      "tamilMeaning": "வைத்தல்.",
+      "englishMeaning": "to place",
+      "sourceEnglish": "to place",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책을 식탁 위에 놓아요.",
+        "romanization": "Chaegeul siktak wie noayo.",
+        "tamilMeaning": "புத்தகத்தை உணவு மேசையின் மேல் வைக்கிறேன்.",
+        "englishMeaning": "I put the book on the dining table.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v024",
+      "chapter": 32,
+      "korean": "도시락",
+      "romanization": "dosirak",
+      "tamilMeaning": "சாப்பாட்டுப் பெட்டி.",
+      "englishMeaning": "lunchbox",
+      "sourceEnglish": "lunchbox",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도시락을 싸서 점심으로 먹어요.",
+        "romanization": "Dosirageul ssaseo jeomsimeuro meogeoyo.",
+        "tamilMeaning": "சாப்பாட்டுப் பெட்டியில் உணவு எடுத்துச் சென்று மதிய உணவாகச் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I pack a lunchbox and eat it for lunch.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v025",
+      "chapter": 32,
+      "korean": "미리",
+      "romanization": "miri",
+      "tamilMeaning": "முன்கூட்டியே.",
+      "englishMeaning": "in advance",
+      "sourceEnglish": "in advance",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식권을 미리 사 놓았어요.",
+        "romanization": "Sikgwoneul miri sa noasseoyo.",
+        "tamilMeaning": "உணவுச் சீட்டை முன்கூட்டியே வாங்கி வைத்தேன்.",
+        "englishMeaning": "I bought the meal ticket in advance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v026",
+      "chapter": 32,
+      "korean": "할인되다",
+      "romanization": "halindoeda",
+      "tamilMeaning": "விலை தள்ளுபடி செய்யப்படுதல்.",
+      "englishMeaning": "to be discounted",
+      "sourceEnglish": "to be discounted",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식권을 여러 장 사면 할인돼요.",
+        "romanization": "Sikgwoneul yeoreo jang samyeon halindwaeyo.",
+        "tamilMeaning": "பல உணவுச் சீட்டுகளை வாங்கினால் தள்ளுபடி கிடைக்கும்.",
+        "englishMeaning": "Meal tickets are discounted when you buy several.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v027",
+      "chapter": 32,
+      "korean": "나오다",
+      "romanization": "naoda",
+      "tamilMeaning": "வெளிவருதல்; வழங்கப்படுதல்.",
+      "englishMeaning": "to come out",
+      "sourceEnglish": "to come out",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘 구내식당에 삼계탕이 나와요.",
+        "romanization": "Oneul gunaesikdang-e samgyetangi nawayo.",
+        "tamilMeaning": "இன்று நிறுவன உணவகத்தில் சாம்கியேதாங் வழங்கப்படுகிறது.",
+        "englishMeaning": "Samgyetang is served at the cafeteria today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v028",
+      "chapter": 32,
+      "korean": "쓰다",
+      "romanization": "sseuda",
+      "tamilMeaning": "பயன்படுத்துதல்.",
+      "englishMeaning": "to use",
+      "sourceEnglish": "to use",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식권을 사용해서 점심을 먹어요.",
+        "romanization": "Sikgwoneul sayonghaeseo jeomsimeul meogeoyo.",
+        "tamilMeaning": "உணவுச் சீட்டைப் பயன்படுத்தி மதிய உணவு சாப்பிடுகிறேன்.",
+        "englishMeaning": "I use a meal ticket to buy lunch.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v029",
+      "chapter": 32,
+      "korean": "끼리",
+      "romanization": "kkiri",
+      "tamilMeaning": "ஒரே குழுவினர் ஒன்றாக.",
+      "englishMeaning": "together (between group members)",
+      "sourceEnglish": "together (between group members)",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구끼리 점심을 먹어요.",
+        "romanization": "Chingukkiri jeomsimeul meogeoyo.",
+        "tamilMeaning": "நண்பர்கள் தங்களுக்குள் ஒன்றாக மதிய உணவு சாப்பிடுகிறார்கள்.",
+        "englishMeaning": "Friends eat lunch together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    },
+    {
+      "id": "ch32-v030",
+      "chapter": 32,
+      "korean": "가지다",
+      "romanization": "gajida",
+      "tamilMeaning": "வைத்திருத்தல்; கொண்டிருத்தல்.",
+      "englishMeaning": "to have",
+      "sourceEnglish": "to have",
+      "category": "Cafeteria",
+      "image": "/images/chapter-32/vocabulary/items/ch32-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 도시락을 가지고 왔어요.",
+        "romanization": "Jeoneun dosirageul gajigo wasseoyo.",
+        "tamilMeaning": "நான் சாப்பாட்டுப் பெட்டியைக் கொண்டு வந்தேன்.",
+        "englishMeaning": "I brought a lunchbox with me.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-32",
+        "use-of-company-facilities",
+        "cafeteria"
+      ],
+      "sourcePage": 30
+    }
+  ]
+}

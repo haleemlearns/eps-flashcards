@@ -1,0 +1,1671 @@
+{
+  "chapter": 32,
+  "sourceFile": "32.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered as source scans and visually checked; PDF pages 1–10 map in order to printed pages 26–35. Dormitory and cafeteria vocabulary, both grammar lessons, conversations, pronunciation, speaking models, useful expression, culture article, self-assessment, all five reading questions, all five listening questions, and all five printed listening-script items are represented. Exercise blanks and quiz choices remain unanswered, all three self-assessment boxes are unmarked, and no playable recording for tracks 183–187 was supplied or found among repository media files.",
+  "limitations": [
+    "Printed tracks 183–187 are referenced in the supplied pages, but no playable source recordings were supplied or found among repository media files. They are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages include no answer key. Vocabulary/grammar exercise blanks and reading/listening choices remain unanswered, and all three self-assessment boxes remain unmarked.",
+    "Tamil meanings and translations, romanization, grammar explanations, and added vocabulary example sentences are supplementary learner support, distinct from printed Korean and English source content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 26,
+      "title": {
+        "korean": "회사 시설 이용",
+        "sourceEnglish": "Use of Company Facilities",
+        "learnerTamil": "நிறுவன வசதிகளைப் பயன்படுத்துதல்"
+      },
+      "image": "/images/chapter-32/source-pages/page-26.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "회사 시설 이용",
+            "sourceEnglish": "Use of Company Facilities",
+            "learnerTamil": "நிறுவன வசதிகளைப் பயன்படுத்துதல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 26,
+            "verification": "verified",
+            "note": "The opening-page dialogue is printed in Korean only; English and Tamil translations below are supplementary learner support."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/hero-company-facilities.webp",
+            "alt": "Dormitory room with a bed, desk, and window, cropped from the chapter-opening photograph.",
+            "width": 1220,
+            "height": 531
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -잖아요 · -아/어 놓다",
+              "sourceEnglish": "GRAMMAR",
+              "learnerEnglish": "Grammar: -잖아요 · -아/어 놓다",
+              "learnerTamil": "இலக்கணம்: -잖아요 · -아/어 놓다"
+            },
+            {
+              "korean": "어휘: 기숙사 관련 어휘 · 구내식당 관련 어휘",
+              "sourceEnglish": "VOCABULARY · Vocabulary Related to the Dormitory · Vocabulary Related to the Cafeteria",
+              "learnerEnglish": "Vocabulary: dormitory-related words · cafeteria-related words",
+              "learnerTamil": "சொற்கள்: தங்குமிடம் மற்றும் நிறுவன உணவகம் தொடர்பானவை"
+            },
+            {
+              "korean": "문화와 정보: 사내 공용 시설 사용 수칙",
+              "sourceEnglish": "CULTURE & INFORMATION · Rules for Using Shared Company Facilities",
+              "learnerEnglish": "Culture & Information: Rules for Using Shared Company Facilities",
+              "learnerTamil": "கலாச்சாரத் தகவல்: நிறுவனத்தின் பொது வசதிகளைப் பயன்படுத்தும் விதிகள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "기숙사는 불편하지요?",
+              "learnerEnglish": "Dormitory life is inconvenient, right?",
+              "learnerTamil": "தங்குமிட வாழ்க்கை சிரமமாக இருக்கிறதே, இல்லையா?"
+            },
+            {
+              "korean": "불편하지는 않지만 지켜야 되는 규칙이 있어요. 기숙사에서는 여러 사람이 함께 생활하잖아요.",
+              "learnerEnglish": "It is not uncomfortable, but there are rules to follow. Many people live together in a dormitory, after all.",
+              "learnerTamil": "சிரமமாக இல்லை; ஆனால் பின்பற்ற வேண்டிய விதிகள் உள்ளன. தங்குமிடத்தில் பலர் ஒன்றாக வாழ்கிறார்கள் அல்லவா."
+            }
+          ],
+          "note": "The page prints these two Korean speech bubbles but no speaker labels or English dialogue translations."
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 26,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "기숙사 시설과 규칙에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about dormitory facilities and rules.",
+              "learnerTamil": "தங்குமிட வசதிகள் மற்றும் விதிகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "구내식당 이용에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about using the cafeteria.",
+              "learnerTamil": "நிறுவன உணவகத்தைப் பயன்படுத்துவது பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 27,
+      "title": {
+        "korean": "기숙사 관련 어휘",
+        "sourceEnglish": "Vocabulary Related to the Dormitory",
+        "learnerTamil": "தங்குமிடத்துடன் தொடர்புடைய சொற்கள்"
+      },
+      "image": "/images/chapter-32/source-pages/page-27.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "dormitory-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "기숙사 관련 어휘",
+            "sourceEnglish": "Dormitory",
+            "learnerTamil": "தங்குமிடம் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 27,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/vocabulary/dormitory-vocabulary.webp",
+            "alt": "Printed dormitory vocabulary illustrations for room, hallway, stairs, entrance, laundry room, shower room, kitchen, communal, caretaker, and rule-related actions.",
+            "width": 1125,
+            "height": 1008
+          },
+          "vocabularyIds": [
+            "ch32-v001",
+            "ch32-v002",
+            "ch32-v003",
+            "ch32-v004",
+            "ch32-v005",
+            "ch32-v006",
+            "ch32-v007",
+            "ch32-v008",
+            "ch32-v009",
+            "ch32-v010",
+            "ch32-v011"
+          ]
+        },
+        {
+          "id": "dormitory-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 27,
+            "verification": "verified",
+            "note": "The printed strip lists three unillustrated related words. Each learner card uses a unique crop of its exact Korean/English strip entry."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/vocabulary/dormitory-vocabulary.webp",
+            "alt": "Printed dormitory related-word strip: 다른, 데려오다, 혼자.",
+            "width": 1125,
+            "height": 1008
+          },
+          "vocabularyIds": [
+            "ch32-v012",
+            "ch32-v013",
+            "ch32-v014"
+          ]
+        },
+        {
+          "id": "dormitory-picture-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 빈칸에 알맞은 단어를 쓰세요.",
+            "sourceEnglish": "Look at the pictures and fill in the blanks with the correct words.",
+            "learnerTamil": "படங்களைப் பார்த்து காலியிடங்களில் பொருத்தமான சொற்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 27,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/practice/dormitory-picture-exercise.webp",
+            "alt": "Four printed dormitory picture prompts with all answer blanks left empty.",
+            "width": 1125,
+            "height": 732
+          },
+          "activities": [
+            {
+              "id": "dormitory-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 빈칸에 알맞은 단어를 쓰세요.",
+                "sourceEnglish": "Look at the pictures and fill in the blanks with the correct words.",
+                "learnerTamil": "படங்களைப் பார்த்து காலியிடங்களில் பொருத்தமான சொற்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 기숙사 __________에서 시끄럽게 떠들지 마세요."
+                },
+                {
+                  "korean": "(2) 문제가 있으면 __________한테 이야기하세요."
+                },
+                {
+                  "korean": "(3) __________에서 요리한 후에 깨끗하게 정리하세요."
+                },
+                {
+                  "korean": "(4) __________에서 담배를 피우지 마세요."
+                }
+              ],
+              "note": "All four printed answer blanks remain empty; the source provides no answer key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 28,
+      "title": {
+        "korean": "문법 1 · -잖아요",
+        "sourceEnglish": "Grammar 1 · -잖아요",
+        "learnerTamil": "இலக்கணம் 1 · -잖아요"
+      },
+      "image": "/images/chapter-32/source-pages/page-28.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "reaffirmation-janyayo-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-잖아요",
+            "sourceEnglish": "Grammar 1 · -잖아요",
+            "learnerTamil": "ஏற்கெனவே தெரிந்த தகவலை உறுதிப்படுத்தும் -잖아요"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 28,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/grammar/confirmation-janyo-pattern.webp",
+            "alt": "Printed -잖아요 rule, explanation, question tip, and example sentences.",
+            "width": 1125,
+            "height": 534
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-잖아요’는 동사, 형용사에 붙여 듣는 사람이 당연히 알 것으로 생각하는 내용을 말하는 사람이 확인하듯이 말할 때 사용한다.",
+              "sourceEnglish": "‘-잖아요’ is attached to verbs or adjectives and is used when the speaker is reaffirming something that they think the listener already knows.",
+              "learnerTamil": "கேட்பவருக்கு ஏற்கெனவே தெரியும் என்று பேச்சாளர் கருதும் தகவலை உறுதிப்படுத்திச் சொல்ல, ‘-잖아요’ வினைச்சொற்களுடனும் பெயரடைகளுடனும் சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "의문문에 사용되면 말하는 사람의 생각에 대해 듣는 사람이 동조해 줄 것을 바란다는 의미를 나타낸다.",
+              "sourceEnglish": "When used in a question, it conveys the speaker’s expectation that the listener will agree with their thought.",
+              "learnerTamil": "கேள்வியில் பயன்படுத்தும்போது, பேச்சாளரின் கருத்துடன் கேட்பவர் உடன்படுவார் என்ற எதிர்பார்ப்பை இது காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "밤에는 세탁기를 돌리지 마세요. 시끄럽잖아요.",
+              "sourceEnglish": "Do not run the washing machine at night. It is noisy, you know.",
+              "learnerTamil": "இரவில் துணி துவைக்கும் இயந்திரத்தை இயக்காதீர்கள். சத்தமாக இருக்கிறதே."
+            },
+            {
+              "korean": "좀 이따 나갈까요? 퇴근 시간에는 사람이 많잖아요.",
+              "sourceEnglish": "Shall we leave a little later? There are many people during rush hour, you know.",
+              "learnerTamil": "சிறிது நேரம் கழித்துச் செல்லலாமா? வேலை முடியும் நேரத்தில் மக்கள் அதிகமாக இருப்பார்கள் அல்லவா."
+            },
+            {
+              "korean": "가: 반장님이 안 보이시네요. 나: 아까 창고에 가셨잖아요.",
+              "sourceEnglish": "A: I do not see the supervisor. B: They went to the warehouse a little while ago, you know.",
+              "learnerTamil": "அ: குழுத் தலைவர் தெரியவில்லையே. ஆ: சற்று முன் கிடங்குக்குச் சென்றாரே."
+            },
+            {
+              "korean": "가: 늦으면 전화해야 되잖아요? 나: 네, 맞아요.",
+              "sourceEnglish": "A: If you are late, you have to call, right? B: Yes, that is right.",
+              "learnerTamil": "அ: தாமதமானால் தொலைபேசி செய்ய வேண்டும் அல்லவா? ஆ: ஆம், சரிதான்."
+            }
+          ]
+        },
+        {
+          "id": "reaffirmation-janyayo-practice",
+          "kind": "activity",
+          "title": {
+            "learnerEnglish": "Sentence completion practice",
+            "learnerTamil": "வாக்கிய நிறைவு பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 28,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/grammar/confirmation-janyo-practice.webp",
+            "alt": "Printed -잖아요 word-bank and conversation exercises with unfilled answer lines.",
+            "width": 1125,
+            "height": 1169
+          },
+          "activities": [
+            {
+              "id": "janyayo-word-choice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 많다 · 춥다 · 불다 · 출근하다"
+                },
+                {
+                  "korean": "(1) 음식을 더 준비해야 돼요. 오늘은 손님이 __________."
+                },
+                {
+                  "korean": "(2) 옷을 따뜻하게 입으세요. 날씨가 __________."
+                },
+                {
+                  "korean": "(3) 창문 좀 닫아 주세요. 바람이 많이 __________."
+                },
+                {
+                  "korean": "(4) 얼른 쉬세요. 아침 일찍 __________."
+                }
+              ],
+              "note": "All four printed sentence blanks remain unanswered."
+            },
+            {
+              "id": "janyayo-dialogue-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "மாதிரியைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 방에서 요리해도 돼요? (공용 조리실이 있다) / 나: 안 돼요. 공용 조리실이 있잖아요."
+                },
+                {
+                  "korean": "(1) 가: 쓰레기를 복도에 잠깐 놓아도 되지요? (밖에 쓰레기통이 있다) / 나: 안 돼요. __________."
+                },
+                {
+                  "korean": "(2) 가: 방에서 담배를 피워도 돼요? (기숙사 내에서는 금연이다) / 나: 안 돼요. __________."
+                },
+                {
+                  "korean": "(3) 가: 기숙사에 친구들을 데리고 와도 돼요? (다른 사람들이 불편해하다) / 나: 안 돼요. __________."
+                }
+              ],
+              "note": "The printed example is preserved as shown; all three practice responses remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 29,
+      "title": {
+        "korean": "대화 1 · 기숙사 생활",
+        "sourceEnglish": "Conversation 1",
+        "learnerEnglish": "Conversation 1 · Dormitory Life",
+        "learnerTamil": "உரையாடல் 1 · தங்குமிட வாழ்க்கை"
+      },
+      "image": "/images/chapter-32/source-pages/page-29.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "dormitory-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "Conversation 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 29,
+            "verification": "verified",
+            "note": "Track 183 is printed beside this conversation; the original recording is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/conversation/dormitory-conversation.webp",
+            "alt": "Printed dormitory conversation with two unanswered comprehension prompts.",
+            "width": 1125,
+            "height": 947
+          },
+          "audio": {
+            "track": 183,
+            "status": "unavailable",
+            "note": "The printed page references track 183, but no playable source recording was supplied or found among repository media files. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "아미나 씨, 기숙사 생활이 어때요? 저도 기숙사로 이사하고 싶어요.",
+                  "sourceEnglish": "Amina, how is dormitory life? I want to move to a dormitory too.",
+                  "learnerTamil": "அமினா, தங்குமிட வாழ்க்கை எப்படி இருக்கிறது? நானும் தங்குமிடத்திற்கு மாற விரும்புகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "아미나",
+              "speakerEnglish": "Amina",
+              "lines": [
+                {
+                  "korean": "왜요? 원룸에서 사는 게 안 좋아요?",
+                  "sourceEnglish": "Why? Don’t you like living in a studio apartment?",
+                  "learnerTamil": "ஏன்? ஸ்டூடியோ குடியிருப்பில் வாழ்வது உங்களுக்குப் பிடிக்கவில்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "좋은데 월세가 비싸서요. 그런데 기숙사는 방을 다른 사람과 함께 사용해야 되지요?",
+                  "sourceEnglish": "I do, but the rent is expensive. But in the dormitory, you have to share a room with someone else, right?",
+                  "learnerTamil": "பிடித்திருக்கிறது; ஆனால் மாத வாடகை அதிகம். தங்குமிடத்தில் அறையை வேறொருவருடன் பகிர்ந்து கொள்ள வேண்டும்தானே?"
+                }
+              ]
+            },
+            {
+              "speaker": "아미나",
+              "speakerEnglish": "Amina",
+              "lines": [
+                {
+                  "korean": "아니요. 우리 기숙사는 방을 혼자 써요. 조리실과 세탁실은 공용이고요.",
+                  "sourceEnglish": "No, in our dormitory, we use the room alone. The kitchen and laundry room are communal.",
+                  "learnerTamil": "இல்லை. எங்கள் தங்குமிடத்தில் அறையைத் தனியாகப் பயன்படுத்துகிறோம். சமையலறையும் துணி துவைக்கும் அறையும் பொதுப் பயன்பாட்டிற்கானவை."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "기숙사는 좀 불편하지요?",
+                  "sourceEnglish": "It’s a bit uncomfortable living in the dormitory, right?",
+                  "learnerTamil": "தங்குமிடத்தில் வாழ்வது சற்றுச் சிரமமாக இருக்கிறதே, இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아미나",
+              "speakerEnglish": "Amina",
+              "lines": [
+                {
+                  "korean": "불편하지는 않지만 지켜야 되는 규칙이 있어요. 기숙사에서는 여러 사람이 함께 생활하잖아요.",
+                  "sourceEnglish": "It’s not uncomfortable, but there are rules to follow. Many people live together in the dormitory, you know.",
+                  "learnerTamil": "சிரமமாக இல்லை; ஆனால் பின்பற்ற வேண்டிய விதிகள் உள்ளன. தங்குமிடத்தில் பலர் ஒன்றாக வாழ்கிறார்கள் அல்லவா."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "dormitory-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 아궁 씨는 왜 기숙사로 이사하고 싶어 해요?",
+                  "sourceEnglish": "Why does Agung want to move to the dormitory?",
+                  "learnerTamil": "அகுங் ஏன் தங்குமிடத்திற்கு மாற விரும்புகிறார்?"
+                },
+                {
+                  "korean": "(2) 아미나 씨는 다른 사람과 함께 기숙사 방을 사용해요?",
+                  "sourceEnglish": "Does Amina share a dormitory room with someone else?",
+                  "learnerTamil": "அமினா தங்குமிட அறையை வேறொருவருடன் பகிர்ந்து கொள்கிறாரா?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "dormitory-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 29,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/practice/dormitory-speaking.webp",
+            "alt": "Printed dormitory speaking cues and the supplied completed model dialogue.",
+            "width": 1125,
+            "height": 416
+          },
+          "activities": [
+            {
+              "id": "dormitory-speaking-model",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "공용 샤워실 · 깨끗하게 사용해야 되다 · 여러 사람이 함께 사용하다"
+                },
+                {
+                  "korean": "휴게실 · 새벽에는 TV를 보면 안 되다 · 시끄럽다"
+                },
+                {
+                  "korean": "[보기] 가: 기숙사에 어떤 시설이 있어요? 나: 공용 샤워실이 있어요. 가: 공용 샤워실 사용 규칙이 있어요? 나: 네, 깨끗하게 사용해야 돼요. 여러 사람이 함께 사용하잖아요.",
+                  "learnerEnglish": "[Example] A: What facilities are in the dormitory? B: There is a communal shower room. A: Are there rules for using it? B: Yes, we must keep it clean. Many people use it together, you know.",
+                  "learnerTamil": "[மாதிரி] அ: தங்குமிடத்தில் என்ன வசதிகள் உள்ளன? ஆ: பொதுக் குளியலறை உள்ளது. அ: அதைப் பயன்படுத்துவதற்கு விதிகள் உள்ளனவா? ஆ: ஆம், அதைச் சுத்தமாகப் பயன்படுத்த வேண்டும். பலர் ஒன்றாகப் பயன்படுத்துகிறார்கள் அல்லவா."
+                }
+              ],
+              "note": "The [보기] is a printed completed model. The second cue set is for speaking practice and has no printed response."
+            }
+          ]
+        },
+        {
+          "id": "initial-lateral-nasalization",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerEnglish": "Nasalization of ㄹ",
+            "learnerTamil": "உச்சரிப்பு · ㄹ இன் மூக்கொலி மாற்றம்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 29,
+            "verification": "verified",
+            "note": "Track 184 is printed in the pronunciation panel; the original recording is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/pronunciation/initial-lateral-nasalization.webp",
+            "alt": "Printed pronunciation rule for ㄹ after ㅁ and ㅇ, with six examples.",
+            "width": 1125,
+            "height": 340
+          },
+          "audio": {
+            "track": 184,
+            "status": "unavailable",
+            "note": "The printed page references track 184, but no playable source recording was supplied or found among repository media files. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "받침 ‘ㅁ, ㅇ’ 뒤에 연결되는 ‘ㄹ’은 [ㄴ]로 발음한다.",
+              "sourceEnglish": "When the consonants ‘ㅁ, ㅇ’ are followed by ‘ㄹ’, ‘ㄹ’ is pronounced as [ㄴ].",
+              "learnerTamil": "இறுதி மெய்யெழுத்துகளான ‘ㅁ, ㅇ’ க்குப் பிறகு வரும் ‘ㄹ’, [ㄴ] என உச்சரிக்கப்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 심리[심니] · 음력[음녁] · 담력[담녁]"
+            },
+            {
+              "korean": "(2) 정리[정니] · 능력[능녁] · 등록[등녹]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 30,
+      "title": {
+        "korean": "구내식당 관련 어휘",
+        "sourceEnglish": "Vocabulary Related to the Cafeteria",
+        "learnerTamil": "நிறுவன உணவகத்துடன் தொடர்புடைய சொற்கள்"
+      },
+      "image": "/images/chapter-32/source-pages/page-30.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "cafeteria-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "구내식당 관련 어휘",
+            "sourceEnglish": "Cafeteria",
+            "learnerTamil": "நிறுவன உணவகம் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 30,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/vocabulary/cafeteria-vocabulary.webp",
+            "alt": "Printed cafeteria illustrations for cafeteria, serving station, water station, tray return, menu board, meal ticket, food tray, and adding food to a plate.",
+            "width": 1125,
+            "height": 916
+          },
+          "vocabularyIds": [
+            "ch32-v015",
+            "ch32-v016",
+            "ch32-v017",
+            "ch32-v018",
+            "ch32-v019",
+            "ch32-v020",
+            "ch32-v021",
+            "ch32-v022"
+          ]
+        },
+        {
+          "id": "cafeteria-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 30,
+            "verification": "verified",
+            "note": "The printed strip contains eight related words without separate pictograms. Each learner card uses a unique crop of the exact Korean/English strip entry."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/vocabulary/cafeteria-vocabulary.webp",
+            "alt": "Printed cafeteria related-word strip with eight terms.",
+            "width": 1125,
+            "height": 916
+          },
+          "vocabularyIds": [
+            "ch32-v023",
+            "ch32-v024",
+            "ch32-v025",
+            "ch32-v026",
+            "ch32-v027",
+            "ch32-v028",
+            "ch32-v029",
+            "ch32-v030"
+          ]
+        },
+        {
+          "id": "cafeteria-picture-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 30,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/practice/cafeteria-picture-exercise.webp",
+            "alt": "Four printed cafeteria picture prompts with all answer blanks left empty.",
+            "width": 1125,
+            "height": 817
+          },
+          "activities": [
+            {
+              "id": "cafeteria-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 그릇에 반찬을 __________ 아요/어요."
+                },
+                {
+                  "korean": "(2) __________에는 밥과 국, 반찬을 모두 담을 수 있어요."
+                },
+                {
+                  "korean": "(3) __________에 있는 오늘의 메뉴를 확인했어요."
+                },
+                {
+                  "korean": "(4) 밥을 다 먹은 후에 식판을 __________에 놓으세요."
+                }
+              ],
+              "note": "All four printed sentence blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 31,
+      "title": {
+        "korean": "문법 2 · -아/어 놓다",
+        "sourceEnglish": "Grammar 2 · -아/어 놓다",
+        "learnerTamil": "இலக்கணம் 2 · -아/어 놓다"
+      },
+      "image": "/images/chapter-32/source-pages/page-31.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "resultative-kept-state-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어 놓다",
+            "sourceEnglish": "Grammar 2 · -아/어 놓다",
+            "learnerTamil": "செயலின் முடிவைத் தொடர்ந்து வைத்திருக்கும் -아/어 놓다"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 31,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/grammar/resultative-keep-state-pattern.webp",
+            "alt": "Printed -아/어 놓다 definition, conjugation chart, and three examples.",
+            "width": 1125,
+            "height": 538
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어 놓다’는 타동사에 붙어 어떤 행위를 끝낸 후에 그 결과가 유지되고 있음을 나타낸다.",
+              "sourceEnglish": "‘-아/어 놓다’ is attached to transitive verbs that take an object and shows that a result does not change after completing an action.",
+              "learnerTamil": "ஒரு செயலை முடித்த பிறகும் அதன் விளைவு தொடர்ந்து இருப்பதைக் குறிக்க, பொருளை ஏற்கும் வினைச்சொற்களுடன் ‘-아/어 놓다’ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "ㅏ, ㅗ → -아 놓다 · 사다 → 사 놓다",
+              "sourceEnglish": "Use -아 놓다 with stems containing ㅏ or ㅗ. · 사다 → 사 놓다.",
+              "learnerTamil": "வினை வேரில் ㅏ அல்லது ㅗ இருந்தால் -아 놓다 சேர்க்கவும்."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ … → -어 놓다 · 열다 → 열어 놓다",
+              "sourceEnglish": "Use -어 놓다 with other vowel types. · 열다 → 열어 놓다.",
+              "learnerTamil": "பிற உயிரெழுத்து வகைகளுடன் -어 놓다 சேர்க்கவும்."
+            },
+            {
+              "korean": "-하다 → -해 놓다 · 하다 → 해 놓다",
+              "sourceEnglish": "For -하다 verbs, use -해 놓다. · 하다 → 해 놓다.",
+              "learnerTamil": "-하다 வினைச்சொற்களில் -하다-வை -해 ஆக மாற்றி -놓다 சேர்க்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "밥을 먹은 후에 식탁을 닦아 놓았어요.",
+              "sourceEnglish": "I wiped the table after eating.",
+              "learnerTamil": "சாப்பிட்ட பிறகு உணவு மேசையைத் துடைத்து வைத்தேன்."
+            },
+            {
+              "korean": "식사 후에는 창문을 좀 열어 놓으세요.",
+              "sourceEnglish": "Please leave the window open a little after the meal.",
+              "learnerTamil": "சாப்பிட்ட பிறகு ஜன்னலைச் சிறிது திறந்து வையுங்கள்."
+            },
+            {
+              "korean": "고향에 가려고 비행기 표를 예약해 놓았어요.",
+              "sourceEnglish": "I booked a plane ticket in advance to go to my hometown.",
+              "learnerTamil": "சொந்த ஊருக்குச் செல்ல விமானச் சீட்டை முன்பதிவு செய்து வைத்தேன்."
+            }
+          ]
+        },
+        {
+          "id": "resultative-kept-state-practice",
+          "kind": "activity",
+          "title": {
+            "learnerEnglish": "Sentence completion practice",
+            "learnerTamil": "வாக்கிய நிறைவு பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 31,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/grammar/resultative-dialogue-practice.webp",
+            "alt": "Printed -아/어 놓다 conversation prompts with empty response blanks.",
+            "width": 1125,
+            "height": 581
+          },
+          "activities": [
+            {
+              "id": "resultative-dialogue-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "மாதிரியைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 자야 씨 집들이 선물은 준비했어요? / 나: 네, 휴지하고 세제를 사 놓았어요. (사다)"
+                },
+                {
+                  "korean": "(1) 가: 칼로 씨 작업복은 어디에 있어요? / 나: 가방 안에 __________. (넣다)"
+                },
+                {
+                  "korean": "(2) 가: 왜 창문을 닫았어요? / 나: 밖에 먼지가 많아서 __________. (닫다)"
+                },
+                {
+                  "korean": "(3) 가: 작업장이 아주 깨끗하네요. / 나: 오늘 좀 일찍 와서 __________. (청소하다)"
+                }
+              ],
+              "note": "The printed example is retained; the three exercise blanks remain empty."
+            },
+            {
+              "id": "resultative-cafeteria-paragraph",
+              "kind": "writing",
+              "instructions": {
+                "korean": "아궁 씨가 구내식당에 대해 이야기를 해요. 알맞은 것을 골라 글을 완성하세요.",
+                "sourceEnglish": "Agung is talking about the cafeteria. Complete the text with the correct options.",
+                "learnerTamil": "அகுங் நிறுவன உணவகத்தைப் பற்றிப் பேசுகிறார். சரியான சொல்லைத் தேர்ந்தெடுத்து உரையை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 준비하다 · 붙이다 · 사다 · 닦다"
+                },
+                {
+                  "korean": "우리 공장 구내식당은 식권을 미리 사면 할인이 돼요. 그래서 식권을 여러 장 (1) __________."
+                },
+                {
+                  "korean": "식당 아주머니가 식단표를 게시판에 (2) __________."
+                },
+                {
+                  "korean": "식단표를 보면 무슨 음식이 나오는지 알 수 있어요. 우리 구내식당은 매일 맛있는 음식과 반찬을 (3) __________."
+                },
+                {
+                  "korean": "그래서 사람들은 구내식당에서 점심 먹는 것을 좋아해요. 밥을 먹은 후에는 식판을 치우고 식탁을 깨끗하게 (4) __________."
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-32/grammar/resultative-cafeteria-paragraph.webp",
+                "alt": "Printed cafeteria paragraph exercise with all four numbered blanks left empty.",
+                "width": 1125,
+                "height": 593
+              },
+              "note": "All four numbered blanks remain unanswered; no exercise options have been filled in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 32,
+      "title": {
+        "korean": "대화 2 · 구내식당",
+        "sourceEnglish": "Conversation 2",
+        "learnerEnglish": "Conversation 2 · Cafeteria",
+        "learnerTamil": "உரையாடல் 2 · நிறுவன உணவகம்"
+      },
+      "image": "/images/chapter-32/source-pages/page-32.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "cafeteria-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "Conversation 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 32,
+            "verification": "verified",
+            "note": "Track 185 is printed beside this conversation; the original recording is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/conversation/cafeteria-conversation.webp",
+            "alt": "Printed cafeteria conversation with two unanswered comprehension questions.",
+            "width": 1125,
+            "height": 944
+          },
+          "audio": {
+            "track": 185,
+            "status": "unavailable",
+            "note": "The printed page references track 185, but no playable source recording was supplied or found among repository media files. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Supervisor",
+              "lines": [
+                {
+                  "korean": "점심시간인데 밥 먹으러 갈까요?",
+                  "sourceEnglish": "It’s lunchtime, shall we go eat?",
+                  "learnerTamil": "மதிய உணவு நேரம். சாப்பிடச் செல்லலாமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "반장님, 저는 오늘 도시락을 싸 왔어요. 고향 음식이 먹고 싶어서요.",
+                  "sourceEnglish": "Banjangnim, I brought a lunchbox today, since I wanted to eat food from my hometown.",
+                  "learnerTamil": "தலைவரே, இன்று நான் சாப்பாட்டுப் பெட்டி கொண்டு வந்தேன். சொந்த ஊர் உணவைச் சாப்பிட விரும்பினேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Supervisor",
+              "lines": [
+                {
+                  "korean": "그래요? 그럼 맛있게 드세요. 오늘은 우리끼리 먹고 올게요. 내일은 구내식당에 삼계탕이 나오니까 같이 먹어요.",
+                  "sourceEnglish": "Really? Then enjoy your meal. Madhu and I will go and eat together today, but let’s all eat together tomorrow since the cafeteria will have samgyetang.",
+                  "learnerTamil": "அப்படியா? அப்படியானால் நன்றாகச் சாப்பிடுங்கள். இன்று நாங்கள் இருவரும் சேர்ந்து சாப்பிட்டுவிட்டு வருகிறோம். நாளை உணவகத்தில் சாம்கியேதாங் கிடைக்கும் என்பதால் எல்லோரும் சேர்ந்து சாப்பிடலாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다. 저도 삼계탕 좋아해요. 맛있게 드시고 오세요.",
+                  "sourceEnglish": "Okay, I understand. I like samgyetang too. Enjoy your meal.",
+                  "learnerTamil": "சரி, புரிந்தது. எனக்கும் சாம்கியேதாங் பிடிக்கும். நன்றாகச் சாப்பிட்டுவிட்டு வாருங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Supervisor",
+              "lines": [
+                {
+                  "korean": "마두 씨, 점심 먹으러 갈까요? 식권은 사 놓았어요?",
+                  "sourceEnglish": "Madhu, shall we go eat lunch? Did you buy a meal ticket?",
+                  "learnerTamil": "மது, மதிய உணவு சாப்பிடச் செல்லலாமா? உணவுச் சீட்டை வாங்கி வைத்துவிட்டீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아니요, 지금 식당에 가서 사야 돼요.",
+                  "sourceEnglish": "No, I have to go buy one at the cafeteria now.",
+                  "learnerTamil": "இல்லை, இப்போது உணவகத்திற்குச் சென்று வாங்க வேண்டும்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "cafeteria-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 오늘 아궁 씨는 왜 구내식당에서 점심을 안 먹어요?",
+                  "sourceEnglish": "Why isn’t Agung eating lunch at the cafeteria today?",
+                  "learnerTamil": "இன்று அகுங் ஏன் நிறுவன உணவகத்தில் மதிய உணவு சாப்பிடவில்லை?"
+                },
+                {
+                  "korean": "(2) 내일 구내식당에서는 무슨 음식을 먹을 수 있어요?",
+                  "sourceEnglish": "What food will be available at the cafeteria tomorrow?",
+                  "learnerTamil": "நாளை நிறுவன உணவகத்தில் என்ன உணவு கிடைக்கும்?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "cafeteria-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 32,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/practice/cafeteria-speaking.webp",
+            "alt": "Printed cafeteria speaking cues and a completed model dialogue.",
+            "width": 1125,
+            "height": 392
+          },
+          "activities": [
+            {
+              "id": "cafeteria-speaking-model",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "불고기 · 만들다 · 담다"
+                },
+                {
+                  "korean": "된장찌개 · 준비하다 · 가지다"
+                },
+                {
+                  "korean": "[보기] 가: 잘 먹겠습니다. 나: 맛있게 드세요. 우리 구내식당은 음식이 참 맛있어요. 가: 그렇지요? 오늘은 불고기를 만들어 놓았네요. 마두 씨, 어디 가요? 나: 불고기가 맛있어서 더 담으러 가요.",
+                  "learnerEnglish": "[Example] A: I’ll enjoy the meal. B: Enjoy your meal. The food in our cafeteria is delicious. A: It is, isn’t it? They have prepared bulgogi today. Madhu, where are you going? B: The bulgogi is so good that I’m going to get some more.",
+                  "learnerTamil": "[மாதிரி] அ: நன்றாகச் சாப்பிடுகிறேன். ஆ: நன்றாகச் சாப்பிடுங்கள். எங்கள் உணவகத்தில் உணவு மிகவும் சுவையாக இருக்கும். அ: அப்படித்தானே? இன்று புல்கோகி செய்து வைத்திருக்கிறார்கள். மது, எங்கே செல்கிறீர்கள்? ஆ: புல்கோகி சுவையாக இருப்பதால் இன்னும் கொஞ்சம் எடுத்துக்கொள்ளச் செல்கிறேன்."
+                }
+              ],
+              "note": "The [보기] is a printed completed model. The second cue set remains a speaking prompt only."
+            }
+          ]
+        },
+        {
+          "id": "relieved-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 속이 시원해요.",
+            "sourceEnglish": "Useful Expression · I feel relieved.",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · மனம் நிம்மதியாக உள்ளது."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 32,
+            "verification": "verified",
+            "note": "Track 186 is printed beside this useful-expression panel; the original recording is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/useful-expression/relieved.webp",
+            "alt": "Printed useful expression 속이 시원해요, meaning ‘I feel relieved,’ with a short dialogue.",
+            "width": 1125,
+            "height": 371
+          },
+          "audio": {
+            "track": 186,
+            "status": "unavailable",
+            "note": "The printed page references track 186, but no playable source recording was supplied or found among repository media files. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "속이 시원해요.",
+              "sourceEnglish": "I feel relieved.",
+              "learnerTamil": "மனம் நிம்மதியாக உள்ளது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 바쁜 일은 다 끝났어요?",
+              "sourceEnglish": "A: Are all the pressing tasks finished?",
+              "learnerTamil": "அ: அவசரமான வேலைகள் எல்லாம் முடிந்துவிட்டனவா?"
+            },
+            {
+              "korean": "나: 네, 다 끝났어요. 속이 시원해요.",
+              "sourceEnglish": "B: Yes, everything is done. I feel relieved.",
+              "learnerTamil": "ஆ: ஆம், எல்லாம் முடிந்துவிட்டன. மனம் நிம்மதியாக உள்ளது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 33,
+      "title": {
+        "korean": "사내 공용 시설 사용 수칙",
+        "sourceEnglish": "Rules for Using Shared Company Facilities",
+        "learnerTamil": "நிறுவனத்தின் பொது வசதிகளைப் பயன்படுத்தும் விதிகள்"
+      },
+      "image": "/images/chapter-32/source-pages/page-33.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "shared-company-facilities-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "사내 공용 시설 사용 수칙",
+            "sourceEnglish": "Rules for Using Shared Company Facilities",
+            "learnerTamil": "நிறுவனத்தின் பொது வசதிகளைப் பயன்படுத்தும் விதிகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 33,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/culture/shared-facilities-rules.webp",
+            "alt": "Printed bilingual article about rules for shared workplace and dormitory facilities, with related photos.",
+            "width": 1125,
+            "height": 1323
+          },
+          "paragraphs": [
+            {
+              "korean": "회사에는 휴게실이나 구내식당, 체력단련실 등 여러 사람들이 함께 이용하는 편의 시설이 있습니다. 이런 시설을 사용할 때는 다른 사람들에게 불쾌감을 주지 않도록 주의해야 합니다. 혼자서 긴 소파를 차지하고 누워 있거나 발을 의자나 테이블 위에 올려놓는 일, 이어폰을 끼지 않고 스마트폰으로 방송을 보는 것은 예의에 어긋난 행동입니다. 식당 밖에서는 냄새가 많이 나는 음식물을 먹지 않도록 하고, 시설을 사용한 후에는 다른 사람들을 위해 깨끗이 치워 놓는 것이 좋습니다. 또 사람이 없을 때는 전등이나 냉·난방기를 켜 두지 말아야 합니다.",
+              "sourceEnglish": "In the workplace, there are various shared facilities such as lounges, cafeterias, and fitness rooms. When using these facilities, it is important to avoid actions that might cause discomfort to others. For example, occupying a long sofa alone and lying down, placing feet on chairs or tables, or watching videos on a smartphone without earphones are considered impolite behaviors. Additionally, avoid eating strong-smelling foods outside the dining area, and be sure to clean up after using the facilities for others’ sake. Also, do not leave lights or air conditioning/heating systems on when no one is present.",
+              "learnerTamil": "பணியிடத்தில் ஓய்வறைகள், நிறுவன உணவகங்கள், உடற்பயிற்சி அறைகள் போன்ற பலர் பயன்படுத்தும் வசதிகள் உள்ளன. இவற்றைப் பயன்படுத்தும்போது மற்றவர்களுக்கு அசௌகரியம் ஏற்படுத்தாதபடி கவனமாக இருக்க வேண்டும். நீண்ட சோபாவைத் தனியாகப் பிடித்துக்கொண்டு படுத்திருப்பது, நாற்காலி அல்லது மேசையின் மேல் கால்களை வைப்பது, காதுக்கருவி அணியாமல் திறன்பேசியில் நிகழ்ச்சிகளைப் பார்ப்பது ஆகியவை மரியாதையற்ற செயல்கள். உணவகத்திற்கு வெளியே அதிக மணம் வீசும் உணவுகளைச் சாப்பிடாமல், வசதிகளைப் பயன்படுத்திய பிறகு மற்றவர்களுக்காகச் சுத்தம் செய்வது நல்லது. யாரும் இல்லாதபோது விளக்குகளையும் குளிரூட்டும் அல்லது வெப்பமூட்டும் கருவிகளையும் இயக்கி வைக்கக்கூடாது."
+            },
+            {
+              "korean": "잠깐씩 사용하는 회사 내 시설과 달리 기숙사는 회사 동료들과 늘 함께 지내는 생활 공간입니다. 기숙사에는 개인 공간 이외에도 세탁실이나 샤워실, 휴게실, 주방 등 공용 시설이 있습니다. 공용 시설을 사용할 때는 사용 규칙을 잘 지키고 항상 청결하게 사용해야 합니다. 또한 늦은 시간에는 텔레비전이나 음악 소리를 작게 하고 세탁실이나 샤워실은 사용하지 않는 것이 좋습니다. 특히 서로 다른 문화적 배경을 가진 사람들과 어울려 살 경우에는 상대방의 문화를 존중하는 태도가 필요합니다.",
+              "sourceEnglish": "Unlike facilities within the workplace that are used only briefly, dormitories are living spaces where you and your colleagues are constantly. Dormitories have shared facilities such as laundry rooms, showers, lounges, and kitchens in addition to private spaces. It is important to follow the rules and to maintain cleanliness when using these communal facilities. Additionally, keep television and music volume low during late hours and avoid using the laundry room or showers late at night. Especially when living with people from diverse cultural backgrounds, it is essential to respect others’ cultures.",
+              "learnerTamil": "பணியிட வசதிகளைச் சிறிது நேரம் மட்டுமே பயன்படுத்துவதைப் போல அல்லாமல், தங்குமிடம் என்பது சக ஊழியர்களுடன் தொடர்ந்து வாழும் இடமாகும். தனிப்பட்ட இடங்களுடன், துணி துவைக்கும் அறை, குளியலறை, ஓய்வறை, சமையலறை போன்ற பொதுவசதிகளும் உள்ளன. அவற்றைப் பயன்படுத்தும்போது விதிகளைப் பின்பற்றி எப்போதும் சுத்தமாக வைத்திருக்க வேண்டும். மேலும், இரவு நேரங்களில் தொலைக்காட்சி அல்லது இசையின் ஒலியைக் குறைத்து, துணி துவைக்கும் அறையையோ குளியலறையையோ பயன்படுத்தாமல் இருப்பது நல்லது. குறிப்பாக வேறுபட்ட கலாச்சாரப் பின்னணியுள்ளவர்களுடன் வாழும்போது அவர்களின் கலாச்சாரத்தை மதிக்க வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "shared-facilities-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "Self-assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 33,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the supplied source."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/practice/self-assessment.webp",
+            "alt": "Three printed self-assessment statements with all checkboxes unmarked.",
+            "width": 1125,
+            "height": 341
+          },
+          "paragraphs": [
+            {
+              "korean": "기숙사 시설과 규칙에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about dormitory facilities and rules.",
+              "learnerTamil": "தங்குமிட வசதிகள் மற்றும் விதிகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "구내식당 이용에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about using the cafeteria.",
+              "learnerTamil": "நிறுவன உணவகத்தைப் பயன்படுத்துவது பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "어떤 일을 끝내고 그 결과를 유지할 때 쓰는 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use expressions that indicate completing a task and maintaining the result.",
+              "learnerTamil": "ஒரு செயலை முடித்து அதன் விளைவைத் தொடர்ந்து வைத்திருப்பதைக் குறிக்கும் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 34,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-32/source-pages/page-34.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 34,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-32/reading/eps-topik-reading.webp",
+            "alt": "Printed EPS-TOPIK reading page with five questions, four picture-choice sets where applicable, and no marked answers.",
+            "width": 1125,
+            "height": 1612
+          },
+          "paragraphs": [
+            {
+              "korean": "[1~2] 다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "[Questions 1–2] Choose the picture related to the statement.",
+              "learnerTamil": "[1–2] கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+              "learnerEnglish": "Choose the sentence with the correct underlined part.",
+              "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most appropriate word for the blank.",
+              "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Review the five printed questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "1. 다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the statement.",
+                    "learnerTamil": "கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "퇴식구입니다.",
+                      "learnerEnglish": "It is the tray return area.",
+                      "learnerTamil": "இது தட்டுகளைத் திருப்பி வைக்கும் இடம்."
+                    }
+                  ],
+                  "imagePromptCount": 4,
+                  "options": [],
+                  "note": "Four printed picture choices are shown in the source scan; none is selected."
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "2. 다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the statement.",
+                    "learnerTamil": "கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "그릇에 반찬을 담고 있습니다.",
+                      "learnerEnglish": "Someone is putting side dishes into a bowl.",
+                      "learnerTamil": "ஒருவர் கிண்ணத்தில் பக்க உணவுகளை வைக்கிறார்."
+                    }
+                  ],
+                  "imagePromptCount": 4,
+                  "options": [],
+                  "note": "Four printed picture choices are shown in the source scan; none is selected."
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "3. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 기차표를 예약해 놓았어요.",
+                        "learnerTamil": "① ரயில் சீட்டை முன்பதிவு செய்து வைத்தேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 구내식당 식권을 사아 놓았어요.",
+                        "learnerTamil": "② நிறுவன உணவகத்திற்கான உணவுச் சீட்டை வாங்கி வைத்தேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 식사 후에 창문을 열어 놓았어요.",
+                        "learnerTamil": "③ சாப்பிட்ட பிறகு ஜன்னலைத் திறந்து வைத்தேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 밥을 먹기 전에 식탁을 닦아 놓았어요.",
+                        "learnerTamil": "④ சாப்பிடுவதற்கு முன் உணவு மேசையைத் துடைத்து வைத்தேன்."
+                      }
+                    }
+                  ],
+                  "note": "The printed underlining is preserved in the source-page illustration; none of the choices is marked as the answer."
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "4. 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "여러 사람이 함께 생활하는 기숙사에서는 규칙을 잘 __________. 다른 사람들에게 피해를 주면 안 됩니다.",
+                      "learnerEnglish": "In a dormitory where many people live together, you must carefully __________ the rules. You must not inconvenience others.",
+                      "learnerTamil": "பலர் ஒன்றாக வாழும் தங்குமிடத்தில் விதிகளை நன்றாக __________ வேண்டும். மற்றவர்களுக்கு இடையூறு செய்யக்கூடாது."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 보내야 합니다",
+                        "learnerTamil": "① அனுப்ப வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 치워야 합니다",
+                        "learnerTamil": "② அகற்ற வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 지켜야 합니다",
+                        "learnerTamil": "③ பின்பற்ற வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 사용해야 합니다",
+                        "learnerTamil": "④ பயன்படுத்த வேண்டும்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "휴게실은 여러 사람이 함께 이용하는 공간이므로 이어폰을 끼지 않고 스마트폰으로 방송을 보면 안 됩니다. 그리고 사람이 없을 때는 전등과 냉·난방기를 꺼야 합니다. 기숙사에서도 지켜야 할 규칙이 있습니다. 늦은 시간에는 방에서 텔레비전을 볼 때 소리를 작게 하고 세탁실과 샤워실은 사용하지 않는 것이 좋습니다.",
+                      "learnerEnglish": "A lounge is shared by many people, so you must not watch programs on a smartphone without earphones. Turn off the lights and heating or air-conditioning when no one is there. Dormitories also have rules: keep the television volume low late at night, and avoid using the laundry room and shower room.",
+                      "learnerTamil": "ஓய்வறையைப் பலர் பயன்படுத்துவதால், காதுக்கருவி இல்லாமல் திறன்பேசியில் நிகழ்ச்சிகளைப் பார்க்கக்கூடாது. யாரும் இல்லாதபோது விளக்குகளையும் குளிரூட்டும் அல்லது வெப்பமூட்டும் கருவிகளையும் அணைக்க வேண்டும். தங்குமிடத்திலும் விதிகள் உள்ளன: இரவு நேரத்தில் தொலைக்காட்சியின் ஒலியைக் குறைத்து, துணி துவைக்கும் அறையையும் குளியலறையையும் பயன்படுத்தாமல் இருப்பது நல்லது."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 기숙사 방에서는 큰 소리로 텔레비전을 봐도 됩니다.",
+                        "learnerTamil": "① தங்குமிட அறையில் அதிக சத்தமாகத் தொலைக்காட்சி பார்க்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 기숙사에서는 늦은 시간에 세탁실을 사용해야 합니다.",
+                        "learnerTamil": "② தங்குமிடத்தில் இரவு நேரத்தில் துணி துவைக்கும் அறையைப் பயன்படுத்த வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 다른 사람을 위해 휴게실의 불은 항상 켜 두어야 합니다.",
+                        "learnerTamil": "③ மற்றவர்களுக்காக ஓய்வறை விளக்கை எப்போதும் எரியவிட வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 휴게실에서 스마트폰을 사용할 때는 이어폰을 껴야 합니다.",
+                        "learnerTamil": "④ ஓய்வறையில் திறன்பேசியைப் பயன்படுத்தும்போது காதுக்கருவி அணிய வேண்டும்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Picture choices are reproduced in the source-page illustration; no choice is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 35,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-32/source-pages/page-35.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 35,
+            "verification": "verified",
+            "note": "Track 187 is printed on this listening-test page; the original recording is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/listening/eps-topik-listening.webp",
+            "alt": "Printed EPS-TOPIK listening page with five unanswered questions and their choice prompts.",
+            "width": 1125,
+            "height": 1140
+          },
+          "audio": {
+            "track": 187,
+            "status": "unavailable",
+            "note": "The printed page references track 187, but no playable source recording was supplied or found among repository media files. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용을 듣고 물음에 답하십시오.",
+              "learnerEnglish": "Listen to the following and answer the questions.",
+              "learnerTamil": "பின்வருவனவற்றைக் கேட்டு வினாக்களுக்கு விடையளிக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Review the five printed questions and choices. The original listening recording was not supplied.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள். மூலக் கேட்பொலி வழங்கப்படவில்லை."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்டு, கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "imagePromptCount": 4,
+                  "options": [],
+                  "note": "Four printed picture choices are reproduced in the source scan; none is selected."
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "2. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+                    "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 비빔밥을 먹어요.",
+                        "learnerTamil": "① பிபிம்பாப் சாப்பிடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 열두 시에 먹어요.",
+                        "learnerTamil": "② பன்னிரண்டு மணிக்குச் சாப்பிடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 마두 씨하고 먹어요.",
+                        "learnerTamil": "③ மதுவுடன் சாப்பிடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 구내식당에서 먹어요.",
+                        "learnerTamil": "④ நிறுவன உணவகத்தில் சாப்பிடுகிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "3. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 구내식당의 위치",
+                        "learnerTamil": "① நிறுவன உணவகத்தின் இடம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 구내식당의 가격",
+                        "learnerTamil": "② நிறுவன உணவகத்தின் விலை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 구내식당의 메뉴 종류",
+                        "learnerTamil": "③ நிறுவன உணவகத்தின் உணவு வகைகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 구내식당의 이용 방법",
+                        "learnerTamil": "④ நிறுவன உணவகத்தைப் பயன்படுத்தும் முறை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "4. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate response.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 앞으로는 조심할게요.",
+                        "learnerTamil": "① இனிமேல் கவனமாக இருப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 세탁기가 많이 있네요.",
+                        "learnerTamil": "② நிறைய துணி துவைக்கும் இயந்திரங்கள் இருக்கின்றன."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 무료로 할 수 있어서 좋아요.",
+                        "learnerTamil": "③ இலவசமாகச் செய்ய முடிவதால் நன்றாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 빨래가 정말 깨끗하게 됐어요.",
+                        "learnerTamil": "④ துணிகள் மிகவும் சுத்தமாகத் துவைக்கப்பட்டுள்ளன."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which statement matches what you heard?",
+                    "learnerTamil": "கேட்ட தகவலுடன் பொருந்தும் கூற்று எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 여자와 남자는 조리실에 있습니다.",
+                        "learnerTamil": "① பெண்ணும் ஆணும் சமையலறையில் இருக்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 남자는 휴게실에서 요리를 했습니다.",
+                        "learnerTamil": "② ஆண் ஓய்வறையில் சமைத்தார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 휴게실에서 음식을 먹으면 안 됩니다.",
+                        "learnerTamil": "③ ஓய்வறையில் உணவு சாப்பிடக்கூடாது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 9시 이후에도 조리실을 이용할 수 있습니다.",
+                        "learnerTamil": "④ ஒன்பது மணிக்குப் பிறகும் சமையலறையைப் பயன்படுத்தலாம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. The original track 187 is unavailable; picture choices for question 1 remain unselected."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 35,
+            "verification": "verified",
+            "note": "The five scripts are transcribed from the printed page. They are not an audio substitute; track 187 is unavailable."
+          },
+          "illustration": {
+            "src": "/images/chapter-32/listening/printed-listening-script.webp",
+            "alt": "All five printed Korean listening-script items from track 187.",
+            "width": 1125,
+            "height": 493
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 아궁 씨는 지금 뭐 하고 있어요? 남: 계단을 청소하고 있어요.",
+              "learnerEnglish": "1. Woman: Agung, what are you doing now? Man: I am cleaning the stairs.",
+              "learnerTamil": "1. பெண்: அகுங், இப்போது என்ன செய்கிறீர்கள்? ஆண்: படிக்கட்டுகளைச் சுத்தம் செய்கிறேன்."
+            },
+            {
+              "korean": "2. 남: 어디에서 밥을 먹어요?",
+              "learnerEnglish": "2. Man: Where do you eat?",
+              "learnerTamil": "2. ஆண்: எங்கே சாப்பிடுகிறீர்கள்?"
+            },
+            {
+              "korean": "3. 남: 구내식당에서 밥을 먹으려고 하는데 현금으로 계산하면 돼요? 여: 아니요. 먼저 식권을 산 다음에 식당 직원한테 식권을 줘야 돼요.",
+              "learnerEnglish": "3. Man: I’m going to eat at the cafeteria. Can I pay with cash? Woman: No. First buy a meal ticket, then give it to the cafeteria staff.",
+              "learnerTamil": "3. ஆண்: நிறுவன உணவகத்தில் சாப்பிடப் போகிறேன். ரொக்கமாகச் செலுத்தலாமா? பெண்: இல்லை. முதலில் உணவுச் சீட்டை வாங்கி, பிறகு உணவகப் பணியாளரிடம் கொடுக்க வேண்டும்."
+            },
+            {
+              "korean": "4. 남: 이렇게 늦은 시간에는 세탁실을 이용하면 안 돼요.",
+              "learnerEnglish": "4. Man: You must not use the laundry room this late at night.",
+              "learnerTamil": "4. ஆண்: இவ்வளவு இரவு நேரத்தில் துணி துவைக்கும் அறையைப் பயன்படுத்தக்கூடாது."
+            },
+            {
+              "korean": "5. 여: 유수프 씨, 여기서 요리하면 안 돼요. 남: 어, 휴게실에서 요리하면 안 되는지 몰랐어요. 여: 요리는 조리실에서 해야 돼요. 아홉 시까지 이용할 수 있어요. 아, 요리한 음식은 휴게실에서 먹는 건 괜찮아요. 남: 아, 그래요? 알려주셔서 감사합니다.",
+              "learnerEnglish": "5. Woman: Yusuf, you must not cook here. Man: Oh, I didn’t know cooking in the lounge was not allowed. Woman: You have to cook in the kitchen. You can use it until nine o’clock. It is okay to eat the food you cooked in the lounge. Man: Oh, really? Thank you for telling me.",
+              "learnerTamil": "5. பெண்: யூசுப், இங்கே சமைக்கக்கூடாது. ஆண்: ஓ, ஓய்வறையில் சமைக்கக்கூடாது என்று எனக்குத் தெரியவில்லை. பெண்: சமையலறையில்தான் சமைக்க வேண்டும். அதை ஒன்பது மணி வரை பயன்படுத்தலாம். சமைத்த உணவை ஓய்வறையில் சாப்பிடலாம். ஆண்: அப்படியா? தெரிவித்ததற்கு நன்றி."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

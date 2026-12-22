@@ -527,6 +527,48 @@ for (const file of files) {
       errors.push(`${file}: Chapter 15 source review must list printed pages 190–199 in order.`);
     }
   }
+  if (expectedNumber === 16) {
+    if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 16 must include all 36 vocabulary items from printed pages 201 and 204.`);
+    const expectedCategoryCounts = { "Types of Housing": 7, "Finding a House": 6, "Related Words": 6, "Residential Environment": 8, "Neighborhood Features": 9 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 16 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["아파트", "apartment", 201], ["빌라", "small apartment", 201], ["주택", "house", 201],
+      ["오피스텔", "officetel", 201], ["기숙사", "dormitory", 201], ["원룸", "studio apartment", 201],
+      ["고시원", "a small room typically rented by students", 201],
+      ["부동산에 가다", "to go to a real estate agency", 201], ["집을 알아보다", "to look for a house", 201],
+      ["집을 보다", "to view a house", 201], ["계약하다", "to sign the contract", 201],
+      ["계약금을 내다", "to pay the holding deposit", 201], ["이사하다", "to move", 201],
+      ["부탁", "favor", 201], ["월세", "monthly rent", 201], ["보증금", "security deposit", 201],
+      ["구하다", "to find", 201], ["끝나다", "to expire/end", 201], ["편하다", "to be comfortable", 201],
+      ["넓다", "to be spacious", 204], ["깨끗하다", "to be clean", 204], ["조용하다", "to be quiet", 204],
+      ["좁다", "to be narrow/small", 204], ["더럽다", "to be dirty", 204], ["시끄럽다", "to be noisy", 204],
+      ["집", "house", 204], ["방", "room", 204], ["편리하다", "to be convenient", 204],
+      ["교통", "transportation", 204], ["불편하다", "to be inconvenient", 204], ["좋다", "to be good", 204],
+      ["전망", "view", 204], ["나쁘다", "to be bad", 204], ["많다", "to be many", 204],
+      ["편의 시설", "facilities", 204], ["부족하다", "to be lacking", 204],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 201 and 204.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![201, 204].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 16 vocabulary ${item.id} needs its printed English gloss and source page 201 or 204.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 16 vocabulary ${item.id} must not reference an unsupplied textbook recording.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-고 싶다", "-지만"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 16 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 200 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 16 source review must list printed pages 200–209 in order.`);
+    }
+  }
 }
 
 for (const file of bookFiles) {
@@ -941,6 +983,37 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![191, 194].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 15 vocabulary ${item.id} needs its printed English gloss and source page 191 or 194.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 16) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 200 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 16 Book section must preserve printed pages 200–209 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 16 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 16 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-16/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 16 source scans must use the verified page-200–209 WebP sequence.`);
+    }
+    const chapter16BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter16BlockKinds.has(kind)) errors.push(`${file}: Chapter 16 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([103, 104, 105, 106, 107])) {
+      errors.push(`${file}: Chapter 16 must record unavailable source tracks 103–107 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 16 Book section must reference all 36 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![201, 204].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 16 vocabulary ${item.id} needs its printed English gloss and source page 201 or 204.`);
         }
       }
     }

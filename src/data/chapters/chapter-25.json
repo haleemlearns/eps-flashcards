@@ -1,0 +1,644 @@
+{
+  "chapter": 25,
+  "slug": "chapter-25",
+  "title": "외국인 근로자 지원기관",
+  "englishTitle": "Foreign Workers Support Center",
+  "description": "Talk about educational programs, apply for classes, and use support-center services while expressing movement purposes with -(으)러 and reasons with -기 때문에.",
+  "heroImage": "/images/chapter-25/hero-support-center.webp",
+  "categoryDescriptions": {
+    "Educational Programs": "Korean, computer, legal, job-training, safety, and cultural programs plus printed support-center words from page 291.",
+    "Program Participation": "Class, counseling, interpretation, event, medical, volunteer, and related expressions printed on page 294."
+  },
+  "practicePattern": {
+    "korean": "한국어 수업을 신청하러 왔어요.",
+    "romanization": "Hangugeo sueobeul sincheonghareo wasseoyo.",
+    "tamilMeaning": "கொரிய மொழி வகுப்புக்கு விண்ணப்பிக்க வந்தேன்.",
+    "englishMeaning": "I came to apply for Korean language classes.",
+    "note": "Opening speech bubble on page 290; the source does not provide a playable recording for this line."
+  },
+  "grammarLessons": [
+    {
+      "id": "purpose-of-movement--euro",
+      "koreanPattern": "-(으)러",
+      "tamilTitle": "இயக்கத்தின் நோக்கத்தைக் குறிக்கும் -(으)러",
+      "beginnerSummaryTamil": "செல்லுதல், வருதல் போன்ற இயக்கச் செயலின் நோக்கத்தைச் சொல்ல வினைச்சொல் அடிவேருடன் -(으)러 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யுடன் முடியும் வினையடிக்கு -으러",
+          "formula": "받침 있음: 먹다 → 먹으러",
+          "explanationTamil": "வினையடியின் இறுதியில் மெய் இருந்தால் -으러 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினையடிக்கு -러",
+          "formula": "받침 없음/ㄹ: 배우다 → 배우러 · 만들다 → 만들러",
+          "explanationTamil": "இறுதி மெய் இல்லாத அல்லது ㄹ-இல் முடியும் வினையடிக்கு -러 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "민민아웅 씨는 상담을 받으러 상담센터에 갔어요.",
+          "romanization": "Minmin-aung-ssineun sangdameul badeureo sangdam senteoe gasseoyo.",
+          "tamilMeaning": "மின் மின் ஆங் ஆலோசனை பெற ஆலோசனை மையத்திற்குச் சென்றார்.",
+          "source": "textbook",
+          "sourcePage": 292
+        },
+        {
+          "korean": "다라 씨는 한국어를 배우러 센터에 다녀요.",
+          "romanization": "Dara-ssineun hangugeoreul baeureo senteoe danyeoyo.",
+          "tamilMeaning": "தாரா கொரிய மொழி கற்க மையத்திற்குச் செல்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 292
+        },
+        {
+          "korean": "내일은 여권을 만들러 시청에 가야 해요.",
+          "romanization": "Naeireun yeogwoneul mandeulleo sicheong-e gaya haeyo.",
+          "tamilMeaning": "நாளை கடவுச்சீட்டு பெற நகராட்சி அலுவலகத்திற்குச் செல்ல வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 292
+        }
+      ],
+      "tipTamil": "இந்த வடிவம் 가다, 오다, 다니다 போன்ற இயக்க வினைகளுடன் பயன்படும்; -(으)려고 எல்லா வினைகளுடனும் பயன்படுத்தலாம்.",
+      "sourcePages": [
+        292
+      ]
+    },
+    {
+      "id": "reason-cause--gi-ttaemune",
+      "koreanPattern": "-기 때문에",
+      "tamilTitle": "காரணத்தைக் குறிக்கும் -기 때문에",
+      "beginnerSummaryTamil": "முன்னர் கூறிய செயல் அல்லது நிலை பின்னர் வரும் செயலுக்கான காரணம் என்பதை -기 때문에 குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினை அல்லது பெயரடை அடிவேருடன் -기 때문에",
+          "formula": "동사/형용사 어간 + 기 때문에",
+          "explanationTamil": "வினை அல்லது பெயரடை அடிவேருடன் -기 때문에 சேர்த்து காரணத்தைக் கூறவும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன் 명사 때문에",
+          "formula": "명사 + 때문에 · 감기 때문에",
+          "explanationTamil": "பெயர்ச்சொல்லுக்குப் பிறகு 때문에 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "오늘은 눈이 오기 때문에 길이 복잡할 거예요.",
+          "romanization": "Oneureun nuni ogi ttaemune giri bokjaphal geoyeyo.",
+          "tamilMeaning": "இன்று பனி பெய்வதால் சாலை நெரிசலாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 295
+        },
+        {
+          "korean": "내일 건강 검진을 받기 때문에 저녁을 안 먹어요.",
+          "romanization": "Naeil geongang geomjineul batgi ttaemune jeonyeogeul an meogeoyo.",
+          "tamilMeaning": "நாளை உடல்நலப் பரிசோதனை இருப்பதால் இரவு உணவு சாப்பிடமாட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 295
+        },
+        {
+          "korean": "저는 한국어를 잘 못하기 때문에 한국어 수업을 신청했어요.",
+          "romanization": "Jeoneun hangugeoreul jal mothagi ttaemune hangugeo sueobeul sincheonghaesseoyo.",
+          "tamilMeaning": "எனக்குக் கொரிய மொழி நன்றாகத் தெரியாததால் கொரிய மொழி வகுப்புக்கு விண்ணப்பித்தேன்.",
+          "source": "textbook",
+          "sourcePage": 295
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொல்லுடன் “명사 때문에” என்ற வடிவத்தைப் பயன்படுத்தவும்; உதாரணம்: 감기 때문에 회사에 못 갔어요.",
+      "sourcePages": [
+        295
+      ]
+    }
+  ],
+  "source": {
+    "file": "25.pdf (user-provided source)",
+    "pages": "Printed pages 290–299",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 290–299. Educational-program and program-participation vocabulary, both grammar lessons and exercises, the application and singing-contest conversations, pronunciation, useful expression, Foreign Workers Counseling Center information, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299
+    ],
+    "limitations": [
+      "Audio tracks 148–152 are printed in the supplied pages, but no playable recordings were supplied. Each track is marked unavailable; generated speech is not represented as textbook audio.",
+      "No answer key appears in the supplied pages. Grammar and vocabulary blanks, conversation questions, EPS-TOPIK choices, and self-assessment boxes remain unanswered or unmarked.",
+      "Tamil translations and romanization are supplementary learner support; printed English vocabulary glosses, dialogue translations, and culture text are preserved where available.",
+      "The counseling-center phone number, hours, languages, and service information are reproduced as textbook content and are not independently verified as current guidance."
+    ]
+  },
+  "categories": [
+    "Educational Programs",
+    "Program Participation"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch25-v001",
+      "chapter": 25,
+      "korean": "한국어 교육",
+      "romanization": "hangugeo gyoyuk",
+      "tamilMeaning": "கொரிய மொழிக் கல்வி",
+      "englishMeaning": "Korean language education",
+      "sourceEnglish": "Korean language education",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국어 교육을 신청하러 센터에 왔어요.",
+        "romanization": "Hangugeo gyoyugeul sincheonghareo senteoe wasseoyo.",
+        "tamilMeaning": "கொரிய மொழிக் கல்விக்கு விண்ணப்பிக்க மையத்துக்கு வந்தேன்.",
+        "englishMeaning": "I came to the center to apply for Korean language classes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v002",
+      "chapter": 25,
+      "korean": "컴퓨터 교육",
+      "romanization": "keompyuteo gyoyuk",
+      "tamilMeaning": "கணினிக் கல்வி",
+      "englishMeaning": "computer education",
+      "sourceEnglish": "computer education",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "컴퓨터 교육은 언제까지 해요?",
+        "romanization": "Keompyuteo gyoyugeun eonjekkaji haeyo?",
+        "tamilMeaning": "கணினிப் பயிற்சி எப்போது வரை நடைபெறும்?",
+        "englishMeaning": "Until when does the computer class run?",
+        "source": "textbook",
+        "sourcePage": 299
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v003",
+      "chapter": 25,
+      "korean": "법률 교육",
+      "romanization": "beomnyul gyoyuk",
+      "tamilMeaning": "சட்டக் கல்வி",
+      "englishMeaning": "legal education",
+      "sourceEnglish": "legal education",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "법률 교육을 들으러 왔습니다.",
+        "romanization": "Beomnyul gyoyugeul deureureo watseumnida.",
+        "tamilMeaning": "சட்டக் கல்வி வகுப்பில் பங்கேற்க வந்தேன்.",
+        "englishMeaning": "I came to attend the legal education class.",
+        "source": "textbook",
+        "sourcePage": 299
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v004",
+      "chapter": 25,
+      "korean": "직업 훈련",
+      "romanization": "jigeop hullyeon",
+      "tamilMeaning": "தொழிற்பயிற்சி",
+      "englishMeaning": "job training",
+      "sourceEnglish": "job training",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 다음 달부터 무료 직업 훈련을 받으려고 합니다.",
+        "romanization": "Jeoneun daeum dalbuteo muryo jigeop hullyeoneul badeuryeogo hamnida.",
+        "tamilMeaning": "அடுத்த மாதம் முதல் இலவச தொழிற்பயிற்சி பெற விரும்புகிறேன்.",
+        "englishMeaning": "I plan to receive free job training starting next month.",
+        "source": "textbook",
+        "sourcePage": 298
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v005",
+      "chapter": 25,
+      "korean": "안전 교육",
+      "romanization": "anjeon gyoyuk",
+      "tamilMeaning": "பாதுகாப்புக் கல்வி",
+      "englishMeaning": "safety education",
+      "sourceEnglish": "safety education",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전 교육을 받으러 센터에 왔어요.",
+        "romanization": "Anjeon gyoyugeul badeureo senteoe wasseoyo.",
+        "tamilMeaning": "பாதுகாப்புப் பயிற்சி பெற மையத்துக்கு வந்தேன்.",
+        "englishMeaning": "I came to the center for safety training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v006",
+      "chapter": 25,
+      "korean": "문화 체험",
+      "romanization": "munhwa cheheom",
+      "tamilMeaning": "கலாசார அனுபவம்",
+      "englishMeaning": "cultural experience",
+      "sourceEnglish": "cultural experience",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/educational-programs-and-notice.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "센터에서 문화 체험을 할 수 있어요.",
+        "romanization": "Senteoeseo munhwa cheheomeul hal su isseoyo.",
+        "tamilMeaning": "மையத்தில் கலாசார அனுபவ நிகழ்வுகளில் பங்கேற்கலாம்.",
+        "englishMeaning": "You can take part in cultural experiences at the center.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v007",
+      "chapter": 25,
+      "korean": "외국인근로자지원센터",
+      "romanization": "oegugin geulloja jiwon senteo",
+      "tamilMeaning": "வெளிநாட்டுத் தொழிலாளர் ஆதரவு மையம்",
+      "englishMeaning": "Foreign Workers Support Center",
+      "sourceEnglish": "Foreign Workers Support Center",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "외국인근로자지원센터에 전화했어요.",
+        "romanization": "Oegugin geulloja jiwon senteoe jeonhwahaesseoyo.",
+        "tamilMeaning": "வெளிநாட்டுத் தொழிலாளர் ஆதரவு மையத்துக்கு தொலைபேசி செய்தேன்.",
+        "englishMeaning": "I called the Foreign Workers Support Center.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v008",
+      "chapter": 25,
+      "korean": "맞다",
+      "romanization": "matda",
+      "tamilMeaning": "சரியாக இருத்தல்",
+      "englishMeaning": "to be right/correct",
+      "sourceEnglish": "to be right/correct",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 답이 맞아요.",
+        "romanization": "I dapi majayo.",
+        "tamilMeaning": "இந்தப் பதில் சரியானது.",
+        "englishMeaning": "This answer is correct.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v009",
+      "chapter": 25,
+      "korean": "여러",
+      "romanization": "yeoreo",
+      "tamilMeaning": "பல",
+      "englishMeaning": "several",
+      "sourceEnglish": "several",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "센터에 여러 프로그램이 있어요.",
+        "romanization": "Senteoe yeoreo peurogeuraemi isseoyo.",
+        "tamilMeaning": "மையத்தில் பல நிகழ்ச்சிகள் உள்ளன.",
+        "englishMeaning": "There are several programs at the center.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v010",
+      "chapter": 25,
+      "korean": "다",
+      "romanization": "da",
+      "tamilMeaning": "அனைத்தும்",
+      "englishMeaning": "all",
+      "sourceEnglish": "all",
+      "category": "Educational Programs",
+      "image": "/images/chapter-25/vocabulary/support-center-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프로그램을 다 신청했어요.",
+        "romanization": "Peurogeuraemeul da sincheonghaesseoyo.",
+        "tamilMeaning": "எல்லா நிகழ்ச்சிகளுக்கும் விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for all the programs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "educational-programs"
+      ],
+      "sourcePage": 291
+    },
+    {
+      "id": "ch25-v011",
+      "chapter": 25,
+      "korean": "수업을 듣다",
+      "romanization": "sueobeul deutda",
+      "tamilMeaning": "வகுப்பில் பங்கேற்பது",
+      "englishMeaning": "to take a class",
+      "sourceEnglish": "to take a class",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘 한국어 수업을 들어요.",
+        "romanization": "Oneul hangugeo sueobeul deureoyo.",
+        "tamilMeaning": "இன்று கொரிய மொழி வகுப்பில் பங்கேற்கிறேன்.",
+        "englishMeaning": "I am taking a Korean class today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v012",
+      "chapter": 25,
+      "korean": "상담을 받다",
+      "romanization": "sangdameul batda",
+      "tamilMeaning": "ஆலோசனை பெறுதல்",
+      "englishMeaning": "to receive counseling",
+      "sourceEnglish": "to receive counseling",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상담을 받으러 상담센터에 갔어요.",
+        "romanization": "Sangdameul badeureo sangdam senteoe gasseoyo.",
+        "tamilMeaning": "ஆலோசனை பெற ஆலோசனை மையத்துக்குச் சென்றேன்.",
+        "englishMeaning": "I went to the counseling center to receive counseling.",
+        "source": "textbook",
+        "sourcePage": 292
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v013",
+      "chapter": 25,
+      "korean": "통역 서비스를 이용하다",
+      "romanization": "tongyeok seobiseureul iyonghada",
+      "tamilMeaning": "மொழிபெயர்ப்பு சேவையைப் பயன்படுத்துதல்",
+      "englishMeaning": "to use interpretation services",
+      "sourceEnglish": "to use interpretation services",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요하면 통역 서비스를 이용해 보세요.",
+        "romanization": "Piryohamyeon tongyeok seobiseureul iyonghae boseyo.",
+        "tamilMeaning": "தேவைப்பட்டால் மொழிபெயர்ப்பு சேவையைப் பயன்படுத்திப் பாருங்கள்.",
+        "englishMeaning": "If needed, try using interpretation services.",
+        "source": "textbook",
+        "sourcePage": 299
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v014",
+      "chapter": 25,
+      "korean": "행사에 참여하다",
+      "romanization": "haengsa-e chamyeohada",
+      "tamilMeaning": "நிகழ்வில் பங்கேற்பது",
+      "englishMeaning": "to participate in an event",
+      "sourceEnglish": "to participate in an event",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "노래 대회에 참여하고 싶어요.",
+        "romanization": "Norae daehoe-e chamyeohago sipeoyo.",
+        "tamilMeaning": "பாட்டுப் போட்டியில் பங்கேற்க விரும்புகிறேன்.",
+        "englishMeaning": "I would like to participate in the singing contest.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v015",
+      "chapter": 25,
+      "korean": "무료 진료를 받다",
+      "romanization": "muryo jinryoreul batda",
+      "tamilMeaning": "இலவச மருத்துவச் சிகிச்சை பெறுதல்",
+      "englishMeaning": "to receive free medical treatment",
+      "sourceEnglish": "to receive free medical treatment",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무료 진료를 받으러 센터에 갔어요.",
+        "romanization": "Muryo jinryoreul badeureo senteoe gasseoyo.",
+        "tamilMeaning": "இலவச மருத்துவச் சிகிச்சை பெற மையத்துக்குச் சென்றேன்.",
+        "englishMeaning": "I went to the center to receive free medical treatment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v016",
+      "chapter": 25,
+      "korean": "자원봉사를 하다",
+      "romanization": "jawonbongsa-reul hada",
+      "tamilMeaning": "தன்னார்வத் தொண்டு செய்தல்",
+      "englishMeaning": "to volunteer",
+      "sourceEnglish": "to volunteer",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-and-talent-show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 자원봉사를 해요.",
+        "romanization": "Jumare jawonbongsareul haeyo.",
+        "tamilMeaning": "வார இறுதியில் தன்னார்வத் தொண்டு செய்கிறேன்.",
+        "englishMeaning": "I volunteer on the weekend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v017",
+      "chapter": 25,
+      "korean": "떨리다",
+      "romanization": "tteollida",
+      "tamilMeaning": "பதற்றமாக இருத்தல்",
+      "englishMeaning": "to be nervous",
+      "sourceEnglish": "to be nervous",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "많은 사람들 앞에서 노래하면 떨려요.",
+        "romanization": "Maneun saramdeul apeseo noraehamyeon tteollyeoyo.",
+        "tamilMeaning": "பலருக்கு முன் பாடும்போது பதற்றமாக இருக்கும்.",
+        "englishMeaning": "I get nervous when I sing in front of many people.",
+        "source": "textbook",
+        "sourcePage": 296
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v018",
+      "chapter": 25,
+      "korean": "걱정하다",
+      "romanization": "geokjeonghada",
+      "tamilMeaning": "கவலைப்படுதல்",
+      "englishMeaning": "to be worried",
+      "sourceEnglish": "to be worried",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아직 시간이 많으니까 걱정하지 마세요.",
+        "romanization": "Ajik sigani maneunikka geokjeonghaji maseyo.",
+        "tamilMeaning": "இன்னும் நிறைய நேரம் இருப்பதால் கவலைப்பட வேண்டாம்.",
+        "englishMeaning": "There is still plenty of time, so do not worry.",
+        "source": "textbook",
+        "sourcePage": 296
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    },
+    {
+      "id": "ch25-v019",
+      "chapter": 25,
+      "korean": "갖다주다",
+      "romanization": "gatdajuda",
+      "tamilMeaning": "கொண்டு வந்து கொடுத்தல்",
+      "englishMeaning": "to bring (something to someone)",
+      "sourceEnglish": "to bring (something to someone)",
+      "category": "Program Participation",
+      "image": "/images/chapter-25/vocabulary/program-participation-related-terms.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 얼른 신청서를 갖다줄게요.",
+        "romanization": "Geureom eolleun sincheongseoreul gatdajulgeyo.",
+        "tamilMeaning": "அப்படியானால் விண்ணப்பப் படிவத்தை உடனே கொண்டு வந்து தருகிறேன்.",
+        "englishMeaning": "Then I will bring the application form right away.",
+        "source": "textbook",
+        "sourcePage": 296
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-25",
+        "foreign-workers",
+        "program-participation"
+      ],
+      "sourcePage": 294
+    }
+  ]
+}

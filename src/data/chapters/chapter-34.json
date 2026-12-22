@@ -1,0 +1,1141 @@
+{
+  "chapter": 34,
+  "slug": "chapter-34",
+  "title": "성희롱 및 성추행 예방",
+  "englishTitle": "Sexual Harassment and Assault Prevention",
+  "description": "Discuss sexual harassment prevention and response using -던데요 and -(ㄴ)다고/다고 하다.",
+  "heroImage": "/images/chapter-34/hero-sexual-harassment-prevention.webp",
+  "categoryDescriptions": {
+    "Sexual Harassment": "Vocabulary and related words printed on page 47.",
+    "Prevention and Handling of Sexual Harassment": "Prevention and response vocabulary and related words printed on page 50."
+  },
+  "practicePattern": {
+    "korean": "어제 본 영화가 재미있던데요.",
+    "romanization": "Eoje bon yeonghwaga jaemiitdeondeyo.",
+    "tamilMeaning": "நேற்று பார்த்த திரைப்படம் சுவாரஸ்யமாக இருந்தது.",
+    "englishMeaning": "The movie I saw yesterday was interesting.",
+    "note": "Printed grammar example from page 48; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "firsthand-observation-deondeyo",
+      "koreanPattern": "-던데요",
+      "tamilTitle": "நேரில் கண்ட புதிய தகவலைப் பகிரும் -던데요",
+      "beginnerSummaryTamil": "பேசுபவர் நேரில் அனுபவித்த புதிய தகவலைக் கூறி, கேட்பவரின் எதிர்வினையை எதிர்பார்க்கும்போது -던데요 பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்களும் பெயரடைகளும்",
+          "formula": "동사·형용사 + -던데요 · 재미있다 → 재미있던데요 · 아름답다 → 아름답던데요",
+          "explanationTamil": "தாம் நேரில் கண்ட அல்லது அனுபவித்த புதிய தகவலைப் பகிரும்போது, கேட்பவர் பதிலளிப்பார் என எதிர்பார்த்து இந்த வடிவத்தைப் பயன்படுத்தலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "어제 본 영화가 재미있던데요.",
+          "romanization": "Eoje bon yeonghwaga jaemiitdeondeyo.",
+          "tamilMeaning": "நேற்று பார்த்த திரைப்படம் சுவாரஸ்யமாக இருந்தது.",
+          "source": "textbook",
+          "sourcePage": 48
+        },
+        {
+          "korean": "오전에 아궁 씨를 봤는데 정장을 입고 있던데요.",
+          "romanization": "Ojeone Agung ssireul bwatneunde jeongjangeul ipgo itdeondeyo.",
+          "tamilMeaning": "காலையில் அகுங்-ஐ பார்த்தேன்; அவர் சூட் அணிந்திருந்தார்.",
+          "source": "textbook",
+          "sourcePage": 48
+        },
+        {
+          "korean": "가: 제주도는 어땠어요? 나: 경치가 정말 아름답던데요.",
+          "romanization": "Ga: Jejudoneun eottaesseoyo? Na: Gyeongchiga jeongmal areumdapdeondeyo.",
+          "tamilMeaning": "அ: ஜெஜு தீவு எப்படி இருந்தது? ஆ: அங்குள்ள இயற்கைக் காட்சி மிகவும் அழகாக இருந்தது.",
+          "source": "textbook",
+          "sourcePage": 48
+        }
+      ],
+      "tipTamil": "-던데요 என்பது நேரில் கண்ட அனுபவத்தைச் சொல்லி, மற்றவரின் கருத்தையோ எதிர்வினையையோ எதிர்பார்க்கும் மென்மையான வடிவம்.",
+      "sourcePages": [
+        48
+      ]
+    },
+    {
+      "id": "reported-information-dago-hada",
+      "koreanPattern": "-(ㄴ)다고/다고 하다",
+      "tamilTitle": "மற்றொருவர் கூறிய தகவலைத் தெரிவிக்கும் -(ㄴ)다고/다고 하다",
+      "beginnerSummaryTamil": "வேறொருவரிடமிருந்து கேட்ட தகவலை மற்றொருவரிடம் தெரிவிக்க இந்த மேற்கோள் வடிவம் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து உள்ள வினைச்சொற்கள்",
+          "formula": "동사 받침 ○ → -는다고 하다 · 먹다 → 먹는다고 하다",
+          "explanationTamil": "வினைச்சொல் வேரில் இறுதி மெய்யெழுத்து இருந்தால் -는다고 하다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ முடியும் வினைச்சொற்கள்",
+          "formula": "동사 받침 X·ㄹ → -ㄴ다고 하다 · 오다 → 온다고 하다 · 만들다 → 만든다고 하다",
+          "explanationTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்களுடன் -ㄴ다고 하다 பயன்படுத்தப்படுகிறது."
+        },
+        {
+          "titleTamil": "பெயரடைகள் மற்றும் பெயர்ச்சொற்கள்",
+          "formula": "형용사 → -다고 하다 · 맛있다 → 맛있다고 하다 · 바쁘다 → 바쁘다고 하다 · 명사 → (이)라고 하다",
+          "explanationTamil": "பெயரடைகளுடன் -다고 하다, பெயர்ச்சொற்களுடன் (이)라고 하다 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "내일 모두 성희롱 예방 교육을 받아야 한다고 해요.",
+          "romanization": "Naeil modu seonghuirong yebang gyoyugeul badaya handago haeyo.",
+          "tamilMeaning": "நாளை அனைவரும் பாலியல் தொல்லைத் தடுப்புப் பயிற்சி பெற வேண்டும் என்று சொல்கிறார்கள்.",
+          "source": "textbook",
+          "sourcePage": 51
+        },
+        {
+          "korean": "출퇴근 시간에는 대중교통을 이용하는 것이 편리하다고 해요.",
+          "romanization": "Chultoegeun siganeneun daejunggyotongeul iyonghaneun geosi pyeonrihadago haeyo.",
+          "tamilMeaning": "வேலைக்குச் செல்லும் மற்றும் திரும்பும் நேரங்களில் பொதுப் போக்குவரத்தைப் பயன்படுத்துவது வசதியானது என்று சொல்கிறார்கள்.",
+          "source": "textbook",
+          "sourcePage": 51
+        },
+        {
+          "korean": "가: 표영 씨가 피곤해 보였어요. 나: 어제 잠을 못 잤다고 해요.",
+          "romanization": "Ga: Pyoyeong ssiga pigonhae boyeosseoyo. Na: Eoje jameul mot jatdago haeyo.",
+          "tamilMeaning": "அ: பியோயோங் சோர்வாகத் தெரிந்தார். ஆ: நேற்று தூங்க முடியவில்லை என்று சொல்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 51
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொற்களுடன் பயன்படுத்தும்போது (이)라고 하다 என்ற வடிவம் வரும்.",
+      "sourcePages": [
+        51
+      ]
+    }
+  ],
+  "source": {
+    "file": "34.pdf (user-provided source)",
+    "pages": "Printed pages 46–55",
+    "notes": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 46–55. The chapter opening, objectives, both vocabulary spreads and related-word strips, both grammar lessons and unanswered practices, the two conversations, pronunciation rule, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented in the book sidecar. Printed Korean and English are transcribed from the source; Tamil, romanization, explanations, and vocabulary examples are supplementary learner support. No answer key or substitute recording has been added.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "limitations": [
+      "Tracks 193, 194, 195, 196, and 197 are printed on the supplied pages, but no playable source recordings were supplied or found in repository media or the upload folder. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Grammar and vocabulary practice, all EPS-TOPIK choices, and the three self-assessment boxes remain unanswered or unmarked.",
+      "Tamil translations, romanization, grammar explanations, and vocabulary example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Sexual Harassment",
+    "Prevention and Handling of Sexual Harassment"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch34-v001",
+      "chapter": 34,
+      "korean": "불쾌감",
+      "romanization": "bulgwaegam",
+      "tamilMeaning": "அசௌகரிய உணர்வு.",
+      "englishMeaning": "discomfort",
+      "sourceEnglish": "discomfort",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상사의 농담 때문에 불쾌감을 느꼈어요.",
+        "romanization": "Sangsaui nongdam ttaemune bulgwaegameul neukkyeosseoyo.",
+        "tamilMeaning": "மேலதிகாரியின் நகைச்சுவையால் எனக்கு அசௌகரிய உணர்வு ஏற்பட்டது.",
+        "englishMeaning": "I felt uncomfortable because of the boss’s joke.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v002",
+      "chapter": 34,
+      "korean": "수치심",
+      "romanization": "suchisim",
+      "tamilMeaning": "அவமான உணர்வு.",
+      "englishMeaning": "shame",
+      "sourceEnglish": "shame",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상대방은 그 말에 수치심을 느꼈어요.",
+        "romanization": "Sangdaebangeun geu mare suchisimeul neukkyeosseoyo.",
+        "tamilMeaning": "அந்தப் பேச்சால் மற்ற நபர் அவமானம் உணர்ந்தார்.",
+        "englishMeaning": "The other person felt shame at that remark.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v003",
+      "chapter": 34,
+      "korean": "거부감",
+      "romanization": "geobugam",
+      "tamilMeaning": "வெறுப்பு உணர்வு.",
+      "englishMeaning": "a sense of repulsion",
+      "sourceEnglish": "a sense of repulsion",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 그런 행동에 거부감이 들어요.",
+        "romanization": "Jeoneun geureon haengdong-e geobugami deureoyo.",
+        "tamilMeaning": "அத்தகைய நடத்தையால் எனக்கு வெறுப்பு உணர்வு ஏற்படுகிறது.",
+        "englishMeaning": "I feel repelled by that behavior.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v004",
+      "chapter": 34,
+      "korean": "성적 농담",
+      "romanization": "seongjeok nongdam",
+      "tamilMeaning": "பாலியல் சார்ந்த நகைச்சுவை.",
+      "englishMeaning": "sexual joke",
+      "sourceEnglish": "sexual joke",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "직장에서는 성적 농담을 하지 마세요.",
+        "romanization": "Jikjangeseoneun seongjeok nongdameul haji maseyo.",
+        "tamilMeaning": "வேலை இடத்தில் பாலியல் சார்ந்த நகைச்சுவை பேசாதீர்கள்.",
+        "englishMeaning": "Do not make sexual jokes at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v005",
+      "chapter": 34,
+      "korean": "성차별적 언어",
+      "romanization": "seongchabyeoljeok eoneo",
+      "tamilMeaning": "பாலினப் பாகுபாட்டுச் சொற்கள்.",
+      "englishMeaning": "sexist language",
+      "sourceEnglish": "sexist language",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성차별적 언어를 사용하지 않도록 조심하세요.",
+        "romanization": "Seongchabyeoljeok eoneoreul sayonghaji antorok josimhaseyo.",
+        "tamilMeaning": "பாலினப் பாகுபாட்டுச் சொற்களைப் பயன்படுத்தாமல் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful not to use sexist language.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v006",
+      "chapter": 34,
+      "korean": "성희롱",
+      "romanization": "seonghuirong",
+      "tamilMeaning": "பாலியல் தொல்லை.",
+      "englishMeaning": "sexual harassment",
+      "sourceEnglish": "sexual harassment",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 성희롱 예방 교육을 받아요.",
+        "romanization": "Hoesaeseo seonghuirong yebang gyoyugeul badayo.",
+        "tamilMeaning": "நிறுவனத்தில் பாலியல் தொல்லைத் தடுப்புப் பயிற்சி பெறுகிறேன்.",
+        "englishMeaning": "I receive sexual harassment prevention training at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v007",
+      "chapter": 34,
+      "korean": "신체 접촉",
+      "romanization": "sinche jeopchok",
+      "tamilMeaning": "உடல் தொடுதல்.",
+      "englishMeaning": "physical contact",
+      "sourceEnglish": "physical contact",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원하지 않는 신체 접촉은 하지 마세요.",
+        "romanization": "Wonhaji anneun sinche jeopchogeun haji maseyo.",
+        "tamilMeaning": "விரும்பாத உடல் தொடுதலைச் செய்யாதீர்கள்.",
+        "englishMeaning": "Do not make unwanted physical contact.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v008",
+      "chapter": 34,
+      "korean": "음담패설",
+      "romanization": "eumdampaeseol",
+      "tamilMeaning": "ஆபாசமான பேச்சு.",
+      "englishMeaning": "lewd comments",
+      "sourceEnglish": "lewd comments",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료가 음담패설을 해서 불쾌했어요.",
+        "romanization": "Dongnyoga eumdampaeseoreul haeseo bulgwaehaesseoyo.",
+        "tamilMeaning": "சக ஊழியர் ஆபாசமாகப் பேசியதால் எனக்கு அசௌகரியமாக இருந்தது.",
+        "englishMeaning": "I felt uncomfortable because a coworker made lewd comments.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v009",
+      "chapter": 34,
+      "korean": "음란물",
+      "romanization": "eumnanmul",
+      "tamilMeaning": "ஆபாச உள்ளடக்கம்.",
+      "englishMeaning": "pornography",
+      "sourceEnglish": "pornography",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "직장에서는 음란물을 보면 안 돼요.",
+        "romanization": "Jikjangeseoneun eumnanmul-eul bomyeon an dwaeyo.",
+        "tamilMeaning": "வேலை இடத்தில் ஆபாச உள்ளடக்கத்தைப் பார்க்கக் கூடாது.",
+        "englishMeaning": "Pornography should not be viewed at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v010",
+      "chapter": 34,
+      "korean": "느끼다",
+      "romanization": "neukkida",
+      "tamilMeaning": "உணர்தல்.",
+      "englishMeaning": "to feel",
+      "sourceEnglish": "to feel",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불쾌감을 느끼면 의사를 표현하세요.",
+        "romanization": "Bulgwaegameul neukkimyeon uisareul pyohyeonhaseyo.",
+        "tamilMeaning": "அசௌகரியத்தை உணர்ந்தால் உங்கள் விருப்பத்தைத் தெரிவியுங்கள்.",
+        "englishMeaning": "If you feel uncomfortable, express your wishes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v011",
+      "chapter": 34,
+      "korean": "상대방",
+      "romanization": "sangdaebang",
+      "tamilMeaning": "மற்ற நபர்.",
+      "englishMeaning": "the other person",
+      "sourceEnglish": "the other person",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상대방의 말을 주의해서 들으세요.",
+        "romanization": "Sangdaebangui mareul juuihaeseo deureuseyo.",
+        "tamilMeaning": "மற்ற நபர் கூறுவதைக் கவனமாகக் கேளுங்கள்.",
+        "englishMeaning": "Listen carefully to the other person.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v012",
+      "chapter": 34,
+      "korean": "심하다",
+      "romanization": "simhada",
+      "tamilMeaning": "கடுமையாக இருத்தல்.",
+      "englishMeaning": "to be severe",
+      "sourceEnglish": "to be severe",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 농담은 너무 심했어요.",
+        "romanization": "Geu nongdameun neomu simhaesseoyo.",
+        "tamilMeaning": "அந்த நகைச்சுவை மிகவும் கடுமையாக இருந்தது.",
+        "englishMeaning": "That joke was too severe.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v013",
+      "chapter": 34,
+      "korean": "아까",
+      "romanization": "akka",
+      "tamilMeaning": "சற்று முன்பு.",
+      "englishMeaning": "earlier",
+      "sourceEnglish": "earlier",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아까 유진 씨를 만났어요.",
+        "romanization": "Akka Yujin ssireul mannasseoyo.",
+        "tamilMeaning": "சற்று முன்பு யூஜினைச் சந்தித்தேன்.",
+        "englishMeaning": "I met Yujin earlier.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v014",
+      "chapter": 34,
+      "korean": "표정",
+      "romanization": "pyojeong",
+      "tamilMeaning": "முகபாவனை.",
+      "englishMeaning": "facial expression",
+      "sourceEnglish": "facial expression",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "표정이 안 좋아 보여요.",
+        "romanization": "Pyojeong-i an joa boyeoyo.",
+        "tamilMeaning": "உங்கள் முகபாவனை நன்றாகத் தெரியவில்லை.",
+        "englishMeaning": "Your facial expression does not look good.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v015",
+      "chapter": 34,
+      "korean": "깜짝",
+      "romanization": "kkamjjak",
+      "tamilMeaning": "திடுக்கிடும் வகையில்.",
+      "englishMeaning": "with a startle",
+      "sourceEnglish": "with a startle",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "깜짝 놀랐어요.",
+        "romanization": "Kkamjjak nollasseoyo.",
+        "tamilMeaning": "நான் திடுக்கிட்டு அதிர்ச்சியடைந்தேன்.",
+        "englishMeaning": "I was startled.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v016",
+      "chapter": 34,
+      "korean": "놀라다",
+      "romanization": "nollada",
+      "tamilMeaning": "அதிர்ச்சியடையுதல்.",
+      "englishMeaning": "to be shocked",
+      "sourceEnglish": "to be shocked",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "갑자기 큰 소리가 나서 놀랐어요.",
+        "romanization": "Gapjagi keun soriga naseo nollasseoyo.",
+        "tamilMeaning": "திடீரெனப் பெரிய சத்தம் கேட்டதால் அதிர்ச்சியடைந்தேன்.",
+        "englishMeaning": "I was startled by a sudden loud noise.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v017",
+      "chapter": 34,
+      "korean": "의도",
+      "romanization": "uido",
+      "tamilMeaning": "நோக்கம்.",
+      "englishMeaning": "intention",
+      "sourceEnglish": "intention",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그런 의도는 아니었어요.",
+        "romanization": "Geureon uido-neun anieosseoyo.",
+        "tamilMeaning": "அப்படி ஒரு நோக்கம் எனக்கு இல்லை.",
+        "englishMeaning": "That was not my intention.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v018",
+      "chapter": 34,
+      "korean": "예민하다",
+      "romanization": "yeminhada",
+      "tamilMeaning": "உணர்வுபூர்வமாக இருத்தல்.",
+      "englishMeaning": "to be sensitive",
+      "sourceEnglish": "to be sensitive",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성희롱 문제는 아주 예민한 문제예요.",
+        "romanization": "Seonghuirong munjeneun aju yeminhang munjeyeyo.",
+        "tamilMeaning": "பாலியல் தொல்லை என்பது மிகவும் நுணுக்கமான பிரச்சினை.",
+        "englishMeaning": "Sexual harassment is a very sensitive issue.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v019",
+      "chapter": 34,
+      "korean": "문제",
+      "romanization": "munje",
+      "tamilMeaning": "பிரச்சினை.",
+      "englishMeaning": "problem",
+      "sourceEnglish": "problem",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성적 농담은 예민한 문제예요.",
+        "romanization": "Seongjeok nongdameun yeminhang munjeyeyo.",
+        "tamilMeaning": "பாலியல் நகைச்சுவை ஒரு நுணுக்கமான பிரச்சினை.",
+        "englishMeaning": "Sexual jokes are a sensitive issue.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v020",
+      "chapter": 34,
+      "korean": "조심하다",
+      "romanization": "josimhada",
+      "tamilMeaning": "கவனமாக இருத்தல்.",
+      "englishMeaning": "to be careful",
+      "sourceEnglish": "to be careful",
+      "category": "Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "앞으로는 더 조심할게요.",
+        "romanization": "Apeuroneun deo josimhalkkeyo.",
+        "tamilMeaning": "இனிமேல் அதிகக் கவனமாக இருப்பேன்.",
+        "englishMeaning": "I’ll be more careful from now on.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment"
+      ],
+      "sourcePage": 47
+    },
+    {
+      "id": "ch34-v021",
+      "chapter": 34,
+      "korean": "성 인지 감수성",
+      "romanization": "seong inji gamsuseong",
+      "tamilMeaning": "பாலின உணர்திறன்.",
+      "englishMeaning": "gender sensitivity",
+      "sourceEnglish": "gender sensitivity",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "직장에서 성 인지 감수성을 가지고 행동해야 합니다.",
+        "romanization": "Jikjangeseo seong inji gamsuseongeul gajigo haengdonghaeya hamnida.",
+        "tamilMeaning": "பணியிடத்தில் பாலின உணர்திறனுடன் நடந்து கொள்ள வேண்டும்.",
+        "englishMeaning": "We should act with gender sensitivity at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v022",
+      "chapter": 34,
+      "korean": "양성평등",
+      "romanization": "yangseongpyeongdeung",
+      "tamilMeaning": "பாலின சமத்துவம்.",
+      "englishMeaning": "gender equality",
+      "sourceEnglish": "gender equality",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양성평등은 모두에게 중요합니다.",
+        "romanization": "Yangseongpyeongdeungeun moduege jungyohamnida.",
+        "tamilMeaning": "பாலின சமத்துவம் அனைவருக்கும் முக்கியமானது.",
+        "englishMeaning": "Gender equality is important to everyone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v023",
+      "chapter": 34,
+      "korean": "성별 차이",
+      "romanization": "seongbyeol chai",
+      "tamilMeaning": "பாலின வேறுபாடு.",
+      "englishMeaning": "gender difference",
+      "sourceEnglish": "gender difference",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성별 차이를 이해하는 것이 중요해요.",
+        "romanization": "Seongbyeol chaireul ihaehaneun geosi jungyohaeyo.",
+        "tamilMeaning": "பாலின வேறுபாடுகளைப் புரிந்துகொள்வது முக்கியம்.",
+        "englishMeaning": "It is important to understand gender differences.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v024",
+      "chapter": 34,
+      "korean": "가해자",
+      "romanization": "gahaeja",
+      "tamilMeaning": "தீங்கு செய்தவர்.",
+      "englishMeaning": "perpetrator",
+      "sourceEnglish": "perpetrator",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가해자는 자신의 행동에 책임져야 해요.",
+        "romanization": "Gahaejaneun jasinui haengdonge chaegimjyeoya haeyo.",
+        "tamilMeaning": "தீங்கு செய்தவர் தனது செயலுக்குப் பொறுப்பேற்க வேண்டும்.",
+        "englishMeaning": "The perpetrator should take responsibility for their actions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v025",
+      "chapter": 34,
+      "korean": "피해자",
+      "romanization": "pihaeja",
+      "tamilMeaning": "பாதிக்கப்பட்டவர்.",
+      "englishMeaning": "victim",
+      "sourceEnglish": "victim",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "피해자의 이야기를 존중해야 합니다.",
+        "romanization": "Pihaejaui iyagireul jonjunghaeya hamnida.",
+        "tamilMeaning": "பாதிக்கப்பட்டவரின் அனுபவத்தை மதிக்க வேண்டும்.",
+        "englishMeaning": "We should respect the victim’s account.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v026",
+      "chapter": 34,
+      "korean": "증거",
+      "romanization": "jeunggeo",
+      "tamilMeaning": "சான்று.",
+      "englishMeaning": "evidence",
+      "sourceEnglish": "evidence",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 증거를 안전하게 확보하세요.",
+        "romanization": "Piryohan jeunggeoreul anjeonhage hwakbohaseyo.",
+        "tamilMeaning": "தேவையான சான்றுகளைப் பாதுகாப்பாகச் சேகரியுங்கள்.",
+        "englishMeaning": "Secure the necessary evidence safely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v027",
+      "chapter": 34,
+      "korean": "증인",
+      "romanization": "jeungin",
+      "tamilMeaning": "சாட்சி.",
+      "englishMeaning": "witness",
+      "sourceEnglish": "witness",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "증인이 상황을 설명했습니다.",
+        "romanization": "Jeungini sanghwangeul seolmyeonghaetseumnida.",
+        "tamilMeaning": "சாட்சி சூழ்நிலையை விளக்கினார்.",
+        "englishMeaning": "The witness explained the situation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v028",
+      "chapter": 34,
+      "korean": "의사를 표현하다",
+      "romanization": "uisareul pyohyeonhada",
+      "tamilMeaning": "தன் விருப்பத்தை வெளிப்படுத்துதல்.",
+      "englishMeaning": "to express one's intention",
+      "sourceEnglish": "to express one's intention",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불편하면 의사를 분명하게 표현하세요.",
+        "romanization": "Bulpyeonhamyeon uisareul bunmyeonghage pyohyeonhaseyo.",
+        "tamilMeaning": "அசௌகரியமாக இருந்தால் உங்கள் விருப்பத்தைத் தெளிவாகச் சொல்லுங்கள்.",
+        "englishMeaning": "If you feel uncomfortable, clearly express your wishes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v029",
+      "chapter": 34,
+      "korean": "신고하다",
+      "romanization": "singohada",
+      "tamilMeaning": "புகார் அளித்தல்.",
+      "englishMeaning": "to report",
+      "sourceEnglish": "to report",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성희롱을 당했을 때는 신고해야 합니다.",
+        "romanization": "Seonghuirongeul danghaesseul ttaeneun singohaeya hamnida.",
+        "tamilMeaning": "பாலியல் தொல்லைக்கு ஆளானால் புகார் அளிக்க வேண்டும்.",
+        "englishMeaning": "If you experience sexual harassment, you should report it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v030",
+      "chapter": 34,
+      "korean": "요구하다",
+      "romanization": "yoguhada",
+      "tamilMeaning": "கோருதல்.",
+      "englishMeaning": "to demand",
+      "sourceEnglish": "to demand",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요하면 사과를 요구할 수 있어요.",
+        "romanization": "Piryohamyeon sagwareul yoguhal su isseoyo.",
+        "tamilMeaning": "தேவைப்பட்டால் மன்னிப்பு கோரலாம்.",
+        "englishMeaning": "You may ask for an apology if needed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v031",
+      "chapter": 34,
+      "korean": "발생하다",
+      "romanization": "balsaenghada",
+      "tamilMeaning": "நிகழ்தல்.",
+      "englishMeaning": "to occur",
+      "sourceEnglish": "to occur",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성범죄가 발생하면 신고하세요.",
+        "romanization": "Seongbeomjoega balsaenghamyeon singohaseyo.",
+        "tamilMeaning": "பாலியல் குற்றம் நிகழ்ந்தால் புகார் அளியுங்கள்.",
+        "englishMeaning": "Report a sex crime if one occurs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v032",
+      "chapter": 34,
+      "korean": "이해하다",
+      "romanization": "ihaehada",
+      "tamilMeaning": "புரிந்துகொள்ளுதல்.",
+      "englishMeaning": "to understand",
+      "sourceEnglish": "to understand",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서로의 입장을 이해하려고 노력해요.",
+        "romanization": "Seoroui ipjangeul ihaeharyeogo noryeokhaeyo.",
+        "tamilMeaning": "ஒருவரின் நிலைப்பாட்டை ஒருவர் புரிந்துகொள்ள முயலுங்கள்.",
+        "englishMeaning": "Try to understand each other’s position.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v033",
+      "chapter": 34,
+      "korean": "행동하다",
+      "romanization": "haengdonghada",
+      "tamilMeaning": "நடந்துகொள்ளுதல்.",
+      "englishMeaning": "to act",
+      "sourceEnglish": "to act",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "직장에서는 서로 존중하며 행동해야 해요.",
+        "romanization": "Jikjangeseoneun seoro jonjunghamyeo haengdonghaeya haeyo.",
+        "tamilMeaning": "பணியிடத்தில் ஒருவரையொருவர் மதித்து நடக்க வேண்டும்.",
+        "englishMeaning": "We should act respectfully toward one another at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v034",
+      "chapter": 34,
+      "korean": "상황",
+      "romanization": "sanghwang",
+      "tamilMeaning": "சூழ்நிலை.",
+      "englishMeaning": "situation",
+      "sourceEnglish": "situation",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상황을 자세히 설명해 주세요.",
+        "romanization": "Sanghwangeul jasehi seolmyeonghae juseyo.",
+        "tamilMeaning": "சூழ்நிலையை விரிவாக விளக்குங்கள்.",
+        "englishMeaning": "Please explain the situation in detail.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v035",
+      "chapter": 34,
+      "korean": "알아차리다",
+      "romanization": "aracharida",
+      "tamilMeaning": "கவனித்தறிதல்.",
+      "englishMeaning": "to realize",
+      "sourceEnglish": "to realize",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불편한 행동을 알아차리면 도움을 요청하세요.",
+        "romanization": "Bulpyeonhan haengdongeul aracharimyeon doumeul yocheonghaseyo.",
+        "tamilMeaning": "அசௌகரியமான நடத்தையைக் கவனித்தால் உதவி கோருங்கள்.",
+        "englishMeaning": "If you notice uncomfortable behavior, ask for help.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v036",
+      "chapter": 34,
+      "korean": "분명하다",
+      "romanization": "bunmyeonghada",
+      "tamilMeaning": "தெளிவாக இருத்தல்.",
+      "englishMeaning": "to be clear",
+      "sourceEnglish": "to be clear",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불편한 감정을 분명하게 표현하세요.",
+        "romanization": "Bulpyeonhan gamjeongeul bunmyeonghage pyohyeonhaseyo.",
+        "tamilMeaning": "அசௌகரிய உணர்வைத் தெளிவாக வெளிப்படுத்துங்கள்.",
+        "englishMeaning": "Clearly express your discomfort.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v037",
+      "chapter": 34,
+      "korean": "당하다",
+      "romanization": "danghada",
+      "tamilMeaning": "ஆளாகுதல்.",
+      "englishMeaning": "to suffer",
+      "sourceEnglish": "to suffer",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성희롱을 당했을 때는 도움을 요청하세요.",
+        "romanization": "Seonghuirongeul danghaesseul ttaeneun doumeul yocheonghaseyo.",
+        "tamilMeaning": "பாலியல் தொல்லைக்கு ஆளானால் உதவி கேளுங்கள்.",
+        "englishMeaning": "If you experience harassment, seek help.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v038",
+      "chapter": 34,
+      "korean": "확보하다",
+      "romanization": "hwakbohada",
+      "tamilMeaning": "பாதுகாப்பாகப் பெறுதல்.",
+      "englishMeaning": "to secure",
+      "sourceEnglish": "to secure",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 증거를 확보하고 신고하세요.",
+        "romanization": "Piryohan jeunggeoreul hwakbohago singohaseyo.",
+        "tamilMeaning": "தேவையான சான்றுகளைப் பாதுகாத்து புகார் அளியுங்கள்.",
+        "englishMeaning": "Secure the necessary evidence and report it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v039",
+      "chapter": 34,
+      "korean": "성범죄",
+      "romanization": "seongbeomjoe",
+      "tamilMeaning": "பாலியல் குற்றம்.",
+      "englishMeaning": "sex crime",
+      "sourceEnglish": "sex crime",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "성범죄 예방 교육에 참석했어요.",
+        "romanization": "Seongbeomjoe yebang gyoyuge chamseokhaesseoyo.",
+        "tamilMeaning": "பாலியல் குற்றத் தடுப்புப் பயிற்சியில் பங்கேற்றேன்.",
+        "englishMeaning": "I attended sex-crime prevention training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    },
+    {
+      "id": "ch34-v040",
+      "chapter": 34,
+      "korean": "성추행",
+      "romanization": "seongchuhaeng",
+      "tamilMeaning": "பாலியல் தாக்குதல்.",
+      "englishMeaning": "sexual assault",
+      "sourceEnglish": "sexual assault",
+      "category": "Prevention and Handling of Sexual Harassment",
+      "image": "/images/chapter-34/vocabulary/items/ch34-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원치 않는 신체 접촉은 성추행이 될 수 있어요.",
+        "romanization": "Wonchi anneun sinche jeopchogeun seongchuhaengi doel su isseoyo.",
+        "tamilMeaning": "விரும்பாத உடல் தொடுதல் பாலியல் தாக்குதலாக இருக்கலாம்.",
+        "englishMeaning": "Unwanted physical contact may constitute sexual assault.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-34",
+        "sexual-harassment-prevention"
+      ],
+      "sourcePage": 50
+    }
+  ]
+}

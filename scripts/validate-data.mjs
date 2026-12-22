@@ -490,6 +490,43 @@ for (const file of files) {
       errors.push(`${file}: Chapter 14 source review must list printed pages 180–189 in order.`);
     }
   }
+  if (expectedNumber === 15) {
+    if (chapter.vocabulary.length !== 33) errors.push(`${file}: Chapter 15 must include all 33 vocabulary entries from printed pages 191 and 194.`);
+    const expectedCategoryCounts = { Clothing: 7, Footwear: 6, "Headwear & accessories": 4, Colors: 12, "Related words": 4 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 15 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["입다", "to wear (clothes)", 191], ["청바지", "jeans", 191], ["티셔츠", "t-shirt", 191],
+      ["잠바(점퍼)", "jacket", 191], ["원피스", "dress", 191], ["치마", "skirt", 191], ["반바지", "shorts", 191],
+      ["신다", "to wear (shoes)", 191], ["운동화", "sneakers", 191], ["슬리퍼", "slippers", 191],
+      ["구두", "(formal) shoes", 191], ["양말", "socks", 191], ["장화", "rain boots", 191],
+      ["쓰다", "to wear (on the head)", 191], ["안경", "glasses", 191], ["선글라스", "sunglasses", 191], ["모자", "cap", 191],
+      ["빨간색", "red", 194], ["주황색", "orange", 194], ["노란색", "yellow", 194], ["초록색", "green", 194],
+      ["하늘색", "sky blue", 194], ["파란색", "blue", 194], ["보라색", "violet", 194], ["분홍색", "pink", 194],
+      ["회색", "gray", 194], ["까만색", "black", 194], ["하얀색", "white", 194], ["갈색", "brown", 194],
+      ["쇼핑몰", "shopping mall", 194], ["결혼식", "wedding", 194], ["밝다", "to be bright", 194], ["어둡다", "to be dark", 194],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 191 and 194.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![191, 194].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 15 vocabulary ${item.id} needs its printed English gloss and source page 191 or 194.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 15 vocabulary ${item.id} must not reference an unsupplied textbook recording.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-고 있다 (state)", "-(으)ㄴ"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 15 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 190 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 15 source review must list printed pages 190–199 in order.`);
+    }
+  }
 }
 
 for (const file of bookFiles) {
@@ -873,6 +910,37 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![181, 184].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 14 vocabulary ${item.id} needs its printed English gloss and source page 181 or 184.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 15) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 190 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 15 Book section must preserve printed pages 190–199 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 15 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 15 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-15/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 15 source scans must use the verified page-190–199 WebP sequence.`);
+    }
+    const chapter15BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter15BlockKinds.has(kind)) errors.push(`${file}: Chapter 15 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([98, 99, 100, 101, 102])) {
+      errors.push(`${file}: Chapter 15 must record unavailable source tracks 98–102 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 33) errors.push(`${file}: Chapter 15 Book section must reference all 33 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![191, 194].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 15 vocabulary ${item.id} needs its printed English gloss and source page 191 or 194.`);
         }
       }
     }

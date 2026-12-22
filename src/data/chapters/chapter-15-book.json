@@ -1,0 +1,1873 @@
+{
+  "chapter": 15,
+  "sourceFile": "15.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and checked against the page images. PDF pages 1–10 map in order to printed pages 190–199. Vocabulary, both grammar points, dialogues, pronunciation notes, useful expression, hanbok culture text, self-assessment, reading/listening questions, and the printed listening script were reviewed. Unanswered source activities remain unanswered.",
+  "limitations": [
+    "The PDF references original audio tracks 98, 99, 100, 101, and 102, but no separate playable audio files were supplied and no audio assets are present in the repository. Each track is marked unavailable; browser-generated speech is not represented as textbook audio.",
+    "The supplied pages contain no answer key. All fill-in, speaking, reading, and listening activities are preserved without selecting or adding answers. The printed listening script is partial; missing dialogue is not reconstructed.",
+    "Tamil translations, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations remain identified as source text.",
+    "The small lead-in text before the first picture-based adjective blank on printed page 195 is unclear in the supplied raster. The full page scan is preserved and the prompt has not been guessed."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 190,
+      "title": {
+        "korean": "옷차림",
+        "sourceEnglish": "Clothing",
+        "learnerTamil": "ஆடை அணிதல்"
+      },
+      "image": "/images/chapter-15/source-pages/page-190.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "옷차림",
+            "sourceEnglish": "Clothing",
+            "learnerTamil": "ஆடை அணிதல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 190,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "opening-clothing-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "그림 대화",
+            "learnerEnglish": "Opening picture dialogue",
+            "learnerTamil": "தொடக்கப் பட உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 190,
+            "verification": "verified",
+            "note": "The source speech bubbles do not print speaker names; neutral labels 가 and 나 are used."
+          },
+          "illustration": {
+            "src": "/images/chapter-15/hero-clothing.webp",
+            "alt": "Two people look at a picture and identify a person wearing black clothes, from the Chapter 15 opening page.",
+            "width": 1425,
+            "height": 760
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "마두 씨가 누구예요?",
+                  "learnerEnglish": "Who is Madu?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "머리가 짧은 사람이에요. 검은색 옷을 입고 있어요.",
+                  "learnerEnglish": "The person with short hair is wearing black clothes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 190,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -고 있다(상태), -(으)ㄴ",
+              "learnerEnglish": "Grammar: -고 있다 (state), -(으)ㄴ"
+            },
+            {
+              "korean": "어휘: 옷과 액세서리, 색깔",
+              "sourceEnglish": "Vocabulary: Clothing and Accessories; Colors",
+              "learnerTamil": "சொற்களஞ்சியம்: ஆடைகளும் அணிகலன்களும்; நிறங்கள்"
+            },
+            {
+              "korean": "문화와 정보: 한국의 전통 의상",
+              "sourceEnglish": "Culture & Information: Korea's Traditional Clothing",
+              "learnerTamil": "கலாசாரமும் தகவலும்: கொரியாவின் பாரம்பரிய உடை"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 190,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "옷차림에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about clothing.",
+              "learnerTamil": "ஆடை அணிவதைப் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "물건의 색깔을 말할 수 있다.",
+              "sourceEnglish": "Can talk the color of objects.",
+              "learnerTamil": "பொருட்களின் நிறத்தைச் சொல்ல முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 191,
+      "title": {
+        "korean": "어휘 1 · 옷과 액세서리",
+        "sourceEnglish": "VOCABULARY 1 · Clothing and Accessories",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · ஆடைகளும் அணிகலன்களும்"
+      },
+      "image": "/images/chapter-15/source-pages/page-191.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "clothing-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "입다",
+            "sourceEnglish": "to wear (clothes)",
+            "learnerTamil": "ஆடைகளை அணிதல்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 191,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch15-v001",
+            "ch15-v002",
+            "ch15-v003",
+            "ch15-v004",
+            "ch15-v005",
+            "ch15-v006",
+            "ch15-v007"
+          ]
+        },
+        {
+          "id": "footwear-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "신다",
+            "sourceEnglish": "to wear (shoes)",
+            "learnerTamil": "காலணிகளை அணிதல்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 191,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch15-v008",
+            "ch15-v009",
+            "ch15-v010",
+            "ch15-v011",
+            "ch15-v012",
+            "ch15-v013"
+          ]
+        },
+        {
+          "id": "headwear-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "쓰다",
+            "sourceEnglish": "to wear (on the head)",
+            "learnerTamil": "தலையில் அணிதல்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 191,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch15-v014",
+            "ch15-v015",
+            "ch15-v016",
+            "ch15-v017"
+          ]
+        },
+        {
+          "id": "clothing-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 191,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/clothing-picture-prompts.webp",
+            "alt": "Four unfinished clothing dialogues with pictures of socks, a T-shirt, formal shoes, and a cap, from printed page 191.",
+            "width": 1110,
+            "height": 505
+          },
+          "activities": [
+            {
+              "id": "complete-clothing-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete each conversation from the picture.",
+                "learnerTamil": "படத்தைப் பார்த்து ஒவ்வொரு உரையாடலையும் நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "bought-item",
+                  "prompt": {
+                    "korean": "(1) 가: 무엇을 샀어요? 나: __________을/를 샀어요.",
+                    "learnerTamil": "(1) அ: என்ன வாங்கினீர்கள்? ஆ: __________ வாங்கினேன்."
+                  }
+                },
+                {
+                  "id": "worn-clothes",
+                  "prompt": {
+                    "korean": "(2) 가: 무엇을 입었어요? 나: __________을/를 입었어요.",
+                    "learnerTamil": "(2) அ: என்ன அணிந்தீர்கள்? ஆ: __________ அணிந்தேன்."
+                  }
+                },
+                {
+                  "id": "worn-shoes",
+                  "prompt": {
+                    "korean": "(3) 가: 무엇을 신었어요? 나: __________을/를 신었어요.",
+                    "learnerTamil": "(3) அ: என்ன காலணிகளை அணிந்தீர்கள்? ஆ: __________ அணிந்தேன்."
+                  }
+                },
+                {
+                  "id": "worn-on-head",
+                  "prompt": {
+                    "korean": "(4) 가: 무엇을 썼어요? 나: __________을/를 썼어요.",
+                    "learnerTamil": "(4) அ: தலையில் என்ன அணிந்தீர்கள்? ஆ: __________ அணிந்தேன்."
+                  }
+                }
+              ],
+              "note": "The source provides picture cues and blank lines only; no responses are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 192,
+      "title": {
+        "korean": "문법 1 · -고 있다(상태)",
+        "sourceEnglish": "GRAMMAR 1",
+        "learnerEnglish": "-고 있다 (state)",
+        "learnerTamil": "இலக்கணம் 1 · தொடரும் நிலையைச் சொல்லும் -고 있다"
+      },
+      "image": "/images/chapter-15/source-pages/page-192.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "state--go-issda-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-고 있다(상태)",
+            "learnerEnglish": "-고 있다 (state)",
+            "learnerTamil": "-고 있다 · நிலை"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 192,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-고 있다’는 ‘입다, 신다, 쓰다, 들다, 벗다, 타다, 가지다, 알다, 좋아하다, 사랑하다’ 등의 일부 동사에 붙어 행위가 끝난 뒤의 그 결과가 지속되거나 감정, 인지가 지속되는 상태임을 나타낸다.",
+              "sourceEnglish": "‘-고 있다’ is used with verbs like ‘입다 (to wear), 신다 (to wear shoes), 쓰다 (to wear on the head), 들다 (to hold), 벗다 (to take off), 타다 (to ride), 가지다 (to have), 알다 (to know), 좋아하다 (to like), 사랑하다 (to love),’ etc., to show a state where the action is finished and the result of that action stays that way. It is also used to indicate that someone’s feelings or perception continues.",
+              "learnerTamil": "입다, 신다, 쓰다 போன்ற சில வினைச்சொற்களுடன் -고 있다 சேரும்போது, செயல் முடிந்த பின்பும் அதன் விளைவு தொடரும் நிலையைக் குறிக்கும். உணர்வு அல்லது அறிதல் தொடர்ந்து இருப்பதையும் இது காட்டலாம்."
+            },
+            {
+              "korean": "-고 계시다(상태)",
+              "sourceEnglish": "When the subject of the sentence is someone who is to be respected, ‘-고 계시다’ is used instead of ‘-고 있다’.",
+              "learnerTamil": "மரியாதைக்குரிய நபரைப் பற்றிப் பேசும்போது -고 있다 என்பதற்குப் பதிலாக -고 계시다 பயன்படுத்தப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "바지를 입고 있어요.",
+              "learnerTamil": "கால்சட்டை அணிந்திருக்கிறேன்."
+            },
+            {
+              "korean": "안경을 쓰고 있어요.",
+              "learnerTamil": "கண்ணாடி அணிந்திருக்கிறேன்."
+            },
+            {
+              "korean": "운동화를 신고 있어요.",
+              "learnerTamil": "விளையாட்டுக் காலணிகளை அணிந்திருக்கிறேன்."
+            },
+            {
+              "korean": "예: 할머니께서 안경을 쓰고 계세요.",
+              "learnerTamil": "எடுத்துக்காட்டு: பாட்டி கண்ணாடி அணிந்திருக்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "wearing-state-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "옷차림의 상태 연습",
+            "learnerEnglish": "Wearing and state practice",
+            "learnerTamil": "ஆடை அணிந்திருக்கும் நிலைப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 192,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/wearing-state-exercises.webp",
+            "alt": "The source-page writing and speaking activities for describing what people are wearing, printed page 192.",
+            "width": 1205,
+            "height": 1145
+          },
+          "examples": [
+            {
+              "korean": "가: 프엉 씨가 모자를 쓰고 있어요?"
+            },
+            {
+              "korean": "나: 아니요."
+            },
+            {
+              "korean": "가: 그럼 무엇을 쓰고 있어요?"
+            },
+            {
+              "korean": "나: 선글라스를 쓰고 있어요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "write-state-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "state-sentence-1",
+                  "prompt": {
+                    "korean": "(1) ________________________________.",
+                    "learnerTamil": "(1) ________________________________."
+                  }
+                },
+                {
+                  "id": "state-sentence-2",
+                  "prompt": {
+                    "korean": "(2) ________________________________.",
+                    "learnerTamil": "(2) ________________________________."
+                  }
+                },
+                {
+                  "id": "state-sentence-3",
+                  "prompt": {
+                    "korean": "(3) ________________________________.",
+                    "learnerTamil": "(3) ________________________________."
+                  }
+                },
+                {
+                  "id": "state-sentence-4",
+                  "prompt": {
+                    "korean": "(4) ________________________________.",
+                    "learnerTamil": "(4) ________________________________."
+                  }
+                }
+              ],
+              "note": "The four pictured prompts remain unanswered."
+            },
+            {
+              "id": "practice-wearing-dialogues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 슬리퍼 ○ · 구두 ×"
+                },
+                {
+                  "korean": "(2) 청바지 ○ · 치마 ×"
+                },
+                {
+                  "korean": "(3) 티셔츠 ○ · 잠바 ×"
+                }
+              ],
+              "note": "The source includes an example dialogue and marked picture cues; no additional learner responses are provided."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 193,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-15/source-pages/page-193.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "movie-theater-clothing-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 193,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 98,
+            "status": "unavailable",
+            "note": "Track 98 is printed on page 193, but the supplied PDF and repository contain no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/movie-theater-conversation.webp",
+            "alt": "Wangmin waits by the movie theater while wearing a shirt, shorts, and a cap.",
+            "width": 475,
+            "height": 495
+          },
+          "dialogue": [
+            {
+              "speaker": "디안",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 지금 어디에 있어요?",
+                  "sourceEnglish": "Where are you now, Wangmin?",
+                  "learnerTamil": "வாங்மின், இப்போது எங்கே இருக்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "영화관 앞에 있어요.",
+                  "sourceEnglish": "I’m in front of the movie theater.",
+                  "learnerTamil": "திரையரங்கின் முன்பாக இருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "디안",
+              "lines": [
+                {
+                  "korean": "저도 영화관 앞에 있어요. 무슨 옷을 입고 있어요?",
+                  "sourceEnglish": "I’m also in front of the movie theater. What are you wearing?",
+                  "learnerTamil": "நானும் திரையரங்கின் முன்பாக இருக்கிறேன். என்ன ஆடை அணிந்திருக்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "셔츠하고 반바지를 입고 있어요.",
+                  "sourceEnglish": "I’m wearing a shirt and shorts.",
+                  "learnerTamil": "சட்டையும் குறுகிய கால்சட்டையும் அணிந்திருக்கிறேன்."
+                },
+                {
+                  "korean": "그리고 모자를 쓰고 있어요.",
+                  "sourceEnglish": "I’m also wearing a cap.",
+                  "learnerTamil": "மேலும் தொப்பி அணிந்திருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "디안",
+              "lines": [
+                {
+                  "korean": "아, 저기 왕민 씨가 있네요. 왕민 씨!",
+                  "sourceEnglish": "Ah, there you are. Wangmin!",
+                  "learnerTamil": "ஆ, அங்கே வாங்மின் இருக்கிறார். வாங்மின்!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "movie-theater-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 193,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "wangmin-location",
+                  "prompt": {
+                    "korean": "① 왕민 씨는 지금 어디에 있어요?",
+                    "sourceEnglish": "Where is Wangmin now?",
+                    "learnerTamil": "① வாங்மின் இப்போது எங்கே இருக்கிறார்?"
+                  }
+                },
+                {
+                  "id": "wangmin-clothes",
+                  "prompt": {
+                    "korean": "② 왕민 씨는 무슨 옷을 입고 있어요?",
+                    "sourceEnglish": "What is Wangmin wearing?",
+                    "learnerTamil": "② வாங்மின் என்ன ஆடை அணிந்திருக்கிறார்?"
+                  }
+                }
+              ],
+              "note": "No answer key is supplied for the printed questions."
+            }
+          ]
+        },
+        {
+          "id": "provided-clothing-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 193,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/clothing-speaking-activity.webp",
+            "alt": "Minsu and Suji are shown as clothing-description speaking prompts.",
+            "width": 455,
+            "height": 375
+          },
+          "examples": [
+            {
+              "korean": "가: 민수 씨는 무엇을 입고 있어요?"
+            },
+            {
+              "korean": "나: 청바지를 입고 있어요."
+            },
+            {
+              "korean": "수지 씨는 무엇을 입고 있어요?"
+            },
+            {
+              "korean": "가: 원피스를 입고 있어요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "use-clothing-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the pictured people and word cues to practice a dialogue.",
+                "learnerTamil": "படத்தில் உள்ளவர்களையும் சொல் குறிப்புகளையும் கொண்டு உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "입다 · 청바지 · 원피스"
+                },
+                {
+                  "korean": "신다 · 슬리퍼 · 구두"
+                }
+              ],
+              "note": "The expressions and picture cues are printed; no additional responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-si-ssangsi",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㅅ, ㅆ",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · ㅅ, ㅆ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 193,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 99,
+            "status": "unavailable",
+            "note": "Pronunciation track 99 is printed on page 193, but no playable recording was supplied."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅅ, ㅆ’는 치조 마찰음이다. ‘ㅅ’는 영어의 자음 앞 ‘s’(예, small, street)처럼 평음으로 발음되고, ‘ㅆ’는 모음 앞 ‘s’(예, song, sack)처럼 경음으로 발음된다.",
+              "sourceEnglish": "‘ㅅ’ and ‘ㅆ’ are alveolar fricatives. ‘ㅅ’ is pronounced like the neutral ‘s’ before consonants in English words such as “small” and “street”; ‘ㅆ’ is pronounced like the tense ‘s’ in words such as “song” and “sack”.",
+              "learnerTamil": "ㅅ மற்றும் ㅆ ஆகியவை ஒலியிடப் பகுதியில் உருவாகும் உராய்வு ஒலிகள். ஆங்கிலச் சொற்களில் வரும் மென்மையான s போல ㅅ ஒலிக்கும்; song, sack போன்ற சொற்களில் உள்ள வலியுறுத்திய s போல ㅆ ஒலிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 사자 : 싸다, 살 : 쌀"
+            },
+            {
+              "korean": "(2) 소리 : 쏘다, 소금 : 쓰기"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 194,
+      "title": {
+        "korean": "어휘 2 · 색깔",
+        "sourceEnglish": "VOCABULARY 2 · Colors",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · நிறங்கள்"
+      },
+      "image": "/images/chapter-15/source-pages/page-194.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "colors-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "색깔",
+            "sourceEnglish": "Colors",
+            "learnerTamil": "நிறங்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 194,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch15-v018",
+            "ch15-v019",
+            "ch15-v020",
+            "ch15-v021",
+            "ch15-v022",
+            "ch15-v023",
+            "ch15-v024",
+            "ch15-v025",
+            "ch15-v026",
+            "ch15-v027",
+            "ch15-v028",
+            "ch15-v029"
+          ]
+        },
+        {
+          "id": "clothing-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 194,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch15-v030",
+            "ch15-v031",
+            "ch15-v032",
+            "ch15-v033"
+          ]
+        },
+        {
+          "id": "color-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 194,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/color-picture-prompts.webp",
+            "alt": "Four color-question prompts with a pencil, book, jeans, and cap, from printed page 194.",
+            "width": 1190,
+            "height": 800
+          },
+          "activities": [
+            {
+              "id": "complete-color-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete each conversation from the picture.",
+                "learnerTamil": "படத்தைப் பார்த்து ஒவ்வொரு உரையாடலையும் நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "pencil-color",
+                  "prompt": {
+                    "korean": "(1) 가: 연필이 무슨 색이에요? 나: ____________________이에요.",
+                    "learnerTamil": "(1) அ: பென்சில் என்ன நிறம்? ஆ: ____________________ நிறம்."
+                  }
+                },
+                {
+                  "id": "book-color",
+                  "prompt": {
+                    "korean": "(2) 가: 책이 무슨 색이에요? 나: ____________________이에요.",
+                    "learnerTamil": "(2) அ: புத்தகம் என்ன நிறம்? ஆ: ____________________ நிறம்."
+                  }
+                },
+                {
+                  "id": "pants-color",
+                  "prompt": {
+                    "korean": "(3) 가: 바지가 무슨 색이에요? 나: ____________________이에요.",
+                    "learnerTamil": "(3) அ: கால்சட்டை என்ன நிறம்? ஆ: ____________________ நிறம்."
+                  }
+                },
+                {
+                  "id": "cap-color",
+                  "prompt": {
+                    "korean": "(4) 가: 모자가 무슨 색이에요? 나: ____________________이에요.",
+                    "learnerTamil": "(4) அ: தொப்பி என்ன நிறம்? ஆ: ____________________ நிறம்."
+                  }
+                }
+              ],
+              "note": "The four color answers are left blank as in the source activity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 195,
+      "title": {
+        "korean": "문법 2 · -(으)ㄴ",
+        "sourceEnglish": "GRAMMAR 2",
+        "learnerEnglish": "-(으)ㄴ",
+        "learnerTamil": "இலக்கணம் 2 · பெயர்ச்சொல்லை விவரிக்கும் -(으)ㄴ"
+      },
+      "image": "/images/chapter-15/source-pages/page-195.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "adjective-attributive--eun-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄴ",
+            "learnerEnglish": "Adjective modifier -(으)ㄴ",
+            "learnerTamil": "பெயர்ச்சொல்லை விவரிக்கும் -(으)ㄴ"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 195,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄴ’은 형용사에 붙어 그 형용사가 표현하는 상태가 뒤에 오는 명사의 현재 상태임을 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄴ’ is attached to adjectives to describe the current state of the noun that follows.",
+              "learnerTamil": "-(으)ㄴ என்பது உரிச்சொல்லுடன் சேர்ந்து, அதற்குப் பின் வரும் பெயர்ச்சொல்லின் தற்போதைய நிலை அல்லது பண்பை விவரிக்கிறது."
+            },
+            {
+              "korean": "받침 O + -은: 작다 → 작은",
+              "learnerEnglish": "A stem ending in a final consonant takes -은: 작다 → 작은.",
+              "learnerTamil": "받침 உள்ள வேருடன் -은 சேர்க்கவும்: 작다 → 작은."
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ + -ㄴ: 예쁘다 → 예쁜",
+              "learnerEnglish": "A vowel-ending stem or a stem ending in ㄹ takes -ㄴ: 예쁘다 → 예쁜.",
+              "learnerTamil": "உயிர் அல்லது ㄹ 받침ில் முடியும் வேருடன் -ㄴ சேர்க்கவும்: 예쁘다 → 예쁜."
+            },
+            {
+              "korean": "‘재미있다, 재미없다’, ‘맛있다, 맛없다’ 등의 형용사에는 ‘-는’을 붙인다.",
+              "sourceEnglish": "For adjectives such as 재미있다 (to be fun), 재미없다 (to be uninteresting), 맛있다 (to be delicious), and 맛없다 (to be not delicious), use -는.",
+              "learnerTamil": "재미있다, 재미없다, 맛있다, 맛없다 போன்ற சில உரிச்சொற்களுடன் -는 பயன்படுத்தப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "예: 재미있는 책, 맛있는 빵",
+              "learnerTamil": "எடுத்துக்காட்டு: சுவாரஸ்யமான புத்தகம், சுவையான ரொட்டி."
+            },
+            {
+              "korean": "예쁜 바지를 샀어요.",
+              "learnerTamil": "அழகான கால்சட்டையை வாங்கினேன்."
+            },
+            {
+              "korean": "따뜻한 잠바를 입어요.",
+              "learnerTamil": "சூடான ஜாக்கெட்டை அணிகிறேன்."
+            },
+            {
+              "korean": "책상 위에 작은 가방이 있어요.",
+              "learnerTamil": "மேசையின் மேல் சிறிய பை இருக்கிறது."
+            }
+          ]
+        },
+        {
+          "id": "adjective-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "-(으)ㄴ 연습",
+            "learnerEnglish": "Adjective-modifier practice",
+            "learnerTamil": "உரிச்சொல் வடிவப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 195,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/adjective-picture-exercises.webp",
+            "alt": "The printed word bank and picture-based adjective exercises on printed page 195.",
+            "width": 1200,
+            "height": 730
+          },
+          "activities": [
+            {
+              "id": "choose-adjective-completions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "dilova-description",
+                  "prompt": {
+                    "korean": "(1) __________ 사람이 딜로바 씨예요.",
+                    "learnerTamil": "(1) __________ நபர்தான் திலோவா."
+                  }
+                },
+                {
+                  "id": "favorite-color",
+                  "prompt": {
+                    "korean": "(2) 저는 __________ 색깔을 좋아해요.",
+                    "learnerTamil": "(2) எனக்கு __________ நிறம் பிடிக்கும்."
+                  }
+                },
+                {
+                  "id": "weather-preference",
+                  "prompt": {
+                    "korean": "(3) 저는 __________ 날씨를 안 좋아해요.",
+                    "learnerTamil": "(3) எனக்கு __________ வானிலை பிடிக்காது."
+                  }
+                },
+                {
+                  "id": "market-apple",
+                  "prompt": {
+                    "korean": "(4) 시장에서 __________ 사과를 샀어요.",
+                    "learnerTamil": "(4) சந்தையில் __________ ஆப்பிளை வாங்கினேன்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "맛있다"
+                },
+                {
+                  "korean": "밝다"
+                },
+                {
+                  "korean": "키가 크다"
+                },
+                {
+                  "korean": "춥다"
+                }
+              ],
+              "note": "The printed word bank and sentence blanks are preserved without choosing answers."
+            },
+            {
+              "id": "complete-adjective-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "kind-person-picture",
+                  "prompt": {
+                    "korean": "(1) __________ 사람이에요.",
+                    "learnerTamil": "(1) __________ நபர்."
+                  }
+                },
+                {
+                  "id": "food-picture",
+                  "prompt": {
+                    "korean": "(2) 어제 __________ 음식을 먹었어요.",
+                    "learnerTamil": "(2) நேற்று __________ உணவைச் சாப்பிட்டேன்."
+                  }
+                },
+                {
+                  "id": "slippers-picture",
+                  "prompt": {
+                    "korean": "(3) 어제 __________ 슬리퍼를 샀어요.",
+                    "learnerTamil": "(3) நேற்று __________ ஸ்லிப்பர்களை வாங்கினேன்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 커피숍에서 따뜻한 커피를 마셨어요."
+                }
+              ],
+              "note": "The first prompt has small, unclear lead-in print before its answer line; the exact printed page scan is retained above. No missing text or answers have been guessed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 196,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-15/source-pages/page-196.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "online-shopping-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 100,
+            "status": "unavailable",
+            "note": "Track 100 is printed on page 196, but the supplied PDF and repository contain no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/online-shopping-photo.webp",
+            "alt": "A person looks at clothing on an online shopping page.",
+            "width": 610,
+            "height": 500
+          },
+          "dialogue": [
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "딜로바 씨, 뭐 봐요?",
+                  "sourceEnglish": "What are you looking at, Dilova?",
+                  "learnerTamil": "திலோவா, என்ன பார்க்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "딜로바",
+              "lines": [
+                {
+                  "korean": "인터넷 쇼핑몰에서 옷을 봐요. 이번 주 일요일에 친구 결혼식이 있어서 옷을 사야 돼요.",
+                  "sourceEnglish": "I’m looking at clothes on an online shopping mall. I have to buy clothes because I have a friend’s wedding this Sunday.",
+                  "learnerTamil": "இணைய வணிக வளாகத்தில் ஆடைகளைப் பார்க்கிறேன். இந்த ஞாயிற்றுக்கிழமை நண்பரின் திருமணம் இருப்பதால் ஆடைகள் வாங்க வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "이 노란색 치마가 예쁘네요. 이 치마 어때요?",
+                  "sourceEnglish": "This yellow skirt is pretty. What do you think of this skirt?",
+                  "learnerTamil": "இந்த மஞ்சள் நிறப் பாவாடை அழகாக இருக்கிறது. இந்தப் பாவாடை எப்படி?"
+                }
+              ]
+            },
+            {
+              "speaker": "딜로바",
+              "lines": [
+                {
+                  "korean": "좀 짧아요. 저는 짧은 치마를 안 좋아해요.",
+                  "sourceEnglish": "It’s a bit short. I don’t like short skirts.",
+                  "learnerTamil": "கொஞ்சம் குட்டையாக இருக்கிறது. எனக்குக் குட்டையான பாவாடைகள் பிடிக்காது."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "그럼 이 파란색 원피스는 어때요?",
+                  "sourceEnglish": "Then how about this blue dress?",
+                  "learnerTamil": "அப்படியானால் இந்த நீல நிற உடை எப்படி?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shopping-conversation-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-shopping-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "why-buy-clothes",
+                  "prompt": {
+                    "korean": "① 딜로바 씨는 왜 옷을 사야 돼요?",
+                    "sourceEnglish": "Why does Dilova need to buy clothes?",
+                    "learnerTamil": "① திலோவா ஏன் ஆடைகள் வாங்க வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "likes-short-skirts",
+                  "prompt": {
+                    "korean": "② 딜로바 씨는 짧은 치마를 좋아해요?",
+                    "sourceEnglish": "Does Dilova like short skirts?",
+                    "learnerTamil": "② திலோவாவுக்குக் குட்டையான பாவாடைகள் பிடிக்குமா?"
+                  }
+                }
+              ],
+              "note": "Questions are preserved without adding answers."
+            }
+          ]
+        },
+        {
+          "id": "color-clothing-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/color-clothing-speaking.webp",
+            "alt": "Two colored T-shirts serve as prompts for a speaking activity about clothing and color.",
+            "width": 490,
+            "height": 390
+          },
+          "examples": [
+            {
+              "korean": "가: 이 노란색 티셔츠 어때요?"
+            },
+            {
+              "korean": "나: 색깔이 너무 밝아요. 저는 밝은 색깔을 안 좋아해요."
+            },
+            {
+              "korean": "가: 그럼 이 보라색 티셔츠는 어때요?"
+            },
+            {
+              "korean": "나: 예쁘네요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "use-color-clothing-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the supplied clothing and color cues to practice speaking.",
+                "learnerTamil": "கொடுக்கப்பட்ட ஆடை மற்றும் நிறக் குறிப்புகளைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "노란색 티셔츠 · 밝다 · 보라색 티셔츠"
+                },
+                {
+                  "korean": "까만색 잠바 · 어둡다 · 빨간색 잠바"
+                }
+              ],
+              "note": "The source includes a model dialogue and word cues; no extra responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "like-it-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현",
+            "sourceEnglish": "USEFUL EXPRESSION",
+            "learnerTamil": "பயனுள்ள சொற்றொடர்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 101,
+            "status": "unavailable",
+            "note": "Track 101 is printed beside the useful expression on page 196, but no playable recording was supplied."
+          },
+          "examples": [
+            {
+              "korean": "마음에 들어요.",
+              "sourceEnglish": "I like it.",
+              "learnerTamil": "எனக்குப் பிடித்திருக்கிறது."
+            },
+            {
+              "korean": "가: 이 잠바 어때요?",
+              "sourceEnglish": "How about this jacket?",
+              "learnerTamil": "அ: இந்த ஜாக்கெட் எப்படி?"
+            },
+            {
+              "korean": "나: 마음에 들어요.",
+              "sourceEnglish": "I like it.",
+              "learnerTamil": "ஆ: எனக்குப் பிடித்திருக்கிறது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 197,
+      "title": {
+        "korean": "문화와 정보 · 한국의 전통 의상",
+        "sourceEnglish": "CULTURE & INFORMATION · Korea’s Traditional Clothing",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரியாவின் பாரம்பரிய உடை"
+      },
+      "image": "/images/chapter-15/source-pages/page-197.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "traditional-hanbok-overview",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 전통 의상",
+            "sourceEnglish": "Korea’s Traditional Clothing",
+            "learnerTamil": "கொரியாவின் பாரம்பரிய உடை"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 197,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/hanbok-family.webp",
+            "alt": "A family wearing traditional Korean hanbok.",
+            "width": 520,
+            "height": 460
+          },
+          "paragraphs": [
+            {
+              "korean": "한복은 한국의 전통 의상입니다. 한복은 색상이 화려하며, 디자인이 우아하고 아름답습니다. 그래서 한국 사람들은 설날이나 결혼식과 같이 특별하고 중요한 날에는 전통 한복을 입습니다.",
+              "sourceEnglish": "‘Hanbok’ is the traditional clothing of Korea. Hanbok is colorful, and its design is elegant and beautiful. Therefore, Koreans wear traditional hanbok on special and important days, such as New Year’s Day or weddings.",
+              "learnerTamil": "ஹன்போக் கொரியாவின் பாரம்பரிய உடையாகும். அதன் நிறங்கள் பிரகாசமானவை; வடிவமைப்பு நேர்த்தியும் அழகும் கொண்டது. எனவே, புத்தாண்டு அல்லது திருமணம் போன்ற சிறப்பு மற்றும் முக்கியமான நாட்களில் கொரியர்கள் பாரம்பரிய ஹன்போக் அணிகிறார்கள்."
+            },
+            {
+              "korean": "남성 한복은 바지와 저고리, 조끼로 구성되고, 여성 한복은 치마와 저고리로 구성됩니다. 한복은 자연스러운 주름과 풍성한 실루엣으로 모든 체형의 사람들에게 어울린다는 장점이 있습니다.",
+              "sourceEnglish": "Men’s hanbok consists of pants, a jacket, and a vest, while women’s hanbok consists of a skirt and a jacket. Hanbok has the advantage of looking good on people of all body shapes due to its natural pleats and voluminous silhouette.",
+              "learnerTamil": "ஆண்களின் ஹன்போக் கால்சட்டை, ஜோகோரி மேலங்கி, மற்றும் மேல்சட்டை ஆகியவற்றைக் கொண்டது; பெண்களின் ஹன்போக் பாவாடை மற்றும் ஜோகோரி மேலங்கியைக் கொண்டது. இயல்பான மடிப்புகளும் விரிந்த தோற்றமும் இருப்பதால், எல்லா உடல் வடிவங்களுக்கும் ஹன்போக் பொருந்தும்."
+            }
+          ]
+        },
+        {
+          "id": "modernized-hanbok-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "생활한복과 한복의 변화",
+            "learnerEnglish": "Modernized hanbok and changing styles",
+            "learnerTamil": "வாழ்வியல் ஹன்போக்கும் மாறிவரும் வடிவங்களும்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 197,
+            "verification": "verified",
+            "note": "Continuation of the single culture passage on printed page 197; the second source photo is placed beside this continuation."
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/modernized-hanbok-couple.webp",
+            "alt": "A couple wearing modernized hanbok.",
+            "width": 380,
+            "height": 520
+          },
+          "paragraphs": [
+            {
+              "korean": "그러나 전통 한복은 평상복으로 입기에는 다소 불편한 점이 있어 요즘에는 전통 한복을 개량하여 만든 생활한복을 입는 사람들이 많아지고 있습니다. 생활한복은 전통 한복보다 디자인이 단순하고 실용적이어서 언제나 편하게 입을 수 있습니다. 이러한 한복의 변화는 한복의 대중화에 기여하였습니다.",
+              "sourceEnglish": "However, traditional hanbok can be somewhat uncomfortable to wear as everyday clothing. That’s why in recent times more people have been wearing modified hanbok, called saenghwal hanbok (modernized hanbok), which is simpler in design and more practical. As it is more comfortable to wear at any time, this change in hanbok has contributed to its popularization.",
+              "learnerTamil": "ஆனால் அன்றாட உடையாக அணிவதற்கு பாரம்பரிய ஹன்போக் சற்றே சிரமமாக இருக்கலாம். அதனால் சமீப காலங்களில் எளிமையான வடிவமும் நடைமுறைக்கு ஏற்ற தன்மையும் கொண்ட, மாற்றியமைக்கப்பட்ட வாழ்வியல் ஹன்போக்கை அதிகமானோர் அணிகிறார்கள். எப்போது வேண்டுமானாலும் வசதியாக அணியக்கூடிய இந்த மாற்றம் ஹன்போக்கின் பரவலுக்கு உதவியுள்ளது."
+            },
+            {
+              "korean": "한복은 입는 사람의 연령이나 역할 등에 따라 색깔과 디자인이 조금 다릅니다. 결혼식에서 신랑의 어머니는 보통 푸른색 계통의 점잖은 한복을 입고, 신부의 어머니는 분홍색 계통의 단아한 한복을 입습니다.",
+              "sourceEnglish": "The color and design of hanbok vary slightly depending on the wearer’s age and role. For example, at a wedding, the groom’s mother usually wears a decorous hanbok in blue tones, while the bride’s mother wears a modest hanbok in pink tones.",
+              "learnerTamil": "அணிபவரின் வயது அல்லது பங்கிற்கு ஏற்ப ஹன்போக்கின் நிறமும் வடிவமும் சிறிது மாறுபடும். திருமணத்தில் மணமகனின் தாய் பொதுவாக நீல நிறத் தொனியிலான கம்பீரமான ஹன்போக்கையும், மணமகளின் தாய் இளஞ்சிவப்பு நிறத் தொனியிலான எளிமையான ஹன்போக்கையும் அணிவார்."
+            },
+            {
+              "korean": "최근 들어서는 한복 페스티벌이나 한복 패션쇼 등을 통해 한복의 아름다움을 세계적으로 널리 알리려는 노력이 이어지고 있습니다.",
+              "sourceEnglish": "Recently efforts have been made to promote the beauty of hanbok globally through hanbok festivals and hanbok fashion shows.",
+              "learnerTamil": "சமீப காலமாக, ஹன்போக் விழாக்கள் மற்றும் ஹன்போக் பேஷன் நிகழ்ச்சிகள் மூலம் ஹன்போக்கின் அழகை உலகம் முழுவதும் அறிமுகப்படுத்தும் முயற்சிகள் தொடர்கின்றன."
+            }
+          ]
+        },
+        {
+          "id": "clothing-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 197,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "옷차림에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about clothing.",
+              "learnerTamil": "ஆடை அணிவதைப் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "물건의 색깔을 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about the color of objects.",
+              "learnerTamil": "பொருட்களின் நிறத்தைப் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "사물의 상태나 특징을 표현할 수 있다.",
+              "sourceEnglish": "I can describe the state or characteristics of things.",
+              "learnerTamil": "பொருட்களின் நிலை அல்லது பண்புகளை விவரிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 198,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-15/source-pages/page-198.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 198,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/reading-questions.webp",
+            "alt": "The four unmarked clothing illustrations used for reading question 1 on printed page 198.",
+            "width": 1140,
+            "height": 200
+          },
+          "activities": [
+            {
+              "id": "reading-picture-identification",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "1. 다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "1. கீழ்க்கண்ட உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "which-picture-t-shirt",
+                  "prompt": {
+                    "korean": "티셔츠입니다.",
+                    "learnerTamil": "டி-ஷர்ட்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-correct-underlined-part",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "2. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerTamil": "2. கீழ்க்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "underlined-adjective-sentence",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "맛있는 빵을 먹었어요.",
+                        "learnerTamil": "சுவையான ரொட்டியைச் சாப்பிட்டேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "예쁜 원피스를 살 거예요.",
+                        "learnerTamil": "அழகான உடையை வாங்கப் போகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "더운 날씨를 안 좋아해요.",
+                        "learnerTamil": "சூடான வானிலை எனக்குப் பிடிக்காது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "머리가 짧은 사람이 제 친구예요.",
+                        "learnerTamil": "குறுகிய தலைமுடியுள்ளவர் என் நண்பர்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-fill-in-blanks",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "[3–4] வெற்றிடத்தில் வருவதற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hot-weather-shorts",
+                  "prompt": {
+                    "korean": "3. 어제 날씨가 아주 더웠어요. 그래서 짧은 바지를 __________.",
+                    "learnerTamil": "3. நேற்று வானிலை மிகவும் சூடாக இருந்தது. அதனால் குறுகிய கால்சட்டையை __________."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "입었어요.",
+                        "learnerTamil": "அணிந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "버렸어요.",
+                        "learnerTamil": "எறிந்தேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "정리했어요.",
+                        "learnerTamil": "ஒழுங்குபடுத்தினேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "교환했어요.",
+                        "learnerTamil": "மாற்றினேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "family-photo-cap",
+                  "prompt": {
+                    "korean": "4. 제 가족사진이에요. 동생은 키가 작고 모자를 __________.",
+                    "learnerTamil": "4. இது என் குடும்பப் படம். என் தம்பி/தங்கை உயரம் குறைவாகவும் தொப்பி __________."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "입고 있어요.",
+                        "learnerTamil": "அணிந்திருக்கிறார் (ஆடை)."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "타고 있어요.",
+                        "learnerTamil": "சவாரி செய்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "신고 있어요.",
+                        "learnerTamil": "அணிந்திருக்கிறார் (காலணி)."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "쓰고 있어요.",
+                        "learnerTamil": "அணிந்திருக்கிறார் (தலையில்)."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-hanbok-comprehension",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerTamil": "5. கீழுள்ள உரையை வாசித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hanbok-reading-passage",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한복은 한국의 전통 의상으로 색상이 화려하고 디자인이 아름답습니다. 한국 사람들은 설날이나 결혼식과 같이 특별하고 중요한 날에 한복을 입습니다. 최근에는 전통 한복을 개량하여 만든 생활한복이 인기를 끌고 있습니다. 생활한복은 디자인이 단순하고 실용적이어서 일상생활에서도 편하게 입을 수 있습니다.",
+                      "learnerTamil": "ஹன்போக் கொரியாவின் பாரம்பரிய உடை; அதன் நிறங்கள் பிரகாசமாகவும் வடிவமைப்பு அழகாகவும் உள்ளது. கொரியர்கள் புத்தாண்டு அல்லது திருமணம் போன்ற சிறப்பு நாட்களில் ஹன்போக் அணிகிறார்கள். சமீபத்தில், மாற்றியமைக்கப்பட்ட பாரம்பரிய ஹன்போக்கான வாழ்வியல் ஹன்போக் பிரபலமாகி வருகிறது. அதன் வடிவமைப்பு எளிமையாகவும் நடைமுறைக்கு ஏற்றதாகவும் இருப்பதால் அன்றாட வாழ்விலும் வசதியாக அணியலாம்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "생활한복은 화려하고 디자인이 아름답습니다.",
+                        "learnerTamil": "வாழ்வியல் ஹன்போக் பிரகாசமான நிறங்களுடனும் அழகான வடிவமைப்புடனும் உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "최근에 한국 사람들이 전통 한복을 많이 입습니다.",
+                        "learnerTamil": "சமீபத்தில் கொரியர்கள் பாரம்பரிய ஹன்போக்கை அதிகமாக அணிகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "생활한복은 일상생활에서 편하게 입을 수 있습니다.",
+                        "learnerTamil": "வாழ்வியல் ஹன்போக்கை அன்றாட வாழ்வில் வசதியாக அணியலாம்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "한국의 전통 의상은 색상이 단순하여 인기가 많습니다.",
+                        "learnerTamil": "கொரியாவின் பாரம்பரிய உடை எளிய நிறங்களால் பிரபலமாக உள்ளது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five reading questions and their printed choices are left unanswered; the supplied PDF has no answer key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 199,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-15/source-pages/page-199.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 199,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 102,
+            "status": "unavailable",
+            "note": "Track 102 is printed on page 199, but neither the supplied PDF nor the repository contains a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-15/conversation/listening-questions.webp",
+            "alt": "The four unmarked shoe pictures used as choices for listening question 1 on printed page 199.",
+            "width": 1160,
+            "height": 180
+          },
+          "activities": [
+            {
+              "id": "listening-picture-identification",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "1. கேட்டு, கேட்ட உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-shoe-picture",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerTamil": "[2–3] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-cap-question",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 모자를 써요.",
+                        "learnerTamil": "ஆம், தொப்பி அணிகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 모자가 있어요.",
+                        "learnerTamil": "ஆம், தொப்பி இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 모자가 많아요.",
+                        "learnerTamil": "இல்லை, தொப்பிகள் நிறைய உள்ளன."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 모자가 노란색이에요.",
+                        "learnerTamil": "இல்லை, தொப்பி மஞ்சள் நிறம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-shoes-question",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 구두가 비싸요.",
+                        "learnerTamil": "ஆம், முறைசார் காலணிகள் விலை உயர்ந்தவை."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 구두가 무거워요.",
+                        "learnerTamil": "ஆம், முறைசார் காலணிகள் கனமாக உள்ளன."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 구두가 조금 커요.",
+                        "learnerTamil": "இல்லை, முறைசார் காலணிகள் சற்றுப் பெரியவை."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 구두를 신고 있어요.",
+                        "learnerTamil": "இல்லை, முறைசார் காலணிகளை அணிந்திருக்கிறேன்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "4. 두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerTamil": "4. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "날씨",
+                        "learnerTamil": "வானிலை"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "요일",
+                        "learnerTamil": "வாரநாள்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "취미",
+                        "learnerTamil": "பொழுதுபோக்கு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "색깔",
+                        "learnerTamil": "நிறம்"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-next-line",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerTamil": "5. கேட்டு, தொடர்ந்து வருவதற்கு மிகவும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-next-line-question",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "어제 바지를 샀어요.",
+                        "learnerTamil": "நேற்று கால்சட்டை வாங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "잠바를 입고 있어요.",
+                        "learnerTamil": "ஜாக்கெட் அணிந்திருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "이 원피스는 좀 작아요.",
+                        "learnerTamil": "இந்த உடை சற்றுச் சிறியது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "파란색 운동화를 좋아해요.",
+                        "learnerTamil": "நீல நிற விளையாட்டுக் காலணிகள் பிடிக்கும்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "paragraphs": [
+            {
+              "korean": "듣기지문",
+              "learnerEnglish": "Printed listening script",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "1. 남: 이 초록색 운동화는 어때요?"
+            },
+            {
+              "korean": "여: 좋아요. 색깔이 예쁘네요."
+            },
+            {
+              "korean": "2. 남: 모자가 빨간색이에요?"
+            },
+            {
+              "korean": "3. 여: 구두가 작아요?"
+            },
+            {
+              "korean": "4. 여: 노란색을 좋아해요? 남: 아니요, 파란색을 좋아해요."
+            },
+            {
+              "korean": "5. 남: 유수프 씨는 무슨 옷을 입고 있어요?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "chapter": 18,
+  "slug": "chapter-18",
+  "title": "취미",
+  "englishTitle": "Hobbies",
+  "description": "Talk about hobbies and favorite sports, and suggest doing activities together with -는 것 and -(으)ㄹ까요?.",
+  "heroImage": "/images/chapter-18/hero-hobbies.webp",
+  "categoryDescriptions": {
+    "Indoor Hobbies": "Hobby activities done indoors, as grouped on printed page 221.",
+    "Outdoor Hobbies": "Outdoor leisure activities listed on printed page 221.",
+    "Sports: 하다": "Sports the textbook groups with 하다 (to do).",
+    "Sports: 치다": "Sports the textbook groups with 치다 (to hit/play).",
+    "Sports: 타다": "Sports and transport activities the textbook groups with 타다 (to ride).",
+    "Related Words": "Related expressions printed with the hobby and sports vocabulary."
+  },
+  "practicePattern": {
+    "korean": "취미가 뭐예요? — 저는 책을 읽는 것을 좋아해요.",
+    "romanization": "Chwimiga mwoyeyo? — Jeoneun chaegeul ingneun geoseul joahaeyo.",
+    "tamilMeaning": "உங்கள் பொழுதுபோக்கு என்ன? — எனக்குப் புத்தகம் வாசிப்பது பிடிக்கும்.",
+    "englishMeaning": "What is your hobby? — I like reading books.",
+    "note": "The question is modeled in the source conversation and the reply follows the printed -는 것 speaking example on page 222."
+  },
+  "grammarLessons": [
+    {
+      "id": "nominalizing--neun-geot",
+      "koreanPattern": "-는 것",
+      "tamilTitle": "வினைச்சொல்லை பெயர்ச்சொல் போலப் பயன்படுத்தும் -는 것",
+      "beginnerSummaryTamil": "வினைச்சொல்லுடன் -는 것 சேர்த்து, அந்தச் செயலைப் பெயர்ச்சொல் போலப் பேசலாம். “செய்வது” என்று பொருள் கொள்ளலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அடிவேருடன் -는 것 சேர்க்கவும்",
+          "formula": "வினைச்சொல் அடிவேர் + -는 것",
+          "explanationTamil": "செயலைப் பெயர்ச்சொல் சொற்றொடராக மாற்றுகிறது. எடுத்துக்காட்டு: 듣다 → 듣는 것; 만들다 → 만드는 것."
+        },
+        {
+          "titleTamil": "பொருள் குறிக்கும் உருபு பல நேரங்களில் விடப்படும்",
+          "formula": "… 듣는 것(을) 좋아하다 → … 듣는 것 좋아하다",
+          "explanationTamil": "செயப்படுபொருள் வினையுடன் சேரும் போது, அதற்குரிய 을/를 பொதுவாக விடப்படலாம்; மூலத்தில் “영화 보는 거 좋아해요” என்று உதாரணம் உள்ளது."
+        },
+        {
+          "titleTamil": "பேச்சுவழக்குச் சுருக்கங்களை அறிந்துகொள்ளுங்கள்",
+          "formula": "-는 것이 → -는 게 · -는 것을 → -는 걸 · -는 것이에요 → -는 거예요",
+          "explanationTamil": "மூலப் பாடம் இந்த மூன்று சுருக்க வடிவங்களையும் காட்டுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "칼로 쓰는 음악 듣는 것을 좋아해요.",
+          "romanization": "Kallo sseuneun eumak deutneun geoseul joahaeyo.",
+          "tamilMeaning": "இசை கேட்பது எனக்குப் பிடிக்கும்.",
+          "source": "textbook",
+          "sourcePage": 222
+        },
+        {
+          "korean": "옷을 다리는 것이 너무 어려워요.",
+          "romanization": "Oseul darineun geosi neomu eoryeowoyo.",
+          "tamilMeaning": "துணிகளை அயர்ன் செய்வது மிகவும் கடினம்.",
+          "source": "textbook",
+          "sourcePage": 222
+        },
+        {
+          "korean": "저는 한국 음식을 만드는 것이 재미있어요.",
+          "romanization": "Jeoneun hanguk eumsigeul mandeuneun geosi jaemiisseoyo.",
+          "tamilMeaning": "கொரிய உணவு செய்வது எனக்கு சுவாரஸ்யமாக இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 222
+        },
+        {
+          "korean": "저는 친구하고 여행하는 게 좋아요.",
+          "romanization": "Jeoneun chinguhago yeohaenghaneun ge joayo.",
+          "tamilMeaning": "நண்பருடன் பயணம் செய்வது எனக்குப் பிடிக்கும்.",
+          "source": "textbook",
+          "sourcePage": 222
+        },
+        {
+          "korean": "영화 보는 거 좋아해요.",
+          "romanization": "Yeonghwa boneun geo joahaeyo.",
+          "tamilMeaning": "திரைப்படம் பார்ப்பது எனக்குப் பிடிக்கும்.",
+          "source": "textbook",
+          "sourcePage": 222
+        }
+      ],
+      "tipTamil": "தொடர்புடைய உதாரணத்தில் முதல் சொற்றொடர் “칼로 쓰는” என மூலத்தில் அச்சிடப்பட்டுள்ளது; அதை மாற்றாமல் இங்கே அப்படியே வைத்துள்ளோம். மூலப் பக்க ஸ்கேன் சரிபார்ப்பிற்காக சேர்க்கப்பட்டுள்ளது.",
+      "sourcePages": [
+        222
+      ]
+    },
+    {
+      "id": "suggestion--eulkkayo",
+      "koreanPattern": "-(으)ㄹ까요?",
+      "tamilTitle": "முன்மொழிவு அல்லது கருத்துக் கேள்விக்கான -(으)ㄹ까요?",
+      "beginnerSummaryTamil": "சேர்ந்து ஏதாவது செய்ய முன்மொழியும்போதும், எதிராளியின் கருத்தைக் கேட்கும்போதும் வினைச்சொல்லுடன் -(으)ㄹ까요? சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து இருந்தால் -을까요? சேர்க்கவும்",
+          "formula": "받침 உள்ள வினைவேர் + -을까요?",
+          "explanationTamil": "먹다 → 먹을까요? என்று மூலத்தில் கொடுக்கப்பட்டுள்ளது."
+        },
+        {
+          "titleTamil": "மெய்யெழுத்து இல்லாவிட்டாலும் இறுதி ㄹ இருந்தாலும் -ㄹ까요? சேர்க்கவும்",
+          "formula": "받침이 없거나 받침 ㄹ + -ㄹ까요?",
+          "explanationTamil": "가다 → 갈까요?, 만들다 → 만들까요? என்று மூலத்தில் கொடுக்கப்பட்டுள்ளது."
+        },
+        {
+          "titleTamil": "-아요/어요 வடிவமும் முன்மொழிய பயன்படும்",
+          "formula": "우리 같이 저녁을 먹어요.",
+          "explanationTamil": "ஒன்றாகச் செயல்பட முன்மொழியவும், முன்மொழிவை ஏற்கவும் இந்த வடிவத்தைப் பயன்படுத்தலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "내일 같이 점심 먹을까요?",
+          "romanization": "Naeil gachi jeomsim meogeulkkayo?",
+          "tamilMeaning": "நாளை சேர்ந்து மதிய உணவு சாப்பிடலாமா?",
+          "source": "textbook",
+          "sourcePage": 225
+        },
+        {
+          "korean": "우리 주말에 뭐 할까요?",
+          "romanization": "Uri jumare mwo halkkayo?",
+          "tamilMeaning": "இந்த வார இறுதியில் நாம் என்ன செய்யலாம்?",
+          "source": "textbook",
+          "sourcePage": 225
+        },
+        {
+          "korean": "같이 저녁을 만들까요? — 네, 좋아요.",
+          "romanization": "Gachi jeonyeogeul mandeulkkayo? — Ne, joayo.",
+          "tamilMeaning": "சேர்ந்து இரவு உணவு செய்யலாமா? — சரி, நல்லது.",
+          "source": "textbook",
+          "sourcePage": 225
+        },
+        {
+          "korean": "우리 같이 저녁을 먹어요.",
+          "romanization": "Uri gachi jeonyeogeul meogeoyo.",
+          "tamilMeaning": "நாம் சேர்ந்து இரவு உணவு சாப்பிடுவோம்.",
+          "source": "textbook",
+          "sourcePage": 225
+        }
+      ],
+      "tipTamil": "-(으)ㄹ까요? மூலம் முன்மொழிவையோ கருத்துக் கேள்வியையோ சொல்லலாம். -아요/어요 வடிவமும் சேர்ந்து ஏதாவது செய்வதை முன்மொழிய அல்லது ஏற்க உதவும்.",
+      "sourcePages": [
+        225
+      ]
+    }
+  ],
+  "source": {
+    "file": "18.pdf (user-provided source)",
+    "pages": "Printed pages 220–229",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 220–229. The chapter vocabulary, -는 것, -(으)ㄹ까요?, conversations, pronunciation, sports prompts, useful expression, Korea leisure-activities passage and chart, self-assessment, reading and listening questions, and the printed listening script are represented. Source activities remain unanswered; Tamil translations and guided-practice examples are learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229
+    ],
+    "limitations": [
+      "The PDF references audio tracks 113, 114, 115, 116, and 117, but no playable recordings were supplied and no matching audio files exist in the repository. They are marked unavailable; browser-generated speech is not presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture prompts, grammar practice, reading, listening, and self-assessment responses are not filled in.",
+      "Tamil translations, romanization, and examples marked guided-practice are supplementary learner support; printed English vocabulary glosses and dialogue translations remain identified as source text.",
+      "The leisure-activities passage and chart cite a 2023 survey. Their statistics are transcribed as printed and have not been independently updated.",
+      "The first printed -는 것 example is preserved verbatim as shown in the page scan, including its unusual wording."
+    ]
+  },
+  "categories": [
+    "Indoor Hobbies",
+    "Outdoor Hobbies",
+    "Sports: 하다",
+    "Sports: 치다",
+    "Sports: 타다",
+    "Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch18-v001",
+      "chapter": 18,
+      "korean": "독서하다",
+      "romanization": "dokseohada",
+      "tamilMeaning": "புத்தகம் வாசித்தல்",
+      "englishMeaning": "to read(books)",
+      "sourceEnglish": "to read(books)",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/read-books.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 책을 읽는 것을 좋아해요.",
+        "romanization": "Jeoneun chaegeul ingneun geoseul joahaeyo.",
+        "tamilMeaning": "எனக்குப் புத்தகம் வாசிப்பது பிடிக்கும்.",
+        "englishMeaning": "I like reading books.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v002",
+      "chapter": 18,
+      "korean": "외국어를 배우다",
+      "romanization": "oegugeoreul baeuda",
+      "tamilMeaning": "வெளிநாட்டு மொழியைக் கற்றல்",
+      "englishMeaning": "to learn a foreign language",
+      "sourceEnglish": "to learn a foreign language",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/learn-language.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "외국어를 배워요.",
+        "romanization": "Oegugeoreul baewoyo.",
+        "tamilMeaning": "வெளிநாட்டு மொழியைக் கற்கிறேன்.",
+        "englishMeaning": "I learn a foreign language.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v003",
+      "chapter": 18,
+      "korean": "음악을 듣다",
+      "romanization": "eumageul deutda",
+      "tamilMeaning": "இசை கேட்பது",
+      "englishMeaning": "to listen to music",
+      "sourceEnglish": "to listen to music",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/listen-music.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "칼로 쓰는 음악 듣는 것을 좋아해요.",
+        "romanization": "Kallo sseuneun eumak deutneun geoseul joahaeyo.",
+        "tamilMeaning": "இசை கேட்பது எனக்குப் பிடிக்கும்.",
+        "englishMeaning": "I like listening to music.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v004",
+      "chapter": 18,
+      "korean": "노래하다",
+      "romanization": "noraehada",
+      "tamilMeaning": "பாடுதல்",
+      "englishMeaning": "to sing",
+      "sourceEnglish": "to sing",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/sing.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 노래하는 것을 좋아해요.",
+        "romanization": "Jeoneun noraehaneun geoseul joahaeyo.",
+        "tamilMeaning": "எனக்குப் பாடுவது பிடிக்கும்.",
+        "englishMeaning": "I like singing.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v005",
+      "chapter": 18,
+      "korean": "영화를 보다",
+      "romanization": "yeonghwareul boda",
+      "tamilMeaning": "திரைப்படம் பார்ப்பது",
+      "englishMeaning": "to watch movies",
+      "sourceEnglish": "to watch movies",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/watch-movies.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 영화 보는 것을 좋아해서 영화관에 자주 가요.",
+        "romanization": "Jeoneun yeonghwa boneun geoseul joahaeseo yeonghwagwane jaju gayo.",
+        "tamilMeaning": "திரைப்படம் பார்ப்பது பிடிப்பதால் நான் அடிக்கடி திரையரங்கிற்குச் செல்கிறேன்.",
+        "englishMeaning": "I like watching movies, so I often go to the cinema.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v006",
+      "chapter": 18,
+      "korean": "그림을 그리다",
+      "romanization": "geurimeul geurida",
+      "tamilMeaning": "ஓவியம் வரைவது",
+      "englishMeaning": "to draw",
+      "sourceEnglish": "to draw",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/draw.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 있을 때 그림을 그려요.",
+        "romanization": "Sigani isseul ttae geurimeul geuryeoyo.",
+        "tamilMeaning": "நேரம் கிடைக்கும் போது ஓவியம் வரைகிறேன்.",
+        "englishMeaning": "I draw when I have time.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v007",
+      "chapter": 18,
+      "korean": "기타를 치다",
+      "romanization": "gitareul chida",
+      "tamilMeaning": "கிட்டார் வாசித்தல்",
+      "englishMeaning": "to play the guitar",
+      "sourceEnglish": "to play the guitar",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/play-guitar.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 기타 치는 것을 좋아해요.",
+        "romanization": "Jeoneun gita chineun geoseul joahaeyo.",
+        "tamilMeaning": "எனக்குக் கிட்டார் வாசிப்பது பிடிக்கும்.",
+        "englishMeaning": "I like playing the guitar.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v008",
+      "chapter": 18,
+      "korean": "피아노를 치다",
+      "romanization": "pianoreul chida",
+      "tamilMeaning": "பியானோ வாசித்தல்",
+      "englishMeaning": "to play the piano",
+      "sourceEnglish": "to play the piano",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/play-piano.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 시간이 있을 때 주로 피아노를 쳐요.",
+        "romanization": "Jeoneun sigani isseul ttae juro pianoreul chyeoyo.",
+        "tamilMeaning": "நேரம் கிடைக்கும் போது நான் முக்கியமாகப் பியானோ வாசிப்பேன்.",
+        "englishMeaning": "I mainly play the piano when I have time.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v009",
+      "chapter": 18,
+      "korean": "춤을 추다",
+      "romanization": "chumeul chuda",
+      "tamilMeaning": "நடனமாடுதல்",
+      "englishMeaning": "to dance",
+      "sourceEnglish": "to dance",
+      "category": "Indoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/dance.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "춤을 추는 것을 좋아해요.",
+        "romanization": "Chumeul chuneun geoseul joahaeyo.",
+        "tamilMeaning": "எனக்கு நடனமாடுவது பிடிக்கும்.",
+        "englishMeaning": "I like dancing.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "indoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v010",
+      "chapter": 18,
+      "korean": "낚시하다",
+      "romanization": "naksihada",
+      "tamilMeaning": "மீன்பிடித்தல்",
+      "englishMeaning": "to fish",
+      "sourceEnglish": "to fish",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/fishing.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 있을 때 낚시해요.",
+        "romanization": "Sigani isseul ttae naksihaeyo.",
+        "tamilMeaning": "நேரம் கிடைக்கும் போது மீன்பிடிக்கிறேன்.",
+        "englishMeaning": "I go fishing when I have time.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v011",
+      "chapter": 18,
+      "korean": "여행하다",
+      "romanization": "yeohaenghada",
+      "tamilMeaning": "பயணம் செய்தல்",
+      "englishMeaning": "to travel",
+      "sourceEnglish": "to travel",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/travel.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 친구하고 여행하는 게 좋아요.",
+        "romanization": "Jeoneun chinguhago yeohaenghaneun ge joayo.",
+        "tamilMeaning": "நண்பருடன் பயணம் செய்வது எனக்குப் பிடிக்கும்.",
+        "englishMeaning": "I like travelling with a friend.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v012",
+      "chapter": 18,
+      "korean": "등산하다",
+      "romanization": "deungsanhada",
+      "tamilMeaning": "மலை ஏறுதல்",
+      "englishMeaning": "to hike",
+      "sourceEnglish": "to hike",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/hiking.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 취미는 등산이에요.",
+        "romanization": "Je chwimineun deungsanieyo.",
+        "tamilMeaning": "என் பொழுதுபோக்கு மலை ஏறுவது.",
+        "englishMeaning": "My hobby is hiking.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v013",
+      "chapter": 18,
+      "korean": "사진을 찍다",
+      "romanization": "sajineul jjikda",
+      "tamilMeaning": "புகைப்படம் எடுத்தல்",
+      "englishMeaning": "to take photos",
+      "sourceEnglish": "to take photos",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/take-photos.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 사진 찍는 것을 좋아해요.",
+        "romanization": "Jeoneun sajin jjinneun geoseul joahaeyo.",
+        "tamilMeaning": "எனக்குப் புகைப்படம் எடுப்பது பிடிக்கும்.",
+        "englishMeaning": "I like taking photos.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v014",
+      "chapter": 18,
+      "korean": "운동 경기를 보다",
+      "romanization": "undong gyeonggireul boda",
+      "tamilMeaning": "விளையாட்டுப் போட்டியைப் பார்ப்பது",
+      "englishMeaning": "to watch sports",
+      "sourceEnglish": "to watch sports",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/watch-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 있을 때 운동 경기를 봐요.",
+        "romanization": "Sigani isseul ttae undong gyeonggireul bwayo.",
+        "tamilMeaning": "நேரம் கிடைக்கும் போது விளையாட்டுப் போட்டியைப் பார்ப்பேன்.",
+        "englishMeaning": "I watch sports when I have time.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v015",
+      "chapter": 18,
+      "korean": "콘서트를 보다",
+      "romanization": "konseoteureul boda",
+      "tamilMeaning": "இசை நிகழ்ச்சிக்குச் செல்வது",
+      "englishMeaning": "to go to concerts",
+      "sourceEnglish": "to go to concerts",
+      "category": "Outdoor Hobbies",
+      "image": "/images/chapter-18/vocabulary/concerts.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 콘서트를 봤어요.",
+        "romanization": "Jeoneun konseoteureul bwasseoyo.",
+        "tamilMeaning": "நான் இசை நிகழ்ச்சிக்குச் சென்றேன்.",
+        "englishMeaning": "I went to a concert.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "hobbies",
+        "outdoors"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v016",
+      "chapter": 18,
+      "korean": "힘들다",
+      "romanization": "himdeulda",
+      "tamilMeaning": "கடினமாக இருத்தல்",
+      "englishMeaning": "to be difficult",
+      "sourceEnglish": "to be difficult",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/difficult.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "외국어 공부가 힘들어요?",
+        "romanization": "Oegugeo gongbuga himdeureoyo?",
+        "tamilMeaning": "வெளிநாட்டு மொழிப் படிப்பு கடினமாக இருக்கிறதா?",
+        "englishMeaning": "Is studying a foreign language difficult?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v017",
+      "chapter": 18,
+      "korean": "살다",
+      "romanization": "salda",
+      "tamilMeaning": "வாழ்தல்",
+      "englishMeaning": "to live",
+      "sourceEnglish": "to live",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/live.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왜 기숙사에 살아요?",
+        "romanization": "Wae gisuksa-e sarayo?",
+        "tamilMeaning": "ஏன் விடுதியில் வாழ்கிறீர்கள்?",
+        "englishMeaning": "Why do you live in the dormitory?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v018",
+      "chapter": 18,
+      "korean": "자주",
+      "romanization": "jaju",
+      "tamilMeaning": "அடிக்கடி",
+      "englishMeaning": "often",
+      "sourceEnglish": "often",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/often.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 영화 보는 것을 좋아해서 영화관에 자주 가요.",
+        "romanization": "Jeoneun yeonghwa boneun geoseul joahaeseo yeonghwagwane jaju gayo.",
+        "tamilMeaning": "திரைப்படம் பார்ப்பது பிடிப்பதால் நான் அடிக்கடி திரையரங்கிற்குச் செல்கிறேன்.",
+        "englishMeaning": "I like watching movies, so I often go to the cinema.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v019",
+      "chapter": 18,
+      "korean": "인터넷",
+      "romanization": "inteonet",
+      "tamilMeaning": "இணையம்",
+      "englishMeaning": "internet",
+      "sourceEnglish": "internet",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/internet.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 보통 집에서 인터넷으로 영화를 봐요.",
+        "romanization": "Jeoneun botong jibeseo inteoneteuro yeonghwareul bwayo.",
+        "tamilMeaning": "நான் வழக்கமாக வீட்டில் இணையத்தில் திரைப்படம் பார்ப்பேன்.",
+        "englishMeaning": "I usually watch movies at home on the internet.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v020",
+      "chapter": 18,
+      "korean": "주로",
+      "romanization": "juro",
+      "tamilMeaning": "முக்கியமாக",
+      "englishMeaning": "mainly",
+      "sourceEnglish": "mainly",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/mainly.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 시간이 있을 때 주로 피아노를 쳐요.",
+        "romanization": "Jeoneun sigani isseul ttae juro pianoreul chyeoyo.",
+        "tamilMeaning": "நேரம் கிடைக்கும் போது நான் முக்கியமாகப் பியானோ வாசிப்பேன்.",
+        "englishMeaning": "I mainly play the piano when I have time.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 221
+    },
+    {
+      "id": "ch18-v021",
+      "chapter": 18,
+      "korean": "축구",
+      "romanization": "chukgu",
+      "tamilMeaning": "கால்பந்து",
+      "englishMeaning": "soccer",
+      "sourceEnglish": "soccer",
+      "category": "Sports: 하다",
+      "image": "/images/chapter-18/vocabulary/soccer.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 축구를 좋아해요.",
+        "romanization": "Jeoneun chukgureul joahaeyo.",
+        "tamilMeaning": "எனக்குக் கால்பந்து பிடிக்கும்.",
+        "englishMeaning": "I like soccer.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "hada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v022",
+      "chapter": 18,
+      "korean": "농구",
+      "romanization": "nonggu",
+      "tamilMeaning": "கூடைப்பந்து",
+      "englishMeaning": "basketball",
+      "sourceEnglish": "basketball",
+      "category": "Sports: 하다",
+      "image": "/images/chapter-18/vocabulary/basketball.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 농구를 해요.",
+        "romanization": "Jeoneun nonggureul haeyo.",
+        "tamilMeaning": "நான் கூடைப்பந்து விளையாடுகிறேன்.",
+        "englishMeaning": "I play basketball.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "hada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v023",
+      "chapter": 18,
+      "korean": "야구",
+      "romanization": "yagu",
+      "tamilMeaning": "பேஸ்பால்",
+      "englishMeaning": "baseball",
+      "sourceEnglish": "baseball",
+      "category": "Sports: 하다",
+      "image": "/images/chapter-18/vocabulary/baseball.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 야구를 해요.",
+        "romanization": "Jeoneun yagureul haeyo.",
+        "tamilMeaning": "நான் பேஸ்பால் விளையாடுகிறேன்.",
+        "englishMeaning": "I play baseball.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "hada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v024",
+      "chapter": 18,
+      "korean": "수영",
+      "romanization": "suyeong",
+      "tamilMeaning": "நீச்சல்",
+      "englishMeaning": "swimming",
+      "sourceEnglish": "swimming",
+      "category": "Sports: 하다",
+      "image": "/images/chapter-18/vocabulary/swimming.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 수영을 해요.",
+        "romanization": "Jeoneun suyeongeul haeyo.",
+        "tamilMeaning": "நான் நீந்துகிறேன்.",
+        "englishMeaning": "I swim.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "hada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v025",
+      "chapter": 18,
+      "korean": "조깅",
+      "romanization": "joging",
+      "tamilMeaning": "மெதுவோட்டம்",
+      "englishMeaning": "jogging",
+      "sourceEnglish": "jogging",
+      "category": "Sports: 하다",
+      "image": "/images/chapter-18/vocabulary/jogging.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 아침에 조깅을 해요.",
+        "romanization": "Jeoneun achime jogingeul haeyo.",
+        "tamilMeaning": "நான் காலையில் மெதுவோட்டம் செய்கிறேன்.",
+        "englishMeaning": "I go jogging in the morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "hada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v026",
+      "chapter": 18,
+      "korean": "테니스",
+      "romanization": "teniseu",
+      "tamilMeaning": "டென்னிஸ்",
+      "englishMeaning": "tennis",
+      "sourceEnglish": "tennis",
+      "category": "Sports: 치다",
+      "image": "/images/chapter-18/vocabulary/tennis.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "같이 테니스를 칠까요?",
+        "romanization": "Gachi teniseureul chilkkayo?",
+        "tamilMeaning": "சேர்ந்து டென்னிஸ் விளையாடலாமா?",
+        "englishMeaning": "Shall we play tennis together?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "chida"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v027",
+      "chapter": 18,
+      "korean": "배드민턴",
+      "romanization": "baedeuminteon",
+      "tamilMeaning": "பேட்மிண்டன்",
+      "englishMeaning": "badminton",
+      "sourceEnglish": "badminton",
+      "category": "Sports: 치다",
+      "image": "/images/chapter-18/vocabulary/badminton.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구랑 점심을 먹고 공원에 가서 배드민턴을 쳤어요.",
+        "romanization": "Chingurang jeomsimeul meokgo gongwone gaseo baedeuminteoneul chyeosseoyo.",
+        "tamilMeaning": "நண்பருடன் மதிய உணவு சாப்பிட்டு, பூங்காவுக்குச் சென்று பேட்மிண்டன் விளையாடினேன்.",
+        "englishMeaning": "I had lunch with a friend, then went to the park and played badminton.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "chida"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v028",
+      "chapter": 18,
+      "korean": "볼링",
+      "romanization": "bolling",
+      "tamilMeaning": "பந்துவீச்சு விளையாட்டு",
+      "englishMeaning": "bowling",
+      "sourceEnglish": "bowling",
+      "category": "Sports: 치다",
+      "image": "/images/chapter-18/vocabulary/bowling.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 볼링을 쳐요.",
+        "romanization": "Jumare bollingeul chyeoyo.",
+        "tamilMeaning": "வார இறுதியில் பந்துவீச்சு விளையாடுகிறேன்.",
+        "englishMeaning": "I go bowling on the weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "chida"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v029",
+      "chapter": 18,
+      "korean": "골프",
+      "romanization": "golpeu",
+      "tamilMeaning": "கோல்ஃப்",
+      "englishMeaning": "golf",
+      "sourceEnglish": "golf",
+      "category": "Sports: 치다",
+      "image": "/images/chapter-18/vocabulary/golf.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아버지는 골프를 쳐요.",
+        "romanization": "Abeojineun golpeureul chyeoyo.",
+        "tamilMeaning": "என் அப்பா கோல்ஃப் விளையாடுகிறார்.",
+        "englishMeaning": "My father plays golf.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "chida"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v030",
+      "chapter": 18,
+      "korean": "스케이트",
+      "romanization": "seukeiteu",
+      "tamilMeaning": "ஸ்கேட்டிங்",
+      "englishMeaning": "skate",
+      "sourceEnglish": "skate",
+      "category": "Sports: 타다",
+      "image": "/images/chapter-18/vocabulary/skate.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공원에서 스케이트를 타요.",
+        "romanization": "Gongwoneseo seukeiteureul tayo.",
+        "tamilMeaning": "பூங்காவில் ஸ்கேட்டிங் செய்கிறேன்.",
+        "englishMeaning": "I skate in the park.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "tada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v031",
+      "chapter": 18,
+      "korean": "스키",
+      "romanization": "seuki",
+      "tamilMeaning": "பனிச்சறுக்கு",
+      "englishMeaning": "ski",
+      "sourceEnglish": "ski",
+      "category": "Sports: 타다",
+      "image": "/images/chapter-18/vocabulary/ski.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "겨울에 스키를 타요.",
+        "romanization": "Gyeoure seukireul tayo.",
+        "tamilMeaning": "குளிர்காலத்தில் பனிச்சறுக்கு செய்கிறேன்.",
+        "englishMeaning": "I ski in winter.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "tada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v032",
+      "chapter": 18,
+      "korean": "자전거",
+      "romanization": "jajeongeo",
+      "tamilMeaning": "மிதிவண்டி",
+      "englishMeaning": "bicycle",
+      "sourceEnglish": "bicycle",
+      "category": "Sports: 타다",
+      "image": "/images/chapter-18/vocabulary/bicycle.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자전거를 타고 공원에 가요.",
+        "romanization": "Jajeongeoreul tago gongwone gayo.",
+        "tamilMeaning": "மிதிவண்டியில் பூங்காவுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I ride a bicycle to the park.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-18",
+        "sports",
+        "tada"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 224
+    },
+    {
+      "id": "ch18-v033",
+      "chapter": 18,
+      "korean": "동호회",
+      "romanization": "donghohoe",
+      "tamilMeaning": "விளையாட்டுக் குழு",
+      "englishMeaning": "club",
+      "sourceEnglish": "club",
+      "category": "Related Words",
+      "image": "/images/chapter-18/vocabulary/club.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "토요일마다 동호회 친구들하고 같이 축구를 해요.",
+        "romanization": "Toyoilmada donghohoe chingudeulhago gachi chukgureul haeyo.",
+        "tamilMeaning": "ஒவ்வொரு சனிக்கிழமையும் விளையாட்டுக் குழு நண்பர்களுடன் கால்பந்து விளையாடுகிறேன்.",
+        "englishMeaning": "I play soccer with my soccer club friends every Saturday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-18",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 224
+    }
+  ]
+}

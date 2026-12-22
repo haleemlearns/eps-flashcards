@@ -1,0 +1,1924 @@
+{
+  "chapter": 17,
+  "sourceFile": "17.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and checked against the page images. PDF pages 1–10 map in order to printed pages 210–219. The chapter vocabulary, -(으)ㄹ 때, -(으)려고 하다, conversations, pronunciation, practice prompts, useful expression, culture text, self-assessment, reading/listening items, and printed listening script were reviewed. Unanswered source activities remain unanswered.",
+  "limitations": [
+    "The PDF references original audio tracks 108–112, but no playable source audio was supplied and no matching audio files are present in the repository. Each track is marked unavailable; browser-generated speech is not represented as textbook audio.",
+    "No answer key is included in the supplied pages. Source questions remain unanswered, and the printed listening script is transcribed only as supplied; no missing dialogue is reconstructed.",
+    "Tamil translations and learner English notes are supplementary support; printed English is retained in sourceEnglish fields, and guided-practice examples are labeled separately."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 210,
+      "title": {
+        "korean": "휴가",
+        "sourceEnglish": "Vacation",
+        "learnerTamil": "விடுமுறை"
+      },
+      "image": "/images/chapter-17/source-pages/page-210.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "휴가",
+            "sourceEnglish": "Vacation",
+            "learnerTamil": "விடுமுறை"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 210,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "opening-vacation-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "휴가 계획",
+            "learnerEnglish": "Vacation plans",
+            "learnerTamil": "விடுமுறைத் திட்டங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 210,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/hero-vacation.webp",
+            "alt": "Two friends talk outside Busan Station; the picture is used in the chapter-opening dialogue.",
+            "width": 1595,
+            "height": 1116
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "휴가 때 뭐 하려고 해요?",
+                  "learnerEnglish": "What are you planning to do during vacation?",
+                  "learnerTamil": "விடுமுறையில் என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "부산에 가려고 해요.",
+                  "learnerEnglish": "I’m planning to go to Busan.",
+                  "learnerTamil": "பூசானுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 210,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)ㄹ 때, -(으)려고 하다",
+              "learnerEnglish": "Grammar: -(으)ㄹ 때; -(으)려고 하다",
+              "learnerTamil": "இலக்கணம்: -(으)ㄹ 때; -(으)려고 하다"
+            },
+            {
+              "korean": "어휘: 여행 관련 어휘, 여행지 관련 어휘",
+              "sourceEnglish": "Vocabulary: Travel; Travel Destinations",
+              "learnerTamil": "சொற்களஞ்சியம்: பயணம்; சுற்றுலாத் தலங்கள்"
+            },
+            {
+              "korean": "문화와 정보: 한국의 문화유산",
+              "sourceEnglish": "Culture & Information: Korean's Cultural Heritage",
+              "learnerEnglish": "Korea's Cultural Heritage",
+              "learnerTamil": "கலாசாரமும் தகவலும்: கொரியாவின் கலாசாரப் பாரம்பரியம்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 210,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "휴가 계획을 말할 수 있다.",
+              "sourceEnglish": "Can talk about vacation plans.",
+              "learnerTamil": "விடுமுறைத் திட்டங்களைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "여행 경험에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about travel experiences.",
+              "learnerTamil": "பயண அனுபவங்களைப் பற்றி கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 211,
+      "title": {
+        "korean": "어휘 1 · 여행 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Travel",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · பயணம்"
+      },
+      "image": "/images/chapter-17/source-pages/page-211.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "travel-actions-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "여행 관련 어휘",
+            "sourceEnglish": "Travel",
+            "learnerTamil": "பயணம்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 211,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch17-v001",
+            "ch17-v002",
+            "ch17-v003",
+            "ch17-v004",
+            "ch17-v005",
+            "ch17-v006",
+            "ch17-v007",
+            "ch17-v008"
+          ]
+        },
+        {
+          "id": "accommodation-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "숙소",
+            "sourceEnglish": "Accommodation",
+            "learnerTamil": "தங்குமிடங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 211,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch17-v009",
+            "ch17-v010",
+            "ch17-v011",
+            "ch17-v012",
+            "ch17-v013",
+            "ch17-v014"
+          ]
+        },
+        {
+          "id": "travel-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related Words · supplementary grouping",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · துணைக்குழு"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 211,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch17-v015",
+            "ch17-v016",
+            "ch17-v017"
+          ]
+        },
+        {
+          "id": "travel-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 211,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/travel-accommodation-prompts.webp",
+            "alt": "Printed travel picture prompts about booking accommodation and choosing a place to stay; answer lines are blank.",
+            "width": 1160,
+            "height": 760
+          },
+          "examples": [
+            {
+              "korean": "가: 무엇을 해요?"
+            },
+            {
+              "korean": "나: 짐을 싸요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-travel-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "book-accommodation-dialogue",
+                  "prompt": {
+                    "korean": "(1) 가: 무엇을 해요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: What are you doing? B: ____________________.",
+                    "learnerTamil": "(1) அ: என்ன செய்கிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "hotel-stay-dialogue",
+                  "prompt": {
+                    "korean": "(2) 가: 어디에서 묵어요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: Where are you staying? B: ____________________.",
+                    "learnerTamil": "(2) அ: எங்கே தங்குகிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "minbak-stay-dialogue",
+                  "prompt": {
+                    "korean": "(3) 가: 어디에서 묵어요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: Where are you staying? B: ____________________.",
+                    "learnerTamil": "(3) அ: எங்கே தங்குகிறீர்கள்? ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is retained; all three response lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 212,
+      "title": {
+        "korean": "문법 1 · -(으)ㄹ 때",
+        "sourceEnglish": "GRAMMAR 1 · -(으)ㄹ 때",
+        "learnerTamil": "இலக்கணம் 1 · -(으)ㄹ 때"
+      },
+      "image": "/images/chapter-17/source-pages/page-212.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "when-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ 때",
+            "learnerEnglish": "when; at the time of",
+            "learnerTamil": "-(으)ㄹ 때 · போது"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 212,
+            "verification": "verified",
+            "note": "The source explains the separate noun use of 때 and notes that it is not used with 주말, 요일, 오전, or 오후."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ 때’는 동사, 형용사에 붙어 어떤 일이 일어나는 순간이나 계속되는 동안을 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄹ 때’ is attached to verbs and adjectives to indicate the moment when something happens or the duration during which something continues.",
+              "learnerTamil": "-(으)ㄹ 때 என்பது வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து, ஒரு செயல் நிகழும் தருணத்தையோ அது தொடரும் காலத்தையோ குறிக்கிறது."
+            },
+            {
+              "korean": "받침 O: -을 때 · 먹다 → 먹을 때",
+              "learnerEnglish": "With a final consonant: -을 때 · 먹다 → 먹을 때",
+              "learnerTamil": "மெய்யெழுத்தில் முடிந்தால்: -을 때 · 먹다 → 먹을 때"
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ: -ㄹ 때 · 가다 → 갈 때 · 만들다 → 만들 때",
+              "learnerEnglish": "With no final consonant or final ㄹ: -ㄹ 때 · 가다 → 갈 때 · 만들다 → 만들 때",
+              "learnerTamil": "மெய்யெழுத்து இல்லாவிட்டாலும் அல்லது இறுதி ㄹ இருந்தாலும்: -ㄹ 때 · 가다 → 갈 때 · 만들다 → 만들 때"
+            },
+            {
+              "korean": "시간이 있을 때 여행을 가요. 제주도에 갈 때 비행기를 타요. 음식을 만들 때 기분이 좋아요.",
+              "learnerEnglish": "I travel when I have time. I take a plane when I go to Jejudo. I feel good when I cook.",
+              "learnerTamil": "நேரம் கிடைக்கும் போது பயணம் செல்கிறேன். ஜெஜுவுக்குச் செல்லும்போது விமானத்தில் செல்கிறேன். உணவு சமைக்கும்போது மகிழ்ச்சியாக உணர்கிறேன்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-17/conversation/when-grammar-practice.webp",
+            "alt": "Printed practice pictures and blank sentences for -(으)ㄹ 때; learner answers are not filled in.",
+            "width": 1204,
+            "height": 1141
+          },
+          "examples": [
+            {
+              "korean": "시간이 있을 때 여행을 가요.",
+              "learnerEnglish": "I travel when I have time.",
+              "learnerTamil": "நேரம் கிடைக்கும் போது பயணம் செல்கிறேன்."
+            },
+            {
+              "korean": "제주도에 갈 때 비행기를 타요.",
+              "learnerEnglish": "I take a plane when I go to Jejudo.",
+              "learnerTamil": "ஜெஜுவுக்குச் செல்லும்போது விமானத்தில் செல்கிறேன்."
+            },
+            {
+              "korean": "음식을 만들 때 기분이 좋아요.",
+              "learnerEnglish": "I feel good when I cook.",
+              "learnerTamil": "உணவு சமைக்கும்போது மகிழ்ச்சியாக உணர்கிறேன்."
+            },
+            {
+              "korean": "휴가 때 부산에 갈 거예요.",
+              "learnerEnglish": "I’m going to Busan during vacation.",
+              "learnerTamil": "விடுமுறையில் பூசானுக்குச் செல்வேன்."
+            },
+            {
+              "korean": "가: 시간이 있을 때 뭐 해요?",
+              "learnerEnglish": "A: What do you do when you have time?",
+              "learnerTamil": "அ: நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்?"
+            },
+            {
+              "korean": "나: 친구를 만나요.",
+              "learnerEnglish": "B: I meet a friend.",
+              "learnerTamil": "ஆ: நண்பரைச் சந்திப்பேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "when-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "when-tired",
+                  "prompt": {
+                    "korean": "(1) 가: ____________ 뭐 해요? 나: 커피를 마셔요.",
+                    "learnerEnglish": "(1) A: What do you do when ____________? B: I drink coffee.",
+                    "learnerTamil": "(1) அ: ____________ போது என்ன செய்வீர்கள்? ஆ: காபி குடிப்பேன்."
+                  }
+                },
+                {
+                  "id": "when-free",
+                  "prompt": {
+                    "korean": "(2) 가: ____________ 뭐 해요? 나: 휴게실에서 쉬어요.",
+                    "learnerEnglish": "(2) A: What do you do when ____________? B: I rest in the lounge.",
+                    "learnerTamil": "(2) அ: ____________ போது என்ன செய்வீர்கள்? ஆ: ஓய்வறையில் ஓய்வெடுப்பேன்."
+                  }
+                },
+                {
+                  "id": "when-weather-clear",
+                  "prompt": {
+                    "korean": "(3) 가: ____________ 뭐 해요? 나: 공원에서 운동해요.",
+                    "learnerEnglish": "(3) A: What do you do when ____________? B: I exercise in the park.",
+                    "learnerTamil": "(3) அ: ____________ போது என்ன செய்வீர்கள்? ஆ: பூங்காவில் உடற்பயிற்சி செய்வேன்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "피곤하다"
+                },
+                {
+                  "korean": "한가하다"
+                },
+                {
+                  "korean": "날씨가 맑다"
+                }
+              ],
+              "note": "The source example is shown on the page; the three learner responses remain blank."
+            },
+            {
+              "id": "when-sentence-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "when-raining-read",
+                  "prompt": {
+                    "korean": "(1) ____________________ 집에서 책을 읽어요.",
+                    "learnerEnglish": "(1) ____________________ I read a book at home.",
+                    "learnerTamil": "(1) ____________________ வீட்டில் புத்தகம் படிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "when-sunny-walk",
+                  "prompt": {
+                    "korean": "(2) ____________________ 산책해요.",
+                    "learnerEnglish": "(2) ____________________ I take a walk.",
+                    "learnerTamil": "(2) ____________________ நடைப்பயிற்சி செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "when-watching-cartoon",
+                  "prompt": {
+                    "korean": "(3) ____________________ 과자를 먹어요.",
+                    "learnerEnglish": "(3) ____________________ I eat snacks.",
+                    "learnerTamil": "(3) ____________________ நொறுக்குத் தீனி சாப்பிடுகிறேன்."
+                  }
+                }
+              ],
+              "note": "The printed example is “부산에 갈 때 KTX를 타요.”; no answers are supplied for items (1)–(3)."
+            }
+          ]
+        },
+        {
+          "id": "when-rule-tip",
+          "kind": "grammar",
+          "title": {
+            "korean": "때",
+            "learnerEnglish": "Using 때 with time nouns",
+            "learnerTamil": "நேரத்தைக் குறிக்கும் பெயர்ச்சொற்களுடன் 때"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 212,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "시간을 나타내는 명사와 함께 사용할 때는 ‘명사 때’의 구성으로 사용할 수 있다. 단, ‘주말’, ‘요일’, ‘오전’, ‘오후’ 등의 명사와는 사용할 수 없다.",
+              "sourceEnglish": "When used with nouns indicating time, it can follow the noun as “noun + 때.” However, it cannot be used with nouns such as “weekend,” “day of the week,” “AM,” or “PM.”",
+              "learnerTamil": "நேரத்தைக் குறிக்கும் சில பெயர்ச்சொற்களுடன் பெயர்ச்சொல் + 때 என்ற அமைப்பைப் பயன்படுத்தலாம். ஆனால் 주말, 요일, 오전, 오후 போன்ற சொற்களுடன் இதைப் பயன்படுத்த முடியாது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 213,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-17/source-pages/page-213.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "busan-vacation-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 213,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/busan-trip-dialogue.webp",
+            "alt": "Busan Station and a beach, illustrating Agung and Ma Du’s vacation conversation.",
+            "width": 886,
+            "height": 259
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 이번 휴가 때 뭐 할 거예요?",
+                  "sourceEnglish": "What are you going to do during this vacation, Agung?",
+                  "learnerTamil": "அகுங், இந்த விடுமுறையில் என்ன செய்யப் போகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "lines": [
+                {
+                  "korean": "친구하고 부산에 여행을 갈 거예요.",
+                  "sourceEnglish": "I’m going on a trip to Busan with a friend.",
+                  "learnerTamil": "நண்பருடன் பூசானுக்குச் சுற்றுலா செல்லப் போகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "lines": [
+                {
+                  "korean": "그래요? 부산에 갈 때 뭘 타고 가요?",
+                  "sourceEnglish": "Really? How are you getting to Busan?",
+                  "learnerTamil": "அப்படியா? பூசானுக்குச் செல்லும்போது எதில் போகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "lines": [
+                {
+                  "korean": "KTX를 탈 거예요.",
+                  "sourceEnglish": "I’m going to take the KTX.",
+                  "learnerTamil": "KTX ரயிலில் செல்லப் போகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "lines": [
+                {
+                  "korean": "숙소는 예약했어요?",
+                  "sourceEnglish": "Have you booked accommodation?",
+                  "learnerTamil": "தங்குமிடத்தை முன்பதிவு செய்துவிட்டீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "lines": [
+                {
+                  "korean": "네, 싸고 좋은 호텔이 있어서 그 호텔을 예약했어요.",
+                  "sourceEnglish": "Yes, there’s a cheap and nice hotel, so I booked that hotel.",
+                  "learnerTamil": "ஆம், விலையும் தரமும் நல்ல ஹோட்டல் ஒன்று இருந்ததால் அதையே முன்பதிவு செய்தேன்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 108,
+            "status": "unavailable",
+            "note": "Track 108 is printed on page 213, but the supplied PDF and repository contain no playable recording."
+          }
+        },
+        {
+          "id": "busan-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 213,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-busan-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "질문에 대답하세요.",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "agung-vacation-plan",
+                  "prompt": {
+                    "korean": "① 아궁 씨는 이번 휴가에 뭐 할 거예요?",
+                    "sourceEnglish": "What is Agung going to do this vacation?",
+                    "learnerTamil": "① அகுங் இந்த விடுமுறையில் என்ன செய்யப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "agung-busan-transport",
+                  "prompt": {
+                    "korean": "② 아궁 씨는 부산에 갈 때 뭘 타고 갈 거예요?",
+                    "sourceEnglish": "How will Agung get to Busan?",
+                    "learnerTamil": "② அகுங் பூசானுக்குச் செல்லும்போது எதில் போகப் போகிறார்?"
+                  }
+                }
+              ],
+              "note": "No answer key is supplied for the printed questions."
+            }
+          ]
+        },
+        {
+          "id": "jeju-travel-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 213,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/jeju-airport-speaking-cues.webp",
+            "alt": "Jeju Airport photograph used with the printed Jejudo and Sokcho travel speaking cues.",
+            "width": 591,
+            "height": 474
+          },
+          "examples": [
+            {
+              "korean": "가: 이번 휴가 때 뭐 할 거예요?",
+              "learnerEnglish": "A: What are you going to do this vacation?",
+              "learnerTamil": "அ: இந்த விடுமுறையில் என்ன செய்யப் போகிறீர்கள்?"
+            },
+            {
+              "korean": "나: 제주도에 여행을 갈 거예요.",
+              "learnerEnglish": "B: I’m going on a trip to Jejudo.",
+              "learnerTamil": "ஆ: ஜெஜுவுக்குச் சுற்றுலா செல்லப் போகிறேன்."
+            },
+            {
+              "korean": "가: 그래요? 제주도에 갈 때 뭘 타고 가요?",
+              "learnerEnglish": "A: Really? How are you getting to Jejudo?",
+              "learnerTamil": "அ: அப்படியா? ஜெஜுவுக்குச் செல்லும்போது எதில் போகிறீர்கள்?"
+            },
+            {
+              "korean": "나: 비행기를 탈 거예요.",
+              "learnerEnglish": "B: I’m going to take a plane.",
+              "learnerTamil": "ஆ: விமானத்தில் செல்லப் போகிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "practice-jeju-and-sokcho-travel",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the pictured places and word cues to practice speaking.",
+                "learnerTamil": "படத்தில் உள்ள இடங்களையும் சொல் குறிப்புகளையும் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "제주도, 제주도에 가다, 비행기"
+                },
+                {
+                  "korean": "속초, 속초에 가다, 고속버스"
+                }
+              ],
+              "note": "The source supplies place and transport cues; learner responses are not added."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-rieul",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㄹ",
+            "sourceEnglish": "PRONUNCIATION · ㄹ",
+            "learnerTamil": "உச்சரிப்பு · ㄹ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 213,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄹ’는 자음 앞에서는 [l]처럼 소리 나고, 모음 사이에서는 [r]처럼 소리 난다.",
+              "sourceEnglish": "‘ㄹ’ sounds like [l] before another consonant, and like [r] between vowels.",
+              "learnerTamil": "மற்றொரு மெய்யெழுத்துக்கு முன் ‘ㄹ’ என்பது [l] போலவும், இரண்டு உயிரெழுத்துகளுக்கு இடையில் [r] போலவும் ஒலிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 달, 물, 술"
+            },
+            {
+              "korean": "(2) 다리, 무리, 수리"
+            }
+          ],
+          "audio": {
+            "track": 109,
+            "status": "unavailable",
+            "note": "Pronunciation track 109 is printed on page 213, but no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 214,
+      "title": {
+        "korean": "어휘 2 · 여행지 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Travel Destinations",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · சுற்றுலாத் தலங்கள்"
+      },
+      "image": "/images/chapter-17/source-pages/page-214.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "travel-destinations-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "여행지 관련 어휘",
+            "sourceEnglish": "Travel Destinations",
+            "learnerTamil": "சுற்றுலாத் தலங்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 214,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch17-v018",
+            "ch17-v019",
+            "ch17-v020",
+            "ch17-v021",
+            "ch17-v022",
+            "ch17-v023",
+            "ch17-v024",
+            "ch17-v025",
+            "ch17-v026",
+            "ch17-v027",
+            "ch17-v028",
+            "ch17-v029",
+            "ch17-v030",
+            "ch17-v031",
+            "ch17-v032"
+          ]
+        },
+        {
+          "id": "destination-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related Words · supplementary grouping",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · துணைக்குழு"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 214,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch17-v033",
+            "ch17-v034",
+            "ch17-v035",
+            "ch17-v036"
+          ]
+        },
+        {
+          "id": "destination-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 214,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/destination-dialogue-prompts.webp",
+            "alt": "Printed destination picture prompts for an amusement park, beach, and folk village; answer lines remain blank.",
+            "width": 1204,
+            "height": 684
+          },
+          "examples": [
+            {
+              "korean": "가: 어디에 가요?",
+              "learnerEnglish": "A: Where are you going?",
+              "learnerTamil": "அ: எங்கே செல்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 바다에 가요.",
+              "learnerEnglish": "B: I’m going to the sea.",
+              "learnerTamil": "ஆ: கடலுக்குச் செல்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-destination-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "amusement-park-dialogue",
+                  "prompt": {
+                    "korean": "(1) 가: 어디에 가요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: Where are you going? B: ____________________.",
+                    "learnerTamil": "(1) அ: எங்கே செல்கிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "beach-dialogue",
+                  "prompt": {
+                    "korean": "(2) 가: 어디에 가요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: Where are you going? B: ____________________.",
+                    "learnerTamil": "(2) அ: எங்கே செல்கிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "folk-village-dialogue",
+                  "prompt": {
+                    "korean": "(3) 가: 어디에 가요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: Where are you going? B: ____________________.",
+                    "learnerTamil": "(3) அ: எங்கே செல்கிறீர்கள்? ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is retained; responses to items (1)–(3) are not supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 215,
+      "title": {
+        "korean": "문법 2 · -(으)려고 하다",
+        "sourceEnglish": "GRAMMAR 2 · -(으)려고 하다",
+        "learnerTamil": "இலக்கணம் 2 · -(으)려고 하다"
+      },
+      "image": "/images/chapter-17/source-pages/page-215.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "intention-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)려고 하다",
+            "learnerEnglish": "to intend or plan to do something",
+            "learnerTamil": "-(으)려고 하다 · செய்யத் திட்டமிடுதல்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 215,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)려고 하다’는 동사에 붙어 어떤 행위를 하고자 하는 의향이 있음을 나타낸다.",
+              "sourceEnglish": "‘-(으)려고 하다’ is attached to verbs to indicate an intention to do an action.",
+              "learnerTamil": "-(으)려고 하다 என்பது வினைச்சொல்லுடன் சேர்ந்து, ஒரு செயலைச் செய்யும் நோக்கத்தையோ திட்டத்தையோ குறிக்கிறது."
+            },
+            {
+              "korean": "받침 O: -으려고 하다 · 읽다 → 읽으려고 하다",
+              "learnerEnglish": "With a final consonant: -으려고 하다 · 읽다 → 읽으려고 하다",
+              "learnerTamil": "மெய்யெழுத்தில் முடிந்தால்: -으려고 하다 · 읽다 → 읽으려고 하다"
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ: -려고 하다 · 가다 → 가려고 하다 · 만들다 → 만들려고 하다",
+              "learnerEnglish": "With no final consonant or final ㄹ: -려고 하다 · 가다 → 가려고 하다 · 만들다 → 만들려고 하다",
+              "learnerTamil": "மெய்யெழுத்து இல்லாவிட்டாலும் அல்லது இறுதி ㄹ இருந்தாலும்: -려고 하다 · 가다 → 가려고 하다 · 만들다 → 만들려고 하다"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "저는 휴가 때 책을 많이 읽으려고 해요.",
+              "learnerEnglish": "I’m planning to read a lot of books during vacation.",
+              "learnerTamil": "விடுமுறையில் நிறைய புத்தகங்கள் படிக்கத் திட்டமிட்டிருக்கிறேன்."
+            },
+            {
+              "korean": "저는 내년에 이사하려고 해요.",
+              "learnerEnglish": "I’m planning to move next year.",
+              "learnerTamil": "அடுத்த ஆண்டு குடிபெயரத் திட்டமிட்டிருக்கிறேன்."
+            },
+            {
+              "korean": "저녁에 불고기를 만들려고 해요.",
+              "learnerEnglish": "I’m planning to make bulgogi for dinner.",
+              "learnerTamil": "இரவு உணவுக்கு புல்கோகி செய்யத் திட்டமிட்டிருக்கிறேன்."
+            },
+            {
+              "korean": "가: 내일 뭐 하려고 해요?",
+              "learnerEnglish": "A: What are you planning to do tomorrow?",
+              "learnerTamil": "அ: நாளை என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 친구를 만나려고 해요.",
+              "learnerEnglish": "B: I’m planning to meet a friend.",
+              "learnerTamil": "ஆ: நண்பரைச் சந்திக்கத் திட்டமிட்டிருக்கிறேன்."
+            },
+            {
+              "korean": "가: 어디에 가려고 해요?",
+              "learnerEnglish": "A: Where are you planning to go?",
+              "learnerTamil": "அ: எங்கே செல்லத் திட்டமிட்டிருக்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 경주에 가려고 해요.",
+              "learnerEnglish": "B: I’m planning to go to Gyeongju.",
+              "learnerTamil": "ஆ: க்யோங்ஜுவுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "intention-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "intention-read-book",
+                  "prompt": {
+                    "korean": "(1) 가: 오후에 뭐 하려고 해요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: What are you planning to do in the afternoon? B: ____________________.",
+                    "learnerTamil": "(1) அ: பிற்பகலில் என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "intention-shopping",
+                  "prompt": {
+                    "korean": "(2) 가: 주말에 뭐 하려고 해요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: What are you planning to do on the weekend? B: ____________________.",
+                    "learnerTamil": "(2) அ: வார இறுதியில் என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "intention-jeju",
+                  "prompt": {
+                    "korean": "(3) 가: 휴가 때 뭐 하려고 해요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: What are you planning to do during vacation? B: ____________________.",
+                    "learnerTamil": "(3) அ: விடுமுறையில் என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்? ஆ: ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "책을 읽다"
+                },
+                {
+                  "korean": "쇼핑하다"
+                },
+                {
+                  "korean": "제주도에 가다"
+                }
+              ],
+              "note": "The printed example and word cues are retained; no responses are filled in."
+            },
+            {
+              "id": "intention-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "무엇을 타려고 해요?"
+                },
+                {
+                  "korean": "무엇을 구경하려고 해요?"
+                },
+                {
+                  "korean": "어디에서 묵으려고 해요?"
+                }
+              ],
+              "note": "The source example names Gyeongju; the three pictured responses remain open for learners."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-17/conversation/intention-grammar-practice.webp",
+            "alt": "Printed -(으)려고 하다 dialogue and speaking practice prompts, with the source example and unanswered lines.",
+            "width": 1204,
+            "height": 1217
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 216,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொல்லாடல்"
+      },
+      "image": "/images/chapter-17/source-pages/page-216.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "jejudo-travel-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 216,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/jeju-trip-dialogue.webp",
+            "alt": "Jeju scenery and a dol hareubang statue, illustrating the vacation conversation.",
+            "width": 886,
+            "height": 259
+          },
+          "dialogue": [
+            {
+              "speaker": "자야",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 제주도 여행은 어땠어요?",
+                  "sourceEnglish": "Wangmin, how was your trip to Jejudo Island?",
+                  "learnerTamil": "வாங்மின், ஜெஜு தீவுக்கான உங்கள் பயணம் எப்படி இருந்தது?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "아주 좋았어요. 경치가 좋고 음식도 맛있었어요.",
+                  "sourceEnglish": "It was very nice. The scenery was beautiful and the food was delicious.",
+                  "learnerTamil": "மிகவும் நன்றாக இருந்தது. காட்சிகள் அழகாகவும் உணவு சுவையாகவும் இருந்தது."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "lines": [
+                {
+                  "korean": "제주도에서 뭐 했어요?",
+                  "sourceEnglish": "What did you do in Jejudo Island?",
+                  "learnerTamil": "ஜெஜு தீவில் என்ன செய்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "해수욕장에 갔어요. 그리고 한라산 등산도 했어요.",
+                  "sourceEnglish": "I went to the beach. I also hiked Hallasan Mountain.",
+                  "learnerTamil": "கடற்கரைக்குச் சென்றேன். மேலும் ஹல்லாசான் மலையிலும் ஏறினேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "lines": [
+                {
+                  "korean": "저도 다음 휴가 때 가족하고 제주도에 가려고 해요.",
+                  "sourceEnglish": "I’m planning to go to Jejudo Island with my family for my next vacation, too.",
+                  "learnerTamil": "நானும் அடுத்த விடுமுறையில் குடும்பத்துடன் ஜெஜு தீவுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "그래요? 해수욕장하고 한라산에 꼭 가세요. 정말 아름다워요.",
+                  "sourceEnglish": "Really? Definitely visit the beach and Hallasan Mountain. They’re really beautiful.",
+                  "learnerTamil": "அப்படியா? கடற்கரைக்கும் ஹல்லாசான் மலைக்கும் கண்டிப்பாகச் செல்லுங்கள். அவை உண்மையிலேயே அழகானவை."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 110,
+            "status": "unavailable",
+            "note": "Track 110 is printed on page 216, but the supplied PDF and repository contain no playable recording."
+          }
+        },
+        {
+          "id": "jejudo-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 216,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-jejudo-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "질문에 대답하세요.",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "wangmin-jejudo-activities",
+                  "prompt": {
+                    "korean": "① 왕민 씨는 제주도에서 뭐 했어요?",
+                    "sourceEnglish": "What did Wangmin do in Jejudo Island?",
+                    "learnerTamil": "① வாங்மின் ஜெஜு தீவில் என்ன செய்தார்?"
+                  }
+                },
+                {
+                  "id": "jaya-next-vacation",
+                  "prompt": {
+                    "korean": "② 자야 씨는 다음 휴가에 무엇을 하려고 해요?",
+                    "sourceEnglish": "What is Jaya planning to do for the next vacation?",
+                    "learnerTamil": "② ஜெயா அடுத்த விடுமுறையில் என்ன செய்யத் திட்டமிட்டிருக்கிறார்?"
+                  }
+                }
+              ],
+              "note": "No answer key is supplied for the printed questions."
+            }
+          ]
+        },
+        {
+          "id": "gyeongju-and-gangneung-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 216,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/gyeongju-speaking-cues.webp",
+            "alt": "Gyeongju historic architecture used with the printed Gyeongju and Gangneung speaking cues.",
+            "width": 590,
+            "height": 393
+          },
+          "examples": [
+            {
+              "korean": "가: 다음 휴가에 어디에 갈 거예요?",
+              "learnerEnglish": "A: Where are you going for your next vacation?",
+              "learnerTamil": "அ: அடுத்த விடுமுறையில் எங்கே செல்லப் போகிறீர்கள்?"
+            },
+            {
+              "korean": "나: 경주에 가려고 해요.",
+              "learnerEnglish": "B: I’m planning to go to Gyeongju.",
+              "learnerTamil": "ஆ: க்யோங்ஜுவுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+            },
+            {
+              "korean": "가: 거기에서 뭐 하려고 해요?",
+              "learnerEnglish": "A: What are you planning to do there?",
+              "learnerTamil": "அ: அங்கே என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 유적지를 구경하러 가려고 해요.",
+              "learnerEnglish": "B: I’m planning to go sightseeing at the historic sites.",
+              "learnerTamil": "ஆ: வரலாற்றுச் சின்னங்களைச் சுற்றிப் பார்க்கச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "practice-gyeongju-and-gangneung",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the destination and activity cues to practice speaking.",
+                "learnerTamil": "சுற்றுலா இடம் மற்றும் செயல் குறிப்புகளைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "경주에 가다 · 유적지를 구경하다"
+                },
+                {
+                  "korean": "강릉에 가다 · 해수욕장에 가다"
+                }
+              ],
+              "note": "The printed sample dialogue is retained; the alternate destination cue is left open."
+            }
+          ]
+        },
+        {
+          "id": "call-you-later-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 이따가 전화 드릴게요.",
+            "sourceEnglish": "USEFUL EXPRESSION · I’ll call you later.",
+            "learnerTamil": "பயனுள்ள சொல்லாடல் · பிறகு உங்களுக்கு அழைக்கிறேன்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 216,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "이따가 전화 드릴게요.",
+              "sourceEnglish": "I’ll call you later.",
+              "learnerTamil": "பிறகு உங்களுக்கு அழைக்கிறேன்."
+            },
+            {
+              "korean": "가: 여보세요? 자야 씨, 바빠요?",
+              "sourceEnglish": "Hello? Jaya, are you busy?",
+              "learnerTamil": "அ: ஹலோ? ஜெயா, பிஸியாக இருக்கிறீர்களா?"
+            },
+            {
+              "korean": "나: 네, 좀 바빠요. 이따가 전화 드릴게요.",
+              "sourceEnglish": "Yes, I’m a bit busy. I’ll call you later.",
+              "learnerTamil": "ஆ: ஆம், கொஞ்சம் பிஸியாக இருக்கிறேன். பிறகு உங்களுக்கு அழைக்கிறேன்."
+            }
+          ],
+          "audio": {
+            "track": 111,
+            "status": "unavailable",
+            "note": "Track 111 is printed beside the useful expression on page 216, but no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 217,
+      "title": {
+        "korean": "한국의 문화유산",
+        "sourceEnglish": "Korean's Cultural Heritage",
+        "learnerEnglish": "Korea's Cultural Heritage",
+        "learnerTamil": "கொரியாவின் கலாசாரப் பாரம்பரியம்"
+      },
+      "image": "/images/chapter-17/source-pages/page-217.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "seoul-palaces-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 문화유산",
+            "sourceEnglish": "Korean's Cultural Heritage",
+            "learnerEnglish": "Korea's Cultural Heritage",
+            "learnerTamil": "கொரியாவின் கலாசாரப் பாரம்பரியம்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/culture/seoul-palace.webp",
+            "alt": "Gyeongbokgung Palace and guards in traditional clothing, shown with the Seoul heritage text.",
+            "width": 946,
+            "height": 625
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 오랜 역사와 풍부한 문화유산을 가진 나라입니다. 수도인 서울에는 경복궁과 창덕궁 등 조선 시대의 궁궐이 잘 보존되어 있습니다. 경복궁은 가장 크고 아름다운 궁궐로 한국의 전통 건축 양식을 잘 보여 주고, 창덕궁은 ‘비원’이라고 불리는 아름다운 정원으로 유명합니다. 이러한 역사적인 건축물은 현대적인 빌딩과 어우러져 서울의 모습을 더욱 아름답게 합니다.",
+              "sourceEnglish": "Korea is a country with a long history and rich cultural heritage. In the capital city of Seoul, the palaces of the Joseon Dynasty, such as Gyeongbokgung and Changdeokgung, are well preserved. Gyeongbokgung is the largest and most beautiful palace, showcasing traditional Korean architecture, while Changdeokgung is famous for its beautiful garden, known as ‘Biwon’. These historic buildings combine with modern structures that enhance the beauty of Seoul's appearance.",
+              "learnerTamil": "கொரியா நீண்ட வரலாறும் செழுமையான கலாசாரப் பாரம்பரியமும் கொண்ட நாடு. தலைநகர் சியோலில், க்யோங்போகுங் மற்றும் சாங்டோகுங் போன்ற ஜோசான் வம்ச அரண்மனைகள் நன்றாகப் பாதுகாக்கப்பட்டுள்ளன. க்யோங்போகுங் மிகப் பெரியதும் அழகானதுமான அரண்மனை; அது பாரம்பரிய கொரியக் கட்டிடக்கலையை வெளிப்படுத்துகிறது. ‘பிவோன்’ என்று அழைக்கப்படும் அழகிய தோட்டத்திற்காக சாங்டோகுங் புகழ்பெற்றது. இந்த வரலாற்றுக் கட்டிடங்கள் நவீன கட்டிடங்களுடன் இணைந்து சியோலின் அழகை மேலும் உயர்த்துகின்றன."
+            }
+          ]
+        },
+        {
+          "id": "gyeongju-heritage-culture",
+          "kind": "culture",
+          "title": {
+            "learnerEnglish": "Gyeongju · supplementary section heading",
+            "learnerTamil": "க்யோங்ஜு · துணைப் பகுதி தலைப்பு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/culture/seokguram-buddha.webp",
+            "alt": "The stone Buddha statue at Seokguram Grotto, illustrating the Gyeongju heritage passage.",
+            "width": 439,
+            "height": 603
+          },
+          "paragraphs": [
+            {
+              "korean": "경주는 옛날 신라의 수도였던 도시로 다양한 문화유산이 보존되어 있습니다. 불국사와 석굴암은 신라의 불교문화를 상징하는 대표적인 문화유산입니다. 불국사에는 아름다운 전설을 지닌 석가탑과 다보탑이 있습니다. 석굴암에는 한국에서 가장 아름답다는 돌로 만든 불상이 있습니다. 이 불상을 통하여 신라 사람들의 뛰어난 기술과 예술적 감각을 엿볼 수 있습니다. 그래서 경주에는 많은 관광객이 찾아갑니다.",
+              "sourceEnglish": "Gyeongju, the ancient capital of the Silla Dynasty, has preserved a variety of cultural heritage sites. The Bulguksa Temple and the Seokguram Grotto are representative cultural heritage sites symbolizing Silla's Buddhist culture. Bulguksa Temple is home to the Seokgatap and Dabotap pagodas, which are associated with beautiful legends. Seokguram Grotto houses what is considered the most beautiful stone Buddha statue in Korea, showcasing the advanced technology and artistic sensibilities of the Silla people. As a result, Gyeongju attracts many tourists.",
+              "learnerTamil": "பண்டைய சில்லா வம்சத்தின் தலைநகரான க்யோங்ஜுவில் பல கலாசாரப் பாரம்பரியத் தளங்கள் பாதுகாக்கப்பட்டுள்ளன. புல்குக்சா கோயிலும் சோகுராம் குகையும் சில்லாவின் புத்தமதக் கலாசாரத்தைச் சுட்டும் முக்கியத் தளங்கள். அழகிய புராணக் கதைகளுடன் தொடர்புடைய சோகத்தாப் மற்றும் தாபோதாப் பகோடாக்கள் புல்குக்சா கோயிலில் உள்ளன. கொரியாவின் மிக அழகான கல் புத்தர் சிலையாகக் கருதப்படும் சிலை சோகுராம் குகையில் உள்ளது. இந்தச் சிலை சில்லா மக்களின் மேம்பட்ட தொழில்நுட்பத்தையும் கலை உணர்வையும் காட்டுகிறது. அதனால் க்யோங்ஜுவுக்கு பல சுற்றுலாப் பயணிகள் வருகின்றனர்."
+            }
+          ]
+        },
+        {
+          "id": "andong-heritage-culture",
+          "kind": "culture",
+          "title": {
+            "learnerEnglish": "Andong · supplementary section heading",
+            "learnerTamil": "அன்டோங் · துணைப் பகுதி தலைப்பு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 문화유산을 말할 때 빼놓을 수 없는 곳은 안동입니다. 안동은 하회마을과 도산서원 등 조선 시대의 유교 문화가 고스란히 남아있는 도시입니다. 하회마을에는 전통 가옥이 그대로 보존되어 있으며, 1999년에는 영국의 엘리자베스 여왕이 방문하기도 했습니다. 그리고 도산서원은 조선시대의 교육 기관으로, 건물과 정원이 한국의 전통적인 미적 감각을 잘 보여 줍니다.",
+              "sourceEnglish": "An obvious choice when discussing Korea's cultural heritage is Andong. Andong is a city where the Confucian culture of the Joseon Dynasty is well preserved, with sites like Hahoe Village and Dosan Seowon. Hahoe Village has traditional houses preserved as they were in the past, and in 1999, Queen Elizabeth II of the United Kingdom visited the village. Dosan Seowon was an educational institution from the Joseon Dynasty that showcases the traditional Korean aesthetic sense through its buildings and gardens.",
+              "learnerTamil": "கொரியாவின் கலாசாரப் பாரம்பரியத்தைப் பற்றிப் பேசும்போது அன்டோங்கைத் தவிர்க்க முடியாது. ஹாஹோ கிராமம், தோசான் சோவோன் போன்ற இடங்களில் ஜோசான் கால கன்பூசியக் கலாசாரம் முழுமையாகப் பாதுகாக்கப்பட்டுள்ள நகரம் அன்டோங். ஹாஹோ கிராமத்தில் பாரம்பரிய வீடுகள் பழையபடி பாதுகாக்கப்பட்டுள்ளன; 1999-ஆம் ஆண்டு ஐக்கிய இராச்சியத்தின் ராணி இரண்டாம் எலிசபெத் அக்கிராமத்திற்குச் சென்றார். ஜோசான் காலக் கல்வி நிறுவனமான தோசான் சோவோனின் கட்டிடங்களும் தோட்டமும் கொரியாவின் பாரம்பரிய அழகுணர்வை வெளிப்படுத்துகின்றன."
+            }
+          ]
+        },
+        {
+          "id": "vacation-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "휴가 계획을 말할 수 있다.",
+              "sourceEnglish": "I can talk about vacation plans.",
+              "learnerTamil": "விடுமுறைத் திட்டங்களைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "여행 경험에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about travel experiences.",
+              "learnerTamil": "பயண அனுபவங்களைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "자신의 계획에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about my own plans.",
+              "learnerTamil": "எனது சொந்தத் திட்டங்களைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 218,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-17/source-pages/page-218.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-vacation-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 218,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/reading-picture-options.webp",
+            "alt": "The source’s four numbered picture choices for reading question 1; none is selected.",
+            "width": 1204,
+            "height": 399
+          },
+          "activities": [
+            {
+              "id": "reading-picture-match",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Choose the picture related to the sentence.",
+                "learnerTamil": "கீழுள்ள வாக்கியத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "packing-luggage-picture",
+                  "prompt": {
+                    "korean": "짐을 싸고 있습니다.",
+                    "learnerEnglish": "Someone is packing luggage.",
+                    "learnerTamil": "ஒருவர் பயணச் சாமான்களைப் பொதி செய்து கொண்டிருக்கிறார்."
+                  }
+                }
+              ],
+              "note": "Four numbered picture choices are shown in the source crop; no choice is marked."
+            },
+            {
+              "id": "reading-related-word",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "Which word is related to the following word?",
+                "learnerTamil": "கீழுள்ள சொல்லுடன் தொடர்புடையது எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hotel-related-word",
+                  "prompt": {
+                    "korean": "호텔",
+                    "learnerEnglish": "hotel",
+                    "learnerTamil": "ஹோட்டல்"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "교통",
+                        "learnerEnglish": "transportation",
+                        "learnerTamil": "போக்குவரத்து"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "숙소",
+                        "learnerEnglish": "accommodation",
+                        "learnerTamil": "தங்குமிடம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "초대",
+                        "learnerEnglish": "invitation",
+                        "learnerTamil": "அழைப்பு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "취미",
+                        "learnerEnglish": "hobby",
+                        "learnerTamil": "பொழுதுபோக்கு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed options are preserved in source order without selecting an answer."
+            },
+            {
+              "id": "reading-correct-underlined-phrase",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "correct-underlined-sentence",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "바다가 무척 아름답을 거예요.",
+                        "learnerEnglish": "The sea will be very beautiful.",
+                        "learnerTamil": "கடல் மிகவும் அழகாக இருக்கும்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "쓰레기는 봉투에 넣어야 해요.",
+                        "learnerEnglish": "You have to put the trash in a bag.",
+                        "learnerTamil": "குப்பையைப் பையில் போட வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "저녁에 불고기를 만들려고 해요.",
+                        "learnerEnglish": "I’m planning to make bulgogi for dinner.",
+                        "learnerTamil": "இரவு உணவுக்கு புல்கோகி செய்யத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "청소하기 전에 창문을 열어야 돼요.",
+                        "learnerEnglish": "You should open the window before cleaning.",
+                        "learnerTamil": "சுத்தம் செய்வதற்கு முன் ஜன்னலைத் திறக்க வேண்டும்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed underline styling is visible on the source page; options are reproduced without indicating the answer."
+            },
+            {
+              "id": "reading-fill-in-reservation",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Choose the most appropriate phrase for the blank.",
+                "learnerTamil": "வெற்றிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "book-hotel-blank",
+                  "prompt": {
+                    "korean": "휴가 때 친구하고 부산에 여행을 갈 겁니다. 싸고 좋은 호텔이 있어서 오늘 __________.",
+                    "learnerEnglish": "I’m going to Busan with a friend during vacation. There is a nice, affordable hotel, so today I __________.",
+                    "learnerTamil": "விடுமுறையில் நண்பருடன் பூசானுக்குச் செல்லப் போகிறேன். விலையும் தரமும் நல்ல ஹோட்டல் இருப்பதால் இன்று __________."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "양보했습니다",
+                        "learnerEnglish": "yielded",
+                        "learnerTamil": "விட்டுக்கொடுத்தேன்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "정리했습니다",
+                        "learnerEnglish": "organized",
+                        "learnerTamil": "ஒழுங்குபடுத்தினேன்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "처방했습니다",
+                        "learnerEnglish": "prescribed",
+                        "learnerTamil": "மருந்துச் சீட்டு எழுதினேன்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "예약했습니다",
+                        "learnerEnglish": "made a reservation",
+                        "learnerTamil": "முன்பதிவு செய்தேன்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "No option is selected or identified as the answer."
+            },
+            {
+              "id": "reading-cultural-heritage-comprehension",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "heritage-passage-question",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "서울에는 경복궁과 창덕궁 등 조선 시대의 궁궐이 잘 보존되어 있습니다. 이러한 역사적인 건축물은 현대적인 빌딩과 어우러져 서울의 모습을 더욱 아름답게 합니다. 안동은 조선 시대의 유교 문화가 고스란히 남아있는 도시입니다. 하회마을에는 전통 가옥이 그대로 보존되어 있습니다. 경주는 옛날 신라의 수도였던 도시로 다양한 문화유산이 보존되어 있습니다. 불국사와 석굴암은 신라의 불교문화를 상징하는 대표적인 문화유산입니다.",
+                      "learnerEnglish": "The palaces of the Joseon Dynasty, including Gyeongbokgung and Changdeokgung, are well preserved in Seoul. These historic buildings blend with modern buildings and make Seoul more beautiful. Andong preserves the Confucian culture of the Joseon Dynasty, and traditional houses remain in Hahoe Village. Gyeongju, the ancient capital of Silla, preserves many cultural heritage sites. Bulguksa Temple and Seokguram Grotto are representative sites of Silla Buddhist culture.",
+                      "learnerTamil": "சியோலில் க்யோங்போகுங், சாங்டோகுங் உள்ளிட்ட ஜோசான் கால அரண்மனைகள் நன்றாகப் பாதுகாக்கப்பட்டுள்ளன. இந்த வரலாற்றுக் கட்டிடங்கள் நவீன கட்டிடங்களுடன் இணைந்து சியோலை மேலும் அழகாக்குகின்றன. ஜோசான் கால கன்பூசியக் கலாசாரம் அன்டோங்கில் பாதுகாக்கப்பட்டுள்ளது; ஹாஹோ கிராமத்தில் பாரம்பரிய வீடுகள் இன்னும் உள்ளன. சில்லாவின் பண்டைய தலைநகரான க்யோங்ஜுவில் பல பாரம்பரியத் தளங்கள் உள்ளன. புல்குக்சா கோயிலும் சோகுராம் குகையும் சில்லா புத்தமதக் கலாசாரத்தின் முக்கியத் தளங்கள்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "경복궁과 창덕궁은 불교문화를 상징하는 문화유산입니다.",
+                        "learnerEnglish": "Gyeongbokgung and Changdeokgung are heritage sites symbolizing Buddhist culture.",
+                        "learnerTamil": "க்யோங்போகுங், சாங்டோகுங் ஆகியவை புத்தமதக் கலாசாரத்தைச் சுட்டும் பாரம்பரியத் தளங்கள்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "하회마을에 가면 신라 시대의 전통 가옥을 볼 수 있습니다.",
+                        "learnerEnglish": "You can see traditional Silla-period houses in Hahoe Village.",
+                        "learnerTamil": "ஹாஹோ கிராமத்தில் சில்லா கால பாரம்பரிய வீடுகளைக் காணலாம்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "경주는 조선 시대의 유교 문화가 잘 보존되어 있는 도시입니다.",
+                        "learnerEnglish": "Gyeongju is a city where Joseon Confucian culture is well preserved.",
+                        "learnerTamil": "ஜோசான் கன்பூசியக் கலாசாரம் நன்றாகப் பாதுகாக்கப்பட்டுள்ள நகரம் க்யோங்ஜு."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "서울은 조선 시대의 궁궐과 현대적 빌딩이 잘 어우러진 도시입니다.",
+                        "learnerEnglish": "Seoul is a city where Joseon palaces and modern buildings blend well.",
+                        "learnerTamil": "ஜோசான் அரண்மனைகளும் நவீன கட்டிடங்களும் நன்றாக இணைந்துள்ள நகரம் சியோல்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The passage and all four printed options are preserved without selecting an answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 219,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-17/source-pages/page-219.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-vacation-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 219,
+            "verification": "verified",
+            "note": "Only the printed five-item listening script is transcribed; missing audio dialogue is not reconstructed."
+          },
+          "illustration": {
+            "src": "/images/chapter-17/conversation/listening-picture-options.webp",
+            "alt": "Printed calendar and travel-activity picture choices for listening questions 1 and 2; no option is selected.",
+            "width": 1204,
+            "height": 665
+          },
+          "paragraphs": [
+            {
+              "korean": "듣기지문",
+              "learnerEnglish": "Printed listening script",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "1. 여: 여름휴가는 언제예요? 남: 8월 1일부터 5일까지예요.",
+              "learnerEnglish": "1. Woman: When is summer vacation? Man: It is from August 1 to 5.",
+              "learnerTamil": "1. பெண்: கோடை விடுமுறை எப்போது? ஆண்: ஆகஸ்ட் 1 முதல் 5 வரை."
+            },
+            {
+              "korean": "2. 남: 경주에 가면 뭘 하고 싶어요? 여: 박물관을 관람하고 싶어요.",
+              "learnerEnglish": "2. Man: What do you want to do when you go to Gyeongju? Woman: I want to visit a museum.",
+              "learnerTamil": "2. ஆண்: க்யோங்ஜுவுக்குச் சென்றால் என்ன செய்ய விரும்புகிறீர்கள்? பெண்: அருங்காட்சியகத்தைப் பார்வையிட விரும்புகிறேன்."
+            },
+            {
+              "korean": "3. 여: 제주도는 어땠어요? 남: 아주 좋았어요. 경치도 좋고 음식도 맛있었어요.",
+              "learnerEnglish": "3. Woman: How was Jejudo? Man: It was very nice. The scenery was beautiful and the food was delicious.",
+              "learnerTamil": "3. பெண்: ஜெஜு எப்படி இருந்தது? ஆண்: மிகவும் நன்றாக இருந்தது. காட்சியும் அழகாகவும் உணவும் சுவையாகவும் இருந்தது."
+            },
+            {
+              "korean": "4. 여: 무엇을 타고 가려고 해요?",
+              "learnerEnglish": "4. Woman: What are you planning to take to get there?",
+              "learnerTamil": "4. பெண்: எதில் செல்லத் திட்டமிட்டிருக்கிறீர்கள்?"
+            },
+            {
+              "korean": "5. 남: 이번 휴가 때 뭐 할 거예요?",
+              "learnerEnglish": "5. Man: What are you going to do this vacation?",
+              "learnerTamil": "5. ஆண்: இந்த விடுமுறையில் என்ன செய்யப் போகிறீர்கள்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "listening-picture-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "[1–2] Listen and choose the picture related to what you hear.",
+                "learnerTamil": "[1–2] கேட்டு, கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "summer-vacation-date-picture",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  }
+                },
+                {
+                  "id": "gyeongju-activity-picture",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  }
+                }
+              ],
+              "note": "The source’s numbered picture choices are visible above; no option is marked."
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerEnglish": "What are the two people talking about?",
+                "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "conversation-topic",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "운동",
+                        "learnerEnglish": "exercise",
+                        "learnerTamil": "உடற்பயிற்சி"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "여행",
+                        "learnerEnglish": "travel",
+                        "learnerTamil": "பயணம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "약속",
+                        "learnerEnglish": "appointment",
+                        "learnerTamil": "சந்திப்பு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "증상",
+                        "learnerEnglish": "symptom",
+                        "learnerTamil": "அறிகுறி"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are preserved without selecting an answer."
+            },
+            {
+              "id": "listening-transport-response",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+                "learnerTamil": "கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "travel-transport-response",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "비행기로 가려고 해요.",
+                        "learnerEnglish": "I’m planning to go by plane.",
+                        "learnerTamil": "விமானத்தில் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "월요일에 가려고 해요.",
+                        "learnerEnglish": "I’m planning to go on Monday.",
+                        "learnerTamil": "திங்கட்கிழமை செல்லத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "친구하고 가려고 해요.",
+                        "learnerEnglish": "I’m planning to go with a friend.",
+                        "learnerTamil": "நண்பருடன் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "제주도로 가려고 해요.",
+                        "learnerEnglish": "I’m planning to go to Jejudo.",
+                        "learnerTamil": "ஜெஜுவுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are preserved without selecting an answer."
+            },
+            {
+              "id": "listening-continuation",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose the most appropriate next line.",
+                "learnerTamil": "கேட்டு, தொடர்ந்து வருவதற்கு மிகவும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "next-line",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "부산은 바다가 아주 유명해요.",
+                        "learnerEnglish": "Busan is very famous for its beaches.",
+                        "learnerTamil": "பூசான் அதன் கடற்கரைகளுக்குப் மிகவும் புகழ்பெற்றது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "수영을 하러 해수욕장에 갔어요.",
+                        "learnerEnglish": "I went to the beach to swim.",
+                        "learnerTamil": "நீந்துவதற்காகக் கடற்கரைக்குச் சென்றேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "친구들하고 부산에 가려고 해요.",
+                        "learnerEnglish": "I’m planning to go to Busan with my friends.",
+                        "learnerTamil": "நண்பர்களுடன் பூசானுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "부산에 갈 때 기차를 타고 갔어요.",
+                        "learnerEnglish": "I took a train when I went to Busan.",
+                        "learnerTamil": "பூசானுக்குச் சென்றபோது ரயிலில் சென்றேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are preserved without selecting an answer."
+            }
+          ],
+          "audio": {
+            "track": 112,
+            "status": "unavailable",
+            "note": "Track 112 is printed on page 219, but neither the supplied PDF nor the repository contains a playable recording."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "chapter": 17,
+  "slug": "chapter-17",
+  "title": "휴가",
+  "englishTitle": "Vacation",
+  "description": "Talk about vacation plans and travel experiences, describe destinations, and say what you plan to do with -(으)ㄹ 때 and -(으)려고 하다.",
+  "heroImage": "/images/chapter-17/hero-vacation.webp",
+  "categoryDescriptions": {
+    "Travel Actions": "Plan a trip, book accommodation, pack, travel, and settle in.",
+    "Accommodation": "Common places to stay while travelling.",
+    "Travel Expressions": "Words and responses for talking about this vacation.",
+    "Travel Destinations": "Places to visit and ways to describe them.",
+    "Related Words": "Useful words printed with the travel-destination vocabulary."
+  },
+  "grammarLessons": [
+    {
+      "id": "when--eul-tta",
+      "koreanPattern": "-(으)ㄹ 때",
+      "tamilTitle": "நேரம் அல்லது ஒரு செயல் நிகழும் போது",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் -(으)ㄹ 때 சேர்த்து, ஒரு செயல் நிகழும் தருணத்தையோ அது தொடரும் காலத்தையோ சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வேருக்குப் பின் -을 때 சேர்க்கவும்",
+          "formula": "받침 உள்ள வினை/பெயரடை வேர் + -을 때",
+          "explanationTamil": "உதாரணம்: 먹다 → 먹을 때. செயலின் போது அல்லது அது நிகழும் நேரத்தை இது குறிக்கிறது."
+        },
+        {
+          "titleTamil": "மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வேருக்கு -ㄹ 때 சேர்க்கவும்",
+          "formula": "받침이 없거나 ㄹ인 வினை/பெயரடை வேர் + -ㄹ 때",
+          "explanationTamil": "உதாரணம்: 가다 → 갈 때, 만들다 → 만들 때."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "시간이 있을 때 여행을 가요.",
+          "romanization": "Sigani isseul ttae yeohaengeul gayo.",
+          "tamilMeaning": "நேரம் கிடைக்கும் போது பயணம் செல்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 212
+        },
+        {
+          "korean": "제주도에 갈 때 비행기를 타요.",
+          "romanization": "Jejudo-e gal ttae bihaenggireul tayo.",
+          "tamilMeaning": "ஜெஜுவுக்குச் செல்லும்போது விமானத்தில் செல்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 212
+        },
+        {
+          "korean": "음식을 만들 때 기분이 좋아요.",
+          "romanization": "Eumsigeul mandeul ttae gibuni joayo.",
+          "tamilMeaning": "உணவு சமைக்கும்போது மகிழ்ச்சியாக உணர்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 212
+        },
+        {
+          "korean": "휴가 때 부산에 갈 거예요.",
+          "romanization": "Hyuga ttae Busan-e gal geoyeyo.",
+          "tamilMeaning": "விடுமுறையில் பூசானுக்குச் செல்வேன்.",
+          "source": "textbook",
+          "sourcePage": 212
+        }
+      ],
+      "tipTamil": "நேரத்தைக் குறிக்கும் சில பெயர்ச்சொற்களுடன் பெயர்ச்சொல் + 때 பயன்படுத்தலாம். ஆனால் 주말, 요일, 오전, 오후 போன்ற சொற்களுடன் இந்த அமைப்பைப் பயன்படுத்த முடியாது.",
+      "sourcePages": [
+        212
+      ]
+    },
+    {
+      "id": "intention--eulyeogo-hada",
+      "koreanPattern": "-(으)려고 하다",
+      "tamilTitle": "செய்யும் நோக்கம் அல்லது திட்டம்",
+      "beginnerSummaryTamil": "ஒரு செயலைச் செய்யும் நோக்கம் அல்லது திட்டத்தைச் சொல்ல, வினைச்சொல்லின் அடிவேருடன் -(으)려고 하다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வினை வேருக்குப் பின் -으려고 하다 சேர்க்கவும்",
+          "formula": "받침 உள்ள வினைவேர் + -으려고 하다",
+          "explanationTamil": "உதாரணம்: 읽다 → 읽으려고 하다."
+        },
+        {
+          "titleTamil": "மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினை வேருக்கு -려고 하다 சேர்க்கவும்",
+          "formula": "받침이 없거나 ㄹ인 வினைவேர் + -려고 하다",
+          "explanationTamil": "உதாரணம்: 가다 → 가려고 하다, 만들다 → 만들려고 하다."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "저는 휴가 때 책을 많이 읽으려고 해요.",
+          "romanization": "Jeoneun hyuga ttae chaegeul mani ilgeuryeogo haeyo.",
+          "tamilMeaning": "விடுமுறையில் நிறைய புத்தகங்கள் படிக்கத் திட்டமிட்டிருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 215
+        },
+        {
+          "korean": "저는 내년에 이사하려고 해요.",
+          "romanization": "Jeoneun naenyeone isaharyeogo haeyo.",
+          "tamilMeaning": "அடுத்த ஆண்டு குடிபெயரத் திட்டமிட்டிருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 215
+        },
+        {
+          "korean": "저녁에 불고기를 만들려고 해요.",
+          "romanization": "Jeonyeoge bulgogireul mandeuryeogo haeyo.",
+          "tamilMeaning": "இரவு உணவுக்கு புல்கோகி செய்யத் திட்டமிட்டிருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 215
+        }
+      ],
+      "sourcePages": [
+        215
+      ]
+    }
+  ],
+  "source": {
+    "file": "17.pdf (user-provided source)",
+    "pages": "Printed pages 210–219",
+    "notes": "All ten supplied PDF pages were rendered and visually checked. Chapter 17 vocabulary, both grammar points, conversations, pronunciation, picture prompts, useful expression, Korean cultural heritage text, self-assessment, reading and listening questions, and the printed listening script are represented. Blank source activities remain unanswered; Tamil translations and guided-practice examples are learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "limitations": [
+      "The PDF references audio tracks 108, 109, 110, 111, and 112, but no playable audio files were supplied and no matching recordings exist in the repository. They are marked unavailable; browser-generated speech is not presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture prompts, writing, speaking, reading, and listening activities are preserved without selected answers.",
+      "Tamil translations, romanization, and examples marked guided-practice are supplementary learner support; printed English glosses and translations remain identified as source text.",
+      "The culture passage is transcribed from the supplied page; its historical and cultural statements have not been independently updated."
+    ]
+  },
+  "categories": [
+    "Travel Actions",
+    "Accommodation",
+    "Travel Expressions",
+    "Travel Destinations",
+    "Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch17-v001",
+      "chapter": 17,
+      "korean": "여행을 계획하다",
+      "romanization": "yeohaengeul gyehoekhada",
+      "tamilMeaning": "பயணத்தைத் திட்டமிடு",
+      "englishMeaning": "to plan a trip",
+      "sourceEnglish": "to plan a trip",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/plan-trip.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 휴가 때 친구하고 부산에 여행을 갈 거예요.",
+        "romanization": "Ibeon hyuga ttae chinguhago Busan-e yeohaengeul gal geoyeyo.",
+        "tamilMeaning": "இந்த விடுமுறையில் நண்பருடன் பூசானுக்கு சுற்றுலா செல்லப் போகிறேன்.",
+        "englishMeaning": "I’m going on a trip to Busan with a friend this vacation.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v002",
+      "chapter": 17,
+      "korean": "표를 사다",
+      "romanization": "pyoreul sada",
+      "tamilMeaning": "சீட்டு வாங்கு",
+      "englishMeaning": "to buy tickets",
+      "sourceEnglish": "to buy tickets",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/buy-tickets.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부산에 가려고 표를 샀어요.",
+        "romanization": "Busan-e garyeogo pyoreul sasseoyo.",
+        "tamilMeaning": "பூசானுக்குச் செல்ல நான் சீட்டுகள் வாங்கினேன்.",
+        "englishMeaning": "I bought tickets to go to Busan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v003",
+      "chapter": 17,
+      "korean": "숙소를 예약하다",
+      "romanization": "suksoreul yeyakhada",
+      "tamilMeaning": "தங்குமிடத்தை முன்பதிவு செய்",
+      "englishMeaning": "to book an accommodation",
+      "sourceEnglish": "to book an accommodation",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/book-accommodation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 싸고 좋은 호텔이 있어서 그 호텔을 예약했어요.",
+        "romanization": "Ne, ssago joeun hotel-i isseoseo geu hotel-eul yeyakhaesseoyo.",
+        "tamilMeaning": "ஆம், விலையும் தரமும் நல்ல ஹோட்டல் ஒன்று இருந்ததால் அதையே முன்பதிவு செய்தேன்.",
+        "englishMeaning": "Yes, there’s a cheap and nice hotel, so I booked that hotel.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v004",
+      "chapter": 17,
+      "korean": "짐을 싸다",
+      "romanization": "jimeul ssada",
+      "tamilMeaning": "சாமான்களைப் பொதி செய்",
+      "englishMeaning": "to pack luggage",
+      "sourceEnglish": "to pack luggage",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/pack-luggage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "짐을 싸고 있습니다.",
+        "romanization": "Jimeul ssago itseumnida.",
+        "tamilMeaning": "நான் பயணச் சாமான்களைப் பொதி செய்து கொண்டிருக்கிறேன்.",
+        "englishMeaning": "I am packing my luggage.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v005",
+      "chapter": 17,
+      "korean": "출발하다",
+      "romanization": "chulbalhada",
+      "tamilMeaning": "புறப்படு",
+      "englishMeaning": "to depart",
+      "sourceEnglish": "to depart",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/depart.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침에 일찍 출발해요.",
+        "romanization": "Achim-e iljjik chulbalhaeyo.",
+        "tamilMeaning": "நான் காலையில் சீக்கிரமாகப் புறப்படுகிறேன்.",
+        "englishMeaning": "I depart early in the morning.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v006",
+      "chapter": 17,
+      "korean": "도착하다",
+      "romanization": "dochakhada",
+      "tamilMeaning": "வந்து சேர்",
+      "englishMeaning": "to arrive",
+      "sourceEnglish": "to arrive",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/arrive.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기차가 오후에 도착해요.",
+        "romanization": "Gichaga ohu-e dochakhaeyo.",
+        "tamilMeaning": "ரயில் பிற்பகலில் வந்து சேரும்.",
+        "englishMeaning": "The train arrives in the afternoon.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v007",
+      "chapter": 17,
+      "korean": "짐을 풀다",
+      "romanization": "jimeul pulda",
+      "tamilMeaning": "சாமான்களைப் பிரித்து வை",
+      "englishMeaning": "to unpack luggage",
+      "sourceEnglish": "to unpack luggage",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/unpack-luggage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "숙소에 도착해서 짐을 풀었어요.",
+        "romanization": "Sukso-e dochakhaeseo jimeul pureosseoyo.",
+        "tamilMeaning": "தங்குமிடத்தை அடைந்து சாமான்களைப் பிரித்து வைத்தேன்.",
+        "englishMeaning": "I arrived at the accommodation and unpacked my luggage.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v008",
+      "chapter": 17,
+      "korean": "묵다",
+      "romanization": "mukda",
+      "tamilMeaning": "தங்கி இரு",
+      "englishMeaning": "to stay",
+      "sourceEnglish": "to stay",
+      "category": "Travel Actions",
+      "image": "/images/chapter-17/vocabulary/stay.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부산에서 호텔에 묵을 거예요.",
+        "romanization": "Busan-eseo hotel-e mugeul geoyeyo.",
+        "tamilMeaning": "பூசானில் ஒரு ஹோட்டலில் தங்கப் போகிறேன்.",
+        "englishMeaning": "I’m going to stay at a hotel in Busan.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v009",
+      "chapter": 17,
+      "korean": "숙소",
+      "romanization": "sukso",
+      "tamilMeaning": "தங்குமிடம்",
+      "englishMeaning": "accommodation",
+      "sourceEnglish": "accommodation",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/accommodation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "숙소는 예약했어요?",
+        "romanization": "Sukso-neun yeyakhaesseoyo?",
+        "tamilMeaning": "தங்குமிடத்தை முன்பதிவு செய்துவிட்டீர்களா?",
+        "englishMeaning": "Have you booked accommodation?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v010",
+      "chapter": 17,
+      "korean": "호텔",
+      "romanization": "hotel",
+      "tamilMeaning": "ஹோட்டல்",
+      "englishMeaning": "hotel",
+      "sourceEnglish": "hotel",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/hotel.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "싸고 좋은 호텔이 있어서 그 호텔을 예약했어요.",
+        "romanization": "Ssago joeun hotel-i isseoseo geu hotel-eul yeyakhaesseoyo.",
+        "tamilMeaning": "விலையும் தரமும் நல்ல ஹோட்டல் ஒன்று இருந்ததால் அதையே முன்பதிவு செய்தேன்.",
+        "englishMeaning": "There’s a cheap and nice hotel, so I booked that hotel.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v011",
+      "chapter": 17,
+      "korean": "콘도",
+      "romanization": "kondo",
+      "tamilMeaning": "விடுமுறைத் தங்குமிட வளாகம்",
+      "englishMeaning": "membership resort",
+      "sourceEnglish": "membership resort",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/condo.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닷가 콘도에서 묵고 싶어요.",
+        "romanization": "Badatga condo-eseo mukgo sipeoyo.",
+        "tamilMeaning": "கடற்கரையோர விடுமுறைத் தங்குமிடத்தில் தங்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to stay at a seaside resort.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v012",
+      "chapter": 17,
+      "korean": "민박",
+      "romanization": "minbak",
+      "tamilMeaning": "வீட்டுத் தங்குமிடம்",
+      "englishMeaning": "B&B (bed and breakfast)",
+      "sourceEnglish": "B&B (bed and breakfast)",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/bed-and-breakfast.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여행지에서 민박에 묵었어요.",
+        "romanization": "Yeohaengji-eseo minbak-e mukeosseoyo.",
+        "tamilMeaning": "சுற்றுலா இடத்தில் ஒரு வீட்டுத் தங்குமிடத்தில் தங்கினேன்.",
+        "englishMeaning": "I stayed at a B&B at the travel destination.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v013",
+      "chapter": 17,
+      "korean": "유스 호스텔",
+      "romanization": "yuseu hoseutel",
+      "tamilMeaning": "இளைஞர் விடுதி",
+      "englishMeaning": "youth hostel",
+      "sourceEnglish": "youth hostel",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/youth-hostel.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유스 호스텔을 예약했어요.",
+        "romanization": "Yuseu hoseutel-eul yeyakhaesseoyo.",
+        "tamilMeaning": "இளைஞர் விடுதியை முன்பதிவு செய்தேன்.",
+        "englishMeaning": "I booked a youth hostel.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v014",
+      "chapter": 17,
+      "korean": "펜션",
+      "romanization": "pensyeon",
+      "tamilMeaning": "சுற்றுலா குடில்",
+      "englishMeaning": "cottage",
+      "sourceEnglish": "cottage",
+      "category": "Accommodation",
+      "image": "/images/chapter-17/vocabulary/cottage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가족하고 펜션에서 묵을 거예요.",
+        "romanization": "Gajokhago pensyeon-eseo mugeul geoyeyo.",
+        "tamilMeaning": "குடும்பத்துடன் ஒரு சுற்றுலா குடிலில் தங்கப் போகிறேன்.",
+        "englishMeaning": "I’m going to stay at a cottage with my family.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "accommodation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v015",
+      "chapter": 17,
+      "korean": "이번",
+      "romanization": "ibeon",
+      "tamilMeaning": "இந்த முறை",
+      "englishMeaning": "this time",
+      "sourceEnglish": "this time",
+      "category": "Travel Expressions",
+      "image": "/images/chapter-17/vocabulary/this-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 휴가 때 뭐 할 거예요?",
+        "romanization": "Ibeon hyuga ttae mwo hal geoyeyo?",
+        "tamilMeaning": "இந்த விடுமுறையில் என்ன செய்யப் போகிறீர்கள்?",
+        "englishMeaning": "What are you going to do this vacation?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-expressions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v016",
+      "chapter": 17,
+      "korean": "휴가",
+      "romanization": "hyuga",
+      "tamilMeaning": "விடுமுறை",
+      "englishMeaning": "vacation",
+      "sourceEnglish": "vacation",
+      "category": "Travel Expressions",
+      "image": "/images/chapter-17/vocabulary/vacation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴가 때 뭐 하려고 해요?",
+        "romanization": "Hyuga ttae mwo haryeogo haeyo?",
+        "tamilMeaning": "விடுமுறையில் என்ன செய்யத் திட்டமிட்டிருக்கிறீர்கள்?",
+        "englishMeaning": "What are you planning to do during vacation?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-expressions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v017",
+      "chapter": 17,
+      "korean": "그래요?",
+      "romanization": "geuraeyo",
+      "tamilMeaning": "அப்படியா?",
+      "englishMeaning": "really?",
+      "sourceEnglish": "really?",
+      "category": "Travel Expressions",
+      "image": "/images/chapter-17/vocabulary/really.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그래요? 부산에 갈 때 뭘 타고 가요?",
+        "romanization": "Geuraeyo? Busan-e gal ttae mwol tago gayo?",
+        "tamilMeaning": "அப்படியா? பூசானுக்குச் செல்லும்போது எதில் போகிறீர்கள்?",
+        "englishMeaning": "Really? How are you getting to Busan?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "travel-expressions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 211
+    },
+    {
+      "id": "ch17-v018",
+      "chapter": 17,
+      "korean": "산",
+      "romanization": "san",
+      "tamilMeaning": "மலை",
+      "englishMeaning": "mountain",
+      "sourceEnglish": "mountain",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/mountain.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴가 때 산에 가고 싶어요.",
+        "romanization": "Hyuga ttae san-e gago sipeoyo.",
+        "tamilMeaning": "விடுமுறையில் மலைக்குச் செல்ல விரும்புகிறேன்.",
+        "englishMeaning": "I want to go to the mountains during vacation.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v019",
+      "chapter": 17,
+      "korean": "호수",
+      "romanization": "hosu",
+      "tamilMeaning": "ஏரி",
+      "englishMeaning": "lake",
+      "sourceEnglish": "lake",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/lake.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "호수에서 사진을 찍어요.",
+        "romanization": "Hosu-eseo sajineul jjigeoyo.",
+        "tamilMeaning": "ஏரியில் படங்கள் எடுக்கிறேன்.",
+        "englishMeaning": "I take pictures at the lake.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v020",
+      "chapter": 17,
+      "korean": "강",
+      "romanization": "gang",
+      "tamilMeaning": "ஆறு",
+      "englishMeaning": "river",
+      "sourceEnglish": "river",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/river.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "강을 따라 걸어요.",
+        "romanization": "Gang-eul ttara georeoyo.",
+        "tamilMeaning": "ஆற்றங்கரையோரமாக நடக்கிறேன்.",
+        "englishMeaning": "I walk along the river.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v021",
+      "chapter": 17,
+      "korean": "바다",
+      "romanization": "bada",
+      "tamilMeaning": "கடல்",
+      "englishMeaning": "sea",
+      "sourceEnglish": "sea",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/sea.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바다에 가고 싶어요.",
+        "romanization": "Bada-e gago sipeoyo.",
+        "tamilMeaning": "கடலுக்குச் செல்ல விரும்புகிறேன்.",
+        "englishMeaning": "I want to go to the sea.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v022",
+      "chapter": 17,
+      "korean": "섬",
+      "romanization": "seom",
+      "tamilMeaning": "தீவு",
+      "englishMeaning": "island",
+      "sourceEnglish": "island",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/island.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제주도는 아름다운 섬이에요.",
+        "romanization": "Jejudo-neun areumdaun seom-ieyo.",
+        "tamilMeaning": "ஜெஜு ஒரு அழகான தீவு.",
+        "englishMeaning": "Jejudo is a beautiful island.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v023",
+      "chapter": 17,
+      "korean": "온천",
+      "romanization": "oncheon",
+      "tamilMeaning": "வெந்நீர் ஊற்று",
+      "englishMeaning": "hot spring",
+      "sourceEnglish": "hot spring",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/hot-spring.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온천에서 쉬고 싶어요.",
+        "romanization": "Oncheon-eseo swigo sipeoyo.",
+        "tamilMeaning": "வெந்நீர் ஊற்றில் ஓய்வெடுக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to relax at a hot spring.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v024",
+      "chapter": 17,
+      "korean": "유적지",
+      "romanization": "yujeokji",
+      "tamilMeaning": "வரலாற்றுச் சின்னங்கள் உள்ள இடம்",
+      "englishMeaning": "historic site",
+      "sourceEnglish": "historic site",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/historic-site.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유적지를 구경하러 가려고 해요.",
+        "romanization": "Yujeokjireul gugyeonghareo garyeogo haeyo.",
+        "tamilMeaning": "வரலாற்றுச் சின்னங்களைப் பார்வையிடச் செல்லத் திட்டமிட்டிருக்கிறேன்.",
+        "englishMeaning": "I’m planning to go sightseeing at the historic sites.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v025",
+      "chapter": 17,
+      "korean": "민속촌",
+      "romanization": "minsokchon",
+      "tamilMeaning": "பாரம்பரிய நாட்டுப்புறக் கிராமம்",
+      "englishMeaning": "folk village",
+      "sourceEnglish": "folk village",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/folk-village.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "민속촌에서 전통 가옥을 구경했어요.",
+        "romanization": "Minsokchon-eseo jeontong gagugeul gugyeonghaesseoyo.",
+        "tamilMeaning": "நாட்டுப்புறக் கிராமத்தில் பாரம்பரிய வீடுகளைப் பார்த்தேன்.",
+        "englishMeaning": "I looked around the traditional houses in the folk village.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v026",
+      "chapter": 17,
+      "korean": "놀이공원",
+      "romanization": "norigongwon",
+      "tamilMeaning": "கேளிக்கைப் பூங்கா",
+      "englishMeaning": "amusement park",
+      "sourceEnglish": "amusement park",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/amusement-park.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 놀이공원에 갈 거예요.",
+        "romanization": "Jumal-e norigongwon-e gal geoyeyo.",
+        "tamilMeaning": "இந்த வார இறுதியில் கேளிக்கைப் பூங்காவுக்குச் செல்வேன்.",
+        "englishMeaning": "I’m going to the amusement park this weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v027",
+      "chapter": 17,
+      "korean": "해수욕장",
+      "romanization": "haesuyokjang",
+      "tamilMeaning": "கடற்கரை நீராடும் இடம்",
+      "englishMeaning": "beach",
+      "sourceEnglish": "beach",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/beach.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "해수욕장에 갔어요.",
+        "romanization": "Haesuyokjang-e gasseoyo.",
+        "tamilMeaning": "கடற்கரைக்குச் சென்றேன்.",
+        "englishMeaning": "I went to the beach.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v028",
+      "chapter": 17,
+      "korean": "아름답다",
+      "romanization": "areumdapda",
+      "tamilMeaning": "அழகாக இரு",
+      "englishMeaning": "to be beautiful",
+      "sourceEnglish": "to be beautiful",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/beautiful.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정말 아름다워요.",
+        "romanization": "Jeongmal areumdawoyo.",
+        "tamilMeaning": "அவை உண்மையிலேயே அழகாக இருக்கின்றன.",
+        "englishMeaning": "They’re really beautiful.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v029",
+      "chapter": 17,
+      "korean": "유명하다",
+      "romanization": "yumyeonghada",
+      "tamilMeaning": "புகழ்பெற்றதாக இரு",
+      "englishMeaning": "to be famous",
+      "sourceEnglish": "to be famous",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/famous.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부산은 바다가 아주 유명해요.",
+        "romanization": "Busan-eun badaga aju yumyeonghaeyo.",
+        "tamilMeaning": "பூசான் அதன் கடற்கரைகளுக்குப் புகழ்பெற்றது.",
+        "englishMeaning": "Busan is famous for its beaches.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v030",
+      "chapter": 17,
+      "korean": "경치가 좋다",
+      "romanization": "gyeongchiga jota",
+      "tamilMeaning": "காட்சி அழகாக இரு",
+      "englishMeaning": "to be scenic",
+      "sourceEnglish": "to be scenic",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/scenic.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경치가 좋고 음식도 맛있었어요.",
+        "romanization": "Gyeongchiga joko eumsikdo masisseosseoyo.",
+        "tamilMeaning": "காட்சிகள் அழகாகவும் உணவும் சுவையாகவும் இருந்தன.",
+        "englishMeaning": "The scenery was beautiful and the food was delicious.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v031",
+      "chapter": 17,
+      "korean": "구경하다",
+      "romanization": "gugyeonghada",
+      "tamilMeaning": "சுற்றிப் பார்த்து ரசிக்க",
+      "englishMeaning": "to sightsee",
+      "sourceEnglish": "to sightsee",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/sightsee.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유적지를 구경하러 가려고 해요.",
+        "romanization": "Yujeokjireul gugyeonghareo garyeogo haeyo.",
+        "tamilMeaning": "வரலாற்றுச் சின்னங்களைச் சுற்றிப் பார்க்கச் செல்லத் திட்டமிட்டிருக்கிறேன்.",
+        "englishMeaning": "I’m planning to go sightseeing at the historic sites.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v032",
+      "chapter": 17,
+      "korean": "관람하다",
+      "romanization": "gwallamhada",
+      "tamilMeaning": "பார்வையிடு",
+      "englishMeaning": "to watch",
+      "sourceEnglish": "to watch",
+      "category": "Travel Destinations",
+      "image": "/images/chapter-17/vocabulary/watch.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "박물관을 관람하고 싶어요.",
+        "romanization": "Bangmulgwaneul gwallamhago sipeoyo.",
+        "tamilMeaning": "அருங்காட்சியகத்தைப் பார்வையிட விரும்புகிறேன்.",
+        "englishMeaning": "I want to visit the museum.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "destinations"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v033",
+      "chapter": 17,
+      "korean": "아주",
+      "romanization": "aju",
+      "tamilMeaning": "மிகவும்",
+      "englishMeaning": "very",
+      "sourceEnglish": "very",
+      "category": "Related Words",
+      "image": "/images/chapter-17/destination-words/very.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아주 좋았어요.",
+        "romanization": "Aju joasseoyo.",
+        "tamilMeaning": "அது மிகவும் நன்றாக இருந்தது.",
+        "englishMeaning": "It was very nice.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v034",
+      "chapter": 17,
+      "korean": "등산",
+      "romanization": "deungsan",
+      "tamilMeaning": "மலை ஏற்றம்",
+      "englishMeaning": "hiking",
+      "sourceEnglish": "hiking",
+      "category": "Related Words",
+      "image": "/images/chapter-17/destination-words/hiking.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한라산 등산도 했어요.",
+        "romanization": "Hallasan deungsando haesseoyo.",
+        "tamilMeaning": "ஹல்லாசான் மலையிலும் ஏறினேன்.",
+        "englishMeaning": "I also hiked Hallasan Mountain.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v035",
+      "chapter": 17,
+      "korean": "다음",
+      "romanization": "daeum",
+      "tamilMeaning": "அடுத்த",
+      "englishMeaning": "next",
+      "sourceEnglish": "next",
+      "category": "Related Words",
+      "image": "/images/chapter-17/destination-words/next.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저도 다음 휴가 때 가족하고 제주도에 가려고 해요.",
+        "romanization": "Jeodo daeum hyuga ttae gajokhago Jejudo-e garyeogo haeyo.",
+        "tamilMeaning": "நானும் அடுத்த விடுமுறையில் குடும்பத்துடன் ஜெஜு தீவுக்குச் செல்லத் திட்டமிட்டிருக்கிறேன்.",
+        "englishMeaning": "I’m planning to go to Jejudo Island with my family for my next vacation, too.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 214
+    },
+    {
+      "id": "ch17-v036",
+      "chapter": 17,
+      "korean": "꼭",
+      "romanization": "kkok",
+      "tamilMeaning": "கண்டிப்பாக",
+      "englishMeaning": "definitely",
+      "sourceEnglish": "definitely",
+      "category": "Related Words",
+      "image": "/images/chapter-17/destination-words/definitely.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "해수욕장하고 한라산에 꼭 가세요.",
+        "romanization": "Haesuyokjanghago Hallasan-e kkok gaseyo.",
+        "tamilMeaning": "கடற்கரைக்கும் ஹல்லாசான் மலைக்கும் கண்டிப்பாகச் செல்லுங்கள்.",
+        "englishMeaning": "Definitely visit the beach and Hallasan Mountain.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-17",
+        "travel",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 214
+    }
+  ]
+}

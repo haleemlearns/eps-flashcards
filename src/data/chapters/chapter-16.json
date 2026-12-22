@@ -1,0 +1,1086 @@
+{
+  "chapter": 16,
+  "slug": "chapter-16",
+  "title": "집 구하기",
+  "englishTitle": "Finding a House",
+  "description": "Ask about a house you are looking for, describe residential environments, and express wishes with -고 싶다 and contrasts with -지만.",
+  "heroImage": "/images/chapter-16/hero-house.webp",
+  "categoryDescriptions": {
+    "Types of Housing": "Seven housing types listed on printed page 201.",
+    "Finding a House": "Six steps and actions in the printed house-search sequence on page 201.",
+    "Related Words": "Favor, monthly rent, security deposit, finding, expiry, and comfort terms from page 201.",
+    "Residential Environment": "Room-size, cleanliness, noise, and the source labels 집 (house) and 방 (room), printed page 204.",
+    "Neighborhood Features": "Transportation, view, facilities, and related evaluative words printed page 204."
+  },
+  "practicePattern": {
+    "korean": "어디에서 살고 싶어요? — 아파트에서 살고 싶어요.",
+    "romanization": "Eodieseo salgo sipeoyo? — Apateueseo salgo sipeoyo.",
+    "tamilMeaning": "எங்கே வாழ விரும்புகிறீர்கள்? — அடுக்குமாடிக் குடியிருப்பில் வாழ விரும்புகிறேன்.",
+    "englishMeaning": "Where do you want to live? — I want to live in an apartment.",
+    "note": "Model dialogue and speaking cues, printed page 203."
+  },
+  "grammarLessons": [
+    {
+      "id": "desire--go-sipda",
+      "koreanPattern": "-고 싶다",
+      "tamilTitle": "விருப்பம் அல்லது ஆசையைத் தெரிவிக்கும் -고 싶다",
+      "beginnerSummaryTamil": "வினைச்சொல்லுடன் -고 싶다 சேர்த்து ஒருவர் செய்ய விரும்பும் செயலைச் சொல்லலாம். மூன்றாம் நபரின் விருப்பத்துக்கு -고 싶어 하다 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுக்குப் பின் -고 싶다 சேர்க்கவும்",
+          "formula": "வினைவேர் + -고 싶다",
+          "explanationTamil": "செய்யும் விருப்பம் அல்லது ஆசையைத் தெரிவிக்க -고 싶다 பயன்படுத்தவும். கூற்றுவாக்கியங்களில் பொதுவாக முதலாம் நபருடனும், கேள்விகளில் இரண்டாம் நபருடனும் வரும்."
+        },
+        {
+          "titleTamil": "மூன்றாம் நபரின் விருப்பத்துக்கு -고 싶어 하다 பயன்படுத்தவும்",
+          "formula": "மூன்றாம் நபர் + வினைவேர் + -고 싶어 하다",
+          "explanationTamil": "மற்றொருவரின் விருப்பம் அல்லது ஆசையை விவரிக்கும் போது -고 싶어 하다 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "원룸에서 살고 싶어요.",
+          "romanization": "Wonrumeseo salgo sipeoyo.",
+          "tamilMeaning": "ஒரே அறை குடியிருப்பில் வாழ விரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 202
+        },
+        {
+          "korean": "주말에 집에서 쉬고 싶어요.",
+          "romanization": "Jumare jibe-seo swigo sipeoyo.",
+          "tamilMeaning": "வார இறுதியில் வீட்டில் ஓய்வெடுக்க விரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 202
+        },
+        {
+          "korean": "보증금이 싼 집을 구하고 싶어요.",
+          "romanization": "Bojeunggeumi ssan jibeul guhago sipeoyo.",
+          "tamilMeaning": "வைப்புத் தொகை குறைவான வீட்டைக் கண்டுபிடிக்க விரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 202
+        },
+        {
+          "korean": "아내는 고향에서 살고 싶어 해요.",
+          "romanization": "Anaeneun gohyangeseo salgo sipeo haeyo.",
+          "tamilMeaning": "மனைவி தன் சொந்த ஊரில் வாழ விரும்புகிறார்.",
+          "source": "textbook",
+          "sourcePage": 202
+        }
+      ],
+      "tipTamil": "நான் அல்லது நீங்கள் விரும்புவது குறித்து -고 싶다 பயன்படுத்தப்படுகிறது. பிறர் விருப்பத்தைச் சொல்லும்போது -고 싶어 하다 என்ற வடிவத்தை நினைவில் கொள்ளுங்கள்.",
+      "sourcePages": [
+        202
+      ]
+    },
+    {
+      "id": "contrast--jiman",
+      "koreanPattern": "-지만",
+      "tamilTitle": "மாறுபாட்டைக் காட்டும் -지만",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடை வேருடன் -지만 சேர்த்து, முன் வரும் கருத்துக்கும் பின் வரும் கருத்துக்கும் இடையிலான மாறுபாட்டைக் காட்டலாம்.",
+      "rules": [
+        {
+          "titleTamil": "இரண்டு மாறுபட்ட கருத்துகளை இணைக்கவும்",
+          "formula": "வினை/பெயரடை வேர் + -지만",
+          "explanationTamil": "ஒரு நிலை அல்லது செயலைச் சொல்லி, அதற்கு மாறான மற்றொரு கருத்தைத் தொடர்ந்து கூற -지만 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "우리 집은 월세가 비싸지만 전망이 좋아요.",
+          "romanization": "Uri jibeun wolsega bissajiman jeonmangi joayo.",
+          "tamilMeaning": "எங்கள் வீட்டின் மாத வாடகை அதிகம், ஆனால் காட்சி நன்றாக உள்ளது.",
+          "source": "textbook",
+          "sourcePage": 205
+        },
+        {
+          "korean": "기숙사에서 편의점은 가깝지만 시장은 멀어요.",
+          "romanization": "Gisuksaeseo pyeonuijeomeun gakkajiman sijangeun meoreoyo.",
+          "tamilMeaning": "விடுதிக்கு அருகில் வசதிக் கடை உள்ளது, ஆனால் சந்தை தொலைவில் உள்ளது.",
+          "source": "textbook",
+          "sourcePage": 205
+        },
+        {
+          "korean": "일요일이지만 출근해야 돼요.",
+          "romanization": "Iryoilijiman chulgeunhaeya dwaeyo.",
+          "tamilMeaning": "ஞாயிற்றுக்கிழமை, ஆனால் வேலைக்குச் செல்ல வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 205
+        }
+      ],
+      "tipTamil": "-지만 என்பது “ஆனால்” என்ற பொருளில் இரண்டு எதிர்மறையான அல்லது மாறுபட்ட கருத்துகளை இணைக்கிறது.",
+      "sourcePages": [
+        205
+      ]
+    }
+  ],
+  "source": {
+    "file": "16.pdf (user-provided source)",
+    "pages": "200–209",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 200–209. The 36 displayed vocabulary items, both grammar points, opening dialogue, real-estate conversations, pronunciation, speaking prompts, useful expression, Korea housing culture passage, self-assessment, all reading/listening questions, and the printed listening script are represented. Source-page scans and source-derived image assets are included. Tamil translations, romanization, and guided-practice examples are learner support. No unanswered activity or test response is supplied as an answer.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "limitations": [
+      "The PDF references source audio tracks 103, 104, 105, 106, and 107, but no playable audio files were supplied and no matching tracks exist in the repository. They are marked unavailable; generated speech is not presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture prompts, writing, matching, reading, and listening activities remain unanswered.",
+      "Tamil translations, romanization, and examples marked guided-practice are supplementary learner support; printed English glosses and translations remain identified as source text.",
+      "The culture passage cites the Ministry of Land, Infrastructure and Transport’s 2022 Housing Survey; its percentage and trend statements are transcribed as printed, not independently updated."
+    ]
+  },
+  "categories": [
+    "Types of Housing",
+    "Finding a House",
+    "Related Words",
+    "Residential Environment",
+    "Neighborhood Features"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch16-v001",
+      "chapter": 16,
+      "korean": "아파트",
+      "romanization": "apateu",
+      "tamilMeaning": "அடுக்குமாடிக் குடியிருப்பு",
+      "englishMeaning": "apartment",
+      "sourceEnglish": "apartment",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/apartment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아파트에서 살고 싶어요.",
+        "romanization": "Apateueseo salgo sipeoyo.",
+        "tamilMeaning": "அடுக்குமாடிக் குடியிருப்பில் வாழ விரும்புகிறேன்.",
+        "englishMeaning": "I want to live in an apartment.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v002",
+      "chapter": 16,
+      "korean": "빌라",
+      "romanization": "billa",
+      "tamilMeaning": "சிறிய அடுக்குமாடி வீடு",
+      "englishMeaning": "small apartment",
+      "sourceEnglish": "small apartment",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/villa.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빌라에서 살고 싶어요.",
+        "romanization": "Billaeseo salgo sipeoyo.",
+        "tamilMeaning": "ஒரு சிறிய அடுக்குமாடி வீட்டில் வாழ விரும்புகிறேன்.",
+        "englishMeaning": "I want to live in a small apartment.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v003",
+      "chapter": 16,
+      "korean": "주택",
+      "romanization": "jutaek",
+      "tamilMeaning": "தனிவீடு",
+      "englishMeaning": "house",
+      "sourceEnglish": "house",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조용한 주택에서 살고 싶어요.",
+        "romanization": "Joyonghan jutaegeseo salgo sipeoyo.",
+        "tamilMeaning": "அமைதியான வீட்டில் வாழ விரும்புகிறேன்.",
+        "englishMeaning": "I want to live in a quiet house.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v004",
+      "chapter": 16,
+      "korean": "오피스텔",
+      "romanization": "opiseutel",
+      "tamilMeaning": "அலுவலகம்-குடியிருப்பு கட்டிடம்",
+      "englishMeaning": "officetel",
+      "sourceEnglish": "officetel",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/officetel.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 오피스텔은 어때요?",
+        "romanization": "I opiseutelleun eottaeyo?",
+        "tamilMeaning": "இந்த அலுவலகம்-குடியிருப்பு கட்டிடம் எப்படி இருக்கிறது?",
+        "englishMeaning": "What do you think of this officetel?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v005",
+      "chapter": 16,
+      "korean": "기숙사",
+      "romanization": "gisuksa",
+      "tamilMeaning": "மாணவர் விடுதி",
+      "englishMeaning": "dormitory",
+      "sourceEnglish": "dormitory",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/dormitory.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사가 가까워요?",
+        "romanization": "Gisuksaga gakkawoyo?",
+        "tamilMeaning": "விடுதி அருகில் இருக்கிறதா?",
+        "englishMeaning": "Is the dormitory nearby?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v006",
+      "chapter": 16,
+      "korean": "원룸",
+      "romanization": "wonrum",
+      "tamilMeaning": "ஒரே அறை குடியிருப்பு",
+      "englishMeaning": "studio apartment",
+      "sourceEnglish": "studio apartment",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/studio-apartment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원룸에서 살고 싶어요.",
+        "romanization": "Wonrumeseo salgo sipeoyo.",
+        "tamilMeaning": "ஒரே அறை குடியிருப்பில் வாழ விரும்புகிறேன்.",
+        "englishMeaning": "I want to live in a studio apartment.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v007",
+      "chapter": 16,
+      "korean": "고시원",
+      "romanization": "gosiwon",
+      "tamilMeaning": "கோஷிவோன்; மாணவர்கள் வாடகைக்கு எடுக்கும் சிறிய அறை",
+      "englishMeaning": "a small room typically rented by students",
+      "sourceEnglish": "a small room typically rented by students",
+      "category": "Types of Housing",
+      "image": "/images/chapter-16/vocabulary/goshiwon.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고시원은 작은 방이에요.",
+        "romanization": "Gosiwoneun jageun bangieyo.",
+        "tamilMeaning": "கோஷிவோன் என்பது சிறிய அறை.",
+        "englishMeaning": "A goshiwon is a small room.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "types-of-housing"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v008",
+      "chapter": 16,
+      "korean": "부동산에 가다",
+      "romanization": "budongsane gada",
+      "tamilMeaning": "ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்",
+      "englishMeaning": "to go to a real estate agency",
+      "sourceEnglish": "to go to a real estate agency",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/real-estate-agency.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주말에 나하고 같이 부동산에 가 주세요.",
+        "romanization": "Ibeon jumare na-hago gachi budongsane ga juseyo.",
+        "tamilMeaning": "இந்த வார இறுதியில் என்னுடன் ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்லுங்கள்.",
+        "englishMeaning": "Please go to the real estate agency with me this weekend.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v009",
+      "chapter": 16,
+      "korean": "집을 알아보다",
+      "romanization": "jibeul araboda",
+      "tamilMeaning": "வீட்டைத் தேடிப் பார்",
+      "englishMeaning": "to look for a house",
+      "sourceEnglish": "to look for a house",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/search-for-house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원룸을 알아보고 싶어서 왔어요.",
+        "romanization": "Wonrumeul arabogo sipeoseo wasseoyo.",
+        "tamilMeaning": "ஒரே அறை குடியிருப்பைத் தேடிப் பார்க்க விரும்பி வந்தேன்.",
+        "englishMeaning": "I came because I want to look for a studio apartment.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v010",
+      "chapter": 16,
+      "korean": "집을 보다",
+      "romanization": "jibeul boda",
+      "tamilMeaning": "வீட்டைப் பார்வையிடு",
+      "englishMeaning": "to view a house",
+      "sourceEnglish": "to view a house",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/view-house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저녁에 집을 보고 싶어요.",
+        "romanization": "Jeonyeoge jibeul bogo sipeoyo.",
+        "tamilMeaning": "மாலையில் வீட்டைப் பார்க்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to view the house in the evening.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v011",
+      "chapter": 16,
+      "korean": "계약하다",
+      "romanization": "gyeyakhada",
+      "tamilMeaning": "ஒப்பந்தம் செய் / கையெழுத்திடு",
+      "englishMeaning": "to sign the contract",
+      "sourceEnglish": "to sign the contract",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/contract-signing.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 집을 계약할 거예요.",
+        "romanization": "Naeil jibeul gyeyakhal geoyeyo.",
+        "tamilMeaning": "நாளை வீட்டுக்கான ஒப்பந்தத்தில் கையெழுத்திடுவேன்.",
+        "englishMeaning": "I will sign the contract for the house tomorrow.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v012",
+      "chapter": 16,
+      "korean": "계약금을 내다",
+      "romanization": "gyeyakgeumeul naeda",
+      "tamilMeaning": "ஒப்பந்த முன்பணத்தைச் செலுத்து",
+      "englishMeaning": "to pay the holding deposit",
+      "sourceEnglish": "to pay the holding deposit",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/contract-signing.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계약금을 내고 집을 계약해요.",
+        "romanization": "Gyeyakgeumeul naego jibeul gyeyakhaeyo.",
+        "tamilMeaning": "ஒப்பந்த முன்பணத்தைச் செலுத்தி வீட்டுக்கான ஒப்பந்தம் செய்கிறேன்.",
+        "englishMeaning": "I pay the holding deposit and sign the contract for the house.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v013",
+      "chapter": 16,
+      "korean": "이사하다",
+      "romanization": "isahada",
+      "tamilMeaning": "வீடு மாறு / குடிபெயர்",
+      "englishMeaning": "to move",
+      "sourceEnglish": "to move",
+      "category": "Finding a House",
+      "image": "/images/chapter-16/vocabulary/move-house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "월세가 비싸서 이사하고 싶어요.",
+        "romanization": "Wolsega bissaseo isahago sipeoyo.",
+        "tamilMeaning": "மாத வாடகை அதிகமாக இருப்பதால் குடிபெயர விரும்புகிறேன்.",
+        "englishMeaning": "The monthly rent is expensive, so I want to move.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "finding-a-house"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v014",
+      "chapter": 16,
+      "korean": "부탁",
+      "romanization": "butak",
+      "tamilMeaning": "வேண்டுகோள் / உதவி",
+      "englishMeaning": "favor",
+      "sourceEnglish": "favor",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/favor.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다라 씨, 부탁이 있어요.",
+        "romanization": "Dara ssi, butagi isseoyo.",
+        "tamilMeaning": "தாரா, உங்களிடம் ஒரு வேண்டுகோள் இருக்கிறது.",
+        "englishMeaning": "Dara, I have a favor to ask.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v015",
+      "chapter": 16,
+      "korean": "월세",
+      "romanization": "wolse",
+      "tamilMeaning": "மாத வாடகை",
+      "englishMeaning": "monthly rent",
+      "sourceEnglish": "monthly rent",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/monthly-rent.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "월세가 비싸서 이사하고 싶어요.",
+        "romanization": "Wolsega bissaseo isahago sipeoyo.",
+        "tamilMeaning": "மாத வாடகை அதிகமாக இருப்பதால் குடிபெயர விரும்புகிறேன்.",
+        "englishMeaning": "The monthly rent is expensive, so I want to move.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v016",
+      "chapter": 16,
+      "korean": "보증금",
+      "romanization": "bojeunggeum",
+      "tamilMeaning": "பாதுகாப்பு வைப்புத் தொகை",
+      "englishMeaning": "security deposit",
+      "sourceEnglish": "security deposit",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/security-deposit.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보증금이 싼 집을 구하고 싶어요.",
+        "romanization": "Bojeunggeumi ssan jibeul guhago sipeoyo.",
+        "tamilMeaning": "வைப்புத் தொகை குறைவான வீட்டைக் கண்டுபிடிக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to find a house with a low security deposit.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v017",
+      "chapter": 16,
+      "korean": "구하다",
+      "romanization": "guhada",
+      "tamilMeaning": "தேடு / கண்டுபிடி",
+      "englishMeaning": "to find",
+      "sourceEnglish": "to find",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/find.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아직 집을 못 구했는데 같이 부동산에 가 줄 수 있어요?",
+        "romanization": "Ajik jibeul mot guhaenneunde gachi budongsane ga jul su isseoyo?",
+        "tamilMeaning": "இன்னும் வீட்டைக் கண்டுபிடிக்கவில்லை; என்னுடன் ரியல் எஸ்டேட் அலுவலகத்துக்கு வர முடியுமா?",
+        "englishMeaning": "I still haven’t found a house; can you go to the real estate agency with me?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v018",
+      "chapter": 16,
+      "korean": "끝나다",
+      "romanization": "kkeunnada",
+      "tamilMeaning": "முடிவடை / காலாவதியாகு",
+      "englishMeaning": "to expire/end",
+      "sourceEnglish": "to expire/end",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/expire.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 달에 원룸 계약이 끝나요.",
+        "romanization": "Daeum dare wonrum gyeyagi kkeunnayo.",
+        "tamilMeaning": "அடுத்த மாதம் ஒரே அறை குடியிருப்பின் ஒப்பந்தம் முடிவடைகிறது.",
+        "englishMeaning": "The studio apartment contract ends next month.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v019",
+      "chapter": 16,
+      "korean": "편하다",
+      "romanization": "pyeonhada",
+      "tamilMeaning": "வசதியாக இரு",
+      "englishMeaning": "to be comfortable",
+      "sourceEnglish": "to be comfortable",
+      "category": "Related Words",
+      "image": "/images/chapter-16/vocabulary/comfortable.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생활이 편해서요.",
+        "romanization": "Saenghwari pyeonhaeseoyo.",
+        "tamilMeaning": "வாழ்க்கை வசதியாக இருப்பதால்.",
+        "englishMeaning": "Because daily life is convenient.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 201
+    },
+    {
+      "id": "ch16-v020",
+      "chapter": 16,
+      "korean": "넓다",
+      "romanization": "neolpda",
+      "tamilMeaning": "விசாலமாக இரு",
+      "englishMeaning": "to be spacious",
+      "sourceEnglish": "to be spacious",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/spacious-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방이 넓어요?",
+        "romanization": "Bangi neolbeoyo?",
+        "tamilMeaning": "அறை விசாலமாக இருக்கிறதா?",
+        "englishMeaning": "Is the room spacious?",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v021",
+      "chapter": 16,
+      "korean": "깨끗하다",
+      "romanization": "kkaekkeuthada",
+      "tamilMeaning": "சுத்தமாக இரு",
+      "englishMeaning": "to be clean",
+      "sourceEnglish": "to be clean",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/clean-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조금 비싸지만 깨끗해요.",
+        "romanization": "Jogeum bissajiman kkaekkeuthaeyo.",
+        "tamilMeaning": "கொஞ்சம் விலை அதிகம், ஆனால் சுத்தமாக இருக்கிறது.",
+        "englishMeaning": "It is a bit expensive, but it is clean.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v022",
+      "chapter": 16,
+      "korean": "조용하다",
+      "romanization": "joyonghada",
+      "tamilMeaning": "அமைதியாக இரு",
+      "englishMeaning": "to be quiet",
+      "sourceEnglish": "to be quiet",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/quiet-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지하철역 근처에 조용한 원룸이 하나 있어요.",
+        "romanization": "Jihacheollyeok geuncheoe joyonghan wonrumi hana isseoyo.",
+        "tamilMeaning": "சுரங்க ரயில் நிலையம் அருகில் அமைதியான ஒரே அறை குடியிருப்பு ஒன்று இருக்கிறது.",
+        "englishMeaning": "There is a quiet studio apartment near the subway station.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v023",
+      "chapter": 16,
+      "korean": "좁다",
+      "romanization": "jopda",
+      "tamilMeaning": "குறுகியதாக / சிறியதாக இரு",
+      "englishMeaning": "to be narrow/small",
+      "sourceEnglish": "to be narrow/small",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/narrow-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방이 좁네요.",
+        "romanization": "Bangi jomneyo.",
+        "tamilMeaning": "அறை சிறியதாக இருக்கிறது.",
+        "englishMeaning": "The room is small.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v024",
+      "chapter": 16,
+      "korean": "더럽다",
+      "romanization": "deoreopda",
+      "tamilMeaning": "அழுக்காக இரு",
+      "englishMeaning": "to be dirty",
+      "sourceEnglish": "to be dirty",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/dirty-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방이 더러워요.",
+        "romanization": "Bangi deoreowoyo.",
+        "tamilMeaning": "அறை அழுக்காக இருக்கிறது.",
+        "englishMeaning": "The room is dirty.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v025",
+      "chapter": 16,
+      "korean": "시끄럽다",
+      "romanization": "sikkeureopda",
+      "tamilMeaning": "சத்தமாக இரு",
+      "englishMeaning": "to be noisy",
+      "sourceEnglish": "to be noisy",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/noisy-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사무실은 시끄러워요.",
+        "romanization": "Samusireun sikkeureowoyo.",
+        "tamilMeaning": "அலுவலகம் சத்தமாக இருக்கிறது.",
+        "englishMeaning": "The office is noisy.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v026",
+      "chapter": 16,
+      "korean": "집",
+      "romanization": "jip",
+      "tamilMeaning": "வீடு",
+      "englishMeaning": "house",
+      "sourceEnglish": "house",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에서 쉬고 싶어요.",
+        "romanization": "Jibeseo swigo sipeoyo.",
+        "tamilMeaning": "வீட்டில் ஓய்வெடுக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to rest at home.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v027",
+      "chapter": 16,
+      "korean": "방",
+      "romanization": "bang",
+      "tamilMeaning": "அறை",
+      "englishMeaning": "room",
+      "sourceEnglish": "room",
+      "category": "Residential Environment",
+      "image": "/images/chapter-16/vocabulary/clean-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방이 좀 작네요.",
+        "romanization": "Bangi jom jakneyo.",
+        "tamilMeaning": "அறை கொஞ்சம் சிறியதாக இருக்கிறது.",
+        "englishMeaning": "The room is a bit small.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "residential-environment"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v028",
+      "chapter": 16,
+      "korean": "편리하다",
+      "romanization": "pyeonrihada",
+      "tamilMeaning": "வசதியாக இரு",
+      "englishMeaning": "to be convenient",
+      "sourceEnglish": "to be convenient",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/convenient-transportation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아파트는 생활이 편리하고 보안 시스템이 잘 갖추어져 있어요.",
+        "romanization": "Apateuneun saenghwari pyeonrihago boan siseutemi jal gajchueojyeo isseoyo.",
+        "tamilMeaning": "அடுக்குமாடிக் குடியிருப்பில் வாழ்க்கை வசதியாகவும் பாதுகாப்பு அமைப்பு சிறப்பாகவும் உள்ளது.",
+        "englishMeaning": "Life in apartments is convenient, and they have good security systems.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v029",
+      "chapter": 16,
+      "korean": "교통",
+      "romanization": "gyotong",
+      "tamilMeaning": "போக்குவரத்து",
+      "englishMeaning": "transportation",
+      "sourceEnglish": "transportation",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/convenient-transportation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 집은 교통이 편리해요.",
+        "romanization": "Uri jibeun gyotongi pyeonrihaeyo.",
+        "tamilMeaning": "எங்கள் வீட்டுப் பகுதியில் போக்குவரத்து வசதியாக உள்ளது.",
+        "englishMeaning": "Transportation is convenient near my home.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v030",
+      "chapter": 16,
+      "korean": "불편하다",
+      "romanization": "bulpyeonhada",
+      "tamilMeaning": "வசதியற்றதாக இரு",
+      "englishMeaning": "to be inconvenient",
+      "sourceEnglish": "to be inconvenient",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/inconvenient-transportation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "교통이 불편해요.",
+        "romanization": "Gyotongi bulpyeonhaeyo.",
+        "tamilMeaning": "போக்குவரத்து வசதியற்றதாக உள்ளது.",
+        "englishMeaning": "Transportation is inconvenient.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v031",
+      "chapter": 16,
+      "korean": "좋다",
+      "romanization": "jota",
+      "tamilMeaning": "நல்லதாக / நன்றாக இரு",
+      "englishMeaning": "to be good",
+      "sourceEnglish": "to be good",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/good-view.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 집은 월세가 비싸지만 전망이 좋아요.",
+        "romanization": "Uri jibeun wolsega bissajiman jeonmangi joayo.",
+        "tamilMeaning": "எங்கள் வீட்டின் வாடகை அதிகம், ஆனால் காட்சி நன்றாக உள்ளது.",
+        "englishMeaning": "Our rent is expensive, but the view is good.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v032",
+      "chapter": 16,
+      "korean": "전망",
+      "romanization": "jeonmang",
+      "tamilMeaning": "காட்சி / பார்வை",
+      "englishMeaning": "view",
+      "sourceEnglish": "view",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/good-view.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 집은 월세가 비싸지만 전망이 좋아요.",
+        "romanization": "Uri jibeun wolsega bissajiman jeonmangi joayo.",
+        "tamilMeaning": "எங்கள் வீட்டின் வாடகை அதிகம், ஆனால் காட்சி நன்றாக உள்ளது.",
+        "englishMeaning": "Our rent is expensive, but the view is good.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v033",
+      "chapter": 16,
+      "korean": "나쁘다",
+      "romanization": "nappeuda",
+      "tamilMeaning": "மோசமாக இரு",
+      "englishMeaning": "to be bad",
+      "sourceEnglish": "to be bad",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/bad-view.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전망이 나빠요.",
+        "romanization": "Jeonmangi nappayo.",
+        "tamilMeaning": "காட்சி மோசமாக உள்ளது.",
+        "englishMeaning": "The view is bad.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v034",
+      "chapter": 16,
+      "korean": "많다",
+      "romanization": "manta",
+      "tamilMeaning": "அதிகமாக இரு / நிறைய இரு",
+      "englishMeaning": "to be many",
+      "sourceEnglish": "to be many",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/many-facilities.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근처에 편의 시설이 많아서 좋아요.",
+        "romanization": "Geuncheoe pyeonui siseori manaseo joayo.",
+        "tamilMeaning": "அருகில் பல வசதிகள் இருப்பதால் நன்றாக உள்ளது.",
+        "englishMeaning": "It is nice because there are many facilities nearby.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v035",
+      "chapter": 16,
+      "korean": "편의 시설",
+      "romanization": "pyeonui siseol",
+      "tamilMeaning": "வசதிகள்",
+      "englishMeaning": "facilities",
+      "sourceEnglish": "facilities",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/many-facilities.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근처에 편의 시설이 많아서 좋아요.",
+        "romanization": "Geuncheoe pyeonui siseori manaseo joayo.",
+        "tamilMeaning": "அருகில் பல வசதிகள் இருப்பதால் நன்றாக உள்ளது.",
+        "englishMeaning": "It is nice because there are many facilities nearby.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    },
+    {
+      "id": "ch16-v036",
+      "chapter": 16,
+      "korean": "부족하다",
+      "romanization": "bujokhada",
+      "tamilMeaning": "போதாமையாக இரு",
+      "englishMeaning": "to be lacking",
+      "sourceEnglish": "to be lacking",
+      "category": "Neighborhood Features",
+      "image": "/images/chapter-16/vocabulary/few-facilities.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편의 시설이 부족해요.",
+        "romanization": "Pyeonui siseori bujokhaeyo.",
+        "tamilMeaning": "அடிப்படை வசதிகள் போதுமானதாக இல்லை.",
+        "englishMeaning": "There are not enough facilities.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-16",
+        "housing",
+        "neighborhood-features"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 204
+    }
+  ]
+}

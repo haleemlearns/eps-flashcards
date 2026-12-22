@@ -1,0 +1,1962 @@
+{
+  "chapter": 16,
+  "sourceFile": "16.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and checked against the page images. PDF pages 1–10 map in order to printed pages 200–209. Vocabulary, -고 싶다 and -지만, dialogues, pronunciation, picture prompts, useful expression, culture text, self-assessment, reading/listening questions, and the printed listening script were reviewed. Unanswered source activities remain unanswered.",
+  "limitations": [
+    "The PDF references source audio tracks 103, 104, 105, 106, and 107, but no playable audio files were supplied and no matching tracks exist in the repository. They are marked unavailable; generated speech is not presented as textbook audio.",
+    "The supplied pages contain no answer key. Picture prompts, writing, matching, reading, and listening activities remain unanswered.",
+    "Tamil translations, romanization, and examples marked guided-practice are supplementary learner support; printed English glosses and translations remain identified as source text.",
+    "The culture passage cites the Ministry of Land, Infrastructure and Transport’s 2022 Housing Survey; its percentage and trend statements are transcribed as printed, not independently updated."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 200,
+      "title": {
+        "korean": "집 구하기",
+        "sourceEnglish": "Finding a House",
+        "learnerTamil": "வீடு தேடுதல்"
+      },
+      "image": "/images/chapter-16/source-pages/page-200.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "집 구하기",
+            "sourceEnglish": "Finding a House",
+            "learnerTamil": "வீடு தேடுதல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 200,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "opening-house-viewing-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "그림 대화",
+            "learnerEnglish": "Opening picture dialogue",
+            "learnerTamil": "தொடக்கப் பட உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 200,
+            "verification": "verified",
+            "note": "The speech bubbles do not print speaker names; neutral labels 가 and 나 are used."
+          },
+          "illustration": {
+            "src": "/images/chapter-16/hero-house.webp",
+            "alt": "A prospective tenant and an agent look around an apartment; apartment buildings appear in an inset.",
+            "width": 1400,
+            "height": 740
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "방이 좀 작네요.",
+                  "sourceEnglish": "The room is a bit small.",
+                  "learnerTamil": "அறை கொஞ்சம் சிறியதாக இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "방은 작지만 조용하고 깨끗해요.",
+                  "sourceEnglish": "The room is small, but it is quiet and clean.",
+                  "learnerTamil": "அறை சிறியது, ஆனால் அமைதியாகவும் சுத்தமாகவும் இருக்கிறது."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 200,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -고 싶다, -지만",
+              "learnerEnglish": "Grammar: -고 싶다; -지만"
+            },
+            {
+              "korean": "어휘: 주거 형태, 주거 환경",
+              "sourceEnglish": "Vocabulary: Types of Housing; Residential Environment",
+              "learnerTamil": "சொற்களஞ்சியம்: குடியிருப்பு வகைகள்; குடியிருப்புச் சூழல்"
+            },
+            {
+              "korean": "문화와 정보: 한국의 주거 형태",
+              "sourceEnglish": "Culture & Information: Korea’s Housing Types",
+              "learnerTamil": "கலாசாரமும் தகவலும்: கொரியாவின் குடியிருப்பு வகைகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 200,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "구하고 있는 집에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about the house I am looking for.",
+              "learnerTamil": "நான் தேடும் வீட்டைப் பற்றி கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "주거 환경에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about a residential environment.",
+              "learnerTamil": "குடியிருப்புச் சூழலைப் பற்றி பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 201,
+      "title": {
+        "korean": "어휘 1 · 주거 형태 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Types of Housing",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · குடியிருப்பு வகைகள்"
+      },
+      "image": "/images/chapter-16/source-pages/page-201.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "housing-types-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "주거 형태 관련 어휘",
+            "sourceEnglish": "Types of Housing",
+            "learnerTamil": "குடியிருப்பு வகைகள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch16-v001",
+            "ch16-v002",
+            "ch16-v003",
+            "ch16-v004",
+            "ch16-v005",
+            "ch16-v006",
+            "ch16-v007"
+          ]
+        },
+        {
+          "id": "house-search-process-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "집 구하기",
+            "sourceEnglish": "Finding a House",
+            "learnerTamil": "வீடு தேடுதல்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch16-v008",
+            "ch16-v009",
+            "ch16-v010",
+            "ch16-v011",
+            "ch16-v012",
+            "ch16-v013"
+          ]
+        },
+        {
+          "id": "housing-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch16-v014",
+            "ch16-v015",
+            "ch16-v016",
+            "ch16-v017",
+            "ch16-v018",
+            "ch16-v019"
+          ]
+        },
+        {
+          "id": "housing-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/housing-picture-prompts.webp",
+            "alt": "Four unanswered picture prompts about where people live and where they are going, printed page 201.",
+            "width": 1175,
+            "height": 467
+          },
+          "activities": [
+            {
+              "id": "complete-housing-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete each conversation from the picture.",
+                "learnerTamil": "படத்தைப் பார்த்து ஒவ்வொரு உரையாடலையும் நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "housing-location-house",
+                  "prompt": {
+                    "korean": "(1) 가: 어디에서 살아요? 나: __________에서 살아요.",
+                    "learnerTamil": "(1) அ: எங்கே வசிக்கிறீர்கள்? ஆ: __________-இல் வசிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "housing-location-studio",
+                  "prompt": {
+                    "korean": "(2) 가: 어디에서 살아요? 나: __________에서 살아요.",
+                    "learnerTamil": "(2) அ: எங்கே வசிக்கிறீர்கள்? ஆ: __________-இல் வசிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "housing-destination-dorm",
+                  "prompt": {
+                    "korean": "(3) 가: 어디에 가요? 나: __________에 가요.",
+                    "learnerTamil": "(3) அ: எங்கே செல்கிறீர்கள்? ஆ: __________-க்குச் செல்கிறேன்."
+                  }
+                },
+                {
+                  "id": "housing-destination-goshiwon",
+                  "prompt": {
+                    "korean": "(4) 가: 어디에 가요? 나: __________에 가요.",
+                    "learnerTamil": "(4) அ: எங்கே செல்கிறீர்கள்? ஆ: __________-க்குச் செல்கிறேன்."
+                  }
+                }
+              ],
+              "note": "The source provides picture cues and blank lines only; no responses are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 202,
+      "title": {
+        "korean": "문법 1 · -고 싶다",
+        "sourceEnglish": "GRAMMAR 1",
+        "learnerEnglish": "-고 싶다",
+        "learnerTamil": "இலக்கணம் 1 · விருப்பம் தெரிவிக்கும் -고 싶다"
+      },
+      "image": "/images/chapter-16/source-pages/page-202.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "desire--go-sipda-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-고 싶다",
+            "learnerEnglish": "-고 싶다 (want to)",
+            "learnerTamil": "-고 싶다 · விருப்பம்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 202,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-고 싶다’는 동사에 붙어 희망이나 바람을 나타낸다. 평서문에서는 1인칭 주어와 함께 쓰이고 의문문에서는 2인칭 주어와 함께 쓴다.",
+              "sourceEnglish": "‘-고 싶다’ combines with verbs to show a wish or desire to do something. It is used with a first-person subject in declarative sentences and with a second-person subject in interrogative sentences.",
+              "learnerTamil": "-고 싶다 என்பது வினைச்சொல்லுடன் சேர்ந்து விருப்பம் அல்லது ஆசையைத் தெரிவிக்கிறது. கூற்றுவாக்கியங்களில் முதலாம் நபருடனும், கேள்விகளில் இரண்டாம் நபருடனும் பயன்படுத்தப்படுகிறது."
+            },
+            {
+              "korean": "‘-고 싶어 하다’는 3인칭 주어의 희망이나 바람을 나타낸다.",
+              "sourceEnglish": "‘-고 싶어 하다’ is used with verbs to convey the hope or desire of a subject in the third person.",
+              "learnerTamil": "மூன்றாம் நபரின் விருப்பம் அல்லது ஆசையைச் சொல்ல வினைச்சொல்லுடன் -고 싶어 하다 பயன்படுத்தப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "원룸에서 살고 싶어요.",
+              "learnerTamil": "ஒரே அறை குடியிருப்பில் வாழ விரும்புகிறேன்."
+            },
+            {
+              "korean": "주말에 집에서 쉬고 싶어요.",
+              "learnerTamil": "வார இறுதியில் வீட்டில் ஓய்வெடுக்க விரும்புகிறேன்."
+            },
+            {
+              "korean": "보증금이 싼 집을 구하고 싶어요.",
+              "learnerTamil": "வைப்புத் தொகை குறைவான வீட்டைக் கண்டுபிடிக்க விரும்புகிறேன்."
+            },
+            {
+              "korean": "예: 아내는 고향에서 살고 싶어 해요.",
+              "learnerTamil": "எடுத்துக்காட்டு: மனைவி தன் சொந்த ஊரில் வாழ விரும்புகிறார்."
+            }
+          ]
+        },
+        {
+          "id": "desire-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "-고 싶다 연습",
+            "learnerEnglish": "Practice expressing what you want to do",
+            "learnerTamil": "விருப்பத்தைத் தெரிவிக்கும் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 202,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/desire-practice-prompts.webp",
+            "alt": "The printed -고 싶다 word bank, sentence blanks, and picture cues, without added answers.",
+            "width": 1175,
+            "height": 800
+          },
+          "activities": [
+            {
+              "id": "choose-desire-verb",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "want-live-house",
+                  "prompt": {
+                    "korean": "(1) 조용한 주택에서 ____________________.",
+                    "learnerTamil": "(1) அமைதியான வீட்டில் ____________________."
+                  }
+                },
+                {
+                  "id": "want-find-studio",
+                  "prompt": {
+                    "korean": "(2) 월세가 싼 원룸을 ____________________.",
+                    "learnerTamil": "(2) மாத வாடகை குறைவான ஒரே அறை குடியிருப்பை ____________________."
+                  }
+                },
+                {
+                  "id": "want-move-villa",
+                  "prompt": {
+                    "korean": "(3) 전망이 좋은 빌라로 ____________________.",
+                    "learnerTamil": "(3) நல்ல காட்சியுள்ள சிறிய அடுக்குமாடி வீட்டிற்கு ____________________."
+                  }
+                },
+                {
+                  "id": "want-work-korea",
+                  "prompt": {
+                    "korean": "(4) 우리 고향 사람들은 한국 회사에서 ____________________.",
+                    "learnerTamil": "(4) எங்கள் ஊரைச் சேர்ந்தவர்கள் கொரிய நிறுவனத்தில் ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "살다"
+                },
+                {
+                  "korean": "일하다"
+                },
+                {
+                  "korean": "구하다"
+                },
+                {
+                  "korean": "이사하다"
+                }
+              ],
+              "note": "The printed word bank and blanks are preserved without selecting answers."
+            },
+            {
+              "id": "write-desire-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "desire-sentence-1",
+                  "prompt": {
+                    "korean": "(1) __________________________________.",
+                    "learnerTamil": "(1) __________________________________."
+                  }
+                },
+                {
+                  "id": "desire-sentence-2",
+                  "prompt": {
+                    "korean": "(2) __________________________________.",
+                    "learnerTamil": "(2) __________________________________."
+                  }
+                },
+                {
+                  "id": "desire-sentence-3",
+                  "prompt": {
+                    "korean": "(3) __________________________________.",
+                    "learnerTamil": "(3) __________________________________."
+                  }
+                },
+                {
+                  "id": "desire-sentence-4",
+                  "prompt": {
+                    "korean": "(4) __________________________________.",
+                    "learnerTamil": "(4) __________________________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 집 · 쉬다",
+                  "learnerTamil": "[எடுத்துக்காட்டு] வீடு · ஓய்வெடு"
+                },
+                {
+                  "korean": "(1) 부동산 · 집을 알아보다",
+                  "learnerTamil": "(1) ரியல் எஸ்டேட் அலுவலகம் · வீட்டைத் தேடிப் பார்"
+                },
+                {
+                  "korean": "(2) 저녁 · 집을 보다",
+                  "learnerTamil": "(2) மாலை · வீட்டைப் பார்"
+                },
+                {
+                  "korean": "(3) 다음 주 · 이사하다",
+                  "learnerTamil": "(3) அடுத்த வாரம் · குடிபெயர்"
+                },
+                {
+                  "korean": "(4) 내년 · 아파트에서 살다",
+                  "learnerTamil": "(4) அடுத்த ஆண்டு · அடுக்குமாடிக் குடியிருப்பில் வாழ்"
+                }
+              ],
+              "note": "The source example is shown as printed; learner-generated answers remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 203,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-16/source-pages/page-203.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "real-estate-agency-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 203,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 103,
+            "status": "unavailable",
+            "note": "Track 103 is printed on page 203, but the supplied PDF and repository contain no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/real-estate-agency-conversation.webp",
+            "alt": "Jaya and Dara talk outside a real-estate agency.",
+            "width": 923,
+            "height": 804
+          },
+          "dialogue": [
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "다라 씨, 부탁이 있어요. 이번 주말에 나하고 같이 부동산에 가 주세요.",
+                  "sourceEnglish": "Dara, I have a favor to ask. Can you go to the real estate agency with me this weekend?",
+                  "learnerTamil": "தாரா, உங்களிடம் ஒரு வேண்டுகோள் இருக்கிறது. இந்த வார இறுதியில் என்னுடன் ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்லுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "알겠어요. 그런데 부동산은 왜 가요?",
+                  "sourceEnglish": "Sure. But why are you going to the real estate agency?",
+                  "learnerTamil": "சரி. ஆனால் ரியல் எஸ்டேட் அலுவலகத்துக்கு ஏன் செல்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "다음 달에 원룸 계약이 끝나요. 월세가 비싸서 이사하고 싶어요.",
+                  "sourceEnglish": "My studio apartment contract ends next month. The rent is expensive, so I want to move.",
+                  "learnerTamil": "அடுத்த மாதம் ஒரே அறை குடியிருப்பின் ஒப்பந்தம் முடிகிறது. மாத வாடகை அதிகம் என்பதால் குடிபெயர விரும்புகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "그러면 우리 집 근처 부동산에 가요. 우리 집 근처가 월세가 싸요.",
+                  "sourceEnglish": "Then let’s go to the real estate agency near my house. Rentals around my house are affordable.",
+                  "learnerTamil": "அப்படியானால் என் வீட்டருகிலுள்ள ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்வோம். என் வீட்டருகே மாத வாடகை குறைவு."
+                }
+              ]
+            }
+          ],
+          "paragraphs": [
+            {
+              "korean": "‘하고 같이/함께’는 명사와 결합하여 그 명사가 지시하는 대상이 어떤 행위를 함께 하는 대상을 나타낸다. ‘같이/함께’는 생략할 수 있다. 예: 가족하고 같이 한국에 왔어요.",
+              "sourceEnglish": "‘하고 같이/함께’ combines with a noun to show that the person or thing referred to is doing something together with someone. ‘같이/함께’ can be omitted. Example: 가족하고 같이 한국에 왔어요.",
+              "learnerTamil": "பெயர்ச்சொல்லுடன் ‘하고 같이/함께’ சேர்ந்து, அந்த நபருடன் சேர்ந்து ஒரு செயலைச் செய்வதைக் குறிக்கிறது. 같이/함께-ஐ விடுத்தும் சொல்லலாம். எடுத்துக்காட்டு: குடும்பத்துடன் கொரியாவுக்கு வந்தேன்."
+            }
+          ]
+        },
+        {
+          "id": "real-estate-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 203,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-real-estate-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "jaya-when-agency",
+                  "prompt": {
+                    "korean": "① 자야 씨는 언제 부동산에 갈 거예요?",
+                    "sourceEnglish": "When will Jaya go to a real estate agency?",
+                    "learnerTamil": "① ஜெயா எப்போது ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்வார்?"
+                  }
+                },
+                {
+                  "id": "jaya-why-move",
+                  "prompt": {
+                    "korean": "② 자야 씨는 왜 이사하고 싶어 해요?",
+                    "sourceEnglish": "Why does Jaya want to move?",
+                    "learnerTamil": "② ஜெயா ஏன் குடிபெயர விரும்புகிறார்?"
+                  }
+                }
+              ],
+              "note": "No answer key is supplied for the printed questions."
+            }
+          ]
+        },
+        {
+          "id": "housing-desire-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 203,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/apartment-neighborhood.webp",
+            "alt": "Apartment buildings shown as a prompt for a housing preference dialogue.",
+            "width": 768,
+            "height": 603
+          },
+          "examples": [
+            {
+              "korean": "가: 어디에서 살고 싶어요?"
+            },
+            {
+              "korean": "나: 아파트에서 살고 싶어요."
+            },
+            {
+              "korean": "가: 왜요?"
+            },
+            {
+              "korean": "나: 생활이 편해서요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "use-housing-preference-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the pictured place and word cues to practice speaking.",
+                "learnerTamil": "படத்திலும் சொல் குறிப்புகளிலும் உள்ளவற்றைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "살다 · 아파트 · 생활이 편하다"
+                },
+                {
+                  "korean": "일하다 · 한국 · 한국이 좋다"
+                }
+              ],
+              "note": "The source provides model lines and word cues; no additional responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-si-ssangsi-before-i",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㅅ, ㅆ",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · ㅅ, ㅆ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 203,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 104,
+            "status": "unavailable",
+            "note": "Pronunciation track 104 is printed on page 203, but no playable recording was supplied."
+          },
+          "paragraphs": [
+            {
+              "korean": "모음 ‘ㅣ’ 앞에 있는 치조마찰음 ‘ㅅ, ㅆ’는 경구개음으로 발음된다.",
+              "sourceEnglish": "The alveolar fricatives ‘ㅅ, ㅆ’ before the vowel ‘ㅣ’ are pronounced as palatal sounds, like ‘sh’ in English.",
+              "learnerTamil": "உயிரெழுத்து ㅣ-க்கு முன் வரும் ㅅ, ㅆ ஒலிகள் அண்ண ஒலிகளாக, ஆங்கில ‘sh’ போல உச்சரிக்கப்படுகின்றன."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 사 : 시, 싸 : 씨"
+            },
+            {
+              "korean": "(2) 시작, 시원하다, 씻다, 아저씨"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 204,
+      "title": {
+        "korean": "어휘 2 · 주거 환경 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Residential Environment",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · குடியிருப்புச் சூழல்"
+      },
+      "image": "/images/chapter-16/source-pages/page-204.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "residential-environment-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "주거 환경 관련 어휘",
+            "sourceEnglish": "Residential Environment",
+            "learnerTamil": "குடியிருப்புச் சூழல்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 204,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch16-v020",
+            "ch16-v021",
+            "ch16-v022",
+            "ch16-v023",
+            "ch16-v024",
+            "ch16-v025",
+            "ch16-v026",
+            "ch16-v027"
+          ]
+        },
+        {
+          "id": "neighborhood-features-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "교통 · 전망 · 편의 시설",
+            "sourceEnglish": "Transportation · View · Facilities",
+            "learnerTamil": "போக்குவரத்து · காட்சி · வசதிகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 204,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch16-v028",
+            "ch16-v029",
+            "ch16-v030",
+            "ch16-v031",
+            "ch16-v032",
+            "ch16-v033",
+            "ch16-v034",
+            "ch16-v035",
+            "ch16-v036"
+          ]
+        },
+        {
+          "id": "residential-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 204,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/residential-environment-prompts.webp",
+            "alt": "Four unanswered room and neighborhood picture prompts from printed page 204.",
+            "width": 1170,
+            "height": 400
+          },
+          "activities": [
+            {
+              "id": "complete-residential-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete each conversation from the picture.",
+                "learnerTamil": "படத்தைப் பார்த்து ஒவ்வொரு உரையாடலையும் நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "room-narrow-response",
+                  "prompt": {
+                    "korean": "(1) 가: 방이 넓어요? 나: 아니요, ____________________.",
+                    "learnerTamil": "(1) அ: அறை விசாலமாக இருக்கிறதா? ஆ: இல்லை, ____________________."
+                  }
+                },
+                {
+                  "id": "room-description",
+                  "prompt": {
+                    "korean": "(2) 가: 방이 어때요? 나: ____________________.",
+                    "learnerTamil": "(2) அ: அறை எப்படி இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "dorm-description",
+                  "prompt": {
+                    "korean": "(3) 가: 기숙사가 어때요? 나: ____________________.",
+                    "learnerTamil": "(3) அ: மாணவர் விடுதி எப்படி இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "facilities-response",
+                  "prompt": {
+                    "korean": "(4) 가: 편의 시설이 많아요? 나: 아니요, ____________________.",
+                    "learnerTamil": "(4) அ: வசதிகள் அதிகமாக உள்ளனவா? ஆ: இல்லை, ____________________."
+                  }
+                }
+              ],
+              "note": "The source prompts are left blank; no picture answers are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 205,
+      "title": {
+        "korean": "문법 2 · -지만",
+        "sourceEnglish": "GRAMMAR 2",
+        "learnerEnglish": "-지만",
+        "learnerTamil": "இலக்கணம் 2 · மாறுபாட்டைக் குறிக்கும் -지만"
+      },
+      "image": "/images/chapter-16/source-pages/page-205.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "contrast--jiman-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-지만",
+            "learnerEnglish": "-지만 (but/although)",
+            "learnerTamil": "-지만 · ஆனால்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 205,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-지만’은 동사, 형용사에 붙어 앞의 내용과 뒤의 내용이 서로 반대가 됨을 나타낸다.",
+              "sourceEnglish": "‘-지만’ is attached to verbs and adjectives to show that the contents before and after are in contrast.",
+              "learnerTamil": "-지만 என்பது வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து, முன் மற்றும் பின் வரும் கருத்துகளுக்கு இடையிலான மாறுபாட்டைக் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "우리 집은 월세가 비싸지만 전망이 좋아요.",
+              "sourceEnglish": "Our rent is expensive, but the view is good.",
+              "learnerTamil": "எங்கள் வீட்டின் மாத வாடகை அதிகம், ஆனால் காட்சி நன்றாக உள்ளது."
+            },
+            {
+              "korean": "기숙사에서 편의점은 가깝지만 시장은 멀어요.",
+              "sourceEnglish": "The convenience store is close to the dormitory, but the market is far away.",
+              "learnerTamil": "விடுதிக்கு அருகில் வசதிக் கடை உள்ளது, ஆனால் சந்தை தொலைவில் உள்ளது."
+            },
+            {
+              "korean": "일요일이지만 출근해야 돼요.",
+              "sourceEnglish": "It is Sunday, but I have to go to work.",
+              "learnerTamil": "ஞாயிற்றுக்கிழமை, ஆனால் வேலைக்குச் செல்ல வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "contrast-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "-지만 연습",
+            "learnerEnglish": "Contrast practice",
+            "learnerTamil": "மாறுபாட்டுப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 205,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "choose-contrast-word",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "traffic-view-contrast",
+                  "prompt": {
+                    "korean": "(1) 우리 집은 교통이 __________ 전망이 좋아요.",
+                    "learnerTamil": "(1) எங்கள் வீட்டுப் பகுதியில் போக்குவரத்து __________; காட்சி நன்றாக உள்ளது."
+                  }
+                },
+                {
+                  "id": "company-break-room",
+                  "prompt": {
+                    "korean": "(2) 회사에 휴게실은 __________ 매점은 없어요.",
+                    "learnerTamil": "(2) நிறுவனத்தில் ஓய்வறை __________, ஆனால் சிற்றுண்டிக் கடை இல்லை."
+                  }
+                },
+                {
+                  "id": "dorm-office-noise",
+                  "prompt": {
+                    "korean": "(3) 기숙사 방은 __________ 사무실은 시끄러워요.",
+                    "learnerTamil": "(3) விடுதி அறை __________; அலுவலகம் சத்தமாக இருக்கிறது."
+                  }
+                },
+                {
+                  "id": "studio-rent-contrast",
+                  "prompt": {
+                    "korean": "(4) 이 원룸은 월세가 __________ 넓고 깨끗해요.",
+                    "learnerTamil": "(4) இந்த ஒரே அறை குடியிருப்பின் மாத வாடகை __________; அது விசாலமாகவும் சுத்தமாகவும் உள்ளது."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "있다"
+                },
+                {
+                  "korean": "비싸다"
+                },
+                {
+                  "korean": "조용하다"
+                },
+                {
+                  "korean": "불편하다"
+                }
+              ],
+              "note": "The source word bank and sentence blanks are preserved without choosing answers."
+            },
+            {
+              "id": "match-contrast-sentences",
+              "kind": "matching",
+              "instructions": {
+                "korean": "알맞은 것을 연결하고 문장을 쓰세요.",
+                "sourceEnglish": "Connect the related items and write the sentences.",
+                "learnerTamil": "பொருத்தமானவற்றை இணைத்து வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "contrast-match-sentence-1",
+                  "prompt": {
+                    "korean": "(1) ________________________________________________.",
+                    "learnerTamil": "(1) ________________________________________________."
+                  }
+                },
+                {
+                  "id": "contrast-match-sentence-2",
+                  "prompt": {
+                    "korean": "(2) ________________________________________________.",
+                    "learnerTamil": "(2) ________________________________________________."
+                  }
+                },
+                {
+                  "id": "contrast-match-sentence-3",
+                  "prompt": {
+                    "korean": "(3) ________________________________________________.",
+                    "learnerTamil": "(3) ________________________________________________."
+                  }
+                },
+                {
+                  "id": "contrast-match-sentence-4",
+                  "prompt": {
+                    "korean": "(4) ________________________________________________.",
+                    "learnerTamil": "(4) ________________________________________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "왼쪽 (1) 어제는 바빴어요.",
+                  "learnerTamil": "இடப்பக்கம் (1) நேற்று பிஸியாக இருந்தேன்."
+                },
+                {
+                  "korean": "왼쪽 (2) 주말이에요.",
+                  "learnerTamil": "இடப்பக்கம் (2) வார இறுதி."
+                },
+                {
+                  "korean": "왼쪽 (3) 월세가 비싸요.",
+                  "learnerTamil": "இடப்பக்கம் (3) மாத வாடகை அதிகம்."
+                },
+                {
+                  "korean": "왼쪽 (4) 지하철역은 멀어요.",
+                  "learnerTamil": "இடப்பக்கம் (4) சுரங்க ரயில் நிலையம் தொலைவில் உள்ளது."
+                },
+                {
+                  "korean": "오른쪽 편의 시설이 많아요.",
+                  "learnerTamil": "வலப்பக்கம்: அருகில் பல வசதிகள் உள்ளன."
+                },
+                {
+                  "korean": "오른쪽 버스 정류장은 가까워요.",
+                  "learnerTamil": "வலப்பக்கம்: பேருந்து நிறுத்தம் அருகில் உள்ளது."
+                },
+                {
+                  "korean": "오른쪽 오늘은 한가해요.",
+                  "learnerTamil": "வலப்பக்கம்: இன்று ஓய்வாக இருக்கிறேன்."
+                },
+                {
+                  "korean": "오른쪽 출근해야 돼요.",
+                  "learnerTamil": "வலப்பக்கம்: வேலைக்குச் செல்ல வேண்டும்."
+                }
+              ],
+              "note": "The two printed columns remain unpaired and in source order; no matches or completed sentences are supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 206,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-16/source-pages/page-206.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "studio-apartment-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 105,
+            "status": "unavailable",
+            "note": "Track 105 is printed on page 206, but the supplied PDF and repository contain no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/studio-apartment-viewing.webp",
+            "alt": "The studio apartment shown to Carlo by the real-estate worker.",
+            "width": 533,
+            "height": 467
+          },
+          "dialogue": [
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Staff member",
+              "lines": [
+                {
+                  "korean": "어서 오세요. 어떻게 오셨어요?",
+                  "sourceEnglish": "Welcome. How can I help you?",
+                  "learnerTamil": "வரவேற்கிறோம். உங்களுக்கு எப்படி உதவலாம்?"
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "원룸을 알아보고 싶어서 왔어요.",
+                  "sourceEnglish": "I’m here to look for a studio apartment.",
+                  "learnerTamil": "ஒரே அறை குடியிருப்பைத் தேடி வந்தேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Staff member",
+              "lines": [
+                {
+                  "korean": "지하철역 근처에 조용한 원룸이 하나 있어요.",
+                  "sourceEnglish": "There is a quiet studio apartment near the subway station.",
+                  "learnerTamil": "சுரங்க ரயில் நிலையம் அருகில் அமைதியான ஒரே அறை குடியிருப்பு ஒன்று இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "월세가 얼마예요?",
+                  "sourceEnglish": "How much is the monthly rent?",
+                  "learnerTamil": "மாத வாடகை எவ்வளவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "점원",
+              "speakerEnglish": "Shop assistant",
+              "lines": [
+                {
+                  "korean": "오십만 원이에요. 조금 비싸지만 깨끗해요. 그리고 근처에 편의 시설이 많아서 좋아요.",
+                  "sourceEnglish": "It’s 500,000 won. It is a bit expensive, but it’s clean. Also, there are many facilities nearby, so it’s nice.",
+                  "learnerTamil": "ஐந்து இலட்சம் வோன். கொஞ்சம் விலை அதிகம், ஆனால் சுத்தமாக இருக்கிறது. அருகில் பல வசதிகள் இருப்பதால் நன்றாகவும் இருக்கிறது."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "studio-apartment-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "answer-studio-apartment-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer the questions.",
+                "learnerTamil": "கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "carlo-location",
+                  "prompt": {
+                    "korean": "① 칼로 씨는 어디에 갔어요?",
+                    "sourceEnglish": "Where did Carlo go?",
+                    "learnerTamil": "① கார்லோ எங்கே சென்றார்?"
+                  }
+                },
+                {
+                  "id": "studio-description",
+                  "prompt": {
+                    "korean": "② 직원은 칼로 씨에게 어떤 원룸을 소개해 줬어요?",
+                    "sourceEnglish": "What kind of studio apartment did the worker show Carlo?",
+                    "learnerTamil": "② பணியாளர் கார்லோவுக்கு எப்படிப்பட்ட ஒரே அறை குடியிருப்பைக் காட்டினார்?"
+                  }
+                }
+              ],
+              "note": "No answer key is supplied for the printed questions."
+            }
+          ]
+        },
+        {
+          "id": "housing-contrast-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/conversation/officetel-speaking-cues.webp",
+            "alt": "An officetel exterior and studio interior used as speaking prompts.",
+            "width": 609,
+            "height": 277
+          },
+          "examples": [
+            {
+              "korean": "가: 이 오피스텔은 어때요?"
+            },
+            {
+              "korean": "나: 방이 좁네요."
+            },
+            {
+              "korean": "가: 네, 방은 좁지만 월세가 싸요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "use-housing-contrast-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the supplied housing and environment cues to practice speaking.",
+                "learnerTamil": "கொடுக்கப்பட்ட வீடு மற்றும் சூழல் குறிப்புகளைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "오피스텔 · 방이 좁다 · 월세가 싸다"
+                },
+                {
+                  "korean": "빌라 · 전망이 안 좋다 · 지하철역이 가깝다"
+                }
+              ],
+              "note": "The source provides picture and word cues with a model dialogue; no additional responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "anything-is-fine-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현",
+            "sourceEnglish": "USEFUL EXPRESSION",
+            "learnerTamil": "பயனுள்ள சொற்றொடர்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 106,
+            "status": "unavailable",
+            "note": "Track 106 is printed beside the useful expression on page 206, but no playable recording was supplied."
+          },
+          "examples": [
+            {
+              "korean": "아무거나 잘 먹어요.",
+              "sourceEnglish": "I can eat anything well.",
+              "learnerEnglish": "I’m not a picky eater; I can eat pretty much anything.",
+              "learnerTamil": "எதுவாக இருந்தாலும் நன்றாகச் சாப்பிடுவேன்."
+            },
+            {
+              "korean": "가: 무슨 음식을 좋아해요?",
+              "sourceEnglish": "What food do you like?",
+              "learnerTamil": "அ: எந்த உணவு உங்களுக்குப் பிடிக்கும்?"
+            },
+            {
+              "korean": "나: 저는 특별히 좋아하는 거 없어요. 아무거나 잘 먹어요.",
+              "sourceEnglish": "I don’t have anything I especially like. I can eat anything well.",
+              "learnerEnglish": "I don’t have a particular favorite. I’m not a picky eater; I can eat pretty much anything.",
+              "learnerTamil": "ஆ: எனக்கென்று குறிப்பாகப் பிடித்த உணவு இல்லை. எதுவாக இருந்தாலும் நன்றாகச் சாப்பிடுவேன்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 207,
+      "title": {
+        "korean": "문화와 정보 · 한국의 주거 형태",
+        "sourceEnglish": "CULTURE & INFORMATION · Korea’s Housing Types",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரியாவின் குடியிருப்பு வகைகள்"
+      },
+      "image": "/images/chapter-16/source-pages/page-207.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "apartment-housing-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 주거 형태 · 아파트",
+            "sourceEnglish": "Korea’s Housing Types · Apartments",
+            "learnerTamil": "கொரியாவின் குடியிருப்பு வகைகள் · அடுக்குமாடிக் குடியிருப்புகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/culture/apartment-towers.webp",
+            "alt": "High-rise apartment buildings, one of the housing types discussed in the source passage.",
+            "width": 480,
+            "height": 337
+          },
+          "paragraphs": [
+            {
+              "korean": "한국에서는 어느 도시를 가더라도 아파트를 쉽게 볼 수 있습니다. 대규모 아파트 단지가 많고, 고층 아파트도 빠르게 늘고 있습니다. 국토교통부의 ‘2022년 주거 실태 조사’에 따르면, 아파트 거주 비율은 51.9%로 전체 가구의 절반이 넘습니다. 아파트는 생활이 편리하고 보안 시스템이 잘 갖추어져 있어 많은 사람들이 좋아합니다. 마트, 운동 시설 같은 편의 시설과 각급 학교가 가까운 곳에 있는 것도 아파트를 선호하는 이유 중 하나입니다.",
+              "sourceEnglish": "In Korea, you can easily see apartments in any city. There are many large apartment complexes, and the number of high-rise apartments is rapidly increasing. According to the “2022 Housing Survey” by the Ministry of Land, Infrastructure and Transport, the percentage of people living in apartments is 51.9%, accounting for more than half of all households. Apartments are popular because they are convenient for living and have good security systems. Another reason for their popularity is that amenities such as supermarkets, fitness facilities, and schools at all levels are found nearby.",
+              "learnerTamil": "கொரியாவின் எந்த நகரத்திற்குச் சென்றாலும் அடுக்குமாடிக் குடியிருப்புகளை எளிதாகக் காணலாம். பெரிய குடியிருப்பு வளாகங்களும் உயரமான கட்டிடங்களும் அதிகரித்து வருகின்றன. நிலம், கட்டமைப்பு மற்றும் போக்குவரத்து அமைச்சகத்தின் ‘2022 குடியிருப்பு ஆய்வின்படி’, அடுக்குமாடிக் குடியிருப்புகளில் வாழும் குடும்பங்கள் 51.9% ஆகும்; இது மொத்த குடும்பங்களில் பாதிக்கும் மேல். வசதியான வாழ்க்கை, பாதுகாப்பு அமைப்பு, அருகிலுள்ள கடைகள், உடற்பயிற்சி வசதிகள் மற்றும் பள்ளிகள் ஆகியவற்றால் அவை பிரபலமாக உள்ளன."
+            }
+          ]
+        },
+        {
+          "id": "single-family-housing-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "단독 주택",
+            "sourceEnglish": "Single-family Houses",
+            "learnerTamil": "தனிவீடுகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/culture/villa-street.webp",
+            "alt": "A residential street illustrating houses outside a large apartment complex.",
+            "width": 479,
+            "height": 343
+          },
+          "paragraphs": [
+            {
+              "korean": "이에 비해 단독 주택에 거주하는 비율은 전체 가구의 30%도 안 됩니다. 이처럼 단독 주택에 사는 가구의 비율은 낮지만 최근 노년층을 중심으로 자연 환경이 좋은 도시 근교에 전원주택을 짓고 생활하는 사람들이 조금씩 늘고 있습니다.",
+              "sourceEnglish": "In contrast, the percentage of people living in single-family houses is less than 30% of all households. While the share is low, there has been a slight increase in people, especially the elderly, who build and live in rural houses in the suburbs with good natural environments.",
+              "learnerTamil": "இதற்கு மாறாக, தனிவீடுகளில் வாழும் குடும்பங்களின் விகிதம் 30%-க்கும் குறைவு. இருப்பினும், குறிப்பாக முதியவர்கள் இயற்கைச் சூழல் சிறந்த நகர்ப்புற புறநகரங்களில் நாட்டுப்புற வீடுகளைக் கட்டி வாழ்வோர் எண்ணிக்கை சிறிது அதிகரித்துள்ளது."
+            }
+          ]
+        },
+        {
+          "id": "villa-housing-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "빌라",
+            "sourceEnglish": "Villas",
+            "learnerTamil": "வில்லா குடியிருப்புகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/culture/multi-family-housing.webp",
+            "alt": "A multi-family residential building representing homes commonly called villas.",
+            "width": 479,
+            "height": 343
+          },
+          "paragraphs": [
+            {
+              "korean": "이외에 보통 ‘빌라’라고 부르는 다세대주택이나 연립주택에 사는 가구도 전체의 약 10%를 차지하고 있습니다.",
+              "sourceEnglish": "In addition, about 10% of households live in multi-family houses or townhouses, commonly called “villas.”",
+              "learnerTamil": "இதற்கு மேலாக, பொதுவாக ‘வில்லா’ என்று அழைக்கப்படும் பலகுடும்ப வீடுகள் அல்லது தொடர்வீடுகளில் சுமார் 10% குடும்பங்கள் வசிக்கின்றன."
+            }
+          ]
+        },
+        {
+          "id": "studio-apartment-housing-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "원룸과 오피스텔",
+            "sourceEnglish": "Studio Apartments and Officetels",
+            "learnerTamil": "ஒரே அறை குடியிருப்புகளும் அலுவலகம்-குடியிருப்பு கட்டிடங்களும்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-16/culture/studio-apartment-culture.webp",
+            "alt": "A furnished studio apartment, one of the housing types discussed in the source passage.",
+            "width": 480,
+            "height": 344
+          },
+          "paragraphs": [
+            {
+              "korean": "최근에는 1인 가구가 증가하면서 학교나 직장 근처의 원룸이나 오피스텔에 사는 젊은 사람들이 늘고 있습니다. 원룸이나 오피스텔은 침실이나 화장실, 주방이 한 공간에 있어 편리하고, 필수적인 가전제품이 구비되어 있는 경우가 많아 혼자 사는 사람들에게 인기가 좋습니다.",
+              "sourceEnglish": "Recently, as the number of single-person households has increased, more young people are living in studio apartments or officetels near schools and workplaces. Studio apartments and officetels are popular among people living alone because they combine a bedroom, bathroom, and kitchen in one space and often come equipped with essential home appliances, making them convenient.",
+              "learnerTamil": "சமீபத்தில் தனிநபர் குடும்பங்கள் அதிகரிப்பதால், பள்ளி அல்லது வேலை இடங்களுக்கு அருகிலுள்ள ஒரே அறை குடியிருப்புகள் மற்றும் அலுவலகம்-குடியிருப்பு கட்டிடங்களில் வாழும் இளைஞர்கள் அதிகரிக்கிறார்கள். படுக்கையறை, குளியலறை, சமையலறை ஆகியவை ஒரே இடத்தில் இருப்பதும், அத்தியாவசிய வீட்டு உபகரணங்கள் இருப்பதும் தனியாக வாழ்பவர்களுக்கு அவற்றை வசதியாகவும் பிரபலமாகவும் ஆக்குகின்றன."
+            }
+          ]
+        },
+        {
+          "id": "housing-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "구하고 있는 집에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about the house I am looking for.",
+              "learnerTamil": "நான் தேடும் வீட்டைப் பற்றி பேச முடியும்."
+            },
+            {
+              "korean": "주거 환경에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about the residential environment.",
+              "learnerTamil": "குடியிருப்புச் சூழலைப் பற்றி கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "나의 희망이나 바람을 표현할 수 있다.",
+              "sourceEnglish": "I can express my hopes or desires.",
+              "learnerTamil": "எனது விருப்பங்களையும் ஆசைகளையும் வெளிப்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 208,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-16/source-pages/page-208.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-housing-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 208,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-opposites",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음 단어의 반대말은 무엇입니까?",
+                "sourceEnglish": "[1–2] Choose the antonym of each word.",
+                "learnerTamil": "[1–2] ஒவ்வொரு சொல்லுக்கும் எதிர்ச்சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "opposite-quiet",
+                  "prompt": {
+                    "korean": "1. 조용하다",
+                    "learnerTamil": "1. அமைதியாக இரு"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "크다",
+                        "learnerTamil": "பெரிதாக இரு"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "나쁘다",
+                        "learnerTamil": "மோசமாக இரு"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "시끄럽다",
+                        "learnerTamil": "சத்தமாக இரு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "부족하다",
+                        "learnerTamil": "போதாமையாக இரு"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "opposite-spacious",
+                  "prompt": {
+                    "korean": "2. 넓다",
+                    "learnerTamil": "விசாலமாக இரு"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "많다",
+                        "learnerTamil": "அதிகமாக இரு"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "좁다",
+                        "learnerTamil": "குறுகியதாக இரு"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "깨끗하다",
+                        "learnerTamil": "சுத்தமாக இரு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "불편하다",
+                        "learnerTamil": "வசதியற்றதாக இரு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed choices are preserved in their original order without selecting answers."
+            },
+            {
+              "id": "reading-fill-in-housing",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "sourceEnglish": "[3–4] Choose the best phrase for each blank.",
+                "learnerTamil": "[3–4] ஒவ்வொரு வெற்றிடத்திற்கும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "find-house-contract-ending",
+                  "prompt": {
+                    "korean": "3. 다음 달에 원룸 계약이 끝납니다. 그래서 부동산에 가서 집을 __________.",
+                    "learnerTamil": "3. அடுத்த மாதம் ஒரே அறை குடியிருப்பின் ஒப்பந்தம் முடிகிறது. அதனால் ரியல் எஸ்டேட் அலுவலகத்துக்குச் சென்று வீட்டை __________."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "소개해야 합니다",
+                        "learnerTamil": "அறிமுகப்படுத்த வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "청소해야 합니다",
+                        "learnerTamil": "சுத்தம் செய்ய வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "정리해야 합니다",
+                        "learnerTamil": "ஒழுங்குபடுத்த வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "알아봐야 합니다",
+                        "learnerTamil": "தேடிப் பார்க்க வேண்டும்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "nearby-facilities-convenient",
+                  "prompt": {
+                    "korean": "4. 집에서 지하철역이 가깝습니다. 그리고 편의 시설도 많아서 __________.",
+                    "learnerTamil": "4. வீட்டிலிருந்து சுரங்க ரயில் நிலையம் அருகில் உள்ளது. மேலும் பல வசதிகள் இருப்பதால் __________."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "바쁩니다",
+                        "learnerTamil": "பிஸியாக இருக்கிறது"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "편리합니다",
+                        "learnerTamil": "வசதியாக உள்ளது"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "시원합니다",
+                        "learnerTamil": "குளிர்ச்சியாக உள்ளது"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "재미있습니다",
+                        "learnerTamil": "சுவாரஸ்யமாக உள்ளது"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "No answers are marked or added."
+            },
+            {
+              "id": "reading-housing-comprehension",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "sourceEnglish": "5. Read the passage and choose the statement that matches it.",
+                "learnerTamil": "5. கீழுள்ள உரையை வாசித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "housing-reading-passage",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 많은 사람들이 아파트에 살고 있습니다. 아파트는 근처에 편의 시설이 많아서 생활이 편리합니다. 그리고 보안 시스템이 잘 갖추어져 있어서 많은 한국 사람들이 좋아합니다. 한국에는 아파트 외에도 주택, 빌라, 원룸, 오피스텔 등 다양한 주거 형태가 있습니다. 최근에는 1인 가구가 증가하면서 원룸이나 오피스텔에 사는 젊은 사람들이 늘고 있습니다.",
+                      "learnerTamil": "கொரியாவில் பலர் அடுக்குமாடிக் குடியிருப்புகளில் வாழ்கிறார்கள். அருகில் பல வசதிகள் இருப்பதால் அங்கு வாழ்க்கை வசதியாக உள்ளது. பாதுகாப்பு அமைப்பும் நன்றாக இருப்பதால் பல கொரியர்கள் அவற்றை விரும்புகிறார்கள். கொரியாவில் அடுக்குமாடிக் குடியிருப்புகளுக்கு மேலாக தனிவீடு, வில்லா, ஒரே அறை குடியிருப்பு, அலுவலகம்-குடியிருப்பு போன்ற பல வகைகள் உள்ளன. சமீபத்தில் தனிநபர் குடும்பங்கள் அதிகரிப்பதால் ஒரே அறை குடியிருப்புகள் அல்லது அலுவலகம்-குடியிருப்பு கட்டிடங்களில் வாழும் இளைஞர்கள் அதிகரிக்கிறார்கள்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "1인 가구의 수가 점점 줄어들고 있습니다.",
+                        "learnerTamil": "தனிநபர் குடும்பங்களின் எண்ணிக்கை படிப்படியாகக் குறைந்து வருகிறது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "한국에는 아파트에 사는 사람이 많습니다.",
+                        "learnerTamil": "கொரியாவில் அடுக்குமாடிக் குடியிருப்புகளில் வாழ்பவர்கள் அதிகம்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "원룸에 사는 젊은 사람들이 감소하고 있습니다.",
+                        "learnerTamil": "ஒரே அறை குடியிருப்புகளில் வாழும் இளைஞர்கள் குறைந்து வருகின்றனர்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아파트의 보안 시스템에는 부족한 점이 많이 있습니다.",
+                        "learnerTamil": "அடுக்குமாடிக் குடியிருப்புகளின் பாதுகாப்பு அமைப்பில் பல குறைகள் உள்ளன."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The passage and all printed choices are preserved without selecting an answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 209,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-16/source-pages/page-209.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-housing-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 209,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 107,
+            "status": "unavailable",
+            "note": "Track 107 is printed on page 209, but neither the supplied PDF nor the repository contains a playable recording."
+          },
+          "activities": [
+            {
+              "id": "listening-construction-location",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "1. 공사하는 곳은 어디입니까?",
+                "sourceEnglish": "1. Where is construction taking place?",
+                "learnerTamil": "1. கட்டுமானப் பணி எங்கு நடைபெறுகிறது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "construction-location",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "옥상 주차장",
+                        "learnerTamil": "கூரைத் தள வாகன நிறுத்துமிடம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "지하 주차장",
+                        "learnerTamil": "நிலத்தடி வாகன நிறுத்துமிடம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "지상 주차장",
+                        "learnerTamil": "தரைத்தள வாகன நிறுத்துமிடம்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "전기차 주차장",
+                        "learnerTamil": "மின்சார வாகன நிறுத்துமிடம்"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-short-response",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "sourceEnglish": "[2–3] Listen and choose the answer that best fits each question.",
+                "learnerTamil": "[2–3] கேட்டு, ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "dormitory-near-question",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 기숙사에 가요.",
+                        "learnerTamil": "ஆம், விடுதிக்குச் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 기숙사에서 살아요.",
+                        "learnerTamil": "ஆம், விடுதியில் வசிக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 기숙사가 멀어요.",
+                        "learnerTamil": "இல்லை, விடுதி தொலைவில் உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 기숙사가 좋아요.",
+                        "learnerTamil": "இல்லை, விடுதி நன்றாக உள்ளது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "moving-when-question",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "부동산에 갈 거예요.",
+                        "learnerTamil": "ரியல் எஸ்டேட் அலுவலகத்துக்குச் செல்வேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "친구하고 같이 살 거예요.",
+                        "learnerTamil": "நண்பருடன் சேர்ந்து வாழ்வேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "다음 주에 이사할 거예요.",
+                        "learnerTamil": "அடுத்த வாரம் குடிபெயர்வேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "회사 근처로 이사할 거예요.",
+                        "learnerTamil": "நிறுவனத்துக்கு அருகில் குடிபெயர்வேன்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-topic",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "4. 두 사람은 무엇에 대해 말하고 있습니까?",
+                "sourceEnglish": "4. What are the two people talking about?",
+                "learnerTamil": "4. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-housing-topic",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "월세",
+                        "learnerTamil": "மாத வாடகை"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "월급",
+                        "learnerTamil": "மாதச் சம்பளம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "계약금",
+                        "learnerTamil": "ஒப்பந்த முன்பணம்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "보증금",
+                        "learnerTamil": "பாதுகாப்பு வைப்புத் தொகை"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-next-line",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "5. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "sourceEnglish": "5. Listen and choose the most appropriate next line.",
+                "learnerTamil": "5. கேட்டு, தொடர்ந்து வருவதற்கு மிகவும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-continuation",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "좋아요. 언제 이사했어요?",
+                        "learnerTamil": "நல்லது. எப்போது குடிபெயர்ந்தீர்கள்?"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 저도 집에서 쉴 거예요.",
+                        "learnerTamil": "ஆம், நானும் வீட்டில் ஓய்வெடுப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "좋아요. 이번 주말에 갈까요?",
+                        "learnerTamil": "நல்லது. இந்த வார இறுதியில் செல்லலாமா?"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "네, 내일 집을 계약할 거예요.",
+                        "learnerTamil": "ஆம், நாளை வீட்டுக்கான ஒப்பந்தம் செய்வேன்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "paragraphs": [
+            {
+              "korean": "듣기지문",
+              "learnerEnglish": "Printed listening script",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "1. 남: 오늘부터 아파트 지하 주차장 공사를 시작합니다. 주민 여러분께서는 차를 지상 주차장으로 옮겨 주시기 바랍니다."
+            },
+            {
+              "korean": "2. 여: 기숙사가 가까워요?"
+            },
+            {
+              "korean": "3. 여: 언제 이사할 거예요?"
+            },
+            {
+              "korean": "4. 남: 이 원룸은 한 달에 얼마예요? 여: 한 달에 50만 원이에요."
+            },
+            {
+              "korean": "5. 남: 아직 집을 못 구했는데 같이 부동산에 가 줄 수 있어요?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

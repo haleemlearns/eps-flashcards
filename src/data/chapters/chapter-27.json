@@ -1,0 +1,1155 @@
+{
+  "chapter": 27,
+  "slug": "chapter-27",
+  "title": "한국의 기념일",
+  "englishTitle": "Korean Commemorative Days",
+  "description": "Talk about Korean national holidays and special personal days, use -는 to modify nouns, and describe experiences with -아/어 봤다.",
+  "heroImage": "/images/chapter-27/hero-mothers-day.webp",
+  "categoryDescriptions": {
+    "National Holidays and Commemorative Days": "The illustrated national holidays, commemorative days, related actions, and word strip printed on page 311.",
+    "Special Days": "Vocabulary about birthdays, weddings, funerals, invitations, and related words printed on page 314."
+  },
+  "practicePattern": {
+    "korean": "삼계탕인데 한국 사람들이 복날에 먹는 음식이에요.",
+    "romanization": "Samgyetang-inde Hanguk saramdeuri bongnare meongneun eumsigieyo.",
+    "tamilMeaning": "இது சாம்க்யேதாங்; கொரியர்கள் பொங்னால் நாளில் சாப்பிடும் உணவு.",
+    "englishMeaning": "It's samgyetang, a food Koreans eat on Boknal.",
+    "note": "Printed speaking-practice model on page 316; this is learner support, not a supplied audio recording."
+  },
+  "grammarLessons": [
+    {
+      "id": "present-modifier-neun",
+      "koreanPattern": "-는",
+      "tamilTitle": "பெயர்ச்சொல்லை விவரிக்கும் நிகழ்கால வினை வடிவம் -는",
+      "beginnerSummaryTamil": "ஒரு பெயர்ச்சொல்லுக்கு முன் வினைச்சொல்லை இணைத்து, தற்போது நடைபெறும் செயல், மீண்டும் நடைபெறும் செயல் அல்லது பொதுவான உண்மையை விவரிக்க -는 பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -는 சேர்த்தல்",
+          "formula": "동사 + -는 + 명사 · 타다 → 타는 버스",
+          "explanationTamil": "வினைச்சொல்லின் நிகழ்கால வடிவத்துடன் -는 சேர்த்து, அதன் பின் வரும் பெயர்ச்சொல்லை விவரிக்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "저기에서 사진을 찍는 사람이 왕민 씨예요.",
+          "romanization": "Jeogieseo sajineul jjikneun sarami Wangmin ssiyeyo.",
+          "tamilMeaning": "அங்கே புகைப்படம் எடுக்கும் நபர் வாங்மின் ஆவார்.",
+          "source": "textbook",
+          "sourcePage": 312
+        },
+        {
+          "korean": "스승의 날은 선생님께 감사의 마음을 전하는 날이에요.",
+          "romanization": "Seuseungui nareun seonsaengnimkke gamsaui maeumeul jeonhaneun narieyo.",
+          "tamilMeaning": "ஆசிரியர் தினம் என்பது ஆசிரியருக்கு நன்றியுணர்வைத் தெரிவிக்கும் நாளாகும்.",
+          "source": "textbook",
+          "sourcePage": 312
+        },
+        {
+          "korean": "저는 가구 만드는 일을 해요.",
+          "romanization": "Jeoneun gagu mandeuneun ireul haeyo.",
+          "tamilMeaning": "நான் மரச்சாமான்கள் தயாரிக்கும் வேலையைச் செய்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 312
+        }
+      ],
+      "tipTamil": "-는 பெயர்ச்சொல்லுக்கு முன் வரும் வினைச்சொல்லுடன் இணைக்கப்படுகிறது; உதாரணமாக, 타다 → 타는 버스.",
+      "sourcePages": [
+        312
+      ]
+    },
+    {
+      "id": "experience-ado-eo-bwatda",
+      "koreanPattern": "-아/어 봤다",
+      "tamilTitle": "செய்து பார்த்த அனுபவத்தைக் குறிக்கும் -아/어 봤다",
+      "beginnerSummaryTamil": "ஒரு செயலை முன்பு செய்து பார்த்த அனுபவம் உள்ளதா என்பதை -아/어 봤다 வடிவம் தெரிவிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிருடன் முடியும் வினையடி",
+          "formula": "ㅏ/ㅗ + -아 봤다 · 살다 → 살아 봤다",
+          "explanationTamil": "வினையடியில் ㅏ அல்லது ㅗ இருந்தால் -아 봤다 வடிவத்தைப் பயன்படுத்தவும்."
+        },
+        {
+          "titleTamil": "பிற உயிர்களுடன் முடியும் வினையடி",
+          "formula": "-어 봤다 · 배우다 → 배워 봤다",
+          "explanationTamil": "ㅏ, ㅗ அல்லாத உயிர்களுக்குப் பிறகு -어 봤다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொல்",
+          "formula": "-해 봤다 · 구경하다 → 구경해 봤다",
+          "explanationTamil": "-하다 வினைச்சொற்கள் -해 봤다 என்ற வடிவத்தைப் பெறும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "외국인노동자지원센터에서 상담을 받아 봤어요.",
+          "romanization": "Oegugin nodongja jiwonsenteoeseo sangdameul bada bwasseoyo.",
+          "tamilMeaning": "வெளிநாட்டு தொழிலாளர் ஆதரவு மையத்தில் ஆலோசனை பெற்றுப் பார்த்தேன்.",
+          "source": "textbook",
+          "sourcePage": 315
+        },
+        {
+          "korean": "예전에 통역 서비스를 이용해 봤는데 정말 편리했어요.",
+          "romanization": "Yejeone tongyeok seobiseureul iyonghae bwatneunde jeongmal pyeollahaesseoyo.",
+          "tamilMeaning": "முன்பு மொழிபெயர்ப்பு சேவையைப் பயன்படுத்திப் பார்த்தேன்; அது மிகவும் வசதியாக இருந்தது.",
+          "source": "textbook",
+          "sourcePage": 315
+        },
+        {
+          "korean": "가: 기타를 쳐 봤어요? 나: 아니요, 안 쳐 봤어요.",
+          "romanization": "Ga: Gitareul chyeo bwasseoyo? Na: Aniyo, an chyeo bwasseoyo.",
+          "tamilMeaning": "அ: கிட்டார் வாசித்துப் பார்த்தீர்களா? ஆ: இல்லை, வாசித்துப் பார்த்ததில்லை.",
+          "source": "textbook",
+          "sourcePage": 315
+        }
+      ],
+      "tipTamil": "அனுபவத்தைப் பற்றி கேட்க -아/어 봤어요? என்று கேளுங்கள்; மறுப்பில் 안 -아/어 봤어요 அல்லது 못 -아/어 봤어요 பயன்படுத்தலாம்.",
+      "sourcePages": [
+        315
+      ]
+    }
+  ],
+  "source": {
+    "file": "27.pdf (user-provided source)",
+    "pages": "Printed pages 310–319",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 310–319. The chapter introduction and objectives, both vocabulary spreads and related-word groups, both grammar points and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script paragraphs are represented. Full-page source scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are preserved where supplied.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319
+    ],
+    "limitations": [
+      "Tracks 158–162 are printed in the supplied pages, but no playable recordings were supplied. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages do not include an answer key. Source activities, reading and listening choices remain unanswered, and all three self-assessment checkboxes remain unmarked.",
+      "Tamil meanings, romanization, learner translations, and the explicitly labeled guided-practice examples are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "National Holidays and Commemorative Days",
+    "Special Days"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch27-v001",
+      "chapter": 27,
+      "korean": "삼일절",
+      "romanization": "samiljeol",
+      "tamilMeaning": "மார்ச் 1 விடுதலை இயக்க நாள்",
+      "englishMeaning": "Independence Movement Day",
+      "sourceEnglish": "Independence Movement Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삼일절을 기념해요.",
+        "romanization": "Samiljeoreul ginyeomhaeyo.",
+        "tamilMeaning": "மார்ச் 1 விடுதலை இயக்க நாளை நினைவுகூர்கிறோம்.",
+        "englishMeaning": "We commemorate Independence Movement Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v002",
+      "chapter": 27,
+      "korean": "광복절",
+      "romanization": "gwangbokjeol",
+      "tamilMeaning": "தேசிய விடுதலை நாள்",
+      "englishMeaning": "National Liberation Day",
+      "sourceEnglish": "National Liberation Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "광복절을 기념해요.",
+        "romanization": "Gwangbokjeoreul ginyeomhaeyo.",
+        "tamilMeaning": "தேசிய விடுதலை நாளை நினைவுகூர்கிறோம்.",
+        "englishMeaning": "We commemorate National Liberation Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v003",
+      "chapter": 27,
+      "korean": "개천절",
+      "romanization": "gaecheonjeol",
+      "tamilMeaning": "கொரியாவின் தேசிய நிறுவல் நாள்",
+      "englishMeaning": "National Foundation Day",
+      "sourceEnglish": "National Foundation Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "개천절은 한국의 국경일이에요.",
+        "romanization": "Gaecheonjeoreun Hangugui gukgyeongirieyo.",
+        "tamilMeaning": "கேச்சொன்ஜொல் கொரியாவின் தேசிய விடுமுறை நாளாகும்.",
+        "englishMeaning": "Gaecheonjeol is a Korean national holiday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v004",
+      "chapter": 27,
+      "korean": "한글날",
+      "romanization": "hangeullal",
+      "tamilMeaning": "ஹங்குல் எழுத்து நாள்",
+      "englishMeaning": "Hangeul Day",
+      "sourceEnglish": "Hangeul Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한글날에는 한글에 대해 배워요.",
+        "romanization": "Hangeullaleneun hangeure daehae baewoyo.",
+        "tamilMeaning": "ஹங்குல் நாளில் ஹங்குல் எழுத்தைப் பற்றி கற்கிறோம்.",
+        "englishMeaning": "We learn about Hangeul on Hangeul Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v005",
+      "chapter": 27,
+      "korean": "근로자의 날",
+      "romanization": "geunroja-ui nal",
+      "tamilMeaning": "தொழிலாளர் தினம்",
+      "englishMeaning": "Labor Day",
+      "sourceEnglish": "Labor Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근로자의 날에 대해 이야기해요.",
+        "romanization": "Geunroja-ui nare daehae iyagihaeyo.",
+        "tamilMeaning": "தொழிலாளர் தினத்தைப் பற்றி பேசுகிறோம்.",
+        "englishMeaning": "We talk about Labor Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v006",
+      "chapter": 27,
+      "korean": "어린이날",
+      "romanization": "eorininal",
+      "tamilMeaning": "குழந்தைகள் தினம்",
+      "englishMeaning": "Children's Day",
+      "sourceEnglish": "Children's Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어린이날에 아이들이 즐거워해요.",
+        "romanization": "Eorininale aideuri jeulgeowohaeyo.",
+        "tamilMeaning": "குழந்தைகள் தினத்தில் குழந்தைகள் மகிழ்கிறார்கள்.",
+        "englishMeaning": "Children are happy on Children's Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v007",
+      "chapter": 27,
+      "korean": "어버이날",
+      "romanization": "eobeoinnal",
+      "tamilMeaning": "பெற்றோர் தினம்",
+      "englishMeaning": "Parent's Day",
+      "sourceEnglish": "Parent's Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어버이날에는 부모님께 꽃을 드려요.",
+        "romanization": "Eobeoinalleneun bumonimkke kkocheul deuryeoyo.",
+        "tamilMeaning": "பெற்றோர் தினத்தில் பெற்றோருக்கு மலர் வழங்குகிறோம்.",
+        "englishMeaning": "We give flowers to our parents on Parent's Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v008",
+      "chapter": 27,
+      "korean": "스승의 날",
+      "romanization": "seuseung-ui nal",
+      "tamilMeaning": "ஆசிரியர் தினம்",
+      "englishMeaning": "Teacher's Day",
+      "sourceEnglish": "Teacher's Day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스승의 날에 선생님께 감사의 마음을 전해요.",
+        "romanization": "Seuseungui nare seonsaengnimkke gamsaui maeumeul jeonhaeyo.",
+        "tamilMeaning": "ஆசிரியர் தினத்தில் ஆசிரியருக்கு நன்றியுணர்வைத் தெரிவிக்கிறோம்.",
+        "englishMeaning": "We express our gratitude to teachers on Teacher's Day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v009",
+      "chapter": 27,
+      "korean": "기념하다",
+      "romanization": "ginyeomhada",
+      "tamilMeaning": "நினைவுகூருதல்; கொண்டாடுதல்",
+      "englishMeaning": "to commemorate",
+      "sourceEnglish": "to commemorate",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "중요한 일을 함께 기념해요.",
+        "romanization": "Jungyohan ireul hamkke ginyeomhaeyo.",
+        "tamilMeaning": "முக்கியமான நிகழ்வை ஒன்றாக நினைவுகூர்கிறோம்.",
+        "englishMeaning": "We commemorate an important event together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v010",
+      "chapter": 27,
+      "korean": "국기를 달다",
+      "romanization": "gukgireul dalda",
+      "tamilMeaning": "தேசியக் கொடியை ஏற்றுதல்",
+      "englishMeaning": "to raise the national flag",
+      "sourceEnglish": "to raise the national flag",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기념일에 집에 국기를 달아요.",
+        "romanization": "Ginyeomire jibe gukgireul darayo.",
+        "tamilMeaning": "நினைவு நாளில் வீட்டில் தேசியக் கொடியை ஏற்றுகிறோம்.",
+        "englishMeaning": "We raise the national flag at home on a commemorative day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v011",
+      "chapter": 27,
+      "korean": "행사를 하다",
+      "romanization": "haengsareul hada",
+      "tamilMeaning": "நிகழ்ச்சி நடத்துதல்",
+      "englishMeaning": "to hold an event",
+      "sourceEnglish": "to hold an event",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "학교에서 기념 행사를 해요.",
+        "romanization": "Hakgyoeseo ginyeom haengsareul haeyo.",
+        "tamilMeaning": "பள்ளியில் நினைவு நிகழ்ச்சி நடத்துகிறோம்.",
+        "englishMeaning": "We hold a commemorative event at school.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v012",
+      "chapter": 27,
+      "korean": "꽃을 달아 드리다",
+      "romanization": "kkocheul dara deurida",
+      "tamilMeaning": "மலர் அணிவித்தல்",
+      "englishMeaning": "to pin on a flower",
+      "sourceEnglish": "to pin on a flower",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부모님께 꽃을 달아 드려요.",
+        "romanization": "Bumonimkke kkocheul dara deuryeoyo.",
+        "tamilMeaning": "பெற்றோருக்கு மலர் அணிவிக்கிறோம்.",
+        "englishMeaning": "We pin a flower on our parents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v013",
+      "chapter": 27,
+      "korean": "마음을 전하다",
+      "romanization": "maeumeul jeonhada",
+      "tamilMeaning": "உணர்வுகளை வெளிப்படுத்துதல்",
+      "englishMeaning": "to express one's heart",
+      "sourceEnglish": "to express one's heart",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편지로 감사의 마음을 전했어요.",
+        "romanization": "Pyeonjillo gamsaui maeumeul jeonhaesseoyo.",
+        "tamilMeaning": "கடிதம் மூலம் நன்றியுணர்வைத் தெரிவித்தேன்.",
+        "englishMeaning": "I expressed my gratitude in a letter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v014",
+      "chapter": 27,
+      "korean": "선물을 주다/드리다",
+      "romanization": "seonmureul juda/deurida",
+      "tamilMeaning": "பரிசு வழங்குதல்",
+      "englishMeaning": "to give a gift",
+      "sourceEnglish": "to give a gift",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 작은 선물을 줬어요.",
+        "romanization": "Chinguege jageun seonmureul jwosseoyo.",
+        "tamilMeaning": "நண்பருக்கு ஒரு சிறிய பரிசு கொடுத்தேன்.",
+        "englishMeaning": "I gave a small gift to a friend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v015",
+      "chapter": 27,
+      "korean": "이날",
+      "romanization": "inal",
+      "tamilMeaning": "இந்த நாள்",
+      "englishMeaning": "this day",
+      "sourceEnglish": "this day",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이날은 가족과 함께해요.",
+        "romanization": "Inareun gajokgwa hamkkehaeyo.",
+        "tamilMeaning": "இந்த நாளை குடும்பத்துடன் செலவிடுகிறோம்.",
+        "englishMeaning": "We spend this day with family.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v016",
+      "chapter": 27,
+      "korean": "감사",
+      "romanization": "gamsa",
+      "tamilMeaning": "நன்றி; நன்றியுணர்வு",
+      "englishMeaning": "gratitude",
+      "sourceEnglish": "gratitude",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도와주셔서 감사해요.",
+        "romanization": "Dowajusyeoseo gamsahaeyo.",
+        "tamilMeaning": "உதவியதற்கு நன்றி.",
+        "englishMeaning": "Thank you for helping me.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v017",
+      "chapter": 27,
+      "korean": "어리다",
+      "romanization": "eorida",
+      "tamilMeaning": "இளமையாக இருத்தல்",
+      "englishMeaning": "to be young",
+      "sourceEnglish": "to be young",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 조카는 아직 어려요.",
+        "romanization": "Je jokaneun ajik eoryeoyo.",
+        "tamilMeaning": "என் மருமகன்/மருமகள் இன்னும் சிறியவர்.",
+        "englishMeaning": "My niece/nephew is still young.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v018",
+      "chapter": 27,
+      "korean": "조카",
+      "romanization": "joka",
+      "tamilMeaning": "உடன்பிறந்தவரின் மகன் அல்லது மகள்",
+      "englishMeaning": "niece/nephew",
+      "sourceEnglish": "niece/nephew",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조카와 공원에 갔어요.",
+        "romanization": "Jokawa gongwone gasseoyo.",
+        "tamilMeaning": "உடன்பிறந்தவரின் குழந்தையுடன் பூங்காவுக்குச் சென்றேன்.",
+        "englishMeaning": "I went to the park with my niece/nephew.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v019",
+      "chapter": 27,
+      "korean": "독립",
+      "romanization": "dongnip",
+      "tamilMeaning": "சுதந்திரம்",
+      "englishMeaning": "independence",
+      "sourceEnglish": "independence",
+      "category": "National Holidays and Commemorative Days",
+      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "독립을 기념하는 날이에요.",
+        "romanization": "Dongnibeul ginyeomhaneun narieyo.",
+        "tamilMeaning": "சுதந்திரத்தை நினைவுகூரும் நாளாகும்.",
+        "englishMeaning": "It is a day to commemorate independence.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "commemorative-days"
+      ],
+      "sourcePage": 311
+    },
+    {
+      "id": "ch27-v020",
+      "chapter": 27,
+      "korean": "돌",
+      "romanization": "dol",
+      "tamilMeaning": "முதல் பிறந்தநாள்",
+      "englishMeaning": "first birthday",
+      "sourceEnglish": "first birthday",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아기의 돌을 축하했어요.",
+        "romanization": "Agui doreul chukhahaesseoyo.",
+        "tamilMeaning": "குழந்தையின் முதல் பிறந்தநாளைக் கொண்டாடினோம்.",
+        "englishMeaning": "We celebrated the baby's first birthday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v021",
+      "chapter": 27,
+      "korean": "환갑/회갑",
+      "romanization": "hwangap/hoegap",
+      "tamilMeaning": "அறுபதாவது பிறந்தநாள்",
+      "englishMeaning": "60th birthday",
+      "sourceEnglish": "60th birthday",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니의 환갑을 축하했어요.",
+        "romanization": "Halmeoniui hwangabeul chukhahaesseoyo.",
+        "tamilMeaning": "பாட்டியின் அறுபதாவது பிறந்தநாளைக் கொண்டாடினோம்.",
+        "englishMeaning": "We celebrated my grandmother's 60th birthday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v022",
+      "chapter": 27,
+      "korean": "칠순",
+      "romanization": "chilsun",
+      "tamilMeaning": "எழுபதாவது பிறந்தநாள்",
+      "englishMeaning": "70th birthday",
+      "sourceEnglish": "70th birthday",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할아버지의 칠순을 축하했어요.",
+        "romanization": "Harabeojiui chilsuneul chukhahaesseoyo.",
+        "tamilMeaning": "தாத்தாவின் எழுபதாவது பிறந்தநாளைக் கொண்டாடினோம்.",
+        "englishMeaning": "We celebrated my grandfather's 70th birthday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v023",
+      "chapter": 27,
+      "korean": "결혼식",
+      "romanization": "gyeolhonsik",
+      "tamilMeaning": "திருமண விழா",
+      "englishMeaning": "wedding ceremony",
+      "sourceEnglish": "wedding ceremony",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구의 결혼식에 참석했어요.",
+        "romanization": "Chinguui gyeolhonsige chamseokhaesseoyo.",
+        "tamilMeaning": "நண்பரின் திருமண விழாவில் பங்கேற்றேன்.",
+        "englishMeaning": "I attended a friend's wedding ceremony.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v024",
+      "chapter": 27,
+      "korean": "축의금",
+      "romanization": "chuguigeum",
+      "tamilMeaning": "திருமண வாழ்த்துப் பணம்",
+      "englishMeaning": "congratulatory money",
+      "sourceEnglish": "congratulatory money",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "축의금을 봉투에 넣었어요.",
+        "romanization": "Chuguigeumeul bongtue neoeosseoyo.",
+        "tamilMeaning": "திருமண வாழ்த்துப் பணத்தை உறையில் வைத்தேன்.",
+        "englishMeaning": "I put the congratulatory money in an envelope.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v025",
+      "chapter": 27,
+      "korean": "장례식",
+      "romanization": "jangnyesik",
+      "tamilMeaning": "இறுதிச்சடங்கு",
+      "englishMeaning": "funeral",
+      "sourceEnglish": "funeral",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장례식에 갈 때 검은색 옷을 입어요.",
+        "romanization": "Jangnyesige gal ttae geomeunsaek oseul ibeoyo.",
+        "tamilMeaning": "இறுதிச்சடங்குக்குச் செல்லும்போது கருப்பு ஆடை அணிவார்கள்.",
+        "englishMeaning": "People wear black clothes when they go to a funeral.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v026",
+      "chapter": 27,
+      "korean": "조의금",
+      "romanization": "jouigeum",
+      "tamilMeaning": "இரங்கல் பணம்",
+      "englishMeaning": "condolence money",
+      "sourceEnglish": "condolence money",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조의금을 정성껏 준비했어요.",
+        "romanization": "Jouigeumeul jeongseongkkeot junbihaesseoyo.",
+        "tamilMeaning": "இரங்கல் பணத்தை அக்கறையுடன் தயார் செய்தேன்.",
+        "englishMeaning": "I carefully prepared the condolence money.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v027",
+      "chapter": 27,
+      "korean": "초대하다",
+      "romanization": "chodaehada",
+      "tamilMeaning": "அழைக்க",
+      "englishMeaning": "to invite",
+      "sourceEnglish": "to invite",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구를 생일 파티에 초대했어요.",
+        "romanization": "Chingureul saengil patie chodaehaesseoyo.",
+        "tamilMeaning": "நண்பரைப் பிறந்தநாள் விருந்துக்கு அழைத்தேன்.",
+        "englishMeaning": "I invited a friend to a birthday party.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v028",
+      "chapter": 27,
+      "korean": "초대를 받다",
+      "romanization": "chodaereul batda",
+      "tamilMeaning": "அழைப்பைப் பெறுதல்",
+      "englishMeaning": "to be invited",
+      "sourceEnglish": "to be invited",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결혼식에 초대를 받았어요.",
+        "romanization": "Gyeolhonsige chodaereul badasseoyo.",
+        "tamilMeaning": "திருமண விழாவுக்கு அழைப்பு கிடைத்தது.",
+        "englishMeaning": "I was invited to a wedding ceremony.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v029",
+      "chapter": 27,
+      "korean": "참석하다",
+      "romanization": "chamseokhada",
+      "tamilMeaning": "பங்கேற்க",
+      "englishMeaning": "to attend",
+      "sourceEnglish": "to attend",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "행사에 참석했어요.",
+        "romanization": "Haengsa-e chamseokhaesseoyo.",
+        "tamilMeaning": "நிகழ்ச்சியில் பங்கேற்றேன்.",
+        "englishMeaning": "I attended the event.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v030",
+      "chapter": 27,
+      "korean": "축하하다",
+      "romanization": "chukhahada",
+      "tamilMeaning": "வாழ்த்துதல்",
+      "englishMeaning": "to congratulate",
+      "sourceEnglish": "to congratulate",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구의 생일을 축하해요.",
+        "romanization": "Chinguui saengireul chukhahaeyo.",
+        "tamilMeaning": "நண்பரின் பிறந்தநாளுக்கு வாழ்த்துகள் சொல்கிறேன்.",
+        "englishMeaning": "I congratulate my friend on their birthday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v031",
+      "chapter": 27,
+      "korean": "동료",
+      "romanization": "dongnyo",
+      "tamilMeaning": "சக ஊழியர்",
+      "englishMeaning": "colleague",
+      "sourceEnglish": "colleague",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료와 점심을 먹었어요.",
+        "romanization": "Dongnyowa jeomsimeul meogeosseoyo.",
+        "tamilMeaning": "சக ஊழியருடன் மதிய உணவு சாப்பிட்டேன்.",
+        "englishMeaning": "I had lunch with a colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v032",
+      "chapter": 27,
+      "korean": "잔치",
+      "romanization": "janchi",
+      "tamilMeaning": "விருந்து; கொண்டாட்டம்",
+      "englishMeaning": "party",
+      "sourceEnglish": "party",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가족 잔치가 주말에 있어요.",
+        "romanization": "Gajok janchiga jumare isseoyo.",
+        "tamilMeaning": "வார இறுதியில் குடும்ப விருந்து உள்ளது.",
+        "englishMeaning": "There is a family party this weekend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v033",
+      "chapter": 27,
+      "korean": "돌잔치",
+      "romanization": "doljanchi",
+      "tamilMeaning": "முதல் பிறந்தநாள் விழா",
+      "englishMeaning": "first birthday party",
+      "sourceEnglish": "first birthday party",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "돌잔치에 가족과 친구들이 모여요.",
+        "romanization": "Doljanchie gajokgwa chingudeuri moyeoyo.",
+        "tamilMeaning": "முதல் பிறந்தநாள் விழாவில் குடும்பத்தினரும் நண்பர்களும் கூடுகிறார்கள்.",
+        "englishMeaning": "Family and friends gather at a first birthday party.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v034",
+      "chapter": 27,
+      "korean": "아기",
+      "romanization": "agi",
+      "tamilMeaning": "குழந்தை; சிசு",
+      "englishMeaning": "baby",
+      "sourceEnglish": "baby",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아기가 잘 자라고 있어요.",
+        "romanization": "Agiga jal jarago isseoyo.",
+        "tamilMeaning": "குழந்தை நன்றாக வளர்கிறது.",
+        "englishMeaning": "The baby is growing well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v035",
+      "chapter": 27,
+      "korean": "첫 번째",
+      "romanization": "cheot beonjjae",
+      "tamilMeaning": "முதலாவது",
+      "englishMeaning": "first",
+      "sourceEnglish": "first",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "첫 번째 생일을 축하해요.",
+        "romanization": "Cheot beonjjae saengireul chukhahaeyo.",
+        "tamilMeaning": "முதல் பிறந்தநாளுக்கு வாழ்த்துகள்.",
+        "englishMeaning": "We celebrate the first birthday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v036",
+      "chapter": 27,
+      "korean": "장난감",
+      "romanization": "jangnangam",
+      "tamilMeaning": "விளையாட்டுப் பொருள்; பொம்மை",
+      "englishMeaning": "toy",
+      "sourceEnglish": "toy",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아기에게 장난감을 선물했어요.",
+        "romanization": "Aegie jangnangameul seonmulhaesseoyo.",
+        "tamilMeaning": "குழந்தைக்குப் பொம்மையைப் பரிசளித்தேன்.",
+        "englishMeaning": "I gave the baby a toy as a gift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v037",
+      "chapter": 27,
+      "korean": "금반지",
+      "romanization": "geumbanji",
+      "tamilMeaning": "தங்க மோதிரம்",
+      "englishMeaning": "gold ring",
+      "sourceEnglish": "gold ring",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금반지를 선물로 받았어요.",
+        "romanization": "Geumbanjireul seonmullo badasseoyo.",
+        "tamilMeaning": "தங்க மோதிரத்தைப் பரிசாகப் பெற்றேன்.",
+        "englishMeaning": "I received a gold ring as a gift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v038",
+      "chapter": 27,
+      "korean": "아직",
+      "romanization": "ajik",
+      "tamilMeaning": "இன்னும்; இதுவரை இல்லை",
+      "englishMeaning": "not yet",
+      "sourceEnglish": "not yet",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아직 선물을 준비하지 못했어요.",
+        "romanization": "Ajik seonmureul junbihaji mothaesseoyo.",
+        "tamilMeaning": "இன்னும் பரிசைத் தயார் செய்யவில்லை.",
+        "englishMeaning": "I have not prepared the gift yet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    },
+    {
+      "id": "ch27-v039",
+      "chapter": 27,
+      "korean": "집들이",
+      "romanization": "jipdeuri",
+      "tamilMeaning": "புதுமனை புகு விழா",
+      "englishMeaning": "housewarming party",
+      "sourceEnglish": "housewarming party",
+      "category": "Special Days",
+      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집들이에 친구들을 초대했어요.",
+        "romanization": "Jipdeurie chingudeureul chodaehaesseoyo.",
+        "tamilMeaning": "புதுமனை புகு விழாவுக்கு நண்பர்களை அழைத்தேன்.",
+        "englishMeaning": "I invited friends to the housewarming party.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-27",
+        "korean-culture",
+        "special-days"
+      ],
+      "sourcePage": 314
+    }
+  ]
+}

@@ -835,7 +835,17 @@ for (const file of files) {
     if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
       errors.push(`${file}: vocabulary must match the printed Korean labels, English glosses, and page sequence from pp. 301 and 304.`);
     }
+    // The related-word strips (v015–v018 and v036–v042) are text-only in the source; their crops are representative excerpts from nearby artwork.
+    const chapter26ImagePaths = new Set();
     for (const item of chapter.vocabulary) {
+      const expectedImage = `/images/chapter-26/vocabulary/items/${item.id}.webp`;
+      if (item.image !== expectedImage) {
+        errors.push(`${file}: Chapter 26 vocabulary ${item.id} must use its own item-level image crop (${expectedImage}).`);
+      }
+      if (chapter26ImagePaths.has(item.image)) {
+        errors.push(`${file}: Chapter 26 vocabulary ${item.id} reuses another item's image crop.`);
+      }
+      chapter26ImagePaths.add(item.image);
       if (!item.sourceEnglish || ![301, 304].includes(item.sourcePage)) {
         errors.push(`${file}: Chapter 26 vocabulary ${item.id} needs its printed English gloss and source page 301 or 304.`);
       }

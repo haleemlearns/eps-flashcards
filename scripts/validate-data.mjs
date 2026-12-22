@@ -689,6 +689,45 @@ for (const file of files) {
       errors.push(`${file}: Chapter 22 source review must list printed pages 260–269 in order.`);
     }
   }
+  if (expectedNumber === 23) {
+    if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 23 must include all 32 vocabulary terms printed on pages 271 and 274.`);
+    const expectedCategoryCounts = { "Postal Mail": 23, "The Post Office": 9 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 23 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["편지 봉투", "letter envelope", 271], ["보내는 사람/발신인", "sender", 271], ["주소", "address", 271],
+      ["우편번호", "post code", 271], ["우표", "stamp", 271], ["받는 사람/수취인", "recipient", 271],
+      ["우편물", "mail", 271], ["일반 우편", "standard mail", 271], ["등기 우편", "registered mail", 271],
+      ["국내 소포", "domestic package", 271], ["국제 우편", "international mail", 271], ["우체통", "mailbox", 271],
+      ["택배", "package delivery service", 271], ["등기 소포", "registered package", 271],
+      ["익일 특급", "next-day delivery", 271], ["일반 소포", "regular package", 271], ["항공 우편", "air mail", 271],
+      ["선박 우편", "surface mail", 271], ["국제 특급 우편(EMS)", "Express Mail Service (EMS)", 271],
+      ["하루", "one day", 271], ["이틀", "two days", 271], ["사흘", "three days", 271], ["나흘", "four days", 271],
+      ["부치다", "to send", 274], ["배송하다", "to deliver", 274], ["받다", "to receive", 274],
+      ["주소를 쓰다", "to write an address", 274], ["포장하다", "to pack", 274], ["요금을 내다", "to pay a fee", 274],
+      ["킬로그램 (kg)", "kilogram (kg)", 274], ["저울에 올리다", "to place on a scale", 274], ["무게를 재다", "to weigh", 274],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the printed Korean terms, English glosses, and page sequence from pp. 271 and 274.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![271, 274].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 23 vocabulary ${item.id} needs its printed English gloss and source page 271 or 274.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 23 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-는데/(으)ㄴ데(배경)", "-지요?"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 23 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 270 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 23 source review must list printed pages 270–279 in order.`);
+    }
+  }
   if (expectedNumber === 17) {
     if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 17 must include all 36 vocabulary items from printed pages 211 and 214.`);
     const expectedCategoryCounts = { "Travel Actions": 8, Accommodation: 6, "Travel Expressions": 3, "Travel Destinations": 15, "Related Words": 4 };
@@ -1370,6 +1409,42 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![261, 264].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 22 vocabulary ${item.id} needs its printed English gloss and source page 261 or 264.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 23) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 270 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 23 Book section must preserve printed pages 270–279 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 23 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 23 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-23/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 23 source scans must use the verified page-270–279 WebP sequence.`);
+    }
+    const chapter23BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter23BlockKinds.has(kind)) errors.push(`${file}: Chapter 23 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([138, 139, 140, 141, 142])) {
+      errors.push(`${file}: Chapter 23 must record unavailable source tracks 138–142 exactly once each.`);
+    }
+    const page279 = book.pages.find((page) => page.printedPage === 279);
+    const listeningScript = page279?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) < 5) {
+      errors.push(`${file}: Chapter 23 must preserve all five printed listening-script items after the listening questions.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 23 Book section must reference all 32 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![271, 274].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 23 vocabulary ${item.id} needs its printed English gloss and source page 271 or 274.`);
         }
       }
     }

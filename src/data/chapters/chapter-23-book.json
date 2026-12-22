@@ -1,0 +1,2042 @@
+{
+  "chapter": 23,
+  "sourceFile": "23.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied pages were rendered and checked against the original page images. PDF pages 1–10 map to printed pages 270–279. Source vocabulary, grammar explanations and activities, post-office conversations, pronunciation, useful expression, culture information, self-assessment, EPS-TOPIK reading and listening questions, and the printed listening script were reviewed. The PDF does not include playable audio or an answer key.",
+  "limitations": [
+    "Audio tracks 138–142 are printed in the supplied pages, but no playable recordings were supplied. Each track is marked unavailable.",
+    "The source pages contain no answer key. Practice blanks, reading and listening choices, and self-assessment checkboxes remain uncompleted.",
+    "Learner-facing Tamil and romanization are supplementary support; original printed English labels and dialogue translations are preserved where available.",
+    "Postage rates, delivery estimates, and postal restrictions are textbook content and are not independently verified as current postal policy."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 270,
+      "title": {
+        "korean": "우체국",
+        "sourceEnglish": "Post Office",
+        "learnerTamil": "அஞ்சலகம்"
+      },
+      "image": "/images/chapter-23/source-pages/page-270.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "우체국",
+            "sourceEnglish": "Post Office",
+            "learnerTamil": "அஞ்சலகம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 270,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-23/hero-post-office.webp",
+            "alt": "An EMS parcel being handed over at a Korean post-office counter, cropped from the supplied chapter-opening photograph.",
+            "width": 1508,
+            "height": 822
+          }
+        },
+        {
+          "id": "opening-postage-question",
+          "kind": "conversation",
+          "title": {
+            "korean": "국제 우편 요금 확인",
+            "sourceEnglish": "Checking international postage",
+            "learnerTamil": "சர்வதேச அஞ்சல் கட்டணத்தைக் கேட்பது"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 270,
+            "verification": "verified",
+            "note": "The opening speech bubbles are reproduced from the supplied page; no separate audio track is printed here."
+          },
+          "dialogue": [
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Post-office employee",
+              "lines": [
+                {
+                  "korean": "EMS로 보내실 거지요?",
+                  "sourceEnglish": "You're sending it by EMS, right?",
+                  "learnerTamil": "EMS மூலம் அனுப்பப் போகிறீர்கள், இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "고객",
+              "speakerEnglish": "Customer",
+              "lines": [
+                {
+                  "korean": "네, 요금이 얼마예요?",
+                  "sourceEnglish": "Yes, how much is the postage?",
+                  "learnerTamil": "ஆம், அஞ்சல் கட்டணம் எவ்வளவு?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 270,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -는데/(으)ㄴ데(배경) · -지요?",
+              "learnerEnglish": "Grammar: giving background with -는데/(으)ㄴ데 and asking for confirmation with -지요?.",
+              "learnerTamil": "இலக்கணம்: பின்னணிக்கு -는데/(으)ㄴ데; உறுதிப்படுத்த -지요?"
+            },
+            {
+              "korean": "우편 관련 어휘 · 우체국 업무 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Postal Mail · Vocabulary Related to the Post Office",
+              "learnerTamil": "அஞ்சல் தொடர்பான சொற்கள் · அஞ்சலகப் பணிகள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "한국의 우체국 서비스",
+              "sourceEnglish": "Korean Postal Service",
+              "learnerTamil": "கொரிய அஞ்சலகச் சேவைகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 270,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "소포 발송에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about sending packages.",
+              "learnerTamil": "பார்சல் அனுப்புவது குறித்து கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "국제 우편 업무 처리에 필요한 표현을 사용할 수 있다.",
+              "sourceEnglish": "Can use expressions needed to handle international postal services.",
+              "learnerTamil": "சர்வதேச அஞ்சல் சேவைகளை கையாளத் தேவையான சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 271,
+      "title": {
+        "korean": "어휘 1 · 우편 관련 어휘",
+        "sourceEnglish": "VOCABULARY · Postal Mail",
+        "learnerTamil": "சொற்களஞ்சியம் · அஞ்சல் தொடர்பான சொற்கள்"
+      },
+      "image": "/images/chapter-23/source-pages/page-271.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "postal-envelope-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "편지 봉투",
+            "sourceEnglish": "letter envelope",
+            "learnerTamil": "கடித உறை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 271,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch23-v001",
+            "ch23-v002",
+            "ch23-v003",
+            "ch23-v004",
+            "ch23-v005",
+            "ch23-v006"
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/postal/envelope-layout.webp",
+            "alt": "Envelope diagram from the textbook labels the sender, address, postal code, stamp, and recipient.",
+            "width": 1405,
+            "height": 581
+          }
+        },
+        {
+          "id": "postal-mail-types-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "우편물",
+            "sourceEnglish": "mail",
+            "learnerTamil": "அஞ்சல் பொருட்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 271,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch23-v007",
+            "ch23-v008",
+            "ch23-v009",
+            "ch23-v010",
+            "ch23-v011",
+            "ch23-v012"
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/postal/mail-types.webp",
+            "alt": "Textbook illustrations of standard mail, registered mail, a domestic parcel, international air mail, and a mailbox.",
+            "width": 1310,
+            "height": 392
+          }
+        },
+        {
+          "id": "postal-service-options",
+          "kind": "related-words",
+          "title": {
+            "korean": "우편 서비스",
+            "sourceEnglish": "Postal services",
+            "learnerTamil": "அஞ்சல் சேவைகள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 271,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch23-v013",
+            "ch23-v014",
+            "ch23-v015",
+            "ch23-v016",
+            "ch23-v017",
+            "ch23-v018",
+            "ch23-v019"
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/postal/service-options.webp",
+            "alt": "Printed postal-service terms include package delivery, registered packages, next-day delivery, regular packages, air mail, surface mail, and EMS.",
+            "width": 1472,
+            "height": 189
+          }
+        },
+        {
+          "id": "postal-delivery-times",
+          "kind": "related-words",
+          "title": {
+            "korean": "배달 소요 기간",
+            "sourceEnglish": "Delivery times",
+            "learnerTamil": "விநியோக நேரங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 271,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch23-v020",
+            "ch23-v021",
+            "ch23-v022",
+            "ch23-v023"
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/postal/delivery-times.webp",
+            "alt": "The textbook shows Korean duration words for one, two, three, and four days.",
+            "width": 1378,
+            "height": 112
+          }
+        },
+        {
+          "id": "postal-word-choice-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성 연습",
+            "sourceEnglish": "Sentence Completion Practice",
+            "learnerTamil": "வாக்கிய நிறைவு பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 271,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "postal-word-choice",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "பொருத்தமான சொல்லைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "postal-envelope-use",
+                  "prompt": {
+                    "korean": "(1) ____________________에 주소와 우편번호를 써 주세요.",
+                    "learnerEnglish": "(1) Please write the address and postal code on the ____________________.",
+                    "learnerTamil": "(1) ____________________இல் முகவரியையும் அஞ்சல் குறியீட்டையும் எழுதுங்கள்."
+                  }
+                },
+                {
+                  "id": "postal-letter-mailbox",
+                  "prompt": {
+                    "korean": "(2) 일반 우편으로 보내는 ____________________은/는 우체통에 넣어 주세요.",
+                    "learnerEnglish": "(2) Please put the ____________________ sent by standard mail in the mailbox.",
+                    "learnerTamil": "(2) சாதாரண அஞ்சலில் அனுப்பும் ____________________ஐ அஞ்சல் பெட்டியில் போடுங்கள்."
+                  }
+                },
+                {
+                  "id": "postal-next-day",
+                  "prompt": {
+                    "korean": "(3) 택배를 ____________________으로 보내면 내일 도착하지요?",
+                    "learnerEnglish": "(3) If you send the package by ____________________, it will arrive tomorrow, right?",
+                    "learnerTamil": "(3) பொதியை ____________________ மூலம் அனுப்பினால் நாளை சேரும், இல்லையா?"
+                  }
+                },
+                {
+                  "id": "postal-ems-destination",
+                  "prompt": {
+                    "korean": "(4) 이 소포를 스리랑카에 ____________________으로 보내면 언제 도착해요?",
+                    "learnerEnglish": "(4) If I send this package to Sri Lanka by ____________________, when will it arrive?",
+                    "learnerTamil": "(4) இந்தப் பார்சலை இலங்கைக்கு ____________________ மூலம் அனுப்பினால் எப்போது சேரும்?"
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "편지",
+                  "learnerTamil": "கடிதம்"
+                },
+                {
+                  "korean": "봉투",
+                  "learnerTamil": "உறை"
+                },
+                {
+                  "korean": "익일 특급",
+                  "learnerTamil": "அடுத்த நாள் விரைவு விநியோகம்"
+                },
+                {
+                  "korean": "국제 특급 우편(EMS)",
+                  "learnerTamil": "சர்வதேச விரைவு அஞ்சல் சேவை (EMS)"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/postal-mail-fill-in.webp",
+                "alt": "Unanswered postal-mail sentence-completion activity from page 271, with the printed word choices.",
+                "width": 1296,
+                "height": 581
+              },
+              "note": "The source exercise has blank lines and no supplied answer key; blanks are intentionally left open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 272,
+      "title": {
+        "korean": "문법 1 · -는데/(으)ㄴ데(배경)",
+        "sourceEnglish": "GRAMMAR · -는데/(으)ㄴ데 (Background)",
+        "learnerTamil": "இலக்கணம் · -는데/(으)ㄴ데 (பின்னணி)"
+      },
+      "image": "/images/chapter-23/source-pages/page-272.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "background-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-는데/(으)ㄴ데(배경)",
+            "sourceEnglish": "Background with -는데/(으)ㄴ데",
+            "learnerTamil": "-는데/(으)ㄴ데 மூலம் பின்னணியைக் கூறுதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 272,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-는데/(으)ㄴ데’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 배경이 됨을 나타낸다.",
+              "sourceEnglish": "‘-는데/(으)ㄴ데’ attaches to verbs and adjectives to show that the preceding content serves as the background for the following content.",
+              "learnerTamil": "-는데/(으)ㄴ데 என்பது முன் வரும் செயல் அல்லது நிலை, அடுத்த கருத்துக்கான பின்னணி என்பதைக் குறிக்க வினைச்சொல் அல்லது பெயரடையுடன் சேர்கிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "동사, 있다/없다: 먹다 → 먹는데 · 오다 → 오는데 · 있다 → 있는데",
+              "learnerEnglish": "Verbs and 있다/없다 take -는데: 먹다 → 먹는데, 오다 → 오는데, 있다 → 있는데.",
+              "learnerTamil": "வினைச்சொற்கள், 있다/없다 ஆகியவற்றுடன் -는데 சேர்கிறது."
+            },
+            {
+              "korean": "형용사, 받침 O: 많다 → 많은데",
+              "learnerEnglish": "Adjective with a final consonant: 많다 → 많은데.",
+              "learnerTamil": "இறுதி மெய்யுடன் முடியும் பெயரடை: 많다 → 많은데."
+            },
+            {
+              "korean": "형용사, 받침 X 또는 받침 ㄹ: 크다 → 큰데 · 길다 → 긴데",
+              "learnerEnglish": "Adjective without a final consonant or ending in ㄹ: 크다 → 큰데, 길다 → 긴데.",
+              "learnerTamil": "இறுதி மெய் இல்லாத அல்லது ㄹ-இல் முடியும் பெயரடை: 크다 → 큰데, 길다 → 긴데."
+            },
+            {
+              "korean": "퇴근하는데 비가 왔어요.",
+              "sourceEnglish": "It rained while I was coming home from work.",
+              "learnerTamil": "வேலை முடிந்து வீடு திரும்பும்போது மழை பெய்தது."
+            },
+            {
+              "korean": "배가 아픈데 약이 있어요?",
+              "sourceEnglish": "My stomach hurts. Do you have any medicine?",
+              "learnerTamil": "வயிறு வலிக்கிறது; மருந்து இருக்கிறதா?"
+            },
+            {
+              "korean": "가: 월요일인데 회사에 안 가요? 나: 네, 오늘부터 휴가예요.",
+              "sourceEnglish": "A: It’s Monday; aren’t you going to work? B: Yes, I’m on vacation starting today.",
+              "learnerTamil": "அ: திங்கட்கிழமையன்று அலுவலகத்துக்குப் போகவில்லையா? ஆ: ஆம், இன்று முதல் விடுமுறை."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/practice/background-grammar-dialogues.webp",
+            "alt": "Grammar example and post-office speaking-practice panel from page 272.",
+            "width": 1216,
+            "height": 513
+          }
+        },
+        {
+          "id": "background-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성",
+            "sourceEnglish": "Complete the Sentences",
+            "learnerTamil": "வாக்கியங்களை நிறைவு செய்யுங்கள்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 272,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "background-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "background-example",
+                  "prompt": {
+                    "korean": "[보기] 오후에 우체국에 가야 하는데 같이 갈래요? (우체국에 가야 하다)",
+                    "learnerEnglish": "Example: I have to go to the post office this afternoon. Would you like to come with me?",
+                    "learnerTamil": "எடுத்துக்காட்டு: இன்று பிற்பகல் அஞ்சலகத்திற்குச் செல்ல வேண்டும்; என்னுடன் வருகிறீர்களா?"
+                  }
+                },
+                {
+                  "id": "background-busy-today",
+                  "prompt": {
+                    "korean": "(1) 오늘은 ______________________________ 내일 만날까요? (바쁘다)",
+                    "learnerEnglish": "(1) I’m ____________________ today; shall we meet tomorrow?",
+                    "learnerTamil": "(1) இன்று ____________________; நாளை சந்திக்கலாமா?"
+                  }
+                },
+                {
+                  "id": "background-cooking",
+                  "prompt": {
+                    "korean": "(2) 지금 ______________________________ 같이 먹을래요? (저녁을 준비하다)",
+                    "learnerEnglish": "(2) I’m ____________________ now; would you like to eat together?",
+                    "learnerTamil": "(2) இப்போது ____________________; ஒன்றாகச் சாப்பிடுகிறீர்களா?"
+                  }
+                },
+                {
+                  "id": "background-postcode",
+                  "prompt": {
+                    "korean": "(3) 우편번호를 ______________________________ 좀 가르쳐 주세요. (써야 하다)",
+                    "learnerEnglish": "(3) I need to ____________________ the postal code; please tell me.",
+                    "learnerTamil": "(3) அஞ்சல் குறியீட்டை ____________________; தயவுசெய்து சொல்லுங்கள்."
+                  }
+                },
+                {
+                  "id": "background-package",
+                  "prompt": {
+                    "korean": "(4) 택배를 ______________________________ 어떻게 해야 돼요? (보내고 싶다)",
+                    "learnerEnglish": "(4) I want to ____________________ a package; what should I do?",
+                    "learnerTamil": "(4) பொதியை ____________________; நான் என்ன செய்ய வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "The original activity provides verb cues and blank lines, but no completed answers."
+            }
+          ]
+        },
+        {
+          "id": "postal-destination-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "목적지와 우편 종류 말하기",
+            "sourceEnglish": "Speaking: Destination and Mail Type",
+            "learnerTamil": "இலக்கு மற்றும் அஞ்சல் வகையைச் சொல்லிப் பேசுதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 272,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 뭘 도와드릴까요? 나: 태국으로 국제 우편을 보내고 싶은데 얼마나 걸려요?",
+              "learnerEnglish": "A: How can I help you? B: I want to send international mail to Thailand. How long will it take?",
+              "learnerTamil": "அ: என்ன உதவி வேண்டும்? ஆ: தாய்லாந்துக்கு சர்வதேச அஞ்சல் அனுப்ப விரும்புகிறேன்; எவ்வளவு நேரம் ஆகும்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "destination-mail-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the picture and practice speaking as shown in the example.",
+                "learnerTamil": "படத்தைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 태국, 국제 우편",
+                  "learnerEnglish": "Example: Thailand, international mail",
+                  "learnerTamil": "எடுத்துக்காட்டு: தாய்லாந்து, சர்வதேச அஞ்சல்"
+                },
+                {
+                  "korean": "(1) 부산, 소포",
+                  "learnerEnglish": "(1) Busan, package",
+                  "learnerTamil": "(1) பூசான், பார்சல்"
+                },
+                {
+                  "korean": "(2) 몽골, 항공 우편",
+                  "learnerEnglish": "(2) Mongolia, air mail",
+                  "learnerTamil": "(2) மங்கோலியா, விமான அஞ்சல்"
+                },
+                {
+                  "korean": "(3) 인천, 일반 우편",
+                  "learnerEnglish": "(3) Incheon, standard mail",
+                  "learnerTamil": "(3) இன்சியான், சாதாரண அஞ்சல்"
+                },
+                {
+                  "korean": "(4) 필리핀, 선박 우편",
+                  "learnerEnglish": "(4) The Philippines, surface mail",
+                  "learnerTamil": "(4) பிலிப்பைன்ஸ், கப்பல் அஞ்சல்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/postal-speaking-prompts.webp",
+                "alt": "Post-office speaking exercise showing customers asking about destinations and postal methods.",
+                "width": 1216,
+                "height": 540
+              },
+              "note": "The source gives one completed model and four picture prompts; learner responses remain open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 273,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-23/source-pages/page-273.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "package-delivery-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "소포 보내기",
+            "sourceEnglish": "Sending a Package",
+            "learnerTamil": "பார்சல் அனுப்புதல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 273,
+            "verification": "verified"
+          },
+          "dialogue": [
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "이 소포를 부산으로 보내고 싶은데 지금 보내면 언제 도착해요?",
+                  "sourceEnglish": "I want to send this package to Busan. If I send it now, when will it arrive?",
+                  "learnerTamil": "இந்தப் பார்சலை பூசானுக்கு அனுப்ப விரும்புகிறேன். இப்போது அனுப்பினால் எப்போது சேரும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "일반 소포는 보통 3일이 걸리는데 익일 특급으로 보내면 내일 도착해요. 어떻게 보낼까요?",
+                  "sourceEnglish": "Regular packages usually take 3 days, but if you send it by next-day delivery, it will arrive tomorrow. How would you like to send it?",
+                  "learnerTamil": "சாதாரண பார்சலுக்கு பொதுவாக 3 நாட்கள் ஆகும்; அடுத்த நாள் விரைவு சேவையில் அனுப்பினால் நாளை சேரும். எப்படிச் சேர்க்க விரும்புகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "그럼 익일 특급으로 보내 주세요.",
+                  "sourceEnglish": "Then please send it by next-day delivery.",
+                  "learnerTamil": "அப்படியானால் அடுத்த நாள் விரைவு சேவையில் அனுப்புங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "그런데 소포 안에 뭐가 있어요?",
+                  "sourceEnglish": "By the way, what’s in the package?",
+                  "learnerTamil": "அப்படியென்றால், பார்சலுக்குள் என்ன இருக்கிறது?"
+                }
+              ]
+            },
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "옷하고 과자가 있어요.",
+                  "sourceEnglish": "There are clothes and snacks.",
+                  "learnerTamil": "உடைகளும் சிற்றுண்டிகளும் இருக்கின்றன."
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "네, 여기 주소하고 전화번호 좀 써 주세요.",
+                  "sourceEnglish": "Ok. Please write the address and phone number here.",
+                  "learnerTamil": "சரி, இங்கே முகவரியையும் தொலைபேசி எண்ணையும் எழுதுங்கள்."
+                }
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/conversation/parcel-counter.webp",
+            "alt": "A clerk scans and weighs a parcel at the post-office counter, cropped from the page 273 conversation photograph.",
+            "width": 595,
+            "height": 511
+          },
+          "audio": {
+            "track": 138,
+            "status": "unavailable",
+            "note": "Track 138 is printed on page 273; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "package-dialogue-questions",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "Answer Me!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 273,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "package-dialogue-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 질문에 답하세요.",
+                "learnerEnglish": "Read the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலை வாசித்து கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "package-destination-question",
+                  "prompt": {
+                    "korean": "다린두 씨는 소포를 어디로 보낼 거예요?",
+                    "sourceEnglish": "Where will Thalindu send the package?",
+                    "learnerTamil": "தரிந்து பார்சலை எங்கே அனுப்பப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "package-methods-question",
+                  "prompt": {
+                    "korean": "소포를 보내는 방법에는 어떤 것이 있어요?",
+                    "sourceEnglish": "What ways are there to send a package?",
+                    "learnerTamil": "பார்சலை அனுப்ப என்னென்ன வழிகள் உள்ளன?"
+                  }
+                }
+              ],
+              "note": "The supplied page has questions but no answer key; responses are intentionally not filled in."
+            }
+          ]
+        },
+        {
+          "id": "postal-delivery-speaking-model",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 273,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 뭘 도와드릴까요? 나: 편지를 제주도로 보내고 싶은데 얼마나 걸려요? 가: 일반 우편은 사흘쯤 걸리고 등기 우편은 이틀쯤 걸려요. 나: 그럼 일반 우편으로 보내 주세요.",
+              "learnerEnglish": "A: How can I help you? B: I want to send a letter to Jeju Island. How long will it take? A: Standard mail takes about three days, and registered mail takes about two days. B: Then please send it by standard mail.",
+              "learnerTamil": "அ: என்ன உதவி வேண்டும்? ஆ: ஜெஜு தீவுக்கு கடிதம் அனுப்ப விரும்புகிறேன்; எவ்வளவு நேரம் ஆகும்? அ: சாதாரண அஞ்சலுக்கு சுமார் மூன்று நாட்களும் பதிவு அஞ்சலுக்கு இரண்டு நாட்களும் ஆகும். ஆ: அப்படியானால் சாதாரண அஞ்சலில் அனுப்புங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "postal-delivery-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "편지를 제주도로 보내고 싶다 · 일반 우편",
+                  "learnerEnglish": "I want to send a letter to Jeju Island · standard mail",
+                  "learnerTamil": "ஜெஜு தீவுக்கு கடிதம் அனுப்ப விரும்புகிறேன் · சாதாரண அஞ்சல்"
+                },
+                {
+                  "korean": "소포를 울산으로 보내고 싶다 · 등기 우편",
+                  "learnerEnglish": "I want to send a package to Ulsan · registered mail",
+                  "learnerTamil": "உல்சானுக்கு பார்சல் அனுப்ப விரும்புகிறேன் · பதிவு அஞ்சல்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/postal-delivery-options.webp",
+                "alt": "Post-office counter speaking model and the printed destination/mail-type prompts from page 273.",
+                "width": 514,
+                "height": 392
+              },
+              "note": "The page includes a completed model for asking about delivery times; the listed prompts are for learner practice."
+            }
+          ]
+        },
+        {
+          "id": "postal-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "겹받침 ㄻ, ㄺ",
+            "sourceEnglish": "Pronunciation: Final Consonant Clusters ㄻ, ㄺ",
+            "learnerTamil": "இரட்டை இறுதி மெய்கள் ㄻ, ㄺ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 273,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "겹받침 ㄻ, ㄺ은 어말이나 자음 앞에서 뒤 자음만 발음된다.",
+              "sourceEnglish": "Only the latter consonant is pronounced in ㄻ and ㄺ at the end of a word or before another consonant.",
+              "learnerTamil": "ㄻ, ㄺ என்ற இரட்டை இறுதி மெய்கள் சொல்லின் முடிவிலோ அடுத்த மெய்யெழுத்துக்கு முன்போ வந்தால், பின்னால் உள்ள மெய் மட்டுமே ஒலிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 삶, 젊다, 닮다",
+              "learnerEnglish": "Examples: 삶, 젊다, 닮다.",
+              "learnerTamil": "எடுத்துக்காட்டுகள்: 삶, 젊다, 닮다."
+            },
+            {
+              "korean": "(2) 흙, 닭고기, 맑다",
+              "learnerEnglish": "Examples: 흙, 닭고기, 맑다.",
+              "learnerTamil": "எடுத்துக்காட்டுகள்: 흙, 닭고기, 맑다."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/practice/cluster-pronunciation.webp",
+            "alt": "Pronunciation note for the final-consonant clusters ㄻ and ㄺ, with textbook examples.",
+            "width": 1229,
+            "height": 365
+          },
+          "audio": {
+            "track": 139,
+            "status": "unavailable",
+            "note": "Track 139 is printed on page 273; no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 274,
+      "title": {
+        "korean": "어휘 2 · 우체국 업무 관련 어휘",
+        "sourceEnglish": "VOCABULARY · The Post Office",
+        "learnerTamil": "சொற்களஞ்சியம் · அஞ்சலகப் பணிகள்"
+      },
+      "image": "/images/chapter-23/source-pages/page-274.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "post-office-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "우체국 업무 관련 어휘",
+            "sourceEnglish": "The Post Office",
+            "learnerTamil": "அஞ்சலகப் பணிகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 274,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch23-v024",
+            "ch23-v025",
+            "ch23-v026",
+            "ch23-v027",
+            "ch23-v028",
+            "ch23-v029",
+            "ch23-v030",
+            "ch23-v031",
+            "ch23-v032"
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/postal/post-office-action-vocabulary.webp",
+            "alt": "The page 274 source illustration shows sending and delivering mail, writing addresses, packing parcels, paying postage, and weighing packages.",
+            "width": 1202,
+            "height": 1175
+          }
+        },
+        {
+          "id": "post-office-action-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림 대화 연습",
+            "sourceEnglish": "Picture Dialogue Practice",
+            "learnerTamil": "பட உரையாடல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 274,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "post-office-action-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "post-office-action-example",
+                  "prompt": {
+                    "korean": "[보기] 가: 우체국에서 뭘 했어요? 나: 상자를 포장했어요.",
+                    "learnerEnglish": "Example: A: What did you do at the post office? B: I packed a box.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: அஞ்சலகத்தில் என்ன செய்தீர்கள்? ஆ: பெட்டியைப் பொதி செய்தேன்."
+                  }
+                },
+                {
+                  "id": "post-office-sent-letter",
+                  "prompt": {
+                    "korean": "(1) 가: 우체국에서 뭘 했어요? 나: 편지를 ____________________.",
+                    "learnerEnglish": "(1) A: What did you do at the post office? B: I ____________________ the letter.",
+                    "learnerTamil": "(1) அ: அஞ்சலகத்தில் என்ன செய்தீர்கள்? ஆ: கடிதத்தை ____________________."
+                  }
+                },
+                {
+                  "id": "post-office-weigh-box",
+                  "prompt": {
+                    "korean": "(2) 가: 상자를 저울에 올린 후에 뭘 했어요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: What did you do after placing the box on the scale? B: ____________________.",
+                    "learnerTamil": "(2) அ: பெட்டியைத் தராசில் வைத்த பிறகு என்ன செய்தீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "post-office-write-address",
+                  "prompt": {
+                    "korean": "(3) 가: 봉투에 ____________________? 나: 아니요. 지금 주소를 쓸게요.",
+                    "learnerEnglish": "(3) A: Did you ____________________ on the envelope? B: No, I will write the address now.",
+                    "learnerTamil": "(3) அ: உறையில் ____________________? ஆ: இல்லை, இப்போது முகவரியை எழுதுகிறேன்."
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/post-office-action-dialogues.webp",
+                "alt": "Unanswered picture-dialogue exercise about sending a letter, weighing a parcel, and writing an envelope address.",
+                "width": 1243,
+                "height": 527
+              },
+              "note": "The example is printed; the three exercise responses are left blank as in the source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 275,
+      "title": {
+        "korean": "문법 2 · -지요?",
+        "sourceEnglish": "GRAMMAR · -지요?",
+        "learnerTamil": "இலக்கணம் · -지요?"
+      },
+      "image": "/images/chapter-23/source-pages/page-275.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "confirmation-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-지요?",
+            "sourceEnglish": "Confirmation with -지요?",
+            "learnerTamil": "உறுதிப்படுத்தும் -지요?"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 275,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-지요?’는 동사, 형용사에 붙여 말하는 사람이 알고 있는 일을 듣는 사람도 알고 있다고 생각하면서 그 일에 대해 확인하거나 동의를 구할 때 사용한다.",
+              "sourceEnglish": "‘-지요?’ is attached to verbs and adjectives when the speaker assumes that the listener also knows the information but is seeking confirmation or agreement.",
+              "learnerTamil": "கேட்பவருக்கும் தகவல் தெரியும் என்று பேசுபவர் கருதும்போது, அதை உறுதிப்படுத்தவோ ஒப்புதல் கேட்கவோ வினைச்சொல் அல்லது பெயரடையுடன் -지요? சேர்க்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "매운 음식을 좋아하지요?",
+              "sourceEnglish": "You like spicy food, right?",
+              "learnerTamil": "காரமான உணவை விரும்புகிறீர்கள், இல்லையா?"
+            },
+            {
+              "korean": "한국은 겨울에 춥지요?",
+              "sourceEnglish": "It is cold in Korea in winter, right?",
+              "learnerTamil": "கொரியாவில் குளிர்காலத்தில் குளிராக இருக்கும், இல்லையா?"
+            },
+            {
+              "korean": "가: 아궁 씨 생일이 내일이지요? 나: 아니요, 토요일이에요.",
+              "sourceEnglish": "A: Agung’s birthday is tomorrow, right? B: No, it’s Saturday.",
+              "learnerTamil": "அ: அகுங் அவர்களின் பிறந்தநாள் நாளைதானே? ஆ: இல்லை, சனிக்கிழமை."
+            },
+            {
+              "korean": "말할 때는 -죠?와 같은 축약 형태로 사용할 수 있다.",
+              "sourceEnglish": "In conversation, it can be shortened to -죠?.",
+              "learnerTamil": "பேச்சில் இதை -죠? என்று சுருக்கிப் பயன்படுத்தலாம்."
+            },
+            {
+              "korean": "등기 우편으로 보내면 내일 도착하지요?",
+              "sourceEnglish": "If you send it by registered mail, it will arrive tomorrow, right?",
+              "learnerTamil": "பதிவு அஞ்சலில் அனுப்பினால் நாளை சேரும், இல்லையா?"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/practice/confirmation-dialogues.webp",
+            "alt": "Confirmation-form grammar examples and picture prompts from page 275.",
+            "width": 1256,
+            "height": 730
+          }
+        },
+        {
+          "id": "confirmation-form-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성",
+            "sourceEnglish": "Complete the Sentences",
+            "learnerTamil": "வாக்கியங்களை நிறைவு செய்யுங்கள்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 275,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "confirmation-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "confirmation-example",
+                  "prompt": {
+                    "korean": "[보기] 기차표, 예매해야 하다 → 오늘 기차표를 예매해야 하지요?",
+                    "learnerEnglish": "Example: We have to reserve a train ticket today, right?",
+                    "learnerTamil": "எடுத்துக்காட்டு: இன்று ரயில் டிக்கெட்டை முன்பதிவு செய்ய வேண்டும், இல்லையா?"
+                  }
+                },
+                {
+                  "id": "confirmation-hometown",
+                  "prompt": {
+                    "korean": "(1) 고향, 가다 → 다음 달에 ______________________________?",
+                    "learnerEnglish": "(1) Hometown, go → Are you going to your hometown next month?",
+                    "learnerTamil": "(1) சொந்த ஊர், செல்லுதல் → அடுத்த மாதம் ____________________?"
+                  }
+                },
+                {
+                  "id": "confirmation-phone-number",
+                  "prompt": {
+                    "korean": "(2) 전화번호, 써야 하다 → 봉투에 ______________________________?",
+                    "learnerEnglish": "(2) Phone number, must write → Do you have to write it on the envelope?",
+                    "learnerTamil": "(2) தொலைபேசி எண், எழுத வேண்டும் → உறையில் ____________________?"
+                  }
+                },
+                {
+                  "id": "confirmation-ship",
+                  "prompt": {
+                    "korean": "(3) 배로 보내다, 싸다 → 소포를 ______________________________?",
+                    "learnerEnglish": "(3) Send by ship, cheap → Is it cheap to send the package by ship?",
+                    "learnerTamil": "(3) கப்பலில் அனுப்புதல், மலிவு → பார்சலை ____________________?"
+                  }
+                },
+                {
+                  "id": "confirmation-arrival",
+                  "prompt": {
+                    "korean": "(4) 오늘 보내다, 내일 도착하다 → 편지를 ______________________________?",
+                    "learnerEnglish": "(4) Send today, arrive tomorrow → Will the letter arrive tomorrow if sent today?",
+                    "learnerTamil": "(4) இன்று அனுப்புதல், நாளை சேருதல் → கடிதத்தை ____________________?"
+                  }
+                }
+              ],
+              "note": "The source gives cues and blank lines but no completed responses."
+            }
+          ]
+        },
+        {
+          "id": "confirmation-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림 대화 연습",
+            "sourceEnglish": "Picture Dialogue Practice",
+            "learnerTamil": "பட உரையாடல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 275,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "confirmation-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "confirmation-picture-example",
+                  "prompt": {
+                    "korean": "[보기] 가: 마두 씨는 우체국에 갔지요? 나: 네, 우체국에 갔어요.",
+                    "learnerEnglish": "Example: A: Madu went to the post office, right? B: Yes, he went to the post office.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: மது அஞ்சலகத்திற்குச் சென்றார், இல்லையா? ஆ: ஆம், அஞ்சலகத்திற்குச் சென்றார்."
+                  }
+                },
+                {
+                  "id": "confirmation-distance",
+                  "prompt": {
+                    "korean": "(1) 가: 우체국이 여기에서 ____________________? 나: 아니요, 멀어요.",
+                    "learnerEnglish": "(1) A: Is the post office close to here? B: No, it is far.",
+                    "learnerTamil": "(1) அ: அஞ்சலகம் இங்கிருந்து ____________________? ஆ: இல்லை, தொலைவில் இருக்கிறது."
+                  }
+                },
+                {
+                  "id": "confirmation-weekend-delivery",
+                  "prompt": {
+                    "korean": "(2) 가: 내일도 ____________________? 나: 아니요, 주말에는 배송을 안 해요.",
+                    "learnerEnglish": "(2) A: Do they deliver tomorrow too? B: No, they do not deliver on weekends.",
+                    "learnerTamil": "(2) அ: நாளையும் ____________________? ஆ: இல்லை, வார இறுதியில் விநியோகம் இல்லை."
+                  }
+                },
+                {
+                  "id": "confirmation-package-received",
+                  "prompt": {
+                    "korean": "(3) 가: 소포를 ____________________? 나: 네, 받았어요.",
+                    "learnerEnglish": "(3) A: Did you receive the package? B: Yes, I did.",
+                    "learnerTamil": "(3) அ: பார்சலை ____________________? ஆ: ஆம், பெற்றேன்."
+                  }
+                },
+                {
+                  "id": "confirmation-postcode",
+                  "prompt": {
+                    "korean": "(4) 가: 봉투에 우편번호도 ____________________? 나: 네, 썼어요.",
+                    "learnerEnglish": "(4) A: Did you write the postal code on the envelope too? B: Yes, I did.",
+                    "learnerTamil": "(4) அ: உறையில் அஞ்சல் குறியீடும் ____________________? ஆ: ஆம், எழுதினேன்."
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/confirmation-dialogues.webp",
+                "alt": "Four unanswered picture prompts for asking confirmation about the post office, delivery, receiving a package, and postal codes.",
+                "width": 1256,
+                "height": 730
+              },
+              "note": "The source model is completed, but all four practice questions remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 276,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-23/source-pages/page-276.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "international-parcel-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "국제 소포 보내기",
+            "sourceEnglish": "Sending an International Package",
+            "learnerTamil": "சர்வதேச பார்சல் அனுப்புதல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 276,
+            "verification": "verified"
+          },
+          "dialogue": [
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "어서 오세요. 뭘 도와드릴까요?",
+                  "sourceEnglish": "Welcome! How can I help you?",
+                  "learnerTamil": "வரவேற்கிறோம்! என்ன உதவி வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "이 소포를 캄보디아로 보내고 싶은데요.",
+                  "sourceEnglish": "I’d like to send this package to Cambodia.",
+                  "learnerTamil": "இந்தப் பார்சலை கம்போடியாவுக்கு அனுப்ப விரும்புகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "저울 위에 올려 주세요. 비행기로 보내시지요?",
+                  "sourceEnglish": "Please place it on this scale. You’re sending it by air, right?",
+                  "learnerTamil": "இதனைத் தராசின் மேல் வையுங்கள். விமானத்தில் அனுப்பப் போகிறீர்கள், இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "네, 그런데 우편 요금이 얼마예요?",
+                  "sourceEnglish": "Yes. By the way, how much is the postage?",
+                  "learnerTamil": "ஆம். அப்படியென்றால், அஞ்சல் கட்டணம் எவ்வளவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Employee",
+              "lines": [
+                {
+                  "korean": "무게가 4kg이니까 일반 항공 우편으로 보내면 27,000원이고 EMS로 보내면 34,000원이에요.",
+                  "sourceEnglish": "It weighs 4kg, so it’s 27,000 KRW by regular air mail and 34,000 KRW by EMS.",
+                  "learnerTamil": "இதன் எடை 4 கிலோகிராம்; சாதாரண விமான அஞ்சலில் 27,000 வானும் EMS-இல் 34,000 வானும் ஆகும்."
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "그럼 EMS로 보내 주세요.",
+                  "sourceEnglish": "Then please send it by EMS.",
+                  "learnerTamil": "அப்படியானால் EMS மூலம் அனுப்புங்கள்."
+                }
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/conversation/ems-on-scale.webp",
+            "alt": "A parcel marked EMS rests on a digital postal scale in the page 276 conversation photograph.",
+            "width": 527,
+            "height": 468
+          },
+          "audio": {
+            "track": 140,
+            "status": "unavailable",
+            "note": "Track 140 is printed on page 276; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "international-parcel-questions",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "Answer Me!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 276,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "international-parcel-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 질문에 답하세요.",
+                "learnerEnglish": "Read the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலை வாசித்து கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "dara-post-office-reason",
+                  "prompt": {
+                    "korean": "다라 씨는 왜 우체국에 왔어요?",
+                    "sourceEnglish": "Why did Dara come to the post office?",
+                    "learnerTamil": "தாரா ஏன் அஞ்சலகத்துக்கு வந்தார்?"
+                  }
+                },
+                {
+                  "id": "dara-postage-amount",
+                  "prompt": {
+                    "korean": "다라 씨는 우편 요금을 얼마 내야 돼요?",
+                    "sourceEnglish": "How much does Dara need to pay for postage?",
+                    "learnerTamil": "தாரா அஞ்சல் கட்டணமாக எவ்வளவு செலுத்த வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "The printed questions are retained without answer selections."
+            }
+          ]
+        },
+        {
+          "id": "international-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 276,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 뭘 도와드릴까요? 나: 미얀마로 소포를 보내고 싶은데요. 가: 주소를 쓰셨지요? 나: 네, 썼어요.",
+              "learnerEnglish": "A: How can I help you? B: I would like to send a package to Myanmar. A: You wrote the address, right? B: Yes, I did.",
+              "learnerTamil": "அ: என்ன உதவி வேண்டும்? ஆ: மியான்மருக்கு பார்சல் அனுப்ப விரும்புகிறேன். அ: முகவரியை எழுதிவிட்டீர்கள், இல்லையா? ஆ: ஆம், எழுதினேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "international-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "소포, 주소를 쓰다 · EMS, 잘 포장하다",
+                  "learnerEnglish": "Package, write the address · EMS, pack carefully",
+                  "learnerTamil": "பார்சல், முகவரி எழுதுதல் · EMS, நன்றாகப் பொதி செய்தல்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/practice/post-office-counter-dialogue.webp",
+                "alt": "A customer speaks with a postal clerk while holding a parcel; source practice panel from page 276.",
+                "width": 554,
+                "height": 446
+              },
+              "note": "The source includes a completed model dialogue; prompt expressions are retained for practice."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-long-time-no-see",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "오랜만이에요.",
+            "sourceEnglish": "Long time no see.",
+            "learnerTamil": "நீண்ட நாட்களாகிவிட்டது."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 276,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 푸캄 씨, 오랜만이에요.",
+              "sourceEnglish": "A: Phukham, long time no see.",
+              "learnerTamil": "அ: புகாம், நீண்ட நாட்களாகிவிட்டது."
+            },
+            {
+              "korean": "나: 네, 오랜만이에요. 그동안 잘 지냈어요?",
+              "sourceEnglish": "B: Yes, it’s been a while. How have you been?",
+              "learnerTamil": "ஆ: ஆம், நீண்ட நாட்களாகிவிட்டது. இதற்கிடையில் நலமாக இருந்தீர்களா?"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/practice/useful-expression.webp",
+            "alt": "The printed useful-expression panel introducing 오랜만이에요, “Long time no see.”",
+            "width": 1270,
+            "height": 379
+          },
+          "audio": {
+            "track": 141,
+            "status": "unavailable",
+            "note": "Track 141 is printed on page 276; no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 277,
+      "title": {
+        "korean": "문화와 정보 · 한국의 우체국 서비스",
+        "sourceEnglish": "CULTURE & INFORMATION · Korean Postal Services",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரிய அஞ்சலகச் சேவைகள்"
+      },
+      "image": "/images/chapter-23/source-pages/page-277.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korean-postal-services-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 우체국 서비스",
+            "sourceEnglish": "Korean Postal Services",
+            "learnerTamil": "கொரிய அஞ்சலகச் சேவைகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 277,
+            "verification": "verified",
+            "note": "Postal rates, availability, restrictions, and service descriptions are transcribed from the textbook and are not independently verified as current guidance."
+          },
+          "paragraphs": [
+            {
+              "korean": "우체국은 다른 사람에게 편지나 문서, 소포 등을 보낼 때 이용하는 곳입니다. 외국에 물건을 보낼 때는 국제 특급 우편 서비스인 EMS(Express Mail Service)를 이용하면 편리합니다. EMS로 우편물을 보내면 빠르고 안전하게 받는 사람에게 전달할 수 있으며, 온라인에서 실시간으로 배달 상황을 조회할 수 있어 좋습니다.",
+              "sourceEnglish": "The post office is a place you use to send others letters, documents, packages, etc., to others. When sending items abroad, it’s convenient to use EMS (Express Mail Service), an international express mail service. With EMS, you can send your mail quickly and safely, and it’s great that you can track its delivery status online in real time.",
+              "learnerTamil": "அஞ்சலகம் என்பது பிறருக்கு கடிதங்கள், ஆவணங்கள், பார்சல்கள் போன்றவற்றை அனுப்பப் பயன்படும் இடம். வெளிநாட்டுக்கு பொருட்களை அனுப்பும்போது EMS (Express Mail Service) எனும் சர்வதேச விரைவு அஞ்சல் சேவையைப் பயன்படுத்துவது வசதியானது. EMS மூலம் அஞ்சலை விரைவாகவும் பாதுகாப்பாகவும் அனுப்பலாம்; இணையத்தில் விநியோக நிலையை உடனுக்குடன் கண்காணிக்கவும் முடியும்."
+            },
+            {
+              "korean": "EMS나 국제 소포(항공편, 선편)로는 편지, 책, 옷, 화장품 등을 보낼 수 있지만 음식, 약, 현금 등은 보낼 수 없습니다. 물론 동식물이나 인화성 물질, 폭발물 등도 보낼 수 없습니다.",
+              "sourceEnglish": "Through EMS or international parcel services (airmail, surface mail), you can send letters, books, clothes, cosmetics, etc., but not food, medicine, cash, etc. Of course, you also can’t send things that are alive, flammable materials, explosives, etc.",
+              "learnerTamil": "EMS அல்லது சர்வதேச பார்சல் சேவைகள் (விமானம், கப்பல்) மூலம் கடிதங்கள், புத்தகங்கள், உடைகள், அழகுசாதனப் பொருட்கள் போன்றவற்றை அனுப்பலாம்; ஆனால் உணவு, மருந்து, பணம் போன்றவற்றை அனுப்ப முடியாது. உயிருள்ள பொருட்கள், எளிதில் தீப்பற்றும் பொருட்கள், வெடிபொருட்களையும் அனுப்ப முடியாது."
+            },
+            {
+              "korean": "국내에서 중요한 문서나 고가의 물품 등을 보낼 때는 수령 확인 서비스를 제공하는 등기로 보내면 보다 안전합니다. 우편물을 등기로 보내면 받은 사람이 수령 후 서명을 하게 되어 있기 때문에 보낸 사람이 수령 사실을 확인할 수 있습니다.",
+              "sourceEnglish": "When sending important documents or expensive items within Korea, it’s safer to send them by registered mail, which provides a receipt confirmation service. With registered mail, the recipient must sign upon receiving the item, allowing the sender to confirm receipt.",
+              "learnerTamil": "கொரியாவிற்குள் முக்கியமான ஆவணங்கள் அல்லது விலையுயர்ந்த பொருட்களை அனுப்பும்போது, பெற்றதை உறுதிப்படுத்தும் சேவை உள்ள பதிவு அஞ்சலைப் பயன்படுத்துவது பாதுகாப்பானது. பதிவு அஞ்சலில், பொருளைப் பெற்றவர் கையொப்பமிடுவதால் அனுப்பியவர் அது கிடைத்ததை உறுதிப்படுத்த முடியும்."
+            },
+            {
+              "korean": "한편, 한국의 우체국은 우편물 서비스 외에 간단한 은행 서비스도 제공합니다. 우체국에서도 은행과 같이 계좌를 개설하거나, 보험이나 적금에 가입할 수 있고 공과금을 납부할 수도 있습니다.",
+              "sourceEnglish": "Additionally, Korean post offices offer basic banking services. Similar to what a bank offers, you can open an account, sign up for insurance and installment savings plans, and pay utility bills.",
+              "learnerTamil": "மேலும், கொரிய அஞ்சலகங்கள் அடிப்படை வங்கிச் சேவைகளையும் வழங்குகின்றன. வங்கியைப் போல கணக்கு தொடங்கலாம்; காப்பீடு அல்லது தவணைச் சேமிப்பில் சேரலாம்; பயன்பாட்டுக் கட்டணங்களையும் செலுத்தலாம்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-23/culture/korean-postal-services.webp",
+            "alt": "The page 277 culture panel shows a postal parcel being accepted and an EMS customs declaration form.",
+            "width": 837,
+            "height": 265
+          }
+        },
+        {
+          "id": "post-office-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self-assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 277,
+            "verification": "verified",
+            "note": "The three printed checkboxes are unmarked in the source; no self-assessment has been selected."
+          },
+          "selfAssessmentIds": [
+            "ask-about-package-sending",
+            "use-international-postal-expressions",
+            "ask-for-confirmation"
+          ],
+          "paragraphs": [
+            {
+              "korean": "소포 발송에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about sending packages.",
+              "learnerTamil": "பார்சல் அனுப்புவது குறித்து கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "국제 우편 업무 처리에 필요한 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use expressions needed to handle international postal services.",
+              "learnerTamil": "சர்வதேச அஞ்சல் சேவைகளை கையாளத் தேவையான சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "아는 것을 확인하는 질문을 할 수 있다.",
+              "sourceEnglish": "I can ask questions to confirm something I know.",
+              "learnerTamil": "தெரிந்த தகவலை உறுதிப்படுத்தும் கேள்விகளைக் கேட்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 278,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-23/source-pages/page-278.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "Reading Questions",
+            "learnerTamil": "வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 278,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-questions-1-5",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글과 문항을 읽고 알맞은 답을 고르십시오.",
+                "learnerEnglish": "Read the passages and questions and choose the appropriate answer.",
+                "learnerTamil": "உரைகளையும் வினாக்களையும் வாசித்து பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-background-grammar",
+                  "prompt": {
+                    "korean": "1. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "sourceEnglish": "1. Choose the sentence in which the underlined part is correct.",
+                    "learnerTamil": "1. அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r1-1",
+                      "text": {
+                        "korean": "배가 아픈데 약이 있어요?",
+                        "learnerEnglish": "My stomach hurts. Do you have any medicine?",
+                        "learnerTamil": "வயிறு வலிக்கிறது; மருந்து இருக்கிறதா?"
+                      }
+                    },
+                    {
+                      "id": "r1-2",
+                      "text": {
+                        "korean": "주소를 모르는데 어떻게 해요?",
+                        "learnerEnglish": "I do not know the address. What should I do?",
+                        "learnerTamil": "முகவரி தெரியவில்லை; என்ன செய்வது?"
+                      }
+                    },
+                    {
+                      "id": "r1-3",
+                      "text": {
+                        "korean": "기숙사에 가는데 같이 갈까요?",
+                        "learnerEnglish": "I am going to the dormitory. Would you like to come with me?",
+                        "learnerTamil": "நான் தங்குமிடத்திற்குச் செல்கிறேன்; என்னுடன் வருகிறீர்களா?"
+                      }
+                    },
+                    {
+                      "id": "r1-4",
+                      "text": {
+                        "korean": "오늘은 덥은데 내일 만날까요?",
+                        "learnerEnglish": "It is hot today; shall we meet tomorrow?",
+                        "learnerTamil": "இன்று வெப்பமாக இருக்கிறது; நாளை சந்திக்கலாமா?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-postal-method",
+                  "prompt": {
+                    "korean": "2. 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "2. Choose the most appropriate word for the blank.",
+                    "learnerTamil": "2. காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r2-1",
+                      "text": {
+                        "korean": "항공",
+                        "learnerEnglish": "air",
+                        "learnerTamil": "விமான"
+                      }
+                    },
+                    {
+                      "id": "r2-2",
+                      "text": {
+                        "korean": "선박",
+                        "learnerEnglish": "ship / surface",
+                        "learnerTamil": "கப்பல்"
+                      }
+                    },
+                    {
+                      "id": "r2-3",
+                      "text": {
+                        "korean": "일반",
+                        "learnerEnglish": "regular",
+                        "learnerTamil": "சாதாரண"
+                      }
+                    },
+                    {
+                      "id": "r2-4",
+                      "text": {
+                        "korean": "등기",
+                        "learnerEnglish": "registered",
+                        "learnerTamil": "பதிவு"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "저는 고향에 물건을 보낼 때 __________ 우편을 이용합니다. 비행기로 보내기 때문에 배보다 비싸지만 빨리 도착하니까 좋습니다.",
+                      "learnerEnglish": "When I send items to my hometown, I use __________ mail. It is more expensive than sending by ship because it goes by plane, but it arrives quickly, which is good.",
+                      "learnerTamil": "சொந்த ஊருக்கு பொருட்களை அனுப்பும்போது __________ அஞ்சலைப் பயன்படுத்துகிறேன். விமானத்தில் அனுப்புவதால் கப்பலைவிட விலை அதிகம்; ஆனால் விரைவாகச் சேருவதால் நல்லது."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-delivery-time",
+                  "prompt": {
+                    "korean": "3. [3~4] 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerEnglish": "3. [For questions 3–4] Choose the appropriate expression to complete the sentence.",
+                    "learnerTamil": "3. [3–4] காலியிடத்தில் பொருந்தும் சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  },
+                  "options": [
+                    {
+                      "id": "r3-1",
+                      "text": {
+                        "korean": "보낼 겁니다",
+                        "learnerEnglish": "will send",
+                        "learnerTamil": "அனுப்புவார்"
+                      }
+                    },
+                    {
+                      "id": "r3-2",
+                      "text": {
+                        "korean": "받을 겁니다",
+                        "learnerEnglish": "will receive",
+                        "learnerTamil": "பெறுவார்"
+                      }
+                    },
+                    {
+                      "id": "r3-3",
+                      "text": {
+                        "korean": "부칠 겁니다",
+                        "learnerEnglish": "will mail",
+                        "learnerTamil": "அஞ்சலில் அனுப்புவார்"
+                      }
+                    },
+                    {
+                      "id": "r3-4",
+                      "text": {
+                        "korean": "바꿀 겁니다",
+                        "learnerEnglish": "will change",
+                        "learnerTamil": "மாற்றுவார்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "어제 우체국에 가서 친구에게 선물을 보냈습니다. 일반 소포로 보냈으니까 친구가 사흘 후에 __________.",
+                      "learnerEnglish": "Yesterday I went to the post office and sent a gift to a friend. I sent it by regular package, so my friend will __________ after three days.",
+                      "learnerTamil": "நேற்று அஞ்சலகத்திற்குச் சென்று நண்பருக்குப் பரிசு அனுப்பினேன். சாதாரண பார்சலில் அனுப்பியதால் நண்பர் மூன்று நாட்களுக்குப் பிறகு __________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-packaging",
+                  "prompt": {
+                    "korean": "4. 택배를 보낼 때에는 먼저 상자를 잘 __________. 그렇지 않으면 배송 중에 상자 안에 들어 있는 물건이 깨질 수도 있습니다.",
+                    "learnerEnglish": "4. When sending a package, first __________ the box well. Otherwise, the item inside may break during delivery.",
+                    "learnerTamil": "4. பொதியை அனுப்பும்போது முதலில் பெட்டியை நன்றாக __________. இல்லையெனில் விநியோகத்தின் போது உள்ளே இருக்கும் பொருள் உடையக்கூடும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r4-1",
+                      "text": {
+                        "korean": "포장해야 합니다",
+                        "learnerEnglish": "must pack",
+                        "learnerTamil": "பொதி செய்ய வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "r4-2",
+                      "text": {
+                        "korean": "배송해야 합니다",
+                        "learnerEnglish": "must deliver",
+                        "learnerTamil": "விநியோகிக்க வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "r4-3",
+                      "text": {
+                        "korean": "가지고 와야 합니다",
+                        "learnerEnglish": "must bring",
+                        "learnerTamil": "கொண்டு வர வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "r4-4",
+                      "text": {
+                        "korean": "저울에 올려야 합니다",
+                        "learnerEnglish": "must place it on a scale",
+                        "learnerTamil": "தராசில் வைக்க வேண்டும்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-postal-services",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "5. Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "5. உரையை வாசித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r5-1",
+                      "text": {
+                        "korean": "등기로 물건을 보내면 수령 확인이 불가능합니다.",
+                        "learnerEnglish": "Receipt confirmation is impossible when sending by registered mail.",
+                        "learnerTamil": "பதிவு அஞ்சலில் அனுப்பினால் பெற்றதை உறுதிப்படுத்த முடியாது."
+                      }
+                    },
+                    {
+                      "id": "r5-2",
+                      "text": {
+                        "korean": "등기는 국내 우편물을 안전하게 보낼 수 있는 방법입니다.",
+                        "learnerEnglish": "Registered mail is a way to send domestic mail safely.",
+                        "learnerTamil": "உள்நாட்டு அஞ்சலைப் பாதுகாப்பாக அனுப்பும் வழி பதிவு அஞ்சல்."
+                      }
+                    },
+                    {
+                      "id": "r5-3",
+                      "text": {
+                        "korean": "국제 특급 우편으로 외국에 음식이나 약을 보낼 수 있습니다.",
+                        "learnerEnglish": "You can send food or medicine abroad by express international mail.",
+                        "learnerTamil": "சர்வதேச விரைவு அஞ்சலில் வெளிநாட்டுக்கு உணவு அல்லது மருந்து அனுப்பலாம்."
+                      }
+                    },
+                    {
+                      "id": "r5-4",
+                      "text": {
+                        "korean": "국제 특급 우편은 온라인으로 배달 상황을 확인하기 어렵습니다.",
+                        "learnerEnglish": "It is difficult to check delivery status online for express international mail.",
+                        "learnerTamil": "சர்வதேச விரைவு அஞ்சலின் விநியோக நிலையை இணையத்தில் பார்ப்பது கடினம்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "국제 특급 우편(EMS)을 이용하면 빠르고 안전하게 외국으로 물건을 보낼 수 있고 온라인에서 실시간 배송 조회가 가능합니다. EMS로 편지, 책, 옷 등은 보낼 수 있지만 음식, 약, 현금 등은 보낼 수 없습니다. 국내에서는 중요한 문서나 고가의 물품을 보낼 때 수령 확인 서비스를 제공하는 등기로 보내면 안전합니다.",
+                      "learnerEnglish": "With Express Mail Service (EMS), items can be sent abroad quickly and safely, and delivery can be tracked online in real time. Letters, books, and clothes can be sent by EMS, but food, medicine, and cash cannot. Within Korea, important documents or expensive items can be sent more safely by registered mail, which provides confirmation of receipt.",
+                      "learnerTamil": "சர்வதேச விரைவு அஞ்சல் சேவை (EMS) மூலம் வெளிநாட்டுக்கு பொருட்களை விரைவாகவும் பாதுகாப்பாகவும் அனுப்பி, இணையத்தில் உடனுக்குடன் கண்காணிக்கலாம். கடிதம், புத்தகம், உடை போன்றவற்றை அனுப்பலாம்; உணவு, மருந்து, பணம் போன்றவற்றை அனுப்ப முடியாது. கொரியாவிற்குள் முக்கிய ஆவணங்கள் அல்லது விலையுயர்ந்த பொருட்களைப் பெற்றதை உறுதிப்படுத்தும் பதிவு அஞ்சலில் பாதுகாப்பாக அனுப்பலாம்."
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/reading/eps-topik-reading-questions.webp",
+                "alt": "The five unanswered EPS-TOPIK reading questions printed on page 278.",
+                "width": 1310,
+                "height": 1890
+              },
+              "note": "The supplied page includes no answer key. No correct choices are marked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 279,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-23/source-pages/page-279.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "Listening Questions",
+            "learnerTamil": "கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 279,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "listening-questions-1-5",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 물음에 알맞은 답을 고르십시오.",
+                "learnerEnglish": "Listen and choose the appropriate answers.",
+                "learnerTamil": "கேட்டு கேள்விகளுக்குப் பொருத்தமான பதில்களைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-location-reason",
+                  "prompt": {
+                    "korean": "1. 남자는 왜 여기에 왔습니까?",
+                    "learnerEnglish": "1. Why did the man come here?",
+                    "learnerTamil": "1. ஆண் ஏன் இங்கு வந்தார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l1-1",
+                      "text": {
+                        "korean": "편지를 쓰려고",
+                        "learnerEnglish": "to write a letter",
+                        "learnerTamil": "கடிதம் எழுத"
+                      }
+                    },
+                    {
+                      "id": "l1-2",
+                      "text": {
+                        "korean": "상자를 포장하려고",
+                        "learnerEnglish": "to pack a box",
+                        "learnerTamil": "பெட்டியைப் பொதி செய்ய"
+                      }
+                    },
+                    {
+                      "id": "l1-3",
+                      "text": {
+                        "korean": "편지를 보내려고",
+                        "learnerEnglish": "to send a letter",
+                        "learnerTamil": "கடிதம் அனுப்ப"
+                      }
+                    },
+                    {
+                      "id": "l1-4",
+                      "text": {
+                        "korean": "상자 무게를 재려고",
+                        "learnerEnglish": "to weigh a box",
+                        "learnerTamil": "பெட்டியின் எடையை அளக்க"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-why-called",
+                  "prompt": {
+                    "korean": "2. 여자는 왜 남자를 불렀습니까?",
+                    "learnerEnglish": "2. Why did the woman call the man?",
+                    "learnerTamil": "2. பெண் ஏன் ஆணை அழைத்தார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l2-1",
+                      "text": {
+                        "korean": "서류 작성을 잘못해서",
+                        "learnerEnglish": "because the form was filled out incorrectly",
+                        "learnerTamil": "ஆவணத்தைத் தவறாக நிரப்பியதால்"
+                      }
+                    },
+                    {
+                      "id": "l2-2",
+                      "text": {
+                        "korean": "서류 작성을 확인하려고",
+                        "learnerEnglish": "to check the form",
+                        "learnerTamil": "ஆவணத்தைச் சரிபார்க்க"
+                      }
+                    },
+                    {
+                      "id": "l2-3",
+                      "text": {
+                        "korean": "우편물 발송을 잘못해서",
+                        "learnerEnglish": "because the mail was sent incorrectly",
+                        "learnerTamil": "அஞ்சலைத் தவறாக அனுப்பியதால்"
+                      }
+                    },
+                    {
+                      "id": "l2-4",
+                      "text": {
+                        "korean": "우편물 발송을 확인하려고",
+                        "learnerEnglish": "to check the mailing",
+                        "learnerTamil": "அஞ்சல் அனுப்பியதைச் சரிபார்க்க"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-postage",
+                  "prompt": {
+                    "korean": "3. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "3. Listen and choose the appropriate response.",
+                    "learnerTamil": "3. கேட்டு கேள்விக்கு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "l3-1",
+                      "text": {
+                        "korean": "사천팔백 원이에요.",
+                        "learnerEnglish": "It is 4,800 won.",
+                        "learnerTamil": "4,800 வான்."
+                      }
+                    },
+                    {
+                      "id": "l3-2",
+                      "text": {
+                        "korean": "책과 옷을 넣었어요.",
+                        "learnerEnglish": "I put books and clothes inside.",
+                        "learnerTamil": "புத்தகங்களையும் உடைகளையும் உள்ளே வைத்தேன்."
+                      }
+                    },
+                    {
+                      "id": "l3-3",
+                      "text": {
+                        "korean": "이틀 후에 도착해요.",
+                        "learnerEnglish": "It arrives after two days.",
+                        "learnerTamil": "இரண்டு நாட்களுக்குப் பிறகு சேரும்."
+                      }
+                    },
+                    {
+                      "id": "l3-4",
+                      "text": {
+                        "korean": "우체국에서 보냈어요.",
+                        "learnerEnglish": "I sent it at the post office.",
+                        "learnerTamil": "அஞ்சலகத்தில் அனுப்பினேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-delivery-time",
+                  "prompt": {
+                    "korean": "4. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "4. Listen and choose the appropriate response.",
+                    "learnerTamil": "4. கேட்டு கேள்விக்கு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "l4-1",
+                      "text": {
+                        "korean": "내일 받을 수 있어요.",
+                        "learnerEnglish": "You can receive it tomorrow.",
+                        "learnerTamil": "நாளை பெறலாம்."
+                      }
+                    },
+                    {
+                      "id": "l4-2",
+                      "text": {
+                        "korean": "비행기로 보낼 수 있어요.",
+                        "learnerEnglish": "It can be sent by air.",
+                        "learnerTamil": "விமானத்தில் அனுப்பலாம்."
+                      }
+                    },
+                    {
+                      "id": "l4-3",
+                      "text": {
+                        "korean": "회사에서 받을 수 있어요.",
+                        "learnerEnglish": "You can receive it at the company.",
+                        "learnerTamil": "நிறுவனத்தில் பெறலாம்."
+                      }
+                    },
+                    {
+                      "id": "l4-4",
+                      "text": {
+                        "korean": "자야 씨가 보낼 수 있어요.",
+                        "learnerEnglish": "Jaya can send it.",
+                        "learnerTamil": "ஜெயா அனுப்பலாம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-topic",
+                  "prompt": {
+                    "korean": "5. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "5. What are the two people talking about?",
+                    "learnerTamil": "5. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l5-1",
+                      "text": {
+                        "korean": "배송 비용",
+                        "learnerEnglish": "delivery cost",
+                        "learnerTamil": "விநியோகச் செலவு"
+                      }
+                    },
+                    {
+                      "id": "l5-2",
+                      "text": {
+                        "korean": "배송 장소",
+                        "learnerEnglish": "delivery location",
+                        "learnerTamil": "விநியோக இடம்"
+                      }
+                    },
+                    {
+                      "id": "l5-3",
+                      "text": {
+                        "korean": "배송 조회",
+                        "learnerEnglish": "delivery tracking",
+                        "learnerTamil": "விநியோகக் கண்காணிப்பு"
+                      }
+                    },
+                    {
+                      "id": "l5-4",
+                      "text": {
+                        "korean": "배송 방법",
+                        "learnerEnglish": "delivery method",
+                        "learnerTamil": "விநியோக முறை"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-23/listening/eps-topik-listening-questions.webp",
+                "alt": "The five unanswered EPS-TOPIK listening questions from page 279.",
+                "width": 1310,
+                "height": 1890
+              },
+              "note": "Track 142 is printed but no playable recording was supplied. The printed script is preserved in the following block; no answers are marked."
+            }
+          ],
+          "audio": {
+            "track": 142,
+            "status": "unavailable",
+            "note": "Track 142 is printed on page 279; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "sourceEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 279,
+            "verification": "verified",
+            "note": "Printed script only; it is not a playable recording or an answer key."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 이걸 울산에 보내고 싶은데요. 여: 봉투에 이름과 주소를 쓰셨어요?",
+              "learnerEnglish": "1. Man: I’d like to send this to Ulsan. Woman: Did you write your name and address on the envelope?",
+              "learnerTamil": "1. ஆண்: இதை உல்சானுக்கு அனுப்ப விரும்புகிறேன். பெண்: உறையில் பெயரும் முகவரியும் எழுதினீர்களா?"
+            },
+            {
+              "korean": "2. 여: 마두 씨, 서류를 보냈지요? 남: 네, 등기 우편으로 보냈습니다.",
+              "learnerEnglish": "2. Woman: Madu, you sent the documents, right? Man: Yes, I sent them by registered mail.",
+              "learnerTamil": "2. பெண்: மது, ஆவணங்களை அனுப்பினீர்கள், இல்லையா? ஆண்: ஆம், பதிவு அஞ்சலில் அனுப்பினேன்."
+            },
+            {
+              "korean": "3. 여: 우편 요금이 얼마예요?",
+              "learnerEnglish": "3. Woman: How much is the postage?",
+              "learnerTamil": "3. பெண்: அஞ்சல் கட்டணம் எவ்வளவு?"
+            },
+            {
+              "korean": "4. 남: 택배를 언제 받을 수 있어요?",
+              "learnerEnglish": "4. Man: When can I receive the package?",
+              "learnerTamil": "4. ஆண்: பொதியை எப்போது பெறலாம்?"
+            },
+            {
+              "korean": "5. 남: 이 서류를 부산으로 보내고 싶은데 뭐가 가장 빨라요? 여: 익일 특급이 가장 빠릅니다. 지금 보내면 내일 도착합니다.",
+              "learnerEnglish": "5. Man: I’d like to send these documents to Busan. What is the fastest option? Woman: Next-day delivery is the fastest. If you send it now, it will arrive tomorrow.",
+              "learnerTamil": "5. ஆண்: இந்த ஆவணங்களை பூசானுக்கு அனுப்ப விரும்புகிறேன்; எது மிக வேகமானது? பெண்: அடுத்த நாள் விரைவு சேவையே மிக வேகமானது. இப்போது அனுப்பினால் நாளை சேரும்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

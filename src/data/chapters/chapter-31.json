@@ -1,0 +1,1252 @@
+{
+  "chapter": 31,
+  "slug": "chapter-31",
+  "title": "복장과 근무 태도",
+  "englishTitle": "Attire and Work Attitude",
+  "description": "Talk about work attire and workplace attitude using -아/어 보이다 and -게.",
+  "heroImage": "/images/chapter-31/hero-work-attire.webp",
+  "categoryDescriptions": {
+    "Attire": "Vocabulary related to work clothes, uniforms, dressing, and workwear from printed page 17.",
+    "Work Attitude": "Vocabulary for workplace manners, attitude, considerate conduct, and related words from printed page 20."
+  },
+  "practicePattern": {
+    "korean": "새 작업복이 마음에 들어요?",
+    "romanization": "Sae jageopbogi maeume deureoyo?",
+    "tamilMeaning": "புதிய வேலை உடை உங்களுக்குப் பிடித்திருக்கிறதா?",
+    "englishMeaning": "Do you like the new work clothes?",
+    "note": "Question from the printed conversation on page 19; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "appearance-seems-a-eo-boida",
+      "koreanPattern": "-아/어 보이다",
+      "tamilTitle": "ஒரு நபர் அல்லது பொருள் எப்படித் தோன்றுகிறது என்பதைக் கூறும் -아/어 보이다",
+      "beginnerSummaryTamil": "பெயரடையுடன் சேர்ந்து, ஒருவர் அல்லது பொருள் ஒரு குறிப்பிட்ட நிலையில் இருப்பதாகத் தோன்றுகிறது என்பதைச் சொல்ல இந்த வடிவம் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ கொண்ட பெயரடைகள்",
+          "formula": "ㅏ/ㅗ + -아 보이다 · 좋다 → 좋아 보이다",
+          "explanationTamil": "பெயரடை வினையடியில் ㅏ அல்லது ㅗ இருந்தால் -아 보이다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பிற உயிரெழுத்து ஒலிகள்",
+          "formula": "ㅓ, ㅜ, ㅣ போன்றவை + -어 보이다 · 맛있다 → 맛있어 보이다",
+          "explanationTamil": "ㅏ அல்லது ㅗ அல்லாத உயிரெழுத்தில் முடியும் பெயரடைகளுடன் -어 보이다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 பெயரடைகள்",
+          "formula": "-하다 → -해 보이다 · 편하다 → 편해 보이다",
+          "explanationTamil": "-하다 பெயரடைகளில் -하다-வை நீக்கி -해 보이다 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업복이 좀 작아 보이는데 불편하지 않아요?",
+          "romanization": "Jageopbogi jom jaga boineunde bulpyeonhaji anayo?",
+          "tamilMeaning": "வேலை உடை சற்றுச் சிறியதாகத் தெரிகிறது; அசௌகரியமாக இல்லையா?",
+          "englishMeaning": "The work clothes look a little small. Aren’t they uncomfortable?",
+          "source": "textbook",
+          "sourcePage": 18
+        },
+        {
+          "korean": "필요 없는 물건을 치우니까 방이 넓어 보여요.",
+          "romanization": "Pilyo eomneun mulgeoneul chiunikka bangi neolbeo boyeoyo.",
+          "tamilMeaning": "தேவையில்லாத பொருட்களை அகற்றியதால் அறை விசாலமாகத் தெரிகிறது.",
+          "englishMeaning": "After removing unnecessary things, the room looks spacious.",
+          "source": "textbook",
+          "sourcePage": 18
+        },
+        {
+          "korean": "단추를 잠그니까 단정해 보이네요.",
+          "romanization": "Danchureul jamgeunikka danjeonghae boineyo.",
+          "tamilMeaning": "பொத்தானைப் போட்டதால் நேர்த்தியாகத் தெரிகிறது.",
+          "englishMeaning": "It looks neat with the button fastened.",
+          "source": "textbook",
+          "sourcePage": 18
+        }
+      ],
+      "tipTamil": "இது நேரடியாக ஒரு நிலையைச் சொல்லாமல், பார்த்தபோது அப்படித் தோன்றுகிறது என்பதை வெளிப்படுத்துகிறது. ㅏ/ㅗ, பிற உயிரெழுத்துகள், -하다 ஆகியவற்றின் இணைப்பை வேறுபடுத்திப் பாருங்கள்.",
+      "sourcePages": [
+        18
+      ]
+    },
+    {
+      "id": "manner-degree-ge",
+      "koreanPattern": "-게",
+      "tamilTitle": "செயல் எவ்வாறு அல்லது எந்த அளவில் நடைபெறுகிறது என்பதைக் குறிக்கும் -게",
+      "beginnerSummaryTamil": "பெயரடையுடன் -게 சேர்த்து, அடுத்துவரும் வினைச் செயல் எந்த முறையில் அல்லது எந்த அளவில் நடைபெறுகிறது என்பதைச் சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "பெயரடையுடன் -게 சேர்த்தல்",
+          "formula": "பெயரடை வினையடி + -게 · 성실하다 → 성실하게 · 맛있다 → 맛있게",
+          "explanationTamil": "பெயரடையின் -다-வை நீக்கி -게 சேர்த்து, அடுத்துவரும் வினைச் செயலை விவரிக்கவும்."
+        },
+        {
+          "titleTamil": "செயலின் முறை அல்லது அளவு",
+          "formula": "형용사 + -게 + 동사 · 짧다 → 짧게 자르다 · 단정하다 → 단정하게 입다",
+          "explanationTamil": "-게 வடிவம் ஒரு செயல் எவ்வாறு செய்யப்படுகிறது அல்லது எந்த அளவில் நடைபெறுகிறது என்பதை விளக்குகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "칼로 씨는 항상 성실하게 일하네요.",
+          "romanization": "Kallo ssineun hangsang seongsilhage ilhaneyo.",
+          "tamilMeaning": "காலோ எப்போதும் சிரத்தையுடன் வேலை செய்கிறார்.",
+          "englishMeaning": "Carlo always works diligently.",
+          "source": "textbook",
+          "sourcePage": 21
+        },
+        {
+          "korean": "배가 고파서 점심을 아주 맛있게 먹었어요.",
+          "romanization": "Baega gopaseo jeomsimeul aju masitge meogeosseoyo.",
+          "tamilMeaning": "பசித்ததால் மதிய உணவை மிகவும் சுவையாகச் சாப்பிட்டேன்.",
+          "englishMeaning": "I was hungry, so I ate lunch very deliciously.",
+          "source": "textbook",
+          "sourcePage": 21
+        },
+        {
+          "korean": "가: 머리를 너무 짧게 잘랐지요?",
+          "romanization": "Ga: meorireul neomu jjalge jallatjiyo?",
+          "tamilMeaning": "அ: தலைமுடியை மிகவும் குட்டையாக வெட்டிவிட்டீர்கள், இல்லையா?",
+          "englishMeaning": "A: You cut your hair very short, didn’t you?",
+          "source": "textbook",
+          "sourcePage": 21
+        },
+        {
+          "korean": "나: 단정해 보여서 좋은데요.",
+          "romanization": "Na: danjeonghae boyeoseo joheundeyo.",
+          "tamilMeaning": "ஆ: நேர்த்தியாகத் தெரிகிறது; நன்றாக இருக்கிறது.",
+          "englishMeaning": "B: It looks neat, so I like it.",
+          "source": "textbook",
+          "sourcePage": 21
+        }
+      ],
+      "tipTamil": "-게 என்பது பெயரடையை வினையை விளக்கும் முறையாக மாற்றுகிறது: 성실하다 → 성실하게 일하다. இதை -아/어 보이다 உடன் குழப்ப வேண்டாம்.",
+      "sourcePages": [
+        21
+      ]
+    }
+  ],
+  "source": {
+    "file": "31.pdf (user-provided source)",
+    "pages": "Printed pages 16–25",
+    "notes": "All ten supplied PDF pages were rendered as source scans and visually reviewed. PDF pages 1–10 map in order to printed pages 16–25. Chapter opening and objectives, both vocabulary sets and related-word strips, both grammar lessons and unanswered exercises, both conversations and speaking models, pronunciation, useful expression, workplace-etiquette culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English are source content; Tamil meanings, romanization, translations, and flashcard example sentences are learner support. Each vocabulary card has an item-level crop; related words without dedicated printed illustrations use a nearby relevant illustration from the same vocabulary page. No artwork or textbook answers were invented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "limitations": [
+      "Printed audio tracks 178–182 are referenced in the supplied pages, but no playable recordings were supplied or found among repository media files. Each is marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages include no answer key. Exercise blanks, reading/listening choices, the picture-matching exercise, and all three self-assessment boxes remain unanswered or unmarked.",
+      "Tamil meanings and translations, romanization, grammar explanations, and vocabulary example sentences are supplementary learner support and are kept distinct from printed Korean and English source content."
+    ]
+  },
+  "categories": [
+    "Attire",
+    "Work Attitude"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch31-v001",
+      "chapter": 31,
+      "korean": "작업복",
+      "romanization": "jageopbok",
+      "tamilMeaning": "வேலைக்கான உடை.",
+      "englishMeaning": "work clothes",
+      "sourceEnglish": "work clothes",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 작업복을 입어요.",
+        "romanization": "Jeoneun jageopbogeul ibeoyo.",
+        "tamilMeaning": "நான் வேலை உடை அணிகிறேன்.",
+        "englishMeaning": "I wear work clothes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v002",
+      "chapter": 31,
+      "korean": "유니폼",
+      "romanization": "yunipom",
+      "tamilMeaning": "சீருடை.",
+      "englishMeaning": "uniform",
+      "sourceEnglish": "uniform",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 유니폼을 입어요.",
+        "romanization": "Hoesaeseo yunipomeul ibeoyo.",
+        "tamilMeaning": "நிறுவனத்தில் சீருடை அணிகிறேன்.",
+        "englishMeaning": "I wear a uniform at work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v003",
+      "chapter": 31,
+      "korean": "정장",
+      "romanization": "jeongjang",
+      "tamilMeaning": "முறையான உடை.",
+      "englishMeaning": "formal wear",
+      "sourceEnglish": "formal wear",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "면접 때 정장을 입어요.",
+        "romanization": "Myeonjeop ttae jeongjangeul ibeoyo.",
+        "tamilMeaning": "நேர்முகத் தேர்வின்போது முறையான உடை அணிகிறேன்.",
+        "englishMeaning": "I wear formal clothes for an interview.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v004",
+      "chapter": 31,
+      "korean": "양복",
+      "romanization": "yangbok",
+      "tamilMeaning": "ஆண்கள் அணியும் அலுவலகச் சூட்.",
+      "englishMeaning": "business suit",
+      "sourceEnglish": "business suit",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 양복을 입었어요.",
+        "romanization": "Geuneun yangbogeul ibeosseoyo.",
+        "tamilMeaning": "அவர் அலுவலகச் சூட் அணிந்தார்.",
+        "englishMeaning": "He wore a business suit.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v005",
+      "chapter": 31,
+      "korean": "갈아입다",
+      "romanization": "garaipda",
+      "tamilMeaning": "உடையை மாற்றி அணிதல்.",
+      "englishMeaning": "to change one’s clothes",
+      "sourceEnglish": "to change one’s clothes",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퇴근 후에 옷을 갈아입어요.",
+        "romanization": "Toegeun hue oseul garaibeoyo.",
+        "tamilMeaning": "வேலை முடிந்த பிறகு உடையை மாற்றிக்கொள்கிறேன்.",
+        "englishMeaning": "I change my clothes after work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v006",
+      "chapter": 31,
+      "korean": "벗다",
+      "romanization": "beotda",
+      "tamilMeaning": "கழற்றுதல்.",
+      "englishMeaning": "to take off",
+      "sourceEnglish": "to take off",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업이 끝나면 장갑을 벗어요.",
+        "romanization": "Jageobi kkeunnamyeon janggabeul beoseoyo.",
+        "tamilMeaning": "வேலை முடிந்ததும் கையுறைகளைக் கழற்றுகிறேன்.",
+        "englishMeaning": "I take off my gloves when work is finished.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v007",
+      "chapter": 31,
+      "korean": "단추를 잠그다",
+      "romanization": "danchureul jamgeuda",
+      "tamilMeaning": "பொத்தானைப் போடுதல்.",
+      "englishMeaning": "to button up",
+      "sourceEnglish": "to button up",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업할 때 단추를 잠가요.",
+        "romanization": "Jageophal ttae danchureul jamgayo.",
+        "tamilMeaning": "வேலை செய்யும்போது பொத்தானைப் போடுகிறேன்.",
+        "englishMeaning": "I button up when I work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v008",
+      "chapter": 31,
+      "korean": "단추를 풀다",
+      "romanization": "danchureul pulda",
+      "tamilMeaning": "பொத்தானைத் திறத்தல்.",
+      "englishMeaning": "to unbutton",
+      "sourceEnglish": "to unbutton",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "날씨가 더워서 단추를 풀었어요.",
+        "romanization": "Nalssiga deowoseo danchureul pureosseoyo.",
+        "tamilMeaning": "வானிலை சூடாக இருந்ததால் பொத்தானைத் திறந்தேன்.",
+        "englishMeaning": "I unbuttoned it because the weather was hot.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v009",
+      "chapter": 31,
+      "korean": "지퍼를 올리다",
+      "romanization": "jipeoreul ollida",
+      "tamilMeaning": "ஜிப்பை மேலே இழுத்து மூடுதல்.",
+      "englishMeaning": "to zip up",
+      "sourceEnglish": "to zip up",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밖이 추워서 지퍼를 올렸어요.",
+        "romanization": "Bakki chuwoseo jipeoreul ollyeosseoyo.",
+        "tamilMeaning": "வெளியே குளிராக இருந்ததால் ஜிப்பை மேலே இழுத்தேன்.",
+        "englishMeaning": "I zipped it up because it was cold outside.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v010",
+      "chapter": 31,
+      "korean": "지퍼를 내리다",
+      "romanization": "jipeoreul naerida",
+      "tamilMeaning": "ஜிப்பை இறக்கித் திறத்தல்.",
+      "englishMeaning": "to unzip",
+      "sourceEnglish": "to unzip",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잠깐 지퍼를 내렸어요.",
+        "romanization": "Jamkkan jipeoreul naeryeosseoyo.",
+        "tamilMeaning": "சிறிது நேரம் ஜிப்பை இறக்கினேன்.",
+        "englishMeaning": "I unzipped it for a moment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v011",
+      "chapter": 31,
+      "korean": "넥타이를 매다",
+      "romanization": "nektaireul maeda",
+      "tamilMeaning": "கழுத்துப்பட்டையைக் கட்டுதல்.",
+      "englishMeaning": "to tie a tie",
+      "sourceEnglish": "to tie a tie",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 넥타이를 매요.",
+        "romanization": "Geuneun nektaireul maeyo.",
+        "tamilMeaning": "அவர் கழுத்துப்பட்டையைக் கட்டுகிறார்.",
+        "englishMeaning": "He ties a tie.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v012",
+      "chapter": 31,
+      "korean": "넥타이를 풀다",
+      "romanization": "nektaireul pulda",
+      "tamilMeaning": "கழுத்துப்பட்டையை அவிழ்த்தல்.",
+      "englishMeaning": "to untie a tie",
+      "sourceEnglish": "to untie a tie",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퇴근 후에 넥타이를 풀어요.",
+        "romanization": "Toegeun hue nektaireul pureoyo.",
+        "tamilMeaning": "வேலை முடிந்த பிறகு கழுத்துப்பட்டையை அவிழ்க்கிறேன்.",
+        "englishMeaning": "I untie my tie after work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v013",
+      "chapter": 31,
+      "korean": "단정하다",
+      "romanization": "danjeonghada",
+      "tamilMeaning": "நேர்த்தியாகவும் ஒழுங்காகவும் இருத்தல்.",
+      "englishMeaning": "to be neat",
+      "sourceEnglish": "to be neat",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 옷을 단정하게 입어요.",
+        "romanization": "Geuneun oseul danjeonghage ibeoyo.",
+        "tamilMeaning": "அவர் உடையை நேர்த்தியாக அணிகிறார்.",
+        "englishMeaning": "He dresses neatly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v014",
+      "chapter": 31,
+      "korean": "새",
+      "romanization": "sae",
+      "tamilMeaning": "புதிய.",
+      "englishMeaning": "new",
+      "sourceEnglish": "new",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새 작업복을 받았어요.",
+        "romanization": "Sae jageopbogeul badasseoyo.",
+        "tamilMeaning": "புதிய வேலை உடையைப் பெற்றேன்.",
+        "englishMeaning": "I received new work clothes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v015",
+      "chapter": 31,
+      "korean": "예전",
+      "romanization": "yejeon",
+      "tamilMeaning": "முந்தைய; பழைய.",
+      "englishMeaning": "old",
+      "sourceEnglish": "old",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예전 작업복보다 새 옷이 가벼워요.",
+        "romanization": "Yejeon jageopbokboda sae osi gabyeowoyo.",
+        "tamilMeaning": "புதிய உடை பழைய வேலை உடையைவிட இலகுவாக இருக்கிறது.",
+        "englishMeaning": "The new clothes are lighter than the old work clothes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v016",
+      "chapter": 31,
+      "korean": "그렇다",
+      "romanization": "geureota",
+      "tamilMeaning": "அப்படியாக இருத்தல்.",
+      "englishMeaning": "to be like that",
+      "sourceEnglish": "to be like that",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 그렇습니다.",
+        "romanization": "Ne, geureotseumnida.",
+        "tamilMeaning": "ஆம், அப்படித்தான்.",
+        "englishMeaning": "Yes, that is right.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v017",
+      "chapter": 31,
+      "korean": "작업하다",
+      "romanization": "jageophada",
+      "tamilMeaning": "வேலை செய்தல்; பணியாற்றுதல்.",
+      "englishMeaning": "to work",
+      "sourceEnglish": "to work",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 공장에서 작업해요.",
+        "romanization": "Jeoneun gongjangeseo jageophaeyo.",
+        "tamilMeaning": "நான் தொழிற்சாலையில் வேலை செய்கிறேன்.",
+        "englishMeaning": "I work at a factory.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v018",
+      "chapter": 31,
+      "korean": "안전하다",
+      "romanization": "anjeonhada",
+      "tamilMeaning": "பாதுகாப்பாக இருத்தல்.",
+      "englishMeaning": "to be safe",
+      "sourceEnglish": "to be safe",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전하게 일해야 해요.",
+        "romanization": "Anjeonhage ilhaeya haeyo.",
+        "tamilMeaning": "பாதுகாப்பாக வேலை செய்ய வேண்டும்.",
+        "englishMeaning": "We have to work safely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v019",
+      "chapter": 31,
+      "korean": "익숙해지다",
+      "romanization": "iksukhaejida",
+      "tamilMeaning": "பழகிவிடுதல்; பழக்கமாகுதல்.",
+      "englishMeaning": "to become accustomed to",
+      "sourceEnglish": "to become accustomed to",
+      "category": "Attire",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "곧 새 작업복에 익숙해질 거예요.",
+        "romanization": "Got sae jageopboge iksukhaejil geoyeyo.",
+        "tamilMeaning": "விரைவில் புதிய வேலை உடைக்குப் பழகிவிடுவேன்.",
+        "englishMeaning": "I will soon get used to the new work clothes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "attire"
+      ],
+      "sourcePage": 17
+    },
+    {
+      "id": "ch31-v020",
+      "chapter": 31,
+      "korean": "예의가 있다",
+      "romanization": "yeuiga itda",
+      "tamilMeaning": "மரியாதையுடன் நடந்துகொள்ளுதல்.",
+      "englishMeaning": "to be polite",
+      "sourceEnglish": "to be polite",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "직장에서는 예의가 있어야 해요.",
+        "romanization": "Jikjangeseoneun yeuiga isseoya haeyo.",
+        "tamilMeaning": "பணியிடத்தில் மரியாதையுடன் நடந்துகொள்ள வேண்டும்.",
+        "englishMeaning": "You should be polite in the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v021",
+      "chapter": 31,
+      "korean": "예의가 없다",
+      "romanization": "yeuiga eopda",
+      "tamilMeaning": "மரியாதையின்றி நடந்துகொள்ளுதல்.",
+      "englishMeaning": "to be rude",
+      "sourceEnglish": "to be rude",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예의가 없으면 안 돼요.",
+        "romanization": "Yeuiga eopseumyeon an dwaeyo.",
+        "tamilMeaning": "மரியாதையின்றி நடந்துகொள்ளக் கூடாது.",
+        "englishMeaning": "You must not be rude.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v022",
+      "chapter": 31,
+      "korean": "반말을 하다",
+      "romanization": "banmareul hada",
+      "tamilMeaning": "மரியாதைச் சொற்கள் இல்லாமல் பேசுதல்.",
+      "englishMeaning": "to speak in non-honorifics",
+      "sourceEnglish": "to speak in non-honorifics",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료에게 반말을 하지 않아요.",
+        "romanization": "Dongnyoege banmareul haji anayo.",
+        "tamilMeaning": "சக ஊழியரிடம் மரியாதையற்ற பேச்சைப் பயன்படுத்துவதில்லை.",
+        "englishMeaning": "I do not use non-honorific speech with a coworker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v023",
+      "chapter": 31,
+      "korean": "존댓말을 하다",
+      "romanization": "jondaenmareul hada",
+      "tamilMeaning": "மரியாதைமிக்க மொழியில் பேசுதல்.",
+      "englishMeaning": "to speak in honorifics",
+      "sourceEnglish": "to speak in honorifics",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 직장 상사에게 존댓말을 해요.",
+        "romanization": "Jeoneun jikjang sangsaege jondaenmareul haeyo.",
+        "tamilMeaning": "நான் பணியிட மேலாளரிடம் மரியாதைமிக்க மொழியில் பேசுகிறேன்.",
+        "englishMeaning": "I use honorifics with my workplace supervisor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v024",
+      "chapter": 31,
+      "korean": "칭찬하다",
+      "romanization": "chingchanhada",
+      "tamilMeaning": "பாராட்டுதல்.",
+      "englishMeaning": "to compliment",
+      "sourceEnglish": "to compliment",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "반장님이 저를 칭찬했어요.",
+        "romanization": "Banjangnimi jeoreul chingchanhaesseoyo.",
+        "tamilMeaning": "குழுத் தலைவர் என்னைப் பாராட்டினார்.",
+        "englishMeaning": "The group leader complimented me.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v025",
+      "chapter": 31,
+      "korean": "존중하다",
+      "romanization": "jonjunghada",
+      "tamilMeaning": "மதித்தல்; மரியாதை செய்தல்.",
+      "englishMeaning": "to respect",
+      "sourceEnglish": "to respect",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료를 존중해요.",
+        "romanization": "Dongnyoreul jonjunghaeyo.",
+        "tamilMeaning": "சக ஊழியரை மதிக்கிறேன்.",
+        "englishMeaning": "I respect my coworker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v026",
+      "chapter": 31,
+      "korean": "배려하다",
+      "romanization": "baeryeohada",
+      "tamilMeaning": "பிறரைக் கருத்தில் கொண்டு நடந்துகொள்ளுதல்.",
+      "englishMeaning": "to act considerately",
+      "sourceEnglish": "to act considerately",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서로를 배려해요.",
+        "romanization": "Seororeul baeryeohaeyo.",
+        "tamilMeaning": "ஒருவரையொருவர் கருத்தில் கொண்டு நடந்துகொள்கிறோம்.",
+        "englishMeaning": "We act considerately toward each other.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v027",
+      "chapter": 31,
+      "korean": "성실하다",
+      "romanization": "seongsilhada",
+      "tamilMeaning": "சிரத்தையுடன் உழைத்தல்; நேர்மையாக இருத்தல்.",
+      "englishMeaning": "to be diligent",
+      "sourceEnglish": "to be diligent",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마두 씨는 성실하게 일해요.",
+        "romanization": "Madu ssineun seongsilhage ilhaeyo.",
+        "tamilMeaning": "மாது சிரத்தையுடன் வேலை செய்கிறார்.",
+        "englishMeaning": "Madhu works diligently.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v028",
+      "chapter": 31,
+      "korean": "긍정적이다",
+      "romanization": "geungjeongjeogida",
+      "tamilMeaning": "நேர்மறையான.",
+      "englishMeaning": "to be positive",
+      "sourceEnglish": "to be positive",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "항상 긍정적으로 생각해요.",
+        "romanization": "Hangsang geungjeongjeogeuro saenggakhaeyo.",
+        "tamilMeaning": "எப்போதும் நேர்மறையாகச் சிந்திக்கிறேன்.",
+        "englishMeaning": "I always think positively.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v029",
+      "chapter": 31,
+      "korean": "부정적이다",
+      "romanization": "bujeongjeogida",
+      "tamilMeaning": "எதிர்மறையான.",
+      "englishMeaning": "to be negative",
+      "sourceEnglish": "to be negative",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "너무 부정적으로 생각하지 마세요.",
+        "romanization": "Neomu bujeongjeogeuro saenggakhaji maseyo.",
+        "tamilMeaning": "மிகவும் எதிர்மறையாகச் சிந்திக்க வேண்டாம்.",
+        "englishMeaning": "Do not think too negatively.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v030",
+      "chapter": 31,
+      "korean": "함부로 하다",
+      "romanization": "hamburo hada",
+      "tamilMeaning": "கவனமின்றி அல்லது பொறுப்பின்றி நடந்துகொள்ளுதல்.",
+      "englishMeaning": "to act carelessly",
+      "sourceEnglish": "to act carelessly",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계를 함부로 다루면 안 돼요.",
+        "romanization": "Gigyereul hamburo darumyeon an dwaeyo.",
+        "tamilMeaning": "இயந்திரத்தைப் பொறுப்பின்றிக் கையாளக் கூடாது.",
+        "englishMeaning": "You must not handle the machine carelessly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v031",
+      "chapter": 31,
+      "korean": "피해를 주다",
+      "romanization": "pihaereul juda",
+      "tamilMeaning": "தீங்கு விளைவித்தல்.",
+      "englishMeaning": "to cause harm",
+      "sourceEnglish": "to cause harm",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료에게 피해를 주면 안 돼요.",
+        "romanization": "Dongnyoege pihaereul jumyeon an dwaeyo.",
+        "tamilMeaning": "சக ஊழியருக்குத் தீங்கு விளைவிக்கக் கூடாது.",
+        "englishMeaning": "You must not cause harm to a coworker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v032",
+      "chapter": 31,
+      "korean": "무시하다",
+      "romanization": "musihada",
+      "tamilMeaning": "புறக்கணித்தல்.",
+      "englishMeaning": "to ignore",
+      "sourceEnglish": "to ignore",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료의 의견을 무시하지 마세요.",
+        "romanization": "Dongnyorui uigyeoneul musihaji maseyo.",
+        "tamilMeaning": "சக ஊழியரின் கருத்தைப் புறக்கணிக்காதீர்கள்.",
+        "englishMeaning": "Do not ignore your coworker’s opinion.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v033",
+      "chapter": 31,
+      "korean": "불쾌하다",
+      "romanization": "bulkwaehada",
+      "tamilMeaning": "விருப்பமின்றி அல்லது அதிருப்தியாக உணர்தல்.",
+      "englishMeaning": "to be displeased",
+      "sourceEnglish": "to be displeased",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "큰 소리로 말하면 동료가 불쾌해요.",
+        "romanization": "Keun soriro malhamyeon dongnyoga bulkwaehaeyo.",
+        "tamilMeaning": "சத்தமாகப் பேசினால் சக ஊழியருக்கு அதிருப்தியாக இருக்கும்.",
+        "englishMeaning": "A coworker is displeased when someone speaks loudly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v034",
+      "chapter": 31,
+      "korean": "서로",
+      "romanization": "seoro",
+      "tamilMeaning": "ஒருவரையொருவர்.",
+      "englishMeaning": "each other",
+      "sourceEnglish": "each other",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료와 서로 존중해요.",
+        "romanization": "Dongnyowa seoro jonjunghaeyo.",
+        "tamilMeaning": "சக ஊழியர்கள் ஒருவரையொருவர் மதிக்கிறோம்.",
+        "englishMeaning": "Coworkers respect each other.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v035",
+      "chapter": 31,
+      "korean": "의견",
+      "romanization": "uigyeon",
+      "tamilMeaning": "கருத்து; அபிப்பிராயம்.",
+      "englishMeaning": "opinion",
+      "sourceEnglish": "opinion",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료의 의견을 들어요.",
+        "romanization": "Dongnyorui uigyeoneul deureoyo.",
+        "tamilMeaning": "சக ஊழியரின் கருத்தைக் கேட்கிறேன்.",
+        "englishMeaning": "I listen to my coworker’s opinion.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v036",
+      "chapter": 31,
+      "korean": "사용하다",
+      "romanization": "sayonghada",
+      "tamilMeaning": "பயன்படுத்துதல்.",
+      "englishMeaning": "to use",
+      "sourceEnglish": "to use",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계를 안전하게 사용하세요.",
+        "romanization": "Gigyereul anjeonhage sayonghaseyo.",
+        "tamilMeaning": "இயந்திரத்தைப் பாதுகாப்பாகப் பயன்படுத்துங்கள்.",
+        "englishMeaning": "Use the machine safely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v037",
+      "chapter": 31,
+      "korean": "공장",
+      "romanization": "gongjang",
+      "tamilMeaning": "தொழிற்சாலை.",
+      "englishMeaning": "factory",
+      "sourceEnglish": "factory",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 공장은 일이 많아요.",
+        "romanization": "Uri gongjangeun iri manayo.",
+        "tamilMeaning": "எங்கள் தொழிற்சாலையில் நிறைய வேலை இருக்கிறது.",
+        "englishMeaning": "There is a lot of work at our factory.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v038",
+      "chapter": 31,
+      "korean": "공장장",
+      "romanization": "gongjangjang",
+      "tamilMeaning": "தொழிற்சாலை மேலாளர்.",
+      "englishMeaning": "factory manager",
+      "sourceEnglish": "factory manager",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공장장님이 직원을 칭찬했어요.",
+        "romanization": "Gongjangjangnimi jigwoneul chingchanhaesseoyo.",
+        "tamilMeaning": "தொழிற்சாலை மேலாளர் ஊழியரைப் பாராட்டினார்.",
+        "englishMeaning": "The factory manager complimented the employee.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v039",
+      "chapter": 31,
+      "korean": "다행",
+      "romanization": "dahaeng",
+      "tamilMeaning": "நல்ல அதிர்ஷ்டம்; நல்வாய்ப்பு.",
+      "englishMeaning": "fortunate thing",
+      "sourceEnglish": "fortunate thing",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다행히 일이 일찍 끝났어요.",
+        "romanization": "Dahaenghi iri iljjik kkeunnasseoyo.",
+        "tamilMeaning": "நல்லவேளையாக வேலை சீக்கிரம் முடிந்தது.",
+        "englishMeaning": "Fortunately, work ended early.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v040",
+      "chapter": 31,
+      "korean": "참",
+      "romanization": "cham",
+      "tamilMeaning": "மிகவும்; உண்மையாகவே.",
+      "englishMeaning": "really",
+      "sourceEnglish": "really",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 참 바빠요.",
+        "romanization": "Oneureun cham bappayo.",
+        "tamilMeaning": "இன்று மிகவும் பிஸியாக இருக்கிறேன்.",
+        "englishMeaning": "I am really busy today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v041",
+      "chapter": 31,
+      "korean": "항상",
+      "romanization": "hangsang",
+      "tamilMeaning": "எப்போதும்.",
+      "englishMeaning": "always",
+      "sourceEnglish": "always",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 항상 성실하게 일해요.",
+        "romanization": "Jeoneun hangsang seongsilhage ilhaeyo.",
+        "tamilMeaning": "நான் எப்போதும் சிரத்தையுடன் வேலை செய்கிறேன்.",
+        "englishMeaning": "I always work diligently.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    },
+    {
+      "id": "ch31-v042",
+      "chapter": 31,
+      "korean": "앞으로",
+      "romanization": "apeuro",
+      "tamilMeaning": "இனிமேல்; எதிர்காலத்தில்.",
+      "englishMeaning": "in the future",
+      "sourceEnglish": "in the future",
+      "category": "Work Attitude",
+      "image": "/images/chapter-31/vocabulary/items/ch31-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "앞으로도 열심히 일할게요.",
+        "romanization": "Apeurodo yeolsimhi ilhalgeyo.",
+        "tamilMeaning": "இனிமேலும் உற்சாகமாக வேலை செய்வேன்.",
+        "englishMeaning": "I will continue to work hard.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-31",
+        "attire-and-work-attitude",
+        "work-attitude"
+      ],
+      "sourcePage": 20
+    }
+  ]
+}

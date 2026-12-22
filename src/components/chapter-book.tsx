@@ -41,6 +41,18 @@ function Activity({ activity, blockId, page }: { activity: BookActivity; blockId
       <TextLine text={activity.instructions} id={`${blockId}:activity:${activity.id}:instructions`} />
       {activity.promptItems?.length ? <div className="book-prompt-items">{activity.promptItems.map((item, index) => <div className="book-prompt-item" key={index}><TextLine text={item} id={`${blockId}:activity:${activity.id}:item:${index}`} compact /></div>)}</div> : null}
       {activity.questions?.map((question) => <SourceQuestion key={question.id} question={question} blockId={`${blockId}:activity:${activity.id}`} page={page} />)}
+      {activity.illustration && (
+        <figure className="book-block-illustration">
+          <Image
+            src={activity.illustration.src}
+            alt={activity.illustration.alt}
+            width={activity.illustration.width}
+            height={activity.illustration.height}
+            sizes="(max-width: 760px) 100vw, 700px"
+          />
+          {activity.illustration.caption && <figcaption><TextLine text={activity.illustration.caption} id={`${blockId}:activity:${activity.id}:illustration-caption`} compact /></figcaption>}
+        </figure>
+      )}
       {activity.note && <p className="book-editorial-note"><CircleAlert size={14} /> {activity.note}</p>}
       {(activity.answerKeyStatus !== "not-provided" || activity.kind === "select-one" || activity.kind === "matching") && (
         <p className="book-answer-note">The supplied source does not include an answer key for this activity. No textbook answers are shown.</p>

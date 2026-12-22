@@ -569,6 +569,44 @@ for (const file of files) {
       errors.push(`${file}: Chapter 18 source review must list printed pages 220–229 in order.`);
     }
   }
+  if (expectedNumber === 19) {
+    if (chapter.vocabulary.length !== 38) errors.push(`${file}: Chapter 19 must include all 38 vocabulary items from printed pages 231 and 234.`);
+    const expectedCategoryCounts = { "Taste of Food": 8, "Related Words": 6, "Meat & Fish": 4, Vegetables: 4, Seasonings: 4, "Cooking Methods": 8, "Related Cooking Words": 4 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 19 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["맛이 좋다", "to be tasty", 231], ["맵다", "to be spicy", 231], ["달다", "to be sweet", 231], ["짜다", "to be salty", 231],
+      ["싱겁다", "to be bland", 231], ["쓰다", "to be bitter", 231], ["시다", "to be sour", 231], ["고소하다", "to be nutty", 231],
+      ["레몬", "lemon", 231], ["한번", "once", 231], ["요리법", "cooking method", 231], ["요리 교실", "cooking class", 231],
+      ["다니다", "to attend", 231], ["떡볶이", "tteokbokki", 231],
+      ["소고기", "beef", 234], ["돼지고기", "pork", 234], ["닭고기", "chicken", 234], ["생선", "fish", 234],
+      ["파", "green onion", 234], ["양파", "onion", 234], ["마늘", "garlic", 234], ["당근", "carrot", 234],
+      ["소금", "salt", 234], ["설탕", "sugar", 234], ["후추", "pepper", 234], ["간장", "soy sauce", 234],
+      ["깎다", "to peel", 234], ["썰다", "to slice", 234], ["끓이다", "to boil (in broth)", 234], ["삶다", "to boil (in water)", 234],
+      ["찌다", "to steam", 234], ["굽다", "to grill", 234], ["볶다", "to stir fry", 234], ["튀기다", "to deep fry", 234],
+      ["만두", "dumplings", 234], ["데우다", "to reheat", 234], ["계란", "egg", 234], ["떡", "rice cake", 234],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 231 and 234.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![231, 234].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 19 vocabulary ${item.id} needs its printed English gloss and source page 231 or 234.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 19 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-아/어 보다", "-아/어서(순차)"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 19 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 230 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 19 source review must list printed pages 230–239 in order.`);
+    }
+  }
   if (expectedNumber === 17) {
     if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 17 must include all 36 vocabulary items from printed pages 211 and 214.`);
     const expectedCategoryCounts = { "Travel Actions": 8, Accommodation: 6, "Travel Expressions": 3, "Travel Destinations": 15, "Related Words": 4 };
@@ -729,6 +767,13 @@ for (const file of bookFiles) {
           errors.push(`${activityContext}: textbook answer-key status must say not-provided or unavailable.`);
         }
         validateBookText(activity.instructions, `${activityContext} instructions`);
+        if (activity.illustration) {
+          publicAssetExists(activity.illustration.src, `${activityContext} illustration`);
+          if (!activity.illustration.alt || !Number.isInteger(activity.illustration.width) || !Number.isInteger(activity.illustration.height)) {
+            errors.push(`${activityContext}: source illustrations need alt text and integer dimensions.`);
+          }
+          if (activity.illustration.caption) validateBookText(activity.illustration.caption, `${activityContext} illustration caption`);
+        }
         for (const prompt of activity.promptItems ?? []) validateBookText(prompt, `${activityContext} prompt`);
         for (const question of activity.questions ?? []) {
           validateBookText(question.prompt, `${activityContext} question`);
@@ -1098,6 +1143,45 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![221, 224].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 18 vocabulary ${item.id} needs its printed English gloss and source page 221 or 224.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 19) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 230 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 19 Book section must preserve printed pages 230–239 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 19 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 19 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-19/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 19 source scans must use the verified page-230–239 WebP sequence.`);
+    }
+    const chapter19BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter19BlockKinds.has(kind)) errors.push(`${file}: Chapter 19 is missing its required ${kind} source material.`);
+    }
+    const page238Activities = book.pages.find((page) => page.printedPage === 238)?.blocks.flatMap((block) => block.activities ?? []) ?? [];
+    const readingGrammarActivity = page238Activities.find((activity) => activity.id === "reading-grammar-question");
+    if (readingGrammarActivity?.instructions?.korean !== "밑줄 친 부분이 맞는 것을 고르십시오.") {
+      errors.push(`${file}: Chapter 19 reading question 4 must preserve the printed underlined-form instruction.`);
+    }
+    if (readingGrammarActivity?.illustration?.src !== "/images/chapter-19/reading/underlined-sentences.webp") {
+      errors.push(`${file}: Chapter 19 reading question 4 must include its source crop preserving the printed underlines.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([118, 119, 120, 121, 122])) {
+      errors.push(`${file}: Chapter 19 must record unavailable source tracks 118–122 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 38) errors.push(`${file}: Chapter 19 Book section must reference all 38 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![231, 234].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 19 vocabulary ${item.id} needs its printed English gloss and source page 231 or 234.`);
         }
       }
     }

@@ -1,0 +1,2016 @@
+{
+  "chapter": 19,
+  "sourceFile": "19.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 230–239. The chapter introduction and objectives, both vocabulary spreads, both grammar points, the bulgogi and cooking conversations, pronunciation practice, source exercises, special-occasion foods culture section, self-assessment, five reading items, five listening items, and the printed listening script were checked against the page images. Source answer blanks and choices remain unanswered.",
+  "limitations": [
+    "Audio tracks 118–122 are printed in the source, but no playable source recordings were supplied or found in the repository. They are marked unavailable.",
+    "No answer key appears in the supplied pages; no source exercise blank, self-assessment checkbox, reading choice, or listening choice is filled or marked.",
+    "Tamil translations and vocabulary-card examples marked guided-practice are supplementary learner support; they are not printed textbook content.",
+    "The listening script on printed page 239 is transcribed from the page; no missing audio dialogue is reconstructed."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 230,
+      "title": {
+        "korean": "요리",
+        "sourceEnglish": "Cooking",
+        "learnerTamil": "சமையல்"
+      },
+      "image": "/images/chapter-19/source-pages/page-230.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "요리",
+            "sourceEnglish": "Cooking",
+            "learnerTamil": "சமையல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 230,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/hero-cooking.webp",
+            "alt": "The chapter-opening photograph shows two people preparing vegetables together in a cooking class.",
+            "width": 1500,
+            "height": 703
+          },
+          "examples": [
+            {
+              "korean": "나도 요리를 잘하고 싶어요.",
+              "learnerEnglish": "I want to become good at cooking too.",
+              "learnerTamil": "நானும் நன்றாகச் சமைக்க விரும்புகிறேன்."
+            },
+            {
+              "korean": "요리 교실에 다녀 보세요.",
+              "learnerEnglish": "Try attending a cooking class.",
+              "learnerTamil": "சமையல் வகுப்பிற்குச் சென்று பாருங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 230,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -아/어 보다 · -아/어서(순차)",
+              "learnerEnglish": "Grammar: -아/어 보다; -아/어서 for sequential actions.",
+              "learnerTamil": "இலக்கணம்: -아/어 보다; தொடர்ச்சிச் செயல்களுக்கு -아/어서."
+            },
+            {
+              "korean": "음식의 맛",
+              "sourceEnglish": "Taste of Food",
+              "learnerTamil": "உணவின் சுவை"
+            },
+            {
+              "korean": "재료 및 조리법",
+              "sourceEnglish": "Ingredients and Cooking Methods",
+              "learnerTamil": "பொருட்களும் சமையல் முறைகளும்"
+            },
+            {
+              "korean": "특별한 날 먹는 음식",
+              "sourceEnglish": "Food for Special Occasions",
+              "learnerTamil": "சிறப்பு நாட்களில் உண்ணும் உணவுகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 230,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "음식의 맛을 말할 수 있다.",
+              "sourceEnglish": "Can talk about the taste of food.",
+              "learnerTamil": "உணவின் சுவையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "음식 재료와 조리법을 말할 수 있다.",
+              "sourceEnglish": "Can speak about ingredients and cooking methods.",
+              "learnerTamil": "உணவுப் பொருட்களையும் சமையல் முறைகளையும் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 231,
+      "title": {
+        "korean": "어휘 1 · 음식의 맛",
+        "sourceEnglish": "VOCABULARY · Taste of Food",
+        "learnerTamil": "சொற்களஞ்சியம் · உணவின் சுவை"
+      },
+      "image": "/images/chapter-19/source-pages/page-231.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "taste-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "음식의 맛",
+            "sourceEnglish": "Taste of Food",
+            "learnerTamil": "உணவின் சுவை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 231,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v001",
+            "ch19-v002",
+            "ch19-v003",
+            "ch19-v004",
+            "ch19-v005",
+            "ch19-v006",
+            "ch19-v007",
+            "ch19-v008"
+          ]
+        },
+        {
+          "id": "taste-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words · printed vocabulary strip",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · அச்சிடப்பட்ட சொல் வரிசை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 231,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v009",
+            "ch19-v010",
+            "ch19-v011",
+            "ch19-v012",
+            "ch19-v013",
+            "ch19-v014"
+          ]
+        },
+        {
+          "id": "taste-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 알맞은 것을 골라 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations with the correct options.",
+            "learnerTamil": "படங்களைப் பார்த்து, பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 231,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/practice/taste-dialogues.webp",
+            "alt": "Four numbered taste-of-food picture prompts with a printed word bank and blank replies; no response is filled in.",
+            "width": 1224,
+            "height": 970
+          },
+          "activities": [
+            {
+              "id": "taste-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "taste-dialogue-cake",
+                  "prompt": {
+                    "korean": "(1) 가: 케이크 맛이 어때요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: How does the cake taste? B: ____________________.",
+                    "learnerTamil": "(1) அ: கேக்கின் சுவை எப்படி? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "taste-dialogue-lemon",
+                  "prompt": {
+                    "korean": "(2) 가: 레몬 맛이 어때요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: How does the lemon taste? B: ____________________.",
+                    "learnerTamil": "(2) அ: எலுமிச்சையின் சுவை எப்படி? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "taste-dialogue-tteokbokki",
+                  "prompt": {
+                    "korean": "(3) 가: 떡볶이 맛이 어때요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: How does the tteokbokki taste? B: ____________________.",
+                    "learnerTamil": "(3) அ: தொக்‌பொக்கியின் சுவை எப்படி? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "taste-dialogue-doenjang-stew",
+                  "prompt": {
+                    "korean": "(4) 가: 된장찌개 맛이 어때요? 나: ____________________.",
+                    "learnerEnglish": "(4) A: How does the doenjang stew taste? B: ____________________.",
+                    "learnerTamil": "(4) அ: தென்ஜாங் குழம்பின் சுவை எப்படி? ஆ: ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "맵다 · 달다 · 시다 · 짜다",
+                  "learnerTamil": "காரம் · இனிப்பு · புளிப்பு · உப்பு"
+                }
+              ],
+              "note": "The source word bank and four answer lines are retained without selecting or supplying replies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 232,
+      "title": {
+        "korean": "문법 1 · -아/어 보다",
+        "sourceEnglish": "GRAMMAR · -아/어 보다",
+        "learnerTamil": "இலக்கணம் · -아/어 보다"
+      },
+      "image": "/images/chapter-19/source-pages/page-232.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grammar-try-something",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어 보다",
+            "learnerEnglish": "Try doing something",
+            "learnerTamil": "செய்து முயற்சி செய்து பார்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 232,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어 보다’는 동사에 붙어 어떤 일을 시험 삼아 해 볼 때 사용한다. 다른 사람에게 시도할 것을 권유할 때는 ‘-아/어 보세요’의 구성으로 주로 쓰인다.",
+              "sourceEnglish": "‘-아/어 보다’ is attached to a verb to indicate trying something. It is commonly used in the form ‘-아/어 보세요’ when recommending something to others.",
+              "learnerTamil": "ஒரு செயலை முயற்சி செய்து பார்ப்பதைக் குறிக்க வினைச்சொல்லுடன் -아/어 보다 சேர்க்கப்படுகிறது. மற்றவருக்குப் பரிந்துரைக்கும் போது -아/어 보세요 வடிவம் பொதுவாகப் பயன்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "ㅏ, ㅗ → -아 보다 · 가다 → 가 보다",
+              "learnerEnglish": "With a stem vowel ㅏ or ㅗ: -아 보다 · 가다 → 가 보다",
+              "learnerTamil": "ㅏ அல்லது ㅗ உயிரொலியுடன்: -아 보다 · 가다 → 가 보다."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ, … → -어 보다 · 읽다 → 읽어 보다",
+              "learnerEnglish": "With other vowels: -어 보다 · 읽다 → 읽어 보다",
+              "learnerTamil": "மற்ற உயிரொலிகளுடன்: -어 보다 · 읽다 → 읽어 보다."
+            },
+            {
+              "korean": "하다 → -해 보다 · 전화하다 → 전화해 보다",
+              "learnerEnglish": "하다 verbs: -해 보다 · 전화하다 → 전화해 보다",
+              "learnerTamil": "하다 வினைச்சொற்கள்: -해 보다 · 전화하다 → 전화해 보다."
+            },
+            {
+              "korean": "된장찌개가 조금 맵지만 맛있어요. 된장찌개를 만들어 보세요.",
+              "learnerEnglish": "The doenjang stew is a little spicy but delicious. Try making doenjang stew.",
+              "learnerTamil": "தென்ஜாங் குழம்பு கொஞ்சம் காரமாக இருந்தாலும் சுவையாக இருக்கிறது. தென்ஜாங் குழம்பு செய்து பாருங்கள்."
+            },
+            {
+              "korean": "이 게임이 정말 재미있어요. 한번 해 보세요.",
+              "learnerEnglish": "This game is really fun. Try it once.",
+              "learnerTamil": "இந்த விளையாட்டு மிகவும் சுவாரஸ்யமாக இருக்கிறது. ஒருமுறை விளையாடிப் பாருங்கள்."
+            },
+            {
+              "korean": "가: 집을 구하는 것이 쉽지 않아요. 나: 그럼 부동산에 가 보세요.",
+              "learnerEnglish": "A: Finding a house is not easy. B: Then try going to a real estate office.",
+              "learnerTamil": "அ: வீடு தேடுவது எளிதல்ல. ஆ: அப்படியானால் ரியல் எஸ்டேட் அலுவலகத்திற்குச் சென்று பாருங்கள்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-19/practice/try-something.webp",
+            "alt": "The printed -아/어 보다 practice page shows an example, three unfilled sentence-completion prompts, and three picture-dialogue prompts.",
+            "width": 1346,
+            "height": 1059
+          },
+          "activities": [
+            {
+              "id": "try-something-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "try-something-example",
+                  "prompt": {
+                    "korean": "[보기] 경주에 유적지가 많아요. 한번 가 보세요. (가다)",
+                    "learnerEnglish": "Example: Gyeongju has many historic sites. Visit once. (가다)",
+                    "learnerTamil": "எடுத்துக்காட்டு: க்யோங்ஜுவில் பல வரலாற்றுச் சின்னங்கள் உள்ளன. ஒருமுறை சென்று பாருங்கள். (가다)"
+                  }
+                },
+                {
+                  "id": "try-something-shoes",
+                  "prompt": {
+                    "korean": "(1) 이 운동화가 가볍고 좋아요. 한번 ____________________. (신다)",
+                    "learnerEnglish": "(1) These sneakers are light and nice. Try ____________________. (신다)",
+                    "learnerTamil": "(1) இந்த விளையாட்டுக் காலணிகள் எடை குறைவாகவும் நன்றாகவும் உள்ளன. ஒருமுறை ____________________. (신다)"
+                  }
+                },
+                {
+                  "id": "try-something-ski",
+                  "prompt": {
+                    "korean": "(2) 스키 타는 것이 재미있어요. 한번 ____________________. (타다)",
+                    "learnerEnglish": "(2) Skiing is fun. Try ____________________. (타다)",
+                    "learnerTamil": "(2) பனிச்சறுக்கு செய்வது சுவாரஸ்யமாக இருக்கிறது. ஒருமுறை ____________________. (타다)"
+                  }
+                },
+                {
+                  "id": "try-something-book",
+                  "prompt": {
+                    "korean": "(3) 이 책이 정말 재미있어요. 한번 ____________________. (읽다)",
+                    "learnerEnglish": "(3) This book is really interesting. Try ____________________. (읽다)",
+                    "learnerTamil": "(3) இந்தப் புத்தகம் மிகவும் சுவாரஸ்யமாக இருக்கிறது. ஒருமுறை ____________________. (읽다)"
+                  }
+                }
+              ],
+              "note": "The source answer blanks remain empty; the supplied pages contain no answer key."
+            },
+            {
+              "id": "try-something-picture-dialogues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "try-something-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 잠이 와요. 나: ____________________.",
+                    "learnerEnglish": "(1) A: I feel sleepy. B: ____________________.",
+                    "learnerTamil": "(1) அ: எனக்குத் தூக்கம் வருகிறது. ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "커피를 마시다",
+                      "learnerEnglish": "drink coffee",
+                      "learnerTamil": "காபி குடி"
+                    }
+                  ]
+                },
+                {
+                  "id": "try-something-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 라면이 너무 짜요. 나: ____________________.",
+                    "learnerEnglish": "(2) A: The ramen is too salty. B: ____________________.",
+                    "learnerTamil": "(2) அ: ராமென் மிகவும் உப்பாக இருக்கிறது. ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "물을 조금 넣다",
+                      "learnerEnglish": "add a little water",
+                      "learnerTamil": "கொஞ்சம் தண்ணீர் சேர்"
+                    }
+                  ]
+                },
+                {
+                  "id": "try-something-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 한국 음식을 만들고 싶어요. 나: ____________________.",
+                    "learnerEnglish": "(3) A: I want to make Korean food. B: ____________________.",
+                    "learnerTamil": "(3) அ: கொரிய உணவு செய்ய விரும்புகிறேன். ஆ: ____________________."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "비빔밥을 만들다",
+                      "learnerEnglish": "make bibimbap",
+                      "learnerTamil": "பிபிம்பாப் செய்"
+                    }
+                  ]
+                }
+              ],
+              "note": "The model dialogue is printed in the source; the three picture responses remain open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 233,
+      "title": {
+        "korean": "대화 1 · 불고기",
+        "sourceEnglish": "CONVERSATION · Bulgogi",
+        "learnerTamil": "உரையாடல் · புல்கோகி"
+      },
+      "image": "/images/chapter-19/source-pages/page-233.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "bulgogi-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "불고기 맛이 어때요?",
+            "learnerEnglish": "How does the bulgogi taste?",
+            "learnerTamil": "புல்கோகியின் சுவை எப்படி இருக்கிறது?"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 233,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/conversation/bulgogi.webp",
+            "alt": "A photograph of a bulgogi meal printed beside the conversation.",
+            "width": 864,
+            "height": 376
+          },
+          "dialogue": [
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "와, 이게 무슨 음식이에요? 다라 씨가 만들었어요?",
+                  "sourceEnglish": "Wow, what dish is this? Did you make it, Dara?",
+                  "learnerTamil": "ஆஹா, இது என்ன உணவு? தாரா, நீங்களா செய்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "네, 불고기예요. 한번 먹어 보세요.",
+                  "sourceEnglish": "Yes, it's bulgogi. Try it.",
+                  "learnerTamil": "ஆம், இது புல்கோகி. ஒருமுறை சுவைத்துப் பாருங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "불고기 요리법을 어디에서 배웠어요?",
+                  "sourceEnglish": "Where did you learn how to cook bulgogi?",
+                  "learnerTamil": "புல்கோகி செய்வது எப்படி என்று எங்கே கற்றுக்கொண்டீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "다라",
+              "speakerEnglish": "Dara",
+              "lines": [
+                {
+                  "korean": "요리 교실에서 배웠어요. 불고기 맛이 어때요? 좀 싱거워요?",
+                  "sourceEnglish": "I learned it at a cooking class. How is it? Is it a bit bland?",
+                  "learnerTamil": "சமையல் வகுப்பில் கற்றுக்கொண்டேன். புல்கோகியின் சுவை எப்படி? கொஞ்சம் சுவை குறைவாக இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "아니요, 안 싱거워요. 아주 맛있어요.",
+                  "sourceEnglish": "No, it's not bland. It's very delicious.",
+                  "learnerTamil": "இல்லை, சுவை குறைவாக இல்லை. மிகவும் சுவையாக இருக்கிறது."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 118,
+            "status": "unavailable",
+            "note": "Track 118 is printed on page 233, but no playable source recording was supplied or found in the repository."
+          }
+        },
+        {
+          "id": "bulgogi-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதில் சொல்லிப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 233,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "bulgogi-comprehension-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 듣고 질문에 답해 보세요.",
+                "learnerEnglish": "Listen to the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைக் கேட்டு கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "bulgogi-class-question",
+                  "prompt": {
+                    "korean": "다라 씨는 불고기 만드는 것을 어디에서 배웠어요?",
+                    "learnerEnglish": "Where did Dara learn to make bulgogi?",
+                    "learnerTamil": "தாரா புல்கோகி செய்வதை எங்கே கற்றுக்கொண்டார்?"
+                  }
+                },
+                {
+                  "id": "bulgogi-taste-question",
+                  "prompt": {
+                    "korean": "다라 씨가 만든 불고기 맛이 어때요?",
+                    "learnerEnglish": "How does the bulgogi Dara made taste?",
+                    "learnerTamil": "தாரா செய்த புல்கோகியின் சுவை எப்படி இருக்கிறது?"
+                  }
+                }
+              ],
+              "note": "The two source comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "taste-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 233,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/conversation/kimchi-stew.webp",
+            "alt": "A kimchi stew photograph printed next to the speaking prompts.",
+            "width": 286,
+            "height": 223
+          },
+          "examples": [
+            {
+              "korean": "가: 이 김치찌개를 드셔 보세요.",
+              "learnerEnglish": "A: Please try this kimchi stew.",
+              "learnerTamil": "அ: இந்த கிம்ச்சி குழம்பைச் சுவைத்துப் பாருங்கள்."
+            },
+            {
+              "korean": "나: 와, 다라 씨가 만들었어요?",
+              "learnerEnglish": "B: Oh, did you make it, Dara?",
+              "learnerTamil": "ஆ: ஆஹா, தாரா, நீங்களா செய்தீர்கள்?"
+            },
+            {
+              "korean": "가: 네, 제가 만들었어요. 김치찌개 맛이 어때요?",
+              "learnerEnglish": "A: Yes, I made it. How does the kimchi stew taste?",
+              "learnerTamil": "அ: ஆம், நான்தான் செய்தேன். கிம்ச்சி குழம்பின் சுவை எப்படி இருக்கிறது?"
+            },
+            {
+              "korean": "나: 조금 맵지만 아주 맛있어요.",
+              "learnerEnglish": "B: It is a little spicy, but very delicious.",
+              "learnerTamil": "ஆ: கொஞ்சம் காரமாக இருந்தாலும் மிகவும் சுவையாக இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "taste-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the provided expressions to practice speaking.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "김치찌개 · 드시다 · 맵다",
+                  "learnerEnglish": "kimchi stew · eat (honorific) · spicy",
+                  "learnerTamil": "கிம்ச்சி குழம்பு · உண்ணுங்கள் (மரியாதை) · காரம்"
+                },
+                {
+                  "korean": "레몬주스 · 마시다 · 시다",
+                  "learnerEnglish": "lemon juice · drink · sour",
+                  "learnerTamil": "எலுமிச்சைச் சாறு · குடி · புளிப்பு"
+                }
+              ],
+              "note": "The printed model dialogue is retained; the second set of speaking cues has no supplied response."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-b-p",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "ㅂ, ㅍ",
+            "sourceEnglish": "PRONUNCIATION · ㅂ, ㅍ",
+            "learnerTamil": "உச்சரிப்பு · ㅂ, ㅍ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 233,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅂ, ㅍ’은 초성에서는 서로 다르게 발음되는데 종성에서는 둘 다 파열되지 않은 [ㅂ]으로 발음된다.",
+              "sourceEnglish": "‘ㅂ, ㅍ’ are pronounced differently in the initial position but are both pronounced as the unreleased [ㅂ] when in the final position.",
+              "learnerTamil": "ㅂ மற்றும் ㅍ தொடக்க மெய்யாக வரும்போது வேறுபட்டு ஒலிக்கும்; இறுதி மெய்யாக வரும்போது இரண்டும் வெடிப்பொலி இல்லாத [ㅂ] ஒலியாக உச்சரிக்கப்படும்."
+            },
+            {
+              "korean": "(1) 바 : 파",
+              "learnerEnglish": "(1) 바 : 파 · printed pronunciation pair",
+              "learnerTamil": "(1) தொடக்க ஒலி ஒப்பீடு: 바 · 파."
+            },
+            {
+              "korean": "(2) 입 : 잎",
+              "learnerEnglish": "(2) 입 : 잎 · printed pronunciation pair",
+              "learnerTamil": "(2) இறுதி ஒலி ஒப்பீடு: 입 · 잎."
+            }
+          ],
+          "audio": {
+            "track": 119,
+            "status": "unavailable",
+            "note": "Track 119 is printed beside the pronunciation section on page 233, but no playable source recording was supplied or found in the repository."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 234,
+      "title": {
+        "korean": "어휘 2 · 재료 및 조리법",
+        "sourceEnglish": "VOCABULARY · Ingredients and Cooking Methods",
+        "learnerTamil": "சொற்களஞ்சியம் · பொருட்களும் சமையல் முறைகளும்"
+      },
+      "image": "/images/chapter-19/source-pages/page-234.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "meat-and-fish-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "고기&생선",
+            "sourceEnglish": "meat & fish",
+            "learnerTamil": "இறைச்சி மற்றும் மீன்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v015",
+            "ch19-v016",
+            "ch19-v017",
+            "ch19-v018"
+          ]
+        },
+        {
+          "id": "vegetable-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "채소",
+            "sourceEnglish": "vegetables",
+            "learnerTamil": "காய்கறிகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v019",
+            "ch19-v020",
+            "ch19-v021",
+            "ch19-v022"
+          ]
+        },
+        {
+          "id": "seasoning-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "양념",
+            "sourceEnglish": "seasonings",
+            "learnerTamil": "சுவையூட்டிகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v023",
+            "ch19-v024",
+            "ch19-v025",
+            "ch19-v026"
+          ]
+        },
+        {
+          "id": "cooking-method-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "조리법",
+            "sourceEnglish": "cooking method",
+            "learnerTamil": "சமையல் முறை"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v027",
+            "ch19-v028",
+            "ch19-v029",
+            "ch19-v030",
+            "ch19-v031",
+            "ch19-v032",
+            "ch19-v033",
+            "ch19-v034"
+          ]
+        },
+        {
+          "id": "cooking-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related cooking words · printed word strip",
+            "learnerTamil": "தொடர்புடைய சமையல் சொற்கள் · அச்சிடப்பட்ட சொல் வரிசை"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch19-v035",
+            "ch19-v036",
+            "ch19-v037",
+            "ch19-v038"
+          ]
+        },
+        {
+          "id": "cooking-method-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 234,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/practice/ingredient-methods.webp",
+            "alt": "Printed cooking-method illustrations and three food picture prompts beside blank sentence lines; no blanks are filled in.",
+            "width": 1331,
+            "height": 723
+          },
+          "examples": [
+            {
+              "korean": "[보기] 닭고기를 튀겨요.",
+              "learnerEnglish": "Example: Deep-fry chicken.",
+              "learnerTamil": "எடுத்துக்காட்டு: கோழியிறைச்சியை எண்ணெயில் பொரிக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "cooking-method-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "cooking-method-beef",
+                  "prompt": {
+                    "korean": "(1) ____________________ 볶아요.",
+                    "learnerTamil": "(1) ____________________ வதக்குங்கள்."
+                  }
+                },
+                {
+                  "id": "cooking-method-fish",
+                  "prompt": {
+                    "korean": "(2) 생선을 ____________________.",
+                    "learnerTamil": "(2) மீனை ____________________."
+                  }
+                },
+                {
+                  "id": "cooking-method-carrot",
+                  "prompt": {
+                    "korean": "(3) ____________________ 썰어요.",
+                    "learnerTamil": "(3) ____________________ நறுக்குங்கள்."
+                  }
+                }
+              ],
+              "note": "Picture cues in source order: beef, fish, and carrot. The printed answer lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 235,
+      "title": {
+        "korean": "문법 2 · -아/어서(순차)",
+        "sourceEnglish": "GRAMMAR · -아/어서 (sequence)",
+        "learnerTamil": "இலக்கணம் · -아/어서 (தொடர்ச்சி)"
+      },
+      "image": "/images/chapter-19/source-pages/page-235.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grammar-sequential-actions",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어서(순차)",
+            "learnerEnglish": "Sequential actions",
+            "learnerTamil": "தொடர்ச்சிச் செயல்கள்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 235,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어서’는 동사에 붙어 앞의 내용이 먼저 일어나고 뒤의 내용이 나중에 일어남을 나타낸다.",
+              "sourceEnglish": "‘-아/어서’ is attached to a verb to indicate that the first action happens and then the second action happens.",
+              "learnerTamil": "முதல் செயல் முதலில் நடந்து, அடுத்த செயல் பின்னர் நிகழ்வதைக் குறிக்க வினைச்சொல்லுடன் -아/어서 சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "Tip: ‘-아/어서’는 앞뒤 절에 있는 행위의 관련성이 밀접한 경우에 사용되고, ‘-고’는 관련성이 없는 경우에 사용된다.",
+              "sourceEnglish": "‘-아/어서’ is used when there is a close relationship between the actions in the preceding and following clauses, while ‘-고’ is used when there is no such relationship.",
+              "learnerTamil": "முன்னும் பின்னும் வரும் செயல்கள் நெருக்கமாகத் தொடர்புடையதாக இருந்தால் -아/어서 பயன்படும்; அத்தகைய தொடர்பு இல்லாதபோது -고 பயன்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "ㅏ, ㅗ → -아서 · 가다 → 가서",
+              "learnerEnglish": "With ㅏ or ㅗ: -아서 · 가다 → 가서",
+              "learnerTamil": "ㅏ அல்லது ㅗ உயிரொலியுடன்: -아서 · 가다 → 가서."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ, … → -어서 · 찍다 → 찍어서",
+              "learnerEnglish": "With other vowels: -어서 · 찍다 → 찍어서",
+              "learnerTamil": "மற்ற உயிரொலிகளுடன்: -어서 · 찍다 → 찍어서."
+            },
+            {
+              "korean": "하다 → -해서 · 도착하다 → 도착해서",
+              "learnerEnglish": "하다 verbs: -해서 · 도착하다 → 도착해서",
+              "learnerTamil": "하다 வினைச்சொற்கள்: -해서 · 도착하다 → 도착해서."
+            },
+            {
+              "korean": "집에 와서 쉬었어요.",
+              "learnerEnglish": "I came home and rested.",
+              "learnerTamil": "வீட்டிற்கு வந்து ஓய்வெடுத்தேன்."
+            },
+            {
+              "korean": "김밥을 만들어서 친구들하고 먹을 거예요.",
+              "learnerEnglish": "I will make kimbap and eat it with my friends.",
+              "learnerTamil": "கிம்பாப் செய்து நண்பர்களுடன் சாப்பிடுவேன்."
+            },
+            {
+              "korean": "가: 사무실은 어디에 있어요? 나: 2층으로 올라가서 오른쪽으로 가세요.",
+              "learnerEnglish": "A: Where is the office? B: Go up to the second floor and go to the right.",
+              "learnerTamil": "அ: அலுவலகம் எங்கே இருக்கிறது? ஆ: இரண்டாம் மாடிக்குச் சென்று வலப்புறம் செல்லுங்கள்."
+            },
+            {
+              "korean": "옷을 벗어서 옷장에 걸었어요.",
+              "learnerEnglish": "I took off my clothes and hung them in the closet.",
+              "learnerTamil": "உடையை கழற்றி அலமாரியில் தொங்கவிட்டேன்."
+            },
+            {
+              "korean": "다라 씨한테 전화하고 저녁을 먹었어요.",
+              "learnerEnglish": "I called Dara and ate dinner.",
+              "learnerTamil": "தாராவுக்கு தொலைபேசியில் பேசி இரவு உணவு சாப்பிட்டேன்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-19/practice/sequential-actions.webp",
+            "alt": "The printed -아/어서 exercises show three blank sentence-completion items and three picture-based speaking prompts.",
+            "width": 1331,
+            "height": 1020
+          },
+          "activities": [
+            {
+              "id": "sequential-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sequential-example",
+                  "prompt": {
+                    "korean": "[보기] 회사에 가다 → 일하다: 회사에 가서 일해요.",
+                    "learnerEnglish": "Example: Go to the company → work: I go to the company and work.",
+                    "learnerTamil": "எடுத்துக்காட்டு: நிறுவனத்திற்குச் செல் → வேலை செய்: நிறுவனத்திற்குச் சென்று வேலை செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "sequential-fruit",
+                  "prompt": {
+                    "korean": "(1) 과일을 사다 → 기숙사에서 먹다: ____________________ 기숙사에서 먹어요.",
+                    "learnerEnglish": "(1) Buy fruit → eat it at the dormitory: ____________________ and eat it at the dormitory.",
+                    "learnerTamil": "(1) பழம் வாங்கு → விடுதியில் சாப்பிடு: ____________________ விடுதியில் சாப்பிடுகிறேன்."
+                  }
+                },
+                {
+                  "id": "sequential-laundry",
+                  "prompt": {
+                    "korean": "(2) 빨래를 걷다 → 개다: ____________________ 개요.",
+                    "learnerEnglish": "(2) Take in the laundry → fold it: ____________________ and fold it.",
+                    "learnerTamil": "(2) காய்ந்த துணிகளை எடு → மடி: ____________________ மடிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "sequential-bus",
+                  "prompt": {
+                    "korean": "(3) 버스에서 내리다 → 집까지 걸어가다: ____________________ 집까지 걸어가요.",
+                    "learnerEnglish": "(3) Get off the bus → walk home: ____________________ and walk home.",
+                    "learnerTamil": "(3) பேருந்திலிருந்து இறங்கு → வீட்டிற்குச் நடந்து செல்: ____________________ வீட்டிற்குச் நடந்து செல்கிறேன்."
+                  }
+                }
+              ],
+              "note": "The three source answer blanks remain empty."
+            },
+            {
+              "id": "sequential-picture-dialogues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sequential-picture-stew",
+                  "prompt": {
+                    "korean": "(1) 찌개를 데우다",
+                    "learnerEnglish": "(1) Reheat stew",
+                    "learnerTamil": "(1) குழம்பை மீண்டும் சூடாக்கு"
+                  }
+                },
+                {
+                  "id": "sequential-picture-ramen",
+                  "prompt": {
+                    "korean": "(2) 라면을 끓이다",
+                    "learnerEnglish": "(2) Boil ramen",
+                    "learnerTamil": "(2) ராமெனை வேகவைத்து கொதிக்கவிடு"
+                  }
+                },
+                {
+                  "id": "sequential-picture-egg",
+                  "prompt": {
+                    "korean": "(3) 계란을 삶다",
+                    "learnerEnglish": "(3) Boil eggs",
+                    "learnerTamil": "(3) முட்டைகளை நீரில் வேகவிடு"
+                  }
+                }
+              ],
+              "note": "The source shows the three picture cues without completed dialogue responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 236,
+      "title": {
+        "korean": "대화 2 · 요리",
+        "sourceEnglish": "CONVERSATION · Cooking",
+        "learnerTamil": "உரையாடல் · சமையல்"
+      },
+      "image": "/images/chapter-19/source-pages/page-236.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "cooking-hobby-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "프엉 씨는 요리하는 것을 좋아해요?",
+            "learnerEnglish": "Phuong, do you like cooking?",
+            "learnerTamil": "ப்ருவோங், உங்களுக்குச் சமைப்பது பிடிக்குமா?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 236,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/conversation/tteokbokki.webp",
+            "alt": "A photograph of tteokbokki printed beside the conversation.",
+            "width": 1236,
+            "height": 540
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "프엉 씨는 요리하는 것을 좋아해요?",
+                  "sourceEnglish": "Phuong, do you like cooking?",
+                  "learnerTamil": "ப்ருவோங், உங்களுக்குச் சமைப்பது பிடிக்குமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "네, 요리하는 게 취미예요.",
+                  "sourceEnglish": "Yes, cooking is my hobby.",
+                  "learnerTamil": "ஆம், சமையல் செய்வது என் பொழுதுபோக்கு."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "무슨 음식을 잘 만들어요?",
+                  "sourceEnglish": "What food do you cook well?",
+                  "learnerTamil": "எந்த உணவை நன்றாகச் செய்வீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "저는 떡볶이를 잘 만들어요. 그래서 떡볶이를 자주 만들어서 먹어요.",
+                  "sourceEnglish": "I’m good at making tteokbokki. So, I often make and eat tteokbokki.",
+                  "learnerTamil": "நான் தொக்‌பொக்கியை நன்றாகச் செய்வேன். அதனால் அடிக்கடி செய்து சாப்பிடுவேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "떡볶이는 어떻게 만들어요?",
+                  "sourceEnglish": "How do you make tteokbokki?",
+                  "learnerTamil": "தொக்‌பொக்கியை எப்படிச் செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "떡에 채소하고 양념을 넣고 끓여요. 저는 떡볶이에 라면도 넣어요.",
+                  "sourceEnglish": "I put rice cakes, vegetables, and seasoning together and boil them. I also add ramen to my tteokbokki.",
+                  "learnerTamil": "அரிசி கேக்குடன் காய்கறிகளையும் சுவையூட்டிகளையும் சேர்த்துக் கொதிக்கவிடுவேன். தொக்‌பொக்கியில் ராமெனையும் சேர்ப்பேன்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 120,
+            "status": "unavailable",
+            "note": "Track 120 is printed on page 236, but no playable source recording was supplied or found in the repository."
+          }
+        },
+        {
+          "id": "cooking-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதில் சொல்லிப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 236,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "cooking-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 듣고 질문에 답해 보세요.",
+                "learnerEnglish": "Listen to the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைக் கேட்டு கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "phuong-hobby",
+                  "prompt": {
+                    "korean": "프엉 씨는 취미가 뭐예요?",
+                    "learnerEnglish": "What is Phuong’s hobby?",
+                    "learnerTamil": "ப்ருவோங்கின் பொழுதுபோக்கு என்ன?"
+                  }
+                },
+                {
+                  "id": "phuong-tteokbokki-method",
+                  "prompt": {
+                    "korean": "프엉 씨는 떡볶이를 어떻게 만들어요?",
+                    "learnerEnglish": "How does Phuong make tteokbokki?",
+                    "learnerTamil": "ப்ருவோங் தொக்‌பொக்கியை எப்படிச் செய்கிறார்?"
+                  }
+                }
+              ],
+              "note": "The two source comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "cooking-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 236,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/conversation/home-cooking.webp",
+            "alt": "A printed illustration of a woman cooking, shown beside the speaking prompts.",
+            "width": 334,
+            "height": 345
+          },
+          "examples": [
+            {
+              "korean": "가: 무슨 음식을 잘 만들어요?",
+              "learnerEnglish": "A: What food do you cook well?",
+              "learnerTamil": "அ: எந்த உணவை நன்றாகச் செய்வீர்கள்?"
+            },
+            {
+              "korean": "나: 저는 김치찌개를 잘 만들어요. 그래서 김치찌개를 자주 만들어서 먹어요.",
+              "learnerEnglish": "B: I make kimchi stew well. So, I often make and eat kimchi stew.",
+              "learnerTamil": "ஆ: நான் கிம்ச்சி குழம்பை நன்றாகச் செய்வேன். அதனால் அடிக்கடி செய்து சாப்பிடுவேன்."
+            },
+            {
+              "korean": "가: 김치찌개는 어떻게 만들어요?",
+              "learnerEnglish": "A: How do you make kimchi stew?",
+              "learnerTamil": "அ: கிம்ச்சி குழம்பை எப்படிச் செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "나: 김치에 고기를 넣고 끓여요.",
+              "learnerEnglish": "B: I add meat to kimchi and boil it.",
+              "learnerTamil": "ஆ: கிம்ச்சியில் இறைச்சியைச் சேர்த்துக் கொதிக்கவிடுவேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "cooking-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the provided expressions to practice speaking.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "김치찌개 · 만들다 · 김치에 고기를 넣다",
+                  "learnerEnglish": "kimchi stew · make · add meat to kimchi",
+                  "learnerTamil": "கிம்ச்சி குழம்பு · செய் · கிம்ச்சியில் இறைச்சி சேர்"
+                },
+                {
+                  "korean": "된장찌개 · 끓이다 · 된장에 채소를 넣다",
+                  "learnerEnglish": "doenjang stew · boil · add vegetables to doenjang",
+                  "learnerTamil": "தென்ஜாங் குழம்பு · கொதிக்கவிடு · தென்ஜாங்கில் காய்கறிகள் சேர்"
+                }
+              ],
+              "note": "The printed model conversation and two prompt sets are preserved; the second set has no supplied response."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-meat",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "여기 무슨 고기 들어갔어요?",
+            "learnerEnglish": "What kind of meat is in this?",
+            "learnerTamil": "இதில் என்ன இறைச்சி சேர்க்கப்பட்டுள்ளது?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 236,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "여기 무슨 고기 들어갔어요?",
+              "learnerEnglish": "What kind of meat is in this?",
+              "learnerTamil": "இதில் என்ன இறைச்சி சேர்க்கப்பட்டுள்ளது?"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "여기 무슨 고기 들어갔어요?",
+                  "sourceEnglish": "What kind of meat is in this?",
+                  "learnerTamil": "இதில் என்ன இறைச்சி சேர்க்கப்பட்டுள்ளது?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "아, 여기는 닭고기가 조금 들어갔어요.",
+                  "sourceEnglish": "Oh, there is some chicken in this.",
+                  "learnerTamil": "ஆ, இதில் கொஞ்சம் கோழியிறைச்சி சேர்க்கப்பட்டுள்ளது."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 121,
+            "status": "unavailable",
+            "note": "Track 121 is printed beside the useful expression on page 236, but no playable source recording was supplied or found in the repository."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 237,
+      "title": {
+        "korean": "문화와 정보 · 특별한 날 먹는 음식",
+        "sourceEnglish": "CULTURE & INFORMATION · Food for special occasions",
+        "learnerTamil": "கலாசாரமும் தகவலும் · சிறப்பு நாட்களில் உண்ணும் உணவுகள்"
+      },
+      "image": "/images/chapter-19/source-pages/page-237.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "food-for-special-occasions",
+          "kind": "culture",
+          "title": {
+            "korean": "특별한 날 먹는 음식",
+            "sourceEnglish": "Food for special occasions",
+            "learnerTamil": "சிறப்பு நாட்களில் உண்ணும் உணவுகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 237,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/culture/miyeokguk.webp",
+            "alt": "Seaweed soup (miyeokguk), the first of three source photographs accompanying the special-occasion foods reading.",
+            "width": 592,
+            "height": 396,
+            "caption": {
+              "korean": "미역국",
+              "learnerEnglish": "Seaweed soup",
+              "learnerTamil": "கடற்பாசி சூப்"
+            }
+          },
+          "paragraphs": [
+            {
+              "korean": "한국 사람들이 특별한 날에 먹는 음식에는 무엇이 있을까요? 미역국은 생일날 먹는 음식인데, 소고기나 멸치 등을 넣고 오래 끓여 만든 국물에 불린 미역을 넣고 끓인 국입니다. 미역국은 원래 어머니가 아기를 낳은 후에 먹는 음식입니다. 그래서 생일에 미역국을 먹는 것은 낳아 주신 어머니의 은혜를 기억하고 감사한다는 의미를 가지고 있습니다.",
+              "sourceEnglish": "What foods do Korean people eat on special occasions? Miyeokguk (seaweed soup) is a dish eaten on birthdays. It is made by simmering beef or anchovies in broth and then adding soaked seaweed. Miyeokguk is originally a dish that mothers eat after giving birth. Eating miyeokguk on one’s birthday is a way to remember and be thankful to the mother who gave birth.",
+              "learnerTamil": "கொரியர்கள் சிறப்பு நாட்களில் என்ன உணவுகளைச் சாப்பிடுகிறார்கள்? மியோகுக் (கடற்பாசி சூப்) பிறந்தநாளில் உண்ணப்படும் உணவு. மாட்டிறைச்சி அல்லது நெத்திலி போன்றவற்றை நீண்ட நேரம் குழம்பில் கொதிக்கவைத்து, ஊறவைத்த கடற்பாசியைச் சேர்த்துச் செய்கிறார்கள். குழந்தை பெற்ற பிறகு தாய்மார்கள் உண்ணும் உணவாகவும் மியோகுக் இருந்தது. பிறந்தநாளில் இதைச் சாப்பிடுவது, தம்மைப் பெற்ற தாயின் அருளை நினைவுகூர்ந்து நன்றி செலுத்துவதைக் குறிக்கிறது."
+            },
+            {
+              "korean": "삼계탕은 덥고 습한 여름 중 가장 더운 복날에 먹는 음식입니다. 삼계탕은 어린 닭에 인삼이나 찹쌀, 밤, 마늘과 같이 건강에 좋은 재료를 넣고 푹 끓인 음식입니다. 여름에 땀을 많이 흘려 기운이 없을 때 삼계탕을 먹으면 새 힘이 납니다.",
+              "sourceEnglish": "Samgyetang is a dish eaten on the hottest and most humid day of summer, called Boknal. It is a soup made by simmering a young chicken stuffed with ingredients like ginseng, glutinous rice, chestnuts, and garlic, which are all good for health. When feeling drained from sweating a lot in the summer, eating samgyetang restores your energy.",
+              "learnerTamil": "சம்க்யேதாங் என்பது வெப்பமும் ஈரப்பதமும் அதிகமான கோடைக்காலத்தின் மிக வெப்பமான போக்னால் நாளில் உண்ணப்படும் உணவு. இளம் கோழிக்குள் ஜின்செங், பசையரிசி, செஸ்ட்னட், பூண்டு போன்ற ஆரோக்கியமான பொருட்களை வைத்து நன்றாகக் கொதிக்கவைத்து இந்த சூப் தயாரிக்கப்படுகிறது. கோடையில் அதிகம் வியர்த்து சோர்வாக இருக்கும்போது சம்க்யேதாங் சாப்பிட்டால் புத்துணர்ச்சி கிடைக்கும்."
+            },
+            {
+              "korean": "떡국은 설날 아침에 온 가족이 둘러앉아 먹는 음식입니다. 떡국은 소고기, 멸치 등을 넣고 오래 끓여 만든 국물에 흰 떡을 넣고 끓인 다음 계란 지단이나 김, 파 등을 올려 먹는 음식입니다. 한국 사람들은 떡국을 먹으면서 새해의 시작을 기념하며 서로 덕담을 주고받습니다.",
+              "sourceEnglish": "Tteokguk is a dish that the whole family gathers to eat on the morning of Lunar New Year. It is made by boiling white rice cakes in a broth that has been simmered for a long time with ingredients such as beef or anchovies, and then topped with egg strips, seaweed, or green onions before eating. Koreans eat tteokguk to celebrate the start of the new year and exchange well-wishes with each other.",
+              "learnerTamil": "தொக்‌குக் என்பது சந்திரப் புத்தாண்டு காலையில் குடும்பத்தினர் அனைவரும் ஒன்றாக அமர்ந்து உண்ணும் உணவு. மாட்டிறைச்சி அல்லது நெத்திலி போன்றவற்றை நீண்ட நேரம் கொதிக்கவைத்த குழம்பில் வெள்ளை அரிசி கேக்குகளைச் சேர்த்து வேகவைத்து, முட்டைத் துண்டுகள், கடற்பாசி அல்லது வெங்காயத்தாளை மேலே தூவிச் சாப்பிடுகிறார்கள். புதிய ஆண்டின் தொடக்கத்தைக் கொண்டாடவும் ஒருவருக்கொருவர் நல்லாசி கூறவும் கொரியர்கள் தொக்‌குக் சாப்பிடுகிறார்கள்."
+            }
+          ]
+        },
+        {
+          "id": "cooking-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 237,
+            "verification": "verified",
+            "note": "The three printed self-assessment checkboxes are left unmarked."
+          },
+          "paragraphs": [
+            {
+              "korean": "음식의 맛을 말할 수 있다.",
+              "sourceEnglish": "I can talk about the taste of food.",
+              "learnerTamil": "உணவின் சுவையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "음식 재료와 조리법을 말할 수 있다.",
+              "sourceEnglish": "I can talk about ingredients and cooking methods.",
+              "learnerTamil": "உணவுப் பொருட்களையும் சமையல் முறைகளையும் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "어떤 행동을 해 보라고 권유할 수 있다.",
+              "sourceEnglish": "I can recommend someone to try something.",
+              "learnerTamil": "ஏதாவது ஒன்றை முயற்சி செய்து பார்க்கும்படி மற்றவருக்குப் பரிந்துரைக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 238,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-19/source-pages/page-238.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-cooking-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 238,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-19/reading/carrot-picture-choices.webp",
+            "alt": "Four unmarked numbered picture choices for the printed sentence about slicing a carrot.",
+            "width": 1301,
+            "height": 574
+          },
+          "activities": [
+            {
+              "id": "reading-picture-identification",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Choose the picture related to the following statement.",
+                "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-carrot-picture",
+                  "prompt": {
+                    "korean": "당근을 썰고 있습니다.",
+                    "learnerEnglish": "Someone is slicing a carrot.",
+                    "learnerTamil": "ஒருவர் கேரட்டைத் துண்டுகளாக நறுக்கிக் கொண்டிருக்கிறார்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "그림 1",
+                        "learnerEnglish": "Picture 1",
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "그림 2",
+                        "learnerEnglish": "Picture 2",
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "그림 3",
+                        "learnerEnglish": "Picture 3",
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "그림 4",
+                        "learnerEnglish": "Picture 4",
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four source picture choices are shown without a selected option."
+            },
+            {
+              "id": "reading-related-word-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "Which word is related to the following word?",
+                "learnerTamil": "கீழுள்ள சொல்லுடன் தொடர்புடையது எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-related-word",
+                  "prompt": {
+                    "korean": "삶다",
+                    "learnerEnglish": "to boil (in water)",
+                    "learnerTamil": "நீரில் வேகவிடு"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "여행",
+                        "learnerEnglish": "travel",
+                        "learnerTamil": "பயணம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "요리",
+                        "learnerEnglish": "cooking",
+                        "learnerTamil": "சமையல்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "운동",
+                        "learnerEnglish": "exercise",
+                        "learnerTamil": "உடற்பயிற்சி"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "취미",
+                        "learnerEnglish": "hobby",
+                        "learnerTamil": "பொழுதுபோக்கு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed choices remain unmarked."
+            },
+            {
+              "id": "reading-opposite-word-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 단어의 반대말은 무엇입니까?",
+                "learnerEnglish": "What is the opposite of the following word?",
+                "learnerTamil": "கீழுள்ள சொல்லின் எதிர்ச்சொல் எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-opposite-word",
+                  "prompt": {
+                    "korean": "짜다",
+                    "learnerEnglish": "to be salty",
+                    "learnerTamil": "உப்பாக இரு"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "덥다",
+                        "learnerEnglish": "to be hot",
+                        "learnerTamil": "சூடாக இரு"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "쉽다",
+                        "learnerEnglish": "to be easy",
+                        "learnerTamil": "எளிதாக இரு"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "차갑다",
+                        "learnerEnglish": "to be cold",
+                        "learnerTamil": "குளிராக இரு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "싱겁다",
+                        "learnerEnglish": "to be bland",
+                        "learnerTamil": "சுவை குறைவாக இரு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed choices remain unmarked."
+            },
+            {
+              "id": "reading-grammar-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "밑줄 친 부분이 맞는 것을 고르십시오.",
+                "learnerEnglish": "Choose the sentence with the correctly underlined part.",
+                "learnerTamil": "கீழ்க்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-correct-underlined-form",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "Question 4",
+                    "learnerTamil": "கேள்வி 4"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "불고기를 만들어서 먹었어요.",
+                        "learnerEnglish": "I made bulgogi and ate it.",
+                        "learnerTamil": "புல்கோகி செய்து சாப்பிட்டேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "편지를 써서 친구에게 줬어요.",
+                        "learnerEnglish": "I wrote a letter and gave it to a friend.",
+                        "learnerTamil": "கடிதம் எழுதி நண்பருக்குக் கொடுத்தேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아침에 일어났어서 운동했어요.",
+                        "learnerEnglish": "I woke up in the morning and exercised.",
+                        "learnerTamil": "காலையில் எழுந்து உடற்பயிற்சி செய்தேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "고향에 가서 부모님을 만났어요.",
+                        "learnerEnglish": "I went to my hometown and met my parents.",
+                        "learnerTamil": "சொந்த ஊருக்குச் சென்று பெற்றோரைச் சந்தித்தேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed sentences are preserved; no answer is selected.",
+              "illustration": {
+                "src": "/images/chapter-19/reading/underlined-sentences.webp",
+                "alt": "Printed question 4 excerpt from page 238 showing all four underlined sentence choices, with no response marked.",
+                "width": 1278,
+                "height": 218,
+                "caption": {
+                  "learnerEnglish": "The source crop preserves the printed underlines.",
+                  "learnerTamil": "அச்சிடப்பட்ட அடிக்கோடுகளை இந்த மூலப் பகுதி பாதுகாக்கிறது."
+                }
+              }
+            },
+            {
+              "id": "reading-samgyetang-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                "learnerTamil": "உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-samgyetang",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "Question 5",
+                    "learnerTamil": "கேள்வி 5"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "삼계탕은 한국 사람들이 여름에 먹는 시원한 음식입니다.",
+                        "learnerEnglish": "Samgyetang is a refreshing food Koreans eat in summer.",
+                        "learnerTamil": "சம்க்யேதாங் என்பது கொரியர்கள் கோடையில் உண்ணும் குளிர்ச்சியான உணவு."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "한국 사람들은 삼계탕을 먹으면 기운이 난다고 생각합니다.",
+                        "learnerEnglish": "Koreans think eating samgyetang restores their energy.",
+                        "learnerTamil": "சம்க்யேதாங் சாப்பிட்டால் புத்துணர்ச்சி கிடைக்கும் என்று கொரியர்கள் நினைக்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "삼계탕은 닭과 몸에 좋은 재료를 볶아서 만드는 음식입니다.",
+                        "learnerEnglish": "Samgyetang is made by stir-frying chicken and healthy ingredients.",
+                        "learnerTamil": "சம்க்யேதாங் கோழியையும் ஆரோக்கியமான பொருட்களையும் வதக்கிச் செய்யப்படும் உணவு."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "한국 사람들은 여름 중 가장 시원한 날에 삼계탕을 먹습니다.",
+                        "learnerEnglish": "Koreans eat samgyetang on the coolest day of summer.",
+                        "learnerTamil": "கோடைக்காலத்தின் மிகக் குளிரான நாளில் கொரியர்கள் சம்க்யேதாங் சாப்பிடுகிறார்கள்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국 사람들은 여름 중 가장 더운 복날에 삼계탕을 먹습니다. 삼계탕은 닭과 함께 건강에 좋은 재료인 인삼, 찹쌀, 밤, 마늘 등을 넣고 푹 끓인 음식입니다. 여름에 땀을 많이 흘려 기운이 없을 때 뜨거운 삼계탕을 먹으면 힘이 납니다.",
+                      "learnerEnglish": "Koreans eat samgyetang on Boknal, the hottest days of summer. It is simmered with chicken and healthy ingredients such as ginseng, glutinous rice, chestnuts, and garlic. Eating hot samgyetang restores energy after sweating a lot in summer.",
+                      "learnerTamil": "கோடைக்காலத்தின் மிக வெப்பமான போக்னால் நாளில் கொரியர்கள் சம்க்யேதாங் சாப்பிடுகிறார்கள். கோழியுடன் ஜின்செங், பசையரிசி, செஸ்ட்னட், பூண்டு போன்ற ஆரோக்கியமான பொருட்களைச் சேர்த்து நன்றாகக் கொதிக்கவைக்கும் உணவு இது. கோடையில் அதிகம் வியர்த்து சோர்வாக இருக்கும்போது சூடான சம்க்யேதாங் சாப்பிட்டால் சக்தி கிடைக்கும்."
+                    }
+                  ]
+                }
+              ],
+              "note": "The passage and four options are transcribed without marking an answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 239,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-19/source-pages/page-239.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-cooking-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 239,
+            "verification": "verified",
+            "note": "Only the printed five-item listening script is transcribed; no missing audio dialogue is reconstructed."
+          },
+          "audio": {
+            "track": 122,
+            "status": "unavailable",
+            "note": "Track 122 is printed on page 239. The page includes a printed script, but no playable source recording was supplied or found in the repository."
+          },
+          "paragraphs": [
+            {
+              "korean": "듣기지문",
+              "learnerEnglish": "Printed listening script",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+            }
+          ],
+          "activities": [
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[1–2] Listen and choose the answer that fits each question.",
+                "learnerTamil": "[1–2] கேட்டு ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-kimchi-stew",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 김치찌개를 주세요.",
+                        "learnerEnglish": "Yes, please give me kimchi stew.",
+                        "learnerTamil": "ஆம், கிம்ச்சி குழம்பைக் கொடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 김치찌개가 싱거워요.",
+                        "learnerEnglish": "Yes, the kimchi stew is bland.",
+                        "learnerTamil": "ஆம், கிம்ச்சி குழம்பில் சுவை குறைவாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 김치찌개가 없어요.",
+                        "learnerEnglish": "No, there is no kimchi stew.",
+                        "learnerTamil": "இல்லை, கிம்ச்சி குழம்பு இல்லை."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 김치찌개를 안 끓여요.",
+                        "learnerEnglish": "No, I do not boil kimchi stew.",
+                        "learnerTamil": "இல்லை, நான் கிம்ச்சி குழம்பைக் கொதிக்கவைப்பதில்லை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-cooking-hobby",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 제가 만들었어요.",
+                        "learnerEnglish": "Yes, I made it.",
+                        "learnerTamil": "ஆம், நான்தான் செய்தேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 제 취미는 요리예요.",
+                        "learnerEnglish": "Yes, my hobby is cooking.",
+                        "learnerTamil": "ஆம், சமையல் செய்வது என் பொழுதுபோக்கு."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 요리 교실에서 배웠어요.",
+                        "learnerEnglish": "No, I learned at a cooking class.",
+                        "learnerTamil": "இல்லை, சமையல் வகுப்பில் கற்றுக்கொண்டேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 저는 한국 요리를 좋아해요.",
+                        "learnerEnglish": "No, I like Korean cooking.",
+                        "learnerTamil": "இல்லை, எனக்குக் கொரிய சமையல் பிடிக்கும்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All printed choices remain unmarked."
+            },
+            {
+              "id": "listening-following-statement",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Listen and choose the most appropriate following statement.",
+                "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகப் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-tteokbokki-follow-up",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "조금 맵지만 맛있어요.",
+                        "learnerEnglish": "It is a little spicy but delicious.",
+                        "learnerTamil": "கொஞ்சம் காரமாக இருந்தாலும் சுவையாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "떡볶이는 2인분이에요.",
+                        "learnerEnglish": "The tteokbokki is for two servings.",
+                        "learnerTamil": "தொக்‌பொக்கி இரண்டு பேருக்கான அளவு."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "채소하고 양념을 넣고 끓이세요.",
+                        "learnerEnglish": "Add vegetables and seasoning and boil them.",
+                        "learnerTamil": "காய்கறிகளையும் சுவையூட்டிகளையும் சேர்த்துக் கொதிக்கவிடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "떡볶이를 자주 만들어서 먹어요.",
+                        "learnerEnglish": "I often make and eat tteokbokki.",
+                        "learnerTamil": "தொக்‌பொக்கியை அடிக்கடி செய்து சாப்பிடுகிறேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed choices remain unmarked."
+            },
+            {
+              "id": "listening-conversation-topics",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerEnglish": "[4–5] What are the two people talking about?",
+                "learnerTamil": "[4–5] இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic-stew",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "식당 위치",
+                        "learnerEnglish": "restaurant location",
+                        "learnerTamil": "உணவகத்தின் இடம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "요리 재료",
+                        "learnerEnglish": "cooking ingredients",
+                        "learnerTamil": "சமையல் பொருட்கள்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "식사 장소",
+                        "learnerEnglish": "place to eat",
+                        "learnerTamil": "சாப்பிடும் இடம்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "음식의 맛",
+                        "learnerEnglish": "taste of food",
+                        "learnerTamil": "உணவின் சுவை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-topic-bulgogi",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "재료",
+                        "learnerEnglish": "ingredients",
+                        "learnerTamil": "பொருட்கள்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "가격",
+                        "learnerEnglish": "price",
+                        "learnerTamil": "விலை"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "건강",
+                        "learnerEnglish": "health",
+                        "learnerTamil": "ஆரோக்கியம்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "쇼핑",
+                        "learnerEnglish": "shopping",
+                        "learnerTamil": "கடைத்தெரு / வாங்குதல்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The choices for both questions remain unmarked."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "1. 남: 지금 김치찌개를 끓여요?",
+              "learnerEnglish": "1. Man: Are you boiling kimchi stew now?",
+              "learnerTamil": "1. ஆண்: இப்போது கிம்ச்சி குழம்பைக் கொதிக்கவைக்கிறீர்களா?"
+            },
+            {
+              "korean": "2. 남: 요리하는 것을 좋아해요?",
+              "learnerEnglish": "2. Man: Do you like cooking?",
+              "learnerTamil": "2. ஆண்: உங்களுக்குச் சமைப்பது பிடிக்குமா?"
+            },
+            {
+              "korean": "3. 여: 떡볶이가 어때요?",
+              "learnerEnglish": "3. Woman: How is the tteokbokki?",
+              "learnerTamil": "3. பெண்: தொக்‌பொக்கி எப்படி இருக்கிறது?"
+            },
+            {
+              "korean": "4. 남: 찌개 맛이 어때요? 여: 조금 싱거워요.",
+              "learnerEnglish": "4. Man: How does the stew taste? Woman: It is a little bland.",
+              "learnerTamil": "4. ஆண்: குழம்பின் சுவை எப்படி? பெண்: கொஞ்சம் சுவை குறைவாக இருக்கிறது."
+            },
+            {
+              "korean": "5. 남: 불고기를 만들려면 어떤 고기를 사야 해요? 여: 소고기, 돼지고기 모두 괜찮아요.",
+              "learnerEnglish": "5. Man: What meat should I buy to make bulgogi? Woman: Beef or pork is fine.",
+              "learnerTamil": "5. ஆண்: புல்கோகி செய்ய என்ன இறைச்சி வாங்க வேண்டும்? பெண்: மாட்டிறைச்சி அல்லது பன்றியிறைச்சி இரண்டுமே பரவாயில்லை."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

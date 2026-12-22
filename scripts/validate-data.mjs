@@ -1256,6 +1256,45 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 21) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 250 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 21 Book section must preserve printed pages 250–259 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 21 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 21 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-21/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 21 source scans must use the verified page-250–259 WebP sequence.`);
+    }
+    const chapter21BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter21BlockKinds.has(kind)) errors.push(`${file}: Chapter 21 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([128, 129, 130, 131, 132])) {
+      errors.push(`${file}: Chapter 21 must record unavailable source tracks 128–132 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 46) errors.push(`${file}: Chapter 21 Book section must reference all 46 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![251, 254].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 21 vocabulary ${item.id} needs its printed English gloss and source page 251 or 254.`);
+        }
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-(으)면", "-지 마세요"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 21 must include the source grammar pattern ${pattern}.`);
+      }
+      const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 250 + index);
+      if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+        errors.push(`${file}: Chapter 21 source review must list printed pages 250–259 in order.`);
+      }
+    }
+  }
   if (expectedNumber === 17) {
     const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 210 + index);
     const actualPrintedPages = book.pages.map((page) => page.printedPage);

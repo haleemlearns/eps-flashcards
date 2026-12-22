@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowRight, Check, Heart, HelpCircle, Repeat2, RotateCw, Shuffle, Sparkles, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, Heart, HelpCircle, Repeat2, RotateCw, Shuffle, Sparkles, Volume2 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useLearningProgress, type ReviewRating } from "@/components/progress-provider";
 import { ClayBadge, ClayCard, VocabularyImage } from "@/components/ui-kit";
@@ -30,6 +30,7 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
   const [order, setOrder] = useState<string[]>(originalOrder);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [imageVisible, setImageVisible] = useState(true);
   const speed = speech.defaultSpeed;
 
   // Resolve the whole card by stable ID so its Korean, meanings, and image stay paired.
@@ -122,6 +123,17 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
             </select>
           </label>
           <button type="button" className="study-tool-button" onClick={randomize}><Shuffle size={15} /> Shuffle</button>
+          <button
+            type="button"
+            className="study-tool-button study-image-toggle"
+            onClick={() => setImageVisible((visible) => !visible)}
+            aria-label="Toggle flashcard image visibility"
+            aria-pressed={imageVisible}
+            title={imageVisible ? "Hide flashcard image" : "Show flashcard image"}
+          >
+            {imageVisible ? <EyeOff size={15} /> : <Eye size={15} />}
+            {imageVisible ? "Hide image" : "Show image"}
+          </button>
         </div>
       </div>
 
@@ -143,7 +155,11 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
                   <span className="card-chapter-label">CH. {String(current.chapter).padStart(2, "0")}</span>
                 </div>
               </div>
-              <div className="flashcard-image-wrap"><VocabularyImage src={current.image} alt={`${current.englishMeaning} illustration`} className="flashcard-image" /></div>
+              <div className={`flashcard-image-wrap${imageVisible ? "" : " is-image-hidden"}`} aria-hidden={!imageVisible}>
+                {imageVisible
+                  ? <VocabularyImage src={current.image} alt={`${current.englishMeaning} illustration`} className="flashcard-image" />
+                  : <div className="flashcard-image-hidden" aria-hidden="true"><EyeOff size={19} /><span>Image hidden</span></div>}
+              </div>
               <div className="flashcard-korean-row">
                 <div><h3 lang="ko">{current.korean}</h3><span className="flashcard-romanization">{current.romanization}</span></div>
                 <KoreanAudioButton text={current.korean} label={`Listen to ${current.korean}`} speed={speed} className="flashcard-audio" />

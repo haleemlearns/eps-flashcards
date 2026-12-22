@@ -1,0 +1,1270 @@
+{
+  "chapter": 37,
+  "slug": "chapter-37",
+  "title": "기계 가공",
+  "englishTitle": "Machine Processing",
+  "description": "Talk about operating machines and ask and answer questions about tools and tasks using -아도/어도 and -자고 하다.",
+  "heroImage": "/images/chapter-37/hero-machine-processing.webp",
+  "categoryDescriptions": {
+    "Operating Machines": "Seventeen illustrated operating-machine terms printed on page 77.",
+    "Operating Machines Related Words": "Eight related terms printed in the page 77 blue strip.",
+    "Tools and their Uses": "Fifteen illustrated tools and machining actions printed on page 80.",
+    "Tools and their Uses Related Words": "Five related terms printed in the page 80 blue strip."
+  },
+  "practicePattern": {
+    "korean": "전원을 켜도 기계가 작동하지 않아요.",
+    "romanization": "Jeonwoneul kyeodo gigega jakdonghaji anayo.",
+    "tamilMeaning": "மின்சாரத்தை இயக்கினாலும் இயந்திரம் இயங்கவில்லை.",
+    "englishMeaning": "The machine does not work even if I turn on the power.",
+    "note": "Korean opening speech bubbles on printed page 76; romanization, Tamil, and English are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "even-if-ado-eodo",
+      "koreanPattern": "-아도/어도",
+      "tamilTitle": "எதிர்பார்ப்புக்கு மாறான விளைவைச் சொல்லும் -아도/어도",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் -아도/어도 சேர்த்து, முந்தைய கருத்திலிருந்து எதிர்பார்க்கப்படும் விளைவுக்கு மாறான நிலையைச் சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிருடன் முடியும் வேர்கள்",
+          "formula": "ㅏ·ㅗ → -아도 · 자다 → 자도",
+          "explanationTamil": "வினை அல்லது பெயரடை வேர் ㅏ அல்லது ㅗ உயிரில் முடிந்தால் -아도 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பிற உயிரெழுத்துகள்",
+          "formula": "பிற உயிர்கள் → -어도 · 쉬다 → 쉬어도",
+          "explanationTamil": "மற்ற உயிரெழுத்துகளில் முடியும் வேர்களுக்கு -어도 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்கள்",
+          "formula": "하다 → -해도 · 일하다 → 일해도",
+          "explanationTamil": "하다 வினைச்சொற்களில் 하다 பகுதி 해도 என மாறுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "잔업 후에는 늦잠을 자도 피곤해요.",
+          "romanization": "Janeop hueneun neutjameul jado pigonhaeyo.",
+          "tamilMeaning": "கூடுதல் வேலையின் பிறகு தாமதமாக எழுந்தாலும் சோர்வாக இருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 78
+        },
+        {
+          "korean": "버튼을 눌러도 작동하지 않아서 수리를 맡겼습니다.",
+          "romanization": "Beoteuneul nulleodo jakdonghaji anaseo surireul matgyeotseumnida.",
+          "tamilMeaning": "பொத்தானை அழுத்தினாலும் இயங்காததால் பழுதுபார்க்க ஒப்படைத்தேன்.",
+          "source": "textbook",
+          "sourcePage": 78
+        },
+        {
+          "korean": "작업이 끝나면 피곤해도 작업장 정리를 해야 해요.",
+          "romanization": "Jageobi kkeunnamyeon pigonhaedo jageopjang jeongrireul haeya haeyo.",
+          "tamilMeaning": "வேலை முடிந்ததும் சோர்வாக இருந்தாலும் வேலைப்பகுதியை ஒழுங்குபடுத்த வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 78
+        }
+      ],
+      "tipTamil": "-아도/어도 வினைச்சொற்களுடனும் பெயரடைகளுடனும் பயன்படுகிறது; எதிர்பார்ப்புக்கு மாறான விளைவை இணைக்கிறது.",
+      "sourcePages": [
+        78
+      ]
+    },
+    {
+      "id": "reported-suggestion-jago-hada",
+      "koreanPattern": "-자고 하다",
+      "tamilTitle": "பிறர் ஒன்றாகச் செய்ய முன்மொழிந்ததைத் தெரிவிக்கும் -자고 하다",
+      "beginnerSummaryTamil": "வேறொருவர் ஒன்றாகச் செய்ய முன்மொழிந்த செயலைப் பிறரிடம் தெரிவிக்க, வினைச்சொல் வேருடன் -자고 하다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ஒன்றாகச் செய்யும் முன்மொழிவைத் தெரிவிப்பது",
+          "formula": "동사 어간 + -자고 하다 · 하다 → 하자고 하다",
+          "explanationTamil": "மற்றொருவர் ‘செய்வோம்’ என்று கூறிய முன்மொழிவைச் சொல்ல வினைச்சொல்லுடன் -자고 하다 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "민민아웅 씨가 오늘 저녁에 같이 퇴근하자고 했어요.",
+          "romanization": "Minminaung ssiga oneul jeonyeoge gachi toegeunhajago haesseoyo.",
+          "tamilMeaning": "இன்று மாலை ஒன்றாக வேலை முடித்து வீட்டிற்குச் செல்லலாம் என்று மின் மின் ஆங் கூறினார்.",
+          "source": "textbook",
+          "sourcePage": 81
+        },
+        {
+          "korean": "프엉 씨가 오전에 작업이 끝나면 같이 점심을 먹자고 했어요.",
+          "romanization": "Peuong ssiga jeoneone jageobi kkeunnamyeon gachi jeomsimeul meokjago haesseoyo.",
+          "tamilMeaning": "காலையில் வேலை முடிந்ததும் ஒன்றாக மதிய உணவு சாப்பிடலாம் என்று புவாங் கூறினார்.",
+          "source": "textbook",
+          "sourcePage": 81
+        },
+        {
+          "korean": "반장님께서 다음 주에 회식을 하자고 하셨어요.",
+          "romanization": "Banjangnimkkeseo daeum jue hoesigeul hajago hasyeosseoyo.",
+          "tamilMeaning": "அடுத்த வாரம் குழுவாக உணவருந்தலாம் என்று மேற்பார்வையாளர் கூறினார்.",
+          "source": "textbook",
+          "sourcePage": 81
+        }
+      ],
+      "tipTamil": "முன்மொழிவின் உள்ளடக்கத்தில் வினைச்சொல் மட்டும் வருகிறது; அதைச் சொன்ன நபர் வாக்கியத்தில் தெரிவிக்கப்படுகிறார்.",
+      "sourcePages": [
+        81
+      ]
+    }
+  ],
+  "source": {
+    "file": "37.pdf (user-provided source)",
+    "pages": "Printed pages 76–85",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 76–85. The opener and objectives, all four vocabulary groups and their exercises, both grammar lessons and exercises, both conversations and speaking prompts, pronunciation rule and six examples, useful expression, Korea’s Home Appliances article and graph, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the source-book sidecar. Source-page scans and source-derived WebP illustrations are local. Printed English is kept separate from supplementary Tamil translations, romanization, and guided-practice examples.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "limitations": [
+      "Tracks 208, 209, 210, 211, and 212 are printed in the supplied pages. No playable recordings were supplied or found in the repository media assets or user-upload directory, so each is marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. All workbook blanks, matching tasks, reading and listening choices, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are filled.",
+      "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Operating Machines",
+    "Operating Machines Related Words",
+    "Tools and their Uses",
+    "Tools and their Uses Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch37-v001",
+      "chapter": 37,
+      "korean": "작동하다",
+      "romanization": "jakdonghada",
+      "tamilMeaning": "இயக்குதல்; செயல்படுதல்.",
+      "englishMeaning": "to operate",
+      "sourceEnglish": "to operate",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새로 설치한 기계가 잘 작동해요.",
+        "romanization": "Saero seolchihan gigega jal jakdonghaeyo.",
+        "tamilMeaning": "புதிதாக நிறுவிய இயந்திரம் நன்றாக இயங்குகிறது.",
+        "englishMeaning": "The newly installed machine operates well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v002",
+      "chapter": 37,
+      "korean": "멈추다",
+      "romanization": "meomchuda",
+      "tamilMeaning": "நிறுத்துதல்.",
+      "englishMeaning": "to stop",
+      "sourceEnglish": "to stop",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계를 멈추고 작업을 확인해요.",
+        "romanization": "Gigyereul meomchugo jageobeul hwaginhaeyo.",
+        "tamilMeaning": "இயந்திரத்தை நிறுத்திவிட்டு வேலையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Stop the machine and check the work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v003",
+      "chapter": 37,
+      "korean": "전원을 켜다",
+      "romanization": "jeonwoneul kyeoda",
+      "tamilMeaning": "மின்சாரத்தை இயக்குதல்.",
+      "englishMeaning": "to turn on the power",
+      "sourceEnglish": "to turn on the power",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전원을 켜고 버튼을 눌러요.",
+        "romanization": "Jeonwoneul kyeogo beoteuneul nulleoyo.",
+        "tamilMeaning": "மின்சாரத்தை இயக்கி பொத்தானை அழுத்துகிறோம்.",
+        "englishMeaning": "Turn on the power and press the button.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v004",
+      "chapter": 37,
+      "korean": "전원을 끄다",
+      "romanization": "jeonwoneul kkeuda",
+      "tamilMeaning": "மின்சாரத்தை அணைத்தல்.",
+      "englishMeaning": "to turn off the power",
+      "sourceEnglish": "to turn off the power",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업을 마친 후 전원을 꺼요.",
+        "romanization": "Jageobeul machin hu jeonwoneul kkeoyo.",
+        "tamilMeaning": "வேலை முடிந்த பிறகு மின்சாரத்தை அணைக்கிறோம்.",
+        "englishMeaning": "Turn off the power after finishing the work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v005",
+      "chapter": 37,
+      "korean": "스위치를 올리다",
+      "romanization": "seuwichireul ollida",
+      "tamilMeaning": "சுவிட்சை மேலே உயர்த்துதல்.",
+      "englishMeaning": "to turn on the switch",
+      "sourceEnglish": "to turn on the switch",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계를 작동하려면 스위치를 올려요.",
+        "romanization": "Gigyereul jakdongharyeomyeon seuwichireul ollyeoyo.",
+        "tamilMeaning": "இயந்திரத்தை இயக்க சுவிட்சை மேலே உயர்த்துகிறோம்.",
+        "englishMeaning": "Turn up the switch to operate the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v006",
+      "chapter": 37,
+      "korean": "스위치를 내리다",
+      "romanization": "seuwichireul naerida",
+      "tamilMeaning": "சுவிட்சைக் கீழிறக்குதல்.",
+      "englishMeaning": "to turn off the switch",
+      "sourceEnglish": "to turn off the switch",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정비가 끝나면 스위치를 내려요.",
+        "romanization": "Jeongbiga kkeunnamyeon seuwichireul naeryeoyo.",
+        "tamilMeaning": "பராமரிப்பு முடிந்ததும் சுவிட்சைக் கீழிறக்குகிறோம்.",
+        "englishMeaning": "Turn down the switch when maintenance is finished.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v007",
+      "chapter": 37,
+      "korean": "레버를 당기다",
+      "romanization": "rebeoreul danggida",
+      "tamilMeaning": "நெம்புகோலை இழுத்தல்.",
+      "englishMeaning": "to pull the lever",
+      "sourceEnglish": "to pull the lever",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비상시에는 레버를 당기세요.",
+        "romanization": "Bisangsieneun rebeoreul danggiseyo.",
+        "tamilMeaning": "அவசரநிலையில் நெம்புகோலை இழுக்கவும்.",
+        "englishMeaning": "Pull the lever in an emergency.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v008",
+      "chapter": 37,
+      "korean": "레버를 밀다",
+      "romanization": "rebeoreul milda",
+      "tamilMeaning": "நெம்புகோலைத் தள்ளுதல்.",
+      "englishMeaning": "to push the lever",
+      "sourceEnglish": "to push the lever",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "레버를 밀어서 기계를 움직여요.",
+        "romanization": "Rebeoreul mireoseo gigyereul umjigyeoyo.",
+        "tamilMeaning": "நெம்புகோலைத் தள்ளி இயந்திரத்தை நகர்த்துகிறோம்.",
+        "englishMeaning": "Push the lever to move the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v009",
+      "chapter": 37,
+      "korean": "부품을 장착하다/끼우다",
+      "romanization": "bupumeul jangchakhada/kkiuda",
+      "tamilMeaning": "பாகத்தைப் பொருத்துதல்; உள்ளிடுதல்.",
+      "englishMeaning": "to install/insert a part",
+      "sourceEnglish": "to install/insert a part",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "드릴에 새 부품을 장착해요.",
+        "romanization": "Deurire sae bupumeul jangchakaeyo.",
+        "tamilMeaning": "துளையிடும் கருவியில் புதிய பாகத்தைப் பொருத்துகிறோம்.",
+        "englishMeaning": "Install a new part in the drill.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v010",
+      "chapter": 37,
+      "korean": "부품을 해체하다/빼다",
+      "romanization": "bupumeul haechehada/ppaeda",
+      "tamilMeaning": "பாகத்தைப் பிரித்தல்; வெளியே எடுத்தல்.",
+      "englishMeaning": "to disassemble/remove a part",
+      "sourceEnglish": "to disassemble/remove a part",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고장 난 부품을 해체해서 교체해요.",
+        "romanization": "Gojang nan bupumeul haechehaeseo gyochehaeyo.",
+        "tamilMeaning": "பழுதான பாகத்தைப் பிரித்து மாற்றுகிறோம்.",
+        "englishMeaning": "Disassemble and replace the broken part.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v011",
+      "chapter": 37,
+      "korean": "(버튼을) 누르다",
+      "romanization": "(beoteuneul) nureuda",
+      "tamilMeaning": "(பொத்தானை) அழுத்துதல்.",
+      "englishMeaning": "to press (a button)",
+      "sourceEnglish": "to press (a button)",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시작 버튼을 눌러요.",
+        "romanization": "Sijak beoteuneul nulleoyo.",
+        "tamilMeaning": "தொடக்கப் பொத்தானை அழுத்துகிறோம்.",
+        "englishMeaning": "Press the start button.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v012",
+      "chapter": 37,
+      "korean": "(핸들을) 돌리다",
+      "romanization": "(haendeureul) dollida",
+      "tamilMeaning": "(கைப்பிடியை) திருப்புதல்.",
+      "englishMeaning": "to turn (a handle)",
+      "sourceEnglish": "to turn (a handle)",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "핸들을 천천히 돌리세요.",
+        "romanization": "Haendeureul cheoncheonhi dolliseyo.",
+        "tamilMeaning": "கைப்பிடியை மெதுவாகத் திருப்புங்கள்.",
+        "englishMeaning": "Turn the handle slowly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v013",
+      "chapter": 37,
+      "korean": "좌",
+      "romanization": "jwa",
+      "tamilMeaning": "இடது.",
+      "englishMeaning": "left",
+      "sourceEnglish": "left",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손잡이를 좌로 움직여요.",
+        "romanization": "Sonjabireul jwa-ro umjigyeoyo.",
+        "tamilMeaning": "கைப்பிடியை இடப்புறமாக நகர்த்துகிறோம்.",
+        "englishMeaning": "Move the handle to the left.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v014",
+      "chapter": 37,
+      "korean": "우",
+      "romanization": "u",
+      "tamilMeaning": "வலது.",
+      "englishMeaning": "right",
+      "sourceEnglish": "right",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부품을 우로 조금 옮겨요.",
+        "romanization": "Bupumeul uro jogeum omgyeoyo.",
+        "tamilMeaning": "பாகத்தைச் சற்றே வலப்புறம் நகர்த்துகிறோம்.",
+        "englishMeaning": "Move the part a little to the right.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v015",
+      "chapter": 37,
+      "korean": "상",
+      "romanization": "sang",
+      "tamilMeaning": "மேல்.",
+      "englishMeaning": "up",
+      "sourceEnglish": "up",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업대를 상으로 올려요.",
+        "romanization": "Jageopdaereul sang-euro ollyeoyo.",
+        "tamilMeaning": "வேலை மேசையை மேலே உயர்த்துகிறோம்.",
+        "englishMeaning": "Raise the worktable up.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v016",
+      "chapter": 37,
+      "korean": "하",
+      "romanization": "ha",
+      "tamilMeaning": "கீழ்.",
+      "englishMeaning": "down",
+      "sourceEnglish": "down",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공작물이 하로 내려가요.",
+        "romanization": "Gongjangmuri haro naeryeogayo.",
+        "tamilMeaning": "வேலைப்பொருள் கீழே இறங்குகிறது.",
+        "englishMeaning": "The workpiece moves down.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v017",
+      "chapter": 37,
+      "korean": "회전",
+      "romanization": "hoejeon",
+      "tamilMeaning": "சுழற்சி; சுழலுதல்.",
+      "englishMeaning": "rotation",
+      "sourceEnglish": "rotation",
+      "category": "Operating Machines",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "드릴이 회전하면서 구멍을 내요.",
+        "romanization": "Deuriri hoejeonhamyeonseo gumeongeul naeyo.",
+        "tamilMeaning": "துளையிடும் கருவி சுழன்று துளை செய்கிறது.",
+        "englishMeaning": "The drill rotates as it makes a hole.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v018",
+      "chapter": 37,
+      "korean": "밀리다",
+      "romanization": "millida",
+      "tamilMeaning": "தாமதமடைதல்; வேலை குவிதல்.",
+      "englishMeaning": "to be delayed",
+      "sourceEnglish": "to be delayed",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업이 밀려서 오늘 야근을 해요.",
+        "romanization": "Jageobi millyeoseo oneul yageuneul haeyo.",
+        "tamilMeaning": "வேலை தாமதமானதால் இன்று கூடுதல் நேரம் வேலை செய்கிறோம்.",
+        "englishMeaning": "The work is delayed, so we are working overtime today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v019",
+      "chapter": 37,
+      "korean": "우선",
+      "romanization": "useon",
+      "tamilMeaning": "முதலில்; முன்னுரிமையாக.",
+      "englishMeaning": "first of all",
+      "sourceEnglish": "first of all",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우선 전원을 확인하세요.",
+        "romanization": "Useon jeonwoneul hwaginhaseyo.",
+        "tamilMeaning": "முதலில் மின்சாரத்தைச் சரிபாருங்கள்.",
+        "englishMeaning": "First of all, check the power.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v020",
+      "chapter": 37,
+      "korean": "이물질",
+      "romanization": "imuljil",
+      "tamilMeaning": "வெளிப்பொருள்; அந்நியப் பொருள்.",
+      "englishMeaning": "foreign substance",
+      "sourceEnglish": "foreign substance",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계 안에 이물질이 들어갔어요.",
+        "romanization": "Gigye ane imuljiri deureogasseoyo.",
+        "tamilMeaning": "இயந்திரத்திற்குள் வெளிப்பொருள் சென்றுவிட்டது.",
+        "englishMeaning": "A foreign substance got inside the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v021",
+      "chapter": 37,
+      "korean": "끼다",
+      "romanization": "kkida",
+      "tamilMeaning": "சிக்கிக்கொள்ளுதல்.",
+      "englishMeaning": "to get stuck",
+      "sourceEnglish": "to get stuck",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금속 조각이 기계에 끼었어요.",
+        "romanization": "Geumsok jogagi gigyee kkieosseoyo.",
+        "tamilMeaning": "உலோகத் துண்டு இயந்திரத்தில் சிக்கிக்கொண்டது.",
+        "englishMeaning": "A piece of metal got stuck in the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v022",
+      "chapter": 37,
+      "korean": "제대로",
+      "romanization": "jedaero",
+      "tamilMeaning": "சரியாக; முறையாக.",
+      "englishMeaning": "properly",
+      "sourceEnglish": "properly",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부품을 제자리에 제대로 끼우세요.",
+        "romanization": "Bupumeul jejari-e jedaero kkiuseyo.",
+        "tamilMeaning": "பாகத்தை அதன் இடத்தில் சரியாகப் பொருத்துங்கள்.",
+        "englishMeaning": "Insert the part properly in its place.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v023",
+      "chapter": 37,
+      "korean": "점검하다",
+      "romanization": "jeomgeomhada",
+      "tamilMeaning": "ஆய்வு செய்தல்; சரிபார்த்தல்.",
+      "englishMeaning": "to inspect",
+      "sourceEnglish": "to inspect",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 전에 기계를 점검해요.",
+        "romanization": "Jageop jeone gigyereul jeomgeomhaeyo.",
+        "tamilMeaning": "வேலைக்கு முன் இயந்திரத்தை ஆய்வு செய்கிறோம்.",
+        "englishMeaning": "Inspect the machine before work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v024",
+      "chapter": 37,
+      "korean": "아무리",
+      "romanization": "amuri",
+      "tamilMeaning": "எவ்வளவு … என்றாலும்.",
+      "englishMeaning": "no matter how",
+      "sourceEnglish": "no matter how",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아무리 바빠도 안전을 확인해야 해요.",
+        "romanization": "Amuri bappado anjeoneul hwaginhaeya haeyo.",
+        "tamilMeaning": "எவ்வளவு வேலையாக இருந்தாலும் பாதுகாப்பைச் சரிபார்க்க வேண்டும்.",
+        "englishMeaning": "No matter how busy you are, you must check safety.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v025",
+      "chapter": 37,
+      "korean": "환풍기",
+      "romanization": "hwanpunggi",
+      "tamilMeaning": "காற்றோட்ட விசிறி.",
+      "englishMeaning": "ventilator",
+      "sourceEnglish": "ventilator",
+      "category": "Operating Machines Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "환풍기를 켜서 작업장 공기를 바꿔요.",
+        "romanization": "Hwanpunggireul kyeoseo jageopjang gonggireul bakkwoyo.",
+        "tamilMeaning": "காற்றோட்ட விசிறியை இயக்கி வேலைப்பகுதியின் காற்றை மாற்றுகிறோம்.",
+        "englishMeaning": "Turn on the ventilator to refresh the air in the work area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "machine-operation-related"
+      ],
+      "sourcePage": 77
+    },
+    {
+      "id": "ch37-v026",
+      "chapter": 37,
+      "korean": "공작물을 갈다",
+      "romanization": "gongjakmureul galda",
+      "tamilMeaning": "வேலைப்பொருளை அரைத்தல்.",
+      "englishMeaning": "to grind a workpiece",
+      "sourceEnglish": "to grind a workpiece",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밀링 머신으로 공작물을 갈아요.",
+        "romanization": "Milling meosineuro gongjakmureul garayo.",
+        "tamilMeaning": "மில்லிங் இயந்திரத்தால் வேலைப்பொருளை அரைக்கிறோம்.",
+        "englishMeaning": "Grind the workpiece with a milling machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v027",
+      "chapter": 37,
+      "korean": "도려내다",
+      "romanization": "doryeonaeda",
+      "tamilMeaning": "செதுக்கி அகற்றுதல்.",
+      "englishMeaning": "to carve",
+      "sourceEnglish": "to carve",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계로 금속의 필요한 부분을 도려내요.",
+        "romanization": "Gigyero geumsogui piryohan bubuneul doryeonaeyo.",
+        "tamilMeaning": "இயந்திரத்தால் உலோகத்தின் தேவையான பகுதியைச் செதுக்கி அகற்றுகிறோம்.",
+        "englishMeaning": "Carve out the needed part of the metal with the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v028",
+      "chapter": 37,
+      "korean": "철판을 구부리다",
+      "romanization": "cheolpaneul guburida",
+      "tamilMeaning": "உலோகத் தகட்டை வளைத்தல்.",
+      "englishMeaning": "to bend a metal plate",
+      "sourceEnglish": "to bend a metal plate",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프레스 기계로 철판을 구부려요.",
+        "romanization": "Peureseu gigyero cheolpaneul guburyeoyo.",
+        "tamilMeaning": "பிரஸ் இயந்திரத்தால் உலோகத் தகட்டை வளைக்கிறோம்.",
+        "englishMeaning": "Bend a metal plate with a press machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v029",
+      "chapter": 37,
+      "korean": "철판을 찍어 내다",
+      "romanization": "cheolpaneul jjigeo naeda",
+      "tamilMeaning": "உலோகத் தகட்டில் முத்திரையிட்டு வடிவம் வெட்டுதல்.",
+      "englishMeaning": "to stamp a metal plate",
+      "sourceEnglish": "to stamp a metal plate",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프레스로 같은 모양의 철판을 찍어 내요.",
+        "romanization": "Peureseuro gateun moyangui cheolpaneul jjigeo naeyo.",
+        "tamilMeaning": "பிரஸ்ஸால் ஒரே வடிவிலான உலோகத் தகடுகளை முத்திரையிட்டு வெட்டுகிறோம்.",
+        "englishMeaning": "Stamp out metal plates of the same shape with the press.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v030",
+      "chapter": 37,
+      "korean": "밀링 머신",
+      "romanization": "milling meosin",
+      "tamilMeaning": "மில்லிங் இயந்திரம்.",
+      "englishMeaning": "milling machine",
+      "sourceEnglish": "milling machine",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 밀링 머신으로 표면을 다듬어요.",
+        "romanization": "I milling meosineuro pyomyeoneul dadeumeoyo.",
+        "tamilMeaning": "இந்த மில்லிங் இயந்திரத்தால் மேற்பரப்பைச் செம்மைப்படுத்துகிறோம்.",
+        "englishMeaning": "We finish the surface with this milling machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v031",
+      "chapter": 37,
+      "korean": "선반 기계",
+      "romanization": "seonban gigye",
+      "tamilMeaning": "லேத் இயந்திரம்.",
+      "englishMeaning": "lathe machine",
+      "sourceEnglish": "lathe machine",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선반 기계로 금속 부품을 가공해요.",
+        "romanization": "Seonban gigyero geumsok bupumeul gagonghaeyo.",
+        "tamilMeaning": "லேத் இயந்திரத்தால் உலோகப் பாகங்களை இயந்திரமாகச் செய்கிறோம்.",
+        "englishMeaning": "Machine the metal parts with a lathe machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v032",
+      "chapter": 37,
+      "korean": "프레스 기계",
+      "romanization": "peureseu gigye",
+      "tamilMeaning": "பிரஸ் இயந்திரம்.",
+      "englishMeaning": "press machine",
+      "sourceEnglish": "press machine",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프레스 기계로 금속을 눌러요.",
+        "romanization": "Peureseu gigyero geumsogeul nulleoyo.",
+        "tamilMeaning": "பிரஸ் இயந்திரத்தால் உலோகத்தை அழுத்துகிறோம்.",
+        "englishMeaning": "Press the metal with a press machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v033",
+      "chapter": 37,
+      "korean": "깎다",
+      "romanization": "kkakda",
+      "tamilMeaning": "செதுக்குதல்; வெட்டி ஒழுங்குபடுத்துதல்.",
+      "englishMeaning": "to trim",
+      "sourceEnglish": "to trim",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 만큼 금속을 깎아요.",
+        "romanization": "Piryohan mankeum geumsogeul kkakkayo.",
+        "tamilMeaning": "தேவையான அளவுக்கு உலோகத்தைச் செதுக்குகிறோம்.",
+        "englishMeaning": "Trim the metal as much as needed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v034",
+      "chapter": 37,
+      "korean": "압축하다",
+      "romanization": "apchukhada",
+      "tamilMeaning": "அழுத்திச் சுருக்குதல்.",
+      "englishMeaning": "to compress",
+      "sourceEnglish": "to compress",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "재료를 기계로 압축해요.",
+        "romanization": "Jaeryoreul gigyero apchukhaeyo.",
+        "tamilMeaning": "பொருளை இயந்திரத்தால் அழுத்திச் சுருக்குகிறோம்.",
+        "englishMeaning": "Compress the material with the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v035",
+      "chapter": 37,
+      "korean": "자르다",
+      "romanization": "jareuda",
+      "tamilMeaning": "வெட்டுதல்.",
+      "englishMeaning": "to cut",
+      "sourceEnglish": "to cut",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 전에 철판을 필요한 크기로 잘라요.",
+        "romanization": "Jageop jeone cheolpaneul piryohan keugiro jallayo.",
+        "tamilMeaning": "வேலைக்கு முன் உலோகத் தகட்டைத் தேவையான அளவுக்கு வெட்டுகிறோம்.",
+        "englishMeaning": "Cut the metal plate to the required size before work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v036",
+      "chapter": 37,
+      "korean": "구멍을 내다/뚫다",
+      "romanization": "gumeongeul naeda/ttulda",
+      "tamilMeaning": "துளையிடுதல்.",
+      "englishMeaning": "to drill holes",
+      "sourceEnglish": "to drill holes",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "드릴링머신으로 철판에 구멍을 뚫어요.",
+        "romanization": "Deurilling meosineuro cheolpane gumeongeul ttureoyo.",
+        "tamilMeaning": "துளையிடும் இயந்திரத்தால் உலோகத் தகட்டில் துளை செய்கிறோம்.",
+        "englishMeaning": "Drill holes in the metal plate with the drilling machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v037",
+      "chapter": 37,
+      "korean": "드릴링머신",
+      "romanization": "deurilling meosin",
+      "tamilMeaning": "துளையிடும் இயந்திரம்.",
+      "englishMeaning": "drilling machine",
+      "sourceEnglish": "drilling machine",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "드릴링머신으로 금속판에 구멍을 내요.",
+        "romanization": "Deurilling meosineuro geumsokpane gumeongeul naeyo.",
+        "tamilMeaning": "துளையிடும் இயந்திரத்தால் உலோகத் தகட்டில் துளை செய்கிறோம்.",
+        "englishMeaning": "Make holes in the metal plate with a drilling machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v038",
+      "chapter": 37,
+      "korean": "전동커터기",
+      "romanization": "jeondong keoteogi",
+      "tamilMeaning": "மின்சார வெட்டுக் கருவி.",
+      "englishMeaning": "electric cutter",
+      "sourceEnglish": "electric cutter",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전동커터기로 얇은 판을 잘라요.",
+        "romanization": "Jeondong keoteogiro yalbeun paneul jallayo.",
+        "tamilMeaning": "மின்சார வெட்டுக் கருவியால் மெல்லிய தகட்டை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut a thin plate with an electric cutter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v039",
+      "chapter": 37,
+      "korean": "에어컴프레서",
+      "romanization": "eeo keompeureseo",
+      "tamilMeaning": "காற்றழுத்தி.",
+      "englishMeaning": "air compressor",
+      "sourceEnglish": "air compressor",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "에어컴프레서로 기계에 공기를 공급해요.",
+        "romanization": "Eeo keompeureseoro gigyee gonggireul gonggeuphaeyo.",
+        "tamilMeaning": "காற்றழுத்தியால் இயந்திரத்திற்கு காற்றை வழங்குகிறோம்.",
+        "englishMeaning": "Supply air to the machine with an air compressor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v040",
+      "chapter": 37,
+      "korean": "먼지를 떨다",
+      "romanization": "meonjireul tteolda",
+      "tamilMeaning": "தூசியைத் தட்டுதல்; அகற்றுதல்.",
+      "englishMeaning": "to dust off",
+      "sourceEnglish": "to dust off",
+      "category": "Tools and their Uses",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업대의 먼지를 털고 일을 시작해요.",
+        "romanization": "Jageopdae-ui meonjireul teolgo ireul sijakhaeyo.",
+        "tamilMeaning": "வேலை மேசையின் தூசியைத் தட்டி அகற்றிவிட்டு வேலையைத் தொடங்குகிறோம்.",
+        "englishMeaning": "Dust off the worktable before starting.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v041",
+      "chapter": 37,
+      "korean": "칩",
+      "romanization": "chip",
+      "tamilMeaning": "உலோகச் சில்லு.",
+      "englishMeaning": "chip",
+      "sourceEnglish": "chip",
+      "category": "Tools and their Uses Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 후에는 칩을 깨끗이 치워요.",
+        "romanization": "Jageop hueneun chibeul kkaekkeusi chiwoyo.",
+        "tamilMeaning": "வேலைக்குப் பிறகு உலோகச் சில்லுகளைச் சுத்தமாக அகற்றுகிறோம்.",
+        "englishMeaning": "Clean up the chips after work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses-related"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v042",
+      "chapter": 37,
+      "korean": "도면",
+      "romanization": "domyeon",
+      "tamilMeaning": "தொழில்நுட்ப வரைபடம்.",
+      "englishMeaning": "blueprint",
+      "sourceEnglish": "blueprint",
+      "category": "Tools and their Uses Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도면을 보고 치수를 확인해요.",
+        "romanization": "Domyeoneul bogo chisureul hwaginhaeyo.",
+        "tamilMeaning": "வரைபடத்தைப் பார்த்து அளவுகளைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the dimensions using the blueprint.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses-related"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v043",
+      "chapter": 37,
+      "korean": "정확하다",
+      "romanization": "jeonghwakhada",
+      "tamilMeaning": "துல்லியமானதாக இருத்தல்.",
+      "englishMeaning": "to be accurate",
+      "sourceEnglish": "to be accurate",
+      "category": "Tools and their Uses Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 기계는 절단이 정확해요.",
+        "romanization": "I gigyeneun jeoldani jeonghwakhaeyo.",
+        "tamilMeaning": "இந்த இயந்திரத்தின் வெட்டு துல்லியமாக இருக்கிறது.",
+        "englishMeaning": "This machine cuts accurately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses-related"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v044",
+      "chapter": 37,
+      "korean": "양",
+      "romanization": "yang",
+      "tamilMeaning": "அளவு; எண்ணிக்கை.",
+      "englishMeaning": "quantity",
+      "sourceEnglish": "quantity",
+      "category": "Tools and their Uses Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 주문량이 많아요.",
+        "romanization": "Oneureun jumunryangi manayo.",
+        "tamilMeaning": "இன்று ஆர்டர் அளவு அதிகமாக உள்ளது.",
+        "englishMeaning": "The order quantity is large today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses-related"
+      ],
+      "sourcePage": 80
+    },
+    {
+      "id": "ch37-v045",
+      "chapter": 37,
+      "korean": "낫다",
+      "romanization": "natda",
+      "tamilMeaning": "சிறந்ததாக இருத்தல்; மேம்பட்டதாக இருத்தல்.",
+      "englishMeaning": "to be better",
+      "sourceEnglish": "to be better",
+      "category": "Tools and their Uses Related Words",
+      "image": "/images/chapter-37/vocabulary/items/ch37-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 방법이 전보다 나아요.",
+        "romanization": "I bangbeobi jeonboda nayo.",
+        "tamilMeaning": "இந்த முறை முன்பைவிடச் சிறந்தது.",
+        "englishMeaning": "This method is better than before.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-37",
+        "tools-and-uses-related"
+      ],
+      "sourcePage": 80
+    }
+  ]
+}

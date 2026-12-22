@@ -111,7 +111,7 @@
   "source": {
     "file": "27.pdf (user-provided source)",
     "pages": "Printed pages 310–319",
-    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 310–319. The chapter introduction and objectives, both vocabulary spreads and related-word groups, both grammar points and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script paragraphs are represented. Full-page source scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are preserved where supplied.",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 310–319. The chapter introduction and objectives, both vocabulary spreads and related-word groups, both grammar points and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script paragraphs are represented. Full-page source scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are preserved where supplied. Vocabulary-card artwork is cropped to one illustration per item. The 14 related-word entries without dedicated printed illustrations use separate crops of the closest relevant artwork from the chapter; no new artwork was invented.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -146,7 +146,7 @@
       "englishMeaning": "Independence Movement Day",
       "sourceEnglish": "Independence Movement Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "삼일절을 기념해요.",
@@ -172,7 +172,7 @@
       "englishMeaning": "National Liberation Day",
       "sourceEnglish": "National Liberation Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "광복절을 기념해요.",
@@ -198,7 +198,7 @@
       "englishMeaning": "National Foundation Day",
       "sourceEnglish": "National Foundation Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "개천절은 한국의 국경일이에요.",
@@ -224,7 +224,7 @@
       "englishMeaning": "Hangeul Day",
       "sourceEnglish": "Hangeul Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한글날에는 한글에 대해 배워요.",
@@ -250,7 +250,7 @@
       "englishMeaning": "Labor Day",
       "sourceEnglish": "Labor Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "근로자의 날에 대해 이야기해요.",
@@ -276,7 +276,7 @@
       "englishMeaning": "Children's Day",
       "sourceEnglish": "Children's Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어린이날에 아이들이 즐거워해요.",
@@ -302,7 +302,7 @@
       "englishMeaning": "Parent's Day",
       "sourceEnglish": "Parent's Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어버이날에는 부모님께 꽃을 드려요.",
@@ -328,7 +328,7 @@
       "englishMeaning": "Teacher's Day",
       "sourceEnglish": "Teacher's Day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-vocabulary.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "스승의 날에 선생님께 감사의 마음을 전해요.",
@@ -354,7 +354,7 @@
       "englishMeaning": "to commemorate",
       "sourceEnglish": "to commemorate",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "중요한 일을 함께 기념해요.",
@@ -380,7 +380,7 @@
       "englishMeaning": "to raise the national flag",
       "sourceEnglish": "to raise the national flag",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "기념일에 집에 국기를 달아요.",
@@ -406,7 +406,7 @@
       "englishMeaning": "to hold an event",
       "sourceEnglish": "to hold an event",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "학교에서 기념 행사를 해요.",
@@ -432,7 +432,7 @@
       "englishMeaning": "to pin on a flower",
       "sourceEnglish": "to pin on a flower",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "부모님께 꽃을 달아 드려요.",
@@ -458,7 +458,7 @@
       "englishMeaning": "to express one's heart",
       "sourceEnglish": "to express one's heart",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "편지로 감사의 마음을 전했어요.",
@@ -484,7 +484,7 @@
       "englishMeaning": "to give a gift",
       "sourceEnglish": "to give a gift",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구에게 작은 선물을 줬어요.",
@@ -510,7 +510,7 @@
       "englishMeaning": "this day",
       "sourceEnglish": "this day",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이날은 가족과 함께해요.",
@@ -536,7 +536,7 @@
       "englishMeaning": "gratitude",
       "sourceEnglish": "gratitude",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "도와주셔서 감사해요.",
@@ -562,7 +562,7 @@
       "englishMeaning": "to be young",
       "sourceEnglish": "to be young",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "제 조카는 아직 어려요.",
@@ -588,7 +588,7 @@
       "englishMeaning": "niece/nephew",
       "sourceEnglish": "niece/nephew",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "조카와 공원에 갔어요.",
@@ -614,7 +614,7 @@
       "englishMeaning": "independence",
       "sourceEnglish": "independence",
       "category": "National Holidays and Commemorative Days",
-      "image": "/images/chapter-27/vocabulary/holiday-related-words.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "독립을 기념하는 날이에요.",
@@ -640,7 +640,7 @@
       "englishMeaning": "first birthday",
       "sourceEnglish": "first birthday",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아기의 돌을 축하했어요.",
@@ -666,7 +666,7 @@
       "englishMeaning": "60th birthday",
       "sourceEnglish": "60th birthday",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "할머니의 환갑을 축하했어요.",
@@ -692,7 +692,7 @@
       "englishMeaning": "70th birthday",
       "sourceEnglish": "70th birthday",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "할아버지의 칠순을 축하했어요.",
@@ -718,7 +718,7 @@
       "englishMeaning": "wedding ceremony",
       "sourceEnglish": "wedding ceremony",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구의 결혼식에 참석했어요.",
@@ -744,7 +744,7 @@
       "englishMeaning": "congratulatory money",
       "sourceEnglish": "congratulatory money",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "축의금을 봉투에 넣었어요.",
@@ -770,7 +770,7 @@
       "englishMeaning": "funeral",
       "sourceEnglish": "funeral",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "장례식에 갈 때 검은색 옷을 입어요.",
@@ -796,7 +796,7 @@
       "englishMeaning": "condolence money",
       "sourceEnglish": "condolence money",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "조의금을 정성껏 준비했어요.",
@@ -822,7 +822,7 @@
       "englishMeaning": "to invite",
       "sourceEnglish": "to invite",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구를 생일 파티에 초대했어요.",
@@ -848,7 +848,7 @@
       "englishMeaning": "to be invited",
       "sourceEnglish": "to be invited",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "결혼식에 초대를 받았어요.",
@@ -874,7 +874,7 @@
       "englishMeaning": "to attend",
       "sourceEnglish": "to attend",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "행사에 참석했어요.",
@@ -900,7 +900,7 @@
       "englishMeaning": "to congratulate",
       "sourceEnglish": "to congratulate",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v030.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구의 생일을 축하해요.",
@@ -926,7 +926,7 @@
       "englishMeaning": "colleague",
       "sourceEnglish": "colleague",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v031.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "동료와 점심을 먹었어요.",
@@ -952,7 +952,7 @@
       "englishMeaning": "party",
       "sourceEnglish": "party",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v032.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "가족 잔치가 주말에 있어요.",
@@ -978,7 +978,7 @@
       "englishMeaning": "first birthday party",
       "sourceEnglish": "first birthday party",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v033.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "돌잔치에 가족과 친구들이 모여요.",
@@ -1004,7 +1004,7 @@
       "englishMeaning": "baby",
       "sourceEnglish": "baby",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v034.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아기가 잘 자라고 있어요.",
@@ -1030,7 +1030,7 @@
       "englishMeaning": "first",
       "sourceEnglish": "first",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v035.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "첫 번째 생일을 축하해요.",
@@ -1056,7 +1056,7 @@
       "englishMeaning": "toy",
       "sourceEnglish": "toy",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v036.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아기에게 장난감을 선물했어요.",
@@ -1082,7 +1082,7 @@
       "englishMeaning": "gold ring",
       "sourceEnglish": "gold ring",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v037.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "금반지를 선물로 받았어요.",
@@ -1108,7 +1108,7 @@
       "englishMeaning": "not yet",
       "sourceEnglish": "not yet",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v038.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아직 선물을 준비하지 못했어요.",
@@ -1134,7 +1134,7 @@
       "englishMeaning": "housewarming party",
       "sourceEnglish": "housewarming party",
       "category": "Special Days",
-      "image": "/images/chapter-27/vocabulary/special-days.webp",
+      "image": "/images/chapter-27/vocabulary/items/ch27-v039.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "집들이에 친구들을 초대했어요.",

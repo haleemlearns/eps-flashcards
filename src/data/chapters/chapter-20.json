@@ -1,0 +1,986 @@
+{
+  "chapter": 20,
+  "slug": "chapter-20",
+  "title": "인터넷과 스마트폰",
+  "englishTitle": "The Internet and Smartphones",
+  "description": "Talk about internet life and smartphone use, describe ongoing activities with -고 있다, and express intentions or ask what someone wants to do with -(으)ㄹ래요.",
+  "heroImage": "/images/chapter-20/hero-internet-smartphones.webp",
+  "categoryDescriptions": {
+    "Internet Vocabulary": "Internet-related terms printed on page 241.",
+    "Internet Related Words": "Related words printed with the Internet vocabulary on page 241.",
+    "Smartphone Vocabulary": "Smartphone terms and actions printed on page 244.",
+    "Smartphone Related Words": "Related words printed with the smartphone vocabulary on page 244."
+  },
+  "practicePattern": {
+    "korean": "왕민 씨, 지금 뭐 해요? — 블로그에 글을 쓰고 있어요.",
+    "romanization": "Wangmin ssi, jigeum mwo haeyo? — Beulloge geureul sseugo isseoyo.",
+    "tamilMeaning": "வாங்மின், இப்போது என்ன செய்கிறீர்கள்? — வலைப்பதிவில் ஒரு பதிவை எழுதிக்கொண்டிருக்கிறேன்.",
+    "englishMeaning": "Wangmin, what are you doing now? — I am writing a post on my blog.",
+    "note": "Source dialogue on printed page 243; it is a model exchange, not an answer to a blank exercise."
+  },
+  "grammarLessons": [
+    {
+      "id": "progressive--go-issda",
+      "koreanPattern": "-고 있다(진행)",
+      "tamilTitle": "தொடர்ந்து நடைபெறும் செயலைக் குறிக்கும் -고 있다",
+      "beginnerSummaryTamil": "ஒரு செயல் இப்போது நடைபெற்று கொண்டிருக்கிறது அல்லது ஒரு காலப்பகுதியில் தொடர்ந்து நடைபெறுகிறது என்பதைக் காட்ட வினைச்சொல்லுடன் -고 있다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அடிவேருடன் -고 있다 சேர்க்கவும்",
+          "formula": "வினைவேர் + -고 있어요",
+          "explanationTamil": "தற்போது நடைபெறும் செயலைக் கூற, வினைச்சொல்லுடன் -고 있어요 பயன்படுத்தவும். எடுத்துக்காட்டு: 먹다 → 먹고 있어요."
+        },
+        {
+          "titleTamil": "தொடர்ச்சியாக நடைபெறும் செயல்களுக்கும் பயன்படுத்தலாம்",
+          "formula": "지금 일하다 → 지금 일하고 있어요",
+          "explanationTamil": "தற்போதைய காலத்தையும் உள்ளடக்கிய ஒரு காலப்பகுதியில் தொடர்ந்து நடக்கும் அல்லது மீண்டும் நிகழும் செயல்களைக் குறிக்கவும் இந்த வடிவம் பயன்படும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "마두 씨가 식당에서 점심을 먹고 있어요.",
+          "romanization": "Madu ssiga sikdangeseo jeomsimeul meokgo isseoyo.",
+          "tamilMeaning": "மாது உணவகத்தில் மதிய உணவு சாப்பிட்டுக் கொண்டிருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 242
+        },
+        {
+          "korean": "유수프 씨는 지금 일하고 있어요.",
+          "romanization": "Yusup ssineun jigeum ilhago isseoyo.",
+          "tamilMeaning": "யூசுப் இப்போது வேலை செய்துகொண்டிருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 242
+        },
+        {
+          "korean": "가: 지금 뭐 하고 있어요? 나: 회사에 가고 있어요.",
+          "romanization": "Ga: Jigeum mwo hago isseoyo? Na: Hoesa-e gago isseoyo.",
+          "tamilMeaning": "அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: நிறுவனத்திற்குச் சென்று கொண்டிருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 242
+        },
+        {
+          "korean": "동생은 학교에 다니고 있어요.",
+          "romanization": "Dongsaengeun hakgyoe danigo isseoyo.",
+          "tamilMeaning": "என் தம்பி/தங்கை பள்ளிக்குச் சென்று வருகிறார்.",
+          "source": "textbook",
+          "sourcePage": 242
+        }
+      ],
+      "tipTamil": "தற்போது நடைபெறும் செயலும், நிகழ்காலத்தை உள்ளடக்கிய காலப்பகுதியில் தொடர்ந்து நடைபெறும் செயலும் -고 있다 மூலம் சொல்லப்படலாம்.",
+      "sourcePages": [
+        242
+      ]
+    },
+    {
+      "id": "intention--eulraeyo",
+      "koreanPattern": "-(으)ㄹ래요",
+      "tamilTitle": "விருப்பம் அல்லது நோக்கத்தை வெளிப்படுத்தும் -(으)ㄹ래요",
+      "beginnerSummaryTamil": "பேசுபவரின் விருப்பம் அல்லது நோக்கத்தைச் சொல்லவும், நெருக்கமானவர்களிடம் அவர்கள் என்ன செய்ய விரும்புகிறார்கள் என்று கேட்கவும் -(으)ㄹ래요 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "பேச்சுவினை அடிவேரில் இறுதி மெய் இருந்தால் -을래요 சேர்க்கவும்",
+          "formula": "받침 O: 먹다 → 먹을래요",
+          "explanationTamil": "இறுதி மெய்யுடன் முடியும் வினைச்சொல் அடிவேருக்கு -을래요 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால் அல்லது அடிவேர் ㄹ-இல் முடிந்தால் -ㄹ래요 சேர்க்கவும்",
+          "formula": "가다 → 갈래요 · 만들다 → 만들래요",
+          "explanationTamil": "இறுதி மெய் இல்லாத அடிவேருக்கும் ㄹ-இல் முடியும் அடிவேருக்கும் -ㄹ래요 பயன்படுத்தப்படுகிறது."
+        },
+        {
+          "titleTamil": "நெருக்கமானவர்களுடன் பேசும்போது பயன்படுத்தவும்",
+          "formula": "... 할래요? · 같이 만들래요?",
+          "explanationTamil": "இந்த வடிவம் விருப்பத்தை வெளிப்படுத்துகிறது; நண்பர்கள் போன்ற நெருக்கமானவர்களிடையே முறைசாரா உரையாடல்களில் பயன்படும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "저는 책을 읽을래요. 디안 씨는 뭐 할래요?",
+          "romanization": "Jeoneun chaegeul ilgeullaeyo. Dian ssineun mwo hallaeyo?",
+          "tamilMeaning": "நான் புத்தகம் வாசிக்க விரும்புகிறேன். தியான், நீங்கள் என்ன செய்ய விரும்புகிறீர்கள்?",
+          "source": "textbook",
+          "sourcePage": 245
+        },
+        {
+          "korean": "피곤해서 집에 갈래요.",
+          "romanization": "Pigonhaeseo jibe gallaeyo.",
+          "tamilMeaning": "சோர்வாக இருப்பதால் வீட்டிற்குச் செல்ல விரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 245
+        },
+        {
+          "korean": "가: 저녁에 같이 한국 음식을 만들래요? 나: 네, 좋아요.",
+          "romanization": "Ga: Jeonyeoge gachi hanguk eumsigeul mandeullaeyo? Na: Ne, joayo.",
+          "tamilMeaning": "அ: மாலையில் சேர்ந்து கொரிய உணவு செய்யலாமா? ஆ: ஆம், நல்லது.",
+          "source": "textbook",
+          "sourcePage": 245
+        }
+      ],
+      "tipTamil": "மூலப் பாடம் இந்த வடிவத்தை நெருங்கியவர்களிடையே முறைசாரா உரையாடலில் விருப்பம் கேட்கவும் வெளிப்படுத்தவும் காட்டுகிறது.",
+      "sourcePages": [
+        245
+      ]
+    }
+  ],
+  "source": {
+    "file": "20.pdf (user-provided source)",
+    "pages": "Printed pages 240–249",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 240–249. The chapter introduction and objectives, Internet and smartphone vocabulary, both grammar lessons, both conversations, pronunciation, source practice, delivery-app culture section, self-assessment, five reading questions, five listening questions, and the printed listening script are represented. Source exercise blanks and answer choices remain unanswered.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249
+    ],
+    "limitations": [
+      "Audio tracks 123–127 are printed in the source, but no playable recordings were supplied or found in the repository. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "No answer key appears in the supplied pages. Grammar blanks, comprehension prompts, reading/listening choices, and self-assessment boxes remain unanswered or unmarked.",
+      "Tamil translations, romanization, and vocabulary-card examples marked guided-practice are supplementary learner support; printed English glosses, grammar examples, and culture translations remain identified as source text.",
+      "The related-word strips on pages 241 and 244 have no individual pictures. Their card illustrations reuse nearby source-page imagery as visual learner support.",
+      "The printed listening script on page 249 is transcribed as shown. No missing audio responses are reconstructed."
+    ]
+  },
+  "categories": [
+    "Internet Vocabulary",
+    "Internet Related Words",
+    "Smartphone Vocabulary",
+    "Smartphone Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch20-v001",
+      "chapter": 20,
+      "korean": "인터넷",
+      "romanization": "inteonet",
+      "tamilMeaning": "இணையம்",
+      "englishMeaning": "internet",
+      "sourceEnglish": "internet",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/internet.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인터넷을 자주 이용해요.",
+        "romanization": "Inteoneteul jaju iyonghaeyo.",
+        "tamilMeaning": "நான் இணையத்தை அடிக்கடி பயன்படுத்துகிறேன்.",
+        "englishMeaning": "I use the internet often.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v002",
+      "chapter": 20,
+      "korean": "웹사이트",
+      "romanization": "websaiteu",
+      "tamilMeaning": "இணையதளம்",
+      "englishMeaning": "website",
+      "sourceEnglish": "website",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/website.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "좋은 웹사이트를 찾았어요.",
+        "romanization": "Joeun websaiteureul chajasseoyo.",
+        "tamilMeaning": "ஒரு நல்ல இணையதளத்தைக் கண்டுபிடித்தேன்.",
+        "englishMeaning": "I found a good website.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v003",
+      "chapter": 20,
+      "korean": "홈페이지",
+      "romanization": "hompeiji",
+      "tamilMeaning": "முகப்புப் பக்கம்",
+      "englishMeaning": "homepage",
+      "sourceEnglish": "homepage",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/homepage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 홈페이지에 접속했어요.",
+        "romanization": "Hoesa hompeijie jeopsokhaesseoyo.",
+        "tamilMeaning": "நிறுவனத்தின் முகப்புப் பக்கத்தைத் திறந்தேன்.",
+        "englishMeaning": "I accessed the company homepage.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v004",
+      "chapter": 20,
+      "korean": "블로그",
+      "romanization": "beullogeu",
+      "tamilMeaning": "வலைப்பதிவு",
+      "englishMeaning": "blog",
+      "sourceEnglish": "blog",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/blog.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "블로그에 글을 써요.",
+        "romanization": "Beulloge geureul sseoyo.",
+        "tamilMeaning": "வலைப்பதிவில் ஒரு பதிவை எழுதுகிறேன்.",
+        "englishMeaning": "I write a post on my blog.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v005",
+      "chapter": 20,
+      "korean": "이메일",
+      "romanization": "imeil",
+      "tamilMeaning": "மின்னஞ்சல்",
+      "englishMeaning": "e-mail",
+      "sourceEnglish": "e-mail",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/email.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 이메일을 보냈어요.",
+        "romanization": "Chinguege imeireul bonaesseoyo.",
+        "tamilMeaning": "நண்பருக்கு மின்னஞ்சல் அனுப்பினேன்.",
+        "englishMeaning": "I sent an e-mail to a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v006",
+      "chapter": 20,
+      "korean": "검색",
+      "romanization": "geomsaek",
+      "tamilMeaning": "தேடல்",
+      "englishMeaning": "search",
+      "sourceEnglish": "search",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/search.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인터넷으로 정보를 검색해요.",
+        "romanization": "Inteoneteuro jeongboreul geomsaekhaeyo.",
+        "tamilMeaning": "இணையத்தில் தகவலைத் தேடுகிறேன்.",
+        "englishMeaning": "I search for information online.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v007",
+      "chapter": 20,
+      "korean": "채팅",
+      "romanization": "chaeting",
+      "tamilMeaning": "அரட்டை",
+      "englishMeaning": "chatting",
+      "sourceEnglish": "chatting",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/chatting.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구하고 채팅해요.",
+        "romanization": "Chinguhago chaetinghaeyo.",
+        "tamilMeaning": "நண்பருடன் அரட்டை செய்கிறேன்.",
+        "englishMeaning": "I chat with a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v008",
+      "chapter": 20,
+      "korean": "화상 채팅",
+      "romanization": "hwasang chaeting",
+      "tamilMeaning": "காணொலி அரட்டை",
+      "englishMeaning": "video chat",
+      "sourceEnglish": "video chat",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/video-chat.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가족들과 화상 채팅을 해요.",
+        "romanization": "Gajokdeulgwa hwasang chaetingeul haeyo.",
+        "tamilMeaning": "குடும்பத்தினருடன் காணொலி அரட்டை செய்கிறேன்.",
+        "englishMeaning": "I video-chat with my family.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v009",
+      "chapter": 20,
+      "korean": "회원 가입/회원 탈퇴",
+      "romanization": "hoewon gaip / hoewon taltoe",
+      "tamilMeaning": "உறுப்பினராகச் சேர்தல் / கணக்கிலிருந்து வெளியேறுதல்",
+      "englishMeaning": "sign up/delete one's account",
+      "sourceEnglish": "sign up/delete one's account",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/account-registration.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새 웹사이트에 회원 가입을 했어요.",
+        "romanization": "Sae websaiteue hoewon gaibeul haesseoyo.",
+        "tamilMeaning": "புதிய இணையதளத்தில் உறுப்பினராகச் சேர்ந்தேன்.",
+        "englishMeaning": "I signed up for a new website.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "account"
+      ],
+      "difficulty": "hard",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v010",
+      "chapter": 20,
+      "korean": "아이디/비밀번호",
+      "romanization": "aidi / bimilbeonho",
+      "tamilMeaning": "பயனர் அடையாள எண் / கடவுச்சொல்",
+      "englishMeaning": "ID/password",
+      "sourceEnglish": "ID/password",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/id-password.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이디와 비밀번호를 입력해요.",
+        "romanization": "Aid wa bimilbeonhoreul ipnyeokhaeyo.",
+        "tamilMeaning": "பயனர் அடையாள எண்ணையும் கடவுச்சொல்லையும் உள்ளிடுகிறேன்.",
+        "englishMeaning": "I enter my ID and password.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "account"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v011",
+      "chapter": 20,
+      "korean": "로그인/로그아웃",
+      "romanization": "rogeuin / rogeuaut",
+      "tamilMeaning": "உள்நுழைவு / வெளியேறு",
+      "englishMeaning": "log in/log out",
+      "sourceEnglish": "log in/log out",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/login-logout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 홈페이지에 로그인해요.",
+        "romanization": "Hoesa hompeijie rogeinhaeyo.",
+        "tamilMeaning": "நிறுவனத்தின் முகப்புப் பக்கத்தில் உள்நுழைகிறேன்.",
+        "englishMeaning": "I log in to the company homepage.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "account"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v012",
+      "chapter": 20,
+      "korean": "인터넷 카페",
+      "romanization": "inteonet kape",
+      "tamilMeaning": "இணையக் கஃபே",
+      "englishMeaning": "internet cafe",
+      "sourceEnglish": "internet cafe",
+      "category": "Internet Vocabulary",
+      "image": "/images/chapter-20/vocabulary/internet-cafe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인터넷 카페의 글을 읽어요.",
+        "romanization": "Inteonet kapeui geureul ilgeoyo.",
+        "tamilMeaning": "இணையக் கஃபேவில் உள்ள பதிவுகளை வாசிக்கிறேன்.",
+        "englishMeaning": "I read posts in an internet cafe.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v013",
+      "chapter": 20,
+      "korean": "글",
+      "romanization": "geul",
+      "tamilMeaning": "பதிவு",
+      "englishMeaning": "post",
+      "sourceEnglish": "post",
+      "category": "Internet Related Words",
+      "image": "/images/chapter-20/vocabulary/post.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "좋은 글을 읽었어요.",
+        "romanization": "Joeun geureul ilgeosseoyo.",
+        "tamilMeaning": "ஒரு நல்ல பதிவை வாசித்தேன்.",
+        "englishMeaning": "I read a good post.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v014",
+      "chapter": 20,
+      "korean": "쓰다",
+      "romanization": "sseuda",
+      "tamilMeaning": "எழுது",
+      "englishMeaning": "to write",
+      "sourceEnglish": "to write",
+      "category": "Internet Related Words",
+      "image": "/images/chapter-20/vocabulary/write.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "블로그에 글을 써요.",
+        "romanization": "Beulloge geureul sseoyo.",
+        "tamilMeaning": "வலைப்பதிவில் எழுதுகிறேன்.",
+        "englishMeaning": "I write a post on my blog.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v015",
+      "chapter": 20,
+      "korean": "보내다",
+      "romanization": "bonaeda",
+      "tamilMeaning": "அனுப்பு",
+      "englishMeaning": "to send",
+      "sourceEnglish": "to send",
+      "category": "Internet Related Words",
+      "image": "/images/chapter-20/vocabulary/send.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "메시지를 보내요.",
+        "romanization": "Mesijireul bonaeyo.",
+        "tamilMeaning": "ஒரு செய்தியை அனுப்புகிறேன்.",
+        "englishMeaning": "I send a message.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "internet",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 241
+    },
+    {
+      "id": "ch20-v016",
+      "chapter": 20,
+      "korean": "스마트폰",
+      "romanization": "seumateupon",
+      "tamilMeaning": "திறன்பேசி",
+      "englishMeaning": "smartphone",
+      "sourceEnglish": "smartphone",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/smartphone.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스마트폰으로 사진을 찍어요.",
+        "romanization": "Seumateupon-euro sajineul jjigeoyo.",
+        "tamilMeaning": "திறன்பேசியில் புகைப்படம் எடுக்கிறேன்.",
+        "englishMeaning": "I take photos with a smartphone.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v017",
+      "chapter": 20,
+      "korean": "애플리케이션(앱)",
+      "romanization": "aeppeullikeisyeon (aep)",
+      "tamilMeaning": "செயலி",
+      "englishMeaning": "phone application (app)",
+      "sourceEnglish": "phone application (app)",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/application.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유용한 애플리케이션을 설치해요.",
+        "romanization": "Yuyonghan aeppeullikeisyeoneul seolchihaeyo.",
+        "tamilMeaning": "பயனுள்ள செயலியை நிறுவுகிறேன்.",
+        "englishMeaning": "I install a useful application.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "apps"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v018",
+      "chapter": 20,
+      "korean": "에스엔에스(SNS)",
+      "romanization": "eseuenseu (SNS)",
+      "tamilMeaning": "சமூக வலைதளச் சேவை",
+      "englishMeaning": "social media, social networking service (SNS)",
+      "sourceEnglish": "social media, social networking service (SNS)",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/sns.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "SNS에 사진을 올려요.",
+        "romanization": "SNS-e sajineul ollyeoyo.",
+        "tamilMeaning": "சமூக வலைதளத்தில் புகைப்படங்களைப் பதிவேற்றுகிறேன்.",
+        "englishMeaning": "I post photos on social media.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "social-media"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v019",
+      "chapter": 20,
+      "korean": "모바일 메신저",
+      "romanization": "mobail mesinjeo",
+      "tamilMeaning": "கைப்பேசி செய்திச் செயலி",
+      "englishMeaning": "mobile messenger",
+      "sourceEnglish": "mobile messenger",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/mobile-messenger.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모바일 메신저로 친구와 이야기해요.",
+        "romanization": "Mobail mesinjeoro chinguw a iyagihaeyo.",
+        "tamilMeaning": "கைப்பேசி செய்திச் செயலி மூலம் நண்பருடன் பேசுகிறேன்.",
+        "englishMeaning": "I talk with a friend through a mobile messenger.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "messaging"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v020",
+      "chapter": 20,
+      "korean": "이모티콘",
+      "romanization": "imotikon",
+      "tamilMeaning": "எமோடிகான்",
+      "englishMeaning": "emoticon",
+      "sourceEnglish": "emoticon",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/emoticon.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "메시지에 이모티콘을 넣어요.",
+        "romanization": "Mesijie imotikon-eul neoeoyo.",
+        "tamilMeaning": "செய்தியில் எமோடிகானைச் சேர்க்கிறேன்.",
+        "englishMeaning": "I add an emoticon to a message.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "messaging"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v021",
+      "chapter": 20,
+      "korean": "와이파이",
+      "romanization": "waipai",
+      "tamilMeaning": "வைஃபை",
+      "englishMeaning": "wifi",
+      "sourceEnglish": "wifi",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/wifi.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "와이파이 비밀번호를 물어봐요.",
+        "romanization": "Waipai bimilbeonhoreul mureobwayo.",
+        "tamilMeaning": "வைஃபை கடவுச்சொல்லைக் கேட்கிறேன்.",
+        "englishMeaning": "I ask for the wifi password.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "internet"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v022",
+      "chapter": 20,
+      "korean": "메시지를 보내다",
+      "romanization": "mesijireul bonaeda",
+      "tamilMeaning": "செய்தியை அனுப்பு",
+      "englishMeaning": "to send a message",
+      "sourceEnglish": "to send a message",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/send-message.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 메시지를 보내요.",
+        "romanization": "Chinguege mesijireul bonaeyo.",
+        "tamilMeaning": "நண்பருக்கு ஒரு செய்தியை அனுப்புகிறேன்.",
+        "englishMeaning": "I send a message to a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "messaging"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v023",
+      "chapter": 20,
+      "korean": "메시지를 확인하다",
+      "romanization": "mesijireul hwaginhada",
+      "tamilMeaning": "செய்தியைச் சரிபார்",
+      "englishMeaning": "to check a message",
+      "sourceEnglish": "to check a message",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/check-message.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "메시지를 확인했어요.",
+        "romanization": "Mesijireul hwaginhaesseoyo.",
+        "tamilMeaning": "செய்தியைச் சரிபார்த்தேன்.",
+        "englishMeaning": "I checked the message.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "messaging"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v024",
+      "chapter": 20,
+      "korean": "댓글을 달다",
+      "romanization": "daetgeureul dalda",
+      "tamilMeaning": "கருத்தைப் பதிவிடு",
+      "englishMeaning": "to post a comment",
+      "sourceEnglish": "to post a comment",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/post-comment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인터넷 카페에 댓글을 달아요.",
+        "romanization": "Inteonet kape-e daetgeureul darayo.",
+        "tamilMeaning": "இணையக் கஃபேவில் கருத்தைப் பதிவிடுகிறேன்.",
+        "englishMeaning": "I post a comment in an internet cafe.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "social-media"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v025",
+      "chapter": 20,
+      "korean": "올리다/업로드하다",
+      "romanization": "ollida / eoprodeuhada",
+      "tamilMeaning": "பதிவேற்று",
+      "englishMeaning": "to upload",
+      "sourceEnglish": "to upload",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/upload.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사진을 SNS에 올려요.",
+        "romanization": "Sajineul SNS-e ollyeoyo.",
+        "tamilMeaning": "புகைப்படத்தை சமூக வலைதளத்தில் பதிவேற்றுகிறேன்.",
+        "englishMeaning": "I upload a photo to social media.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v026",
+      "chapter": 20,
+      "korean": "내려받다/다운로드하다",
+      "romanization": "naeryeobatda / daunrodeuhada",
+      "tamilMeaning": "பதிவிறக்கு",
+      "englishMeaning": "to download",
+      "sourceEnglish": "to download",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/download.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음악을 스마트폰에 내려받아요.",
+        "romanization": "Eumageul seumateupone naeryeobadayo.",
+        "tamilMeaning": "இசையைத் திறன்பேசியில் பதிவிறக்குகிறேன்.",
+        "englishMeaning": "I download music to my smartphone.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v027",
+      "chapter": 20,
+      "korean": "저장하다",
+      "romanization": "jeojanghada",
+      "tamilMeaning": "சேமி",
+      "englishMeaning": "to save",
+      "sourceEnglish": "to save",
+      "category": "Smartphone Vocabulary",
+      "image": "/images/chapter-20/vocabulary/save.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사진을 스마트폰에 저장해요.",
+        "romanization": "Sajineul seumateupone jeojanghaeyo.",
+        "tamilMeaning": "புகைப்படத்தைத் திறன்பேசியில் சேமிக்கிறேன்.",
+        "englishMeaning": "I save a photo on my smartphone.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "actions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v028",
+      "chapter": 20,
+      "korean": "맛집",
+      "romanization": "matjip",
+      "tamilMeaning": "பிரபலமான உணவகம்",
+      "englishMeaning": "famous restaurant",
+      "sourceEnglish": "famous restaurant",
+      "category": "Smartphone Related Words",
+      "image": "/images/chapter-20/vocabulary/famous-restaurant.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "맛집 사진을 SNS에 올려요.",
+        "romanization": "Matjip sajineul SNS-e ollyeoyo.",
+        "tamilMeaning": "பிரபலமான உணவகத்தின் புகைப்படத்தை சமூக வலைதளத்தில் பதிவிடுகிறேன்.",
+        "englishMeaning": "I post a photo of a famous restaurant.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v029",
+      "chapter": 20,
+      "korean": "가르치다",
+      "romanization": "gareuchida",
+      "tamilMeaning": "கற்பி / சொல்லிக்கொடு",
+      "englishMeaning": "to teach",
+      "sourceEnglish": "to teach",
+      "category": "Smartphone Related Words",
+      "image": "/images/chapter-20/vocabulary/teach.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 한국어를 가르쳐요.",
+        "romanization": "Chinguege hangugeoreul gareuchyeoyo.",
+        "tamilMeaning": "நண்பருக்குக் கொரிய மொழியைக் கற்பிக்கிறேன்.",
+        "englishMeaning": "I teach Korean to a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v030",
+      "chapter": 20,
+      "korean": "보이다",
+      "romanization": "boida",
+      "tamilMeaning": "காட்டு",
+      "englishMeaning": "to show",
+      "sourceEnglish": "to show",
+      "category": "Smartphone Related Words",
+      "image": "/images/chapter-20/vocabulary/show.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구에게 사진을 보여 줘요.",
+        "romanization": "Chinguege sajineul boyeo jwoyo.",
+        "tamilMeaning": "நண்பருக்குப் புகைப்படத்தைக் காட்டுகிறேன்.",
+        "englishMeaning": "I show a photo to a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 244
+    },
+    {
+      "id": "ch20-v031",
+      "chapter": 20,
+      "korean": "이야기하다",
+      "romanization": "iyagihada",
+      "tamilMeaning": "பேசு",
+      "englishMeaning": "to talk",
+      "sourceEnglish": "to talk",
+      "category": "Smartphone Related Words",
+      "image": "/images/chapter-20/vocabulary/talk.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구와 이야기해요.",
+        "romanization": "Chinguw a iyagihaeyo.",
+        "tamilMeaning": "நண்பருடன் பேசுகிறேன்.",
+        "englishMeaning": "I talk with a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-20",
+        "internet-smartphones",
+        "smartphone",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 244
+    }
+  ]
+}

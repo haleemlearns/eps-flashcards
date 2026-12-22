@@ -450,6 +450,46 @@ for (const file of files) {
       errors.push(`${file}: Chapter 13 source review must list printed pages 170–179 in order.`);
     }
   }
+  if (expectedNumber === 14) {
+    if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 14 must include all 32 vocabulary entries transcribed from pages 181 and 184.`);
+    const expectedCategoryCounts = { "Location and directions": 11, "Related words": 10, "Movement verbs": 9, "Crossing and road features": 2 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 14 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["의자 위", "on (the chair)", 181], ["의자 아래/밑", "under/beneath (the chair)", 181],
+      ["건물 앞", "in front of (the building)", 181], ["건물 뒤", "behind (the building)", 181],
+      ["건물 안", "inside (the building)", 181], ["건물 밖", "outside (the building)", 181],
+      ["건물 옆", "next to (the building)", 181], ["건물 사이", "between (the buildings)", 181],
+      ["왼쪽", "left hand side", 181], ["오른쪽", "right hand side", 181],
+      ["건너편/맞은편", "across from/opposite", 181], ["이쪽", "this way", 181],
+      ["저쪽", "that way", 181], ["그쪽", "over there", 181], ["어느 쪽", "which way", 181], ["층", "floor", 181],
+      ["내려가다", "to go down", 184], ["내려오다", "to come down", 184], ["올라가다", "to go up", 184],
+      ["올라오다", "to come up", 184], ["들어가다", "to go in", 184], ["들어오다", "to come in", 184],
+      ["나가다", "to go out", 184], ["나오다", "to come out", 184], ["건너가다", "to cross (the street)", 184],
+      ["횡단보도", "crosswalk", 184], ["육교", "overpass", 184], ["옥상", "rooftop", 184],
+      ["지하", "underground", 184], ["근처", "nearby", 184], ["사거리", "intersection", 184], ["마트", "mart", 184],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 181 and 184.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![181, 184].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 14 vocabulary ${item.id} needs its printed English gloss and source page 181 or 184.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 14 vocabulary ${item.id} must not reference an unsupplied textbook recording.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-(으)로", "-(으)세요"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 14 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 180 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 14 source review must list printed pages 180–189 in order.`);
+    }
+  }
 }
 
 for (const file of bookFiles) {
@@ -802,6 +842,37 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![171, 174].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 13 vocabulary ${item.id} needs its printed English gloss and source page 171 or 174.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 14) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 180 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 14 Book section must preserve printed pages 180–189 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 14 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 14 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-14/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 14 source scans must use the verified page-180–189 WebP sequence.`);
+    }
+    const chapter14BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter14BlockKinds.has(kind)) errors.push(`${file}: Chapter 14 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([93, 94, 95, 96, 97])) {
+      errors.push(`${file}: Chapter 14 must record unavailable source tracks 93–97 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 14 Book section must reference all 32 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![181, 184].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 14 vocabulary ${item.id} needs its printed English gloss and source page 181 or 184.`);
         }
       }
     }

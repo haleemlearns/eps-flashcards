@@ -1,0 +1,966 @@
+{
+  "chapter": 14,
+  "slug": "chapter-14",
+  "title": "길 찾기",
+  "englishTitle": "Getting Directions",
+  "description": "Ask for and give directions, describe locations and floor levels, and use -(으)로 and -(으)세요.",
+  "heroImage": "/images/chapter-14/hero-getting-directions.webp",
+  "categoryDescriptions": {
+    "Location and directions": "Describe where objects and places are located (printed page 181).",
+    "Related words": "Direction expressions and nearby location terms printed on pages 181 and 184.",
+    "Movement verbs": "Go/come, enter/exit, and crossing verbs from the movement vocabulary page (printed page 184).",
+    "Crossing and road features": "Crosswalk and overpass terms printed with the movement illustrations (printed page 184)."
+  },
+  "practicePattern": {
+    "korean": "회사 근처에 약국이 있어요? — 네, 가까워요. 마트 안에 있어요.",
+    "romanization": "Hoesa geuncheoe yagugi isseoyo? — Ne, gakkawoyo. Mateu ane isseoyo.",
+    "tamilMeaning": "அலுவலகத்திற்கு அருகில் மருந்தகம் இருக்கிறதா? — ஆம், அருகில்தான். பல்பொருள் அங்காடிக்குள் இருக்கிறது.",
+    "englishMeaning": "Is there a pharmacy near the office? — Yes, it's close. It's inside the mart.",
+    "note": "Printed conversation, page 186."
+  },
+  "grammarLessons": [
+    {
+      "id": "direction-destination-euro-ro",
+      "koreanPattern": "-(으)로",
+      "tamilTitle": "திசை அல்லது இலக்கைக் குறிக்கும் -(으)로",
+      "beginnerSummaryTamil": "இடம் அல்லது திசையைக் குறிக்கும் பெயர்ச்சொல்லுடன் -(으)로 சேர்த்து, செல்லும் திசை அல்லது இலக்கைக் குறிப்பிடலாம்.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள பெயர்ச்சொல்லுக்கு -으로 சேர்க்கவும்",
+          "formula": "받침 O + -으로",
+          "explanationTamil": "பெயர்ச்சொல் இறுதி மெய்யில் முடிந்தால் -으로 சேர்க்கவும். எடுத்துக்காட்டு: 오른쪽 → 오른쪽으로."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் பெயர்ச்சொல்லுக்கு -로 சேர்க்கவும்",
+          "formula": "받침 X / 받침 ㄹ + -로",
+          "explanationTamil": "பெயர்ச்சொல் உயிரெழுத்தில் அல்லது ㄹ 받침-இல் முடிந்தால் -로 சேர்க்கவும். எடுத்துக்காட்டு: 아래 → 아래로; 서울 → 서울로."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "여기에서 오른쪽으로 가야 해요.",
+          "romanization": "Yeogieseo oreunjjogeuro gaya haeyo.",
+          "tamilMeaning": "இங்கிருந்து வலப்புறமாகச் செல்ல வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 182
+        },
+        {
+          "korean": "마두 씨는 어디로 갔어요?",
+          "romanization": "Madu ssineun eodiro gasseoyo?",
+          "tamilMeaning": "மது எங்கே சென்றார்?",
+          "source": "textbook",
+          "sourcePage": 182
+        },
+        {
+          "korean": "이 기차는 서울로 가요.",
+          "romanization": "I gichaneun Seoullo gayo.",
+          "tamilMeaning": "இந்த ரயில் சியோலுக்குச் செல்கிறது.",
+          "source": "textbook",
+          "sourcePage": 182
+        },
+        {
+          "korean": "빗자루로 바닥을 쓸어요.",
+          "romanization": "Bitjaruro badageul sseureoyo.",
+          "tamilMeaning": "துடைப்பத்தால் தரையைப் பெருக்குகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 182
+        },
+        {
+          "korean": "자전거로 출퇴근해요.",
+          "romanization": "Jajeongeoro chultoegeunhaeyo.",
+          "tamilMeaning": "மிதிவண்டியில் வேலைக்குச் சென்று திரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 182
+        }
+      ],
+      "tipTamil": "இப்பாடத்தில் -(으)로 திசை அல்லது இலக்கைக் குறிக்கிறது. குறிப்பிட்ட பொருள் பெயருடன் வந்தால், இது வழிமுறை, கருவி அல்லது பொருளையும் குறிக்கலாம்; எடுத்துக்காட்டாக, துடைப்பத்தால் தரையைப் பெருக்குதல்.",
+      "sourcePages": [
+        182
+      ]
+    },
+    {
+      "id": "imperative-(으)세요",
+      "koreanPattern": "-(으)세요",
+      "tamilTitle": "கட்டளை அல்லது வழிமுறையைக் கூறும் -(으)세요",
+      "beginnerSummaryTamil": "கேட்பவர் ஒரு செயலைச் செய்யுமாறு கட்டளையிடும்போதோ வழிமுறையைச் சொல்லும்போதோ வினைச்சொல்லுடன் -(으)세요 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள வினைச்சொல்லுக்கு -으세요 சேர்க்கவும்",
+          "formula": "받침 O + -으세요",
+          "explanationTamil": "வினைச்சொல் வேர் இறுதி மெய்யில் முடிந்தால் -으세요 சேர்க்கவும். எடுத்துக்காட்டு: 닦다 → 닦으세요."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வேருக்கு -세요 சேர்க்கவும்",
+          "formula": "받침 X / 받침 ㄹ + -세요",
+          "explanationTamil": "வினைச்சொல் வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -세요 சேர்க்கவும். எடுத்துக்காட்டு: 가다 → 가세요; 밀다 → 미세요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "창문을 닦으세요.",
+          "romanization": "Changmuneul dakkeuseyo.",
+          "tamilMeaning": "ஜன்னலைத் துடைக்கவும்.",
+          "source": "textbook",
+          "sourcePage": 185
+        },
+        {
+          "korean": "2층으로 올라가세요.",
+          "romanization": "Icheungeuro ollagaseyo.",
+          "tamilMeaning": "இரண்டாவது மாடிக்குச் செல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 185
+        },
+        {
+          "korean": "내일은 일찍 출근하세요.",
+          "romanization": "Naeireun iljjik chulgeunhaseyo.",
+          "tamilMeaning": "நாளை சீக்கிரமாக வேலைக்குச் செல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 185
+        },
+        {
+          "korean": "문을 좀 닫아 주세요.",
+          "romanization": "Muneul jom dada juseyo.",
+          "tamilMeaning": "கதவைச் சற்றே மூடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 185
+        }
+      ],
+      "tipTamil": "-(으)세요 பொதுவாக கட்டளை அல்லது வழிமுறைக்கு பயன்படுகிறது. உதவி அல்லது தயவு கேட்கும்போது -아/어 주세요 அதிகமாகப் பயன்படும்.",
+      "sourcePages": [
+        185
+      ]
+    }
+  ],
+  "source": {
+    "file": "14.pdf (user-provided source)",
+    "pages": "180–189",
+    "notes": "All ten supplied PDF pages were rendered at readable resolution and visually reviewed; PDF pages 1–10 map in order to printed pages 180–189. All 32 printed vocabulary entries and their English glosses on pp. 181 and 184, both grammar lessons, opening and textbook conversations, pronunciation notes, useful expression, Street Addresses culture text and examples, self-assessment, reading questions, listening questions, and the printed listening script are represented. Full source-page scans and source-derived crops are included. Tamil meanings, romanization, and additional guided-practice examples are supplementary. No blank activity response or reading/listening answer has been supplied.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189
+    ],
+    "limitations": [
+      "The supplied pages reference original audio tracks 93–97 but contain no playable recordings. Every referenced track is marked unavailable; browser speech is not represented as textbook audio.",
+      "The supplied pages contain no answer key. Reading/listening choices and all blank conversation or grammar activities are preserved without selecting or adding source answers.",
+      "Tamil translations, romanization, and guided-practice examples are supplementary; printed English glosses and translations are distinguished from learner support."
+    ]
+  },
+  "categories": [
+    "Location and directions",
+    "Related words",
+    "Movement verbs",
+    "Crossing and road features"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch14-v001",
+      "chapter": 14,
+      "korean": "의자 위",
+      "romanization": "uija wi",
+      "tamilMeaning": "நாற்காலியின் மேல்",
+      "englishMeaning": "on (the chair)",
+      "sourceEnglish": "on (the chair)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-chair-up.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책이 의자 위에 있어요.",
+        "romanization": "Chaegi uija wie isseoyo.",
+        "tamilMeaning": "புத்தகம் நாற்காலியின் மேல் இருக்கிறது.",
+        "englishMeaning": "The book is on the chair.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v002",
+      "chapter": 14,
+      "korean": "의자 아래/밑",
+      "romanization": "uija arae/mit",
+      "tamilMeaning": "நாற்காலியின் கீழ்",
+      "englishMeaning": "under/beneath (the chair)",
+      "sourceEnglish": "under/beneath (the chair)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-chair-under.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신발이 의자 밑에 있어요.",
+        "romanization": "Sinbari uija mite isseoyo.",
+        "tamilMeaning": "காலணி நாற்காலியின் கீழே இருக்கிறது.",
+        "englishMeaning": "The shoes are under the chair.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v003",
+      "chapter": 14,
+      "korean": "건물 앞",
+      "romanization": "geonmul ap",
+      "tamilMeaning": "கட்டிடத்தின் முன்புறத்தில்",
+      "englishMeaning": "in front of (the building)",
+      "sourceEnglish": "in front of (the building)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-front.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건물 앞에 있어요.",
+        "romanization": "Geonmul ape isseoyo.",
+        "tamilMeaning": "அது கட்டிடத்தின் முன்புறத்தில் இருக்கிறது.",
+        "englishMeaning": "It is in front of the building.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v004",
+      "chapter": 14,
+      "korean": "건물 뒤",
+      "romanization": "geonmul dwi",
+      "tamilMeaning": "கட்டிடத்தின் பின்னால்",
+      "englishMeaning": "behind (the building)",
+      "sourceEnglish": "behind (the building)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-behind.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "택시가 건물 뒤에 있어요.",
+        "romanization": "Taeksiga geonmul dwie isseoyo.",
+        "tamilMeaning": "டாக்சி கட்டிடத்தின் பின்னால் இருக்கிறது.",
+        "englishMeaning": "The taxi is behind the building.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v005",
+      "chapter": 14,
+      "korean": "건물 안",
+      "romanization": "geonmul an",
+      "tamilMeaning": "கட்டிடத்தின் உள்ளே",
+      "englishMeaning": "inside (the building)",
+      "sourceEnglish": "inside (the building)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-inside.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "약국은 건물 안에 있어요.",
+        "romanization": "Yakgug-eun geonmure ane isseoyo.",
+        "tamilMeaning": "மருந்தகம் கட்டிடத்தின் உள்ளே இருக்கிறது.",
+        "englishMeaning": "The pharmacy is inside the building.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v006",
+      "chapter": 14,
+      "korean": "건물 밖",
+      "romanization": "geonmul bak",
+      "tamilMeaning": "கட்டிடத்தின் வெளியே",
+      "englishMeaning": "outside (the building)",
+      "sourceEnglish": "outside (the building)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-outside.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편의점은 건물 밖에 있어요.",
+        "romanization": "Pyeonuijeom-eun geonmul bakke isseoyo.",
+        "tamilMeaning": "வசதிக்கடை கட்டிடத்திற்கு வெளியே இருக்கிறது.",
+        "englishMeaning": "The convenience store is outside the building.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v007",
+      "chapter": 14,
+      "korean": "건물 옆",
+      "romanization": "geonmul yeop",
+      "tamilMeaning": "கட்டிடத்திற்கு அடுத்ததாக",
+      "englishMeaning": "next to (the building)",
+      "sourceEnglish": "next to (the building)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-next-to.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마두 씨 방은 휴게실 옆에 있어요.",
+        "romanization": "Madu ssi bangeun hyugesil yeope isseoyo.",
+        "tamilMeaning": "மது அவர்களின் அறை ஓய்வறைக்கு அடுத்ததாக இருக்கிறது.",
+        "englishMeaning": "Madhu's room is next to the lounge.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v008",
+      "chapter": 14,
+      "korean": "건물 사이",
+      "romanization": "geonmul sai",
+      "tamilMeaning": "கட்டிடங்களுக்கு இடையில்",
+      "englishMeaning": "between (the buildings)",
+      "sourceEnglish": "between (the buildings)",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-building-between.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건물 사이에 있어요.",
+        "romanization": "Geonmul saie isseoyo.",
+        "tamilMeaning": "அது கட்டிடங்களுக்கு இடையில் இருக்கிறது.",
+        "englishMeaning": "It is between the buildings.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v009",
+      "chapter": 14,
+      "korean": "왼쪽",
+      "romanization": "oenjjok",
+      "tamilMeaning": "இடப்பக்கம்",
+      "englishMeaning": "left hand side",
+      "sourceEnglish": "left hand side",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-left-side.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "왼쪽으로 가야 돼요.",
+        "romanization": "Oenjjogeuro gaya dwaeyo.",
+        "tamilMeaning": "இடப்புறமாகச் செல்ல வேண்டும்.",
+        "englishMeaning": "You need to go left.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v010",
+      "chapter": 14,
+      "korean": "오른쪽",
+      "romanization": "oreunjjok",
+      "tamilMeaning": "வலப்பக்கம்",
+      "englishMeaning": "right hand side",
+      "sourceEnglish": "right hand side",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-right-side.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기에서 오른쪽으로 가야 해요.",
+        "romanization": "Yeogieseo oreunjjogeuro gaya haeyo.",
+        "tamilMeaning": "இங்கிருந்து வலப்புறமாகச் செல்ல வேண்டும்.",
+        "englishMeaning": "You need to go right from here.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v011",
+      "chapter": 14,
+      "korean": "건너편/맞은편",
+      "romanization": "geonneopyeon/majeunpyeon",
+      "tamilMeaning": "எதிர்ப்பக்கம்",
+      "englishMeaning": "across from/opposite",
+      "sourceEnglish": "across from/opposite",
+      "category": "Location and directions",
+      "image": "/images/chapter-14/vocabulary/location-across-from.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "편의점은 맞은편에 있어요.",
+        "romanization": "Pyeonuijeom-eun majeunpyeone isseoyo.",
+        "tamilMeaning": "வசதிக்கடை எதிர்ப்பக்கத்தில் இருக்கிறது.",
+        "englishMeaning": "The convenience store is across from it.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "location-and-directions"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v012",
+      "chapter": 14,
+      "korean": "이쪽",
+      "romanization": "ijjok",
+      "tamilMeaning": "இந்தப் பக்கம்",
+      "englishMeaning": "this way",
+      "sourceEnglish": "this way",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/direction-this-way.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이쪽으로 가세요.",
+        "romanization": "Ijjogeuro gaseyo.",
+        "tamilMeaning": "இந்த வழியில் செல்லுங்கள்.",
+        "englishMeaning": "Go this way.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v013",
+      "chapter": 14,
+      "korean": "저쪽",
+      "romanization": "jeojjok",
+      "tamilMeaning": "அந்தப் பக்கம்",
+      "englishMeaning": "that way",
+      "sourceEnglish": "that way",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/direction-that-way.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저쪽으로 가세요.",
+        "romanization": "Jeojjogeuro gaseyo.",
+        "tamilMeaning": "அந்தப் பக்கம் செல்லுங்கள்.",
+        "englishMeaning": "Go that way.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v014",
+      "chapter": 14,
+      "korean": "그쪽",
+      "romanization": "geujjok",
+      "tamilMeaning": "அந்தப் பக்கத்தில்",
+      "englishMeaning": "over there",
+      "sourceEnglish": "over there",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/direction-over-there.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그쪽으로 가세요.",
+        "romanization": "Geujjogeuro gaseyo.",
+        "tamilMeaning": "அந்தப் பக்கம் செல்லுங்கள்.",
+        "englishMeaning": "Go over there.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v015",
+      "chapter": 14,
+      "korean": "어느 쪽",
+      "romanization": "eoneu jjok",
+      "tamilMeaning": "எந்தப் பக்கம்",
+      "englishMeaning": "which way",
+      "sourceEnglish": "which way",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/direction-which-way.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어느 쪽으로 가야 돼요?",
+        "romanization": "Eoneu jjogeuro gaya dwaeyo?",
+        "tamilMeaning": "எந்தப் பக்கம் செல்ல வேண்டும்?",
+        "englishMeaning": "Which way should I go?",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v016",
+      "chapter": 14,
+      "korean": "층",
+      "romanization": "cheung",
+      "tamilMeaning": "மாடி",
+      "englishMeaning": "floor",
+      "sourceEnglish": "floor",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/direction-floor.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "2층으로 가야 돼요.",
+        "romanization": "Icheungeuro gaya dwaeyo.",
+        "tamilMeaning": "இரண்டாவது மாடிக்குச் செல்ல வேண்டும்.",
+        "englishMeaning": "You need to go to the 2nd floor.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 181
+    },
+    {
+      "id": "ch14-v017",
+      "chapter": 14,
+      "korean": "내려가다",
+      "romanization": "naeryeogada",
+      "tamilMeaning": "கீழே செல்லுதல்",
+      "englishMeaning": "to go down",
+      "sourceEnglish": "to go down",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-go-down.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계단으로 내려가요.",
+        "romanization": "Gyedaneuro naeryeogayo.",
+        "tamilMeaning": "படிக்கட்டுகள் வழியாக கீழே செல்கிறோம்.",
+        "englishMeaning": "We go down the stairs.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v018",
+      "chapter": 14,
+      "korean": "내려오다",
+      "romanization": "naeryeooda",
+      "tamilMeaning": "கீழே வருதல்",
+      "englishMeaning": "to come down",
+      "sourceEnglish": "to come down",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-come-down.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내려와요.",
+        "romanization": "Naeryeowayo.",
+        "tamilMeaning": "கீழே வருகிறார்.",
+        "englishMeaning": "Come down.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v019",
+      "chapter": 14,
+      "korean": "올라가다",
+      "romanization": "ollagada",
+      "tamilMeaning": "மேலே செல்லுதல்",
+      "englishMeaning": "to go up",
+      "sourceEnglish": "to go up",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-go-up.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "2층으로 올라가세요.",
+        "romanization": "Icheungeuro ollagaseyo.",
+        "tamilMeaning": "இரண்டாவது மாடிக்குச் செல்லுங்கள்.",
+        "englishMeaning": "Go up to the 2nd floor.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v020",
+      "chapter": 14,
+      "korean": "올라오다",
+      "romanization": "ollaoda",
+      "tamilMeaning": "மேலே வருதல்",
+      "englishMeaning": "to come up",
+      "sourceEnglish": "to come up",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-come-up.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계단으로 올라오세요.",
+        "romanization": "Gyedaneuro ollaoseyo.",
+        "tamilMeaning": "படிக்கட்டுகள் வழியாக மேலே வாருங்கள்.",
+        "englishMeaning": "Come up the stairs.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v021",
+      "chapter": 14,
+      "korean": "들어가다",
+      "romanization": "deureogada",
+      "tamilMeaning": "உள்ளே செல்லுதல்",
+      "englishMeaning": "to go in",
+      "sourceEnglish": "to go in",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-go-in.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방 안으로 들어가요.",
+        "romanization": "Bang aneuro deureogayo.",
+        "tamilMeaning": "அறைக்குள் செல்கிறோம்.",
+        "englishMeaning": "We go into the room.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v022",
+      "chapter": 14,
+      "korean": "들어오다",
+      "romanization": "deureooda",
+      "tamilMeaning": "உள்ளே வருதல்",
+      "englishMeaning": "to come in",
+      "sourceEnglish": "to come in",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-come-in.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문으로 들어오세요.",
+        "romanization": "Muneuro deureo-oseyo.",
+        "tamilMeaning": "கதவு வழியாக உள்ளே வாருங்கள்.",
+        "englishMeaning": "Come in through the door.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v023",
+      "chapter": 14,
+      "korean": "나가다",
+      "romanization": "nagada",
+      "tamilMeaning": "வெளியே செல்லுதல்",
+      "englishMeaning": "to go out",
+      "sourceEnglish": "to go out",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-go-out.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밖으로 나가요.",
+        "romanization": "Bakkeuro nagayo.",
+        "tamilMeaning": "வெளியே செல்கிறோம்.",
+        "englishMeaning": "We go outside.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v024",
+      "chapter": 14,
+      "korean": "나오다",
+      "romanization": "naoda",
+      "tamilMeaning": "வெளியே வருதல்",
+      "englishMeaning": "to come out",
+      "sourceEnglish": "to come out",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-come-out.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에서 나와요.",
+        "romanization": "Jibeseo nawayo.",
+        "tamilMeaning": "வீட்டிலிருந்து வெளியே வருகிறோம்.",
+        "englishMeaning": "We come out of the house.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v025",
+      "chapter": 14,
+      "korean": "건너가다",
+      "romanization": "geonneogada",
+      "tamilMeaning": "சாலையைக் கடந்து செல்லுதல்",
+      "englishMeaning": "to cross (the street)",
+      "sourceEnglish": "to cross (the street)",
+      "category": "Movement verbs",
+      "image": "/images/chapter-14/vocabulary/movement-cross-street.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다리를 건너가요.",
+        "romanization": "Darireul geonneogayo.",
+        "tamilMeaning": "பாலத்தைக் கடந்து செல்கிறோம்.",
+        "englishMeaning": "We cross the bridge.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "movement-verbs"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v026",
+      "chapter": 14,
+      "korean": "횡단보도",
+      "romanization": "hoengdanbodo",
+      "tamilMeaning": "பாதசாரிக் கடவை",
+      "englishMeaning": "crosswalk",
+      "sourceEnglish": "crosswalk",
+      "category": "Crossing and road features",
+      "image": "/images/chapter-14/vocabulary/crosswalk.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "횡단보도 앞에서 신호를 기다려요.",
+        "romanization": "Hoengdanbodo apeseo sinhoreul gidaryeoyo.",
+        "tamilMeaning": "பாதசாரிக் கடவையில் சிக்னலுக்காகக் காத்திருக்கிறோம்.",
+        "englishMeaning": "We wait for the signal at the crosswalk.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "crossing-and-road-features"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v027",
+      "chapter": 14,
+      "korean": "육교",
+      "romanization": "yukgyo",
+      "tamilMeaning": "மேம்பாலம்",
+      "englishMeaning": "overpass",
+      "sourceEnglish": "overpass",
+      "category": "Crossing and road features",
+      "image": "/images/chapter-14/vocabulary/overpass.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "육교로 길을 건너요.",
+        "romanization": "Yukgyoro gireul geonneoyo.",
+        "tamilMeaning": "மேம்பாலம் வழியாகச் சாலையைக் கடக்கிறோம்.",
+        "englishMeaning": "We cross the road via the overpass.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "crossing-and-road-features"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v028",
+      "chapter": 14,
+      "korean": "옥상",
+      "romanization": "oksang",
+      "tamilMeaning": "கட்டிடத்தின் கூரைத் தளம்",
+      "englishMeaning": "rooftop",
+      "sourceEnglish": "rooftop",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/related-rooftop.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "옥상에 카페가 있어요.",
+        "romanization": "Oksange kafega isseoyo.",
+        "tamilMeaning": "கூரைத் தளத்தில் ஒரு கஃபே இருக்கிறது.",
+        "englishMeaning": "There is a cafe on the rooftop.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v029",
+      "chapter": 14,
+      "korean": "지하",
+      "romanization": "jiha",
+      "tamilMeaning": "நிலத்தடி / கீழ்தளம்",
+      "englishMeaning": "underground",
+      "sourceEnglish": "underground",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/related-underground.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주차장은 지하에 있어요.",
+        "romanization": "Juchajangeun jihae isseoyo.",
+        "tamilMeaning": "வாகன நிறுத்துமிடம் நிலத்தடியில் இருக்கிறது.",
+        "englishMeaning": "The parking lot is underground.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v030",
+      "chapter": 14,
+      "korean": "근처",
+      "romanization": "geuncheo",
+      "tamilMeaning": "அருகில்",
+      "englishMeaning": "nearby",
+      "sourceEnglish": "nearby",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/related-nearby.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 근처에 약국이 있어요?",
+        "romanization": "Hoesa geuncheoe yagugi isseoyo?",
+        "tamilMeaning": "அலுவலகத்திற்கு அருகில் மருந்தகம் இருக்கிறதா?",
+        "englishMeaning": "Is there a pharmacy near the office?",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v031",
+      "chapter": 14,
+      "korean": "사거리",
+      "romanization": "sageori",
+      "tamilMeaning": "நாற்சந்தி",
+      "englishMeaning": "intersection",
+      "sourceEnglish": "intersection",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/related-intersection.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 앞 사거리에서 오른쪽으로 가세요.",
+        "romanization": "Hoesa ap sageorieseo oreunjjogeuro gaseyo.",
+        "tamilMeaning": "அலுவலகத்திற்கு முன்னால் உள்ள நாற்சந்தியில் வலப்புறமாகச் செல்லுங்கள்.",
+        "englishMeaning": "Go right at the intersection in front of the office.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 184
+    },
+    {
+      "id": "ch14-v032",
+      "chapter": 14,
+      "korean": "마트",
+      "romanization": "mateu",
+      "tamilMeaning": "பல்பொருள் அங்காடி",
+      "englishMeaning": "mart",
+      "sourceEnglish": "mart",
+      "category": "Related words",
+      "image": "/images/chapter-14/vocabulary/related-mart.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마트 안에 있어요.",
+        "romanization": "Mateu ane isseoyo.",
+        "tamilMeaning": "அது பல்பொருள் அங்காடிக்குள் இருக்கிறது.",
+        "englishMeaning": "It's inside the mart.",
+        "source": "textbook"
+      },
+      "tags": [
+        "getting-directions",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 184
+    }
+  ]
+}

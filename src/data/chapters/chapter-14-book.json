@@ -1,0 +1,1719 @@
+{
+  "chapter": 14,
+  "sourceFile": "14.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 180–189. Vocabulary panels, grammar explanations and examples, opening dialogue, both conversations, pronunciation section, useful expression, culture text and address examples, self-assessment, reading and listening questions, picture choices, and the printed listening script were reviewed against the page images. No blank practice response or test answer has been added.",
+  "limitations": [
+    "The supplied PDF references original audio tracks 93, 94, 95, 96, and 97, but contains no playable audio files. Each track is recorded as unavailable; browser-generated speech is not represented as source audio.",
+    "The source contains no answer key. Reading and listening choices and all fill-in/speaking activities are preserved without selecting or adding answers.",
+    "Tamil translations, romanization, and guided-practice examples are supplementary. Printed English glosses and translations are distinguished from learner support."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 180,
+      "title": {
+        "korean": "길 찾기",
+        "sourceEnglish": "Getting Directions",
+        "learnerTamil": "வழி கேட்பதும் கூறுவதும்"
+      },
+      "image": "/images/chapter-14/source-pages/page-180.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "길 찾기",
+            "sourceEnglish": "Getting Directions",
+            "learnerTamil": "வழி கேட்பதும் கூறுவதும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 180,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 180,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "위치와 방향에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about location and directions.",
+              "learnerTamil": "இடம் மற்றும் திசைகளைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "명령형 문장을 사용해 다른 사람에게 지시할 수 있다.",
+              "sourceEnglish": "Can use imperative sentences to give instructions to others.",
+              "learnerTamil": "கட்டளை வாக்கியங்களைப் பயன்படுத்தி மற்றவர்களுக்கு வழிமுறைகளைச் சொல்ல முடியும்."
+            }
+          ]
+        },
+        {
+          "id": "opening-directions-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "그림 대화",
+            "learnerEnglish": "Opening picture dialogue",
+            "learnerTamil": "தொடக்கப் பட உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 180,
+            "verification": "verified",
+            "note": "The source speech bubbles have no printed speaker names; neutral labels 가 and 나 are used."
+          },
+          "illustration": {
+            "src": "/images/chapter-14/hero-getting-directions.webp",
+            "alt": "People looking at a map on a phone, from the Chapter 14 opening page.",
+            "width": 1145,
+            "height": 635
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "이 근처에 약국이 있어요?",
+                  "learnerEnglish": "Is there a pharmacy nearby?",
+                  "learnerTamil": "இந்த அருகில் மருந்தகம் இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "네, 사거리에서 오른쪽으로 가세요.",
+                  "learnerEnglish": "Yes. Go right at the intersection.",
+                  "learnerTamil": "ஆம், நாற்சந்தியில் வலப்புறமாகச் செல்லுங்கள்."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 181,
+      "title": {
+        "korean": "어휘 1 · 위치와 방향",
+        "sourceEnglish": "VOCABULARY 1 · Location and Directions",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · இடமும் திசைகளும்"
+      },
+      "image": "/images/chapter-14/source-pages/page-181.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "location-directions-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "위치와 방향",
+            "sourceEnglish": "Location and Directions",
+            "learnerTamil": "இடமும் திசைகளும்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 181,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch14-v001",
+            "ch14-v002",
+            "ch14-v003",
+            "ch14-v004",
+            "ch14-v005",
+            "ch14-v006",
+            "ch14-v007",
+            "ch14-v008",
+            "ch14-v009",
+            "ch14-v010",
+            "ch14-v011"
+          ],
+          "paragraphs": [
+            {
+              "korean": "위치 명사는 기준이 되는 사물 뒤에 온다.",
+              "sourceEnglish": "Location nouns come after the reference object.",
+              "learnerTamil": "இடத்தைக் குறிக்கும் பெயர்ச்சொல், ஒப்பிடப்படும் பொருளுக்குப் பிறகு வரும்."
+            },
+            {
+              "korean": "예: 의자 위 · 건물 앞",
+              "learnerTamil": "எடுத்துக்காட்டு: நாற்காலியின் மேல் · கட்டிடத்தின் முன்புறம்"
+            }
+          ]
+        },
+        {
+          "id": "direction-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 181,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch14-v012",
+            "ch14-v013",
+            "ch14-v014",
+            "ch14-v015",
+            "ch14-v016"
+          ]
+        },
+        {
+          "id": "location-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை முடிக்கவும்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 181,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/location-exercise-pictures.webp",
+            "alt": "The three picture prompts for the location dialogue exercise on page 181.",
+            "width": 195,
+            "height": 470
+          },
+          "examples": [
+            {
+              "korean": "가: 자동차가 어디에 있어요? 나: 건물 앞에 있어요.",
+              "learnerTamil": "அ: கார் எங்கே இருக்கிறது? ஆ: கட்டிடத்தின் முன்புறத்தில் இருக்கிறது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-location-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை முடிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hospital-location",
+                  "prompt": {
+                    "korean": "가: 병원이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "அ: மருத்துவமனை எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "pharmacy-location",
+                  "prompt": {
+                    "korean": "가: 약국이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "அ: மருந்தகம் எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "bag-location",
+                  "prompt": {
+                    "korean": "가: 가방이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "அ: பை எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 182,
+      "title": {
+        "korean": "문법 1 · (으)로(방향)",
+        "sourceEnglish": "GRAMMAR 1 · (으)로 (Direction)",
+        "learnerTamil": "இலக்கணம் 1 · திசையைக் குறிக்கும் (으)로"
+      },
+      "image": "/images/chapter-14/source-pages/page-182.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "directional-particle-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "(으)로(방향)",
+            "learnerTamil": "(으)로 · திசை"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 182,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘(으)로’가 장소 명사와 결합하면 행위의 방향이나 목적지를 나타낸다.",
+              "sourceEnglish": "‘(으)로’ combines with a noun to show the direction or destination of an action.",
+              "learnerTamil": "‘(으)로’ இடத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேரும்போது, செயலின் திசை அல்லது இலக்கைக் குறிக்கிறது."
+            },
+            {
+              "korean": "받침 O → 으로 / 받침 X, 받침 ‘ㄹ’ → 로",
+              "learnerTamil": "받침 உள்ள பெயர்ச்சொல்லுக்கு 으로; 받침 இல்லாதது அல்லது ㄹ 받침 உள்ளதற்கு 로 சேர்க்கவும்."
+            },
+            {
+              "korean": "‘(으)로’가 구체 명사에 붙으면 수단, 방법, 도구, 재료를 나타낸다.",
+              "sourceEnglish": "When ‘(으)로’ is attached to a concrete noun, it indicates means, method, tool, or material.",
+              "learnerTamil": "‘(으)로’ ஒரு குறிப்பிட்ட பொருள் பெயருடன் வந்தால், வழிமுறை, கருவி அல்லது பொருளைக் குறிக்கலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "여기에서 오른쪽으로 가야 해요.",
+              "learnerTamil": "இங்கிருந்து வலப்புறமாகச் செல்ல வேண்டும்."
+            },
+            {
+              "korean": "마두 씨는 어디로 갔어요?",
+              "learnerTamil": "மது எங்கே சென்றார்?"
+            },
+            {
+              "korean": "이 기차는 서울로 가요.",
+              "learnerTamil": "இந்த ரயில் சியோலுக்குச் செல்கிறது."
+            },
+            {
+              "korean": "빗자루로 바닥을 쓸어요.",
+              "learnerTamil": "துடைப்பத்தால் தரையைப் பெருக்குகிறேன்."
+            },
+            {
+              "korean": "자전거로 출퇴근해요.",
+              "learnerTamil": "மிதிவண்டியில் வேலைக்குச் சென்று திரும்புகிறேன்."
+            },
+            {
+              "korean": "가: 어디로 가야 돼요? 나: 오른쪽으로 가야 돼요.",
+              "learnerTamil": "அ: எந்தப் பக்கம் செல்ல வேண்டும்? ஆ: வலப்புறமாகச் செல்ல வேண்டும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "choose-euro-ro",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "맞는 것에 O 하세요.",
+                "sourceEnglish": "Circle the correct option.",
+                "learnerTamil": "சரியான தெரிவை வட்டமிடவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "direction-choice-1",
+                  "prompt": {
+                    "korean": "(1) 닛차난 씨는 어느 쪽 (으로 / 로) 갔어요?",
+                    "learnerTamil": "(1) நிட்சனன் எந்தப் பக்கம் சென்றார்? (으로 / 로)"
+                  }
+                },
+                {
+                  "id": "direction-choice-2",
+                  "prompt": {
+                    "korean": "(2) 마두 씨는 5층 (으로 / 로) 갔어요.",
+                    "learnerTamil": "(2) மது ஐந்தாவது மாடிக்குச் சென்றார். (으로 / 로)"
+                  }
+                },
+                {
+                  "id": "direction-choice-3",
+                  "prompt": {
+                    "korean": "(3) 지금 사무실 (으로 / 로) 가야 돼요.",
+                    "learnerTamil": "(3) இப்போது அலுவலகத்திற்குச் செல்ல வேண்டும். (으로 / 로)"
+                  }
+                },
+                {
+                  "id": "direction-choice-4",
+                  "prompt": {
+                    "korean": "(4) 기숙사 안 (으로 / 로) 가야 돼요.",
+                    "learnerTamil": "(4) விடுதியின் உள்ளே செல்ல வேண்டும். (으로 / 로)"
+                  }
+                },
+                {
+                  "id": "direction-choice-5",
+                  "prompt": {
+                    "korean": "(5) 칼로 씨는 아래 (으로 / 로) 갔어요.",
+                    "learnerTamil": "(5) காலோ கீழே சென்றார். (으로 / 로)"
+                  }
+                },
+                {
+                  "id": "direction-choice-6",
+                  "prompt": {
+                    "korean": "(6) 프엉 씨 방은 여기에서 왼쪽 (으로 / 로) 가야 돼요.",
+                    "learnerTamil": "(6) ஃபுவோங் அறைக்குச் செல்ல இங்கிருந்து இடப்புறமாகச் செல்ல வேண்டும். (으로 / 로)"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "practice-direction-signs",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 계단 위쪽",
+                  "learnerTamil": "(1) படிக்கட்டுகள் வழியாக மேலே"
+                },
+                {
+                  "korean": "(2) 왼쪽",
+                  "learnerTamil": "(2) இடப்பக்கம்"
+                },
+                {
+                  "korean": "(3) 똑바로",
+                  "learnerTamil": "(3) நேராக"
+                },
+                {
+                  "korean": "(4) 아래쪽",
+                  "learnerTamil": "(4) கீழ்ப்பக்கம்"
+                }
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-14/conversation/direction-signs-exercise.webp",
+            "alt": "The example and four unmarked direction-sign prompts on page 182.",
+            "width": 1095,
+            "height": 260
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 183,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-14/source-pages/page-183.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "conversation-directions-stairway",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "CONVERSATION 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 183,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 93,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 93 on printed page 183, but contains no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/stairway-directions.webp",
+            "alt": "Two people talking on a stairway in the page 183 conversation photo.",
+            "width": 525,
+            "height": 485
+          },
+          "dialogue": [
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 어디 가요?",
+                  "sourceEnglish": "Wangmin, where are you going?",
+                  "learnerTamil": "வாங்மின், எங்கே செல்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "마두 씨 방에 가요. 마두 씨 방은 어디에 있어요?",
+                  "sourceEnglish": "I'm going to Madhu's room. Where is Madhu's room?",
+                  "learnerTamil": "மது அறைக்குச் செல்கிறேன். மது அறை எங்கே இருக்கிறது?"
+                }
+              ]
+            },
+            {
+              "speaker": "칼로",
+              "lines": [
+                {
+                  "korean": "마두 씨 방은 휴게실 옆에 있어요. 2층으로 가야 돼요.",
+                  "sourceEnglish": "Madhu's room is next to the lounge. You need to go to the 2nd floor.",
+                  "learnerTamil": "மது அறை ஓய்வறைக்கு அடுத்ததாக இருக்கிறது. இரண்டாவது மாடிக்குச் செல்ல வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "lines": [
+                {
+                  "korean": "고마워요.",
+                  "sourceEnglish": "Thank you.",
+                  "learnerTamil": "நன்றி."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "answer-me-stairway",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "where-is-wangmin-going",
+                  "prompt": {
+                    "korean": "왕민 씨는 어디에 가요?",
+                    "sourceEnglish": "Where is Wangmin going?",
+                    "learnerTamil": "வாங்மின் எங்கே செல்கிறார்?"
+                  }
+                },
+                {
+                  "id": "madhu-floor",
+                  "prompt": {
+                    "korean": "마두 씨의 방은 몇 층에 있어요?",
+                    "sourceEnglish": "What floor is Madhu's room on?",
+                    "learnerTamil": "மது அறை எந்த மாடியில் இருக்கிறது?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "directions-provided-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யவும்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 183,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/vending-machine-directions.webp",
+            "alt": "A picture prompt showing a vending machine and two people asking for directions.",
+            "width": 390,
+            "height": 330
+          },
+          "examples": [
+            {
+              "korean": "가: 어디에 가요? 나: 디안 씨 방에 가요. 디안 씨 방은 어디에 있어요? 가: 디안 씨 방은 휴게실 건너편에 있어요. 왼쪽으로 가야 돼요.",
+              "learnerTamil": "அ: எங்கே செல்கிறீர்கள்? ஆ: டியான் அறைக்குச் செல்கிறேன். டியான் அறை எங்கே இருக்கிறது? அ: ஓய்வறைக்கு எதிர்ப்புறத்தில் இருக்கிறது. இடப்புறமாகச் செல்ல வேண்டும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "practice-location-expressions",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the expressions below to practice.",
+                "learnerTamil": "கீழே உள்ள சொற்றொடர்களைப் பயன்படுத்திப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "휴게실 건너편, 왼쪽",
+                  "learnerTamil": "ஓய்வறைக்கு எதிர்ப்புறம், இடப்பக்கம்"
+                },
+                {
+                  "korean": "계단 옆, 오른쪽",
+                  "learnerTamil": "படிக்கட்டுகளுக்கு அடுத்து, வலப்பக்கம்"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-palatal-affricates",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㅈ, ㅉ, ㅊ",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · ㅈ, ㅉ, ㅊ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 183,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 94,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 94 on printed page 183, but contains no playable recording."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㅈ, ㅉ, ㅊ’는 경구개 파찰음이다. ‘ㅉ’는 공기의 세기가 가장 약한 자음이고, ‘ㅊ’는 공기의 세기가 가장 센 자음이다. ‘ㅈ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+              "sourceEnglish": "‘ㅈ, ㅉ, ㅊ’ are palatal affricates. ‘ㅉ’ is pronounced with the weakest aspiration, ‘ㅊ’ with the strongest, and ‘ㅈ’ with moderate aspiration.",
+              "learnerTamil": "ㅈ, ㅉ, ㅊ ஆகியவை அண்ண ஒலிகள். ㅉ-இல் காற்றழுத்தம் குறைவு; ㅊ-இல் அதிகம்; ㅈ-இல் நடுத்தரமாக இருக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 자, 짜, 차 : 조, 쪼, 초",
+              "learnerTamil": "(1) உச்சரிப்பு பயிற்சி: ja, jja, cha; jo, jjo, cho."
+            },
+            {
+              "korean": "(2) 자주, 짜다, 치마",
+              "learnerTamil": "(2) உச்சரிப்பு பயிற்சி: jaju, jjada, chima."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 184,
+      "title": {
+        "korean": "어휘 2 · 이동 동사",
+        "sourceEnglish": "VOCABULARY 2 · Movement Verbs",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · நகர்வு வினைச்சொற்கள்"
+      },
+      "image": "/images/chapter-14/source-pages/page-184.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "movement-verbs-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "이동 동사",
+            "sourceEnglish": "Movement Verbs",
+            "learnerTamil": "நகர்வு வினைச்சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 184,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch14-v017",
+            "ch14-v018",
+            "ch14-v019",
+            "ch14-v020",
+            "ch14-v021",
+            "ch14-v022",
+            "ch14-v023",
+            "ch14-v024",
+            "ch14-v025"
+          ],
+          "paragraphs": [
+            {
+              "korean": "S(Speaker, 화자)",
+              "sourceEnglish": "S (Speaker)",
+              "learnerTamil": "S என்பது பேசுபவரைக் குறிக்கிறது."
+            }
+          ]
+        },
+        {
+          "id": "crossing-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "길을 건널 때",
+            "learnerEnglish": "Crossing words",
+            "learnerTamil": "சாலையைக் கடக்கும்போது"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 184,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch14-v026",
+            "ch14-v027"
+          ]
+        },
+        {
+          "id": "movement-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 184,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch14-v028",
+            "ch14-v029",
+            "ch14-v030",
+            "ch14-v031",
+            "ch14-v032"
+          ]
+        },
+        {
+          "id": "movement-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை முடிக்கவும்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 184,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/movement-exercise-pictures.webp",
+            "alt": "Four uncompleted picture-based location dialogues on page 184.",
+            "width": 1135,
+            "height": 430
+          },
+          "activities": [
+            {
+              "id": "complete-movement-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை முடிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "movement-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 아지자 씨는 어디에 있어요? 나: 2층에 있어요. ____________.",
+                    "learnerTamil": "(1) அ: அஜீசா எங்கே இருக்கிறார்? ஆ: இரண்டாவது மாடியில் இருக்கிறார். ____________."
+                  }
+                },
+                {
+                  "id": "movement-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 은행은 어디에 있어요? 나: 건너편에 있어요. ____________.",
+                    "learnerTamil": "(2) அ: வங்கி எங்கே இருக்கிறது? ஆ: எதிர்ப்பக்கத்தில் இருக்கிறது. ____________."
+                  }
+                },
+                {
+                  "id": "movement-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 화장실이 어디에 있어요? 나: 1층에 있어요. ____________.",
+                    "learnerTamil": "(3) அ: கழிப்பறை எங்கே இருக்கிறது? ஆ: முதல் மாடியில் இருக்கிறது. ____________."
+                  }
+                },
+                {
+                  "id": "movement-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 프엉 씨, 어디에 있어요? 나: 3층에 있어요. ____________.",
+                    "learnerTamil": "(4) அ: ஃபுவோங், எங்கே இருக்கிறீர்கள்? ஆ: மூன்றாவது மாடியில் இருக்கிறேன். ____________."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 185,
+      "title": {
+        "korean": "문법 2 · -(으)세요",
+        "sourceEnglish": "GRAMMAR 2 · -(으)세요",
+        "learnerTamil": "இலக்கணம் 2 · -(으)세요 கட்டளை வடிவம்"
+      },
+      "image": "/images/chapter-14/source-pages/page-185.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "imperative-ending-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)세요",
+            "learnerTamil": "இலக்கணம் · -(으)세요 கட்டளை விகுதி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 185,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)세요’는 동사에 붙어 듣는 사람에게 어떠한 행동을 할 것을 명령하거나 요청할 때 사용한다.",
+              "sourceEnglish": "‘-(으)세요’ is attached to a verb to command or request the listener to perform a certain action.",
+              "learnerTamil": "கேட்பவர் ஒரு செயலைச் செய்யுமாறு கட்டளையிடவோ கோரவோ வினைச்சொல்லுடன் ‘-(으)세요’ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "받침 O → -으세요 (닦다 → 닦으세요) / 받침 X, 받침 ‘ㄹ’ → -세요 (가다 → 가세요, 밀다 → 미세요)",
+              "learnerTamil": "받침 உள்ள வினைச்சொல்லுக்கு -으세요; 받침 இல்லாதது அல்லது ㄹ-இல் முடியும் வினைச்சொல்லுக்கு -세요 சேர்க்கவும்."
+            },
+            {
+              "korean": "‘-(으)세요’는 명령할 때 주로 사용하고, ‘-아/어 주세요’는 부탁하거나 요청할 때 주로 사용한다.",
+              "sourceEnglish": "‘-(으)세요’ is typically used when giving commands, and ‘-아/어 주세요’ is mainly used when making a request or asking for a favor.",
+              "learnerTamil": "-(으)세요 பொதுவாகக் கட்டளையிடப் பயன்படும்; -아/어 주세요 உதவி அல்லது தயவை வேண்டிக் கேட்கப் பயன்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "창문을 닦으세요.",
+              "learnerTamil": "ஜன்னலைத் துடைக்கவும்."
+            },
+            {
+              "korean": "2층으로 올라가세요.",
+              "learnerTamil": "இரண்டாவது மாடிக்குச் செல்லுங்கள்."
+            },
+            {
+              "korean": "내일은 일찍 출근하세요.",
+              "learnerTamil": "நாளை சீக்கிரமாக வேலைக்குச் செல்லுங்கள்."
+            },
+            {
+              "korean": "문을 좀 닫아 주세요.",
+              "learnerTamil": "கதவைச் சற்றே மூடுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-imperative-sentences",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்து வாக்கியங்களை முடிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "imperative-fill-1",
+                  "prompt": {
+                    "korean": "(1) 약국은 건물 안에 있어요. 건물 안으로 ____________.",
+                    "learnerTamil": "(1) மருந்தகம் கட்டிடத்தின் உள்ளே உள்ளது. கட்டிடத்தின் உள்ளே ____________."
+                  }
+                },
+                {
+                  "id": "imperative-fill-2",
+                  "prompt": {
+                    "korean": "(2) 4층에는 화장실이 없어요. 3층으로 ____________.",
+                    "learnerTamil": "(2) நான்காவது மாடியில் கழிப்பறை இல்லை. மூன்றாவது மாடிக்கு ____________."
+                  }
+                },
+                {
+                  "id": "imperative-fill-3",
+                  "prompt": {
+                    "korean": "(3) 편의점은 맞은편에 있어요. 횡단보도를 ____________.",
+                    "learnerTamil": "(3) வசதிக்கடை எதிர்ப்பக்கத்தில் உள்ளது. பாதசாரிக் கடவையை ____________."
+                  }
+                },
+                {
+                  "id": "imperative-fill-4",
+                  "prompt": {
+                    "korean": "(4) 내일 우리 집에서 프엉 씨 생일 파티를 할 거예요. 6시에 우리 집에 ____________.",
+                    "learnerTamil": "(4) நாளை எங்கள் வீட்டில் ஃபுவோங்கின் பிறந்தநாள் விழா. ஆறு மணிக்கு எங்கள் வீட்டிற்கு ____________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "오다 · 들어가다 · 건너가다 · 내려가다",
+                  "learnerTamil": "வருதல் · உள்ளே செல்லுதல் · கடந்து செல்லுதல் · கீழே செல்லுதல்"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "building-floor-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the picture and complete the conversations as shown in the example.",
+            "learnerTamil": "படத்தைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை முடிக்கவும்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 185,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/building-floor-directory.webp",
+            "alt": "A multi-floor building directory used in the page 185 dialogue practice.",
+            "width": 445,
+            "height": 550
+          },
+          "examples": [
+            {
+              "korean": "[보기] 가: 병원이 어디에 있어요? 나: 3층에 있어요. 3층으로 올라가세요.",
+              "learnerTamil": "[எடுத்துக்காட்டு] அ: மருத்துவமனை எங்கே? ஆ: மூன்றாவது மாடியில் உள்ளது. மூன்றாவது மாடிக்குச் செல்லுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-building-directions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the picture.",
+                "learnerTamil": "படத்தைப் பார்த்து உரையாடல்களை முடிக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "building-dialogue-convenience-store",
+                  "prompt": {
+                    "korean": "(1) 가: 편의점이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "(1) அ: வசதிக்கடை எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "building-dialogue-post-office",
+                  "prompt": {
+                    "korean": "(2) 가: 우체국이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "(2) அ: தபால் அலுவலகம் எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "building-dialogue-pharmacy",
+                  "prompt": {
+                    "korean": "(3) 가: 약국이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "(3) அ: மருந்தகம் எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "building-dialogue-coffee-shop",
+                  "prompt": {
+                    "korean": "(4) 가: 커피숍이 어디에 있어요? 나: ____________________.",
+                    "learnerTamil": "(4) அ: காபிக்கடை எங்கே இருக்கிறது? ஆ: ____________________."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 186,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-14/source-pages/page-186.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "conversation-pharmacy-and-mart",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "CONVERSATION 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 186,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 95,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 95 on printed page 186, but contains no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/map-phone-directions.webp",
+            "alt": "A phone displaying a map and location pin, printed beside the page 186 conversation.",
+            "width": 475,
+            "height": 480
+          },
+          "dialogue": [
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "회사 근처에 약국이 있어요?",
+                  "sourceEnglish": "Is there a pharmacy near the office?",
+                  "learnerTamil": "அலுவலகத்திற்கு அருகில் மருந்தகம் இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "프영",
+              "lines": [
+                {
+                  "korean": "네, 가까워요. 마트 안에 있어요.",
+                  "sourceEnglish": "Yes, it's close. It's inside the mart.",
+                  "learnerTamil": "ஆம், அருகில்தான். அது பல்பொருள் அங்காடிக்குள் இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "마트에 어떻게 가요?",
+                  "sourceEnglish": "How do I get to the mart?",
+                  "learnerTamil": "பல்பொருள் அங்காடிக்கு எப்படி செல்வது?"
+                }
+              ]
+            },
+            {
+              "speaker": "프영",
+              "lines": [
+                {
+                  "korean": "회사 앞 사거리에서 오른쪽으로 가세요. 그러면 마트가 있어요.",
+                  "sourceEnglish": "Go right at the intersection in front of the office. Then, you'll see the mart.",
+                  "learnerTamil": "அலுவலகத்திற்கு முன்னால் உள்ள நாற்சந்தியில் வலப்புறமாகச் செல்லுங்கள். அப்போது பல்பொருள் அங்காடியைக் காண்பீர்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "lines": [
+                {
+                  "korean": "감사합니다.",
+                  "sourceEnglish": "Thank you.",
+                  "learnerTamil": "நன்றி."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "answer-me-mart",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "ANSWER ME!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "pharmacy-location-answer",
+                  "prompt": {
+                    "korean": "약국이 어디에 있어요?",
+                    "sourceEnglish": "Where is the pharmacy?",
+                    "learnerTamil": "மருந்தகம் எங்கே இருக்கிறது?"
+                  }
+                },
+                {
+                  "id": "mart-directions-answer",
+                  "prompt": {
+                    "korean": "마트에 어떻게 가요?",
+                    "sourceEnglish": "How do they get to the mart?",
+                    "learnerTamil": "பல்பொருள் அங்காடிக்கு எப்படி செல்கிறார்கள்?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "neighborhood-direction-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யவும்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 186,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/neighborhood-directions.webp",
+            "alt": "A four-way neighborhood scene with a post office, hospital, shop, and bank.",
+            "width": 380,
+            "height": 325
+          },
+          "examples": [
+            {
+              "korean": "가: 이 근처에 병원이 있어요? 나: 네. 사거리에서 오른쪽으로 가세요. 가: 감사합니다.",
+              "learnerTamil": "அ: இந்த அருகில் மருத்துவமனை இருக்கிறதா? ஆ: ஆம். நாற்சந்தியில் வலப்புறமாகச் செல்லுங்கள். அ: நன்றி."
+            }
+          ],
+          "activities": [
+            {
+              "id": "practice-neighborhood-directions",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Use the expressions below to practice.",
+                "learnerTamil": "கீழே உள்ள சொற்றொடர்களைப் பயன்படுத்திப் பயிற்சி செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "병원, 오른쪽으로 가다",
+                  "learnerTamil": "மருத்துவமனை, வலப்புறமாகச் செல்லுதல்"
+                },
+                {
+                  "korean": "우체국, 왼쪽으로 가다",
+                  "learnerTamil": "தபால் அலுவலகம், இடப்புறமாகச் செல்லுதல்"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-asking-directions",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 말씀 좀 여쭙겠습니다.",
+            "sourceEnglish": "USEFUL EXPRESSION · Excuse me, may I ask you something?",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · ஒரு விஷயம் கேட்கலாமா?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 186,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 96,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 96 on printed page 186, but contains no playable recording."
+          },
+          "examples": [
+            {
+              "korean": "가: 말씀 좀 여쭙겠습니다. 지하철역에 어떻게 가요?",
+              "sourceEnglish": "Excuse me, may I ask you something? How do I get to the subway station?",
+              "learnerTamil": "அ: ஒரு விஷயம் கேட்கலாமா? சுரங்க ரயில் நிலையத்திற்கு எப்படி செல்வது?"
+            },
+            {
+              "korean": "나: 저기 사거리에서 오른쪽으로 가세요.",
+              "sourceEnglish": "Go right at the intersection over there.",
+              "learnerTamil": "ஆ: அங்கே உள்ள நாற்சந்தியில் வலப்புறமாகச் செல்லுங்கள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 187,
+      "title": {
+        "korean": "문화와 정보 · 도로명 주소",
+        "sourceEnglish": "CULTURE & INFORMATION · Street Addresses",
+        "learnerTamil": "கலாசாரமும் தகவலும் · தெருப் பெயர் முகவரிகள்"
+      },
+      "image": "/images/chapter-14/source-pages/page-187.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "street-address-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "도로명 주소",
+            "sourceEnglish": "Street Addresses",
+            "learnerTamil": "தெருப் பெயர் முகவரிகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 187,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국에서는 ‘도로명 주소’를 사용합니다. 도로명 주소란 지정된 도로명을 기준으로 주소를 표기하는 것을 말하는데, 도로의 이름이 기준이기 때문에 주소를 알기 쉽습니다. 그래서 도로명 주소만 있으면 원하는 곳을 찾아갈 수 있습니다. 위의 예를 보면 알 수 있듯이 한국의 도로명 주소는 영어와는 반대로 큰 단위부터 시작하여 점차 작은 단위로 적습니다. 도로명 주소는 다음과 같이 구성됩니다.",
+              "sourceEnglish": "In Korea, ‘street name addresses’ are used. A street name address refers to an address system based on designated street names, making it easy to find an address because the street name is the reference point. So, as long as you have the street name, you can find your destination. As shown in the example above, Korean addresses start with a large unit and gradually move to smaller units, which is the opposite of how it is written in English. Addresses in Korea are structured as follows:",
+              "learnerTamil": "கொரியாவில் “தெருப் பெயர் முகவரி” முறை பயன்படுத்தப்படுகிறது. குறிப்பிட்ட தெருப் பெயரை அடிப்படையாகக் கொண்ட முகவரி முறையால் இடத்தைக் கண்டுபிடிப்பது எளிதாகிறது. தெருப் பெயர் தெரிந்தால் இலக்கை அடையலாம். கொரிய முகவரிகள் ஆங்கில முகவரிகளுக்கு மாறாகப் பெரிய நிர்வாகப் பகுதியிலிருந்து சிறிய பகுதிக்குச் செல்கின்றன."
+            },
+            {
+              "korean": "장소 · 언어 · 주소",
+              "learnerEnglish": "Place · Language · Address",
+              "learnerTamil": "இடம் · மொழி · முகவரி"
+            },
+            {
+              "korean": "경복궁 (한글): 서울특별시 종로구 사직로 161 · (영어):",
+              "sourceEnglish": "161, Sajik-ro, Jongno-gu, Seoul, Republic of Korea.",
+              "learnerEnglish": "Gyeongbokgung Palace",
+              "learnerTamil": "கியோங்பொகுங் அரண்மனை: சியோல், ஜொங்னோ-கு, சாஜிக்-ரோ 161."
+            },
+            {
+              "korean": "한국산업인력공단 (한글): 울산광역시 중구 종가로 345 · (영어):",
+              "sourceEnglish": "345, Jongga-ro, Jung-gu, Ulsan, Republic of Korea.",
+              "learnerEnglish": "Korea Human Resources Development Service",
+              "learnerTamil": "கொரிய மனிதவள மேம்பாட்டு சேவை: உல்சான், ஜுங்-கு, ஜொங்-கா-ரோ 345."
+            },
+            {
+              "korean": "시/도: 해당 건물이 위치한 ‘시’나 ‘도’를 나타냅니다. 위에서는 ‘서울특별시’와 ‘울산광역시’가 이에 해당합니다.",
+              "sourceEnglish": "City/Province: Indicates the city or province where the building is located. In the example, this is ‘Seoul’ and ‘Ulsan Metropolitan City’.",
+              "learnerTamil": "நகரம்/மாகாணம்: கட்டிடம் அமைந்துள்ள நகரம் அல்லது மாகாணத்தைக் குறிக்கிறது. எடுத்துக்காட்டில், சியோலும் உல்சான் பெருநகரமும் இதற்குரியவை."
+            },
+            {
+              "korean": "시/군/구: ‘시’나 ‘도’의 하위 행정구역을 나타냅니다. 특별시나 광역시의 경우 ‘구’나 ‘군’, ‘도’의 경우 ‘시’ 또는 ‘군’이 쓰입니다. 위에서는 ‘종로구’와 ‘중구’가 이에 해당합니다.",
+              "sourceEnglish": "District/County/Neighborhood: Refers to the administrative district under the city or province. In the case of special cities or metropolitan cities, ‘구 (district)’ or ‘군 (county)’ is used and in the case of provinces, ‘시 (city)’ or ‘군 (county)’ is used. In the example, this is ‘Jongno-gu’ and ‘Jung-gu’.",
+              "learnerTamil": "மாவட்டம்/கவுண்டி/பகுதி: நகரம் அல்லது மாகாணத்திற்குக் கீழுள்ள நிர்வாகப் பகுதியைக் குறிக்கிறது. எடுத்துக்காட்டில் ஜொங்னோ-கு மற்றும் ஜுங்-கு."
+            },
+            {
+              "korean": "도로명: 해당 건물이 위치한 도로의 이름을 나타냅니다. 8차로 이상일 경우에는 ‘대로’, 2차로에서 7차로까지는 ‘로’, ‘로’보다 좁은 길은 ‘길’로 구분됩니다. 예를 들어, ‘달구벌대로’, ‘테헤란로’, ‘소담길’ 등이 있습니다. 위에서는 ‘사직로’와 ‘종가로’가 이에 해당합니다.",
+              "sourceEnglish": "Street Name: Indicates the name of the street where the building is located. Roads with eight or more lanes are called ‘daero’, roads with two to seven lanes are called ‘ro’, and smaller roads are called ‘gil’. Examples include ‘Dalgubeol-daero’, ‘Teheran-ro’, and ‘Sodam-gil’. In the example this is ‘Sajik-ro’ and ‘Jongga-ro’.",
+              "learnerTamil": "தெருப் பெயர்: கட்டிடம் அமைந்துள்ள தெருவின் பெயர். எட்டு அல்லது அதற்கு மேற்பட்ட வழித்தடமுள்ள சாலைகள் ‘டேரோ’, இரண்டு முதல் ஏழு வழித்தடமுள்ளவை ‘ரோ’, அதைவிடச் சிறியவை ‘கில்’ என வகைப்படுத்தப்படுகின்றன."
+            },
+            {
+              "korean": "건물 번호: 해당 건물의 번호를 나타냅니다. 왼쪽 건물은 홀수, 오른쪽 건물은 짝수로 표시합니다. 위에서는 161과 345가 이에 해당합니다.",
+              "sourceEnglish": "Building Number: Indicates the number of the building. Odd numbers are on the left side of the street, and even numbers are on the right side. In the example, this is 161 and 345.",
+              "learnerTamil": "கட்டிட எண்: கட்டிடத்தின் எண்ணைக் குறிக்கிறது. தெருவின் இடப்புறத்தில் ஒற்றை எண்களும் வலப்புறத்தில் இரட்டை எண்களும் அமைந்திருக்கும். எடுத்துக்காட்டில் 161 மற்றும் 345."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 187,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "위치와 방향에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about location and directions.",
+              "learnerTamil": "இடம் மற்றும் திசைகளைப் பற்றிக் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "명령형 문장을 사용해 다른 사람에게 지시할 수 있다.",
+              "sourceEnglish": "I can use imperative sentences to give instructions to others.",
+              "learnerTamil": "கட்டளை வாக்கியங்களைப் பயன்படுத்தி மற்றவர்களுக்கு வழிமுறைகளைச் சொல்ல முடியும்."
+            },
+            {
+              "korean": "이동 동사의 의미를 알고 상황에 맞게 사용할 수 있다.",
+              "sourceEnglish": "I can understand the meaning of movement verbs and use them appropriately in context.",
+              "learnerTamil": "நகர்வு வினைச்சொற்களின் பொருளைப் புரிந்து சூழலுக்கேற்ப பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 188,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-14/source-pages/page-188.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 188,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/reading-picture-options.webp",
+            "alt": "Unmarked picture choices for the first two reading questions on page 188.",
+            "width": 1150,
+            "height": 705
+          },
+          "activities": [
+            {
+              "id": "reading-practice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "[1–2] கீழ்க்கண்ட உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-direction-picture",
+                  "prompt": {
+                    "korean": "1. 내려와요.",
+                    "learnerTamil": "1. கீழே வருகிறார்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-left-turn-picture",
+                  "prompt": {
+                    "korean": "2. 왼쪽으로 가요.",
+                    "learnerTamil": "2. இடப்புறமாகச் செல்லுங்கள்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-word-below",
+                  "prompt": {
+                    "korean": "3. 다음 내용과 관계있는 것을 고르십시오.",
+                    "learnerTamil": "3. கீழ்க்கண்ட சொல்லுடன் தொடர்புடையதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "위치",
+                        "learnerTamil": "இடம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "국적",
+                        "learnerTamil": "தேசியம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "취미",
+                        "learnerTamil": "பொழுதுபோக்கு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "가족",
+                        "learnerTamil": "குடும்பம்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "아래",
+                      "learnerTamil": "கீழே"
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-correct-underlined-part",
+                  "prompt": {
+                    "korean": "4. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerTamil": "4. கீழ்க்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "여기에 이름을 쓰세요.",
+                        "learnerTamil": "இங்கே உங்கள் பெயரை எழுதுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "이 층으로 올라가세요.",
+                        "learnerTamil": "இந்த மாடிக்குச் செல்லுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "여기에서 손에 씻으세요.",
+                        "learnerTamil": "இங்கே கையில் கழுவுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "사무실 안에서 들어오세요.",
+                        "learnerTamil": "அலுவலகத்தின் உள்ளிருந்து உள்ளே வாருங்கள்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-street-address-passage",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerTamil": "5. கீழே உள்ள உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "한국의 도로명 주소를 쓰는 순서는 영어와 같습니다.",
+                        "learnerTamil": "கொரிய தெருப் பெயர் முகவரி எழுதும் வரிசை ஆங்கிலத்தைப் போலவே உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "한국의 도로명 주소를 보고 길을 찾는 것은 쉽지 않습니다.",
+                        "learnerTamil": "கொரிய தெருப் பெயர் முகவரியைப் பார்த்து வழியைக் கண்டுபிடிப்பது எளிதல்ல."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "한국의 도로명 주소에서는 도시의 이름을 표기하지 않습니다.",
+                        "learnerTamil": "கொரிய தெருப் பெயர் முகவரியில் நகரத்தின் பெயர் எழுதப்படுவதில்லை."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "한국의 도로명 주소에는 건물의 번호가 가장 나중에 나옵니다.",
+                        "learnerTamil": "கொரிய தெருப் பெயர் முகவரியில் கட்டிட எண் கடைசியாக வருகிறது."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 ‘도로명 주소’를 사용합니다. 도로의 이름을 기준으로 주소를 표기하기 때문에 쉽게 위치를 파악할 수 있습니다. 한국의 도로명 주소는 영어 주소 표기 방식과 달리 ‘도시명, 구, 도로명, 건물 번호’와 같이 큰 단위에서 작은 단위의 순서로 표기합니다.",
+                      "learnerTamil": "கொரியாவில் “தெருப் பெயர் முகவரி” முறை பயன்படுத்தப்படுகிறது. தெருப் பெயரை அடிப்படையாகக் கொண்டு முகவரி எழுதப்படுவதால் இடத்தைக் கண்டுபிடிப்பது எளிது. ஆங்கில முகவரி முறையைப் போலல்லாமல், கொரிய முகவரி நகரம், மாவட்டம், தெருப் பெயர், கட்டிட எண் எனப் பெரிய பகுதியிலிருந்து சிறிய பகுதிக்குச் செல்கிறது."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 189,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-14/source-pages/page-189.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 189,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 97,
+            "status": "unavailable",
+            "note": "The supplied PDF references track 97 on printed page 189, but contains no playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-14/conversation/listening-picture-options.webp",
+            "alt": "Unmarked picture choices for listening questions 3–5 on page 189.",
+            "width": 1310,
+            "height": 810
+          },
+          "activities": [
+            {
+              "id": "listening-response-practice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerTamil": "[1–2] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-response-1",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "병원이 있어요.",
+                        "learnerTamil": "மருத்துவமனை இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "오후에 병원에 가요.",
+                        "learnerTamil": "பிற்பகலில் மருத்துவமனைக்குச் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "마트 맞은편에 있어요.",
+                        "learnerTamil": "பல்பொருள் அங்காடிக்கு எதிர்ப்புறத்தில் இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "마트는 여기서 멀어요.",
+                        "learnerTamil": "பல்பொருள் அங்காடி இங்கிருந்து தொலைவில் உள்ளது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-response-2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "환전하러 은행에 가요.",
+                        "learnerTamil": "பணம் மாற்ற வங்கிக்குச் செல்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "신분증을 가지고 가세요.",
+                        "learnerTamil": "அடையாள அட்டையை எடுத்துச் செல்லுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "은행은 네 시 반에 문을 닫아요.",
+                        "learnerTamil": "வங்கி நான்கு முப்பதுக்கு மூடுகிறது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "편의점 앞에서 오른쪽으로 가세요.",
+                        "learnerTamil": "வசதிக்கடைக்கு முன்பாக வலப்புறமாகச் செல்லுங்கள்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-picture-practice",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~5] 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerTamil": "[3–5] கேட்டு, கேட்ட உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-picture-directory",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "3F 영화관 · 2F 편의점 · 1F 식당 · B1 주차장",
+                        "learnerTamil": "3வது மாடி: திரையரங்கு · 2வது மாடி: வசதிக்கடை · 1வது மாடி: உணவகம் · B1: வாகன நிறுத்தம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "3F 영화관 · 2F 식당 · 1F 편의점 · B1 주차장",
+                        "learnerTamil": "3வது மாடி: திரையரங்கு · 2வது மாடி: உணவகம் · 1வது மாடி: வசதிக்கடை · B1: வாகன நிறுத்தம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "3F 주차장 · 2F 영화관 · 1F 편의점 · B1 식당",
+                        "learnerTamil": "3வது மாடி: வாகன நிறுத்தம் · 2வது மாடி: திரையரங்கு · 1வது மாடி: வசதிக்கடை · B1: உணவகம்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "3F 식당 · 2F 영화관 · 1F 편의점 · B1 주차장",
+                        "learnerTamil": "3வது மாடி: உணவகம் · 2வது மாடி: திரையரங்கு · 1வது மாடி: வசதிக்கடை · B1: வாகன நிறுத்தம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-picture-car-location",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-picture-pharmacy-location",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "korean": "듣기 지문 · 1. 남: 병원이 어디에 있어요?",
+              "learnerEnglish": "Printed listening script · 1. Man: Where is the hospital?",
+              "learnerTamil": "கேட்புப் பயிற்சி உரை · 1. ஆண்: மருத்துவமனை எங்கே இருக்கிறது?"
+            },
+            {
+              "korean": "2. 남: 은행에 어떻게 가요?",
+              "learnerEnglish": "2. Man: How do I get to the bank?",
+              "learnerTamil": "2. ஆண்: வங்கிக்கு எப்படி செல்வது?"
+            },
+            {
+              "korean": "3. 남: 식당은 몇 층에 있어요? 여: 식당은 2층에 있어요.",
+              "learnerEnglish": "3. Man: What floor is the restaurant on? Woman: The restaurant is on the 2nd floor.",
+              "learnerTamil": "3. ஆண்: உணவகம் எந்த மாடியில் உள்ளது? பெண்: உணவகம் இரண்டாவது மாடியில் உள்ளது."
+            },
+            {
+              "korean": "4. 남: 자동차가 어디에 있어요? 여: 건물 사이에 있어요.",
+              "learnerEnglish": "4. Man: Where is the car? Woman: It is between the buildings.",
+              "learnerTamil": "4. ஆண்: கார் எங்கே இருக்கிறது? பெண்: கட்டிடங்களுக்கு இடையில் இருக்கிறது."
+            },
+            {
+              "korean": "5. 남: 약국이 어디에 있어요? 여: 약국이 병원 옆에 있어요.",
+              "learnerEnglish": "5. Man: Where is the pharmacy? Woman: The pharmacy is next to the hospital.",
+              "learnerTamil": "5. ஆண்: மருந்தகம் எங்கே இருக்கிறது? பெண்: மருந்தகம் மருத்துவமனைக்கு அருகில் இருக்கிறது."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

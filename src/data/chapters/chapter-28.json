@@ -113,7 +113,7 @@
   "source": {
     "file": "28.pdf (user-provided source)",
     "pages": "Printed pages 320–329",
-    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 320–329. The chapter opening and learning objectives, both holiday vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are retained where supplied.",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 320–329. The chapter opening and learning objectives, both holiday vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are retained where supplied. Vocabulary-card artwork is cropped to one illustration per item. The seven entries without dedicated printed illustrations use separate crops of the closest relevant artwork from the chapter; no new artwork was invented.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-22",
     "reviewedPages": [
@@ -148,7 +148,7 @@
       "englishMeaning": "Lunar New Year (January 1st on the lunar calendar)",
       "sourceEnglish": "Lunar New Year (January 1st on the lunar calendar)",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날은 음력 1월 1일이에요.",
@@ -175,7 +175,7 @@
       "englishMeaning": "to wear hanbok (traditional Korean clothing)",
       "sourceEnglish": "to wear hanbok (traditional Korean clothing)",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날에 한복을 입어요.",
@@ -202,7 +202,7 @@
       "englishMeaning": "to do the New Year's bow",
       "sourceEnglish": "to do the New Year's bow",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날에 어른들께 세배해요.",
@@ -229,7 +229,7 @@
       "englishMeaning": "to give well-wishing remarks",
       "sourceEnglish": "to give well-wishing remarks",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "새해에 가족에게 덕담을 해요.",
@@ -256,7 +256,7 @@
       "englishMeaning": "to receive well-wishing remarks",
       "sourceEnglish": "to receive well-wishing remarks",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "할머니께 덕담을 들어요.",
@@ -283,7 +283,7 @@
       "englishMeaning": "to hold a memorial service for ancestors",
       "sourceEnglish": "to hold a memorial service for ancestors",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날 아침에 차례를 지내요.",
@@ -310,7 +310,7 @@
       "englishMeaning": "to eat tteokguk (sliced rice cake soup)",
       "sourceEnglish": "to eat tteokguk (sliced rice cake soup)",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날에 떡국을 먹어요.",
@@ -337,7 +337,7 @@
       "englishMeaning": "to give new year's cash gift",
       "sourceEnglish": "to give new year's cash gift",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른들이 아이들에게 세뱃돈을 줘요.",
@@ -364,7 +364,7 @@
       "englishMeaning": "to receive new year's cash gift",
       "sourceEnglish": "to receive new year's cash gift",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아이들이 세뱃돈을 받아요.",
@@ -391,7 +391,7 @@
       "englishMeaning": "to bow",
       "sourceEnglish": "to bow",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "어른들께 절해요.",
@@ -418,7 +418,7 @@
       "englishMeaning": "Yunnori",
       "sourceEnglish": "Yunnori",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날에 가족과 윷놀이를 해요.",
@@ -445,7 +445,7 @@
       "englishMeaning": "Jegichagi",
       "sourceEnglish": "Jegichagi",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구와 제기차기를 해요.",
@@ -472,7 +472,7 @@
       "englishMeaning": "kite flying",
       "sourceEnglish": "kite flying",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "공원에서 연날리기를 해요.",
@@ -499,7 +499,7 @@
       "englishMeaning": "tradition",
       "sourceEnglish": "tradition",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "윷놀이는 한국의 전통이에요.",
@@ -526,7 +526,7 @@
       "englishMeaning": "long holiday",
       "sourceEnglish": "long holiday",
       "category": "Lunar New Year",
-      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "설날 연휴에 고향에 가요.",
@@ -553,7 +553,7 @@
       "englishMeaning": "Chuseok (August 15th on the lunar calendar)",
       "sourceEnglish": "Chuseok (August 15th on the lunar calendar)",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석은 음력 8월 15일이에요.",
@@ -580,7 +580,7 @@
       "englishMeaning": "to visit one's hometown",
       "sourceEnglish": "to visit one's hometown",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석 연휴에 고향에 내려가요.",
@@ -607,7 +607,7 @@
       "englishMeaning": "to visit parents",
       "sourceEnglish": "to visit parents",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "명절에 부모님을 찾아뵈어요.",
@@ -634,7 +634,7 @@
       "englishMeaning": "to visit relatives' homes",
       "sourceEnglish": "to visit relatives' homes",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석에 친척집에 가요.",
@@ -661,7 +661,7 @@
       "englishMeaning": "to visit ancestral graves",
       "sourceEnglish": "to visit ancestral graves",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "가족들과 함께 성묘해요.",
@@ -688,7 +688,7 @@
       "englishMeaning": "to prepare Chuseok food",
       "sourceEnglish": "to prepare Chuseok food",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "가족과 추석 음식을 장만해요.",
@@ -715,7 +715,7 @@
       "englishMeaning": "to make songpyeon",
       "sourceEnglish": "to make songpyeon",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석 전날에 송편을 만들어요.",
@@ -742,7 +742,7 @@
       "englishMeaning": "to set up the memorial table",
       "sourceEnglish": "to set up the memorial table",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아침에 차례상을 차려요.",
@@ -769,7 +769,7 @@
       "englishMeaning": "tug-of-war",
       "sourceEnglish": "tug-of-war",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "명절 행사에서 줄다리기를 해요.",
@@ -796,7 +796,7 @@
       "englishMeaning": "Ganggangsullae",
       "sourceEnglish": "Ganggangsullae",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "예전에는 추석날 밤에 강강술래를 했어요.",
@@ -823,7 +823,7 @@
       "englishMeaning": "to look at the full moon",
       "sourceEnglish": "to look at the full moon",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "밤에 보름달을 봐요.",
@@ -850,7 +850,7 @@
       "englishMeaning": "to make a wish",
       "sourceEnglish": "to make a wish",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "보름달을 보고 소원을 빌어요.",
@@ -877,7 +877,7 @@
       "englishMeaning": "the day before",
       "sourceEnglish": "the day before",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석 전날에 가족들이 모여요.",
@@ -904,7 +904,7 @@
       "englishMeaning": "to gather",
       "sourceEnglish": "to gather",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "명절에 가족들이 함께 모여요.",
@@ -931,7 +931,7 @@
       "englishMeaning": "to see/visit (honorific)",
       "sourceEnglish": "to see/visit (honorific)",
       "category": "Chuseok",
-      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "image": "/images/chapter-28/vocabulary/items/ch28-v030.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "추석에 할머니를 뵈어요.",

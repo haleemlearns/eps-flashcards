@@ -123,7 +123,7 @@
   "source": {
     "file": "23.pdf (user-provided source)",
     "pages": "Printed pages 270–279",
-    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 270–279. The chapter objectives, postal-mail and post-office vocabulary, both grammar lessons and activities, two post-office conversations, pronunciation, useful expression, Korean postal-services text, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented.",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 270–279. The chapter objectives, postal-mail and post-office vocabulary, both grammar lessons and activities, two post-office conversations, pronunciation, useful expression, Korean postal-services text, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented. Each vocabulary entry has its own crop. Terms printed only as labels within the envelope diagram or related-word strips are isolated to their individual labels; illustrated mail types and post-office actions use separate item-level crops.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -159,7 +159,7 @@
       "englishMeaning": "letter envelope",
       "sourceEnglish": "letter envelope",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "봉투에 주소와 우편번호를 쓰세요.",
@@ -185,7 +185,7 @@
       "englishMeaning": "sender",
       "sourceEnglish": "sender",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "보내는 사람의 주소를 확인하세요.",
@@ -211,7 +211,7 @@
       "englishMeaning": "address",
       "sourceEnglish": "address",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "봉투에 이름과 주소를 쓰셨어요?",
@@ -237,7 +237,7 @@
       "englishMeaning": "post code",
       "sourceEnglish": "post code",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "우편번호를 정확히 써 주세요.",
@@ -263,7 +263,7 @@
       "englishMeaning": "stamp",
       "sourceEnglish": "stamp",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "우표를 봉투에 붙였어요.",
@@ -289,7 +289,7 @@
       "englishMeaning": "recipient",
       "sourceEnglish": "recipient",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/envelope-layout.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "받는 사람의 주소를 확인해 주세요.",
@@ -315,7 +315,7 @@
       "englishMeaning": "mail",
       "sourceEnglish": "mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/mail-types.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "우편물을 등기 우편으로 보낼 수 있어요.",
@@ -341,7 +341,7 @@
       "englishMeaning": "standard mail",
       "sourceEnglish": "standard mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/standard-mail.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "일반 우편은 사흘쯤 걸리고 등기 우편은 이틀쯤 걸려요.",
@@ -367,7 +367,7 @@
       "englishMeaning": "registered mail",
       "sourceEnglish": "registered mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/registered-mail.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "서류를 등기 우편으로 보냈습니다.",
@@ -393,7 +393,7 @@
       "englishMeaning": "domestic package",
       "sourceEnglish": "domestic package",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이 소포를 부산으로 보내고 싶은데 지금 보내면 언제 도착해요?",
@@ -419,7 +419,7 @@
       "englishMeaning": "international mail",
       "sourceEnglish": "international mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/international-mail.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "태국으로 국제 우편을 보내고 싶은데 얼마나 걸려요?",
@@ -445,7 +445,7 @@
       "englishMeaning": "mailbox",
       "sourceEnglish": "mailbox",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/mailbox.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "편지를 우체통에 넣었어요.",
@@ -471,7 +471,7 @@
       "englishMeaning": "package delivery service",
       "sourceEnglish": "package delivery service",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/services/deliver-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "택배를 언제 받을 수 있어요?",
@@ -497,7 +497,7 @@
       "englishMeaning": "registered package",
       "sourceEnglish": "registered package",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "중요한 물건은 등기 소포로 보내세요.",
@@ -523,7 +523,7 @@
       "englishMeaning": "next-day delivery",
       "sourceEnglish": "next-day delivery",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/next-day-delivery.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그럼 익일 특급으로 보내 주세요.",
@@ -549,7 +549,7 @@
       "englishMeaning": "regular package",
       "sourceEnglish": "regular package",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/domestic-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "일반 소포는 보통 3일이 걸려요.",
@@ -575,7 +575,7 @@
       "englishMeaning": "air mail",
       "sourceEnglish": "air mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/international-mail.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "일반 항공 우편으로 보내면 27,000원이에요.",
@@ -601,7 +601,7 @@
       "englishMeaning": "surface mail",
       "sourceEnglish": "surface mail",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/surface-mail.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "필리핀으로 선박 우편을 보내고 싶어요.",
@@ -627,7 +627,7 @@
       "englishMeaning": "Express Mail Service (EMS)",
       "sourceEnglish": "Express Mail Service (EMS)",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/conversation/ems-on-scale.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그럼 EMS로 보내 주세요.",
@@ -653,7 +653,7 @@
       "englishMeaning": "one day",
       "sourceEnglish": "one day",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "익일 특급으로 보내면 하루 만에 도착해요.",
@@ -679,7 +679,7 @@
       "englishMeaning": "two days",
       "sourceEnglish": "two days",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "등기 우편은 이틀쯤 걸려요.",
@@ -705,7 +705,7 @@
       "englishMeaning": "three days",
       "sourceEnglish": "three days",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "일반 소포는 보통 사흘이 걸려요.",
@@ -731,7 +731,7 @@
       "englishMeaning": "four days",
       "sourceEnglish": "four days",
       "category": "Postal Mail",
-      "image": "/images/chapter-23/postal/delivery-times.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "나흘 후에 우편물이 도착했어요.",
@@ -757,7 +757,7 @@
       "englishMeaning": "to send",
       "sourceEnglish": "to send",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/send-letter.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "편지를 우체국에서 부쳤어요.",
@@ -783,7 +783,7 @@
       "englishMeaning": "to deliver",
       "sourceEnglish": "to deliver",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/deliver-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "주말에는 배송을 안 해요.",
@@ -809,7 +809,7 @@
       "englishMeaning": "to receive",
       "sourceEnglish": "to receive",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/receive-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "집에서 택배를 받았어요.",
@@ -835,7 +835,7 @@
       "englishMeaning": "to write an address",
       "sourceEnglish": "to write an address",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/write-address.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "봉투에 이름과 주소를 쓰셨어요?",
@@ -861,7 +861,7 @@
       "englishMeaning": "to pack",
       "sourceEnglish": "to pack",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/pack-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "상자를 포장했어요.",
@@ -887,7 +887,7 @@
       "englishMeaning": "to pay a fee",
       "sourceEnglish": "to pay a fee",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/pay-fee.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "다라 씨는 우편 요금을 얼마 내야 돼요?",
@@ -913,7 +913,7 @@
       "englishMeaning": "kilogram (kg)",
       "sourceEnglish": "kilogram (kg)",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/kilogram.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v030.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "무게가 4kg이니까 항공 우편 요금이 달라요.",
@@ -939,7 +939,7 @@
       "englishMeaning": "to place on a scale",
       "sourceEnglish": "to place on a scale",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/place-on-scale.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v031.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저울 위에 올려 주세요.",
@@ -965,7 +965,7 @@
       "englishMeaning": "to weigh",
       "sourceEnglish": "to weigh",
       "category": "The Post Office",
-      "image": "/images/chapter-23/services/weigh-package.webp",
+      "image": "/images/chapter-23/vocabulary/items/ch23-v032.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저울로 소포의 무게를 재요.",

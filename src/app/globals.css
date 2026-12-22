@@ -506,7 +506,9 @@ html.dark .grammar-lesson-tip { color: #f3d49b; background: #453b2d; }
 .study-heading-copy h2 { margin: 5px 0 3px; font-size: 24px; font-weight: 780; letter-spacing: -.75px; }
 .study-heading-copy > p { margin: 0; color: var(--muted); font-size: 10px; }
 .study-heading-copy .study-back-link { margin-bottom: 10px; }
-.study-tools { display: flex; align-items: center; gap: 8px; }
+.study-tools { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; }
+.study-image-toggle { white-space: nowrap; }
+.study-image-toggle[aria-pressed="false"] { color: var(--primary-strong); background: var(--primary-wash); box-shadow: var(--shadow-inset); }
 .speed-toggle, .study-tool-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 35px; padding: 0 11px; border: 1px solid var(--line); border-radius: 12px; color: var(--muted); background: var(--surface); box-shadow: var(--shadow-raised-small); font-size: 9px; font-weight: 700; cursor: pointer; transition: .16s ease; }
 .speed-toggle:hover, .study-tool-button:hover { color: var(--primary-strong); transform: translateY(-1px); }
 .speed-toggle-dot { width: 7px; height: 7px; border-radius: 50%; background: #72be9f; box-shadow: 0 0 0 3px rgba(114,190,159,.17); }
@@ -533,6 +535,8 @@ html.dark .grammar-lesson-tip { color: #f3d49b; background: #453b2d; }
 .flashcard-image-wrap { width: 162px; height: 153px; align-self: center; margin: 8px 0 5px; padding: 7px; border-radius: 25px; background: linear-gradient(145deg, #f6f3ff, #f1edf9); box-shadow: var(--shadow-inset); }
 html.dark .flashcard-image-wrap { background: linear-gradient(145deg, #302d46, #29263d); }
 .flashcard-image .vocab-image-frame { height: 100%; border-radius: 19px; background: transparent; }
+.flashcard-image-hidden { display: grid; width: 100%; height: 100%; place-content: center; justify-items: center; gap: 8px; color: var(--muted); font-size: 9px; font-weight: 700; }
+.flashcard-image-hidden svg { color: var(--primary); }
 .flashcard-korean-row { display: flex; justify-content: center; align-items: center; gap: 13px; margin: 2px auto 0; text-align: center; }
 .flashcard-korean-row h3 { margin: 0; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: clamp(31px, 4vw, 43px); font-weight: 780; line-height: 1.2; letter-spacing: -.3px; }
 .flashcard-romanization { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; }
@@ -888,7 +892,7 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
   .chapter-section-heading .text-link { align-self: flex-end; font-size: 8px; white-space: nowrap; }
   .study-heading-row { align-items: flex-start; flex-direction: column; }
   .study-heading-copy h2 { font-size: 21px; }
-  .study-tools { align-self: flex-end; margin-top: -7px; }
+  .study-tools { align-self: flex-end; max-width: 100%; margin-top: -7px; }
   .flashcard-stage { min-height: 438px; padding: 0; }
   .flashcard-rotator, .flashcard-surface { min-height: 417px; }
   .flashcard-face { padding: 16px 16px 13px; }

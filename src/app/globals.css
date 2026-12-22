@@ -516,8 +516,8 @@ html.dark .grammar-lesson-tip { color: #f3d49b; background: #453b2d; }
 .study-progress-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #9180f1, #e8a6cf); transition: width .3s ease; }
 .study-counter { flex: none; color: var(--muted); font-size: 9px; }
 .study-counter strong { color: var(--primary-strong); font-size: 13px; }
-.flashcard-stage { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; perspective: 1600px; min-height: 482px; padding: 0 42px; }
-.flashcard-slide { position: relative; grid-area: 1 / 1; width: min(100%, 530px); min-height: 444px; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; touch-action: none; }
+.flashcard-stage { position: relative; display: flex; justify-content: center; align-items: center; perspective: 1600px; min-height: 482px; padding: 0 42px; touch-action: pan-y; }
+.flashcard-slide { position: relative; width: min(100%, 530px); min-height: 444px; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; touch-action: pan-y; }
 .flashcard-rotator { position: relative; width: 100%; min-height: 444px; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
 /* Keep this 3D wrapper unclipped: overflow:hidden flattens its faces and can reveal the mirrored front instead of the back. Each face clips its own contents. */
 .flashcard-surface { position: relative; width: 100%; min-height: 444px; border-radius: 28px; background: var(--surface); -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }

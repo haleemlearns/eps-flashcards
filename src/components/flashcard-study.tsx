@@ -25,9 +25,9 @@ function formatSpeechSpeed(speed: KoreanSpeechSpeed) {
 }
 
 const flashcardSlideVariants: Variants = {
-  enter: (direction: number) => ({ x: direction * 180 }),
-  center: { x: 0, transition: { type: "tween", duration: 0.24, ease: [0.22, 1, 0.36, 1] } },
-  exit: (direction: number) => ({ x: direction * -180, transition: { type: "tween", duration: 0.2, ease: [0.4, 0, 1, 1] } }),
+  enter: (direction: number) => ({ x: direction * 72 }),
+  center: { x: 0, transition: { type: "spring", stiffness: 420, damping: 38 } },
+  exit: (direction: number) => ({ x: direction * -84, transition: { duration: 0.16, ease: "easeIn" } }),
 };
 
 export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: { items: VocabularyItem[]; title?: string; onExit?: () => void }) {
@@ -178,7 +178,7 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
 
       <div className="flashcard-stage">
         <div className="card-side-decoration card-side-left" aria-hidden="true"><span>{items.length > 1 ? items[(index - 1 + items.length) % items.length].korean : "말"}</span></div>
-        <AnimatePresence initial={false} mode="sync" custom={slideDirection}>
+        <AnimatePresence initial={false} mode="wait" custom={slideDirection}>
           <motion.div
             key={current.id}
             className="flashcard-slide"
@@ -190,10 +190,9 @@ export function FlashcardStudy({ items, title = "Flashcard practice", onExit }: 
             drag="x"
             dragControls={dragControls}
             dragListener={false}
-            dragConstraints={{ left: 0, right: 0 }}
-            dragElastic={0.45}
+            dragConstraints={{ left: -160, right: 160 }}
+            dragElastic={0.12}
             dragMomentum={false}
-            dragTransition={{ bounceStiffness: 520, bounceDamping: 38 }}
             onDragStart={handleDragStart}
             onDragEnd={(_, info) => {
               const swipe = getFlashcardSwipeDirection(info.offset.x, info.offset.y, info.velocity.x);

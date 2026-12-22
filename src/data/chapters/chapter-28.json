@@ -1,0 +1,953 @@
+{
+  "chapter": 28,
+  "slug": "chapter-28",
+  "title": "한국의 명절",
+  "englishTitle": "Korean Traditional Holidays",
+  "description": "Talk about Lunar New Year and Chuseok, describe what happens after an action with -고 나서, and say whether you know how to do something with -(으)ㄹ 줄 알다/모르다.",
+  "heroImage": "/images/chapter-28/hero-seollal.webp",
+  "categoryDescriptions": {
+    "Lunar New Year": "Seollal vocabulary, holiday customs, and related words printed on page 321.",
+    "Chuseok": "Chuseok vocabulary, activities, and related words printed on page 324."
+  },
+  "practicePattern": {
+    "korean": "영화를 보고 나서 쇼핑했어요.",
+    "romanization": "Yeonghwareul bogo naseo syopinghaesseoyo.",
+    "tamilMeaning": "திரைப்படத்தைப் பார்த்த பிறகு கடைக்குச் சென்று வாங்கினேன்.",
+    "englishMeaning": "After watching a movie, I went shopping.",
+    "note": "Printed model sentence on page 322; Tamil and romanization are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "action-sequence-go-naseo",
+      "koreanPattern": "-고 나서",
+      "tamilTitle": "ஒரு செயல் முடிந்த பிறகு அடுத்த செயலைக் குறிக்கும் -고 나서",
+      "beginnerSummaryTamil": "ஒரு செயலை முடித்த பிறகு அடுத்த செயலைச் செய்வதை -고 나서 குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -고 나서 சேர்த்தல்",
+          "formula": "동사 + -고 나서 + அடுத்த செயல் · 치다 → 치고 나서",
+          "explanationTamil": "முதல் வினைச்சொல்லின் அடிவடிவத்துடன் -고 나서 சேர்த்து, அதன் பிறகு நடைபெறும் செயலைச் சொல்லுங்கள்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "배드민턴을 치고 나서 샤워했어요.",
+          "romanization": "Baedeuminteoneul chigo naseo syawohaesseoyo.",
+          "tamilMeaning": "இறகுப்பந்து விளையாடிய பிறகு குளித்தேன்.",
+          "source": "textbook",
+          "sourcePage": 322
+        },
+        {
+          "korean": "퇴근하고 나서 같이 산책하러 가요.",
+          "romanization": "Toegeunhago naseo gachi sanchaekhareo gayo.",
+          "tamilMeaning": "வேலை முடித்த பிறகு ஒன்றாக நடைப்பயிற்சிக்குச் செல்வோம்.",
+          "source": "textbook",
+          "sourcePage": 322
+        },
+        {
+          "korean": "집에 도착하고 나서 전화할게요.",
+          "romanization": "Jibe dochakhago naseo jeonhwahalgeyo.",
+          "tamilMeaning": "வீட்டுக்கு வந்த பிறகு தொலைபேசியில் அழைக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 322
+        },
+        {
+          "korean": "영화를 보고 나서 쇼핑했어요.",
+          "romanization": "Yeonghwareul bogo naseo syopinghaesseoyo.",
+          "tamilMeaning": "திரைப்படத்தைப் பார்த்த பிறகு கடைக்குச் சென்று வாங்கினேன்.",
+          "source": "textbook",
+          "sourcePage": 322
+        }
+      ],
+      "tipTamil": "-고 나서 க்குப் பிறகு வரும் வினைச்சொல், சூழலுக்கு ஏற்ப கடந்த, நிகழ் அல்லது எதிர்கால வடிவத்தில் வரலாம்.",
+      "sourcePages": [
+        322
+      ]
+    },
+    {
+      "id": "know-how-eul-jul-alda-moreuda",
+      "koreanPattern": "-(으)ㄹ 줄 알다, 모르다",
+      "tamilTitle": "ஒரு செயலைச் செய்யத் தெரியும் அல்லது தெரியாது என்பதைக் குறிக்கும் -(으)ㄹ 줄 알다, 모르다",
+      "beginnerSummaryTamil": "ஒரு செயலை எப்படிச் செய்வது என்று தெரியும், தெரியாது அல்லது அந்தச் செயலைச் செய்யும் திறன் உண்டு, இல்லை என்பதைக் குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வினையடி",
+          "formula": "받침 உள்ள வினையடி + -을 줄 알다/모르다 · 먹다 → 먹을 줄 알다/모르다",
+          "explanationTamil": "வினையடி மெய்யெழுத்தில் முடிந்தால் -을 줄 알다 அல்லது -을 줄 모르다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினையடி",
+          "formula": "받침 없음/ㄹ + -ㄹ 줄 알다/모르다 · 타다 → 탈 줄 · 만들다 → 만들 줄",
+          "explanationTamil": "வினையடி உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ 줄 알다/모르다 பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "윷놀이를 할 줄 알아요.",
+          "romanization": "Yunnorireul hal jul arayo.",
+          "tamilMeaning": "யுன்னோரி விளையாடத் தெரியும்.",
+          "source": "textbook",
+          "sourcePage": 325
+        },
+        {
+          "korean": "스케이트를 탈 줄 몰라요.",
+          "romanization": "Seukeiteureul tal jul mollayo.",
+          "tamilMeaning": "சறுக்கு விளையாட்டு சவாரி செய்யத் தெரியாது.",
+          "source": "textbook",
+          "sourcePage": 325
+        },
+        {
+          "korean": "가: 떡볶이를 만들 줄 알아요? 나: 아니요, 떡볶이를 만들 줄 몰라요.",
+          "romanization": "Ga: Tteokbokireul mandeul jul arayo? Na: Aniyo, tteokbokireul mandeul jul mollayo.",
+          "tamilMeaning": "அ: தொப்பொக்கி செய்யத் தெரியுமா? ஆ: இல்லை, தொப்பொக்கி செய்யத் தெரியாது.",
+          "source": "textbook",
+          "sourcePage": 325
+        }
+      ],
+      "tipTamil": "வினைச்சொல்லுக்கு ஏற்ப -을 줄 அல்லது -ㄹ 줄 என்பதைத் தேர்ந்தெடுக்கவும்; மறுப்பில் 모르다 பயன்படுத்தப்படுகிறது.",
+      "sourcePages": [
+        325
+      ]
+    }
+  ],
+  "source": {
+    "file": "28.pdf (user-provided source)",
+    "pages": "Printed pages 320–329",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed; PDF pages 1–10 map in order to printed pages 320–329. The chapter opening and learning objectives, both holiday vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading items, five listening items, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Tamil meanings, romanization, and guided-practice examples are supplementary learner support; printed English glosses and translations are retained where supplied.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-22",
+    "reviewedPages": [
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329
+    ],
+    "limitations": [
+      "Printed audio tracks 163–167 have no playable recordings in the supplied PDF; they are marked unavailable, and no generated speech is presented as textbook audio.",
+      "The supplied pages include no answer key. Exercise blanks and reading/listening choices remain unanswered, and the three self-assessment checkboxes remain unmarked.",
+      "Tamil meanings, romanization, and guided-practice examples are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "Lunar New Year",
+    "Chuseok"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch28-v001",
+      "chapter": 28,
+      "korean": "설날",
+      "romanization": "seollal",
+      "tamilMeaning": "சந்திர நாட்காட்டியின் முதல் மாதத்தின் முதல் நாளில் கொண்டாடப்படும் கொரிய புத்தாண்டு.",
+      "englishMeaning": "Lunar New Year (January 1st on the lunar calendar)",
+      "sourceEnglish": "Lunar New Year (January 1st on the lunar calendar)",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날은 음력 1월 1일이에요.",
+        "romanization": "Seollareun eumnyeok ilwol iririeyo.",
+        "tamilMeaning": "சந்திர நாட்காட்டியின் முதல் மாதத்தின் முதல் நாளே கொரியப் புத்தாண்டு.",
+        "englishMeaning": "Seollal is the first day of the first lunar month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v002",
+      "chapter": 28,
+      "korean": "한복을 입다",
+      "romanization": "hanbogeul ipda",
+      "tamilMeaning": "பாரம்பரிய கொரிய உடையான ஹன்பொக்கை அணிதல்.",
+      "englishMeaning": "to wear hanbok (traditional Korean clothing)",
+      "sourceEnglish": "to wear hanbok (traditional Korean clothing)",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날에 한복을 입어요.",
+        "romanization": "Seollare hanbogeul ibeoyo.",
+        "tamilMeaning": "கொரியப் புத்தாண்டன்று ஹன்பொக் அணிகிறேன்.",
+        "englishMeaning": "I wear hanbok on Lunar New Year.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v003",
+      "chapter": 28,
+      "korean": "세배하다",
+      "romanization": "sebaehada",
+      "tamilMeaning": "புத்தாண்டில் பெரியவர்களுக்கு மரியாதையுடன் வணக்கம் செலுத்துதல்.",
+      "englishMeaning": "to do the New Year's bow",
+      "sourceEnglish": "to do the New Year's bow",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날에 어른들께 세배해요.",
+        "romanization": "Seollare eoreundeulkke sebaehaeyo.",
+        "tamilMeaning": "புத்தாண்டில் பெரியவர்களுக்கு மரியாதையுடன் வணக்கம் செலுத்துகிறேன்.",
+        "englishMeaning": "I do the New Year's bow to my elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v004",
+      "chapter": 28,
+      "korean": "덕담을 하다",
+      "romanization": "deokdameul hada",
+      "tamilMeaning": "நல்லாசி அல்லது வாழ்த்துச் சொற்களைக் கூறுதல்.",
+      "englishMeaning": "to give well-wishing remarks",
+      "sourceEnglish": "to give well-wishing remarks",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새해에 가족에게 덕담을 해요.",
+        "romanization": "Saehaee gajogege deokdameul haeyo.",
+        "tamilMeaning": "புத்தாண்டில் குடும்பத்தினருக்கு நல்லாசி கூறுகிறேன்.",
+        "englishMeaning": "I give my family well-wishing remarks for the new year.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v005",
+      "chapter": 28,
+      "korean": "덕담을 듣다",
+      "romanization": "deokdameul deutda",
+      "tamilMeaning": "நல்லாசி அல்லது வாழ்த்துச் சொற்களைக் கேட்பது, பெறுதல்.",
+      "englishMeaning": "to receive well-wishing remarks",
+      "sourceEnglish": "to receive well-wishing remarks",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니께 덕담을 들어요.",
+        "romanization": "Halmeonikkke deokdameul deureoyo.",
+        "tamilMeaning": "பாட்டியிடமிருந்து நல்லாசிகளைப் பெறுகிறேன்.",
+        "englishMeaning": "I receive well-wishing remarks from my grandmother.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v006",
+      "chapter": 28,
+      "korean": "차례를 지내다",
+      "romanization": "charyereul jinaeda",
+      "tamilMeaning": "முன்னோர்களுக்கான நினைவு வழிபாட்டை நடத்துதல்.",
+      "englishMeaning": "to hold a memorial service for ancestors",
+      "sourceEnglish": "to hold a memorial service for ancestors",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날 아침에 차례를 지내요.",
+        "romanization": "Seollal achime charyereul jinaeyo.",
+        "tamilMeaning": "கொரியப் புத்தாண்டுக் காலையில் முன்னோர்களுக்கான நினைவு வழிபாட்டை நடத்துகிறோம்.",
+        "englishMeaning": "We hold a memorial service for our ancestors on Lunar New Year morning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v007",
+      "chapter": 28,
+      "korean": "떡국을 먹다",
+      "romanization": "tteokgugeul meokda",
+      "tamilMeaning": "அரிசி மாவால் செய்த கேக் துண்டுகள் உள்ள கொரிய சூப்பைச் சாப்பிடுதல்.",
+      "englishMeaning": "to eat tteokguk (sliced rice cake soup)",
+      "sourceEnglish": "to eat tteokguk (sliced rice cake soup)",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날에 떡국을 먹어요.",
+        "romanization": "Seollare tteokgugeul meogeoyo.",
+        "tamilMeaning": "கொரியப் புத்தாண்டன்று அரிசி மாவுத் துண்டுகள் கொண்ட சூப் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat tteokguk on Lunar New Year.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v008",
+      "chapter": 28,
+      "korean": "세뱃돈을 주다",
+      "romanization": "sebaetdoneul juda",
+      "tamilMeaning": "புத்தாண்டு வணக்கத்திற்குப் பிறகு பணப் பரிசு கொடுத்தல்.",
+      "englishMeaning": "to give new year's cash gift",
+      "sourceEnglish": "to give new year's cash gift",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른들이 아이들에게 세뱃돈을 줘요.",
+        "romanization": "Eoreundeuri aideurege sebaetdoneul jwoyo.",
+        "tamilMeaning": "பெரியவர்கள் குழந்தைகளுக்குப் புத்தாண்டுப் பணப் பரிசு கொடுக்கிறார்கள்.",
+        "englishMeaning": "Adults give children a New Year's cash gift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v009",
+      "chapter": 28,
+      "korean": "세뱃돈을 받다",
+      "romanization": "sebaetdoneul batda",
+      "tamilMeaning": "புத்தாண்டு வணக்கத்திற்குப் பிறகு பணப் பரிசைப் பெறுதல்.",
+      "englishMeaning": "to receive new year's cash gift",
+      "sourceEnglish": "to receive new year's cash gift",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이들이 세뱃돈을 받아요.",
+        "romanization": "Aideuri sebaetdoneul badayo.",
+        "tamilMeaning": "குழந்தைகள் புத்தாண்டுப் பணப் பரிசைப் பெறுகிறார்கள்.",
+        "englishMeaning": "Children receive a New Year's cash gift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v010",
+      "chapter": 28,
+      "korean": "절하다",
+      "romanization": "jeolhada",
+      "tamilMeaning": "மரியாதையுடன் குனிந்து வணங்குதல்.",
+      "englishMeaning": "to bow",
+      "sourceEnglish": "to bow",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른들께 절해요.",
+        "romanization": "Eoreundeulkke jeolhaeyo.",
+        "tamilMeaning": "பெரியவர்களுக்கு மரியாதையுடன் வணங்குகிறேன்.",
+        "englishMeaning": "I bow to my elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v011",
+      "chapter": 28,
+      "korean": "윷놀이",
+      "romanization": "yunnori",
+      "tamilMeaning": "கொரிய பாரம்பரிய பலகை விளையாட்டான யுன்னோரி.",
+      "englishMeaning": "Yunnori",
+      "sourceEnglish": "Yunnori",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날에 가족과 윷놀이를 해요.",
+        "romanization": "Seollare gajokgwa yunnorireul haeyo.",
+        "tamilMeaning": "புத்தாண்டில் குடும்பத்துடன் யுன்னோரி விளையாடுகிறோம்.",
+        "englishMeaning": "We play Yunnori with our family on Lunar New Year.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v012",
+      "chapter": 28,
+      "korean": "제기차기",
+      "romanization": "jegichagi",
+      "tamilMeaning": "காலால் சிறிய இறகுப்பந்தைத் தட்டும் கொரிய விளையாட்டு.",
+      "englishMeaning": "Jegichagi",
+      "sourceEnglish": "Jegichagi",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구와 제기차기를 해요.",
+        "romanization": "Chinguwa jegichagireul haeyo.",
+        "tamilMeaning": "நண்பருடன் ஜெகிச்சாகி விளையாடுகிறேன்.",
+        "englishMeaning": "I play Jegichagi with a friend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v013",
+      "chapter": 28,
+      "korean": "연날리기",
+      "romanization": "yeonnalligi",
+      "tamilMeaning": "காத்தாடி பறக்கவிடுதல்.",
+      "englishMeaning": "kite flying",
+      "sourceEnglish": "kite flying",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공원에서 연날리기를 해요.",
+        "romanization": "Gongwoneseo yeonnalligireul haeyo.",
+        "tamilMeaning": "பூங்காவில் காத்தாடி விடுகிறோம்.",
+        "englishMeaning": "We fly kites in the park.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v014",
+      "chapter": 28,
+      "korean": "전통",
+      "romanization": "jeontong",
+      "tamilMeaning": "தலைமுறையாகத் தொடர்ந்து வரும் மரபு.",
+      "englishMeaning": "tradition",
+      "sourceEnglish": "tradition",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "윷놀이는 한국의 전통이에요.",
+        "romanization": "Yunnorineun Hangugui jeontongieyo.",
+        "tamilMeaning": "யுன்னோரி கொரியாவின் பாரம்பரிய விளையாட்டு.",
+        "englishMeaning": "Yunnori is a Korean tradition.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v015",
+      "chapter": 28,
+      "korean": "연휴",
+      "romanization": "yeonhyu",
+      "tamilMeaning": "தொடர்ச்சியாகக் கிடைக்கும் நீண்ட விடுமுறை.",
+      "englishMeaning": "long holiday",
+      "sourceEnglish": "long holiday",
+      "category": "Lunar New Year",
+      "image": "/images/chapter-28/vocabulary/lunar-new-year.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날 연휴에 고향에 가요.",
+        "romanization": "Seollal yeonhyue gohyange gayo.",
+        "tamilMeaning": "கொரியப் புத்தாண்டு நீண்ட விடுமுறையில் சொந்த ஊருக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to my hometown during the Lunar New Year holiday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "lunar-new-year"
+      ],
+      "sourcePage": 321
+    },
+    {
+      "id": "ch28-v016",
+      "chapter": 28,
+      "korean": "추석",
+      "romanization": "chuseok",
+      "tamilMeaning": "சந்திர நாட்காட்டியின் எட்டாவது மாதத்தின் பதினைந்தாம் நாளில் கொண்டாடப்படும் கொரிய அறுவடை விழா.",
+      "englishMeaning": "Chuseok (August 15th on the lunar calendar)",
+      "sourceEnglish": "Chuseok (August 15th on the lunar calendar)",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석은 음력 8월 15일이에요.",
+        "romanization": "Chuseogeun eumnyeok palwol siboirieyo.",
+        "tamilMeaning": "சந்திர நாட்காட்டியின் எட்டாவது மாதத்தின் பதினைந்தாம் நாள் சுசொக் ஆகும்.",
+        "englishMeaning": "Chuseok falls on the fifteenth day of the eighth lunar month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v017",
+      "chapter": 28,
+      "korean": "고향에 내려가다",
+      "romanization": "gohyang-e naeryeogada",
+      "tamilMeaning": "சொந்த ஊருக்குச் செல்லுதல்.",
+      "englishMeaning": "to visit one's hometown",
+      "sourceEnglish": "to visit one's hometown",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석 연휴에 고향에 내려가요.",
+        "romanization": "Chuseok yeonhyue gohyang-e naeryeogayo.",
+        "tamilMeaning": "சுசொக் நீண்ட விடுமுறையில் சொந்த ஊருக்குச் செல்கிறேன்.",
+        "englishMeaning": "I visit my hometown during the Chuseok holiday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v018",
+      "chapter": 28,
+      "korean": "부모님을 찾아뵙다",
+      "romanization": "bumonimeul chajaboepda",
+      "tamilMeaning": "பெற்றோரை மரியாதையுடன் சென்று சந்தித்தல்.",
+      "englishMeaning": "to visit parents",
+      "sourceEnglish": "to visit parents",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "명절에 부모님을 찾아뵈어요.",
+        "romanization": "Myeongjeore bumonimeul chajaboeeoyo.",
+        "tamilMeaning": "விழாக்காலத்தில் பெற்றோரை மரியாதையுடன் சந்திக்கிறேன்.",
+        "englishMeaning": "I visit my parents during the holiday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v019",
+      "chapter": 28,
+      "korean": "친척집에 가다",
+      "romanization": "chincheokjibe gada",
+      "tamilMeaning": "உறவினர்களின் வீட்டுக்குச் செல்லுதல்.",
+      "englishMeaning": "to visit relatives' homes",
+      "sourceEnglish": "to visit relatives' homes",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석에 친척집에 가요.",
+        "romanization": "Chuseoge chincheokjibe gayo.",
+        "tamilMeaning": "சுசொக் அன்று உறவினர்களின் வீட்டுக்குச் செல்கிறோம்.",
+        "englishMeaning": "We visit relatives' homes on Chuseok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v020",
+      "chapter": 28,
+      "korean": "성묘하다",
+      "romanization": "seongmyohada",
+      "tamilMeaning": "மூதாதையர் கல்லறைக்குச் சென்று வழிபடுதல்.",
+      "englishMeaning": "to visit ancestral graves",
+      "sourceEnglish": "to visit ancestral graves",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가족들과 함께 성묘해요.",
+        "romanization": "Gajokdeulgwa hamkke seongmyohaeyo.",
+        "tamilMeaning": "குடும்பத்துடன் மூதாதையர் கல்லறைக்குச் சென்று வழிபடுகிறோம்.",
+        "englishMeaning": "We visit ancestral graves with our family.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v021",
+      "chapter": 28,
+      "korean": "추석 음식을 장만하다",
+      "romanization": "chuseok eumsigeul jangmanhada",
+      "tamilMeaning": "சுசொக் விழாவுக்கான உணவைத் தயாரித்தல்.",
+      "englishMeaning": "to prepare Chuseok food",
+      "sourceEnglish": "to prepare Chuseok food",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가족과 추석 음식을 장만해요.",
+        "romanization": "Gajokgwa chuseok eumsigeul jangmanhaeyo.",
+        "tamilMeaning": "குடும்பத்துடன் சுசொக் உணவைத் தயாரிக்கிறோம்.",
+        "englishMeaning": "We prepare Chuseok food with our family.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v022",
+      "chapter": 28,
+      "korean": "송편을 만들다",
+      "romanization": "songpyeoneul mandeulda",
+      "tamilMeaning": "சோங்பியொன் எனும் கொரிய அரிசிக் கேக்கைத் தயாரித்தல்.",
+      "englishMeaning": "to make songpyeon",
+      "sourceEnglish": "to make songpyeon",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석 전날에 송편을 만들어요.",
+        "romanization": "Chuseok jeonnare songpyeoneul mandeureoyo.",
+        "tamilMeaning": "சுசொக் முன்தினம் சொங்பியொன் செய்கிறோம்.",
+        "englishMeaning": "We make songpyeon on the day before Chuseok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v023",
+      "chapter": 28,
+      "korean": "차례상을 차리다",
+      "romanization": "charyesangeul charida",
+      "tamilMeaning": "முன்னோர்களுக்கான நினைவு வழிபாட்டு மேசையை அமைத்தல்.",
+      "englishMeaning": "to set up the memorial table",
+      "sourceEnglish": "to set up the memorial table",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침에 차례상을 차려요.",
+        "romanization": "Achime charyesangeul charyeoyo.",
+        "tamilMeaning": "காலையில் முன்னோர் வழிபாட்டு மேசையை அமைக்கிறோம்.",
+        "englishMeaning": "We set up the memorial table in the morning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v024",
+      "chapter": 28,
+      "korean": "줄다리기",
+      "romanization": "juldarigi",
+      "tamilMeaning": "இரு அணிகள் கயிற்றை எதிரெதிராக இழுக்கும் விளையாட்டு.",
+      "englishMeaning": "tug-of-war",
+      "sourceEnglish": "tug-of-war",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "명절 행사에서 줄다리기를 해요.",
+        "romanization": "Myeongjeol haengsaeseo juldarigireul haeyo.",
+        "tamilMeaning": "விழா நிகழ்ச்சியில் கயிறு இழுக்கும் போட்டியில் பங்கேற்கிறோம்.",
+        "englishMeaning": "We play tug-of-war at the holiday event.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v025",
+      "chapter": 28,
+      "korean": "강강술래",
+      "romanization": "ganggangsullae",
+      "tamilMeaning": "பாரம்பரியமாகப் பெண்கள் கைகோர்த்து வட்டமாக ஆடும் கொரிய நாட்டுப்புற நடனம்.",
+      "englishMeaning": "Ganggangsullae",
+      "sourceEnglish": "Ganggangsullae",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예전에는 추석날 밤에 강강술래를 했어요.",
+        "romanization": "Yejeoneneun chuseongnal bame ganggangsullaereul haesseoyo.",
+        "tamilMeaning": "முன்பு சுசொக் இரவில் கங்காங்சுல்லே ஆடினார்கள்.",
+        "englishMeaning": "In the past, people performed Ganggangsullae on Chuseok night.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v026",
+      "chapter": 28,
+      "korean": "보름달을 보다",
+      "romanization": "boreumdareul boda",
+      "tamilMeaning": "முழுநிலவைப் பார்த்தல்.",
+      "englishMeaning": "to look at the full moon",
+      "sourceEnglish": "to look at the full moon",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밤에 보름달을 봐요.",
+        "romanization": "Bame boreumdareul bwayo.",
+        "tamilMeaning": "இரவில் முழுநிலவைப் பார்க்கிறோம்.",
+        "englishMeaning": "We look at the full moon at night.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v027",
+      "chapter": 28,
+      "korean": "소원을 빌다",
+      "romanization": "sowoneul bilda",
+      "tamilMeaning": "ஒரு விருப்பம் அல்லது வேண்டுதலை மனதில் கூறுதல்.",
+      "englishMeaning": "to make a wish",
+      "sourceEnglish": "to make a wish",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보름달을 보고 소원을 빌어요.",
+        "romanization": "Boreumdareul bogo sowoneul bireoyo.",
+        "tamilMeaning": "முழுநிலவைப் பார்த்து ஒரு வேண்டுதலை மனதில் கூறுகிறோம்.",
+        "englishMeaning": "We make a wish while looking at the full moon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v028",
+      "chapter": 28,
+      "korean": "전날",
+      "romanization": "jeonnal",
+      "tamilMeaning": "குறிப்பிட்ட நாளுக்கு முந்தைய நாள்.",
+      "englishMeaning": "the day before",
+      "sourceEnglish": "the day before",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석 전날에 가족들이 모여요.",
+        "romanization": "Chuseok jeonnare gajokdeuri moyeoyo.",
+        "tamilMeaning": "சுசொக் முன்தினம் குடும்பத்தினர் கூடுகிறார்கள்.",
+        "englishMeaning": "The family gathers on the day before Chuseok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v029",
+      "chapter": 28,
+      "korean": "모이다",
+      "romanization": "moida",
+      "tamilMeaning": "பலர் அல்லது பொருட்கள் ஒன்றாகச் சேர்தல்.",
+      "englishMeaning": "to gather",
+      "sourceEnglish": "to gather",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "명절에 가족들이 함께 모여요.",
+        "romanization": "Myeongjeore gajokdeuri hamkke moyeoyo.",
+        "tamilMeaning": "விழாக்காலத்தில் குடும்பத்தினர் ஒன்றாகக் கூடுகிறார்கள்.",
+        "englishMeaning": "The family gathers together during the holiday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    },
+    {
+      "id": "ch28-v030",
+      "chapter": 28,
+      "korean": "뵙다",
+      "romanization": "boepda",
+      "tamilMeaning": "மரியாதைக்குரிய ஒருவரைச் சந்தித்தல் அல்லது காணுதல்.",
+      "englishMeaning": "to see/visit (honorific)",
+      "sourceEnglish": "to see/visit (honorific)",
+      "category": "Chuseok",
+      "image": "/images/chapter-28/vocabulary/chuseok.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "추석에 할머니를 뵈어요.",
+        "romanization": "Chuseoge halmeonireul boeeoyo.",
+        "tamilMeaning": "சுசொக் அன்று பாட்டியை மரியாதையுடன் சந்திக்கிறேன்.",
+        "englishMeaning": "I visit my grandmother on Chuseok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-28",
+        "korean-culture",
+        "traditional-holidays",
+        "chuseok"
+      ],
+      "sourcePage": 324
+    }
+  ]
+}

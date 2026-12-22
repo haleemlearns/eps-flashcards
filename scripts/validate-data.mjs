@@ -850,6 +850,50 @@ for (const file of files) {
       errors.push(`${file}: Chapter 26 source review must list printed pages 300–309 in order.`);
     }
   }
+  if (expectedNumber === 27) {
+    if (chapter.vocabulary.length !== 39) errors.push(`${file}: Chapter 27 must include all 39 labeled vocabulary and related-word entries from pages 311 and 314.`);
+    const expectedCategoryCounts = { "National Holidays and Commemorative Days": 19, "Special Days": 20 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 27 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["삼일절", "Independence Movement Day", 311], ["광복절", "National Liberation Day", 311],
+      ["개천절", "National Foundation Day", 311], ["한글날", "Hangeul Day", 311],
+      ["근로자의 날", "Labor Day", 311], ["어린이날", "Children's Day", 311],
+      ["어버이날", "Parent's Day", 311], ["스승의 날", "Teacher's Day", 311],
+      ["기념하다", "to commemorate", 311], ["국기를 달다", "to raise the national flag", 311],
+      ["행사를 하다", "to hold an event", 311], ["꽃을 달아 드리다", "to pin on a flower", 311],
+      ["마음을 전하다", "to express one's heart", 311], ["선물을 주다/드리다", "to give a gift", 311],
+      ["이날", "this day", 311], ["감사", "gratitude", 311], ["어리다", "to be young", 311],
+      ["조카", "niece/nephew", 311], ["독립", "independence", 311],
+      ["돌", "first birthday", 314], ["환갑/회갑", "60th birthday", 314], ["칠순", "70th birthday", 314],
+      ["결혼식", "wedding ceremony", 314], ["축의금", "congratulatory money", 314], ["장례식", "funeral", 314],
+      ["조의금", "condolence money", 314], ["초대하다", "to invite", 314], ["초대를 받다", "to be invited", 314],
+      ["참석하다", "to attend", 314], ["축하하다", "to congratulate", 314], ["동료", "colleague", 314],
+      ["잔치", "party", 314], ["돌잔치", "first birthday party", 314], ["아기", "baby", 314],
+      ["첫 번째", "first", 314], ["장난감", "toy", 314], ["금반지", "gold ring", 314],
+      ["아직", "not yet", 314], ["집들이", "housewarming party", 314],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the printed Korean labels, English glosses, and page sequence from pp. 311 and 314.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![311, 314].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 27 vocabulary ${item.id} needs its printed English gloss and source page 311 or 314.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 27 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-는", "-아/어 봤다"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 27 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 310 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 27 source review must list printed pages 310–319 in order.`);
+    }
+  }
   if (expectedNumber === 17) {
     if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 17 must include all 36 vocabulary items from printed pages 211 and 214.`);
     const expectedCategoryCounts = { "Travel Actions": 8, Accommodation: 6, "Travel Expressions": 3, "Travel Destinations": 15, "Related Words": 4 };
@@ -1685,6 +1729,51 @@ for (const file of bookFiles) {
       const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
       for (const pattern of ["-아도/어도 되다", "-는데/(으)ㄴ데"]) {
         if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 26 Book section needs the source grammar pattern ${pattern}.`);
+      }
+    }
+  }
+  if (expectedNumber === 27) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 310 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 27 Book section must preserve printed pages 310–319 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 27 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 27 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-27/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 27 source scans must use the verified page-310–319 WebP sequence.`);
+    }
+    const chapter27BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter27BlockKinds.has(kind)) errors.push(`${file}: Chapter 27 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([158, 159, 160, 161, 162])) {
+      errors.push(`${file}: Chapter 27 must record unavailable source tracks 158–162 exactly once each.`);
+    }
+    const page317 = book.pages.find((page) => page.printedPage === 317);
+    const selfAssessment = page317?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 27 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page319 = book.pages.find((page) => page.printedPage === 319);
+    const listeningScript = page319?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 27 must preserve all five printed listening-script items after the listening questions.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 39) errors.push(`${file}: Chapter 27 Book section must reference all 39 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![311, 314].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 27 vocabulary ${item.id} needs its printed English gloss and source page 311 or 314.`);
+        }
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-는", "-아/어 봤다"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 27 Book section needs the source grammar pattern ${pattern}.`);
       }
     }
   }

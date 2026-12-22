@@ -1,0 +1,935 @@
+{
+  "chapter": 30,
+  "slug": "chapter-30",
+  "title": "한국의 대중문화",
+  "englishTitle": "Korean Popular Culture",
+  "description": "Talk about professional sports and Hallyu using -는/(으)ㄴ 것 같다 and -기 쉽다, 어렵다.",
+  "heroImage": "/images/chapter-30/hero-korean-popular-culture.webp",
+  "categoryDescriptions": {
+    "Watching Sports": "Vocabulary for watching professional sports, the stadium, spectators, cheering, uniforms, tickets, and related words printed on page 341.",
+    "Hallyu (the Korean Wave)": "Vocabulary for Korean popular culture, entertainment, performers, and related words printed on page 344."
+  },
+  "practicePattern": {
+    "korean": "네, 한국에서는 축구가 인기가 많은 것 같아요.",
+    "romanization": "Ne, Hangugeseoneun chukguga ingiga maneun geot gatayo.",
+    "tamilMeaning": "ஆம், கொரியாவில் கால்பந்து மிகவும் பிரபலமாக இருப்பதாகத் தோன்றுகிறது.",
+    "englishMeaning": "Yes, it seems that soccer is very popular in Korea.",
+    "note": "Korean opening example printed on page 340; romanization and Tamil meaning are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "guessing-opinion-neun-eun-geot-gatda",
+      "koreanPattern": "-는/(으)ㄴ 것 같다",
+      "tamilTitle": "தற்போதைய செயல் அல்லது நிலையைக் கணித்து, கருத்தை மென்மையாகக் கூறும் -는/(으)ㄴ 것 같다",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து தற்போதைய செயல் அல்லது நிலையை ஊகிக்கவும், ஒருவரின் கருத்தை மென்மையாகச் சொல்லவும் இந்த வடிவம் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்கள் மற்றும் 있다/없다",
+          "formula": "வினையடி + -는 것 같다 · 듣다 → 듣는 것 같다 · 있다 → 있는 것 같다 · 없다 → 없는 것 같다",
+          "explanationTamil": "வினைச்சொற்களுக்கும் 있다/없다 என்பவற்றுக்கும் -는 것 같다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 உள்ள பெயரடைகள்",
+          "formula": "받침 உடைய பெயரடை வினையடி + -은 것 같다 · 작다 → 작은 것 같다",
+          "explanationTamil": "பெயரடை வினையடி மெய்யெழுத்தில் முடிந்தால் -은 것 같다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் பெயரடைகள்",
+          "formula": "பெயரடை வினையடி + -ㄴ 것 같다 · 예쁘다 → 예쁜 것 같다 · 멀다 → 먼 것 같다",
+          "explanationTamil": "பெயரடை வினையடி உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 것 같다 சேர்க்கவும்; ㄹ நீங்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "지금 비가 오는 것 같아요.",
+          "romanization": "Jigeum biga oneun geot gatayo.",
+          "tamilMeaning": "இப்போது மழை பெய்வது போலத் தெரிகிறது.",
+          "englishMeaning": "It seems like it is raining now.",
+          "source": "textbook",
+          "sourcePage": 342
+        },
+        {
+          "korean": "저 선수는 인기가 많은 것 같아요.",
+          "romanization": "Jeo seonsuneun ingiga maneun geot gatayo.",
+          "tamilMeaning": "அந்த வீரர் மிகவும் பிரபலமாக இருப்பதாகத் தெரிகிறது.",
+          "englishMeaning": "That player seems very popular.",
+          "source": "textbook",
+          "sourcePage": 342
+        },
+        {
+          "korean": "자야 씨가 요즘 많이 바쁜 것 같아요.",
+          "romanization": "Jaya ssiga yojeum mani bappeun geot gatayo.",
+          "tamilMeaning": "ஜயா இந்நாள்களில் மிகவும் பிஸியாக இருப்பதாகத் தெரிகிறது.",
+          "englishMeaning": "Jaya seems very busy these days.",
+          "source": "textbook",
+          "sourcePage": 342
+        }
+      ],
+      "tipTamil": "것 같다 என்பதற்கு முன் வரும் வினை அல்லது பெயரடையின் வகையையும் 받침 அமைப்பையும் கவனியுங்கள். இந்த வடிவம் உறுதியான உண்மையை அல்ல, ஊகம் அல்லது மென்மையான கருத்தை வெளிப்படுத்துகிறது.",
+      "sourcePages": [
+        342
+      ]
+    },
+    {
+      "id": "ease-difficulty-gi-swipda-eoryeopda",
+      "koreanPattern": "-기 쉽다, 어렵다",
+      "tamilTitle": "ஒரு செயலைச் செய்வது எளிது அல்லது கடினம் என்பதைக் குறிக்கும் -기 쉽다, 어렵다",
+      "beginnerSummaryTamil": "வினைச்சொல்லின் வினையடியுடன் -기 சேர்த்து, அந்தச் செயலைச் செய்வது எளிது அல்லது கடினம் என்பதைச் சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -기 சேர்த்தல்",
+          "formula": "வினையடி + -기 + 쉽다/어렵다 · 따라 부르다 → 따라 부르기 쉽다/어렵다",
+          "explanationTamil": "வினையடியுடன் -기 சேர்த்து, அதன் பின் 쉽다 அல்லது 어렵다 பயன்படுத்தி ஒரு செயலைச் செய்வதன் எளிமை அல்லது கடினத்தைக் கூறுங்கள்."
+        },
+        {
+          "titleTamil": "பிற பெயரடைகளுடன் பயன்பாடு",
+          "formula": "வினையடி + -기 + 좋다/싫다/편하다/불편하다 · 산책하다 → 산책하기 좋다 · 입다 → 입기 편하다",
+          "explanationTamil": "-기 என்பது 쉽다, 어렵다 மட்டுமல்லாமல் 좋다, 싫다, 편하다, 불편하다 போன்ற பெயரடைகளுடனும் வரலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "월세가 싼 집을 구하기 어려워요.",
+          "romanization": "Wolsega ssan jibeul guhagi eoryeowoyo.",
+          "tamilMeaning": "குறைந்த வாடகையுள்ள வீட்டைக் கண்டுபிடிப்பது கடினம்.",
+          "englishMeaning": "It is difficult to find a house with low rent.",
+          "source": "textbook",
+          "sourcePage": 345
+        },
+        {
+          "korean": "만들기 쉬운 음식이 뭐예요?",
+          "romanization": "Mandeulgi swiun eumsigi mwoyeyo?",
+          "tamilMeaning": "எளிதாகச் செய்யக்கூடிய உணவு எது?",
+          "englishMeaning": "What food is easy to make?",
+          "source": "textbook",
+          "sourcePage": 345
+        },
+        {
+          "korean": "한국어로 문자 메시지를 보내기 어려워요.",
+          "romanization": "Hangugeoro munja mesijireul bonaegi eoryeowoyo.",
+          "tamilMeaning": "கொரிய மொழியில் குறுஞ்செய்தி அனுப்புவது கடினம்.",
+          "englishMeaning": "Sending text messages in Korean is difficult.",
+          "source": "textbook",
+          "sourcePage": 345
+        },
+        {
+          "korean": "이 공원은 산책하기 좋아요.",
+          "romanization": "I gongwoneun sanchaekhagi joayo.",
+          "tamilMeaning": "இந்தப் பூங்காவில் நடைப்பயிற்சி செய்வது நல்லது.",
+          "englishMeaning": "This park is good for taking a walk.",
+          "source": "textbook",
+          "sourcePage": 345
+        },
+        {
+          "korean": "이 옷은 입기 편해요.",
+          "romanization": "I oseun ipgi pyeonhaeyo.",
+          "tamilMeaning": "இந்த உடையை அணிவது வசதியாக இருக்கிறது.",
+          "englishMeaning": "These clothes are comfortable to wear.",
+          "source": "textbook",
+          "sourcePage": 345
+        },
+        {
+          "korean": "명절에는 기차표를 예매하기 어려워요. → 명절에는 기차표를 예매하는 것이 어려워요.",
+          "romanization": "Myeongjeoreneun gichapyoreul yemaehagi eoryeowoyo. → Myeongjeoreneun gichapyoreul yemaehaneun geosi eoryeowoyo.",
+          "tamilMeaning": "பண்டிகைக் காலத்தில் ரயில் டிக்கெட்டை முன்பதிவு செய்வது கடினம். இங்கு -기 என்பதற்குப் பதிலாக -는 것이 பயன்படுத்தப்பட்டுள்ளது.",
+          "englishMeaning": "During holidays, it is difficult to reserve train tickets. Here, -기 is replaced with -는 것이.",
+          "source": "textbook",
+          "sourcePage": 345
+        }
+      ],
+      "tipTamil": "-기 என்பது ஒரு செயலைப் பெயராக்குகிறது. பாடநூலில் காட்டியபடி, -기-ஐ -는 것이 என்று மாற்றவும் முடியும்.",
+      "sourcePages": [
+        345
+      ]
+    }
+  ],
+  "source": {
+    "file": "30.pdf (user-provided source)",
+    "pages": "Printed pages 340–349",
+    "notes": "All ten supplied PDF pages were rendered as source scans and visually reviewed. PDF pages 1–10 map in order to printed pages 340–349. Chapter opening and objectives, both vocabulary sections and related-word strips, both grammar lessons and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English are source content; Tamil meanings, romanization, explanations, and added flashcard examples are clearly labeled learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349
+    ],
+    "limitations": [
+      "Printed audio tracks 173–177 are referenced in the supplied pages, but no playable recordings were supplied or found among repository media files. Each track is marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages include no answer key. Exercise blanks and all reading/listening choices remain unanswered, and the three self-assessment checkboxes remain unmarked.",
+      "Tamil meanings, romanization, Tamil grammar support, and learner translations/examples are supplementary and are kept distinct from printed Korean and English source content."
+    ]
+  },
+  "categories": [
+    "Watching Sports",
+    "Hallyu (the Korean Wave)"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch30-v001",
+      "chapter": 30,
+      "korean": "경기장",
+      "romanization": "gyeonggijang",
+      "tamilMeaning": "விளையாட்டு அரங்கம்.",
+      "englishMeaning": "stadium",
+      "sourceEnglish": "stadium",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "야구 경기는 큰 경기장에서 열려요.",
+        "romanization": "Yagu gyeonggineun keun gyeonggijangeseo yeollyeoyo.",
+        "tamilMeaning": "பேஸ்பால் போட்டிகள் பெரிய விளையாட்டு அரங்கில் நடைபெறுகின்றன.",
+        "englishMeaning": "Baseball games are held in large stadiums.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v002",
+      "chapter": 30,
+      "korean": "관람하다",
+      "romanization": "gwallamhada",
+      "tamilMeaning": "பார்வையிடுதல்; கண்டுகளித்தல்.",
+      "englishMeaning": "to watch",
+      "sourceEnglish": "to watch",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 친구와 야구 경기를 관람해요.",
+        "romanization": "Jumare chinguw a yagu gyeonggireul gwallamhaeyo.",
+        "tamilMeaning": "வார இறுதியில் நண்பருடன் பேஸ்பால் போட்டியைப் பார்வையிடுகிறேன்.",
+        "englishMeaning": "I watch a baseball game with a friend on the weekend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v003",
+      "chapter": 30,
+      "korean": "관중",
+      "romanization": "gwanjung",
+      "tamilMeaning": "பார்வையாளர்கள்; ரசிகர்கள்.",
+      "englishMeaning": "spectator",
+      "sourceEnglish": "spectator",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경기장에 관중이 많이 모였어요.",
+        "romanization": "Gyeonggijange gwanjungi mani moyeosseoyo.",
+        "tamilMeaning": "விளையாட்டு அரங்கில் பல பார்வையாளர்கள் கூடினர்.",
+        "englishMeaning": "Many spectators gathered at the stadium.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v004",
+      "chapter": 30,
+      "korean": "관중석",
+      "romanization": "gwanjungseok",
+      "tamilMeaning": "பார்வையாளர் இருக்கை.",
+      "englishMeaning": "spectator seat",
+      "sourceEnglish": "spectator seat",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "관중석에서 경기를 봐요.",
+        "romanization": "Gwanjungseogeseo gyeonggireul bwayo.",
+        "tamilMeaning": "பார்வையாளர் இருக்கையிலிருந்து போட்டியைப் பார்க்கிறேன்.",
+        "englishMeaning": "I watch the game from a spectator seat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v005",
+      "chapter": 30,
+      "korean": "프로 팀",
+      "romanization": "peuro tim",
+      "tamilMeaning": "தொழில்முறை விளையாட்டு அணி.",
+      "englishMeaning": "professional team",
+      "sourceEnglish": "professional team",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 동네에는 프로 야구 팀이 있어요.",
+        "romanization": "Uri dongneneun peuro yagu timi isseoyo.",
+        "tamilMeaning": "எங்கள் பகுதியில் ஒரு தொழில்முறை பேஸ்பால் அணி உள்ளது.",
+        "englishMeaning": "There is a professional baseball team in our neighborhood.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v006",
+      "chapter": 30,
+      "korean": "응원단",
+      "romanization": "eungwondan",
+      "tamilMeaning": "ரசிகர்களை உற்சாகப்படுத்தும் குழு.",
+      "englishMeaning": "cheering squad",
+      "sourceEnglish": "cheering squad",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "응원단이 경기장에서 춤을 춰요.",
+        "romanization": "Eungwondani gyeonggijangeseo chumeul chwoyo.",
+        "tamilMeaning": "உற்சாகக் குழு விளையாட்டு அரங்கில் நடனமாடுகிறது.",
+        "englishMeaning": "The cheering squad dances in the stadium.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v007",
+      "chapter": 30,
+      "korean": "응원가",
+      "romanization": "eungwonga",
+      "tamilMeaning": "ரசிகர்கள் பாடும் ஊக்கப் பாடல்.",
+      "englishMeaning": "cheering chant",
+      "sourceEnglish": "cheering chant",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "팬들이 응원가를 함께 불러요.",
+        "romanization": "Paendeuri eungwongareul hamkke bulleoyo.",
+        "tamilMeaning": "ரசிகர்கள் ஊக்கப் பாடலை ஒன்றாகப் பாடுகிறார்கள்.",
+        "englishMeaning": "The fans sing the cheering chant together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v008",
+      "chapter": 30,
+      "korean": "응원하다",
+      "romanization": "eungwonhada",
+      "tamilMeaning": "ஆதரித்து உற்சாகப்படுத்துதல்.",
+      "englishMeaning": "to cheer",
+      "sourceEnglish": "to cheer",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구들과 좋아하는 팀을 응원해요.",
+        "romanization": "Chingudeulgwa joahaneun timeul eungwonhaeyo.",
+        "tamilMeaning": "நண்பர்களுடன் பிடித்த அணியை உற்சாகப்படுத்துகிறேன்.",
+        "englishMeaning": "I cheer for my favorite team with friends.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v009",
+      "chapter": 30,
+      "korean": "유니폼",
+      "romanization": "yunipom",
+      "tamilMeaning": "சீருடை.",
+      "englishMeaning": "uniform",
+      "sourceEnglish": "uniform",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경기 날에 팀 유니폼을 입어요.",
+        "romanization": "Gyeonggi nare tim yunipomeul ibeoyo.",
+        "tamilMeaning": "போட்டி நாளில் அணியின் சீருடையை அணிகிறேன்.",
+        "englishMeaning": "I wear the team uniform on game day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v010",
+      "chapter": 30,
+      "korean": "팬 클럽",
+      "romanization": "paen keulleop",
+      "tamilMeaning": "ரசிகர் மன்றம்.",
+      "englishMeaning": "fan club",
+      "sourceEnglish": "fan club",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "팬 클럽 회원들과 함께 경기를 봐요.",
+        "romanization": "Paen keulleop hoewondeulgwa hamkke gyeonggireul bwayo.",
+        "tamilMeaning": "ரசிகர் மன்ற உறுப்பினர்களுடன் போட்டியைப் பார்க்கிறேன்.",
+        "englishMeaning": "I watch the game with fan club members.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v011",
+      "chapter": 30,
+      "korean": "입장권",
+      "romanization": "ipjanggwon",
+      "tamilMeaning": "நுழைவுச்சீட்டு.",
+      "englishMeaning": "entry ticket",
+      "sourceEnglish": "entry ticket",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "입장권을 미리 준비했어요.",
+        "romanization": "Ipjanggwoneul miri junbihaesseoyo.",
+        "tamilMeaning": "நுழைவுச்சீட்டை முன்கூட்டியே தயார் செய்தேன்.",
+        "englishMeaning": "I prepared the entry ticket in advance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v012",
+      "chapter": 30,
+      "korean": "예매하다",
+      "romanization": "yemaehada",
+      "tamilMeaning": "சீட்டு அல்லது டிக்கெட்டை முன்பதிவு செய்தல்.",
+      "englishMeaning": "to reserve (tickets)",
+      "sourceEnglish": "to reserve (tickets)",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공연 표를 온라인으로 예매해요.",
+        "romanization": "Gongyeon pyoreul onlain-euro yemaehaeyo.",
+        "tamilMeaning": "நிகழ்ச்சிச் சீட்டுகளை இணையத்தில் முன்பதிவு செய்கிறேன்.",
+        "englishMeaning": "I reserve performance tickets online.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v013",
+      "chapter": 30,
+      "korean": "인기",
+      "romanization": "ingi",
+      "tamilMeaning": "பிரபலத்தன்மை; புகழ்.",
+      "englishMeaning": "popularity",
+      "sourceEnglish": "popularity",
+      "category": "Watching Sports",
+      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 팀은 요즘 인기가 많아요.",
+        "romanization": "I timeun yojeum ingiga manayo.",
+        "tamilMeaning": "இந்த அணி இந்நாள்களில் மிகவும் பிரபலமாக உள்ளது.",
+        "englishMeaning": "This team is very popular these days.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "watching-sports",
+        "related-words"
+      ],
+      "sourcePage": 341
+    },
+    {
+      "id": "ch30-v014",
+      "chapter": 30,
+      "korean": "K-팝",
+      "romanization": "K-pop",
+      "tamilMeaning": "கொரியப் பாப் இசை.",
+      "englishMeaning": "K-pop",
+      "sourceEnglish": "K-pop",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 K-팝을 자주 들어요.",
+        "romanization": "Jeoneun K-pop-eul jaju deureoyo.",
+        "tamilMeaning": "நான் K-pop இசையை அடிக்கடி கேட்கிறேன்.",
+        "englishMeaning": "I listen to K-pop often.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v015",
+      "chapter": 30,
+      "korean": "K-댄스",
+      "romanization": "K-daenseu",
+      "tamilMeaning": "கொரிய நடனம்.",
+      "englishMeaning": "K-dance",
+      "sourceEnglish": "K-dance",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구와 K-댄스를 배워요.",
+        "romanization": "Chinguwa K-daenseureul baewoyo.",
+        "tamilMeaning": "நண்பருடன் கொரிய நடனத்தைக் கற்கிறேன்.",
+        "englishMeaning": "I learn K-dance with a friend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v016",
+      "chapter": 30,
+      "korean": "K-드라마",
+      "romanization": "K-deurama",
+      "tamilMeaning": "கொரியத் தொலைக்காட்சி நாடகம்.",
+      "englishMeaning": "K-drama",
+      "sourceEnglish": "K-drama",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 한국 K-드라마를 봐요.",
+        "romanization": "Jumare Hanguk K-deuramareul bwayo.",
+        "tamilMeaning": "வார இறுதியில் கொரியத் தொலைக்காட்சி நாடகம் பார்க்கிறேன்.",
+        "englishMeaning": "I watch a Korean drama on the weekend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v017",
+      "chapter": 30,
+      "korean": "K-푸드",
+      "romanization": "K-pudeu",
+      "tamilMeaning": "கொரிய உணவு.",
+      "englishMeaning": "K-food",
+      "sourceEnglish": "K-food",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "해외에서도 K-푸드가 인기가 있어요.",
+        "romanization": "Haeoeseodo K-pudeuga ingiga isseoyo.",
+        "tamilMeaning": "வெளிநாடுகளிலும் கொரிய உணவு பிரபலமாக உள்ளது.",
+        "englishMeaning": "K-food is popular overseas, too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v018",
+      "chapter": 30,
+      "korean": "K-뷰티",
+      "romanization": "K-byuti",
+      "tamilMeaning": "கொரிய அழகு மற்றும் அழகுப் பராமரிப்பு.",
+      "englishMeaning": "K-beauty",
+      "sourceEnglish": "K-beauty",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국 여행에서 K-뷰티 제품을 샀어요.",
+        "romanization": "Hanguk yeohaengeseo K-byuti jepumeul sasseoyo.",
+        "tamilMeaning": "கொரியப் பயணத்தில் K-beauty தயாரிப்புகளை வாங்கினேன்.",
+        "englishMeaning": "I bought K-beauty products on a trip to Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v019",
+      "chapter": 30,
+      "korean": "K-웹툰",
+      "romanization": "K-webtun",
+      "tamilMeaning": "கொரிய இணையக் காமிக்ஸ்.",
+      "englishMeaning": "K-webtoon",
+      "sourceEnglish": "K-webtoon",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴대폰으로 K-웹툰을 읽어요.",
+        "romanization": "Hyudaephoneuro K-webtuneul ilgeoyo.",
+        "tamilMeaning": "கைப்பேசியில் கொரிய இணையக் காமிக்ஸைப் படிக்கிறேன்.",
+        "englishMeaning": "I read a K-webtoon on my phone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v020",
+      "chapter": 30,
+      "korean": "K-예능",
+      "romanization": "K-yeneung",
+      "tamilMeaning": "கொரியப் பொழுதுபோக்கு நிகழ்ச்சி.",
+      "englishMeaning": "K-variety show",
+      "sourceEnglish": "K-variety show",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 재미있는 K-예능을 봐요.",
+        "romanization": "Jeoneun jaemiinneun K-yeneungeul bwayo.",
+        "tamilMeaning": "நான் சுவாரஸ்யமான கொரியப் பொழுதுபோக்கு நிகழ்ச்சிகளைப் பார்க்கிறேன்.",
+        "englishMeaning": "I watch an entertaining Korean variety show.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v021",
+      "chapter": 30,
+      "korean": "가수",
+      "romanization": "gasu",
+      "tamilMeaning": "பாடகர்; பாடகி.",
+      "englishMeaning": "singer",
+      "sourceEnglish": "singer",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "좋아하는 가수가 있어요.",
+        "romanization": "Joahaneun gasuga isseoyo.",
+        "tamilMeaning": "எனக்குப் பிடித்த பாடகர் ஒருவர் இருக்கிறார்.",
+        "englishMeaning": "I have a singer I like.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v022",
+      "chapter": 30,
+      "korean": "아이돌",
+      "romanization": "aidol",
+      "tamilMeaning": "கே-பாப் ஐடல் கலைஞர்.",
+      "englishMeaning": "K-pop idol",
+      "sourceEnglish": "K-pop idol",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 아이돌은 해외에서도 인기가 많아요.",
+        "romanization": "Geu aidoreun haeoeseodo ingiga manayo.",
+        "tamilMeaning": "அந்த ஐடல் கலைஞர் வெளிநாடுகளிலும் மிகவும் பிரபலமானவர்.",
+        "englishMeaning": "That idol is very popular overseas, too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v023",
+      "chapter": 30,
+      "korean": "배우",
+      "romanization": "baeu",
+      "tamilMeaning": "நடிகர்; நடிகை.",
+      "englishMeaning": "actor",
+      "sourceEnglish": "actor",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 배우는 연기를 잘해요.",
+        "romanization": "Geu baeuneun yeongireul jalhaeyo.",
+        "tamilMeaning": "அந்த நடிகர் சிறப்பாக நடிக்கிறார்.",
+        "englishMeaning": "That actor performs well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v024",
+      "chapter": 30,
+      "korean": "인기를 끌다",
+      "romanization": "ingireul kkeulda",
+      "tamilMeaning": "பிரபலமடைதல்; மக்களின் கவனத்தை ஈர்த்தல்.",
+      "englishMeaning": "to gain popularity",
+      "sourceEnglish": "to gain popularity",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 드라마는 여러 나라에서 인기를 끌었어요.",
+        "romanization": "I deuramaneun yeoreo naraeseo ingireul kkeureosseoyo.",
+        "tamilMeaning": "இந்த நாடகம் பல நாடுகளில் பிரபலமடைந்தது.",
+        "englishMeaning": "This drama gained popularity in many countries.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v025",
+      "chapter": 30,
+      "korean": "영향을 주다",
+      "romanization": "yeonghyangeul juda",
+      "tamilMeaning": "தாக்கம் ஏற்படுத்துதல்.",
+      "englishMeaning": "to influence",
+      "sourceEnglish": "to influence",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음악은 사람들에게 좋은 영향을 줘요.",
+        "romanization": "Eumageun saramdeurege joeun yeonghyangeul jwoyo.",
+        "tamilMeaning": "இசை மக்கள்மீது நல்ல தாக்கத்தை ஏற்படுத்துகிறது.",
+        "englishMeaning": "Music has a positive influence on people.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v026",
+      "chapter": 30,
+      "korean": "따라 추다",
+      "romanization": "ttara chuda",
+      "tamilMeaning": "பின்பற்றி நடனமாடுதல்.",
+      "englishMeaning": "to dance along",
+      "sourceEnglish": "to dance along",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구들과 노래에 맞춰 춤을 따라 춰요.",
+        "romanization": "Chingudeulgwa noraee matchwo chumeul ttara chwoyo.",
+        "tamilMeaning": "நண்பர்களுடன் பாடலுக்கு ஏற்ப நடனத்தைப் பின்பற்றுகிறேன்.",
+        "englishMeaning": "I dance along to the song with friends.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu",
+        "related-words"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v027",
+      "chapter": 30,
+      "korean": "따라 부르다",
+      "romanization": "ttara bureuda",
+      "tamilMeaning": "பின்பற்றி பாடுதல்; உடன் சேர்ந்து பாடுதல்.",
+      "englishMeaning": "to sing along",
+      "sourceEnglish": "to sing along",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가사가 쉬워서 노래를 따라 불러요.",
+        "romanization": "Gasaga swiweoseo noraereul ttara bulleoyo.",
+        "tamilMeaning": "பாடல் வரிகள் எளிதாக இருப்பதால் பாடலுடன் சேர்ந்து பாடுகிறேன்.",
+        "englishMeaning": "The lyrics are easy, so I sing along.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu",
+        "related-words"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v028",
+      "chapter": 30,
+      "korean": "가사",
+      "romanization": "gasa",
+      "tamilMeaning": "பாடல் வரிகள்.",
+      "englishMeaning": "lyrics",
+      "sourceEnglish": "lyrics",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 노래는 가사가 재미있어요.",
+        "romanization": "I noraeneun gasaga jaemiisseoyo.",
+        "tamilMeaning": "இந்தப் பாடலின் வரிகள் சுவாரஸ்யமாக உள்ளன.",
+        "englishMeaning": "The lyrics of this song are interesting.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu",
+        "related-words"
+      ],
+      "sourcePage": 344
+    },
+    {
+      "id": "ch30-v029",
+      "chapter": 30,
+      "korean": "단체",
+      "romanization": "danche",
+      "tamilMeaning": "குழு; கூட்டம்.",
+      "englishMeaning": "group",
+      "sourceEnglish": "group",
+      "category": "Hallyu (the Korean Wave)",
+      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가수들이 단체로 춤을 춰요.",
+        "romanization": "Gasudeuri danchero chumeul chwoyo.",
+        "tamilMeaning": "பாடகர்கள் குழுவாக நடனமாடுகிறார்கள்.",
+        "englishMeaning": "The singers dance in a group.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-30",
+        "korean-popular-culture",
+        "hallyu",
+        "related-words"
+      ],
+      "sourcePage": 344
+    }
+  ]
+}

@@ -1,0 +1,2018 @@
+{
+  "chapter": 35,
+  "sourceFile": "35.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 56–65. The sidecar preserves the chapter opening and objectives, both vocabulary spreads and their related-word strips, both grammar lessons and unanswered exercises, both conversations, pronunciation, speaking practice, the useful expression, Korea’s industry-structure article, the three unmarked self-assessment statements, all five reading questions, all five listening questions, and all five printed listening-script items. Tracks 198–202 are marked unavailable because playable recordings were not supplied; no textbook recording is invented or replaced.",
+  "limitations": [
+    "Tracks 198, 199, 200, 201, and 202 are printed on the supplied pages, but no playable source recordings were supplied or found in repository media or the upload directory. Each is marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. All practice blanks, reading/listening choices, and the three self-assessment boxes remain unanswered or unmarked; only examples already printed in the source are filled.",
+    "Tamil translations, romanization, grammar explanations, and vocabulary example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 56,
+      "title": {
+        "korean": "작업장 관리",
+        "sourceEnglish": "Workplace Management",
+        "learnerTamil": "பணியிட மேலாண்மை"
+      },
+      "image": "/images/chapter-35/source-pages/page-56.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "작업장 관리",
+            "sourceEnglish": "Workplace Management",
+            "learnerTamil": "பணியிட மேலாண்மை"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 56,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/hero-workplace-management.webp",
+            "alt": "Chapter 35 opening photo and printed workplace-management title.",
+            "width": 1655,
+            "height": 1137
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)ㅂ시다 · -(으)ㄹ",
+              "learnerEnglish": "Grammar: -(으)ㅂ시다 · -(으)ㄹ",
+              "learnerTamil": "இலக்கணம்: -(으)ㅂ시다 · -(으)ㄹ"
+            },
+            {
+              "korean": "어휘: 작업장 환경 관리 관련 어휘 · 자재 창고 관리 관련 어휘",
+              "learnerEnglish": "Vocabulary: workplace-environment maintenance · warehouse management",
+              "learnerTamil": "சொற்கள்: பணியிடச் சூழல் பராமரிப்பு · கிடங்கு மேலாண்மை"
+            },
+            {
+              "korean": "문화와 정보: 한국의 산업 구조",
+              "learnerEnglish": "Culture & Information: Korea’s Industry Structure",
+              "learnerTamil": "கலாச்சாரத் தகவல்: கொரியாவின் தொழில் அமைப்பு"
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 56,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "작업장 환경 관리에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about managing the workplace environment.",
+              "learnerTamil": "பணியிடச் சூழலை நிர்வகிப்பது பற்றி பேச முடியும்."
+            },
+            {
+              "korean": "자재 창고 관리에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about warehouse management.",
+              "learnerTamil": "கிடங்கு மேலாண்மை பற்றி கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "행동을 제안하는 표현을 사용할 수 있다.",
+              "sourceEnglish": "Can use expressions to suggest actions.",
+              "learnerTamil": "செயல்களை முன்மொழியும் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 57,
+      "title": {
+        "korean": "어휘 1 · 작업장 환경 관리",
+        "sourceEnglish": "Vocabulary 1 · Workplace Environment Maintenance",
+        "learnerTamil": "சொற்கள் 1 · பணியிடச் சூழல் பராமரிப்பு"
+      },
+      "image": "/images/chapter-35/source-pages/page-57.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "workplace-environment-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "작업장 환경 관리 관련 어휘",
+            "sourceEnglish": "Workplace Environment Maintenance",
+            "learnerTamil": "பணியிடச் சூழல் பராமரிப்புச் சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 57,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/vocabulary/workplace-environment-maintenance.webp",
+            "alt": "Printed workplace-environment vocabulary spread with twelve illustrated terms.",
+            "width": 1315,
+            "height": 1108
+          },
+          "vocabularyIds": [
+            "ch35-v001",
+            "ch35-v002",
+            "ch35-v003",
+            "ch35-v004",
+            "ch35-v005",
+            "ch35-v006",
+            "ch35-v007",
+            "ch35-v008",
+            "ch35-v009",
+            "ch35-v010",
+            "ch35-v011",
+            "ch35-v012"
+          ]
+        },
+        {
+          "id": "workplace-environment-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 57,
+            "verification": "verified",
+            "note": "These five Korean terms and their English glosses appear in the printed blue related-word strip; they have no separate pictograms."
+          },
+          "illustration": {
+            "src": "/images/chapter-35/vocabulary/workplace-environment-related-words.webp",
+            "alt": "Printed page 57 related-word strip, preserved locally.",
+            "width": 1315,
+            "height": 91
+          },
+          "vocabularyIds": [
+            "ch35-v013",
+            "ch35-v014",
+            "ch35-v015",
+            "ch35-v016",
+            "ch35-v017"
+          ]
+        },
+        {
+          "id": "workplace-environment-vocabulary-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 57,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "workplace-environment-vocabulary-practice",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "더럽다"
+                },
+                {
+                  "korean": "깨끗하다"
+                },
+                {
+                  "korean": "냄새가 심하다"
+                },
+                {
+                  "korean": "소음이 심하다"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "workplace-vocabulary-1",
+                  "prompt": {
+                    "korean": "(1) 작업장을 청소하고 도구를 정리했어요. 그래서 지금은 __________."
+                  }
+                },
+                {
+                  "id": "workplace-vocabulary-2",
+                  "prompt": {
+                    "korean": "(2) 환풍기가 고장 나서 환기가 안 돼요. 그래서 작업장에 __________."
+                  }
+                },
+                {
+                  "id": "workplace-vocabulary-3",
+                  "prompt": {
+                    "korean": "(3) 작업장 청소를 못 했어요. 그래서 작업장이 __________."
+                  }
+                },
+                {
+                  "id": "workplace-vocabulary-4",
+                  "prompt": {
+                    "korean": "(4) 작업장에 기계가 많아요. 그래서 __________."
+                  }
+                }
+              ],
+              "note": "All four printed exercise blanks are unanswered; the option bank is reproduced in source order.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/workplace-environment-vocabulary-exercise.webp",
+                "alt": "Printed page 57 workplace-environment sentence-completion exercise with four unanswered blanks.",
+                "width": 1388,
+                "height": 907
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 58,
+      "title": {
+        "korean": "문법 1 · -(으)ㅂ시다",
+        "sourceEnglish": "Grammar 1 · -(으)ㅂ시다",
+        "learnerTamil": "இலக்கணம் 1 · -(으)ㅂ시다"
+      },
+      "image": "/images/chapter-35/source-pages/page-58.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "proposing-actions-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㅂ시다",
+            "sourceEnglish": "Grammar 1 · -(으)ㅂ시다",
+            "learnerTamil": "ஒன்றாகச் செயலை முன்மொழியும் -(으)ㅂ시다"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 58,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/grammar/proposing-actions-pattern.webp",
+            "alt": "Printed -(으)ㅂ시다 rule, conjugation table, usage note, and examples.",
+            "width": 1366,
+            "height": 827
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㅂ시다’는 동사에 붙여 격식적 상황에서 어떤 일을 함께 하자고 제안할 때 사용한다.",
+              "sourceEnglish": "‘-(으)ㅂ시다’ is attached to verbs and is used when suggesting doing something together in formal situations.",
+              "learnerTamil": "முறையான சூழலில் ஒன்றாகச் செயலைச் செய்யலாம் என்று முன்மொழிய வினைச்சொல்லுடன் ‘-(으)ㅂ시다’ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "동사 받침 ○: -읍시다 · 먹다 → 먹읍시다 · 동사 받침 X, 받침 ㄹ: -ㅂ시다 · 보다 → 봅시다 · 만들다 → 만듭시다",
+              "learnerEnglish": "Verbs with a final consonant take -읍시다; verbs without a final consonant, and verbs ending in ㄹ, take -ㅂ시다.",
+              "learnerTamil": "இறுதி மெய்யெழுத்து உள்ள வினைச்சொற்களுக்கு -읍시다; மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்களுக்கு -ㅂ시다 சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "자신보다 윗사람이나 나이가 많은 사람에게 예의를 갖추어 말하는 상황에서는 사용할 수 없다. 예: 반장님, 일하러 갑시다. (X)",
+              "sourceEnglish": "It cannot be used when speaking politely to a superior or an older person. Example: 반장님, 일하러 갑시다. (X)",
+              "learnerTamil": "மேலதிகாரியிடமோ வயதில் மூத்தவரிடமோ மரியாதையுடன் பேசும்போது இதைப் பயன்படுத்த முடியாது. எடுத்துக்காட்டு: ‘반장님, 일하러 갑시다.’ (X)."
+            },
+            {
+              "korean": "‘-(으)ㄹ까요?’가 사용된 질문에 대한 대답으로 ‘-(으)ㅂ시다’가 사용되기도 한다.",
+              "sourceEnglish": "In response to questions using ‘-(으)ㄹ까요?’, ‘-(으)ㅂ시다’ can also be used.",
+              "learnerTamil": "‘-(으)ㄹ까요?’ என்று கேட்கப்பட்ட கேள்விக்குப் பதிலாகவும் ‘-(으)ㅂ시다’ பயன்படுத்தப்படலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업할 때는 반드시 작업복을 입읍시다.",
+              "learnerEnglish": "Let’s be sure to wear work clothes when working.",
+              "learnerTamil": "வேலை செய்யும்போது கண்டிப்பாக வேலை உடையை அணிவோம்."
+            },
+            {
+              "korean": "작업이 끝나면 작업장을 정리합시다.",
+              "learnerEnglish": "Let’s organize the workplace when the work is finished.",
+              "learnerTamil": "வேலை முடிந்ததும் பணியிடத்தை ஒழுங்குபடுத்துவோம்."
+            },
+            {
+              "korean": "주말에 다 같이 고향 음식을 만들어 먹읍시다.",
+              "learnerEnglish": "Let’s make and eat hometown food together on the weekend.",
+              "learnerTamil": "வார இறுதியில் எல்லோரும் சேர்ந்து சொந்த ஊர் உணவைச் செய்து சாப்பிடுவோம்."
+            },
+            {
+              "korean": "가: 이제 퇴근해도 될까요? 나: 네, 이제 그만 퇴근합시다.",
+              "learnerEnglish": "A: May we leave work now? B: Yes, let’s call it a day.",
+              "learnerTamil": "அ: இப்போது வேலை முடிந்து செல்லலாமா? ஆ: ஆம், இத்துடன் வேலை முடித்துச் செல்வோம்."
+            }
+          ]
+        },
+        {
+          "id": "proposing-actions-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+            "sourceEnglish": "Look at the pictures and write the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து வாக்கியங்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 58,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "물건이 너무 많아요. 작업장을 치웁시다.",
+              "learnerEnglish": "There are too many things. Let’s clear up the workplace.",
+              "learnerTamil": "பொருட்கள் மிகவும் அதிகம். பணியிடத்தை ஒழுங்குபடுத்துவோம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "proposing-actions-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Look at the pictures and write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "proposing-picture-1",
+                  "prompt": {
+                    "korean": "(1) 냄새가 심해요. ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-picture-2",
+                  "prompt": {
+                    "korean": "(2) 바닥이 더러워요. ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-picture-3",
+                  "prompt": {
+                    "korean": "(3) 작업대가 엉망이에요. ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-picture-4",
+                  "prompt": {
+                    "korean": "(4) 쓰레기가 많아요. ________________________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is completed; all four sentence-writing prompts remain blank.",
+              "illustration": {
+                "src": "/images/chapter-35/grammar/proposing-actions-picture-sentence-practice.webp",
+                "alt": "Printed page 58 picture-based -(으)ㅂ시다 practice; four prompts are unanswered.",
+                "width": 1366,
+                "height": 621
+              }
+            }
+          ]
+        },
+        {
+          "id": "proposing-actions-option-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 58,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "상대방이 불쾌감을 느낄 수 있으니까 행동을 조심합시다.",
+              "learnerEnglish": "Let’s be careful with our behavior because the other person may feel uncomfortable.",
+              "learnerTamil": "மற்றவர் அசௌகரியமாக உணரக்கூடும் என்பதால் நமது நடத்தையில் கவனமாக இருப்போம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "proposing-actions-option-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "행동을 조심하다"
+                },
+                {
+                  "korean": "규칙을 지키다"
+                },
+                {
+                  "korean": "친하게 지내다"
+                },
+                {
+                  "korean": "존댓말을 하다"
+                },
+                {
+                  "korean": "성실하게 일하다"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "proposing-option-1",
+                  "prompt": {
+                    "korean": "(1) 직장 동료들과 서로 위해 주며 ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-option-2",
+                  "prompt": {
+                    "korean": "(2) 직장에서는 반말을 하지 말고 서로 ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-option-3",
+                  "prompt": {
+                    "korean": "(3) 출근 시간과 퇴근 시간을 잘 지키면서 ________________________________."
+                  }
+                },
+                {
+                  "id": "proposing-option-4",
+                  "prompt": {
+                    "korean": "(4) 기숙사는 많은 사람들이 함께 생활하는 곳이니까 ________________________________."
+                  }
+                }
+              ],
+              "note": "The printed option bank and example are retained; all four exercise responses remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-35/grammar/proposing-actions-option-sentence-practice.webp",
+                "alt": "Printed page 58 option-bank practice with one source example and four unanswered sentences.",
+                "width": 1388,
+                "height": 670
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 59,
+      "title": {
+        "korean": "대화 1 · 작업장 청소",
+        "sourceEnglish": "Conversation 1 · Workplace Cleaning",
+        "learnerTamil": "உரையாடல் 1 · பணியிடத்தைச் சுத்தம் செய்தல்"
+      },
+      "image": "/images/chapter-35/source-pages/page-59.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "workplace-cleaning-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "Conversation 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 59,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/conversation/workplace-cleaning-dialogue.webp",
+            "alt": "Printed conversation between Zahara and Madhu about cleaning the workplace.",
+            "width": 1366,
+            "height": 796
+          },
+          "audio": {
+            "track": 198,
+            "status": "unavailable",
+            "note": "The supplied page references track 198, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "작업장이 너무 엉망이네요. 냄새도 심하고요.",
+                  "sourceEnglish": "The workplace is such a mess, and it smells bad too.",
+                  "learnerTamil": "பணியிடம் மிகவும் ஒழுங்கில்லாமல் இருக்கிறது. துர்நாற்றமும் அதிகம்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "어제 늦게까지 작업을 했어요. 너무 피곤해서 정리를 하나도 못 하고 퇴근했어요.",
+                  "sourceEnglish": "We worked late last night. We were too tired to clean up before leaving.",
+                  "learnerTamil": "நேற்று இரவு தாமதமாக வேலை செய்தோம். மிகவும் சோர்வாக இருந்ததால் ஒழுங்குபடுத்தாமல் வேலை முடிந்து சென்றோம்."
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "일하기 전에 먼저 청소부터 합시다.",
+                  "sourceEnglish": "Let’s clean up first before we start working.",
+                  "learnerTamil": "வேலை தொடங்குவதற்கு முன் முதலில் சுத்தம் செய்வோம்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "네, 제가 얼른 가서 걸레를 가져올게요.",
+                  "sourceEnglish": "Okay. I’ll go get a rag right away.",
+                  "learnerTamil": "சரி, நான் உடனே சென்று ஒரு துடைப்புத் துணியைக் கொண்டு வருகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahara",
+              "lines": [
+                {
+                  "korean": "그럼 저는 작업장을 쓸고 있을게요.",
+                  "sourceEnglish": "Then I’ll start sweeping the workplace.",
+                  "learnerTamil": "அப்படியானால் நான் பணியிடத்தைப் பெருக்கிக் கொண்டிருப்பேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "workplace-cleaning-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 59,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "workplace-cleaning-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "workplace-cleaning-question-1",
+                  "prompt": {
+                    "korean": "① 작업장은 지금 어때요?",
+                    "sourceEnglish": "What is the condition of the workplace right now?",
+                    "learnerTamil": "இப்போது பணியிடம் எப்படி இருக்கிறது?"
+                  }
+                },
+                {
+                  "id": "workplace-cleaning-question-2",
+                  "prompt": {
+                    "korean": "② 자하라 씨와 마두 씨는 무엇을 할 거예요?",
+                    "sourceEnglish": "What are Zahara and Madhu going to do?",
+                    "learnerTamil": "ஜஹாராவும் மாதுவும் என்ன செய்யப் போகிறார்கள்?"
+                  }
+                }
+              ],
+              "note": "The two printed comprehension questions remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/workplace-cleaning-answer-me.webp",
+                "alt": "Printed page 59 Answer Me box with two unanswered questions.",
+                "width": 1356,
+                "height": 245
+              }
+            }
+          ]
+        },
+        {
+          "id": "workplace-cleaning-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 59,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 작업장이 엉망이에요. 나: 냄새도 심하네요. 가: 일을 시작하기 전에 청소부터 해야겠어요. 나: 네, 먼저 창문을 열고 환기를 합시다.",
+              "learnerEnglish": "A: The workplace is a mess. B: It smells bad too. A: We should clean up before starting work. B: Yes, let’s open the window and ventilate first.",
+              "learnerTamil": "அ: பணியிடம் ஒழுங்கில்லாமல் இருக்கிறது. ஆ: துர்நாற்றமும் அதிகம். அ: வேலையைத் தொடங்கும் முன் சுத்தம் செய்ய வேண்டும். ஆ: ஆம், முதலில் ஜன்னலைத் திறந்து காற்றோட்டம் ஏற்படுத்துவோம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "workplace-cleaning-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "냄새도 심하다 · 창문을 열고 환기를 하다"
+                },
+                {
+                  "korean": "바닥도 더럽다 · 바닥을 쓸고 닦다"
+                }
+              ],
+              "note": "The printed sample dialogue and two cue sets are preserved; no additional responses are supplied.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/workplace-cleaning-speaking.webp",
+                "alt": "Printed page 59 speaking practice with workplace photo, two cue sets, and a source example.",
+                "width": 1366,
+                "height": 562
+              }
+            }
+          ]
+        },
+        {
+          "id": "p-tensing-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 59,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/pronunciation/b-tensing-pattern.webp",
+            "alt": "Printed pronunciation rule for final ㅍ followed by ㄱ, ㄷ, ㅂ, ㅅ, or ㅈ, with six examples.",
+            "width": 1367,
+            "height": 394
+          },
+          "audio": {
+            "track": 199,
+            "status": "unavailable",
+            "note": "The supplied page references track 199, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "받침 ‘ㅍ’ 뒤에 ‘ㄱ, ㄷ, ㅂ, ㅅ, ㅈ’가 연결되는 경우, 앞 자음은 파열되지 않은 [ㅂ]으로 발음하고 뒤 자음은 된소리로 발음한다.",
+              "sourceEnglish": "When the final consonant ‘ㅍ’ is followed by ‘ㄱ, ㄷ, ㅂ, ㅅ, ㅈ’, the preceding consonant is pronounced as an unreleased [ㅂ], and the following consonant is pronounced as a tense sound.",
+              "learnerTamil": "받침 ㅍ-க்கு பின் ㄱ, ㄷ, ㅂ, ㅅ, ㅈ வந்தால், முன் மெய் வெடிப்பில்லாத [ㅂ] போலவும் அடுத்த மெய் வலியொலியாகவும் உச்சரிக்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 덮밥 [덥빱] · 옆집 [엽찝] · 앞뒤 [압띠]",
+              "learnerEnglish": "(1) 덮밥 [덥빱] · 옆집 [엽찝] · 앞뒤 [압띠]",
+              "learnerTamil": "(1) உச்சரிப்பு எடுத்துக்காட்டுகள்: 덮밥 [덥빱] · 옆집 [엽찝] · 앞뒤 [압띠]."
+            },
+            {
+              "korean": "(2) 숲속 [숩쏙] · 잎새 [입쌔] · 앞다리 [압따리]",
+              "learnerEnglish": "(2) 숲속 [숩쏙] · 잎새 [입쌔] · 앞다리 [압따리]",
+              "learnerTamil": "(2) உச்சரிப்பு எடுத்துக்காட்டுகள்: 숲속 [숩쏙] · 잎새 [입쌔] · 앞다리 [압따리]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 60,
+      "title": {
+        "korean": "어휘 2 · 자재 창고 관리",
+        "sourceEnglish": "Vocabulary 2 · Warehouse Management",
+        "learnerTamil": "சொற்கள் 2 · கிடங்கு மேலாண்மை"
+      },
+      "image": "/images/chapter-35/source-pages/page-60.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "warehouse-management-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "자재 창고 관리 관련 어휘",
+            "sourceEnglish": "Warehouse Management",
+            "learnerTamil": "கிடங்கு மேலாண்மைச் சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 60,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/vocabulary/warehouse-management.webp",
+            "alt": "Printed page 60 warehouse-management vocabulary spread with ten illustrated terms.",
+            "width": 1367,
+            "height": 1128
+          },
+          "vocabularyIds": [
+            "ch35-v018",
+            "ch35-v019",
+            "ch35-v020",
+            "ch35-v021",
+            "ch35-v022",
+            "ch35-v023",
+            "ch35-v024",
+            "ch35-v025",
+            "ch35-v026",
+            "ch35-v027"
+          ]
+        },
+        {
+          "id": "warehouse-management-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 60,
+            "verification": "verified",
+            "note": "These seven Korean terms and their English glosses appear in the printed blue related-word strip; they have no separate pictograms."
+          },
+          "illustration": {
+            "src": "/images/chapter-35/vocabulary/warehouse-management-related-words.webp",
+            "alt": "Printed page 60 related-word strip, preserved locally.",
+            "width": 1367,
+            "height": 134
+          },
+          "vocabularyIds": [
+            "ch35-v028",
+            "ch35-v029",
+            "ch35-v030",
+            "ch35-v031",
+            "ch35-v032",
+            "ch35-v033",
+            "ch35-v034"
+          ]
+        },
+        {
+          "id": "warehouse-management-vocabulary-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 60,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "기숙사 생활에서는 규칙을 지키는 게 중요해요.",
+              "learnerEnglish": "It is important to follow the rules in dormitory life.",
+              "learnerTamil": "விடுதி வாழ்க்கையில் விதிகளைப் பின்பற்றுவது முக்கியம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "warehouse-management-importance-practice",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Complete the sentences using the picture cues.",
+                "learnerTamil": "படக் குறிப்புகளைப் பயன்படுத்தி வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "warehouse-importance-1",
+                  "prompt": {
+                    "korean": "(1) 창고를 관리할 때는 ________________________________는 게 중요해요."
+                  }
+                },
+                {
+                  "id": "warehouse-importance-2",
+                  "prompt": {
+                    "korean": "(2) 냉동 창고는 ________________________________는 게 중요해요."
+                  }
+                },
+                {
+                  "id": "warehouse-importance-3",
+                  "prompt": {
+                    "korean": "(3) 자재를 밖에 둘 때는 ________________________________는 게 중요해요."
+                  }
+                }
+              ],
+              "note": "The printed example is retained; all three picture-cued sentence blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/warehouse-management-vocabulary-exercise.webp",
+                "alt": "Printed page 60 picture-cued sentence completion about warehouse management; three blanks remain unanswered.",
+                "width": 1388,
+                "height": 891
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 61,
+      "title": {
+        "korean": "문법 2 · -(으)ㄹ",
+        "sourceEnglish": "Grammar 2 · -(으)ㄹ",
+        "learnerTamil": "இலக்கணம் 2 · -(으)ㄹ"
+      },
+      "image": "/images/chapter-35/source-pages/page-61.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "future-noun-modifier-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ",
+            "sourceEnglish": "Grammar 2 · -(으)ㄹ",
+            "learnerTamil": "பெயர்ச்சொல்லை எதிர்காலச் செயலால் விவரிக்கும் -(으)ㄹ"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/grammar/future-noun-modifier-pattern.webp",
+            "alt": "Printed -(으)ㄹ noun-modifier explanation, conjugation table, and examples.",
+            "width": 1367,
+            "height": 731
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ’은 동사, 형용사에 붙어 뒤에 오는 명사를 꾸며 주면서 어떤 일이 앞으로 일어날 일임을 나타내거나 일어나지 않은 일에 대한 추측, 의도의 의미를 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄹ’ is attached to verbs and adjectives to modify the following noun. It indicates that the action or event will happen in the future, or suggests speculation or intention about an event that has not yet occurred.",
+              "learnerTamil": "‘-(으)ㄹ’ என்பது வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து அடுத்துவரும் பெயர்ச்சொல்லை விவரிக்கும். இது எதிர்காலச் செயல், ஊகம் அல்லது இன்னும் நிகழாத ஒன்றின் நோக்கத்தைக் குறிக்கும்."
+            },
+            {
+              "korean": "받침 ○: -을 · 담다 → 담을 · 받침 ×, 받침 ‘ㄹ’: -ㄹ · 주다 → 줄 · 만들다 → 만들",
+              "learnerEnglish": "Stems with a final consonant take -을; stems without a final consonant, or ending in ㄹ, take -ㄹ.",
+              "learnerTamil": "இறுதி மெய்யெழுத்து உள்ள வேருடன் -을; மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வேருடன் -ㄹ சேர்க்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "제품을 담을 상자가 필요해요.",
+              "learnerEnglish": "We need a box to put the products in.",
+              "learnerTamil": "பொருட்களை வைக்க ஒரு பெட்டி தேவை."
+            },
+            {
+              "korean": "작업에 사용할 공구를 가져오세요.",
+              "learnerEnglish": "Please bring the tools to use for the work.",
+              "learnerTamil": "வேலைக்குப் பயன்படுத்த வேண்டிய கருவிகளைக் கொண்டு வாருங்கள்."
+            },
+            {
+              "korean": "동생과 같이 살 집을 찾고 있어요.",
+              "learnerEnglish": "I’m looking for a house to live in with my younger sibling.",
+              "learnerTamil": "என் இளைய உடன்பிறப்புடன் வாழ ஒரு வீட்டைத் தேடுகிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "future-noun-modifier-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 자재 창고 담당자가 바뀐다고 해요. 나: 맞아요. 내일부터 창고를 관리할 담당자는 마두 씨예요.",
+              "learnerEnglish": "A: They say the person in charge of the materials warehouse is changing. B: That’s right. The person who will manage the warehouse from tomorrow is Madhu.",
+              "learnerTamil": "அ: பொருட்கள் கிடங்கின் பொறுப்பாளர் மாறுவதாகச் சொல்கிறார்கள். ஆ: சரி. நாளை முதல் கிடங்கை நிர்வகிக்கும் பொறுப்பாளர் மாது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "future-noun-modifier-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Complete the conversations with the correct options as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "관리하다"
+                },
+                {
+                  "korean": "닦다"
+                },
+                {
+                  "korean": "덮다"
+                },
+                {
+                  "korean": "옮기다"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "future-dialogue-1",
+                  "prompt": {
+                    "korean": "(1)"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "가: 곧 비가 올 것 같아요."
+                    },
+                    {
+                      "korean": "나: 빨리 자재를 __________________ 덮개를 가져옵시다."
+                    }
+                  ]
+                },
+                {
+                  "id": "future-dialogue-2",
+                  "prompt": {
+                    "korean": "(2)"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "가: 이 자재들을 창고에 보관해야 돼요."
+                    },
+                    {
+                      "korean": "나: 그럼 자재를 창고로 __________________ 사람들을 데려올게요."
+                    }
+                  ]
+                },
+                {
+                  "id": "future-dialogue-3",
+                  "prompt": {
+                    "korean": "(3)"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "가: 작업대가 너무 지저분하네요."
+                    },
+                    {
+                      "korean": "나: 제가 작업대를 __________________ 걸레를 가져올게요."
+                    }
+                  ]
+                }
+              ],
+              "note": "The source example and four-option word bank are preserved; all three dialogue blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-35/grammar/future-noun-modifier-dialogue-practice.webp",
+                "alt": "Printed page 61 -(으)ㄹ dialogue-completion practice with one example and three unanswered prompts.",
+                "width": 1388,
+                "height": 981
+              }
+            }
+          ]
+        },
+        {
+          "id": "future-noun-modifier-text-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 글을 완성하세요.",
+            "sourceEnglish": "Look at the picture and complete the text.",
+            "learnerTamil": "படத்தைப் பார்த்து உரையை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 61,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "우리가 일하는 작업장이니까 깨끗하게 청소합시다.",
+              "learnerEnglish": "Let’s keep the workplace where we work clean.",
+              "learnerTamil": "நாம் வேலை செய்யும் பணியிடம் என்பதால் சுத்தமாகச் சுத்தம் செய்வோம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "future-noun-modifier-text-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Look at the picture and complete the text.",
+                "learnerTamil": "படத்தைப் பார்த்து உரையை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "금요일에 작업장 청소를 할 거예요."
+                },
+                {
+                  "korean": "닛차난: 작업 도구를 정리하다"
+                },
+                {
+                  "korean": "아궁: 유리창을 닦다"
+                },
+                {
+                  "korean": "아미나: 쓰레기를 버리다"
+                },
+                {
+                  "korean": "마두: 바닥을 쓸다"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "future-text-1",
+                  "prompt": {
+                    "korean": "작업 도구를 (1) __________________ 사람은 닛차난 씨예요."
+                  }
+                },
+                {
+                  "id": "future-text-2",
+                  "prompt": {
+                    "korean": "유리창을 (2) __________________ 사람은 아궁 씨예요."
+                  }
+                },
+                {
+                  "id": "future-text-3",
+                  "prompt": {
+                    "korean": "쓰레기를 (3) __________________ 사람은 아미나 씨예요."
+                  }
+                },
+                {
+                  "id": "future-text-4",
+                  "prompt": {
+                    "korean": "그리고 바닥을 (4) __________________ 사람은 마두 씨예요."
+                  }
+                }
+              ],
+              "note": "The posted Friday cleaning assignments are transcribed; all four -(으)ㄹ responses remain blank.",
+              "illustration": {
+                "src": "/images/chapter-35/grammar/future-noun-modifier-text-practice.webp",
+                "alt": "Printed page 61 Friday cleaning assignment board with four unanswered text-completion blanks.",
+                "width": 1372,
+                "height": 458
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 62,
+      "title": {
+        "korean": "대화 2 · 창고 관리",
+        "sourceEnglish": "Conversation 2 · Warehouse Management",
+        "learnerTamil": "உரையாடல் 2 · கிடங்கு மேலாண்மை"
+      },
+      "image": "/images/chapter-35/source-pages/page-62.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "warehouse-management-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "Conversation 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/conversation/warehouse-management-dialogue.webp",
+            "alt": "Printed conversation between Agung and the department manager about warehouse duties.",
+            "width": 1367,
+            "height": 846
+          },
+          "audio": {
+            "track": 200,
+            "status": "unavailable",
+            "note": "The supplied page references track 200, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "안녕하세요? 내일부터 창고 관리를 담당할 아궁이라고 합니다.",
+                  "sourceEnglish": "Hello, I’m Agung, and I will be in charge of managing the warehouse starting tomorrow.",
+                  "learnerTamil": "வணக்கம். நாளை முதல் கிடங்கு மேலாண்மைக்குப் பொறுப்பாக இருக்கும் அகுங் நான்."
+                }
+              ]
+            },
+            {
+              "speaker": "부장님",
+              "speakerEnglish": "Department manager",
+              "lines": [
+                {
+                  "korean": "반갑습니다. 창고 관리를 해 봤어요?",
+                  "sourceEnglish": "Nice to meet you. Have you ever managed a warehouse before?",
+                  "learnerTamil": "சந்தித்ததில் மகிழ்ச்சி. முன்பு கிடங்கை நிர்வகித்திருக்கிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "아니요, 안 해 봤지만 열심히 하겠습니다.",
+                  "sourceEnglish": "No, I haven’t, but I’ll work hard.",
+                  "learnerTamil": "இல்லை, முன்பு செய்ததில்லை; ஆனால் கடினமாக உழைப்பேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "부장님",
+              "speakerEnglish": "Department manager",
+              "lines": [
+                {
+                  "korean": "창고 관리에서는 재고를 파악하는 게 중요해요. 그리고 냉동 창고는 적정 온도를 유지하는 게 아주 중요하고요.",
+                  "sourceEnglish": "Checking inventory is important in warehouse management. And maintaining the proper temperature in the freezer warehouse is also very important.",
+                  "learnerTamil": "கிடங்கு மேலாண்மையில் இருப்புச் சரக்குகளைச் சரிபார்ப்பது முக்கியம். உறைவிப்புக் கிடங்கில் உரிய வெப்பநிலையைப் பராமரிப்பதும் மிகவும் முக்கியம்."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다.",
+                  "sourceEnglish": "Yes, understood.",
+                  "learnerTamil": "சரி, புரிந்துகொண்டேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "부장님",
+              "speakerEnglish": "Department manager",
+              "lines": [
+                {
+                  "korean": "내일 창고로 들어올 물건이 많아요. 잘 정리해 주세요. 앞으로 잘 부탁해요.",
+                  "sourceEnglish": "There will be a lot of goods arriving at the warehouse tomorrow. Please organize them well. I look forward to working with you.",
+                  "learnerTamil": "நாளை கிடங்கிற்கு நிறைய பொருட்கள் வரும். அவற்றை நன்றாக ஒழுங்குபடுத்துங்கள். இனி உங்களுடன் நன்றாகப் பணியாற்ற விரும்புகிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "warehouse-management-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "warehouse-management-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "warehouse-question-1",
+                  "prompt": {
+                    "korean": "① 아궁 씨는 내일부터 무슨 일을 할 거예요?",
+                    "sourceEnglish": "What will Agung do starting tomorrow?",
+                    "learnerTamil": "நாளை முதல் அகுங் என்ன வேலை செய்யப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "warehouse-question-2",
+                  "prompt": {
+                    "korean": "② 냉동 창고를 관리할 때 중요한 것이 뭐예요?",
+                    "sourceEnglish": "What is important when managing the freezer warehouse?",
+                    "learnerTamil": "உறைவிப்புக் கிடங்கை நிர்வகிக்கும்போது எது முக்கியம்?"
+                  }
+                }
+              ],
+              "note": "The two printed comprehension questions remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/warehouse-management-answer-me.webp",
+                "alt": "Printed page 62 Answer Me box with two unanswered conversation questions.",
+                "width": 1367,
+                "height": 351
+              }
+            }
+          ]
+        },
+        {
+          "id": "warehouse-management-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 이건 뭐예요? 나: 작업장에서 사용할 물건이에요. 가: 이건 물류 창고에 보관해야 돼요. 나: 그럼 제가 옮겨 놓을게요.",
+              "learnerEnglish": "A: What is this? B: It’s something to use at the workplace. A: This needs to be stored in the logistics warehouse. B: Then I’ll move it there.",
+              "learnerTamil": "அ: இது என்ன? ஆ: இது பணியிடத்தில் பயன்படுத்த வேண்டிய பொருள். அ: இதை சரக்குக் கிடங்கில் சேமிக்க வேண்டும். ஆ: அப்படியானால் நான் இதை அங்கே நகர்த்தி வைக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "warehouse-management-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "작업장에서 사용하다 · 물건 · 물류 창고에 보관하다"
+                },
+                {
+                  "korean": "구내식당에서 쓰다 · 음식 재료 · 냉장 창고에 저장하다"
+                }
+              ],
+              "note": "The printed sample dialogue and two expression sets are preserved; no additional responses are supplied.",
+              "illustration": {
+                "src": "/images/chapter-35/practice/warehouse-management-speaking.webp",
+                "alt": "Printed page 62 warehouse speaking practice with two expression sets and a source example.",
+                "width": 1367,
+                "height": 531
+              }
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-agreement",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현",
+            "sourceEnglish": "USEFUL EXPRESSION",
+            "learnerTamil": "பயனுள்ள சொற்றொடர்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 62,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/useful-expression/i-think-so-too.webp",
+            "alt": "Printed useful expression 제 생각에도 그래요 and its example.",
+            "width": 1367,
+            "height": 294
+          },
+          "audio": {
+            "track": 201,
+            "status": "unavailable",
+            "note": "The supplied page references track 201, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "제 생각에도 그래요.",
+              "sourceEnglish": "I think so too.",
+              "learnerTamil": "எனக்கும் அதே எண்ணம்தான்."
+            },
+            {
+              "korean": "가: 회식도 회사 생활에서 중요한 일인 것 같아요. 나: 제 생각에도 그래요.",
+              "sourceEnglish": "A: Company dinners seem to be an important part of work life. B: I think so too.",
+              "learnerTamil": "அ: நிறுவன இரவு விருந்துகளும் வேலை வாழ்க்கையில் முக்கியமானவை என நினைக்கிறேன். ஆ: எனக்கும் அதே எண்ணம்தான்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 63,
+      "title": {
+        "korean": "한국의 산업 구조",
+        "sourceEnglish": "Korea’s Industry Structure",
+        "learnerTamil": "கொரியாவின் தொழில் அமைப்பு"
+      },
+      "image": "/images/chapter-35/source-pages/page-63.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "koreas-industry-structure",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 산업 구조",
+            "sourceEnglish": "Korea’s Industry Structure",
+            "learnerTamil": "கொரியாவின் தொழில் அமைப்பு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 63,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/culture/koreas-industry-structure.webp",
+            "alt": "Printed bilingual culture article about Korea’s industrial structure, with an image of warehouse automation.",
+            "width": 1430,
+            "height": 1679
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 산업 구조는 기술 혁신과 글로벌화에 따라 지속적으로 변화하고 있습니다. 과거에는 농업과 경공업 중심의 산업 구조였지만, 현재는 제조업과 서비스업 등 고부가가치 산업의 비중이 높아졌습니다.",
+              "sourceEnglish": "Korea’s industrial structure has been continuously changing with technological innovation and globalization. In the past, it was centered around agriculture and light industries, but now the proportion of high value-added industries such as manufacturing and services has increased.",
+              "learnerTamil": "தொழில்நுட்பப் புதுமையும் உலகமயமாக்கலும் காரணமாக கொரியாவின் தொழில் அமைப்பு தொடர்ந்து மாறி வருகிறது. முன்பு வேளாண்மையும் இலகுத் தொழில்களும் முதன்மையாக இருந்தன; இப்போது உற்பத்தி மற்றும் சேவை போன்ற அதிக மதிப்புக் கூட்டும் தொழில்களின் பங்கு உயர்ந்துள்ளது."
+            },
+            {
+              "korean": "농업, 어업, 임업 등의 1차 산업은 한국의 전체 GDP에서 차지하는 비중이 상대적으로 낮지만, 국민의 기본생활에 필요한 농산물, 수산물, 임산물 등의 생산에서 여전히 중요한 역할을 하고 있습니다.",
+              "sourceEnglish": "Primary industries such as agriculture, fishing, and forestry account for a relatively small portion of Korea’s total GDP, but they still play an important role in the production of agricultural, marine, and forestry products essential for people’s basic livelihoods.",
+              "learnerTamil": "வேளாண்மை, மீன்பிடி, வனத்துறை போன்ற முதன்மைத் தொழில்கள் கொரியாவின் மொத்த உள்நாட்டு உற்பத்தியில் ஒப்பீட்டளவில் குறைந்த பங்கைக் கொண்டுள்ளன. இருப்பினும் மக்களின் அடிப்படை வாழ்விற்கு தேவையான வேளாண், கடல் மற்றும் வனப் பொருட்களின் உற்பத்தியில் அவை இன்னும் முக்கிய பங்கு வகிக்கின்றன."
+            },
+            {
+              "korean": "현재 한국은 전자, 자동차, 조선, 화학 산업 등에서 세계적인 경쟁력을 가지고 있습니다. 특히 삼성, 현대, LG와 같은 대기업들이 글로벌 시장에서 중요한 위치를 차지하고 있습니다. 또한 IT와 소프트웨어 산업의 발전을 바탕으로 금융, 교육, 의료, 관광 등의 서비스 산업이 한국의 디지털 경제 발전을 이끌고 있습니다. 그리고 한국의 K-pop, 드라마, 영화 등의 세계적 인기에 힘입어 문화 콘텐츠 산업도 큰 주목을 받고 있습니다.",
+              "sourceEnglish": "Currently, Korea has global competitiveness in industries such as electronics, automobiles, shipbuilding, and chemicals. In particular, large corporations like Samsung, Hyundai, and LG hold significant positions in the global market. Additionally, based on the development of the IT and software industries, service industries such as finance, education, healthcare, and tourism are driving the growth of Korea’s digital economy. Moreover, the cultural content industry is gaining great attention, fueled by the worldwide popularity of K-pop, dramas, and films.",
+              "learnerTamil": "தற்போது மின்னணுவியல், வாகனங்கள், கப்பல் கட்டுதல், இரசாயனத் தொழில் போன்ற துறைகளில் கொரியா உலகளாவிய போட்டித்திறன் கொண்டுள்ளது. சாம்சங், ஹூண்டாய், எல்ஜி போன்ற பெரிய நிறுவனங்கள் உலகச் சந்தையில் முக்கிய இடம் வகிக்கின்றன. தகவல் தொழில்நுட்பம் மற்றும் மென்பொருள் வளர்ச்சியால் நிதி, கல்வி, சுகாதாரம், சுற்றுலா போன்ற சேவைத்துறைகள் டிஜிட்டல் பொருளாதார வளர்ச்சியை முன்னெடுக்கின்றன. கே-பாப், நாடகங்கள், திரைப்படங்களின் உலகளாவிய பிரபலத்தால் கலாச்சார உள்ளடக்கத் துறையும் கவனம் பெறுகிறது."
+            },
+            {
+              "korean": "최근에는 4차 산업 혁명 시대를 대비하여 인공지능, 빅데이터, 자율주행차, 로봇 등의 기술 개발에 많은 투자를 하고 있으며, 이를 통해 새로운 성장 동력을 찾고자 노력하고 있습니다. 이러한 산업 구조의 변화는 한국 경제의 국제 경쟁력을 높이는 데 기여하고 있습니다.",
+              "sourceEnglish": "Recently, significant investments have been made in the development of technologies such as artificial intelligence, big data, autonomous vehicles, and robotics in preparation for the Fourth Industrial Revolution. Through these efforts, Korea is making efforts to find new growth engines. These changes in the industrial structure are contributing to enhancing the international competitiveness of the Korean economy.",
+              "learnerTamil": "நான்காவது தொழில்துறைப் புரட்சிக்குத் தயாராக செயற்கை நுண்ணறிவு, பெரிய தரவு, தானியங்கி வாகனங்கள், ரோபோக்கள் போன்ற தொழில்நுட்பங்களை உருவாக்க அண்மையில் பெரும் முதலீடுகள் செய்யப்பட்டுள்ளன. இதன் மூலம் புதிய வளர்ச்சி இயக்கிகளைத் தேடுகின்றனர். தொழில் அமைப்பின் இம்மாற்றங்கள் கொரியப் பொருளாதாரத்தின் சர்வதேசப் போட்டித்திறனை உயர்த்த உதவுகின்றன."
+            }
+          ]
+        },
+        {
+          "id": "industry-structure-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "self assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 63,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the source."
+          },
+          "illustration": {
+            "src": "/images/chapter-35/practice/self-assessment.webp",
+            "alt": "Printed page 63 self-assessment statements with all three checkboxes unmarked.",
+            "width": 1315,
+            "height": 363
+          },
+          "selfAssessmentIds": [
+            "talk-workplace-environment",
+            "ask-about-warehouse",
+            "suggest-actions"
+          ],
+          "paragraphs": [
+            {
+              "korean": "작업장의 환경 관리에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about managing the workplace environment.",
+              "learnerTamil": "பணியிடச் சூழல் மேலாண்மை பற்றி பேச முடியும்."
+            },
+            {
+              "korean": "자재 창고 관리에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about warehouse management.",
+              "learnerTamil": "கிடங்கு மேலாண்மை பற்றி கேள்வி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "행동을 제안하는 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use expressions to suggest actions.",
+              "learnerTamil": "செயல்களை முன்மொழியும் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 64,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-35/source-pages/page-64.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 64,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/reading/eps-topik-reading.webp",
+            "alt": "Printed EPS-TOPIK reading page with all five questions, picture choices, options, and passage; no answer is marked.",
+            "width": 1430,
+            "height": 2055
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following statement.",
+              "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[Questions 2–3] Choose the most appropriate word for each blank.",
+              "learnerTamil": "[வினாக்கள் 2–3] ஒவ்வொரு காலியிடத்திற்கும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+              "learnerEnglish": "Choose the appropriate expression for the blank and complete the sentence.",
+              "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "1. 다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following statement.",
+                    "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A person wiping a workbench.",
+                        "learnerTamil": "① ஒருவர் வேலை மேசையைத் துடைக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A person carrying boxes.",
+                        "learnerTamil": "② ஒருவர் பெட்டிகளைச் சுமக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A worker inspecting goods in a warehouse.",
+                        "learnerTamil": "③ ஒரு தொழிலாளர் கிடங்கில் பொருட்களைச் சரிபார்க்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A person covering a stack of materials.",
+                        "learnerTamil": "④ ஒருவர் பொருட்களின் குவியலை மூடுகிறார்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "덮개를 덮고 있습니다.",
+                      "learnerEnglish": "Someone is covering the materials with a cover.",
+                      "learnerTamil": "ஒருவர் பொருட்களின் மீது மூடியைப் போடுகிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "2. 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 걸레",
+                        "learnerTamil": "① துடைப்புத் துணி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 빗자루",
+                        "learnerTamil": "② விளக்குமாறு"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 쓰레기",
+                        "learnerTamil": "③ குப்பை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 쓰레받기",
+                        "learnerTamil": "④ குப்பை அள்ளும் தட்டு"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "작업장이 엉망입니다. __________로 바닥을 쓸어야겠습니다.",
+                      "learnerEnglish": "The workplace is a mess. I should sweep the floor with a __________.",
+                      "learnerTamil": "பணியிடம் ஒழுங்கில்லாமல் உள்ளது. __________ கொண்டு தரையைப் பெருக்க வேண்டும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "3. 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 열고",
+                        "learnerTamil": "① திறந்து"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 닫고",
+                        "learnerTamil": "② மூடி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 잠그고",
+                        "learnerTamil": "③ பூட்டி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 두드리고",
+                        "learnerTamil": "④ தட்டி"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "작업장에 냄새가 심합니다. 창문을 __________ 환기를 합시다.",
+                      "learnerEnglish": "The workplace smells bad. Let’s __________ the window and ventilate.",
+                      "learnerTamil": "பணியிடத்தில் துர்நாற்றம் அதிகம். ஜன்னலை __________ காற்றோட்டம் ஏற்படுத்துவோம்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "4. 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerEnglish": "Choose the appropriate expression for the blank and complete the sentence.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 물품을 판매하는 것입니다",
+                        "learnerTamil": "① பொருட்களை விற்பதாகும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 온도를 유지하는 것입니다",
+                        "learnerTamil": "② வெப்பநிலையைப் பராமரிப்பதாகும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 재고를 파악하는 것입니다",
+                        "learnerTamil": "③ இருப்புச் சரக்குகளைச் சரிபார்ப்பதாகும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 자재를 운반하는 것입니다",
+                        "learnerTamil": "④ பொருட்களை எடுத்துச் செல்வதாகும்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "자재 창고에는 많은 물품이 들어오고 나갑니다. 그래서 매일 물품을 세어서 맞는지 확인해야 합니다. 자재 창고 관리에서 가장 중요한 일은 ________________________________.",
+                      "learnerEnglish": "Many goods enter and leave the materials warehouse. Therefore, the goods should be counted each day to check that the numbers are correct. The most important task in materials-warehouse management is ________________________________.",
+                      "learnerTamil": "பொருட்கள் கிடங்கிற்கு நிறைய பொருட்கள் வந்து செல்கின்றன. ஆகவே தினமும் அவற்றை எண்ணி சரியாக உள்ளனவா எனச் சரிபார்க்க வேண்டும். கிடங்கு மேலாண்மையில் மிக முக்கியமான பணி ________________________________. "
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 과거 한국의 산업 구조는 금융, 교육, 의료 중심이었습니다.",
+                        "learnerTamil": "① முன்பு கொரியத் தொழில் அமைப்பு நிதி, கல்வி, மருத்துவத்தை மையமாகக் கொண்டிருந்தது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 한국의 금융, 교육, 의료 산업은 아직 발전하지 못하였습니다.",
+                        "learnerTamil": "② கொரியாவின் நிதி, கல்வி, மருத்துவத் தொழில்கள் இன்னும் வளர்ச்சியடையவில்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 한국의 농업과 경공업은 세계적인 경쟁력을 가지고 있습니다.",
+                        "learnerTamil": "③ கொரியாவின் வேளாண்மையும் இலகுத் தொழிலும் உலகளாவிய போட்டித்திறன் கொண்டவை."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 한국의 K-pop과 드라마는 세계적으로 인기를 얻고 있습니다.",
+                        "learnerTamil": "④ கொரியாவின் கே-பாப் மற்றும் நாடகங்கள் உலகளாவிய பிரபலத்தைப் பெற்றுள்ளன."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국의 산업 구조는 과거에는 농업과 경공업 중심이었지만 현재는 전자, 자동차, 조선 등에서 세계적인 경쟁력을 가지고 있습니다. 또한 IT와 소프트웨어 산업의 발전을 바탕으로 금융, 교육, 의료, 관광 등의 서비스 산업이 한국의 디지털 경제 발전을 이끌고 있습니다. 그리고 한국의 K-pop, 드라마, 영화 등의 세계적 인기에 힘입어 문화 콘텐츠 산업도 큰 주목을 받고 있습니다.",
+                      "learnerEnglish": "Korea’s industrial structure was formerly centered on agriculture and light industries, but today it has global competitiveness in electronics, automobiles, shipbuilding, and other fields. The development of IT and software is also driving service industries such as finance, education, healthcare, and tourism, and thus Korea’s digital economy. The worldwide popularity of Korean K-pop, dramas, and films has also brought significant attention to the cultural-content industry.",
+                      "learnerTamil": "முன்பு கொரியாவின் தொழில் அமைப்பு வேளாண்மை மற்றும் இலகுத் தொழில்களை மையமாகக் கொண்டிருந்தது; தற்போது மின்னணுவியல், வாகனங்கள், கப்பல் கட்டுதல் போன்ற துறைகளில் உலகளாவிய போட்டித்திறன் உள்ளது. தகவல் தொழில்நுட்பம் மற்றும் மென்பொருள் வளர்ச்சியால் நிதி, கல்வி, மருத்துவம், சுற்றுலா போன்ற சேவைத்துறைகள் டிஜிட்டல் பொருளாதார வளர்ச்சியை முன்னெடுக்கின்றன. கொரிய கே-பாப், நாடகங்கள், திரைப்படங்களின் உலகளாவிய புகழால் கலாச்சார உள்ளடக்கத் துறையும் கவனம் பெறுகிறது."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. The four picture choices for question 1 are retained in the source image; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 65,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-35/source-pages/page-65.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 65,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-35/listening/eps-topik-listening.webp",
+            "alt": "Printed EPS-TOPIK listening page with all five questions, picture choices, and text options; none is marked.",
+            "width": 1430,
+            "height": 1524
+          },
+          "audio": {
+            "track": 202,
+            "status": "unavailable",
+            "note": "The supplied page references track 202, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you heard.",
+              "learnerTamil": "கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+              "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you heard.",
+                    "learnerTamil": "கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A worker wiping the floor with a mop.",
+                        "learnerTamil": "① ஒரு தொழிலாளர் துடைப்பத்தால் தரையைத் துடைக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A worker sorting waste into bins.",
+                        "learnerTamil": "② ஒரு தொழிலாளர் குப்பையைத் தொட்டிகளில் வகைப்படுத்துகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A person opening a window.",
+                        "learnerTamil": "③ ஒருவர் ஜன்னலைத் திறக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A worker stacking boxes.",
+                        "learnerTamil": "④ ஒரு தொழிலாளர் பெட்டிகளை அடுக்குகிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "2. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+                    "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 아주 조용해요.",
+                        "learnerTamil": "① ஆம், மிகவும் அமைதியாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 네, 냄새가 심해요.",
+                        "learnerTamil": "② ஆம், துர்நாற்றம் அதிகம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 시끄럽지 않아요.",
+                        "learnerTamil": "③ இல்லை, சத்தமாக இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 쾌적하지 않아요.",
+                        "learnerTamil": "④ இல்லை, இனிமையான சூழல் இல்லை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "3. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றி பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 업무 변경",
+                        "learnerTamil": "① வேலை மாற்றம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 주의 사항",
+                        "learnerTamil": "② கவனிக்க வேண்டியவை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 작업 순서",
+                        "learnerTamil": "③ வேலை வரிசை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 정리 정돈",
+                        "learnerTamil": "④ ஒழுங்குபடுத்துதல்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "4. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 사람들을 불러서 옮기겠습니다.",
+                        "learnerTamil": "① ஆட்களை அழைத்து நகர்த்துவேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 오염되지 않도록 주의하겠습니다.",
+                        "learnerTamil": "② மாசுபடாதபடி கவனமாக இருப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 작동이 잘 되는지 점검하겠습니다.",
+                        "learnerTamil": "③ சரியாக இயங்குகிறதா எனச் சரிபார்ப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 크기별로 분류해서 포장하겠습니다.",
+                        "learnerTamil": "④ அளவின்படி வகைப்படுத்திப் பொதியிடுவேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which statement matches what you heard?",
+                    "learnerTamil": "கேட்ட தகவலுடன் பொருந்தும் கூற்று எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 남자는 어제 늦게 퇴근했습니다.",
+                        "learnerTamil": "① ஆண் நேற்று தாமதமாக வேலை முடித்துச் சென்றார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 여자는 청소 도구를 가져올 것입니다.",
+                        "learnerTamil": "② பெண் சுத்தம் செய்யும் கருவிகளைக் கொண்டு வருவார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 작업장이 깨끗하게 청소되어 있습니다.",
+                        "learnerTamil": "③ பணியிடம் சுத்தமாகத் துப்புரவு செய்யப்பட்டுள்ளது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 두 사람은 오늘 페인트 작업을 할 것입니다.",
+                        "learnerTamil": "④ இருவரும் இன்று வண்ணம் பூசும் வேலையைச் செய்வார்கள்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. The picture choices for question 1 are retained in the source image. Track 202 is unavailable; no answer or substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 65,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script beneath the questions. The script is transcribed here; no playable source recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-35/listening/printed-listening-script.webp",
+            "alt": "Printed listening script for all five EPS-TOPIK listening items on page 65.",
+            "width": 1331,
+            "height": 526
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 작업장 청소 좀 해야겠어요. 남: 그럼 저는 바닥을 닦을게요.",
+              "learnerEnglish": "1. Woman: We should clean the workplace. Man: Then I’ll mop the floor.",
+              "learnerTamil": "1. பெண்: பணியிடத்தைச் சுத்தம் செய்ய வேண்டும். ஆண்: அப்படியானால் நான் தரையைத் துடைக்கிறேன்."
+            },
+            {
+              "korean": "2. 여: 작업장 소음이 심해요?",
+              "learnerEnglish": "2. Woman: Is the workplace noisy?",
+              "learnerTamil": "2. பெண்: பணியிடத்தில் சத்தம் அதிகமாக இருக்கிறதா?"
+            },
+            {
+              "korean": "3. 남: 왜 온도를 자주 확인하세요? 여: 식품 창고는 온도 유지가 중요해요. 온도가 올라가면 안 되니까 자주 확인해야 돼요.",
+              "learnerEnglish": "3. Man: Why do you check the temperature so often? Woman: Maintaining the temperature is important in a food warehouse. The temperature must not rise, so it needs to be checked often.",
+              "learnerTamil": "3. ஆண்: ஏன் வெப்பநிலையை அடிக்கடி சரிபார்க்கிறீர்கள்? பெண்: உணவுக் கிடங்கில் வெப்பநிலையைப் பராமரிப்பது முக்கியம். வெப்பநிலை உயரக் கூடாது என்பதால் அடிக்கடி சரிபார்க்க வேண்டும்."
+            },
+            {
+              "korean": "4. 남: 이 자재들은 밖에 두면 안 돼요. 창고에 보관해야 돼요.",
+              "learnerEnglish": "4. Man: These materials must not be left outside. They need to be stored in the warehouse.",
+              "learnerTamil": "4. ஆண்: இந்தப் பொருட்களை வெளியே வைக்கக் கூடாது. கிடங்கில் சேமிக்க வேண்டும்."
+            },
+            {
+              "korean": "5. 여: 작업장이 엉망이네요. 냄새도 많이 나고요. 남: 어제 페인트 작업을 했거든요. 너무 늦어서 청소를 못 하고 퇴근했어요. 여: 일 시작하기 전에 환기부터 해야겠어요. 아궁 씨는 청소 도구 좀 가져오세요.",
+              "learnerEnglish": "5. Woman: The workplace is a mess. It smells bad too. Man: We painted yesterday. It was too late, so I left work without cleaning. Woman: We should ventilate before starting work. Agung, please bring the cleaning tools.",
+              "learnerTamil": "5. பெண்: பணியிடம் மிகவும் ஒழுங்கில்லாமல் இருக்கிறது. துர்நாற்றமும் அதிகம். ஆண்: நேற்று வண்ணம் பூசினோம். மிகவும் தாமதமாகிவிட்டதால் சுத்தம் செய்யாமல் வேலை முடிந்து சென்றேன். பெண்: வேலையைத் தொடங்குவதற்கு முன் முதலில் காற்றோட்டம் ஏற்படுத்த வேண்டும். அகுங், சுத்தம் செய்யும் கருவிகளைக் கொண்டு வாருங்கள்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

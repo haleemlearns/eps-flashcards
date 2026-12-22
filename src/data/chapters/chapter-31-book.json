@@ -1,0 +1,1652 @@
+{
+  "chapter": 31,
+  "sourceFile": "31.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered as source scans and visually checked; PDF pages 1–10 map in order to printed pages 16–25. The vocabulary, grammar, conversations, pronunciation, useful expression, workplace language-etiquette article, exercises, self-assessment, five reading questions, five listening questions, and all five printed listening-script items were reviewed. Exercise blanks and reading/listening choices remain unanswered, and all self-assessment boxes remain unmarked. No playable recording for tracks 178–182 was supplied or found among repository media files.",
+  "limitations": [
+    "Printed tracks 178–182 appear in the supplied pages, but no playable source recordings were supplied or found in the repository. They are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages include no answer key. Exercise blanks, matching lines, and reading/listening choices remain unanswered, and the three self-assessment checkboxes remain unmarked.",
+    "Tamil translations, romanization, grammar explanations, and added vocabulary example sentences are supplementary learner support, distinct from printed Korean and English source content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 16,
+      "title": {
+        "korean": "복장과 근무 태도",
+        "sourceEnglish": "Attire and Work Attitude",
+        "learnerTamil": "உடை மற்றும் பணியிட அணுகுமுறை"
+      },
+      "image": "/images/chapter-31/source-pages/page-16.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "복장과 근무 태도",
+            "sourceEnglish": "Attire and Work Attitude",
+            "learnerTamil": "உடை மற்றும் பணியிட அணுகுமுறை"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 16,
+            "verification": "verified",
+            "note": "The two Korean speech bubbles are printed on the chapter-opening page. No speaker labels or English dialogue translations are printed there; English and Tamil lines are supplementary learner support."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/hero-work-attire.webp",
+            "alt": "Chapter-opening photograph of two workers in safety helmets and work vests.",
+            "width": 1220,
+            "height": 682
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -아/어 보이다 · -게",
+              "sourceEnglish": "GRAMMAR",
+              "learnerEnglish": "Grammar: -아/어 보이다 · -게",
+              "learnerTamil": "இலக்கணம்: -아/어 보이다 · -게"
+            },
+            {
+              "korean": "어휘: 복장 관련 어휘 · 태도 관련 어휘",
+              "sourceEnglish": "VOCABULARY · Vocabulary Related to Attire · Vocabulary Related to Attitude",
+              "learnerEnglish": "Vocabulary: attire-related words · attitude-related words",
+              "learnerTamil": "சொற்கள்: உடை மற்றும் அணுகுமுறை தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 직장 내 언어 예절",
+              "sourceEnglish": "CULTURE & INFORMATION · Language Etiquette in the Workplace",
+              "learnerEnglish": "Culture & Information: Language Etiquette in the Workplace",
+              "learnerTamil": "கலாச்சாரத் தகவல்: பணியிட மொழி மரியாதை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "항상 성실하게 일해서 참 좋아요.",
+              "learnerEnglish": "It is really nice that you always work diligently.",
+              "learnerTamil": "நீங்கள் எப்போதும் சிரத்தையுடன் வேலை செய்வது மிகவும் நல்லது."
+            },
+            {
+              "korean": "감사합니다. 앞으로도 열심히 할게요.",
+              "learnerEnglish": "Thank you. I will continue to work hard.",
+              "learnerTamil": "நன்றி. இனிமேலும் உற்சாகமாக வேலை செய்வேன்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 16,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "근무 복장에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about work attire.",
+              "learnerEnglish": "வேலை உடையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "근무 태도에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about work attitude.",
+              "learnerEnglish": "பணியிட அணுகுமுறையைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 17,
+      "title": {
+        "korean": "복장 관련 어휘",
+        "sourceEnglish": "Attire",
+        "learnerTamil": "உடை தொடர்பான சொற்கள்"
+      },
+      "image": "/images/chapter-31/source-pages/page-17.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "attire-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "복장 관련 어휘",
+            "sourceEnglish": "Attire",
+            "learnerTamil": "உடை தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 17,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch31-v001",
+            "ch31-v002",
+            "ch31-v003",
+            "ch31-v004",
+            "ch31-v005",
+            "ch31-v006",
+            "ch31-v007",
+            "ch31-v008",
+            "ch31-v009",
+            "ch31-v010",
+            "ch31-v011",
+            "ch31-v012"
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/vocabulary/attire-vocabulary.webp",
+            "alt": "Printed attire vocabulary grid and related-word strip from page 17.",
+            "width": 1125,
+            "height": 1008
+          }
+        },
+        {
+          "id": "attire-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 17,
+            "verification": "verified",
+            "note": "The related-word strip has no separate illustrations; the adjacent attire images are used for the item-level learner cards."
+          },
+          "vocabularyIds": [
+            "ch31-v013",
+            "ch31-v014",
+            "ch31-v015",
+            "ch31-v016",
+            "ch31-v017",
+            "ch31-v018",
+            "ch31-v019"
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/vocabulary/attire-vocabulary.webp",
+            "alt": "Printed related-word strip for the attire section, including seven words.",
+            "width": 1125,
+            "height": 1008
+          }
+        },
+        {
+          "id": "attire-action-matching",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 17,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/practice/attire-matching.webp",
+            "alt": "Printed picture-matching activity with four unconnected attire-action pictures and four Korean sentence choices.",
+            "width": 1125,
+            "height": 705
+          },
+          "activities": [
+            {
+              "id": "attire-action-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1)–(4) 그림"
+                },
+                {
+                  "korean": "지퍼를 올렸어요."
+                },
+                {
+                  "korean": "단추를 잠갔어요."
+                },
+                {
+                  "korean": "단추를 풀었어요."
+                },
+                {
+                  "korean": "넥타이를 맸어요."
+                }
+              ],
+              "note": "The four pictures and four Korean options are reproduced without drawn matching lines. No matches have been supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 18,
+      "title": {
+        "korean": "문법 1 · -아/어 보이다",
+        "sourceEnglish": "Grammar 1 · -아/어 보이다",
+        "learnerTamil": "இலக்கணம் 1 · -아/어 보이다"
+      },
+      "image": "/images/chapter-31/source-pages/page-18.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "appearance-seems-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아/어 보이다",
+            "sourceEnglish": "Grammar 1 · -아/어 보이다",
+            "learnerTamil": "தோற்றம் அல்லது நிலையைப் பற்றிக் கூறுதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 18,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아/어 보이다’는 주로 형용사에 붙어 어떤 상태로 느껴지거나 짐작됨을 나타낸다.",
+              "sourceEnglish": "‘-아/어 보이다’ is mainly attached to adjectives to express that something appears or seems to be in a certain state.",
+              "learnerEnglish": "இந்த வடிவம் ஏதாவது ஒரு குறிப்பிட்ட நிலையில் இருப்பதாகத் தோன்றுகிறது என்பதைச் சொல்கிறது."
+            },
+            {
+              "korean": "ㅏ, ㅗ → -아 보이다 · 좋다 → 좋아 보이다",
+              "sourceEnglish": "Use -아 보이다 with adjective stems containing ㅏ or ㅗ. · 좋다 → 좋아 보이다.",
+              "learnerEnglish": "ㅏ அல்லது ㅗ கொண்ட பெயரடைகளுடன் -아 보이다 சேர்க்கவும்."
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ … → -어 보이다 · 맛있다 → 맛있어 보이다",
+              "sourceEnglish": "Use -어 보이다 with the other vowel types. · 맛있다 → 맛있어 보이다.",
+              "learnerEnglish": "பிற உயிரெழுத்து வகைகளுடன் -어 보이다 சேர்க்கவும்."
+            },
+            {
+              "korean": "-하다 → -해 보이다 · 편하다 → 편해 보이다",
+              "sourceEnglish": "For -하다 adjectives, use -해 보이다. · 편하다 → 편해 보이다.",
+              "learnerEnglish": "-하다 பெயரடைகளில் -하다-வை நீக்கி -해 보이다 சேர்க்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업복이 좀 작아 보이는데 불편하지 않아요?",
+              "learnerEnglish": "The work clothes look a little small. Aren’t they uncomfortable?",
+              "learnerTamil": "வேலை உடை சற்றுச் சிறியதாகத் தெரிகிறது; அசௌகரியமாக இல்லையா?"
+            },
+            {
+              "korean": "필요 없는 물건을 치우니까 방이 넓어 보여요.",
+              "learnerEnglish": "After removing unnecessary things, the room looks spacious.",
+              "learnerTamil": "தேவையில்லாத பொருட்களை அகற்றியதால் அறை விசாலமாகத் தெரிகிறது."
+            },
+            {
+              "korean": "단추를 잠그니까 단정해 보이네요.",
+              "learnerEnglish": "It looks neat with the button fastened.",
+              "learnerTamil": "பொத்தானைப் போட்டதால் நேர்த்தியாகத் தெரிகிறது."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/grammar/appearance-pattern.webp",
+            "alt": "Printed -아/어 보이다 explanation, vowel-conjugation chart, and example sentences.",
+            "width": 1125,
+            "height": 530
+          }
+        },
+        {
+          "id": "appearance-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성 연습",
+            "sourceEnglish": "Sentence Completion Practice",
+            "learnerTamil": "வாக்கிய நிறைவு பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 18,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/grammar/appearance-practice.webp",
+            "alt": "Printed picture-based conversation prompts and a four-word selection exercise; all answer blanks remain empty.",
+            "width": 1125,
+            "height": 1137
+          },
+          "activities": [
+            {
+              "id": "appearance-picture-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "좋다",
+                "맛있다",
+                "피곤하다",
+                "무겁다"
+              ],
+              "promptItems": [
+                {
+                  "korean": "(1) 가: 기분이 __________. 나: 네, 고향에서 가족들이 와서요."
+                },
+                {
+                  "korean": "(2) 가: 불고기가 아주 __________. 나: 제가 만든 건데 드셔 보세요."
+                },
+                {
+                  "korean": "(3) 가: 진수 씨, __________. 나: 어제 일이 늦게 끝났어요."
+                },
+                {
+                  "korean": "(4) 가: 상자를 같이 들어 줄까요? 너무 __________. 나: 네, 감사합니다."
+                }
+              ],
+              "note": "The printed adjective cues are retained; all four conversation blanks remain unanswered."
+            },
+            {
+              "id": "appearance-word-choice-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "넓다",
+                "작다",
+                "아프다",
+                "불편하다"
+              ],
+              "promptItems": [
+                {
+                  "korean": "(1) 가: 칼로 씨, 의자가 __________. 나: 아니에요, 아주 편해요. 앉아 볼래요?"
+                },
+                {
+                  "korean": "(2) 가: 자야 씨, __________. 나: 맞아요. 감기에 걸려서 머리가 좀 아파요."
+                },
+                {
+                  "korean": "(3) 가: 유수프 씨, 작업복이 좀 __________. 불편하지 않아요? 나: 조금 작지만 괜찮아요."
+                },
+                {
+                  "korean": "(4) 가: 진수 씨, 방이 __________. 나: 그렇지요? 안 쓰는 물건들을 치웠어요."
+                }
+              ],
+              "note": "All four printed answer blanks remain empty; no textbook answers are added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 19,
+      "title": {
+        "korean": "대화 1 · 새 작업복",
+        "sourceEnglish": "Conversation 1 · Work Attire",
+        "learnerTamil": "உரையாடல் 1 · வேலை உடை"
+      },
+      "image": "/images/chapter-31/source-pages/page-19.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "new-work-clothes-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "Conversation 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 19,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 178,
+            "status": "unavailable",
+            "note": "The printed page references track 178, but no playable source recording was supplied or found among repository media files. Browser-generated speech is supplementary and is not a substitute for the textbook audio."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/conversation/work-attire-conversation.webp",
+            "alt": "Printed conversation about new work clothes with two unanswered comprehension questions.",
+            "width": 1125,
+            "height": 932
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Banjangnim",
+              "lines": [
+                {
+                  "korean": "칼로 씨, 새 작업복이 마음에 들어요?",
+                  "sourceEnglish": "Carlo, do you like the new work clothes?",
+                  "learnerEnglish": "புதிய வேலை உடை உங்களுக்குப் பிடித்திருக்கிறதா, காலோ?"
+                }
+              ]
+            },
+            {
+              "speaker": "칼 로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "네, 반장님. 새 작업복이 예전 작업복보다 가벼워서 좋네요.",
+                  "sourceEnglish": "Yes, Banjangnim. I like the new work clothes because they’re lighter than the old ones.",
+                  "learnerEnglish": "ஆம், தலைவரே. புதிய வேலை உடை பழைய உடையைவிட இலகுவாக இருப்பதால் எனக்குப் பிடித்திருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Banjangnim",
+              "lines": [
+                {
+                  "korean": "그렇지요? 그리고 지퍼를 목까지 올릴 수 있어서 작업할 때 안전해요.",
+                  "sourceEnglish": "Right? And you can zip it up to the neck, so it’s safe when working.",
+                  "learnerEnglish": "அப்படித்தானே? ஜிப்பை கழுத்துவரை மூட முடிவதால் வேலை செய்யும்போது பாதுகாப்பாக இருக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "칼 로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "그런데 지퍼를 조금만 내리고 작업해도 돼요? 좀 불편해서요.",
+                  "sourceEnglish": "But can I unzip it a little while working? It’s a bit uncomfortable.",
+                  "learnerEnglish": "ஆனால் வேலை செய்யும்போது ஜிப்பைச் சிறிது இறக்கலாமா? கொஞ்சம் அசௌகரியமாக இருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Banjangnim",
+              "lines": [
+                {
+                  "korean": "지퍼를 올리는 게 안전하고 단정해 보여요. 익숙해지면 괜찮을 거예요.",
+                  "sourceEnglish": "Zipping it up looks safe and neat. When you get used to it, it will be okay.",
+                  "learnerEnglish": "ஜிப்பை மூடுவது பாதுகாப்பாகவும் நேர்த்தியாகவும் தெரிகிறது. பழகிவிட்டால் பரவாயில்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "칼 로",
+              "speakerEnglish": "Carlo",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다.",
+                  "sourceEnglish": "Yes, I understand.",
+                  "learnerEnglish": "சரி, புரிந்துகொண்டேன்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "new-work-clothes-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "새 작업복이 어때요?",
+                  "learnerEnglish": "How are the new work clothes?",
+                  "learnerTamil": "புதிய வேலை உடை எப்படி இருக்கிறது?"
+                },
+                {
+                  "korean": "왜 작업복의 지퍼를 올려야 해요?",
+                  "learnerEnglish": "Why do they need to zip up the work clothes?",
+                  "learnerTamil": "வேலை உடையின் ஜிப்பை ஏன் மூட வேண்டும்?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "work-attire-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 19,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/practice/work-attire-speaking.webp",
+            "alt": "Printed speaking cues and a completed model conversation about uniforms and work clothes.",
+            "width": 1125,
+            "height": 424
+          },
+          "activities": [
+            {
+              "id": "work-attire-speaking-model",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "유니폼, 파란색, 시원하다, 단추를 잠그다"
+                },
+                {
+                  "korean": "작업복, 하얀색, 깔끔하다, 지퍼를 올리다"
+                },
+                {
+                  "korean": "[보기] 가: 새 유니폼이 마음에 들어요? 나: 네, 유니폼이 파란색이라서 시원해 보여요. 가: 그렇지요? 그리고 일할 때는 단추를 잠그는 게 좋아요. 나: 네, 알겠습니다."
+                }
+              ],
+              "note": "The printed [보기] is a completed model. The two expression lists are speaking cues; no additional response is supplied."
+            }
+          ]
+        },
+        {
+          "id": "nasal-assimilation-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · 비음화",
+            "sourceEnglish": "Pronunciation · Nasal Assimilation",
+            "learnerTamil": "உச்சரிப்பு · மூக்கொலி மாற்றம்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 19,
+            "verification": "verified",
+            "note": "No playable original recording for printed track 179 was supplied."
+          },
+          "audio": {
+            "track": 179,
+            "status": "unavailable",
+            "note": "The printed page references track 179, but no playable source recording was supplied or found among repository media files. Browser-generated speech is supplementary and is not a substitute for the textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "두 낱말을 이어서 한 마디로 발음할 때, 비음 앞에 있는 장애음은 같은 위치의 비음으로 발음한다.",
+              "sourceEnglish": "When two words are pronounced as one unit, the preceding obstruent is pronounced as a nasal sound if the following sound is nasal.",
+              "learnerEnglish": "இரு சொற்களை ஒன்றாக உச்சரிக்கும்போது, மூக்கொலிக்கு முன் வரும் தடையொலி அதே உச்சரிப்பிடத்திலுள்ள மூக்கொலியாக மாறும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 책 넣는다[챙넌는다] · 밥 먹는다[밤멍는다] · 옷 맞추다[온만추다]"
+            },
+            {
+              "korean": "(2) 밥 맛있게[밤마싣께] 드세요 · 새해 복 많이[봉마니] 받으세요"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/pronunciation/nasal-assimilation.webp",
+            "alt": "Printed Korean nasal-assimilation rule and five pronunciation examples from track 179.",
+            "width": 1125,
+            "height": 341
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 20,
+      "title": {
+        "korean": "태도 관련 어휘",
+        "sourceEnglish": "Attitude",
+        "learnerTamil": "அணுகுமுறை தொடர்பான சொற்கள்"
+      },
+      "image": "/images/chapter-31/source-pages/page-20.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "work-attitude-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "태도 관련 어휘",
+            "sourceEnglish": "Attitude",
+            "learnerTamil": "அணுகுமுறை தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 20,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch31-v020",
+            "ch31-v021",
+            "ch31-v022",
+            "ch31-v023",
+            "ch31-v024",
+            "ch31-v025",
+            "ch31-v026",
+            "ch31-v027",
+            "ch31-v028",
+            "ch31-v029",
+            "ch31-v030",
+            "ch31-v031",
+            "ch31-v032",
+            "ch31-v033"
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/vocabulary/attitude-vocabulary.webp",
+            "alt": "Printed work-attitude vocabulary illustrations and related-word strip from page 20.",
+            "width": 1125,
+            "height": 1242
+          }
+        },
+        {
+          "id": "work-attitude-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 20,
+            "verification": "verified",
+            "note": "The related-word strip has no separate illustrations; the closest relevant images from the same vocabulary page are used for item-level learner cards."
+          },
+          "vocabularyIds": [
+            "ch31-v034",
+            "ch31-v035",
+            "ch31-v036",
+            "ch31-v037",
+            "ch31-v038",
+            "ch31-v039",
+            "ch31-v040",
+            "ch31-v041",
+            "ch31-v042"
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/vocabulary/attitude-vocabulary.webp",
+            "alt": "Printed related-word strip for the attitude vocabulary section.",
+            "width": 1125,
+            "height": 1242
+          }
+        },
+        {
+          "id": "workplace-attitude-picture-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 20,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/practice/attitude-picture-exercise.webp",
+            "alt": "Four unanswered picture-based workplace-manners sentence prompts.",
+            "width": 1125,
+            "height": 493
+          },
+          "activities": [
+            {
+              "id": "workplace-attitude-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 직장에서는 서로 __________ 아야/어야 돼요."
+                },
+                {
+                  "korean": "(2) 동료의 의견을 __________ 아야/어야 돼요."
+                },
+                {
+                  "korean": "(3) 같이 사용하는 물건을 __________ (으)면 안 돼요."
+                },
+                {
+                  "korean": "(4) 일하고 있는 동료에게 __________ (으)면 안 돼요."
+                }
+              ],
+              "note": "All four printed sentence blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 21,
+      "title": {
+        "korean": "문법 2 · -게",
+        "sourceEnglish": "Grammar 2 · -게",
+        "learnerTamil": "இலக்கணம் 2 · -게"
+      },
+      "image": "/images/chapter-31/source-pages/page-21.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "manner-degree-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-게",
+            "sourceEnglish": "Grammar 2 · -게",
+            "learnerTamil": "செயலின் முறை அல்லது அளவு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 21,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-게’는 주로 형용사에 붙어 뒤에 오는 행위의 정도나 방식을 나타낸다.",
+              "sourceEnglish": "‘-게’ is mainly attached to adjectives to indicate the degree or manner of the following verb’s action.",
+              "learnerEnglish": "-게 என்பது பெரும்பாலும் பெயரடையுடன் சேர்ந்து, அடுத்துவரும் வினைச்செயலின் அளவு அல்லது முறையைக் குறிக்கிறது."
+            },
+            {
+              "korean": "칼로 씨는 항상 성실하게 일하네요.",
+              "sourceEnglish": "Carlo always works diligently.",
+              "learnerEnglish": "காலோ எப்போதும் சிரத்தையுடன் வேலை செய்கிறார்."
+            },
+            {
+              "korean": "배가 고파서 점심을 아주 맛있게 먹었어요.",
+              "sourceEnglish": "I was hungry, so I ate lunch very deliciously.",
+              "learnerEnglish": "பசித்ததால் மதிய உணவை மிகவும் சுவையாகச் சாப்பிட்டேன்."
+            },
+            {
+              "korean": "가: 머리를 너무 짧게 잘랐지요?",
+              "sourceEnglish": "A: You cut your hair very short, didn’t you?",
+              "learnerEnglish": "அ: தலைமுடியை மிகவும் குட்டையாக வெட்டிவிட்டீர்கள், இல்லையா?"
+            },
+            {
+              "korean": "나: 단정해 보여서 좋은데요.",
+              "sourceEnglish": "B: It looks neat, so I like it.",
+              "learnerEnglish": "ஆ: நேர்த்தியாகத் தெரிகிறது; நன்றாக இருக்கிறது."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/grammar/manner-pattern.webp",
+            "alt": "Printed -게 explanation and model sentences on page 21.",
+            "width": 1125,
+            "height": 336
+          }
+        },
+        {
+          "id": "manner-degree-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성과 대화 연습",
+            "sourceEnglish": "Sentence Completion and Dialogue Practice",
+            "learnerTamil": "வாக்கிய நிறைவு மற்றும் உரையாடல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 21,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/grammar/manner-practice.webp",
+            "alt": "Printed -게 word-bank exercise, a completed sample dialogue, and four unanswered conversation prompts.",
+            "width": 1125,
+            "height": 1376
+          },
+          "activities": [
+            {
+              "id": "manner-degree-word-choice",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "짧다",
+                "싸다",
+                "재미있다",
+                "단정하다"
+              ],
+              "promptItems": [
+                {
+                  "korean": "(1) 칼로 씨는 이야기를 __________ 해요."
+                },
+                {
+                  "korean": "(2) 마두 씨는 항상 옷을 __________ 입어요."
+                },
+                {
+                  "korean": "(3) 시장에 가면 옷을 __________ 살 수 있어요."
+                },
+                {
+                  "korean": "(4) 날씨가 더워서 머리를 __________ 잘랐어요."
+                }
+              ],
+              "note": "The four printed choices and sentence blanks are retained; no answers are supplied."
+            },
+            {
+              "id": "manner-degree-dialogue-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 마두 씨, 머리 잘랐어요? 나: 네, 날씨가 너무 더워서 짧게 잘랐어요."
+                },
+                {
+                  "korean": "(1) 가: 진수 씨, 휴게실 청소했어요? 나: 네, 휴게실이 지저분해서 __________ 았어요/었어요."
+                },
+                {
+                  "korean": "(2) 가: 푸캄 씨, 지하철에서 __________ (으)면 안 돼요. 나: 알았어요. 작은 소리로 말할게요."
+                },
+                {
+                  "korean": "(3) 가: 아지자 씨, 날씨가 추운데 빨리 일 마치고 들어오세요. 나: 괜찮아요. 옷을 __________ 았어요/었어요."
+                },
+                {
+                  "korean": "(4) 가: 칼로 씨, 어제 몇 시에 퇴근했어요? 나: 일이 많아서 __________ 았어요/었어요. 집에 도착하니까 11시가 넘었어요."
+                }
+              ],
+              "note": "The printed [보기] is complete. All four numbered response blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 22,
+      "title": {
+        "korean": "대화 2 · 근무 태도",
+        "sourceEnglish": "Conversation 2 · Work Attitude",
+        "learnerTamil": "உரையாடல் 2 · பணியிட அணுகுமுறை"
+      },
+      "image": "/images/chapter-31/source-pages/page-22.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "work-attitude-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "Conversation 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 22,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 180,
+            "status": "unavailable",
+            "note": "The printed page references track 180, but no playable source recording was supplied or found among repository media files. Browser-generated speech is supplementary and is not a substitute for the textbook audio."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/conversation/work-attitude-conversation.webp",
+            "alt": "Printed conversation between a factory manager and Madhu, with two unanswered comprehension questions.",
+            "width": 1125,
+            "height": 754
+          },
+          "dialogue": [
+            {
+              "speaker": "공장장님",
+              "speakerEnglish": "Factory manager",
+              "lines": [
+                {
+                  "korean": "마두 씨, 요즘 우리 공장이 일이 많은데 힘들지 않아요?",
+                  "sourceEnglish": "Madhu, isn’t it tough with all the work our factory has these days?",
+                  "learnerEnglish": "மாது, இந்நாள்களில் எங்கள் தொழிற்சாலையில் வேலை அதிகம். கஷ்டமாக இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "네, 공장장님. 괜찮습니다.",
+                  "sourceEnglish": "No, Gongjangjangnim. I’m fine.",
+                  "learnerEnglish": "இல்லை, மேலாளரே. நான் நன்றாக இருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "공장장님",
+              "speakerEnglish": "Factory manager",
+              "lines": [
+                {
+                  "korean": "다행이네요. 마두 씨는 항상 성실하게 일해서 참 좋아요. 너무 힘들면 말해요.",
+                  "sourceEnglish": "That’s fortunate. Madhu, I really like how you always work so diligently. Let me know if it gets too hard.",
+                  "learnerEnglish": "நல்லதே. மாது எப்போதும் சிரத்தையுடன் வேலை செய்வது எனக்கு மிகவும் பிடிக்கும். மிகவும் கஷ்டமாக இருந்தால் சொல்லுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "감사합니다. 앞으로도 열심히 하겠습니다.",
+                  "sourceEnglish": "Thank you. I will continue to do my best.",
+                  "learnerEnglish": "நன்றி. இனிமேலும் என்னால் முடிந்த அளவு சிறப்பாகச் செய்வேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "공장장님",
+              "speakerEnglish": "Factory manager",
+              "lines": [
+                {
+                  "korean": "마두 씨의 긍정적인 태도가 참 좋아요. 마두 씨가 우리하고 오래 같이 일하면 좋겠어요.",
+                  "sourceEnglish": "I really appreciate your positive attitude, Madhu. I hope you can stay with us for a long time.",
+                  "learnerEnglish": "மாதுவின் நேர்மறையான அணுகுமுறை எனக்கு மிகவும் பிடிக்கும். மாது எங்களுடன் நீண்ட காலம் சேர்ந்து வேலை செய்தால் நன்றாக இருக்கும்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "work-attitude-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "마두 씨는 공장 일이 힘들어요?",
+                  "learnerEnglish": "Is Madhu having a hard time with the factory work?",
+                  "learnerTamil": "தொழிற்சாலை வேலை மாதுவுக்குக் கடினமாக இருக்கிறதா?"
+                },
+                {
+                  "korean": "공장장님은 마두 씨의 어떤 태도를 칭찬했어요?",
+                  "learnerEnglish": "What attitude of Madhu did the manager compliment?",
+                  "learnerTamil": "மாதுவின் எந்த அணுகுமுறையை மேலாளர் பாராட்டினார்?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "work-attitude-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 22,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/practice/work-attitude-speaking.webp",
+            "alt": "Printed speaking cues and completed sample dialogue about busy work and diligence.",
+            "width": 1125,
+            "height": 568
+          },
+          "activities": [
+            {
+              "id": "work-attitude-speaking-model",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "공장, 일이 많다, 성실하다"
+                },
+                {
+                  "korean": "식당, 바쁘다, 즐겁다"
+                },
+                {
+                  "korean": "[보기] 가: 요즘 우리 공장이 일이 많은데 힘들지 않아요? 나: 아니요, 괜찮아요. 가: 우리 직원들은 모두 성실하게 일해서 참 좋아요. 나: 감사합니다. 앞으로도 성실하게 일할게요."
+                }
+              ],
+              "note": "The printed dialogue is retained as the completed model; the expression cues are not turned into additional model answers."
+            }
+          ]
+        },
+        {
+          "id": "thanks-to-you-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 덕분이에요.",
+            "sourceEnglish": "Useful Expression · Thanks to you.",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · உங்களால்தான்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 22,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 181,
+            "status": "unavailable",
+            "note": "The printed page references track 181, but no playable source recording was supplied or found among repository media files. Browser-generated speech is supplementary and is not a substitute for the textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "덕분이에요.",
+              "sourceEnglish": "Thanks to you.",
+              "learnerEnglish": "உங்களால்தான்."
+            },
+            {
+              "korean": "가: 일을 아주 잘하네요.",
+              "sourceEnglish": "You’re doing a great job.",
+              "learnerEnglish": "அ: நீங்கள் வேலையை மிகவும் நன்றாகச் செய்கிறீர்கள்."
+            },
+            {
+              "korean": "나: 과장님이 잘 가르쳐 주신 덕분이에요.",
+              "sourceEnglish": "It’s all thanks to Gwajangnim’s good guidance.",
+              "learnerEnglish": "ஆ: மேலாளர் நன்றாகக் கற்றுக் கொடுத்ததால்தான்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-31/useful-expression/thanks-to-you.webp",
+            "alt": "Printed useful expression 덕분이에요. with a two-line dialogue and English translation.",
+            "width": 1125,
+            "height": 366
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 23,
+      "title": {
+        "korean": "직장 내 언어 예절",
+        "sourceEnglish": "Language Etiquette in the Workplace",
+        "learnerTamil": "பணியிட மொழி மரியாதை"
+      },
+      "image": "/images/chapter-31/source-pages/page-23.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "workplace-language-etiquette",
+          "kind": "culture",
+          "title": {
+            "korean": "직장 내 언어 예절",
+            "sourceEnglish": "Language Etiquette in the Workplace",
+            "learnerTamil": "பணியிட மொழி மரியாதை"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 23,
+            "verification": "verified",
+            "note": "The Korean article and its printed English translation are source content. Tamil translations are supplementary learner support."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/culture/language-etiquette.webp",
+            "alt": "Complete printed workplace-language-etiquette article and portrait collage.",
+            "width": 1125,
+            "height": 1319
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 직장에서는 상대방의 직위나 직책에 따라 호칭을 구별하여 사용합니다. 윗사람에게는 ‘부장님’, ‘과장님’, ‘팀장님’, ‘반장님’처럼 직위나 직책 다음에 ‘님’을 붙여 부르는 것이 좋습니다. 만일 여러 명의 ‘과장님’이 있다면 구분을 위해 과장님 앞에 이름이나 성을 붙여 ‘김진수 과장님’ 혹은 ‘김 과장님’처럼 부르면 됩니다.",
+              "sourceEnglish": "In Korean workplaces, titles are used to address individuals based on their position or rank. It is appropriate to use honorifics such as ‘bujangnim (department head)’, ‘gwajangnim (general manager)’, ‘timjangnim (team leader)’, or ‘banjangnim (group leader)’, attaching ‘-nim’ to the title. If there are multiple people with the same title, it is customary to add their name or surname before the title to distinguish between them, such as ‘Kim Jinsu gwajangnim’ or ‘Kim gwajangnim’.",
+              "learnerTamil": "கொரியப் பணியிடங்களில் ஒருவரின் பதவி அல்லது நிலைக்கு ஏற்ப அழைப்புமுறைகள் பயன்படுத்தப்படுகின்றன. மேலதிகாரிகளை புஜாங்னிம், க்வாஜாங்னிம், டிம்‌ஜாங்னிம், பாஞ்சாங்னிம் போன்ற பதவிப் பெயர்களுடன் மரியாதைச் சொல்லைச் சேர்த்துப் பெயரிடுவது பொருத்தமானது. ஒரே பதவியில் பலர் இருந்தால், வேறுபடுத்துவதற்காக பெயர் அல்லது குடும்பப்பெயரைப் பதவிக்கு முன் சேர்த்து அழைக்கலாம்."
+            },
+            {
+              "korean": "비슷한 직급의 동료나 후배를 부를 때는 이름 뒤에 ‘씨’를 붙여 ‘김진수 씨’, ‘이유진 씨’처럼 부릅니다. ‘진수 씨’나 ‘유진 씨’처럼 성을 빼고 이름만 부르기도 하는데 이는 상대방에 대한 친근함의 표현입니다. 이때 만일 상대방이 자신보다 나이가 많은 경우 이름 대신 ‘선배님’이나 ‘형’, ‘누나’와 같은 가족 호칭 등으로 부르기도 합니다.",
+              "sourceEnglish": "When addressing colleagues or juniors of similar rank, you use ‘-ssi’ after their name, such as ‘Kim Jinsu ssi’ or ‘Lee Yujin ssi’. It is also common to omit the surname and address them by their given name alone, such as ‘Jinsu ssi’ or ‘Yujin ssi’, which expresses a sense of familiarity. However, if the person is older than you, you might use family-like terms instead, such as ‘sunbae-nim’, ‘hyung’, or ‘noona’.",
+              "learnerTamil": "ஒரே நிலை அல்லது இளைய நிலையில் உள்ள சக ஊழியர்களை அழைக்கும்போது பெயருக்குப் பின் ஸ்ஸி சேர்க்கப்படுகிறது. குடும்பப்பெயரை விடுத்து, பெயரை மட்டும் சொல்லுவதும் நெருக்கத்தை வெளிப்படுத்தும். வயதில் மூத்தவர்களிடம் பெயருக்குப் பதிலாக சன்பேநிம், ஹ்யோங், நூனா போன்ற அழைப்புமுறைகள் பயன்படுத்தப்படலாம்."
+            },
+            {
+              "korean": "직장에서는 올바른 호칭과 함께 존댓말을 사용하는 것이 좋습니다. 윗사람이나 나이가 많은 사람들에게는 물론이고, 동료나 후배에게도 존댓말을 사용하는 것이 바람직합니다. 또한 언제나 정중한 표현을 사용하고 ‘감사합니다’, ‘죄송합니다’, ‘부탁드립니다’ 등의 표현을 자주 사용하여 자신의 마음을 표현하는 것이 중요합니다.",
+              "sourceEnglish": "In the workplace, it is advisable to use appropriate titles along with honorific language. It is important to use respectful language not only with superiors and older individuals but also with colleagues and juniors. Additionally, always using polite expressions and saying phrases like ‘kamsahamnida (thank you)’, ‘joesonghamnida (sorry)’, and ‘butakdeurimnida (please)’ to express your intentions is important.",
+              "learnerTamil": "பணியிடத்தில் சரியான அழைப்புமுறையுடன் மரியாதைமிக்க மொழியையும் பயன்படுத்துவது நல்லது. மேலதிகாரிகள் மற்றும் வயதில் மூத்தவர்கள் மட்டுமல்லாமல், சக ஊழியர்கள் மற்றும் இளையவர்களிடமும் மரியாதையாகப் பேச வேண்டும். நன்றி, மன்னிக்கவும், தயவுசெய்து போன்ற பணிவான சொற்றொடர்களைப் பயன்படுத்துவதும் முக்கியம்."
+            }
+          ]
+        },
+        {
+          "id": "work-attitude-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self Assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 23,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the supplied source."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/practice/self-assessment.webp",
+            "alt": "Three printed self-assessment statements; all three checkboxes are unmarked.",
+            "width": 1125,
+            "height": 354
+          },
+          "paragraphs": [
+            {
+              "korean": "근무 시 복장에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about work attire.",
+              "learnerEnglish": "வேலை உடையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "근무 태도에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about work attitude.",
+              "learnerEnglish": "பணியிட அணுகுமுறையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "어떤 대상을 보고 짐작하거나 판단할 때 쓰는 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use expressions to guess or judge something I have observed.",
+              "learnerEnglish": "கவனித்த ஒன்றை ஊகிக்கும்போது அல்லது மதிப்பிடும்போது பயன்படுத்தும் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 24,
+      "title": {
+        "korean": "읽기",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-31/source-pages/page-24.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 문제",
+            "sourceEnglish": "EPS-TOPIK Reading Questions",
+            "learnerTamil": "EPS-TOPIK வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 24,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-31/reading/eps-topik-reading.webp",
+            "alt": "All five printed EPS-TOPIK reading questions and their unmarked choices from page 24.",
+            "width": 1125,
+            "height": 1612
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "sourceEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerEnglish": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "인쇄된 다섯 문제와 선택지를 확인하세요.",
+                "sourceEnglish": "Review the five printed questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "1. 다음 단어의 반대말은 무엇입니까?",
+                    "learnerEnglish": "What is the antonym of the following word?",
+                    "learnerTamil": "பின்வரும் சொல்லின் எதிர்ச்சொல் எது?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "잠그다"
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 벗다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 풀다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 올리다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 내리다"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "2. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence with the correct underlined part.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 셔츠를 입고 넥타이를 잠갔어요."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 작업복이 불편해서 지퍼를 맸어요."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 출근한 후에 유니폼으로 내렸어요."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 날씨가 더워서 작업복 단추를 풀었어요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "3. [3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "For questions 3–4, choose the most appropriate word for the blank.",
+                    "learnerTamil": "3–4 ஆம் வினாக்களுக்கு, காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "어제 공장장님께서 항상 성실하게 일한다고 __________ 을/를 해 주셨습니다. 그 말을 들으니까 기분이 좋았습니다. 앞으로 더 열심히 일할 겁니다."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 사과"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 축하"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 칭찬"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 인사"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "작업장에서 일할 때는 항상 작업복을 입어야 합니다. 그래서 출근한 후에 바로 작업복으로 __________ 일을 시작합니다."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 만들고"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 부르고"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 갈아입고"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 건너가고"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 직장 상사에게 ‘반장님’처럼 직책 다음에 ‘-님’을 붙여 부릅니다. 만약 ‘과장님’이 여러 명이라면 구분을 위해 ‘김 과장님’, ‘이민주 과장님’과 같이 이름이나 성을 붙여 부르면 됩니다. 동료나 후배를 부를 때는 이름 뒤에 ‘씨’를 붙여서 ‘진수 씨’, ‘유진 씨’처럼 부릅니다. 친한 동료일 경우 직장 밖에서 ‘형’, ‘누나’와 같은 가족 호칭을 써서 부르기도 합니다."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 상사를 부를 때는 이름 뒤에 ‘씨’를 붙여 부릅니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 동료나 후배에게는 직책에 ‘-님’을 붙여 부릅니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 친한 사이일 경우 가족 호칭을 사용하지 않습니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 같은 직책인 사람이 여러 명이면 직책 앞에 성을 붙여 부릅니다."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions and their choices remain unanswered. No answer key was included in the supplied pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 25,
+      "title": {
+        "korean": "듣기",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-31/source-pages/page-25.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 문제",
+            "sourceEnglish": "EPS-TOPIK Listening Questions",
+            "learnerTamil": "EPS-TOPIK கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 25,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 182,
+            "status": "unavailable",
+            "note": "The printed page references track 182, but no playable source recording was supplied or found among repository media files. Browser-generated speech is supplementary and is not a substitute for the textbook audio."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/listening/eps-topik-listening.webp",
+            "alt": "All five printed EPS-TOPIK listening questions and choices, including four picture options for question one.",
+            "width": 1125,
+            "height": 1144
+          },
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "인쇄된 다섯 문제와 선택지를 확인하세요.",
+                "sourceEnglish": "Review the five printed questions and choices. The original recording for track 182 was not supplied.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள். 182 ஆம் தடத்திற்கான மூல ஒலிப்பதிவு வழங்கப்படவில்லை."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்டு, கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "imagePromptCount": 4,
+                  "options": [],
+                  "note": "Four printed picture choices show work clothes in different colors. No picture is selected."
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "2. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+                    "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 유니폼이에요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 네, 유니폼이 예뻐요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 유니폼이 커요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 유니폼이 비싸요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "3. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 새로 온 직원의 태도"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 새로 온 직원의 외모"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 새로 온 직원의 복장"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 새로 온 직원의 국적"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "4. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate response.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 작업복이 잘 어울리네요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 작업복이 시원해 보여요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 익숙해지면 괜찮을 거예요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 사무실에 가서 새로 받았어요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "5. 남자가 이어서 할 행동은 무엇입니까?",
+                    "learnerEnglish": "What will the man do next?",
+                    "learnerTamil": "அந்த ஆண் அடுத்து என்ன செய்வார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 단추를 잠급니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 작업복을 벗습니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 작업장 창문을 엽니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 작업복을 가지러 갑니다."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. The original track 182 is unavailable; the picture choices for question 1 remain unselected."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "sourceEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 25,
+            "verification": "verified",
+            "note": "All five printed listening-script items are reproduced in order. No playable recording for track 182 was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-31/listening/printed-listening-script.webp",
+            "alt": "All five printed listening-script items from page 25 in source order.",
+            "width": 1125,
+            "height": 495
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 마두 씨 회사 작업복은 무슨 색이에요? 남: 우리 회사는 파란색 작업복을 입어요."
+            },
+            {
+              "korean": "2. 남: 유니폼이 작아요?"
+            },
+            {
+              "korean": "3. 남: 새로 온 직원은 어때요? 여: 성실하게 일해요. 그래서 반장님이 칭찬을 많이 하세요."
+            },
+            {
+              "korean": "4. 남: 지퍼를 목까지 올리니까 좀 불편해요."
+            },
+            {
+              "korean": "5. 여: 아궁 씨, 왜 작업복 단추를 안 잠갔어요? 남: 작업장이 너무 더워서 조금 풀었어요. 여: 더워도 작업복 단추를 풀고 일하면 안 돼요. 위험해요. 남: 알겠어요. 지금 잠글게요."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

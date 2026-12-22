@@ -894,6 +894,52 @@ for (const file of files) {
       errors.push(`${file}: Chapter 27 source review must list printed pages 310–319 in order.`);
     }
   }
+  if (expectedNumber === 28) {
+    if (chapter.vocabulary.length !== 30) errors.push(`${file}: Chapter 28 must include all 30 labeled vocabulary and related-word entries from pages 321 and 324.`);
+    const expectedCategoryCounts = { "Lunar New Year": 15, Chuseok: 15 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 28 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["설날", "Lunar New Year (January 1st on the lunar calendar)", 321],
+      ["한복을 입다", "to wear hanbok (traditional Korean clothing)", 321], ["세배하다", "to do the New Year's bow", 321],
+      ["덕담을 하다", "to give well-wishing remarks", 321], ["덕담을 듣다", "to receive well-wishing remarks", 321],
+      ["차례를 지내다", "to hold a memorial service for ancestors", 321], ["떡국을 먹다", "to eat tteokguk (sliced rice cake soup)", 321],
+      ["세뱃돈을 주다", "to give new year's cash gift", 321], ["세뱃돈을 받다", "to receive new year's cash gift", 321],
+      ["절하다", "to bow", 321], ["윷놀이", "Yunnori", 321], ["제기차기", "Jegichagi", 321],
+      ["연날리기", "kite flying", 321], ["전통", "tradition", 321], ["연휴", "long holiday", 321],
+      ["추석", "Chuseok (August 15th on the lunar calendar)", 324], ["고향에 내려가다", "to visit one's hometown", 324],
+      ["부모님을 찾아뵙다", "to visit parents", 324], ["친척집에 가다", "to visit relatives' homes", 324],
+      ["성묘하다", "to visit ancestral graves", 324], ["추석 음식을 장만하다", "to prepare Chuseok food", 324],
+      ["송편을 만들다", "to make songpyeon", 324], ["차례상을 차리다", "to set up the memorial table", 324],
+      ["줄다리기", "tug-of-war", 324], ["강강술래", "Ganggangsullae", 324], ["보름달을 보다", "to look at the full moon", 324],
+      ["소원을 빌다", "to make a wish", 324], ["전날", "the day before", 324], ["모이다", "to gather", 324],
+      ["뵙다", "to see/visit (honorific)", 324],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the printed Korean labels, English glosses, and page sequence from pp. 321 and 324.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![321, 324].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 28 vocabulary ${item.id} needs its printed English gloss and source page 321 or 324.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 28 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+      if (hangulScript.test(item.tamilMeaning ?? "") || hangulScript.test(item.exampleSentence?.tamilMeaning ?? "")) {
+        errors.push(`${file}: Chapter 28 vocabulary ${item.id} Tamil fields must not contain accidental Hangul text.`);
+      }
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-고 나서", "-(으)ㄹ 줄 알다, 모르다"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 28 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 320 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 28 source review must list printed pages 320–329 in order.`);
+    }
+    if (chapter.source?.verificationStatus !== "verified") errors.push(`${file}: Chapter 28 source data must remain explicitly source-verified.`);
+  }
   if (expectedNumber === 17) {
     if (chapter.vocabulary.length !== 36) errors.push(`${file}: Chapter 17 must include all 36 vocabulary items from printed pages 211 and 214.`);
     const expectedCategoryCounts = { "Travel Actions": 8, Accommodation: 6, "Travel Expressions": 3, "Travel Destinations": 15, "Related Words": 4 };
@@ -1774,6 +1820,61 @@ for (const file of bookFiles) {
       const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
       for (const pattern of ["-는", "-아/어 봤다"]) {
         if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 27 Book section needs the source grammar pattern ${pattern}.`);
+      }
+    }
+  }
+  if (expectedNumber === 28) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 320 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 28 Book section must preserve printed pages 320–329 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 28 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 28 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-28/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 28 source scans must use the verified page-320–329 WebP sequence.`);
+    }
+    const chapter28BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter28BlockKinds.has(kind)) errors.push(`${file}: Chapter 28 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([163, 164, 165, 166, 167])) {
+      errors.push(`${file}: Chapter 28 must record unavailable source tracks 163–167 exactly once each.`);
+    }
+    const page327 = book.pages.find((page) => page.printedPage === 327);
+    const selfAssessment = page327?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 28 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page328 = book.pages.find((page) => page.printedPage === 328);
+    const readingActivity = page328?.blocks.find((block) => block.id === "eps-topik-reading")?.activities?.find((activity) => activity.id === "eps-topik-reading-questions");
+    if (readingActivity?.questions?.length !== 5 || readingActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 28 must preserve all five unanswered reading questions.`);
+    }
+    const page329 = book.pages.find((page) => page.printedPage === 329);
+    const listeningBlock = page329?.blocks.find((block) => block.id === "eps-topik-listening");
+    const listeningActivity = listeningBlock?.activities?.find((activity) => activity.id === "eps-topik-listening-questions");
+    if (listeningActivity?.questions?.length !== 5 || listeningActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 28 must preserve all five unanswered listening questions.`);
+    }
+    const listeningScript = page329?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 28 must preserve all five printed listening-script items after the listening questions.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 30) errors.push(`${file}: Chapter 28 Book section must reference all 30 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![321, 324].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 28 vocabulary ${item.id} needs its printed English gloss and source page 321 or 324.`);
+        }
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-고 나서", "-(으)ㄹ 줄 알다, 모르다"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 28 Book section needs the source grammar pattern ${pattern}.`);
       }
     }
   }

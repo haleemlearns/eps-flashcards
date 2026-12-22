@@ -1,0 +1,1236 @@
+{
+  "chapter": 26,
+  "slug": "chapter-26",
+  "title": "한국의 주거 문화와 음식 문화",
+  "englishTitle": "Korean Housing Culture and Food Culture",
+  "description": "Talk about Korean housing and food culture, ask permission with -아도/어도 되다, and contrast situations with -는데/(으)ㄴ데.",
+  "heroImage": "/images/chapter-26/hero-hanok.webp",
+  "categoryDescriptions": {
+    "Housing Culture": "Hanok and apartment vocabulary, home features, and expressions for looking around on printed page 301.",
+    "Food Culture": "Korean meals, side dishes, birthday and seasonal foods, and food-culture terms on printed page 304."
+  },
+  "practicePattern": {
+    "korean": "한옥은 마당이 있어서 참 좋네요. 마당에 나가 봐도 돼요?",
+    "romanization": "Hanogeun madangi isseoseo cham jonneyo. Madange naga bwado dwaeyo?",
+    "tamilMeaning": "ஹனோக்கில் முற்றம் இருப்பது மிகவும் நன்றாக இருக்கிறது. முற்றத்திற்குச் செல்லலாமா?",
+    "englishMeaning": "Hanoks are really nice because they have a yard. May I go into the yard?",
+    "note": "Conversation on printed page 303; the source recording for track 153 was not supplied."
+  },
+  "grammarLessons": [
+    {
+      "id": "permission-ado-eodo-doeda",
+      "koreanPattern": "-아도/어도 되다",
+      "tamilTitle": "அனுமதியைக் குறிக்கும் -아도/어도 되다",
+      "beginnerSummaryTamil": "ஒரு செயலைச் செய்யலாமா அல்லது ஒரு நிலை இருக்கலாமா என்று அனுமதி கேட்கவும், அனுமதி வழங்கவும் இந்த வடிவம் பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிருடன் முடியும் வினையடி",
+          "formula": "ㅏ/ㅗ + -아도 되다 · 가다 → 가도 되다",
+          "explanationTamil": "வினையடியில் ㅏ அல்லது ㅗ இருந்தால் -아도 되다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "மற்ற உயிர்களுடன் முடியும் வினையடி",
+          "formula": "-어도 되다 · 먹다 → 먹어도 되다",
+          "explanationTamil": "ㅏ, ㅗ அல்லாத உயிர் வந்தால் -어도 되다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொல்",
+          "formula": "-해도 되다 · 운동하다 → 운동해도 되다",
+          "explanationTamil": "-하다 வினைச்சொற்கள் -해도 되다 என்ற வடிவத்தைப் பெறும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "이 빵을 먹어도 돼요?",
+          "romanization": "I ppangeul meogeodo dwaeyo?",
+          "tamilMeaning": "இந்த ரொட்டியைச் சாப்பிடலாமா?",
+          "source": "textbook",
+          "sourcePage": 302
+        },
+        {
+          "korean": "가: 방바닥에 앉아야 돼요? 나: 아니요, 소파에 앉아도 돼요.",
+          "romanization": "Ga: Bangbadage anjaya dwaeyo? Na: Aniyo, sopa-e anjado dwaeyo.",
+          "tamilMeaning": "அ: தரையில் உட்கார வேண்டுமா? ஆ: இல்லை, சோஃபாவில் உட்காரலாம்.",
+          "source": "textbook",
+          "sourcePage": 302
+        }
+      ],
+      "tipTamil": "கேள்வி வடிவில் -아도/어도 돼요? என்று அனுமதி கேட்கலாம்; பதிலில் -아도/어도 돼요 என்று அனுமதி வழங்கலாம்.",
+      "sourcePages": [
+        302
+      ]
+    },
+    {
+      "id": "contrast-neunde-eunneunde",
+      "koreanPattern": "-는데/(으)ㄴ데",
+      "tamilTitle": "முரண்பாட்டைக் குறிக்கும் -는데/(으)ㄴ데",
+      "beginnerSummaryTamil": "முன்னர் கூறிய தகவலுக்கு மாறான சூழல் அல்லது விளைவு அடுத்து வருவதை இந்த இணைப்பு காட்டுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்கள் மற்றும் 있다/없다",
+          "formula": "동사·있다/없다 + -는데 · 먹다 → 먹는데 · 자다 → 자는데 · 있다 → 있는데",
+          "explanationTamil": "வினைச்சொற்களுக்கும் 있다/없다 வடிவங்களுக்கும் -는데 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 உடைய பெயரடைகள்",
+          "formula": "받침 O: -은데 · 작다 → 작은데",
+          "explanationTamil": "பெயரடையின் அடிவேரில் இறுதி மெய் இருந்தால் -은데 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ-இல் முடியும் பெயரடைகள்",
+          "formula": "받침 X/ㄹ: -ㄴ데 · 예쁘다 → 예쁜데 · 멀다 → 먼데",
+          "explanationTamil": "இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -ㄴ데 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "떡볶이는 매운데 김밥은 안 매워요.",
+          "romanization": "Tteokbokkineun maewonde gimbabeun an maewoyo.",
+          "tamilMeaning": "தொக்க்பொக்கி காரமாக இருக்கும்; கிம்பாப் காரமாக இருக்காது.",
+          "source": "textbook",
+          "sourcePage": 305
+        },
+        {
+          "korean": "이번 주는 바쁜데 다음 주는 한가해요.",
+          "romanization": "Ibeon juneun bappeunde daeum juneun hangahaeyo.",
+          "tamilMeaning": "இந்த வாரம் பிஸியாக இருக்கும்; அடுத்த வாரம் ஓய்வாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 305
+        },
+        {
+          "korean": "토요일은 출근하는데 일요일은 출근을 안 해요.",
+          "romanization": "Toyoireun chulgeunhaneunde iryoireun chulgeuneul an haeyo.",
+          "tamilMeaning": "சனிக்கிழமை வேலைக்குச் செல்கிறேன்; ஞாயிற்றுக்கிழமை வேலைக்குச் செல்லவில்லை.",
+          "source": "textbook",
+          "sourcePage": 305
+        }
+      ],
+      "tipTamil": "இணைக்கப்பட்ட இரண்டு கருத்துகளின் வேறுபாட்டை -는데/(으)ㄴ데 தெளிவாகக் காட்டுகிறது.",
+      "sourcePages": [
+        305
+      ]
+    }
+  ],
+  "source": {
+    "file": "26.pdf (user-provided source)",
+    "pages": "Printed pages 300–309",
+    "notes": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 300–309. Chapter objectives, both vocabulary spreads and related-word strips, both grammar explanations and their unanswered activities, the hanok and food-culture conversations, pronunciation, useful expression, dining etiquette, unmarked self-assessment, all reading and listening questions, and the five-item printed listening script are represented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309
+    ],
+    "limitations": [
+      "Audio tracks 153–157 are printed in the supplied pages, but no playable recordings were supplied. They are marked unavailable; generated speech is not represented as textbook audio.",
+      "The supplied source contains no answer key. Grammar and vocabulary blanks, conversation questions, reading and listening choices remain unanswered, and all self-assessment checkboxes remain unmarked.",
+      "Tamil meanings, romanization, and any learner translations beyond the source's printed English are supplementary learner support; printed English glosses and translations are preserved where available."
+    ]
+  },
+  "categories": [
+    "Housing Culture",
+    "Food Culture"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch26-v001",
+      "chapter": 26,
+      "korean": "한옥",
+      "romanization": "hanok",
+      "tamilMeaning": "கொரிய பாரம்பரிய வீடு",
+      "englishMeaning": "hanok (traditional Korean house)",
+      "sourceEnglish": "hanok (traditional Korean house)",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "과장님은 왜 한옥에서 살아요?",
+        "romanization": "Gwajangnimeun wae hanogeseo sarayo?",
+        "tamilMeaning": "மேலாளர் ஏன் ஹனோக்கில் வசிக்கிறார்?",
+        "englishMeaning": "Why do you live in a hanok?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v002",
+      "chapter": 26,
+      "korean": "지붕",
+      "romanization": "jibung",
+      "tamilMeaning": "கூரை",
+      "englishMeaning": "roof",
+      "sourceEnglish": "roof",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한옥 지붕이 정말 멋있어요.",
+        "romanization": "Hanok jibungi jeongmal meosisseoyo.",
+        "tamilMeaning": "ஹனோக் கூரை மிகவும் அழகாக இருக்கிறது.",
+        "englishMeaning": "The hanok roof is really beautiful.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v003",
+      "chapter": 26,
+      "korean": "마당",
+      "romanization": "madang",
+      "tamilMeaning": "முற்றம்",
+      "englishMeaning": "yard",
+      "sourceEnglish": "yard",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한옥은 마당이 있어서 참 좋네요.",
+        "romanization": "Hanogeun madangi isseoseo cham jonneyo.",
+        "tamilMeaning": "ஹனோக்கில் முற்றம் இருப்பது மிகவும் நன்றாக இருக்கிறது.",
+        "englishMeaning": "Hanoks are really nice because they have a yard.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v004",
+      "chapter": 26,
+      "korean": "대문",
+      "romanization": "daemun",
+      "tamilMeaning": "பெரிய வாசல்",
+      "englishMeaning": "main gate",
+      "sourceEnglish": "main gate",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아니요, 대문 앞에 두고 가면 안 돼요.",
+        "romanization": "Aniyo, daemun ape dugo gamyeon an dwaeyo.",
+        "tamilMeaning": "இல்லை, பெரிய வாசலுக்கு முன்னால் வைத்துவிட்டுச் செல்லக்கூடாது.",
+        "englishMeaning": "No, you must not leave it in front of the main gate.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v005",
+      "chapter": 26,
+      "korean": "담",
+      "romanization": "dam",
+      "tamilMeaning": "சுற்றுச்சுவர்",
+      "englishMeaning": "perimeter wall",
+      "sourceEnglish": "perimeter wall",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한옥에는 돌담이 있어요.",
+        "romanization": "Hanogeneun doldami isseoyo.",
+        "tamilMeaning": "ஹனோக்கில் கற்சுவர் உள்ளது.",
+        "englishMeaning": "There is a stone wall around the hanok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v006",
+      "chapter": 26,
+      "korean": "마루",
+      "romanization": "maru",
+      "tamilMeaning": "மக்கள் கூடுவதற்கான மரத்தளம்",
+      "englishMeaning": "maru (floor space for gathering)",
+      "sourceEnglish": "maru (floor space for gathering)",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마루는 한옥의 넓은 바닥이에요.",
+        "romanization": "Maruneun hanogui neolbeun badagieyo.",
+        "tamilMeaning": "மரு ஹனோக்கின் அகலமான தரைப் பகுதியாகும்.",
+        "englishMeaning": "The maru is the spacious floor area in a hanok.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v007",
+      "chapter": 26,
+      "korean": "방문",
+      "romanization": "bangmun",
+      "tamilMeaning": "அறைக் கதவு",
+      "englishMeaning": "room door",
+      "sourceEnglish": "room door",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방문을 열고 방에 들어가요.",
+        "romanization": "Bangmuneul yeolgo bange deureogayo.",
+        "tamilMeaning": "அறைக் கதவைத் திறந்து அறைக்குள் செல்கிறேன்.",
+        "englishMeaning": "I open the room door and go into the room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v008",
+      "chapter": 26,
+      "korean": "온돌",
+      "romanization": "ondol",
+      "tamilMeaning": "கொரிய தரை வெப்பமூட்டும் முறை",
+      "englishMeaning": "ondol (Korean floor heating)",
+      "sourceEnglish": "ondol (Korean floor heating)",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온돌은 한국의 전통적인 난방 방식이에요.",
+        "romanization": "Ondoreun Hangugui jeontongjeogin nanbang bangsirieyo.",
+        "tamilMeaning": "ஒண்டோல் கொரியாவின் பாரம்பரிய தரை வெப்பமூட்டும் முறையாகும்.",
+        "englishMeaning": "Ondol is a traditional Korean floor-heating system.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v009",
+      "chapter": 26,
+      "korean": "방바닥",
+      "romanization": "bangbadak",
+      "tamilMeaning": "அறையின் தரை",
+      "englishMeaning": "floor",
+      "sourceEnglish": "floor",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방바닥에 앉아야 돼요?",
+        "romanization": "Bangbadage anjaya dwaeyo?",
+        "tamilMeaning": "அறையின் தரையில் உட்கார வேண்டுமா?",
+        "englishMeaning": "Do I have to sit on the floor?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v010",
+      "chapter": 26,
+      "korean": "아파트",
+      "romanization": "apateu",
+      "tamilMeaning": "அடுக்குமாடிக் குடியிருப்பு",
+      "englishMeaning": "apartment",
+      "sourceEnglish": "apartment",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작년 여름까지는 아파트에서 살았어요.",
+        "romanization": "Jangnyeon yeoreumkkajineun apateueseo sarasseoyo.",
+        "tamilMeaning": "கடந்த கோடை வரை அடுக்குமாடிக் குடியிருப்பில் வசித்தேன்.",
+        "englishMeaning": "I lived in an apartment until last summer.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v011",
+      "chapter": 26,
+      "korean": "거실",
+      "romanization": "geosil",
+      "tamilMeaning": "வாழும் அறை",
+      "englishMeaning": "living room",
+      "sourceEnglish": "living room",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아파트에서는 거실에 앉아 얘기해요.",
+        "romanization": "Apateueseoneun geosire anja yaegihaeyo.",
+        "tamilMeaning": "அடுக்குமாடி வீட்டில் வாழும் அறையில் அமர்ந்து பேசுவார்கள்.",
+        "englishMeaning": "In an apartment, people sit in the living room and talk.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v012",
+      "chapter": 26,
+      "korean": "베란다",
+      "romanization": "beranda",
+      "tamilMeaning": "வெராண்டா",
+      "englishMeaning": "veranda",
+      "sourceEnglish": "veranda",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 베란다로 옮기세요.",
+        "romanization": "Ne, berandaro omgiseoyo.",
+        "tamilMeaning": "ஆம், வெராண்டாவுக்கு மாற்றுங்கள்.",
+        "englishMeaning": "Yes, move it to the veranda.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v013",
+      "chapter": 26,
+      "korean": "현관",
+      "romanization": "hyeongwan",
+      "tamilMeaning": "நுழைவிடம்",
+      "englishMeaning": "entrance",
+      "sourceEnglish": "entrance",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "현관에서 신발을 벗어요.",
+        "romanization": "Hyeongwaneseo sinbareul beoseoyo.",
+        "tamilMeaning": "நுழைவிடத்தில் காலணிகளைக் கழற்றுகிறேன்.",
+        "englishMeaning": "I take off my shoes in the entrance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v014",
+      "chapter": 26,
+      "korean": "현관문",
+      "romanization": "hyeongwanmun",
+      "tamilMeaning": "நுழைவுக் கதவு",
+      "englishMeaning": "entrance door",
+      "sourceEnglish": "entrance door",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "현관문을 닫아 주세요.",
+        "romanization": "Hyeongwanmuneul dada juseyo.",
+        "tamilMeaning": "நுழைவுக் கதவை மூடுங்கள்.",
+        "englishMeaning": "Please close the entrance door.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v015",
+      "chapter": 26,
+      "korean": "답답하다",
+      "romanization": "dapdaphada",
+      "tamilMeaning": "மூச்சுத்திணறலாக உணர்தல்",
+      "englishMeaning": "to feel stifled",
+      "sourceEnglish": "to feel stifled",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그런데 너무 답답해서 이 집으로 이사했어요.",
+        "romanization": "Geureonde neomu dapdapaeseo i jibeuro isahaesseoyo.",
+        "tamilMeaning": "ஆனால் மிகவும் மூச்சுத்திணறலாக இருந்ததால் இந்த வீட்டுக்கு மாறினேன்.",
+        "englishMeaning": "But I felt too stifled, so I moved to this house.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v016",
+      "chapter": 26,
+      "korean": "마음에 들다",
+      "romanization": "maeume deulda",
+      "tamilMeaning": "பிடித்திருத்தல்",
+      "englishMeaning": "to like (something)",
+      "sourceEnglish": "to like (something)",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마당이 넓고 나무가 많아서 마음에 들었어요.",
+        "romanization": "Madangi neolbgo namuga manaseo maeume deureosseoyo.",
+        "tamilMeaning": "முற்றம் பெரியதாகவும் மரங்கள் நிறையவும் இருந்ததால் எனக்குப் பிடித்தது.",
+        "englishMeaning": "I liked that it has a large yard with many trees.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v017",
+      "chapter": 26,
+      "korean": "난방",
+      "romanization": "nanbang",
+      "tamilMeaning": "வெப்பமூட்டல்",
+      "englishMeaning": "heating",
+      "sourceEnglish": "heating",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 집에는 난방 시설이 있어요.",
+        "romanization": "Uri jibeneun nanbang siseori isseoyo.",
+        "tamilMeaning": "எங்கள் வீட்டில் வெப்பமூட்டும் வசதி உள்ளது.",
+        "englishMeaning": "Our home has a heating system.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v018",
+      "chapter": 26,
+      "korean": "둘러보다",
+      "romanization": "dulleoboda",
+      "tamilMeaning": "சுற்றிப் பார்த்தல்",
+      "englishMeaning": "to look around",
+      "sourceEnglish": "to look around",
+      "category": "Housing Culture",
+      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집을 천천히 둘러봐도 돼요?",
+        "romanization": "Jibeul cheoncheonhi dulleobwado dwaeyo?",
+        "tamilMeaning": "வீட்டை மெதுவாகச் சுற்றிப் பார்க்கலாமா?",
+        "englishMeaning": "May I take a look around the house?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "housing"
+      ],
+      "sourcePage": 301
+    },
+    {
+      "id": "ch26-v019",
+      "chapter": 26,
+      "korean": "한식",
+      "romanization": "hansik",
+      "tamilMeaning": "கொரிய உணவு",
+      "englishMeaning": "Korean food",
+      "sourceEnglish": "Korean food",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서는 한식을 자주 먹어요.",
+        "romanization": "Hangugeseoneun hansigeul jaju meogeoyo.",
+        "tamilMeaning": "கொரியாவில் கொரிய உணவை அடிக்கடி சாப்பிடுவார்கள்.",
+        "englishMeaning": "People often eat Korean food in Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v020",
+      "chapter": 26,
+      "korean": "반찬",
+      "romanization": "banchan",
+      "tamilMeaning": "துணை உணவு",
+      "englishMeaning": "side dish",
+      "sourceEnglish": "side dish",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥하고 국, 반찬을 먹어요.",
+        "romanization": "Baphago guk, banchaneul meogeoyo.",
+        "tamilMeaning": "சாதம், சூப், துணை உணவுகளைச் சாப்பிடுவார்கள்.",
+        "englishMeaning": "People eat rice, soup, and side dishes.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v021",
+      "chapter": 26,
+      "korean": "밥",
+      "romanization": "bap",
+      "tamilMeaning": "சாதம்",
+      "englishMeaning": "rice",
+      "sourceEnglish": "rice",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥하고 국, 반찬을 먹어요.",
+        "romanization": "Baphago guk, banchaneul meogeoyo.",
+        "tamilMeaning": "சாதம், சூப், துணை உணவுகளைச் சாப்பிடுவார்கள்.",
+        "englishMeaning": "People eat rice, soup, and side dishes.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v022",
+      "chapter": 26,
+      "korean": "국",
+      "romanization": "guk",
+      "tamilMeaning": "சூப்",
+      "englishMeaning": "soup",
+      "sourceEnglish": "soup",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥하고 국, 반찬을 먹어요.",
+        "romanization": "Baphago guk, banchaneul meogeoyo.",
+        "tamilMeaning": "சாதம், சூப், துணை உணவுகளைச் சாப்பிடுவார்கள்.",
+        "englishMeaning": "People eat rice, soup, and side dishes.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v023",
+      "chapter": 26,
+      "korean": "젓가락",
+      "romanization": "jeotgarak",
+      "tamilMeaning": "சாப்ஸ்டிக்ஸ்",
+      "englishMeaning": "chopsticks",
+      "sourceEnglish": "chopsticks",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "젓가락으로는 반찬을 먹습니다.",
+        "romanization": "Jeotgarageuroneun banchaneul meokseumnida.",
+        "tamilMeaning": "சாப்ஸ்டிக்ஸால் துணை உணவுகளைச் சாப்பிடுவார்கள்.",
+        "englishMeaning": "Chopsticks are used for side dishes.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v024",
+      "chapter": 26,
+      "korean": "숟가락",
+      "romanization": "sutgarak",
+      "tamilMeaning": "கரண்டி",
+      "englishMeaning": "spoon",
+      "sourceEnglish": "spoon",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "숟가락으로는 밥과 국을 먹습니다.",
+        "romanization": "Sutgarageuroneun bapgwa gugeul meokseumnida.",
+        "tamilMeaning": "கரண்டியால் சாதமும் சூப்பும் சாப்பிடுவார்கள்.",
+        "englishMeaning": "Spoons are used for rice and soup.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v025",
+      "chapter": 26,
+      "korean": "깍두기",
+      "romanization": "kkakdugi",
+      "tamilMeaning": "துண்டுகளாக்கிய முள்ளங்கி கிம்ச்சி",
+      "englishMeaning": "cubed radish kimchi",
+      "sourceEnglish": "cubed radish kimchi",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 깍두기를 좋아해요.",
+        "romanization": "Jeoneun kkakdugireul joahaeyo.",
+        "tamilMeaning": "எனக்குத் துண்டு முள்ளங்கி கிம்ச்சி பிடிக்கும்.",
+        "englishMeaning": "I like cubed radish kimchi.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v026",
+      "chapter": 26,
+      "korean": "김",
+      "romanization": "gim",
+      "tamilMeaning": "கடற்பாசி",
+      "englishMeaning": "seaweed",
+      "sourceEnglish": "seaweed",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 김을 좋아해요.",
+        "romanization": "Jeoneun gimeul joahaeyo.",
+        "tamilMeaning": "எனக்குக் கடற்பாசி பிடிக்கும்.",
+        "englishMeaning": "I like seaweed.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v027",
+      "chapter": 26,
+      "korean": "생선구이",
+      "romanization": "saengseon-gui",
+      "tamilMeaning": "வறுத்த மீன்",
+      "englishMeaning": "grilled fish",
+      "sourceEnglish": "grilled fish",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저녁에 생선구이를 먹어요.",
+        "romanization": "Jeonyeoge saengseonguireul meogeoyo.",
+        "tamilMeaning": "இரவு உணவாக வறுத்த மீன் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat grilled fish for dinner.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v028",
+      "chapter": 26,
+      "korean": "생일",
+      "romanization": "saengil",
+      "tamilMeaning": "பிறந்தநாள்",
+      "englishMeaning": "birthday",
+      "sourceEnglish": "birthday",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "중국에서도 생일에 미역국을 먹어요?",
+        "romanization": "Junggugeseodo saengire miyeokgugeul meogeoyo?",
+        "tamilMeaning": "சீனாவிலும் பிறந்தநாளில் மியாக்குக் சூப் சாப்பிடுவார்களா?",
+        "englishMeaning": "Do you also eat seaweed soup on birthdays in China?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v029",
+      "chapter": 26,
+      "korean": "정월대보름",
+      "romanization": "jeongwoldaeboreum",
+      "tamilMeaning": "ஜனவரியில் வரும் முழுநிலவு நாள்",
+      "englishMeaning": "daeboreum (full moon day in January)",
+      "sourceEnglish": "daeboreum (full moon day in January)",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정월대보름은 특별한 날이에요.",
+        "romanization": "Jeongwoldaeboreumeun teukbyeolhan narieyo.",
+        "tamilMeaning": "ஜனவரி முழுநிலவு நாள் ஒரு சிறப்பான நாளாகும்.",
+        "englishMeaning": "Daeboreum is a special day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v030",
+      "chapter": 26,
+      "korean": "동지",
+      "romanization": "dongji",
+      "tamilMeaning": "குளிர்கால சங்கிராந்தி",
+      "englishMeaning": "winter solstice",
+      "sourceEnglish": "winter solstice",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동지는 겨울의 절기예요.",
+        "romanization": "Dongjineun gyeourui jeolgieyo.",
+        "tamilMeaning": "குளிர்கால சங்கிராந்தி குளிர்காலத்தின் ஒரு பருவநாளாகும்.",
+        "englishMeaning": "The winter solstice is a winter seasonal observance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v031",
+      "chapter": 26,
+      "korean": "복날",
+      "romanization": "bongnal",
+      "tamilMeaning": "கோடையின் மிக வெப்பமான நாட்கள்",
+      "englishMeaning": "the hottest days of summer",
+      "sourceEnglish": "the hottest days of summer",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "복날은 여름의 아주 더운 날이에요.",
+        "romanization": "Bongnareun yeoreumui aju deoun narieyo.",
+        "tamilMeaning": "பொக்னால் கோடையின் மிகவும் வெப்பமான நாளாகும்.",
+        "englishMeaning": "Boknal falls during the very hot days of summer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v032",
+      "chapter": 26,
+      "korean": "미역국",
+      "romanization": "miyeokguk",
+      "tamilMeaning": "கடற்பாசி சூப்",
+      "englishMeaning": "seaweed soup",
+      "sourceEnglish": "seaweed soup",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서는 생일에 미역국을 먹어요.",
+        "romanization": "Hangugeseoneun saengire miyeokgugeul meogeoyo.",
+        "tamilMeaning": "கொரியாவில் பிறந்தநாளில் கடற்பாசி சூப் சாப்பிடுவார்கள்.",
+        "englishMeaning": "In Korea, people eat seaweed soup on birthdays.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v033",
+      "chapter": 26,
+      "korean": "오곡밥",
+      "romanization": "ogokbap",
+      "tamilMeaning": "ஐந்து தானியச் சாதம்",
+      "englishMeaning": "five-grain rice",
+      "sourceEnglish": "five-grain rice",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오곡밥은 여러 곡식으로 만들어요.",
+        "romanization": "Ogokbapeun yeoreo goksigeuro mandeureoyo.",
+        "tamilMeaning": "ஐந்து தானியச் சாதம் பல தானியங்களால் தயாரிக்கப்படுகிறது.",
+        "englishMeaning": "Five-grain rice is made with several grains.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v034",
+      "chapter": 26,
+      "korean": "팥죽",
+      "romanization": "patjuk",
+      "tamilMeaning": "சிவப்பு அவரைக் கஞ்சி",
+      "englishMeaning": "red bean porridge",
+      "sourceEnglish": "red bean porridge",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "팥죽은 따뜻한 음식이에요.",
+        "romanization": "Patjugeun ttatteuthan eumsigieyo.",
+        "tamilMeaning": "சிவப்பு அவரைக் கஞ்சி ஒரு சூடான உணவு.",
+        "englishMeaning": "Red bean porridge is a warm dish.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v035",
+      "chapter": 26,
+      "korean": "삼계탕",
+      "romanization": "samgyetang",
+      "tamilMeaning": "சாம்க்யேதாங் கொரிய உணவு",
+      "englishMeaning": "samgyetang",
+      "sourceEnglish": "samgyetang",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시원한 냉면이나 삼계탕을 많이 먹어요.",
+        "romanization": "Siwonhan naengmyeonina samgyetangeul mani meogeoyo.",
+        "tamilMeaning": "குளிர்ந்த நெங்மியான் அல்லது சாம்க்யேதாங் அதிகம் சாப்பிடுவார்கள்.",
+        "englishMeaning": "People often eat cold naengmyeon or samgyetang.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v036",
+      "chapter": 26,
+      "korean": "예전",
+      "romanization": "yejeon",
+      "tamilMeaning": "கடந்த காலத்தில்",
+      "englishMeaning": "in the past",
+      "sourceEnglish": "in the past",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예전에는 한국에서도 결혼식 날 국수를 먹었어요.",
+        "romanization": "Yejeoneneun Hangugeseodo gyeolhonsik nal guksureul meogeosseoyo.",
+        "tamilMeaning": "முன்பு கொரியாவிலும் திருமண நாளில் நூடுல்ஸ் சாப்பிட்டார்கள்.",
+        "englishMeaning": "In the past, people in Korea also ate noodles on wedding days.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v037",
+      "chapter": 26,
+      "korean": "포크",
+      "romanization": "pokeu",
+      "tamilMeaning": "முள்கரண்டி",
+      "englishMeaning": "fork",
+      "sourceEnglish": "fork",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식사할 때는 포크와 나이프 대신 숟가락과 젓가락을 사용합니다.",
+        "romanization": "Siksahal ttaeneun pokeuwa nai peu daesin sutgaraggwa jeotgarageul sayonghamnida.",
+        "tamilMeaning": "உணவின்போது முள்கரண்டி, கத்திக்குப் பதிலாக கரண்டி, சாப்ஸ்டிக்ஸ் பயன்படுத்துகிறார்கள்.",
+        "englishMeaning": "Spoons and chopsticks are used instead of forks and knives at meals.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v038",
+      "chapter": 26,
+      "korean": "특별하다",
+      "romanization": "teukbyeolhada",
+      "tamilMeaning": "சிறப்பாக இருத்தல்",
+      "englishMeaning": "to be special",
+      "sourceEnglish": "to be special",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생일은 특별한 날이에요.",
+        "romanization": "Saengireun teukbyeolhan narieyo.",
+        "tamilMeaning": "பிறந்தநாள் ஒரு சிறப்பான நாள்.",
+        "englishMeaning": "A birthday is a special day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v039",
+      "chapter": 26,
+      "korean": "날",
+      "romanization": "nal",
+      "tamilMeaning": "நாள்",
+      "englishMeaning": "day",
+      "sourceEnglish": "day",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결혼식 날 국수를 대접했어요.",
+        "romanization": "Gyeolhonsik nal guksureul daejeophaesseoyo.",
+        "tamilMeaning": "திருமண நாளில் நூடுல்ஸ் பரிமாறினார்கள்.",
+        "englishMeaning": "Noodles were served on the wedding day.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v040",
+      "chapter": 26,
+      "korean": "생선회",
+      "romanization": "saengseonhoe",
+      "tamilMeaning": "பச்சை மீன் துண்டுகள்",
+      "englishMeaning": "raw fish",
+      "sourceEnglish": "raw fish",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생선회는 신선해야 해요.",
+        "romanization": "Saengseonhoeneun sinseonhaeya haeyo.",
+        "tamilMeaning": "பச்சை மீன் உணவு புதியதாக இருக்க வேண்டும்.",
+        "englishMeaning": "Raw fish should be fresh.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v041",
+      "chapter": 26,
+      "korean": "죽",
+      "romanization": "juk",
+      "tamilMeaning": "கஞ்சி",
+      "englishMeaning": "porridge",
+      "sourceEnglish": "porridge",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아플 때 죽을 먹어요.",
+        "romanization": "Apeul ttae jugeul meogeoyo.",
+        "tamilMeaning": "உடல்நலமில்லாதபோது கஞ்சி சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat porridge when I am sick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    },
+    {
+      "id": "ch26-v042",
+      "chapter": 26,
+      "korean": "대접하다",
+      "romanization": "daejeophada",
+      "tamilMeaning": "பரிமாறுதல்",
+      "englishMeaning": "to serve",
+      "sourceEnglish": "to serve",
+      "category": "Food Culture",
+      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결혼식에서 손님들에게 국수를 대접했어요.",
+        "romanization": "Gyeolhonsigeseo sonnimdeurege guksureul daejeophaesseoyo.",
+        "tamilMeaning": "திருமணத்தில் விருந்தினர்களுக்கு நூடுல்ஸ் பரிமாறினார்கள்.",
+        "englishMeaning": "Noodles were served to the guests at the wedding.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-26",
+        "korean-culture",
+        "food-culture"
+      ],
+      "sourcePage": 304
+    }
+  ]
+}

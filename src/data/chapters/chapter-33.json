@@ -1,0 +1,1208 @@
+{
+  "chapter": 33,
+  "slug": "chapter-33",
+  "title": "동료와의 관계",
+  "englishTitle": "Colleague Relationships",
+  "description": "Talk about workplace atmosphere and colleague relationships with -는/(으)ㄴ 편이다 and -거든요.",
+  "heroImage": "/images/chapter-33/hero-colleague-relationships.webp",
+  "categoryDescriptions": {
+    "Workplace Atmosphere": "Workplace relationship terms and the related-word strip transcribed from printed page 37.",
+    "Colleague Relationships": "Colleague relationship terms and the related-word strip transcribed from printed page 40."
+  },
+  "practicePattern": {
+    "korean": "우리 회사는 분위기가 좋은 편이에요.",
+    "romanization": "Uri hoesaneun bunwigiga joeun pyeonieyo.",
+    "tamilMeaning": "எங்கள் நிறுவனத்தின் பணிச்சூழல் பொதுவாக நல்லதாக உள்ளது.",
+    "englishMeaning": "The atmosphere at our company is generally good.",
+    "note": "Printed grammar example from page 38; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "typicality-pyeonida",
+      "koreanPattern": "-는/(으)ㄴ 편이다",
+      "tamilTitle": "ஒன்றின் பொதுவான நிலை அல்லது வகையைச் சுட்டும் -는/(으)ㄴ 편이다",
+      "beginnerSummaryTamil": "ஒரு செயல் அல்லது நிலையைத் திட்டவட்டமாகக் கூறாமல், பொதுவாக எந்தப் பக்கம் அல்லது வகையைச் சேர்ந்தது எனச் சொல்ல -는/(으)ㄴ 편이다 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்களுடன் சேர்த்தல்",
+          "formula": "동사, 있다/없다 + -는 편이다 · 잘하다 → 잘하는 편이다 · 맛있다 → 맛있는 편이다",
+          "explanationTamil": "வினைச்சொற்களுடனும் 있다/없다 வடிவங்களுடனும் -는 편이다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "받침 உள்ள பெயரடைகள்",
+          "formula": "받침 ○ → -은 편이다 · 많다 → 많은 편이다",
+          "explanationTamil": "பெயரடை வேரில் இறுதி மெய்யெழுத்து இருந்தால் -은 편이다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ 받침 கொண்ட பெயரடைகள்",
+          "formula": "받침 X, 받침 ㄹ → -ㄴ 편이다 · 크다 → 큰 편이다 · 힘들다 → 힘든 편이다",
+          "explanationTamil": "பெயரடை வேரில் 받침 இல்லாவிட்டாலும் அல்லது ㄹ 받침 இருந்தாலும் -ㄴ 편이다 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "저는 고향에 자주 가는 편이에요.",
+          "romanization": "Jeoneun gohyang-e jaju ganeun pyeonieyo.",
+          "tamilMeaning": "நான் சொந்த ஊருக்கு அடிக்கடி செல்வது வழக்கம்.",
+          "source": "textbook",
+          "sourcePage": 38
+        },
+        {
+          "korean": "우리 회사는 분위기가 좋은 편이에요.",
+          "romanization": "Uri hoesaneun bunwigiga joeun pyeonieyo.",
+          "tamilMeaning": "எங்கள் நிறுவனத்தின் பணிச்சூழல் பொதுவாக நல்லதாக உள்ளது.",
+          "source": "textbook",
+          "sourcePage": 38
+        },
+        {
+          "korean": "가: 이 식당은 값이 비싼 편이네요. 나: 네, 좋은 재료를 써서 좀 비싼 것 같아요.",
+          "romanization": "Ga: I sikdangeun gabs-i bissan pyeonineyo. Na: Ne, joeun jaeryoreul sseoseo jom bissan geot gatayo.",
+          "tamilMeaning": "அ: இந்த உணவகத்தின் விலை சற்று அதிகமாக இருக்கிறது. ஆ: ஆம், நல்ல பொருட்களைப் பயன்படுத்துவதால் கொஞ்சம் விலை அதிகமாக இருக்கும் போலிருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 38
+        }
+      ],
+      "tipTamil": "-는/(으)ㄴ 편이다 என்பது ஒரு நிலையை பொதுவாக அல்லது ஓரளவு அப்படியே உள்ளது என்று மென்மையாகக் கூறுகிறது.",
+      "sourcePages": [
+        38
+      ]
+    },
+    {
+      "id": "reason-information-geodeunyo",
+      "koreanPattern": "-거든요",
+      "tamilTitle": "காரணம் அல்லது கேட்பவருக்குத் தெரியாத தகவலைக் கூறும் -거든요",
+      "beginnerSummaryTamil": "முன்னர் கூறிய தகவலுக்கான காரணத்தை விளக்கவும், கேட்பவருக்குத் தெரியாது என்று பேச்சாளர் கருதும் தகவலைச் சொல்லவும் -거든요 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினை அல்லது பெயரடை வேருடன் சேர்த்தல்",
+          "formula": "동사/형용사 어간 + -거든요 · 맛있다 → 맛있거든요 · 좋다 → 좋거든요",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேருடன் -거든요 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "முன்னர் கூறிய தகவலுக்குக் காரணம் கூறுதல்",
+          "formula": "앞서 나온 내용의 이유 + -거든요",
+          "explanationTamil": "முன்னர் கூறிய நிலை அல்லது செயலுக்கான காரணத்தை விளக்க இந்த வடிவம் பயன்படுகிறது."
+        },
+        {
+          "titleTamil": "கேட்பவருக்குத் தெரியாத தகவலை விளக்குதல்",
+          "formula": "듣는 사람이 잘 모를 수 있는 사실 + -거든요",
+          "explanationTamil": "கேட்பவருக்குத் தெரியாது என்று பேச்சாளர் நினைக்கும் உண்மையைத் தெரிவிக்கவும் இதைப் பயன்படுத்தலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "이 식당은 인기가 많아요. 음식이 싸고 맛있거든요.",
+          "romanization": "I sikdangeun ingiga manayo. Eumsigi ssago masitgeodeunyo.",
+          "tamilMeaning": "இந்த உணவகம் பிரபலமானது. இங்குள்ள உணவு மலிவாகவும் சுவையாகவும் இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 41
+        },
+        {
+          "korean": "회사 동료들이 모두 아궁 씨를 좋아해요. 아궁 씨가 성격이 좋거든요.",
+          "romanization": "Hoesa dongnyodeuri modu Agung ssireul joahaeyo. Agung ssiga seonggyeogi jokkeodeunyo.",
+          "tamilMeaning": "நிறுவனத்தின் சக ஊழியர்கள் அனைவருக்கும் அகுங் பிடிக்கும். அகுங் நல்ல குணமுடையவர்.",
+          "source": "textbook",
+          "sourcePage": 41
+        },
+        {
+          "korean": "가: 방이 정말 깨끗하네요. 나: 네, 아침에 청소를 했거든요.",
+          "romanization": "Ga: Bangi jeongmal kkaekkeuthaneyo. Na: Ne, achime cheongsoreul haetgeodeunyo.",
+          "tamilMeaning": "அ: அறை மிகவும் சுத்தமாக இருக்கிறது. ஆ: ஆம், காலையில் சுத்தம் செய்தேன்.",
+          "source": "textbook",
+          "sourcePage": 41
+        }
+      ],
+      "tipTamil": "பேச்சாளர் முன்பு சொன்ன தகவலுக்கான காரணத்தைச் சேர்க்கும்போது அல்லது புதிய தகவலை விளக்கும்போது -거든요 பயன்படுத்துகிறார்.",
+      "sourcePages": [
+        41
+      ]
+    }
+  ],
+  "source": {
+    "file": "33.pdf (user-provided source)",
+    "pages": "Printed pages 36–45",
+    "notes": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 36–45; printed page 42 is intentionally blank and retains the publisher revision notice. The chapter overview and objectives, both vocabulary lists and related-word strips, both grammar explanations and examples with unanswered activities, the conversation and speaking practice, pronunciation rule, culture text, unmarked self-assessment, five reading questions, five listening questions, and the printed listening script are represented in the book sidecar. Printed Korean and English are source text; Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support. No source answer or recording was added.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "limitations": [
+      "Tracks 188, 189, and 192 are printed on supplied pages, but no playable source recordings were supplied or found in the repository media files or upload folder. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Vocabulary and grammar exercise blanks, EPS-TOPIK answer choices, and all three self-assessment boxes remain unanswered or unmarked.",
+      "Printed page 42 is intentionally blank except for a textbook revision notice; no chapter content has been invented for it.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Workplace Atmosphere",
+    "Colleague Relationships"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch33-v001",
+      "chapter": 33,
+      "korean": "동료",
+      "romanization": "dongnyo",
+      "tamilMeaning": "சக ஊழியர்.",
+      "englishMeaning": "colleague",
+      "sourceEnglish": "colleague",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료와 함께 점심을 먹어요.",
+        "romanization": "Dongnyowa hamkke jeomsimeul meogeoyo.",
+        "tamilMeaning": "சக ஊழியருடன் சேர்ந்து மதிய உணவு சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat lunch with a colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v002",
+      "chapter": 33,
+      "korean": "상사",
+      "romanization": "sangsa",
+      "tamilMeaning": "மேலதிகாரி.",
+      "englishMeaning": "boss",
+      "sourceEnglish": "boss",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상사에게 인사해요.",
+        "romanization": "Sangsage insahaeyo.",
+        "tamilMeaning": "மேலதிகாரியிடம் வணக்கம் சொல்கிறேன்.",
+        "englishMeaning": "I greet my boss.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v003",
+      "chapter": 33,
+      "korean": "부하",
+      "romanization": "buha",
+      "tamilMeaning": "கீழ்நிலை ஊழியர்.",
+      "englishMeaning": "subordinate",
+      "sourceEnglish": "subordinate",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부하 직원에게 일을 설명해요.",
+        "romanization": "Buha jigwonege ireul seolmyeonghaeyo.",
+        "tamilMeaning": "கீழ்நிலை ஊழியருக்கு வேலையை விளக்குகிறேன்.",
+        "englishMeaning": "I explain the task to my subordinate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v004",
+      "chapter": 33,
+      "korean": "사이가 좋다",
+      "romanization": "saiga jota",
+      "tamilMeaning": "நல்ல உறவில் இருக்குதல்.",
+      "englishMeaning": "to have a good relationship",
+      "sourceEnglish": "to have a good relationship",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 동료와 사이가 좋아요.",
+        "romanization": "Jeoneun dongnyowa saiga joayo.",
+        "tamilMeaning": "நான் சக ஊழியருடன் நல்ல உறவில் இருக்கிறேன்.",
+        "englishMeaning": "My colleague and I get along well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v005",
+      "chapter": 33,
+      "korean": "사이가 나쁘다",
+      "romanization": "saiga nappeuda",
+      "tamilMeaning": "மோசமான உறவில் இருக்குதல்.",
+      "englishMeaning": "to have a bad relationship",
+      "sourceEnglish": "to have a bad relationship",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 두 동료는 사이가 나빠요.",
+        "romanization": "Geu du dongnyoneun saiga nappayo.",
+        "tamilMeaning": "அந்த இரண்டு சக ஊழியர்களும் நல்ல உறவில் இல்லை.",
+        "englishMeaning": "Those two colleagues have a bad relationship.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v006",
+      "chapter": 33,
+      "korean": "가깝다",
+      "romanization": "gakkapda",
+      "tamilMeaning": "நெருக்கமாக இருத்தல்.",
+      "englishMeaning": "to be close",
+      "sourceEnglish": "to be close",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 동료와 가까워요.",
+        "romanization": "Jeoneun dongnyowa gakkawoyo.",
+        "tamilMeaning": "நான் சக ஊழியருடன் நெருக்கமாக இருக்கிறேன்.",
+        "englishMeaning": "I am close to my colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v007",
+      "chapter": 33,
+      "korean": "친하다",
+      "romanization": "chinhada",
+      "tamilMeaning": "நெருங்கிப் பழகுதல்.",
+      "englishMeaning": "to be close (friends)",
+      "sourceEnglish": "to be close (friends)",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 사람은 오래전부터 친해요.",
+        "romanization": "Du sarameun oraejeonbuteo chinhaeyo.",
+        "tamilMeaning": "அந்த இருவரும் நீண்ட காலமாக நெருங்கிப் பழகுகிறார்கள்.",
+        "englishMeaning": "Those two have been close for a long time.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v008",
+      "chapter": 33,
+      "korean": "격려하다",
+      "romanization": "gyeongnyeohada",
+      "tamilMeaning": "ஊக்குவித்தல்.",
+      "englishMeaning": "to encourage",
+      "sourceEnglish": "to encourage",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료가 저를 격려해 줬어요.",
+        "romanization": "Dongnyoga jeoreul gyeongnyeohae jwosseoyo.",
+        "tamilMeaning": "சக ஊழியர் என்னை ஊக்குவித்தார்.",
+        "englishMeaning": "My colleague encouraged me.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v009",
+      "chapter": 33,
+      "korean": "서로 위해 주다",
+      "romanization": "seoro wihae juda",
+      "tamilMeaning": "ஒருவருக்கொருவர் அக்கறை காட்டுதல்.",
+      "englishMeaning": "to care for each other",
+      "sourceEnglish": "to care for each other",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리는 서로 위해 줘요.",
+        "romanization": "Urineun seoro wihae jwoyo.",
+        "tamilMeaning": "நாங்கள் ஒருவருக்கொருவர் அக்கறை காட்டுகிறோம்.",
+        "englishMeaning": "We care for each other.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v010",
+      "chapter": 33,
+      "korean": "분위기가 좋다",
+      "romanization": "bunwigiga jota",
+      "tamilMeaning": "சூழ்நிலை நன்றாக இருத்தல்.",
+      "englishMeaning": "to have a good atmosphere",
+      "sourceEnglish": "to have a good atmosphere",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 부서는 분위기가 좋아요.",
+        "romanization": "Uri buseoneun bunwigiga joayo.",
+        "tamilMeaning": "எங்கள் பிரிவின் சூழ்நிலை நன்றாக உள்ளது.",
+        "englishMeaning": "Our department has a good atmosphere.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v011",
+      "chapter": 33,
+      "korean": "분위기가 나쁘다",
+      "romanization": "bunwigiga nappeuda",
+      "tamilMeaning": "சூழ்நிலை மோசமாக இருத்தல்.",
+      "englishMeaning": "to have a bad atmosphere",
+      "sourceEnglish": "to have a bad atmosphere",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "갈등이 있으면 분위기가 나빠질 수 있어요.",
+        "romanization": "Galdeungi isseumyeon bunwigiga nappajil su isseoyo.",
+        "tamilMeaning": "கருத்து வேறுபாடு இருந்தால் சூழ்நிலை மோசமாகலாம்.",
+        "englishMeaning": "If there is conflict, the atmosphere can become bad.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v012",
+      "chapter": 33,
+      "korean": "자유롭다",
+      "romanization": "jayuropda",
+      "tamilMeaning": "சுதந்திரமாக; கட்டுப்பாடுகள் குறைவாக இருத்தல்.",
+      "englishMeaning": "to be free/lenient",
+      "sourceEnglish": "to be free/lenient",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 회사는 근무 분위기가 자유로워요.",
+        "romanization": "I hoesaneun geunmu bunwigiga jayurowoyo.",
+        "tamilMeaning": "இந்த நிறுவனத்தின் பணிச்சூழல் சுதந்திரமாக உள்ளது.",
+        "englishMeaning": "The work atmosphere at this company is free and flexible.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v013",
+      "chapter": 33,
+      "korean": "규율이 엄격하다",
+      "romanization": "gyuyuri eomgyeokhada",
+      "tamilMeaning": "விதிமுறைகள் கடுமையாக இருத்தல்.",
+      "englishMeaning": "to have strict rules",
+      "sourceEnglish": "to have strict rules",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 공장은 규율이 엄격해요.",
+        "romanization": "I gongjangeun gyuyuri eomgyeokhaeyo.",
+        "tamilMeaning": "இந்தத் தொழிற்சாலையில் விதிமுறைகள் கடுமையாக உள்ளன.",
+        "englishMeaning": "This factory has strict rules.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v014",
+      "chapter": 33,
+      "korean": "잘하다",
+      "romanization": "jalhada",
+      "tamilMeaning": "நன்றாகச் செய்தல்.",
+      "englishMeaning": "to do well",
+      "sourceEnglish": "to do well",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 맡은 일을 잘해요.",
+        "romanization": "Jeoneun mateun ireul jalhaeyo.",
+        "tamilMeaning": "எனக்கு ஒதுக்கப்பட்ட வேலையை நன்றாகச் செய்கிறேன்.",
+        "englishMeaning": "I do my assigned work well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v015",
+      "chapter": 33,
+      "korean": "힘내다",
+      "romanization": "himnaeda",
+      "tamilMeaning": "மனம் தளராமல் இருத்தல்; தைரியமாக இருத்தல்.",
+      "englishMeaning": "to stay strong",
+      "sourceEnglish": "to stay strong",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "힘내세요, 곧 끝나요.",
+        "romanization": "Himnaeseyo, got kkeunnayo.",
+        "tamilMeaning": "மனம் தளராதீர்கள்; விரைவில் முடிந்துவிடும்.",
+        "englishMeaning": "Stay strong; it will be over soon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v016",
+      "chapter": 33,
+      "korean": "정도",
+      "romanization": "jeongdo",
+      "tamilMeaning": "அளவு; தோராயமான அளவு.",
+      "englishMeaning": "degree",
+      "sourceEnglish": "degree",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일주일에 두 번 정도 만나요.",
+        "romanization": "Iljuire du beon jeongdo mannayo.",
+        "tamilMeaning": "வாரத்திற்கு சுமார் இரண்டு முறை சந்திக்கிறோம்.",
+        "englishMeaning": "We meet about twice a week.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v017",
+      "chapter": 33,
+      "korean": "지내다",
+      "romanization": "jinaeda",
+      "tamilMeaning": "காலம் கழித்தல்; வாழ்தல்.",
+      "englishMeaning": "to spend time",
+      "sourceEnglish": "to spend time",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료들과 잘 지내요.",
+        "romanization": "Dongnyodeulgwa jal jinaeyo.",
+        "tamilMeaning": "சக ஊழியர்களுடன் நன்றாகப் பழகுகிறேன்.",
+        "englishMeaning": "I get along well with my colleagues.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v018",
+      "chapter": 33,
+      "korean": "모두",
+      "romanization": "modu",
+      "tamilMeaning": "அனைவரும்; எல்லோரும்.",
+      "englishMeaning": "everyone",
+      "sourceEnglish": "everyone",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모두 함께 회의실에 갔어요.",
+        "romanization": "Modu hamkke hoeuisire gasseoyo.",
+        "tamilMeaning": "அனைவரும் சேர்ந்து கூட்ட அறைக்குச் சென்றோம்.",
+        "englishMeaning": "Everyone went to the meeting room together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v019",
+      "chapter": 33,
+      "korean": "윗분",
+      "romanization": "witbun",
+      "tamilMeaning": "மேலதிகாரி; உயர்ந்த பதவியிலுள்ளவர்.",
+      "englishMeaning": "superior",
+      "sourceEnglish": "superior",
+      "category": "Workplace Atmosphere",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "윗분께 먼저 인사했어요.",
+        "romanization": "Witbunkke meonjeo insahaesseoyo.",
+        "tamilMeaning": "மேலதிகாரியிடம் முதலில் வணக்கம் சொன்னேன்.",
+        "englishMeaning": "I greeted my superior first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "workplace-atmosphere",
+        "related-words"
+      ],
+      "sourcePage": 37
+    },
+    {
+      "id": "ch33-v020",
+      "chapter": 33,
+      "korean": "믿다",
+      "romanization": "mitda",
+      "tamilMeaning": "நம்புதல்.",
+      "englishMeaning": "to trust",
+      "sourceEnglish": "to trust",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 제 동료를 믿어요.",
+        "romanization": "Jeoneun je dongnyoreul mideoyo.",
+        "tamilMeaning": "என் சக ஊழியரை நான் நம்புகிறேன்.",
+        "englishMeaning": "I trust my colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v021",
+      "chapter": 33,
+      "korean": "의지하다",
+      "romanization": "uijihada",
+      "tamilMeaning": "சார்ந்திருத்தல்; நம்பி உதவி பெறுதல்.",
+      "englishMeaning": "to rely on",
+      "sourceEnglish": "to rely on",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "힘든 일이 있으면 동료에게 의지해요.",
+        "romanization": "Himdeun iri isseumyeon dongnyoege uijihaeyo.",
+        "tamilMeaning": "சிரமம் ஏற்பட்டால் சக ஊழியரைச் சார்ந்திருப்பேன்.",
+        "englishMeaning": "When something is difficult, I rely on a colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v022",
+      "chapter": 33,
+      "korean": "아끼다",
+      "romanization": "akkida",
+      "tamilMeaning": "அன்பாகப் பேணுதல்; மதித்துப் போற்றுதல்.",
+      "englishMeaning": "to cherish",
+      "sourceEnglish": "to cherish",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 동료들을 많이 아껴요.",
+        "romanization": "Geuneun dongnyodeureul mani akkyeoyo.",
+        "tamilMeaning": "அவர் சக ஊழியர்களை மிகவும் மதித்துப் போற்றுகிறார்.",
+        "englishMeaning": "He cherishes his colleagues.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v023",
+      "chapter": 33,
+      "korean": "따르다",
+      "romanization": "ttareuda",
+      "tamilMeaning": "பின்பற்றுதல்.",
+      "englishMeaning": "to follow",
+      "sourceEnglish": "to follow",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 상사의 조언을 따라요.",
+        "romanization": "Jeoneun sangsaui joeoneul ttarayo.",
+        "tamilMeaning": "மேலதிகாரியின் ஆலோசனையைப் பின்பற்றுகிறேன்.",
+        "englishMeaning": "I follow my boss’s advice.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v024",
+      "chapter": 33,
+      "korean": "화를 내다",
+      "romanization": "hwareul naeda",
+      "tamilMeaning": "கோபப்படுதல்.",
+      "englishMeaning": "to get angry",
+      "sourceEnglish": "to get angry",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상사에게 함부로 화를 내지 않아요.",
+        "romanization": "Sangsage hamburo hwareul naji anayo.",
+        "tamilMeaning": "மேலதிகாரியிடம் காரணமின்றிக் கோபப்படுவதில்லை.",
+        "englishMeaning": "I do not get angry at my boss without cause.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v025",
+      "chapter": 33,
+      "korean": "짜증을 내다",
+      "romanization": "jjajeungeul naeda",
+      "tamilMeaning": "எரிச்சல் அடைதல்.",
+      "englishMeaning": "to get irritated",
+      "sourceEnglish": "to get irritated",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기다리면서 짜증을 내지 마세요.",
+        "romanization": "Gidarimyeonseo jjajeungeul naji maseyo.",
+        "tamilMeaning": "காத்திருக்கும்போது எரிச்சலடையாதீர்கள்.",
+        "englishMeaning": "Do not get irritated while waiting.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v026",
+      "chapter": 33,
+      "korean": "말다툼을 하다",
+      "romanization": "maldateumeul hada",
+      "tamilMeaning": "வாக்குவாதம் செய்தல்.",
+      "englishMeaning": "to argue",
+      "sourceEnglish": "to argue",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료와 작은 일로 말다툼을 했어요.",
+        "romanization": "Dongnyowa jageun illo maldateumeul haesseoyo.",
+        "tamilMeaning": "சிறிய விஷயத்திற்காக சக ஊழியருடன் வாக்குவாதம் செய்தேன்.",
+        "englishMeaning": "I argued with a colleague over a small matter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v027",
+      "chapter": 33,
+      "korean": "소리를 지르다",
+      "romanization": "sorireul jireuda",
+      "tamilMeaning": "கத்துதல்; சத்தமாகக் கூப்பிடுதல்.",
+      "englishMeaning": "to yell",
+      "sourceEnglish": "to yell",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회의 중에 소리를 지르지 마세요.",
+        "romanization": "Hoeui jung-e sorireul jireuji maseyo.",
+        "tamilMeaning": "கூட்டத்தின்போது கத்தாதீர்கள்.",
+        "englishMeaning": "Do not yell during the meeting.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v028",
+      "chapter": 33,
+      "korean": "오해하다",
+      "romanization": "ohaehada",
+      "tamilMeaning": "தவறாகப் புரிந்துகொள்ளுதல்.",
+      "englishMeaning": "to misunderstand",
+      "sourceEnglish": "to misunderstand",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설명을 듣고도 뜻을 오해했어요.",
+        "romanization": "Seolmyeongeul deutgodo tteuseul ohaehaesseoyo.",
+        "tamilMeaning": "விளக்கத்தைக் கேட்டும் பொருளைத் தவறாகப் புரிந்துகொண்டேன்.",
+        "englishMeaning": "I misunderstood the meaning even after hearing the explanation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v029",
+      "chapter": 33,
+      "korean": "사과하다",
+      "romanization": "sagwahada",
+      "tamilMeaning": "மன்னிப்பு கோருதல்.",
+      "englishMeaning": "to apologize",
+      "sourceEnglish": "to apologize",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "실수한 후에 동료에게 사과했어요.",
+        "romanization": "Silsuhan hue dongnyoege sagwahaesseoyo.",
+        "tamilMeaning": "தவறு செய்த பிறகு சக ஊழியரிடம் மன்னிப்பு கேட்டேன்.",
+        "englishMeaning": "I apologized to my colleague after making a mistake.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v030",
+      "chapter": 33,
+      "korean": "화해하다",
+      "romanization": "hwahaehada",
+      "tamilMeaning": "சமாதானம் செய்தல்; மீண்டும் நல்லுறவு கொள்ளுதல்.",
+      "englishMeaning": "to reconcile",
+      "sourceEnglish": "to reconcile",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 사람은 이야기를 나누고 화해했어요.",
+        "romanization": "Du sarameun iyagireul nanugo hwahaehaesseoyo.",
+        "tamilMeaning": "அந்த இருவரும் பேசிக்கொண்டு சமாதானமானார்கள்.",
+        "englishMeaning": "The two people talked and reconciled.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v031",
+      "chapter": 33,
+      "korean": "에게/한테",
+      "romanization": "ege/hante",
+      "tamilMeaning": "ஒருவருக்கு; ஒருவரிடம் (சூழலுக்கு ஏற்ப).",
+      "englishMeaning": "to (someone)",
+      "sourceEnglish": "to (someone)",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료에게 메시지를 보냈어요.",
+        "romanization": "Dongnyoege mesijireul bonaesseoyo.",
+        "tamilMeaning": "சக ஊழியருக்கு செய்தி அனுப்பினேன்.",
+        "englishMeaning": "I sent a message to my colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v032",
+      "chapter": 33,
+      "korean": "자꾸",
+      "romanization": "jakku",
+      "tamilMeaning": "திரும்பத் திரும்ப; அடிக்கடி மீண்டும்.",
+      "englishMeaning": "repeatedly",
+      "sourceEnglish": "repeatedly",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 같은 질문을 자꾸 해요.",
+        "romanization": "Geuneun gateun jilmun-eul jakku haeyo.",
+        "tamilMeaning": "அவர் அதே கேள்வியைத் திரும்பத் திரும்பக் கேட்கிறார்.",
+        "englishMeaning": "He keeps asking the same question.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v033",
+      "chapter": 33,
+      "korean": "부장",
+      "romanization": "bujang",
+      "tamilMeaning": "துறைத் தலைவர்; துறை மேலாளர்.",
+      "englishMeaning": "bujang (department head)",
+      "sourceEnglish": "bujang (department head)",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부장님께 보고서를 드렸어요.",
+        "romanization": "Bujangnimkke bogoseoreul deuryeosseoyo.",
+        "tamilMeaning": "துறைத் தலைவரிடம் அறிக்கையை அளித்தேன்.",
+        "englishMeaning": "I gave the report to the department head.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v034",
+      "chapter": 33,
+      "korean": "생각하다",
+      "romanization": "saenggakhada",
+      "tamilMeaning": "நினைத்தல்; சிந்தித்தல்.",
+      "englishMeaning": "to think",
+      "sourceEnglish": "to think",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료의 입장에서 생각해 보세요.",
+        "romanization": "Dongnyoui ipjangeseo saenggakhae boseyo.",
+        "tamilMeaning": "சக ஊழியரின் பார்வையில் இருந்து யோசித்துப் பாருங்கள்.",
+        "englishMeaning": "Try thinking from your colleague’s point of view.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v035",
+      "chapter": 33,
+      "korean": "놀리다",
+      "romanization": "nollida",
+      "tamilMeaning": "கேலி செய்தல்.",
+      "englishMeaning": "to tease",
+      "sourceEnglish": "to tease",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구를 놀리지 마세요.",
+        "romanization": "Chingureul nolliji maseyo.",
+        "tamilMeaning": "நண்பரைக் கேலி செய்யாதீர்கள்.",
+        "englishMeaning": "Do not tease your friend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v036",
+      "chapter": 33,
+      "korean": "잔소리하다",
+      "romanization": "jansorihada",
+      "tamilMeaning": "நச்சரித்தல்; திரும்பத் திரும்பக் குறை கூறுதல்.",
+      "englishMeaning": "to nag",
+      "sourceEnglish": "to nag",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그는 동료에게 자꾸 잔소리해요.",
+        "romanization": "Geuneun dongnyoege jakku jansorihaeyo.",
+        "tamilMeaning": "அவர் சக ஊழியரைத் திரும்பத் திரும்ப நச்சரிக்கிறார்.",
+        "englishMeaning": "He keeps nagging his colleague.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v037",
+      "chapter": 33,
+      "korean": "그래도",
+      "romanization": "geuraedo",
+      "tamilMeaning": "இருந்தாலும்; அப்படியிருந்தும்.",
+      "englishMeaning": "still, even then",
+      "sourceEnglish": "still, even then",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "힘들어요. 그래도 계속 노력해요.",
+        "romanization": "Himdeureoyo. Geuraedo gyesok noryeokhaeyo.",
+        "tamilMeaning": "சிரமமாக இருக்கிறது. இருந்தாலும் தொடர்ந்து முயற்சி செய்கிறேன்.",
+        "englishMeaning": "It is difficult. Still, I keep trying.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v038",
+      "chapter": 33,
+      "korean": "가끔",
+      "romanization": "gakkeum",
+      "tamilMeaning": "சில நேரங்களில்; அவ்வப்போது.",
+      "englishMeaning": "sometimes",
+      "sourceEnglish": "sometimes",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가끔 동료들과 커피를 마셔요.",
+        "romanization": "Gakkeum dongnyodeulgwa keopireul masyeoyo.",
+        "tamilMeaning": "சில நேரங்களில் சக ஊழியர்களுடன் காபி குடிக்கிறேன்.",
+        "englishMeaning": "Sometimes I drink coffee with my colleagues.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v039",
+      "chapter": 33,
+      "korean": "무섭다",
+      "romanization": "museopda",
+      "tamilMeaning": "பயமாக இருத்தல்; பயமுறுத்துதல்.",
+      "englishMeaning": "to be scary",
+      "sourceEnglish": "to be scary",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 영화는 조금 무서워요.",
+        "romanization": "Geu yeonghwaneun jogeum museowoyo.",
+        "tamilMeaning": "அந்தத் திரைப்படம் சற்றுப் பயமாக இருக்கிறது.",
+        "englishMeaning": "That movie is a little scary.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    },
+    {
+      "id": "ch33-v040",
+      "chapter": 33,
+      "korean": "사고가 나다",
+      "romanization": "sagoga nada",
+      "tamilMeaning": "விபத்து நேரிடுதல்.",
+      "englishMeaning": "to have an accident",
+      "sourceEnglish": "to have an accident",
+      "category": "Colleague Relationships",
+      "image": "/images/chapter-33/vocabulary/items/ch33-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 앞에서 사고가 났어요.",
+        "romanization": "Hoesa apeseo sagoga nasseoyo.",
+        "tamilMeaning": "நிறுவனத்திற்கு முன்புறத்தில் விபத்து நடந்தது.",
+        "englishMeaning": "There was an accident in front of the company.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-33",
+        "colleague-relationships",
+        "colleague-relationships-vocabulary",
+        "related-words"
+      ],
+      "sourcePage": 40
+    }
+  ]
+}

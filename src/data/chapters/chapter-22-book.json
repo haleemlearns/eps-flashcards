@@ -1,0 +1,2002 @@
+{
+  "chapter": 22,
+  "sourceFile": "22.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied pages were rendered and checked against the original page images. PDF pages 1–10 map to printed pages 260–269. Source vocabulary, grammar explanations and exercises, pharmacy conversations, pronunciation, culture information, self-assessment, EPS-TOPIK reading and listening questions, and the printed listening script were reviewed. The PDF includes no answer key or playable audio.",
+  "limitations": [
+    "Audio tracks 133–137 are printed in the supplied pages, but no playable recordings were supplied. Each is marked unavailable; no generated speech is presented as textbook audio.",
+    "The source includes no answer key. Exercise blanks, multiple-choice selections, and self-assessment checkboxes remain unanswered or unmarked.",
+    "Learner English/Tamil translations and romanization are supplementary support. The printed listening script is represented as source text only.",
+    "The pharmacy website and medication availability statements on printed page 267 are reproduced from the textbook and are not independently verified current guidance."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 260,
+      "title": {
+        "korean": "약국",
+        "sourceEnglish": "Pharmacy",
+        "learnerTamil": "மருந்தகம்"
+      },
+      "image": "/images/chapter-22/source-pages/page-260.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "약국",
+            "sourceEnglish": "Pharmacy",
+            "learnerTamil": "மருந்தகம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 260,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-22/hero-pharmacy.webp",
+            "alt": "A customer asks a pharmacist when to take medicine, cropped from the supplied chapter-opening photograph.",
+            "width": 1508,
+            "height": 848
+          }
+        },
+        {
+          "id": "opening-medicine-question",
+          "kind": "conversation",
+          "title": {
+            "korean": "이 약은 언제 먹어야 해요?",
+            "sourceEnglish": "When should I take this medicine?",
+            "learnerTamil": "இந்த மருந்தை எப்போது எடுத்துக்கொள்ள வேண்டும்?"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 260,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "이 약은 언제 먹어야 해요?",
+              "sourceEnglish": "When should I take this medicine?",
+              "learnerTamil": "இந்த மருந்தை எப்போது எடுத்துக்கொள்ள வேண்டும்?"
+            },
+            {
+              "korean": "식사하신 후에 드세요.",
+              "sourceEnglish": "Take it after a meal.",
+              "learnerTamil": "உணவு சாப்பிட்ட பிறகு எடுத்துக்கொள்ளுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 260,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)니까 · -(으)ㄴ 후에",
+              "learnerEnglish": "Grammar: reasons or basis with -(으)니까, and actions after another action with -(으)ㄴ 후에.",
+              "learnerTamil": "இலக்கணம்: காரணம் அல்லது அடிப்படைக்கு -(으)니까; ஒரு செயலுக்குப் பிறகு என்பதற்கு -(으)ㄴ 후에."
+            },
+            {
+              "korean": "증상 관련 어휘 2 · 의약품 및 치료법",
+              "sourceEnglish": "Symptoms 2 · Medications and Treatments",
+              "learnerTamil": "அறிகுறிகள் 2 · மருந்துகள் மற்றும் சிகிச்சைகள்"
+            },
+            {
+              "korean": "의약품 구입",
+              "sourceEnglish": "Purchasing Medications",
+              "learnerTamil": "மருந்துகள் வாங்குதல்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 260,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "약에 대해 물어볼 수 있다.",
+              "sourceEnglish": "Can ask about medicine.",
+              "learnerTamil": "மருந்தைப் பற்றிக் கேட்க முடியும்."
+            },
+            {
+              "korean": "약 구매를 위하여 증상에 대해 말할 수 있다.",
+              "sourceEnglish": "Can describe symptoms in order to purchase medicine.",
+              "learnerTamil": "மருந்து வாங்குவதற்காக அறிகுறிகளை விவரிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 261,
+      "title": {
+        "korean": "어휘 1 · 증상 관련 어휘 2",
+        "sourceEnglish": "VOCABULARY · Symptoms 2",
+        "learnerTamil": "சொற்களஞ்சியம் · அறிகுறிகள் 2"
+      },
+      "image": "/images/chapter-22/source-pages/page-261.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "symptom-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "증상 관련 어휘 2",
+            "sourceEnglish": "Symptoms 2",
+            "learnerTamil": "அறிகுறிகள் 2"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 261,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch22-v001",
+            "ch22-v002",
+            "ch22-v003",
+            "ch22-v004",
+            "ch22-v005",
+            "ch22-v006",
+            "ch22-v007",
+            "ch22-v008",
+            "ch22-v009",
+            "ch22-v010",
+            "ch22-v011",
+            "ch22-v012"
+          ]
+        },
+        {
+          "id": "pharmacy-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 261,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch22-v013",
+            "ch22-v014",
+            "ch22-v015",
+            "ch22-v016"
+          ]
+        },
+        {
+          "id": "symptom-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림 대화 연습",
+            "sourceEnglish": "Picture Dialogue Practice",
+            "learnerTamil": "பட உரையாடல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 261,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "symptom-picture-conversations",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-sore-throat",
+                  "prompt": {
+                    "korean": "[보기] 가: 어떻게 오셨어요? 나: 목이 부었어요.",
+                    "learnerEnglish": "Example: A: What brings you here? B: My throat is swollen.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: எதற்காக வந்தீர்கள்? ஆ: என் தொண்டை வீங்கியிருக்கிறது."
+                  }
+                },
+                {
+                  "id": "symptom-runny-nose",
+                  "prompt": {
+                    "korean": "(1) 가: 어디가 아파요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: What is wrong? B: ____________________.",
+                    "learnerTamil": "(1) அ: என்ன உடல்நலப் பிரச்சினை? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "symptom-diarrhea",
+                  "prompt": {
+                    "korean": "(2) 가: 어떻게 오셨어요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: What brings you here? B: ____________________.",
+                    "learnerTamil": "(2) அ: எதற்காக வந்தீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "symptom-fever",
+                  "prompt": {
+                    "korean": "(3) 가: 어디가 아파요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: What is wrong? B: ____________________.",
+                    "learnerTamil": "(3) அ: என்ன உடல்நலப் பிரச்சினை? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "symptom-indigestion",
+                  "prompt": {
+                    "korean": "(4) 가: 어디가 아파요? 나: ____________________.",
+                    "learnerEnglish": "(4) A: What is wrong? B: ____________________.",
+                    "learnerTamil": "(4) அ: என்ன உடல்நலப் பிரச்சினை? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "symptom-cough",
+                  "prompt": {
+                    "korean": "(5) 가: 어디가 아파요? 나: ____________________.",
+                    "learnerEnglish": "(5) A: What is wrong? B: ____________________.",
+                    "learnerTamil": "(5) அ: என்ன உடல்நலப் பிரச்சினை? ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The source picture prompts and blanks are preserved; no sample responses have been added.",
+              "illustration": {
+                "src": "/images/chapter-22/practice/symptom-picture-dialogues.webp",
+                "alt": "The five unanswered symptom picture-dialogue prompts printed on page 261.",
+                "width": 1199,
+                "height": 736
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 262,
+      "title": {
+        "korean": "문법 1 · -(으)니까",
+        "sourceEnglish": "GRAMMAR · -(으)니까",
+        "learnerTamil": "இலக்கணம் · -(으)니까"
+      },
+      "image": "/images/chapter-22/source-pages/page-262.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "reason-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)니까",
+            "sourceEnglish": "Reason or basis",
+            "learnerTamil": "காரணம் அல்லது அடிப்படை"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 262,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)니까’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 이유나 판단의 근거가 됨을 나타낸다.",
+              "sourceEnglish": "“-(으)니까” is attached to verbs and adjectives to show that the preceding content is the reason or basis for the following content.",
+              "learnerTamil": "முன் வரும் செயல் அல்லது நிலை, பின் வரும் கூற்றுக்கான காரணம் அல்லது அடிப்படை என்பதை “-(으)니까” குறிக்கிறது."
+            },
+            {
+              "korean": "받침 O: -으니까 · 먹다 → 먹으니까 / 받침 X, 받침 ㄹ: -니까 · 가다 → 가니까 · 만들다 → 만드니까",
+              "learnerTamil": "இறுதி மெய் இருந்தால் -으니까: 먹다 → 먹으니까. இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -니까: 가다 → 가니까; 만들다 → 만드니까."
+            },
+            {
+              "korean": "‘-아서/어서’의 뒤 절에는 명령문과 청유문이 올 수 없는 반면, ‘-(으)니까’의 뒤 절에는 문장 종결이 가능하다.",
+              "sourceEnglish": "“-아서/어서” cannot be followed by an imperative or a request, whereas “-(으)니까” can.",
+              "learnerTamil": "“-아서/어서”க்குப் பின் கட்டளை அல்லது சேர்ந்து செய்ய அழைக்கும் வாக்கியம் வராது; “-(으)니까”க்குப் பின் வரலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "그 옷을 입으니까 멋있어요.",
+              "learnerEnglish": "You look good in those clothes.",
+              "learnerTamil": "அந்த உடையை அணிந்தால் அழகாக இருக்கிறீர்கள்."
+            },
+            {
+              "korean": "열이 많이 나니까 기숙사에서 쉬세요.",
+              "learnerEnglish": "You have a high fever, so rest in the dormitory.",
+              "learnerTamil": "காய்ச்சல் அதிகமாக இருப்பதால் தங்குமிடத்தில் ஓய்வெடுங்கள்."
+            },
+            {
+              "korean": "오늘은 피곤하니까 내일 만날까요?",
+              "learnerEnglish": "I am tired today, so shall we meet tomorrow?",
+              "learnerTamil": "இன்று சோர்வாக இருப்பதால் நாளை சந்திக்கலாமா?"
+            },
+            {
+              "korean": "감기약은 편의점에서도 파니까 편의점에 가 보세요.",
+              "learnerEnglish": "Cold medicine is sold at convenience stores too, so try going to one.",
+              "learnerTamil": "சளி மருந்தும் வசதிக் கடைகளில் கிடைப்பதால் ஒரு கடைக்குச் சென்று பாருங்கள்."
+            },
+            {
+              "korean": "배가 아파서 약을 먹었어요.",
+              "learnerEnglish": "My stomach hurt, so I took some medicine.",
+              "learnerTamil": "வயிறு வலித்ததால் மருந்து எடுத்துக்கொண்டேன்."
+            }
+          ]
+        },
+        {
+          "id": "reason-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "이유 표현 연습",
+            "sourceEnglish": "Reason-form Practice",
+            "learnerTamil": "காரண வடிவப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 262,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reason-word-bank-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொற்களைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-fever-reason",
+                  "prompt": {
+                    "korean": "[보기] 열이 나니까 병원에 가 보세요.",
+                    "learnerEnglish": "Example: You have a fever, so go to the hospital.",
+                    "learnerTamil": "எடுத்துக்காட்டு: காய்ச்சல் இருப்பதால் மருத்துவமனைக்குச் செல்லுங்கள்."
+                  }
+                },
+                {
+                  "id": "reason-cold-food",
+                  "prompt": {
+                    "korean": "(1) ____________________ 차가운 음식은 드시지 마세요.",
+                    "learnerEnglish": "(1) ____________________, please do not eat cold food.",
+                    "learnerTamil": "(1) ____________________, குளிர்ந்த உணவைச் சாப்பிடாதீர்கள்."
+                  }
+                },
+                {
+                  "id": "reason-air-conditioner",
+                  "prompt": {
+                    "korean": "(2) 사무실이 ____________________ 에어컨을 켤까요?",
+                    "learnerEnglish": "(2) The office is ____________________. Shall I turn on the air conditioner?",
+                    "learnerTamil": "(2) அலுவலகம் ____________________. குளிரூட்டியை இயக்கலாமா?"
+                  }
+                },
+                {
+                  "id": "reason-price",
+                  "prompt": {
+                    "korean": "(3) 이 가게는 물건 값이 ____________________ 다른 가게에서 살까요?",
+                    "learnerEnglish": "(3) Things in this shop are ____________________. Shall we buy them at another shop?",
+                    "learnerTamil": "(3) இந்தக் கடையில் பொருட்களின் விலை ____________________. வேறொரு கடையில் வாங்கலாமா?"
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "덥다",
+                  "learnerEnglish": "to be hot",
+                  "learnerTamil": "சூடாக இருக்க"
+                },
+                {
+                  "korean": "비싸다",
+                  "learnerEnglish": "to be expensive",
+                  "learnerTamil": "விலையுயர்ந்ததாக இருக்க"
+                },
+                {
+                  "korean": "열이 나다",
+                  "learnerEnglish": "to have a fever",
+                  "learnerTamil": "காய்ச்சல் இருக்க"
+                },
+                {
+                  "korean": "설사를 하다",
+                  "learnerEnglish": "to have diarrhea",
+                  "learnerTamil": "வயிற்றுப்போக்கு ஏற்பட"
+                }
+              ]
+            },
+            {
+              "id": "reason-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-emergency-medicine",
+                  "prompt": {
+                    "korean": "[보기] 가: 머리가 너무 아파요. 나: 그래요? 사무실에 비상약이 있으니까 먹고 좀 쉬세요.",
+                    "learnerEnglish": "Example: A: My head hurts a lot. B: Is that so? There is emergency medicine in the office, so take it and rest for a while.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: தலை மிகவும் வலிக்கிறது. ஆ: அப்படியா? அலுவலகத்தில் அவசரகால மருந்து இருப்பதால் அதை எடுத்துக்கொண்டு சிறிது ஓய்வெடுங்கள்."
+                  }
+                },
+                {
+                  "id": "reason-walking",
+                  "prompt": {
+                    "korean": "(1) 가: 다린투 씨, 괜찮아요? 나: 많이 걸어서 ____________________ 여기에서 잠시 쉴까요?",
+                    "learnerEnglish": "(1) A: Darintu, are you okay? B: I walked a lot, so ____________________. Shall we rest here for a moment?",
+                    "learnerTamil": "(1) அ: தரிந்து, நலமாக இருக்கிறீர்களா? ஆ: அதிகமாக நடந்ததால் ____________________. இங்கே சிறிது ஓய்வெடுக்கலாமா?"
+                  }
+                },
+                {
+                  "id": "reason-mask",
+                  "prompt": {
+                    "korean": "(2) 가: ____________________ 이 마스크를 쓰세요. 나: 네, 고맙습니다.",
+                    "learnerEnglish": "(2) A: ____________________, please wear this mask. B: Yes, thank you.",
+                    "learnerTamil": "(2) அ: ____________________, இந்த முகக்கவசத்தை அணியுங்கள். ஆ: ஆம், நன்றி."
+                  }
+                },
+                {
+                  "id": "reason-heavy-box",
+                  "prompt": {
+                    "korean": "(3) 가: 칼로 씨, 이거 사무실로 옮길까요? 나: 네. ____________________ 조심하세요.",
+                    "learnerEnglish": "(3) A: Kallo, shall I move this to the office? B: Yes. ____________________, be careful.",
+                    "learnerTamil": "(3) அ: காலோ, இதை அலுவலகத்திற்கு எடுத்துச் செல்லலாமா? ஆ: ஆம். ____________________, கவனமாக இருங்கள்."
+                  }
+                }
+              ],
+              "note": "The source dialogue blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-22/practice/reason-picture-dialogues.webp",
+                "alt": "The unanswered reason-form picture-dialogue prompts printed on page 262.",
+                "width": 1165,
+                "height": 806
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 263,
+      "title": {
+        "korean": "대화 1 · 약국에서 약 사기",
+        "sourceEnglish": "CONVERSATION · Buying Medicine at a Pharmacy",
+        "learnerTamil": "உரையாடல் · மருந்தகத்தில் மருந்து வாங்குதல்"
+      },
+      "image": "/images/chapter-22/source-pages/page-263.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "pharmacy-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1 · 약사와 민민아웅",
+            "sourceEnglish": "Dialogue 1 · The Pharmacist and Min Min Aung",
+            "learnerTamil": "உரையாடல் 1 · மருந்தாளரும் மின் மின் ஆங்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 263,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-22/conversation/medicine-counter.webp",
+            "alt": "A pharmacist hands medicine to a customer at a pharmacy counter, cropped from the supplied page 263 photograph.",
+            "width": 562,
+            "height": 493
+          },
+          "dialogue": [
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "민민아웅 씨, 약 나왔습니다. 이건 기침약이고 이건 콧물약이에요. 하루에 세 번, 식사하고 드세요.",
+                  "sourceEnglish": "Min Min Aung, your medication is ready. This is for your cough, and this is for your runny nose. Take it three times a day after meals.",
+                  "learnerTamil": "மின் மின் ஆங், உங்கள் மருந்து தயாராகிவிட்டது. இது இருமலுக்கான மருந்து; இது மூக்கில் நீர் வடிவதற்கான மருந்து. தினமும் மூன்று முறை, உணவுக்குப் பிறகு எடுத்துக்கொள்ளுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "이 약을 먹으면 졸려요?",
+                  "sourceEnglish": "Does this medicine make me drowsy?",
+                  "learnerTamil": "இந்த மருந்தை எடுத்தால் தூக்கம் வருமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "네, 졸리니까 운전하지 마세요.",
+                  "sourceEnglish": "Yes, it makes you drowsy, so do not drive.",
+                  "learnerTamil": "ஆம், தூக்கம் வருவதால் வாகனம் ஓட்டாதீர்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "알겠습니다. 그런데 이 노란색 약은 뭐예요?",
+                  "sourceEnglish": "I understand. By the way, what is this yellow pill?",
+                  "learnerTamil": "புரிந்தது. அப்படியென்றால் இந்த மஞ்சள் நிற மருந்து என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "아, 이 약은 열이 날 때 먹는 거예요. 열이 많이 나면 드세요. 그리고 물을 많이 마시면 좋아요.",
+                  "sourceEnglish": "Oh, this medicine is for when you get a fever. Take it if you have a high fever. And drink plenty of water.",
+                  "learnerTamil": "ஆ, காய்ச்சல் வரும்போது எடுத்துக்கொள்ளும் மருந்து இது. காய்ச்சல் அதிகமாக இருந்தால் எடுத்துக்கொள்ளுங்கள். மேலும் நிறைய தண்ணீர் குடிப்பது நல்லது."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "pharmacy-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "medicine-taking-time",
+                  "prompt": {
+                    "korean": "민민아웅 씨는 언제 약을 먹어야 돼요?",
+                    "sourceEnglish": "When should Min Min Aung take the medicine?",
+                    "learnerTamil": "மின் மின் ஆங் எப்போது மருந்தை எடுத்துக்கொள்ள வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "drowsy-driving-reason",
+                  "prompt": {
+                    "korean": "왜 약을 먹고 운전을 하면 안 돼요?",
+                    "sourceEnglish": "Why should he not drive after taking the medicine?",
+                    "learnerTamil": "மருந்தை எடுத்த பிறகு அவர் ஏன் வாகனம் ஓட்டக்கூடாது?"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pharmacy-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-drowsy-medicine",
+                  "prompt": {
+                    "korean": "가: 약 나왔습니다. 이 약은 먹으면 졸리니까 운전하지 마세요. 나: 네, 알겠습니다. 그런데 이 파란색 약은 뭐예요? 가: 머리가 아플 때 먹는 거예요.",
+                    "learnerEnglish": "A: Your medicine is ready. This medicine makes you drowsy, so do not drive. B: I understand. By the way, what is this blue pill? A: It is for when you have a headache.",
+                    "learnerTamil": "அ: உங்கள் மருந்து தயாராகிவிட்டது. இதை எடுத்தால் தூக்கம் வரும் என்பதால் வாகனம் ஓட்டாதீர்கள். ஆ: சரி, புரிந்தது. இந்த நீல நிற மருந்து என்ன? அ: தலைவலி இருக்கும்போது எடுத்துக்கொள்ளும் மருந்து."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "먹으면 졸리다 · 운전하지 말다 · 머리가 아프다",
+                  "learnerEnglish": "makes you drowsy when taken · do not drive · have a headache",
+                  "learnerTamil": "எடுத்தால் தூக்கம் வரும் · வாகனம் ஓட்ட வேண்டாம் · தலைவலி இருக்க"
+                },
+                {
+                  "korean": "잘 상하다 · 냉장고에 보관하다 · 배가 아프다",
+                  "learnerEnglish": "spoils easily · store in the refrigerator · have a stomachache",
+                  "learnerTamil": "எளிதில் கெடும் · குளிர்சாதனப் பெட்டியில் வைக்க · வயிற்று வலி இருக்க"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-22/practice/pharmacy-speaking-practice.webp",
+                "alt": "The pharmacist and customer illustration printed with the page 263 speaking practice.",
+                "width": 337,
+                "height": 304
+              }
+            }
+          ],
+          "audio": {
+            "track": 133,
+            "status": "unavailable",
+            "note": "Track 133 is printed on page 263, but no playable recording was supplied."
+          }
+        },
+        {
+          "id": "pharmacy-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · 겹받침",
+            "sourceEnglish": "Pronunciation · Compound Final Consonants",
+            "learnerTamil": "உச்சரிப்பு · கூட்டிறுதி மெய்கள்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 263,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄼ, ㄵ, ㅄ, ㄳ’는 어말이나 자음 앞에서 앞 자음만 발음된다.",
+              "sourceEnglish": "When “ㄼ, ㄵ, ㅄ, ㄳ” are at the end of a word or before another consonant, only the first consonant is pronounced.",
+              "learnerTamil": "“ㄼ, ㄵ, ㅄ, ㄳ” ஆகியவை சொல்லின் இறுதியில் அல்லது மற்றொரு மெய்க்கு முன் வரும்போது, முதல் மெய் மட்டுமே உச்சரிக்கப்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 여덟, 값, 넋",
+              "learnerTamil": "(1) 여덟, 값, 넋 ஆகியவற்றை உச்சரித்துப் பாருங்கள்."
+            },
+            {
+              "korean": "(2) 넓다, 얹다, 앉다",
+              "learnerTamil": "(2) 넓다, 얹다, 앉다 ஆகியவற்றை உச்சரித்துப் பாருங்கள்."
+            }
+          ],
+          "audio": {
+            "track": 134,
+            "status": "unavailable",
+            "note": "Track 134 is printed for the pronunciation section, but no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 264,
+      "title": {
+        "korean": "어휘 2 · 의약품 및 치료법",
+        "sourceEnglish": "VOCABULARY · Medications and Treatments",
+        "learnerTamil": "சொற்களஞ்சியம் · மருந்துகள் மற்றும் சிகிச்சைகள்"
+      },
+      "image": "/images/chapter-22/source-pages/page-264.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "medication-and-treatment-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "의약품 및 치료법",
+            "sourceEnglish": "Medications and Treatments",
+            "learnerTamil": "மருந்துகள் மற்றும் சிகிச்சைகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 264,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch22-v017",
+            "ch22-v018",
+            "ch22-v019",
+            "ch22-v020",
+            "ch22-v021",
+            "ch22-v022",
+            "ch22-v023",
+            "ch22-v024",
+            "ch22-v025",
+            "ch22-v026",
+            "ch22-v027",
+            "ch22-v028",
+            "ch22-v029",
+            "ch22-v030",
+            "ch22-v031",
+            "ch22-v032"
+          ],
+          "illustration": {
+            "src": "/images/chapter-22/treatments/first-aid-kit.webp",
+            "alt": "The source first-aid kit illustration with eight labeled medicines and treatment items from page 264.",
+            "width": 1233,
+            "height": 603
+          }
+        },
+        {
+          "id": "medication-action-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "치료 표현 연습",
+            "sourceEnglish": "Treatment Expression Practice",
+            "learnerTamil": "சிகிச்சைச் சொற்றொடர் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 264,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "treatment-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-bandage",
+                  "prompt": {
+                    "korean": "[보기] 손목이 아파서 붕대를 감았어요.",
+                    "learnerEnglish": "Example: My wrist hurt, so I wrapped it with a bandage.",
+                    "learnerTamil": "எடுத்துக்காட்டு: மணிக்கட்டு வலித்ததால் கட்டுப் போட்டேன்."
+                  }
+                },
+                {
+                  "id": "treatment-cut-finger",
+                  "prompt": {
+                    "korean": "(1) 손가락이 베여서 ____________________.",
+                    "learnerEnglish": "(1) I cut my finger, so ____________________.",
+                    "learnerTamil": "(1) விரலில் வெட்டுக் காயம் ஏற்பட்டதால் ____________________."
+                  }
+                },
+                {
+                  "id": "treatment-back-pain",
+                  "prompt": {
+                    "korean": "(2) 허리가 아파서 ____________________.",
+                    "learnerEnglish": "(2) My lower back hurts, so ____________________.",
+                    "learnerTamil": "(2) இடுப்பு வலிப்பதால் ____________________."
+                  }
+                },
+                {
+                  "id": "treatment-indigestion",
+                  "prompt": {
+                    "korean": "(3) 소화가 안 돼서 ____________________.",
+                    "learnerEnglish": "(3) I have indigestion, so ____________________.",
+                    "learnerTamil": "(3) செரிமானம் சரியாக இல்லாததால் ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "파스를 붙이다",
+                  "learnerEnglish": "to apply a pain relief patch",
+                  "learnerTamil": "வலி நிவாரணப் பிளாஸ்டர் ஒட்ட"
+                },
+                {
+                  "korean": "붕대를 감다",
+                  "learnerEnglish": "to wrap a bandage",
+                  "learnerTamil": "கட்டுப் போட"
+                },
+                {
+                  "korean": "약을 먹다",
+                  "learnerEnglish": "to take medicine",
+                  "learnerTamil": "மருந்து உட்கொள்ள"
+                },
+                {
+                  "korean": "밴드를 붙이다",
+                  "learnerEnglish": "to apply a band-aid",
+                  "learnerTamil": "ஒட்டுப்பட்டை ஒட்ட"
+                }
+              ],
+              "note": "The source exercise blanks remain unanswered; the printed example and word bank are retained.",
+              "illustration": {
+                "src": "/images/chapter-22/practice/medication-practice.webp",
+                "alt": "The three unanswered treatment-picture sentences and word bank printed on page 264.",
+                "width": 1220,
+                "height": 587
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 265,
+      "title": {
+        "korean": "문법 2 · -(으)ㄴ 후에",
+        "sourceEnglish": "GRAMMAR · -(으)ㄴ 후에",
+        "learnerTamil": "இலக்கணம் · -(으)ㄴ 후에"
+      },
+      "image": "/images/chapter-22/source-pages/page-265.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "after-action-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄴ 후에",
+            "sourceEnglish": "After completing an action",
+            "learnerTamil": "ஒரு செயலை முடித்த பிறகு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 265,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄴ 후에’는 동사에 붙어 앞의 일이 끝난 다음에 뒤의 일이 일어남을 나타낸다.",
+              "sourceEnglish": "“-(으)ㄴ 후에” attaches to a verb to show that the following action happens after the action preceding it is completed.",
+              "learnerTamil": "முன் வரும் செயல் முடிந்த பிறகு அடுத்த செயல் நடைபெறுவதை “-(으)ㄴ 후에” குறிக்கிறது."
+            },
+            {
+              "korean": "받침 O: -은 후에 · 읽다 → 읽은 후에 / 받침 X, 받침 ㄹ: -ㄴ 후에 · 보다 → 본 후에 · 놀다 → 논 후에",
+              "learnerTamil": "இறுதி மெய் இருந்தால் -은 후에: 읽다 → 읽은 후에. இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 후에: 보다 → 본 후에; 놀다 → 논 후에."
+            },
+            {
+              "korean": "명사와 함께 사용할 때는 ‘명사 후에’의 구성으로 사용한다. 일반적으로는 행위의 순서를 나타내지만 시간을 나타내는 명사와 함께 사용하면 시점을 나타낸다.",
+              "sourceEnglish": "When used with nouns, it is structured as “noun 후에”. It generally shows the sequence of actions, but with a noun that expresses time it indicates a point in time.",
+              "learnerTamil": "பெயர்ச்சொல்லுடன் “பெயர்ச்சொல் 후에” என்ற அமைப்பைப் பயன்படுத்தலாம். இது பொதுவாக செயல்களின் வரிசையைக் குறிக்கும்; நேரத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் வந்தால் குறிப்பிட்ட நேரத்தைக் குறிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "이 약은 밥을 먹은 후에 드세요.",
+              "learnerEnglish": "Take this medicine after eating.",
+              "learnerTamil": "இந்த மருந்தை உணவு சாப்பிட்ட பிறகு எடுத்துக்கொள்ளுங்கள்."
+            },
+            {
+              "korean": "저는 매일 샤워한 후에 잠을 자요.",
+              "learnerEnglish": "I go to sleep after taking a shower every day.",
+              "learnerTamil": "நான் தினமும் குளித்த பிறகு தூங்குகிறேன்."
+            },
+            {
+              "korean": "불고기는 고기와 채소를 썬 후에 양념을 넣고 볶아요.",
+              "learnerEnglish": "For bulgogi, after slicing the meat and vegetables, add seasoning and stir-fry them.",
+              "learnerTamil": "புல்கோகி செய்ய, இறைச்சி மற்றும் காய்கறிகளை நறுக்கிய பிறகு மசாலா சேர்த்துப் வதக்குங்கள்."
+            },
+            {
+              "korean": "식사 후에 회의를 시작할 거예요.",
+              "learnerEnglish": "We will start the meeting after the meal.",
+              "learnerTamil": "உணவுக்குப் பிறகு கூட்டத்தைத் தொடங்குவோம்."
+            },
+            {
+              "korean": "한 시간 후에 전화할게요.",
+              "learnerEnglish": "I will call you in an hour.",
+              "learnerTamil": "ஒரு மணி நேரம் கழித்து தொலைபேசி செய்கிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "after-action-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "순서 표현 연습",
+            "sourceEnglish": "Sequence-form Practice",
+            "learnerTamil": "செயல் வரிசை வடிவப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 265,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "after-action-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-exercise-meal",
+                  "prompt": {
+                    "korean": "[보기] 운동을 하다 → 밥을 먹다: 운동을 한 후에 밥을 먹어요.",
+                    "learnerEnglish": "Example: exercise → eat: I eat after exercising.",
+                    "learnerTamil": "எடுத்துக்காட்டு: உடற்பயிற்சி செய்தல் → உணவு சாப்பிடுதல்: உடற்பயிற்சி செய்த பிறகு சாப்பிடுகிறேன்."
+                  }
+                },
+                {
+                  "id": "after-work-shopping",
+                  "prompt": {
+                    "korean": "(1) 퇴근을 하다 → 장을 보다: ____________________ 장을 볼 거예요.",
+                    "learnerEnglish": "(1) finish work → go grocery shopping: ____________________ I will go shopping.",
+                    "learnerTamil": "(1) வேலை முடித்தல் → மளிகைப் பொருட்கள் வாங்குதல்: ____________________ நான் கடைக்குச் செல்வேன்."
+                  }
+                },
+                {
+                  "id": "after-compress-patch",
+                  "prompt": {
+                    "korean": "(2) 찜질을 하다 → 파스를 붙이다: ____________________ 파스를 붙여요.",
+                    "learnerEnglish": "(2) apply a heat compress → apply a pain relief patch: ____________________ I apply the patch.",
+                    "learnerTamil": "(2) சூடான ஒத்தடம் கொடுத்தல் → வலி நிவாரணப் பிளாஸ்டர் ஒட்டுதல்: ____________________ பிளாஸ்டரை ஒட்டுகிறேன்."
+                  }
+                },
+                {
+                  "id": "after-spray-bandage",
+                  "prompt": {
+                    "korean": "(3) 약을 뿌리다 → 붕대를 감다: ____________________ 붕대를 감아요.",
+                    "learnerEnglish": "(3) spray medicine → wrap a bandage: ____________________ I wrap a bandage.",
+                    "learnerTamil": "(3) மருந்தைத் தெளித்தல் → கட்டுப் போடுதல்: ____________________ கட்டுப் போடுகிறேன்."
+                  }
+                },
+                {
+                  "id": "after-disinfect-ointment",
+                  "prompt": {
+                    "korean": "(4) 소독을 하다 → 연고를 바르다: ____________________ 연고를 바르려고 해요.",
+                    "learnerEnglish": "(4) disinfect → apply ointment: ____________________ I plan to apply ointment.",
+                    "learnerTamil": "(4) கிருமிநாசினி பயன்படுத்துதல் → களிம்பு தடவுதல்: ____________________ களிம்பு தடவப் போகிறேன்."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "after-action-picture-sequence",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-hospital-sequence",
+                  "prompt": {
+                    "korean": "감기에 걸렸어요. 그래서 병원에서 [보기] 접수를 한 후에 진료를 받았어요.",
+                    "learnerEnglish": "Example: I caught a cold. So at the hospital, I registered first and then received a consultation.",
+                    "learnerTamil": "எடுத்துக்காட்டு: எனக்குச் சளி பிடித்தது. அதனால் மருத்துவமனையில் முதலில் பதிவு செய்து, அதன் பிறகு மருத்துவ ஆலோசனை பெற்றேன்."
+                  }
+                },
+                {
+                  "id": "after-consultation",
+                  "prompt": {
+                    "korean": "(1) 진료를 ____________________.",
+                    "learnerEnglish": "(1) After the consultation, ____________________.",
+                    "learnerTamil": "(1) மருத்துவ ஆலோசனைக்குப் பிறகு ____________________."
+                  }
+                },
+                {
+                  "id": "after-prescription",
+                  "prompt": {
+                    "korean": "(2) 약을 ____________________.",
+                    "learnerEnglish": "(2) After the prescription/medicine step, ____________________.",
+                    "learnerTamil": "(2) மருந்து தொடர்பான செயலுக்குப் பிறகு ____________________."
+                  }
+                },
+                {
+                  "id": "after-meal-medicine",
+                  "prompt": {
+                    "korean": "(3) 밥을 ____________________.",
+                    "learnerEnglish": "(3) After eating, ____________________.",
+                    "learnerTamil": "(3) உணவு சாப்பிட்ட பிறகு ____________________."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 266,
+      "title": {
+        "korean": "대화 2 · 증상과 소화제",
+        "sourceEnglish": "CONVERSATION · Symptoms and Digestive Medicine",
+        "learnerTamil": "உரையாடல் · அறிகுறிகளும் செரிமான மருந்தும்"
+      },
+      "image": "/images/chapter-22/source-pages/page-266.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "digestive-medicine-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2 · 약국에서 상담하기",
+            "sourceEnglish": "Dialogue 2 · Asking for Help at a Pharmacy",
+            "learnerTamil": "உரையாடல் 2 · மருந்தகத்தில் ஆலோசனை"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 266,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-22/conversation/digestive-medicine-dialogue.webp",
+            "alt": "A pharmacist speaks with a customer about digestive medicine, cropped from the supplied page 266 photograph.",
+            "width": 562,
+            "height": 512
+          },
+          "dialogue": [
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "어서 오세요. 어떻게 오셨어요?",
+                  "sourceEnglish": "Welcome. What brings you here?",
+                  "learnerTamil": "வரவேற்கிறோம். எதற்காக வந்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "딜로바",
+              "speakerEnglish": "Dilova",
+              "lines": [
+                {
+                  "korean": "어지럽고 소화가 잘 안 돼요.",
+                  "sourceEnglish": "I've been feeling dizzy and I have indigestion.",
+                  "learnerTamil": "எனக்குத் தலைச்சுற்றுகிறது; செரிமானமும் சரியாக இல்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "병원에는 가셨어요?",
+                  "sourceEnglish": "Have you been to the hospital?",
+                  "learnerTamil": "மருத்துவமனைக்குச் சென்றீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "딜로바",
+              "speakerEnglish": "Dilova",
+              "lines": [
+                {
+                  "korean": "아니요, 안 갔어요.",
+                  "sourceEnglish": "No, I haven't.",
+                  "learnerTamil": "இல்லை, செல்லவில்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "약사",
+              "speakerEnglish": "Pharmacist",
+              "lines": [
+                {
+                  "korean": "그럼 이 소화제를 드셔 보세요. 약을 드신 후에 따뜻한 차를 많이 드세요. 그래도 계속 아프면 병원에 가 보세요.",
+                  "sourceEnglish": "Then try this digestive medicine. After taking the medicine, drink plenty of warm tea. If you still feel sick, please visit a hospital.",
+                  "learnerTamil": "அப்படியானால் இந்தச் செரிமான மருந்தை எடுத்துப் பாருங்கள். மருந்தை எடுத்த பிறகு வெதுவெதுப்பான தேநீரை நிறையக் குடியுங்கள். தொடர்ந்து உடல்நலம் சரியில்லையெனில் மருத்துவமனைக்குச் செல்லுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "딜로바",
+              "speakerEnglish": "Dilova",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다. 고맙습니다.",
+                  "sourceEnglish": "Okay, thank you very much.",
+                  "learnerTamil": "சரி, புரிந்தது. மிக்க நன்றி."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "digestive-medicine-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "dilova-destination",
+                  "prompt": {
+                    "korean": "딜로바 씨는 어디에 갔어요?",
+                    "sourceEnglish": "Where did Dilova go?",
+                    "learnerTamil": "திலோபா எங்கே சென்றார்?"
+                  }
+                },
+                {
+                  "id": "dilova-medicine",
+                  "prompt": {
+                    "korean": "딜로바 씨는 무슨 약을 샀어요?",
+                    "sourceEnglish": "What medicine did Dilova buy?",
+                    "learnerTamil": "திலோபா என்ன மருந்து வாங்கினார்?"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pharmacy-treatment-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "example-cut-leg-ointment",
+                  "prompt": {
+                    "korean": "가: 어서 오세요. 어떻게 오셨어요? 나: 다리를 다쳐서 피가 나요. 가: 그럼 이 연고를 바른 후에 밴드를 붙이세요.",
+                    "learnerEnglish": "A: Welcome. What brings you here? B: I hurt my leg and it is bleeding. A: Then apply this ointment and put on a band-aid afterward.",
+                    "learnerTamil": "அ: வரவேற்கிறோம். எதற்காக வந்தீர்கள்? ஆ: காலில் காயம் ஏற்பட்டு இரத்தம் வருகிறது. அ: அப்படியானால் இந்தக் களிம்பைத் தடவிய பிறகு ஒட்டுப்பட்டையை ஒட்டுங்கள்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "다리를 다쳐서 피가 나다 · 이 연고를 바르다 · 밴드를 붙이다",
+                  "learnerEnglish": "injure a leg and bleed · apply this ointment · apply a band-aid",
+                  "learnerTamil": "காலில் காயம் ஏற்பட்டு இரத்தம் வர · இந்தக் களிம்பு தடவ · ஒட்டுப்பட்டை ஒட்ட"
+                },
+                {
+                  "korean": "허리를 다쳐서 아프다 · 찜질을 하다 · 이 파스를 붙이다",
+                  "learnerEnglish": "injure the lower back and feel pain · apply a heat compress · apply this pain relief patch",
+                  "learnerTamil": "இடுப்பில் காயம் ஏற்பட்டு வலிக்க · சூடான ஒத்தடம் கொடுக்க · இந்த வலி நிவாரணப் பிளாஸ்டர் ஒட்ட"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-22/practice/pharmacy-treatment-practice.webp",
+                "alt": "The pharmacy treatment speaking-practice illustration printed on page 266.",
+                "width": 338,
+                "height": 335
+              }
+            }
+          ],
+          "audio": {
+            "track": 135,
+            "status": "unavailable",
+            "note": "Track 135 is printed on page 266, but no playable recording was supplied."
+          }
+        },
+        {
+          "id": "pharmacy-useful-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "뭘 도와드릴까요?",
+            "sourceEnglish": "How can I help you?",
+            "learnerTamil": "நான் உங்களுக்கு எவ்வாறு உதவலாம்?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 266,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 어서 오세요. 뭘 도와드릴까요? 나: 소포를 좀 보내고 싶은데요. 어떻게 해야 돼요?",
+              "sourceEnglish": "A: Welcome. How can I help you? B: I'd like to send a package. How do I do it?",
+              "learnerTamil": "அ: வரவேற்கிறோம். நான் உங்களுக்கு எவ்வாறு உதவலாம்? ஆ: ஒரு பொட்டலத்தை அனுப்ப விரும்புகிறேன். அதை எப்படி செய்ய வேண்டும்?"
+            }
+          ],
+          "audio": {
+            "track": 136,
+            "status": "unavailable",
+            "note": "Track 136 is printed for the useful-expression section, but no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 267,
+      "title": {
+        "korean": "문화와 정보 · 의약품 구입",
+        "sourceEnglish": "CULTURE & INFORMATION · Purchasing Medications",
+        "learnerTamil": "கலாசாரமும் தகவலும் · மருந்துகள் வாங்குதல்"
+      },
+      "image": "/images/chapter-22/source-pages/page-267.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "prescription-and-pharmacy-instructions",
+          "kind": "culture",
+          "title": {
+            "korean": "약국에서 약 구입하기",
+            "sourceEnglish": "Purchasing Prescribed Medicine",
+            "learnerTamil": "பரிந்துரைக்கப்பட்ட மருந்துகளை மருந்தகத்தில் வாங்குதல்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 267,
+            "verification": "verified",
+            "note": "Textbook source text; this information is transcribed, not independently verified as current medical guidance."
+          },
+          "illustration": {
+            "src": "/images/chapter-22/culture/prescription-envelope.webp",
+            "alt": "A sample Korean medicine envelope printed in the page 267 culture section.",
+            "width": 360,
+            "height": 290
+          },
+          "paragraphs": [
+            {
+              "korean": "병원에서 처방 받은 약은 약국에서 사야 합니다. 처방전을 가지고 약국에 가면 약사가 처방전에 적힌 약을 조제해 주고 복용 방법을 알려 줍니다. 약사가 주는 약 봉투에는 환자의 이름과 나이, 약의 명칭과 복용법, 주의사항, 그리고 약사와 약국에 대한 정보 등이 적혀 있습니다. 간단한 의약품은 의사의 처방전이 없어도 약국에서 직접 구입할 수 있습니다.",
+              "sourceEnglish": "Medications prescribed at a hospital must be purchased at a pharmacy. When you bring your prescription to the pharmacy, the pharmacist will prepare the medication according to the prescription and explain how to take it. The medication envelope provided by the pharmacist will include the patient’s name and age, the name of the medication, how to take it, precautions, and information about the pharmacist and pharmacy. Over-the-counter medications can be purchased at the pharmacy without a prescription.",
+              "learnerTamil": "மருத்துவமனையில் பரிந்துரைக்கப்பட்ட மருந்துகளை மருந்தகத்தில் வாங்க வேண்டும். மருந்துச் சீட்டுடன் மருந்தகத்திற்குச் சென்றால், மருந்தாளர் அதில் குறிப்பிடப்பட்ட மருந்தைத் தயாரித்து, எவ்வாறு எடுத்துக்கொள்ள வேண்டும் என்பதை விளக்குவார். மருந்தாளர் தரும் மருந்துப் பையில் நோயாளியின் பெயர் மற்றும் வயது, மருந்தின் பெயர், உட்கொள்ளும் முறை, எச்சரிக்கைகள், மருந்தாளர் மற்றும் மருந்தகம் பற்றிய தகவல்கள் இடம்பெறும். எளிய மருந்துகளை மருத்துவரின் மருந்துச் சீட்டின்றியும் மருந்தகத்தில் நேரடியாக வாங்கலாம்."
+            }
+          ]
+        },
+        {
+          "id": "holiday-guardian-pharmacy",
+          "kind": "culture",
+          "title": {
+            "korean": "휴일지킴이약국",
+            "sourceEnglish": "Holiday Guardian Pharmacy",
+            "learnerTamil": "விடுமுறை நாளில் திறந்திருக்கும் மருந்தகம்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 267,
+            "verification": "verified",
+            "note": "The website and service description are reproduced from the textbook and are not independently checked for current availability."
+          },
+          "paragraphs": [
+            {
+              "korean": "약을 사고 싶은데 약국이 문을 닫았으면 어떻게 해야 할까요? 이때는 ‘휴일지킴이약국’ 사이트(https://www.pharm114.or.kr)를 찾아보면 됩니다. 늦은 밤에 문을 여는 약국이나 휴일이나 주말에도 문을 여는 약국을 지역별, 시간대별로 손쉽게 검색할 수 있습니다.",
+              "sourceEnglish": "What should you do if you want to buy medicine, but the pharmacy is closed? You can visit the “Holiday Guardian Pharmacy” website (https://www.pharm114.or.kr). This site allows you to easily search for pharmacies by region and time that are open late at night or during holidays and weekends.",
+              "learnerTamil": "மருந்து வாங்க விரும்பும்போது மருந்தகம் மூடப்பட்டிருந்தால் என்ன செய்வது? “휴일지킴이약국” இணையதளத்தைப் (https://www.pharm114.or.kr) பார்க்கலாம். இரவு நேரத்திலும் விடுமுறை அல்லது வார இறுதியிலும் திறந்திருக்கும் மருந்தகங்களைப் பகுதி மற்றும் நேரத்தின் அடிப்படையில் எளிதாகத் தேடலாம்."
+            }
+          ]
+        },
+        {
+          "id": "convenience-store-medicines",
+          "kind": "culture",
+          "title": {
+            "korean": "안전상비의약품",
+            "sourceEnglish": "Over-the-counter Medications",
+            "learnerTamil": "மருந்துச் சீட்டின்றி விற்கப்படும் மருந்துகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 267,
+            "verification": "verified",
+            "note": "This convenience-store medication list is transcribed from the textbook, not independently verified current policy or medical advice."
+          },
+          "illustration": {
+            "src": "/images/chapter-22/culture/over-the-counter-medicines.webp",
+            "alt": "Over-the-counter medicines pictured in the page 267 culture section.",
+            "width": 360,
+            "height": 274
+          },
+          "paragraphs": [
+            {
+              "korean": "안전상비의약품은 편의점에서도 판매합니다. 편의점에서 판매하는 약은 가벼운 증상에 사용할 수 있는 약으로 의사의 처방전 없이 살 수 있습니다. 편의점에서 살 수 있는 약은 아래와 같습니다.",
+              "sourceEnglish": "Over-the-counter medications are also sold at convenience stores. These medications sold at convenience stores used for minor symptoms can be purchased without a prescription. The available medications are:",
+              "learnerTamil": "சிறிய அறிகுறிகளுக்குப் பயன்படுத்தப்படும் சில மருந்துகள் வசதிக் கடைகளிலும் விற்கப்படுகின்றன; அவற்றை மருத்துவரின் மருந்துச் சீட்டின்றி வாங்கலாம். அங்கு கிடைக்கும் மருந்துகள்:"
+            },
+            {
+              "korean": "해열제 · 열이 날 때 먹는 약",
+              "sourceEnglish": "fever reducer · medicine for fever",
+              "learnerTamil": "காய்ச்சல் குறைக்கும் மருந்து · காய்ச்சல் இருக்கும்போது எடுத்துக்கொள்ளும் மருந்து"
+            },
+            {
+              "korean": "진통제 · 머리나 이 등에 통증이 있을 때 먹는 약",
+              "sourceEnglish": "pain reliever · medicine for headaches, toothaches, etc.",
+              "learnerTamil": "வலி நிவாரணி · தலைவலி, பல் வலி போன்றவை இருக்கும்போது எடுத்துக்கொள்ளும் மருந்து"
+            },
+            {
+              "korean": "감기약 · 감기에 걸렸을 때 먹는 약",
+              "sourceEnglish": "cold medicine · medicine for cold symptoms",
+              "learnerTamil": "சளி மருந்து · சளி பிடித்திருக்கும்போது எடுத்துக்கொள்ளும் மருந்து"
+            },
+            {
+              "korean": "소화제 · 소화가 안 되거나 과식 등으로 배가 아플 때 먹는 약",
+              "sourceEnglish": "digestive medicine · medicine for indigestion or stomachache due to overeating",
+              "learnerTamil": "செரிமான மருந்து · செரிமானம் சரியில்லாதபோது அல்லது அதிகமாகச் சாப்பிட்டு வயிறு வலிக்கும்போது எடுத்துக்கொள்ளும் மருந்து"
+            },
+            {
+              "korean": "지사제 · 설사를 멈추게 하기 위해 먹는 약",
+              "sourceEnglish": "anti-diarrheal · medicine to stop diarrhea",
+              "learnerTamil": "வயிற்றுப்போக்கு தடுப்பு மருந்து · வயிற்றுப்போக்கை நிறுத்த எடுத்துக்கொள்ளும் மருந்து"
+            },
+            {
+              "korean": "파스 · 근육이나 관절이 아플 때 붙이거나 뿌리는 약",
+              "sourceEnglish": "pain relief patch or spray · medicine applied or rubbed on when muscles or joints are in pain",
+              "learnerTamil": "வலி நிவாரணப் பிளாஸ்டர் அல்லது தெளிப்பு மருந்து · தசை அல்லது மூட்டு வலிக்கும்போது ஒட்டவோ தடவவோ செய்யும் மருந்து"
+            }
+          ]
+        },
+        {
+          "id": "pharmacy-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 267,
+            "verification": "verified",
+            "note": "The printed self-assessment checkboxes are unmarked; no assessment has been selected."
+          },
+          "selfAssessmentIds": [
+            "ask-about-medicine",
+            "describe-symptoms-for-medicine",
+            "state-reasons-or-basis"
+          ],
+          "paragraphs": [
+            {
+              "korean": "약에 대해 물어볼 수 있다.",
+              "sourceEnglish": "I can ask about medicine.",
+              "learnerTamil": "மருந்தைப் பற்றிக் கேட்க முடியும்."
+            },
+            {
+              "korean": "약 구매를 위하여 증상에 대해 말할 수 있다.",
+              "sourceEnglish": "I can describe symptoms to purchase medicine.",
+              "learnerTamil": "மருந்து வாங்குவதற்காக அறிகுறிகளை விவரிக்க முடியும்."
+            },
+            {
+              "korean": "이유나 판단의 근거에 대해 말할 수 있다.",
+              "sourceEnglish": "I can state reasons or provide the basis for a judgment.",
+              "learnerTamil": "காரணம் அல்லது தீர்மானத்திற்கான அடிப்படையைச் சொல்ல முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 268,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-22/source-pages/page-268.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "Reading Questions",
+            "learnerTamil": "வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 268,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-question-1",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-underlined-reason-form",
+                  "prompt": {
+                    "korean": "1. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "1. Choose the sentence in which the underlined part is correct.",
+                    "learnerTamil": "1. அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r1-1",
+                      "text": {
+                        "korean": "기숙사에 살니까 편해요.",
+                        "learnerEnglish": "Living in the dormitory is convenient.",
+                        "learnerTamil": "விடுதியில் வசிப்பது வசதியாக உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "r1-2",
+                      "text": {
+                        "korean": "상자가 무거우니까 조심하세요.",
+                        "learnerEnglish": "The box is heavy, so be careful.",
+                        "learnerTamil": "பெட்டி கனமாக இருப்பதால் கவனமாக இருங்கள்."
+                      }
+                    },
+                    {
+                      "id": "r1-3",
+                      "text": {
+                        "korean": "음악을 들으니까 기분이 좋아요.",
+                        "learnerEnglish": "Listening to music makes me feel good.",
+                        "learnerTamil": "இசை கேட்பதால் மனநிலை நன்றாக உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "r1-4",
+                      "text": {
+                        "korean": "제주도가 유명하니까 가 보세요.",
+                        "learnerEnglish": "Jeju Island is famous, so give it a visit.",
+                        "learnerTamil": "ஜெஜு தீவு பிரபலமானது; சென்று பாருங்கள்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-22/reading/underlined-grammar-options.webp",
+                "alt": "The four page 268 sentence choices, with the source underlines preserved.",
+                "width": 1215,
+                "height": 171
+              }
+            },
+            {
+              "id": "reading-question-2",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Choose the most appropriate word for the blank.",
+                "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-fever-medicine",
+                  "prompt": {
+                    "korean": "2. 아침부터 열이 납니다. 그래서 약국에 가서 __________를 샀습니다.",
+                    "learnerEnglish": "2. I have had a fever since this morning. So I went to a pharmacy and bought __________.",
+                    "learnerTamil": "2. காலையிலிருந்து காய்ச்சல் உள்ளது. அதனால் மருந்தகத்திற்குச் சென்று __________ வாங்கினேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "r2-1",
+                      "text": {
+                        "korean": "지사제",
+                        "learnerEnglish": "anti-diarrheal medicine",
+                        "learnerTamil": "வயிற்றுப்போக்கு தடுப்பு மருந்து"
+                      }
+                    },
+                    {
+                      "id": "r2-2",
+                      "text": {
+                        "korean": "소화제",
+                        "learnerEnglish": "digestive medicine",
+                        "learnerTamil": "செரிமான மருந்து"
+                      }
+                    },
+                    {
+                      "id": "r2-3",
+                      "text": {
+                        "korean": "해열제",
+                        "learnerEnglish": "fever reducer",
+                        "learnerTamil": "காய்ச்சல் குறைக்கும் மருந்து"
+                      }
+                    },
+                    {
+                      "id": "r2-4",
+                      "text": {
+                        "korean": "진통제",
+                        "learnerEnglish": "pain reliever",
+                        "learnerTamil": "வலி நிவாரணி"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-question-3",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                "learnerEnglish": "Choose the appropriate expression for the blank and complete the sentence.",
+                "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-upset-stomach",
+                  "prompt": {
+                    "korean": "3. 차가운 음료수를 많이 마셔서 __________. 그래서 집에 있는 약을 먹었습니다. 약을 먹은 후에도 계속 배가 아프면 병원에 가려고 합니다.",
+                    "learnerEnglish": "3. I drank a lot of cold drinks and __________. So I took the medicine I had at home. If my stomach still hurts after taking it, I plan to go to the hospital.",
+                    "learnerTamil": "3. குளிர்ந்த பானங்களை நிறையக் குடித்ததால் __________. அதனால் வீட்டில் இருந்த மருந்தை எடுத்துக்கொண்டேன். மருந்தை எடுத்த பிறகும் வயிறு தொடர்ந்து வலித்தால் மருத்துவமனைக்குச் செல்லப் போகிறேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "r3-1",
+                      "text": {
+                        "korean": "배탈이 났습니다",
+                        "learnerEnglish": "I had an upset stomach.",
+                        "learnerTamil": "வயிற்றுக் கோளாறு ஏற்பட்டது."
+                      }
+                    },
+                    {
+                      "id": "r3-2",
+                      "text": {
+                        "korean": "기침을 했습니다",
+                        "learnerEnglish": "I coughed.",
+                        "learnerTamil": "இருமினேன்."
+                      }
+                    },
+                    {
+                      "id": "r3-3",
+                      "text": {
+                        "korean": "눈병이 났습니다",
+                        "learnerEnglish": "I got an eye infection.",
+                        "learnerTamil": "கண் தொற்று ஏற்பட்டது."
+                      }
+                    },
+                    {
+                      "id": "r3-4",
+                      "text": {
+                        "korean": "다리를 다쳤습니다",
+                        "learnerEnglish": "I injured my leg.",
+                        "learnerTamil": "காலில் காயம் ஏற்பட்டது."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reading-question-4",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "[4–5] Read the text and choose the statement that matches it.",
+                "learnerTamil": "[4–5] கீழே உள்ள உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-prescription-envelope",
+                  "prompt": {
+                    "korean": "4. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "4. Read the text and choose the statement that matches it.",
+                    "learnerTamil": "4. கீழே உள்ள உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r4-1",
+                      "text": {
+                        "korean": "유지호 씨가 약을 샀습니다.",
+                        "learnerEnglish": "Yoo Ji-ho bought the medicine.",
+                        "learnerTamil": "யூ ஜிஹோ மருந்தை வாங்கினார்."
+                      }
+                    },
+                    {
+                      "id": "r4-2",
+                      "text": {
+                        "korean": "아궁 씨는 스물다섯 살입니다.",
+                        "learnerEnglish": "Agung is twenty-five years old.",
+                        "learnerTamil": "அகுங் இருபத்தைந்து வயதுடையவர்."
+                      }
+                    },
+                    {
+                      "id": "r4-3",
+                      "text": {
+                        "korean": "약은 이틀 동안 먹을 수 있습니다.",
+                        "learnerEnglish": "The medicine is enough for two days.",
+                        "learnerTamil": "இந்த மருந்து இரண்டு நாட்களுக்குப் போதுமானது."
+                      }
+                    },
+                    {
+                      "id": "r4-4",
+                      "text": {
+                        "korean": "약을 먹고 30분 후에 밥을 먹어야 합니다.",
+                        "learnerEnglish": "You should eat 30 minutes after taking the medicine.",
+                        "learnerTamil": "மருந்தை எடுத்த 30 நிமிடங்களுக்குப் பிறகு உணவு சாப்பிட வேண்டும்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-22/reading/prescription-reading-question.webp",
+                "alt": "The printed medicine-envelope stimulus for reading question 4 on page 268.",
+                "width": 354,
+                "height": 423
+              }
+            },
+            {
+              "id": "reading-question-5",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "[4–5] Read the text and choose the statement that matches it.",
+                "learnerTamil": "[4–5] கீழே உள்ள உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-holiday-pharmacy",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "5. Read the text and choose the statement that matches it.",
+                    "learnerTamil": "5. கீழே உள்ள உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r5-1",
+                      "text": {
+                        "korean": "편의점에서 진통제를 살 수 있습니다.",
+                        "learnerEnglish": "You can buy pain relievers at a convenience store.",
+                        "learnerTamil": "வசதிக் கடையில் வலி நிவாரணியை வாங்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "r5-2",
+                      "text": {
+                        "korean": "늦은 밤에는 약을 파는 곳이 없습니다.",
+                        "learnerEnglish": "There are no places selling medicine late at night.",
+                        "learnerTamil": "இரவு நேரத்தில் மருந்து விற்கும் இடங்கள் இல்லை."
+                      }
+                    },
+                    {
+                      "id": "r5-3",
+                      "text": {
+                        "korean": "지사제를 사려면 처방전이 있어야 합니다.",
+                        "learnerEnglish": "You need a prescription to buy anti-diarrheal medicine.",
+                        "learnerTamil": "வயிற்றுப்போக்கு தடுப்பு மருந்தை வாங்க மருந்துச் சீட்டு தேவை."
+                      }
+                    },
+                    {
+                      "id": "r5-4",
+                      "text": {
+                        "korean": "‘휴일지킴이약국’은 주말에만 문을 엽니다.",
+                        "learnerEnglish": "The Holiday Guardian Pharmacy is open only on weekends.",
+                        "learnerTamil": "விடுமுறை மருந்தகம் வார இறுதியில் மட்டும் திறந்திருக்கும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "늦은 밤이나 주말에 약을 살 수 있는 약국은 ‘휴일지킴이약국’ 사이트에서 찾을 수 있습니다. 이 사이트에서는 지역별, 시간대별로 문을 여는 약국을 손쉽게 검색할 수 있습니다. 하지만 집 근처에 가까운 ‘휴일지킴이약국’이 없다면 지사제, 진통제 같은 약은 의사의 처방 없이도 편의점에서 살 수 있습니다.",
+                      "learnerEnglish": "Pharmacies where you can buy medicine late at night or on weekends can be found on the Holiday Guardian Pharmacy website. This site makes it easy to search for pharmacies that are open by region and time. However, if there is no Holiday Guardian Pharmacy near your home, medicines such as anti-diarrheal medicine and pain relievers can be bought at convenience stores without a doctor’s prescription.",
+                      "learnerTamil": "இரவு நேரத்திலும் வார இறுதியிலும் மருந்து வாங்கக்கூடிய மருந்தகங்களை “휴일지킴이약국” இணையதளத்தில் காணலாம். இந்த இணையதளத்தில் பகுதி மற்றும் நேரத்தின் அடிப்படையில் திறந்திருக்கும் மருந்தகங்களை எளிதாகத் தேடலாம். வீட்டருகில் அத்தகைய மருந்தகம் இல்லையெனில், வயிற்றுப்போக்கு தடுப்பு மருந்து மற்றும் வலி நிவாரணி போன்றவற்றை மருத்துவரின் மருந்துச் சீட்டின்றி வசதிக் கடையில் வாங்கலாம்."
+                    }
+                  ]
+                }
+              ],
+              "note": "The source provides no reading answer key; all five questions remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 269,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-22/source-pages/page-269.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening-questions",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "Listening Questions",
+            "learnerTamil": "கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 269,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "listening-question-1",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                "learnerTamil": "கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-picture-choice",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "1. Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "1. கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "The four numbered source pictures are shown below.",
+                      "learnerTamil": "எண் குறிக்கப்பட்ட நான்கு மூலப் படங்கள் கீழே காட்டப்பட்டுள்ளன."
+                    }
+                  ]
+                }
+              ],
+              "note": "The four source picture choices are preserved. The printed audio track is unavailable; no choice is marked.",
+              "illustration": {
+                "src": "/images/chapter-22/listening/listening-picture-choices.webp",
+                "alt": "The four numbered source pictures for listening question 1 on page 269.",
+                "width": 1112,
+                "height": 246
+              }
+            },
+            {
+              "id": "listening-question-2",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 물음에 알맞은 답을 고르십시오.",
+                "learnerEnglish": "Listen and choose the appropriate answer.",
+                "learnerTamil": "கேட்டு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-why-man-came",
+                  "prompt": {
+                    "korean": "2. 남자는 왜 여기에 왔습니까?",
+                    "learnerEnglish": "2. Why did the man come here?",
+                    "learnerTamil": "2. அந்த ஆண் ஏன் இங்கு வந்தார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l2-1",
+                      "text": {
+                        "korean": "약을 사려고",
+                        "learnerEnglish": "To buy medicine.",
+                        "learnerTamil": "மருந்து வாங்க."
+                      }
+                    },
+                    {
+                      "id": "l2-2",
+                      "text": {
+                        "korean": "운동을 하려고",
+                        "learnerEnglish": "To exercise.",
+                        "learnerTamil": "உடற்பயிற்சி செய்ய."
+                      }
+                    },
+                    {
+                      "id": "l2-3",
+                      "text": {
+                        "korean": "진료를 받으려고",
+                        "learnerEnglish": "To receive a medical consultation.",
+                        "learnerTamil": "மருத்துவ ஆலோசனை பெற."
+                      }
+                    },
+                    {
+                      "id": "l2-4",
+                      "text": {
+                        "korean": "음식을 먹으려고",
+                        "learnerEnglish": "To eat food.",
+                        "learnerTamil": "உணவு சாப்பிட."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-question-3",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[3–4] Listen and choose the appropriate answer.",
+                "learnerTamil": "[3–4] கேட்டு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-disinfectant-quantity",
+                  "prompt": {
+                    "korean": "3. 남: 소독약을 몇 개 샀어요?",
+                    "learnerEnglish": "3. Man: How many disinfectants did you buy?",
+                    "learnerTamil": "3. ஆண்: எத்தனை கிருமிநாசினிப் பொருட்கள் வாங்கினீர்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l3-1",
+                      "text": {
+                        "korean": "어제 샀어요.",
+                        "learnerEnglish": "I bought them yesterday.",
+                        "learnerTamil": "நேற்று வாங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "l3-2",
+                      "text": {
+                        "korean": "두 개 샀어요.",
+                        "learnerEnglish": "I bought two.",
+                        "learnerTamil": "இரண்டு வாங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "l3-3",
+                      "text": {
+                        "korean": "감기약을 샀어요.",
+                        "learnerEnglish": "I bought cold medicine.",
+                        "learnerTamil": "சளி மருந்து வாங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "l3-4",
+                      "text": {
+                        "korean": "오천 원에 샀어요.",
+                        "learnerEnglish": "I bought them for 5,000 won.",
+                        "learnerTamil": "5,000 வோனுக்கு வாங்கினேன்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-question-4",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[3–4] Listen and choose the appropriate answer.",
+                "learnerTamil": "[3–4] கேட்டு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-medication-timing",
+                  "prompt": {
+                    "korean": "4. 여: 이 약은 언제 먹어야 돼요?",
+                    "learnerEnglish": "4. Woman: When should I take this medicine?",
+                    "learnerTamil": "4. பெண்: இந்த மருந்தை எப்போது எடுத்துக்கொள்ள வேண்டும்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l4-1",
+                      "text": {
+                        "korean": "지난주에 먹었어요.",
+                        "learnerEnglish": "I took it last week.",
+                        "learnerTamil": "கடந்த வாரம் எடுத்துக்கொண்டேன்."
+                      }
+                    },
+                    {
+                      "id": "l4-2",
+                      "text": {
+                        "korean": "3일 동안 먹었어요.",
+                        "learnerEnglish": "I took it for three days.",
+                        "learnerTamil": "மூன்று நாட்கள் எடுத்துக்கொண்டேன்."
+                      }
+                    },
+                    {
+                      "id": "l4-3",
+                      "text": {
+                        "korean": "식사하신 후에 드세요.",
+                        "learnerEnglish": "Take it after a meal.",
+                        "learnerTamil": "உணவு சாப்பிட்ட பிறகு எடுத்துக்கொள்ளுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "l4-4",
+                      "text": {
+                        "korean": "따뜻한 물과 함께 드세요.",
+                        "learnerEnglish": "Take it with warm water.",
+                        "learnerTamil": "வெதுவெதுப்பான தண்ணீருடன் எடுத்துக்கொள்ளுங்கள்."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "listening-question-5",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 알맞은 답을 고르십시오.",
+                "learnerEnglish": "Listen and choose the appropriate answer.",
+                "learnerTamil": "கேட்டு பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-topic",
+                  "prompt": {
+                    "korean": "5. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "5. What are the two people talking about?",
+                    "learnerTamil": "5. இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l5-1",
+                      "text": {
+                        "korean": "치료 횟수",
+                        "learnerEnglish": "Number of treatments.",
+                        "learnerTamil": "சிகிச்சைகளின் எண்ணிக்கை."
+                      }
+                    },
+                    {
+                      "id": "l5-2",
+                      "text": {
+                        "korean": "치료 방법",
+                        "learnerEnglish": "Treatment method.",
+                        "learnerTamil": "சிகிச்சை முறை."
+                      }
+                    },
+                    {
+                      "id": "l5-3",
+                      "text": {
+                        "korean": "치료 시간",
+                        "learnerEnglish": "Treatment time.",
+                        "learnerTamil": "சிகிச்சை நேரம்."
+                      }
+                    },
+                    {
+                      "id": "l5-4",
+                      "text": {
+                        "korean": "치료 장소",
+                        "learnerEnglish": "Treatment location.",
+                        "learnerTamil": "சிகிச்சை இடம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The supplied pages contain no answer key; all five listening questions remain unanswered."
+            }
+          ],
+          "audio": {
+            "track": 137,
+            "status": "unavailable",
+            "note": "Track 137 is printed on page 269, but no playable recording was supplied."
+          }
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "sourceEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 269,
+            "verification": "verified",
+            "note": "This is the printed script only; it is not a playable recording or an answer key."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 딜로바 씨, 손가락 다쳤어요? 여: 네, 좀 다쳐서 밴드를 붙이고 있어요.",
+              "learnerEnglish": "1. Man: Diloba, did you hurt your finger? Woman: Yes, I hurt it a little, so I am putting on a band-aid.",
+              "learnerTamil": "1. ஆண்: திலோபா, விரலில் காயமா? பெண்: ஆம், சிறிது காயமடைந்ததால் ஒட்டுப்பட்டை ஒட்டிக்கொண்டிருக்கிறேன்."
+            },
+            {
+              "korean": "2. 여: 어서 오세요. 뭘 드릴까요? 남: 소화가 안 되어서요. 소화제 좀 주세요.",
+              "learnerEnglish": "2. Woman: Welcome. What can I get you? Man: I have indigestion. Please give me some digestive medicine.",
+              "learnerTamil": "2. பெண்: வரவேற்கிறோம். என்ன வேண்டும்? ஆண்: செரிமானம் சரியில்லை. செரிமான மருந்து கொடுங்கள்."
+            },
+            {
+              "korean": "3. 남: 소독약을 몇 개 샀어요?",
+              "learnerEnglish": "3. Man: How many disinfectants did you buy?",
+              "learnerTamil": "3. ஆண்: எத்தனை கிருமிநாசினிப் பொருட்கள் வாங்கினீர்கள்?"
+            },
+            {
+              "korean": "4. 여: 이 약은 언제 먹어야 돼요?",
+              "learnerEnglish": "4. Woman: When should I take this medicine?",
+              "learnerTamil": "4. பெண்: இந்த மருந்தை எப்போது எடுத்துக்கொள்ள வேண்டும்?"
+            },
+            {
+              "korean": "5. 여: 어깨가 좀 아프네요. 파스 좀 주세요. 남: 네, 여기 있습니다. 파스를 붙이고 찜질도 해 보세요.",
+              "learnerEnglish": "5. Woman: My shoulder hurts a little. Please give me a pain relief patch. Man: Yes, here you are. Apply the patch and try a heat compress too.",
+              "learnerTamil": "5. பெண்: தோள் கொஞ்சம் வலிக்கிறது. வலி நிவாரணப் பிளாஸ்டர் கொடுங்கள். ஆண்: சரி, இதோ. பிளாஸ்டரை ஒட்டி, சூடான ஒத்தடமும் கொடுத்துப் பாருங்கள்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

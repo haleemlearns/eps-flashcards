@@ -1,0 +1,1014 @@
+{
+  "chapter": 22,
+  "slug": "chapter-22",
+  "title": "약국",
+  "englishTitle": "Pharmacy",
+  "description": "Ask about medicine, describe symptoms to purchase medicine, explain reasons with -(으)니까, and describe what happens after an action with -(으)ㄴ 후에.",
+  "heroImage": "/images/chapter-22/hero-pharmacy.webp",
+  "categoryDescriptions": {
+    "Symptoms 2": "Common symptoms and illness expressions printed on page 261.",
+    "Related Words": "Related pharmacy and medicine words printed in the vocabulary strip on page 261.",
+    "Medications and Treatments": "Medicine names and treatment actions printed on page 264."
+  },
+  "practicePattern": {
+    "korean": "졸리니까 운전하지 마세요.",
+    "romanization": "Jollinikka unjeonhaji maseyo.",
+    "tamilMeaning": "தூக்கம் வருவதால் வாகனம் ஓட்டாதீர்கள்.",
+    "englishMeaning": "It makes you drowsy, so do not drive.",
+    "note": "Printed in the pharmacy dialogue on page 263; original track 133 was not supplied."
+  },
+  "grammarLessons": [
+    {
+      "id": "reason-basis--eunikka",
+      "koreanPattern": "-(으)니까",
+      "tamilTitle": "காரணம் அல்லது அடிப்படையைக் குறிக்கும் -(으)니까",
+      "beginnerSummaryTamil": "முன் வரும் செயல் அல்லது நிலை, பின் வரும் கூற்றுக்கான காரணம் அல்லது அடிப்படை என்பதைச் சொல்ல வினைச்சொல் அல்லது பெயரடையுடன் -(으)니까 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் இருந்தால் -으니까 சேர்க்கவும்",
+          "formula": "받침 O: 먹다 → 먹으니까",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை அடிவேரில் இறுதி மெய் இருந்தால் -으니까 பயன்படுத்தவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால் -니까 சேர்க்கவும்",
+          "formula": "받침 X: 가다 → 가니까",
+          "explanationTamil": "இறுதி மெய் இல்லாத அடிவேருடன் -니까 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "ㄹ-இல் முடியும் அடிவேரில் ㄹ நீங்கி -니까 வரும்",
+          "formula": "만들다 → 만드니까",
+          "explanationTamil": "ㄹ-இல் முடியும் அடிவேருடன் -니까 சேரும்போது ㄹ நீங்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "그 옷을 입으니까 멋있어요.",
+          "romanization": "Geu oseul ibeunikka meosisseoyo.",
+          "tamilMeaning": "அந்த உடையை அணிந்தால் அழகாக இருக்கிறீர்கள்.",
+          "source": "textbook",
+          "sourcePage": 262
+        },
+        {
+          "korean": "열이 많이 나니까 기숙사에서 쉬세요.",
+          "romanization": "Yeori mani nanikka gisuksaeseo swiseyo.",
+          "tamilMeaning": "காய்ச்சல் அதிகமாக இருப்பதால் தங்குமிடத்தில் ஓய்வெடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 262
+        },
+        {
+          "korean": "오늘은 피곤하니까 내일 만날까요?",
+          "romanization": "Oneureun pigonhanikka naeil mannalkkayo?",
+          "tamilMeaning": "இன்று சோர்வாக இருப்பதால் நாளை சந்திக்கலாமா?",
+          "source": "textbook",
+          "sourcePage": 262
+        },
+        {
+          "korean": "감기약은 편의점에서도 파니까 편의점에 가 보세요.",
+          "romanization": "Gamgiyageun pyeonuijeomeseodo panikka pyeonuijeome ga boseyo.",
+          "tamilMeaning": "சளி மருந்தும் வசதிக் கடைகளில் கிடைப்பதால் ஒரு கடைக்குச் சென்று பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 262
+        },
+        {
+          "korean": "배가 아파서 약을 먹었어요.",
+          "romanization": "Baega apaseo yageul meogeosseoyo.",
+          "tamilMeaning": "வயிறு வலித்ததால் மருந்து எடுத்துக்கொண்டேன்.",
+          "source": "textbook",
+          "sourcePage": 262
+        }
+      ],
+      "tipTamil": "-아서/어서-க்கு பின் கட்டளை அல்லது சேர்ந்து செய்ய அழைக்கும் வாக்கியம் வராது; அத்தகைய கோரிக்கை அல்லது அறிவுரைக்கு -(으)니까 பயன்படுத்தலாம்.",
+      "sourcePages": [
+        262
+      ]
+    },
+    {
+      "id": "after-action--eun-hue",
+      "koreanPattern": "-(으)ㄴ 후에",
+      "tamilTitle": "ஒரு செயல் முடிந்த பிறகு என்பதைக் குறிக்கும் -(으)ㄴ 후에",
+      "beginnerSummaryTamil": "முன் வரும் செயல் முடிந்த பிறகு அடுத்த செயல் நடைபெறுவதைச் சொல்ல வினைச்சொல்லுடன் -(으)ㄴ 후에 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் இருந்தால் -은 후에 சேர்க்கவும்",
+          "formula": "받침 O: 읽다 → 읽은 후에",
+          "explanationTamil": "வினைச்சொல் அடிவேரில் இறுதி மெய் இருந்தால் -은 후에 பயன்படுத்தவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 후에 சேர்க்கவும்",
+          "formula": "받침 X, ㄹ: 보다 → 본 후에 · 놀다 → 논 후에",
+          "explanationTamil": "இறுதி மெய் இல்லாத அடிவேருடன் -ㄴ 후에 சேர்க்கவும்; ㄹ-இல் முடியும் அடிவேரில் ㄹ நீங்கும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுக்குப் பிறகு 후에 பயன்படுத்தவும்",
+          "formula": "명사 + 후에: 식사 후에 · 한 시간 후에",
+          "explanationTamil": "பெயர்ச்சொல்லுடன் 후에 சேர்க்கும்போது, அது ஒரு செயலுக்குப் பின் அல்லது ஒரு குறிப்பிட்ட நேரத்திற்குப் பின் என்பதைக் குறிக்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "이 약은 밥을 먹은 후에 드세요.",
+          "romanization": "I yageun babeul meogeun hue deuseyo.",
+          "tamilMeaning": "இந்த மருந்தை உணவு சாப்பிட்ட பிறகு எடுத்துக்கொள்ளுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 265
+        },
+        {
+          "korean": "저는 매일 샤워한 후에 잠을 자요.",
+          "romanization": "Jeoneun maeil syawohan hue jameul jayo.",
+          "tamilMeaning": "நான் தினமும் குளித்த பிறகு தூங்குகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 265
+        },
+        {
+          "korean": "불고기는 고기와 채소를 썬 후에 양념을 넣고 볶아요.",
+          "romanization": "Bulgogineun gogiwa chaesoreul sseon hue yangnyeomeul neotgo bokkayo.",
+          "tamilMeaning": "புல்கோகி செய்ய, இறைச்சி மற்றும் காய்கறிகளை நறுக்கிய பிறகு மசாலா சேர்த்துப் வதக்குங்கள்.",
+          "source": "textbook",
+          "sourcePage": 265
+        },
+        {
+          "korean": "식사 후에 회의를 시작할 거예요.",
+          "romanization": "Siksa hue hoeuireul sijakhal geoyeyo.",
+          "tamilMeaning": "உணவுக்குப் பிறகு கூட்டத்தைத் தொடங்குவோம்.",
+          "source": "textbook",
+          "sourcePage": 265
+        },
+        {
+          "korean": "한 시간 후에 전화할게요.",
+          "romanization": "Han sigan hue jeonhwahalgeyo.",
+          "tamilMeaning": "ஒரு மணி நேரம் கழித்து தொலைபேசி செய்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 265
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொல்லுடன் “명사 후에” என்ற அமைப்பைப் பயன்படுத்தலாம். பொதுவாக இது செயல்களின் வரிசையைக் குறிக்கும்; நேரத்தைக் குறிக்கும் பெயர்ச்சொல்லுடன் பயன்படுத்தினால் குறிப்பிட்ட நேரத்தைக் குறிக்கும்.",
+      "sourcePages": [
+        265
+      ]
+    }
+  ],
+  "source": {
+    "file": "22.pdf (user-provided source)",
+    "pages": "Printed pages 260–269",
+    "notes": "All ten supplied PDF pages were rendered and checked against the page images. PDF pages 1–10 map in order to printed pages 260–269. The source objectives, symptom and treatment vocabulary, both grammar lessons and exercises, pharmacy dialogues, pronunciation note, useful expression, culture text, unmarked self-assessment, reading and listening questions, and printed listening script are represented.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269
+    ],
+    "limitations": [
+      "Audio tracks 133–137 are printed in the supplied pages, but no playable recordings were supplied. They are marked unavailable; browser-generated speech is not presented as textbook audio.",
+      "No answer key appears in the supplied pages. Grammar and picture-dialogue blanks, self-assessment boxes, and EPS-TOPIK reading/listening choices remain unanswered or unmarked.",
+      "Tamil translations and romanization are supplementary learner support. Card example sentences are labeled textbook or guided-practice; source English glosses remain separate.",
+      "The pharmacy purchasing information and convenience-store medication list on page 267 are reproduced as textbook source material, not independently verified current policy or medical guidance."
+    ]
+  },
+  "categories": [
+    "Symptoms 2",
+    "Related Words",
+    "Medications and Treatments"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch22-v001",
+      "chapter": 22,
+      "korean": "열이 나다/있다",
+      "romanization": "yeori nada/itda",
+      "tamilMeaning": "காய்ச்சல் இருக்க",
+      "englishMeaning": "to have a fever",
+      "sourceEnglish": "to have a fever",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/fever.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "열이 많이 나니까 기숙사에서 쉬세요.",
+        "romanization": "Yeori mani nanikka gisuksaeseo swiseyo.",
+        "tamilMeaning": "காய்ச்சல் அதிகமாக இருப்பதால் தங்குமிடத்தில் ஓய்வெடுங்கள்.",
+        "englishMeaning": "If you have a high fever, rest in the dormitory.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v002",
+      "chapter": 22,
+      "korean": "콧물이 나다",
+      "romanization": "konmuri nada",
+      "tamilMeaning": "மூக்கில் நீர் வடிக்க",
+      "englishMeaning": "to have a runny nose",
+      "sourceEnglish": "to have a runny nose",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/runny-nose.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "콧물이 나서 약국에 왔어요.",
+        "romanization": "Konmuri naseo yakguge wasseoyo.",
+        "tamilMeaning": "மூக்கில் நீர் வடிவதால் மருந்தகத்திற்கு வந்தேன்.",
+        "englishMeaning": "I came to the pharmacy because I have a runny nose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v003",
+      "chapter": 22,
+      "korean": "목이 붓다",
+      "romanization": "mogi butda",
+      "tamilMeaning": "தொண்டை வீங்க",
+      "englishMeaning": "to have a sore throat",
+      "sourceEnglish": "to have a sore throat",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/sore-throat.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목이 부어서 말을 하기 힘들어요.",
+        "romanization": "Mogi buseoseo mareul hagi himdeureoyo.",
+        "tamilMeaning": "தொண்டை வீங்கியதால் பேசுவது கடினமாக இருக்கிறது.",
+        "englishMeaning": "My throat is swollen, so it is hard to speak.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v004",
+      "chapter": 22,
+      "korean": "기침을 하다",
+      "romanization": "gichimeul hada",
+      "tamilMeaning": "இரும",
+      "englishMeaning": "to cough",
+      "sourceEnglish": "to cough",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/cough.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기침을 해서 약국에 왔어요.",
+        "romanization": "Gichimeul haeseo yakguge wasseoyo.",
+        "tamilMeaning": "இருமல் இருப்பதால் மருந்தகத்திற்கு வந்தேன்.",
+        "englishMeaning": "I came to the pharmacy because I have a cough.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v005",
+      "chapter": 22,
+      "korean": "어지럽다",
+      "romanization": "eojireopda",
+      "tamilMeaning": "தலைச்சுற்றலாக உணர",
+      "englishMeaning": "to feel dizzy",
+      "sourceEnglish": "to feel dizzy",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/dizzy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어지럽고 소화가 잘 안 돼요.",
+        "romanization": "Eojireopgo sohwaga jal an dwaeyo.",
+        "tamilMeaning": "எனக்குத் தலைச்சுற்றுகிறது; செரிமானமும் சரியாக இல்லை.",
+        "englishMeaning": "I feel dizzy and have indigestion.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v006",
+      "chapter": 22,
+      "korean": "가렵다",
+      "romanization": "garyeopda",
+      "tamilMeaning": "அரிக்க",
+      "englishMeaning": "to feel itchy",
+      "sourceEnglish": "to feel itchy",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/itchy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "팔이 가려워요.",
+        "romanization": "Pari garyeowoyo.",
+        "tamilMeaning": "கையில் அரிப்பு இருக்கிறது.",
+        "englishMeaning": "My arm is itchy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v007",
+      "chapter": 22,
+      "korean": "소화가 안 되다",
+      "romanization": "sohwaga an doeda",
+      "tamilMeaning": "செரிமானம் ஆகாமல் இருக்க",
+      "englishMeaning": "to have indigestion",
+      "sourceEnglish": "to have indigestion",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/indigestion.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어지럽고 소화가 잘 안 돼요.",
+        "romanization": "Eojireopgo sohwaga jal an dwaeyo.",
+        "tamilMeaning": "எனக்குத் தலைச்சுற்றுகிறது; செரிமானமும் சரியாக இல்லை.",
+        "englishMeaning": "I feel dizzy and have indigestion.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v008",
+      "chapter": 22,
+      "korean": "배탈이 나다",
+      "romanization": "baetari nada",
+      "tamilMeaning": "வயிற்றுக் கோளாறு ஏற்பட",
+      "englishMeaning": "to have an upset stomach",
+      "sourceEnglish": "to have an upset stomach",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/upset-stomach.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배탈이 나지 않게 천천히 먹어요.",
+        "romanization": "Baetari naji anke cheoncheonhi meogeoyo.",
+        "tamilMeaning": "வயிற்றுக் கோளாறு ஏற்படாமல் இருக்க மெதுவாகச் சாப்பிடுங்கள்.",
+        "englishMeaning": "Eat slowly to avoid an upset stomach.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v009",
+      "chapter": 22,
+      "korean": "설사를 하다",
+      "romanization": "seolsareul hada",
+      "tamilMeaning": "வயிற்றுப்போக்கு ஏற்பட",
+      "englishMeaning": "to have diarrhea",
+      "sourceEnglish": "to have diarrhea",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/diarrhea.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제부터 설사를 해요.",
+        "romanization": "Eojebuteo seolsareul haeyo.",
+        "tamilMeaning": "நேற்றிலிருந்து வயிற்றுப்போக்கு இருக்கிறது.",
+        "englishMeaning": "I have had diarrhea since yesterday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v010",
+      "chapter": 22,
+      "korean": "토하다",
+      "romanization": "tohada",
+      "tamilMeaning": "வாந்தி எடுக்க",
+      "englishMeaning": "to vomit",
+      "sourceEnglish": "to vomit",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/vomit.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음식을 먹고 토했어요.",
+        "romanization": "Eumsigeul meokgo tohaesseoyo.",
+        "tamilMeaning": "உணவு சாப்பிட்ட பிறகு வாந்தி எடுத்தேன்.",
+        "englishMeaning": "I vomited after eating.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v011",
+      "chapter": 22,
+      "korean": "뼈가 부러지다",
+      "romanization": "ppyeoga bureojida",
+      "tamilMeaning": "எலும்பு முறிய",
+      "englishMeaning": "to have a broken bone",
+      "sourceEnglish": "to have a broken bone",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/broken-bone.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "넘어져서 뼈가 부러졌어요.",
+        "romanization": "Neomeojyeoseo ppyeoga bureojyeosseoyo.",
+        "tamilMeaning": "கீழே விழுந்ததால் எலும்பு முறிந்தது.",
+        "englishMeaning": "I fell and broke a bone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v012",
+      "chapter": 22,
+      "korean": "손이 베이다",
+      "romanization": "soni beida",
+      "tamilMeaning": "கையில் வெட்டுக் காயம் ஏற்பட",
+      "englishMeaning": "to cut one's hand",
+      "sourceEnglish": "to cut one's hand",
+      "category": "Symptoms 2",
+      "image": "/images/chapter-22/symptoms/cut-hand.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요리하다가 손이 베였어요.",
+        "romanization": "Yorihadaga soni beieosseoyo.",
+        "tamilMeaning": "சமைக்கும்போது கையில் வெட்டுக் காயம் ஏற்பட்டது.",
+        "englishMeaning": "I cut my hand while cooking.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "symptoms"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v013",
+      "chapter": 22,
+      "korean": "마스크",
+      "romanization": "maseukeu",
+      "tamilMeaning": "முகக்கவசம்",
+      "englishMeaning": "mask",
+      "sourceEnglish": "mask",
+      "category": "Related Words",
+      "image": "/images/chapter-22/symptoms/cough.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마스크를 가방에 넣었어요.",
+        "romanization": "Maseukeureul gabange neoeosseoyo.",
+        "tamilMeaning": "முகக்கவசத்தைப் பையில் வைத்தேன்.",
+        "englishMeaning": "I put the mask in my bag.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "related-words"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v014",
+      "chapter": 22,
+      "korean": "비상약",
+      "romanization": "bisangyak",
+      "tamilMeaning": "அவசரகால மருந்து",
+      "englishMeaning": "emergency medicine",
+      "sourceEnglish": "emergency medicine",
+      "category": "Related Words",
+      "image": "/images/chapter-22/treatments/take-medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사무실에 비상약이 있으니까 먹고 좀 쉬세요.",
+        "romanization": "Samusire bisangyagi isseunikka meokgo jom swiseyo.",
+        "tamilMeaning": "அலுவலகத்தில் அவசரகால மருந்து இருப்பதால் அதை எடுத்துக்கொண்டு சிறிது ஓய்வெடுங்கள்.",
+        "englishMeaning": "There is emergency medicine in the office, so take it and rest for a while.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "related-words"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v015",
+      "chapter": 22,
+      "korean": "졸리다",
+      "romanization": "jollida",
+      "tamilMeaning": "தூக்கம் வர",
+      "englishMeaning": "to feel drowsy",
+      "sourceEnglish": "to feel drowsy",
+      "category": "Related Words",
+      "image": "/images/chapter-22/symptoms/dizzy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "졸리니까 운전하지 마세요.",
+        "romanization": "Jollinikka unjeonhaji maseyo.",
+        "tamilMeaning": "தூக்கம் வருவதால் வாகனம் ஓட்டாதீர்கள்.",
+        "englishMeaning": "It makes you drowsy, so do not drive.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "related-words"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v016",
+      "chapter": 22,
+      "korean": "보관하다",
+      "romanization": "bogwanhada",
+      "tamilMeaning": "சேமித்து வைக்க",
+      "englishMeaning": "to store",
+      "sourceEnglish": "to store",
+      "category": "Related Words",
+      "image": "/images/chapter-22/conversation/medicine-counter.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "중요한 서류를 파일에 보관했어요.",
+        "romanization": "Jungyohan seoryureul paire bogwanhaesseoyo.",
+        "tamilMeaning": "முக்கிய ஆவணங்களை கோப்பில் சேமித்து வைத்தேன்.",
+        "englishMeaning": "I stored the important documents in a file.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "related-words"
+      ],
+      "sourcePage": 261
+    },
+    {
+      "id": "ch22-v017",
+      "chapter": 22,
+      "korean": "연고",
+      "romanization": "yeongo",
+      "tamilMeaning": "களிம்பு",
+      "englishMeaning": "ointment",
+      "sourceEnglish": "ointment",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-ointment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 이 연고를 바른 후에 밴드를 붙이세요.",
+        "romanization": "Geureom i yeongoreul bareun hue baendeureul buchiseyo.",
+        "tamilMeaning": "அப்படியானால் இந்தக் களிம்பைத் தடவிய பிறகு ஒட்டுப்பட்டையை ஒட்டுங்கள்.",
+        "englishMeaning": "Then apply this ointment and put on a band-aid afterward.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v018",
+      "chapter": 22,
+      "korean": "붕대",
+      "romanization": "bungdae",
+      "tamilMeaning": "காஸ் கட்டு",
+      "englishMeaning": "gauze bandage",
+      "sourceEnglish": "gauze bandage",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/wrap-bandage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손목이 아파서 붕대를 감았어요.",
+        "romanization": "Sonmogi apaseo bungdaereul gamasseoyo.",
+        "tamilMeaning": "மணிக்கட்டு வலித்ததால் கட்டுப் போட்டேன்.",
+        "englishMeaning": "My wrist hurt, so I wrapped it with a bandage.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v019",
+      "chapter": 22,
+      "korean": "파스",
+      "romanization": "paseu",
+      "tamilMeaning": "வலி நிவாரணப் பிளாஸ்டர்",
+      "englishMeaning": "pain relief patch",
+      "sourceEnglish": "pain relief patch",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-pain-patch.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파스를 붙이고 찜질도 해 보세요.",
+        "romanization": "Paseureul buchigo jjimjildo hae boseyo.",
+        "tamilMeaning": "வலி நிவாரணப் பிளாஸ்டரை ஒட்டி, சூடான ஒத்தடமும் கொடுத்துப் பாருங்கள்.",
+        "englishMeaning": "Apply the pain relief patch and try a heat compress too.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v020",
+      "chapter": 22,
+      "korean": "밴드",
+      "romanization": "baendeu",
+      "tamilMeaning": "ஒட்டுப்பட்டை",
+      "englishMeaning": "band-aid",
+      "sourceEnglish": "band-aid",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-band-aid.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 좀 다쳐서 밴드를 붙이고 있어요.",
+        "romanization": "Ne, jom dachyeoseo baendeureul buchigo isseoyo.",
+        "tamilMeaning": "ஆம், சிறிது காயமடைந்ததால் ஒட்டுப்பட்டை ஒட்டிக்கொண்டிருக்கிறேன்.",
+        "englishMeaning": "Yes, I hurt myself a little, so I am putting on a band-aid.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v021",
+      "chapter": 22,
+      "korean": "알약",
+      "romanization": "allyak",
+      "tamilMeaning": "மாத்திரை",
+      "englishMeaning": "pill",
+      "sourceEnglish": "pill",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/take-medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작은 알약이 봉투에 들어 있어요.",
+        "romanization": "Jageun allyagi bongtue deureo isseoyo.",
+        "tamilMeaning": "சிறிய மாத்திரை பையில் இருக்கிறது.",
+        "englishMeaning": "There is a small pill in the packet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v022",
+      "chapter": 22,
+      "korean": "영양제",
+      "romanization": "yeongyangje",
+      "tamilMeaning": "ஊட்டச்சத்து மாத்திரை",
+      "englishMeaning": "nutritional supplements",
+      "sourceEnglish": "nutritional supplements",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/take-medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매일 아침 영양제를 먹어요.",
+        "romanization": "Jeoneun maeil achim yeongyangjereul meogeoyo.",
+        "tamilMeaning": "நான் தினமும் காலையில் ஊட்டச்சத்து மாத்திரை எடுத்துக்கொள்கிறேன்.",
+        "englishMeaning": "I take a nutritional supplement every morning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v023",
+      "chapter": 22,
+      "korean": "반창고",
+      "romanization": "banchanggo",
+      "tamilMeaning": "ஒட்டும் பிளாஸ்டர்",
+      "englishMeaning": "adhesive plaster",
+      "sourceEnglish": "adhesive plaster",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-band-aid.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "반창고를 상자에 넣었어요.",
+        "romanization": "Banchanggoreul sangjae neoeosseoyo.",
+        "tamilMeaning": "ஒட்டும் பிளாஸ்டரைப் பெட்டியில் வைத்தேன்.",
+        "englishMeaning": "I put the adhesive plaster in the box.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v024",
+      "chapter": 22,
+      "korean": "소독약",
+      "romanization": "sodogyak",
+      "tamilMeaning": "கிருமிநாசினி",
+      "englishMeaning": "disinfectant",
+      "sourceEnglish": "disinfectant",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/disinfect.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소독약을 몇 개 샀어요?",
+        "romanization": "Sodogyageul myeot gae sasseoyo?",
+        "tamilMeaning": "நீங்கள் எத்தனை கிருமிநாசினிப் பொருட்கள் வாங்கினீர்கள்?",
+        "englishMeaning": "How many disinfectants did you buy?",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v025",
+      "chapter": 22,
+      "korean": "약을 먹다",
+      "romanization": "yageul meokda",
+      "tamilMeaning": "மருந்து உட்கொள்ள",
+      "englishMeaning": "to take medicine",
+      "sourceEnglish": "to take medicine",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/take-medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 약은 밥을 먹은 후에 드세요.",
+        "romanization": "I yageun babeul meogeun hue deuseyo.",
+        "tamilMeaning": "இந்த மருந்தை உணவு சாப்பிட்ட பிறகு எடுத்துக்கொள்ளுங்கள்.",
+        "englishMeaning": "Take this medicine after eating.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v026",
+      "chapter": 22,
+      "korean": "약을 뿌리다",
+      "romanization": "yageul ppurida",
+      "tamilMeaning": "மருந்தைத் தெளிக்க",
+      "englishMeaning": "to spray medicine",
+      "sourceEnglish": "to spray medicine",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/spray-medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "간호사가 상처에 약을 뿌려요.",
+        "romanization": "Ganhosaga sangcheoe yageul ppuryeoyo.",
+        "tamilMeaning": "செவிலியர் காயத்தின் மீது மருந்தைத் தெளிக்கிறார்.",
+        "englishMeaning": "The nurse sprays medicine on the wound.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v027",
+      "chapter": 22,
+      "korean": "소독을 하다",
+      "romanization": "sodogeul hada",
+      "tamilMeaning": "கிருமிநாசினி பயன்படுத்த",
+      "englishMeaning": "to disinfect",
+      "sourceEnglish": "to disinfect",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/disinfect.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작은 상처를 먼저 소독했어요.",
+        "romanization": "Jageun sangcheoreul meonjeo sodokhaesseoyo.",
+        "tamilMeaning": "சிறிய காயத்தை முதலில் கிருமிநாசினி கொண்டு சுத்தம் செய்தேன்.",
+        "englishMeaning": "I disinfected the small wound first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v028",
+      "chapter": 22,
+      "korean": "연고를 바르다",
+      "romanization": "yeongoreul bareuda",
+      "tamilMeaning": "களிம்பு தடவ",
+      "englishMeaning": "to apply ointment",
+      "sourceEnglish": "to apply ointment",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-ointment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그럼 이 연고를 바른 후에 밴드를 붙이세요.",
+        "romanization": "Geureom i yeongoreul bareun hue baendeureul buchiseyo.",
+        "tamilMeaning": "அப்படியானால் இந்தக் களிம்பைத் தடவிய பிறகு ஒட்டுப்பட்டையை ஒட்டுங்கள்.",
+        "englishMeaning": "Then apply this ointment and put on a band-aid afterward.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v029",
+      "chapter": 22,
+      "korean": "밴드를 붙이다",
+      "romanization": "baendeureul buchida",
+      "tamilMeaning": "ஒட்டுப்பட்டை ஒட்ட",
+      "englishMeaning": "to apply a band-aid",
+      "sourceEnglish": "to apply a band-aid",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-band-aid.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "네, 좀 다쳐서 밴드를 붙이고 있어요.",
+        "romanization": "Ne, jom dachyeoseo baendeureul buchigo isseoyo.",
+        "tamilMeaning": "ஆம், சிறிது காயமடைந்ததால் ஒட்டுப்பட்டை ஒட்டிக்கொண்டிருக்கிறேன்.",
+        "englishMeaning": "Yes, I hurt myself a little, so I am putting on a band-aid.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v030",
+      "chapter": 22,
+      "korean": "파스를 붙이다",
+      "romanization": "paseureul buchida",
+      "tamilMeaning": "வலி நிவாரணப் பிளாஸ்டர் ஒட்ட",
+      "englishMeaning": "to apply a pain relief patch",
+      "sourceEnglish": "to apply a pain relief patch",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/apply-pain-patch.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파스를 붙이고 찜질도 해 보세요.",
+        "romanization": "Paseureul buchigo jjimjildo hae boseyo.",
+        "tamilMeaning": "வலி நிவாரணப் பிளாஸ்டரை ஒட்டி, சூடான ஒத்தடமும் கொடுத்துப் பாருங்கள்.",
+        "englishMeaning": "Apply the pain relief patch and try a heat compress too.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v031",
+      "chapter": 22,
+      "korean": "찜질을 하다",
+      "romanization": "jjimjireul hada",
+      "tamilMeaning": "சூடான ஒத்தடம் கொடுக்க",
+      "englishMeaning": "to apply a heat compress",
+      "sourceEnglish": "to apply a heat compress",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/heat-compress.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파스를 붙이고 찜질도 해 보세요.",
+        "romanization": "Paseureul buchigo jjimjildo hae boseyo.",
+        "tamilMeaning": "வலி நிவாரணப் பிளாஸ்டரை ஒட்டி, சூடான ஒத்தடமும் கொடுத்துப் பாருங்கள்.",
+        "englishMeaning": "Apply the pain relief patch and try a heat compress too.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    },
+    {
+      "id": "ch22-v032",
+      "chapter": 22,
+      "korean": "붕대를 감다",
+      "romanization": "bungdaereul gamda",
+      "tamilMeaning": "கட்டுப் போட",
+      "englishMeaning": "to wrap a bandage",
+      "sourceEnglish": "to wrap a bandage",
+      "category": "Medications and Treatments",
+      "image": "/images/chapter-22/treatments/wrap-bandage.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손목이 아파서 붕대를 감았어요.",
+        "romanization": "Sonmogi apaseo bungdaereul gamasseoyo.",
+        "tamilMeaning": "மணிக்கட்டு வலித்ததால் கட்டுப் போட்டேன்.",
+        "englishMeaning": "My wrist hurt, so I wrapped it with a bandage.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-22",
+        "pharmacy",
+        "medications-and-treatments"
+      ],
+      "sourcePage": 264
+    }
+  ]
+}

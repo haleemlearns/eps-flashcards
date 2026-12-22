@@ -114,7 +114,7 @@
   "source": {
     "file": "26.pdf (user-provided source)",
     "pages": "Printed pages 300–309",
-    "notes": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 300–309. Chapter objectives, both vocabulary spreads and related-word strips, both grammar explanations and their unanswered activities, the hanok and food-culture conversations, pronunciation, useful expression, dining etiquette, unmarked self-assessment, all reading and listening questions, and the five-item printed listening script are represented.",
+    "notes": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map in order to printed pages 300–309. Chapter objectives, both vocabulary spreads and related-word strips, both grammar explanations and their unanswered activities, the hanok and food-culture conversations, pronunciation, useful expression, dining etiquette, unmarked self-assessment, all reading and listening questions, and the five-item printed listening script are represented. Each vocabulary entry has its own item-level crop from the supplied source illustrations. The related-word strips for ch26-v015–v018 and ch26-v036–v042 are text-only in the printed book; their crops are representative excerpts from nearby relevant artwork, not separate textbook drawings.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -149,7 +149,7 @@
       "englishMeaning": "hanok (traditional Korean house)",
       "sourceEnglish": "hanok (traditional Korean house)",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "과장님은 왜 한옥에서 살아요?",
@@ -175,7 +175,7 @@
       "englishMeaning": "roof",
       "sourceEnglish": "roof",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한옥 지붕이 정말 멋있어요.",
@@ -201,7 +201,7 @@
       "englishMeaning": "yard",
       "sourceEnglish": "yard",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한옥은 마당이 있어서 참 좋네요.",
@@ -227,7 +227,7 @@
       "englishMeaning": "main gate",
       "sourceEnglish": "main gate",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아니요, 대문 앞에 두고 가면 안 돼요.",
@@ -253,7 +253,7 @@
       "englishMeaning": "perimeter wall",
       "sourceEnglish": "perimeter wall",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한옥에는 돌담이 있어요.",
@@ -279,7 +279,7 @@
       "englishMeaning": "maru (floor space for gathering)",
       "sourceEnglish": "maru (floor space for gathering)",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "마루는 한옥의 넓은 바닥이에요.",
@@ -305,7 +305,7 @@
       "englishMeaning": "room door",
       "sourceEnglish": "room door",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "방문을 열고 방에 들어가요.",
@@ -331,7 +331,7 @@
       "englishMeaning": "ondol (Korean floor heating)",
       "sourceEnglish": "ondol (Korean floor heating)",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "온돌은 한국의 전통적인 난방 방식이에요.",
@@ -357,7 +357,7 @@
       "englishMeaning": "floor",
       "sourceEnglish": "floor",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "방바닥에 앉아야 돼요?",
@@ -383,7 +383,7 @@
       "englishMeaning": "apartment",
       "sourceEnglish": "apartment",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "작년 여름까지는 아파트에서 살았어요.",
@@ -409,7 +409,7 @@
       "englishMeaning": "living room",
       "sourceEnglish": "living room",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아파트에서는 거실에 앉아 얘기해요.",
@@ -435,7 +435,7 @@
       "englishMeaning": "veranda",
       "sourceEnglish": "veranda",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "네, 베란다로 옮기세요.",
@@ -461,7 +461,7 @@
       "englishMeaning": "entrance",
       "sourceEnglish": "entrance",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "현관에서 신발을 벗어요.",
@@ -487,7 +487,7 @@
       "englishMeaning": "entrance door",
       "sourceEnglish": "entrance door",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "현관문을 닫아 주세요.",
@@ -513,7 +513,7 @@
       "englishMeaning": "to feel stifled",
       "sourceEnglish": "to feel stifled",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그런데 너무 답답해서 이 집으로 이사했어요.",
@@ -539,7 +539,7 @@
       "englishMeaning": "to like (something)",
       "sourceEnglish": "to like (something)",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "마당이 넓고 나무가 많아서 마음에 들었어요.",
@@ -565,7 +565,7 @@
       "englishMeaning": "heating",
       "sourceEnglish": "heating",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "우리 집에는 난방 시설이 있어요.",
@@ -591,7 +591,7 @@
       "englishMeaning": "to look around",
       "sourceEnglish": "to look around",
       "category": "Housing Culture",
-      "image": "/images/chapter-26/vocabulary/housing-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "집을 천천히 둘러봐도 돼요?",
@@ -617,7 +617,7 @@
       "englishMeaning": "Korean food",
       "sourceEnglish": "Korean food",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국에서는 한식을 자주 먹어요.",
@@ -643,7 +643,7 @@
       "englishMeaning": "side dish",
       "sourceEnglish": "side dish",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "밥하고 국, 반찬을 먹어요.",
@@ -669,7 +669,7 @@
       "englishMeaning": "rice",
       "sourceEnglish": "rice",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "밥하고 국, 반찬을 먹어요.",
@@ -695,7 +695,7 @@
       "englishMeaning": "soup",
       "sourceEnglish": "soup",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "밥하고 국, 반찬을 먹어요.",
@@ -721,7 +721,7 @@
       "englishMeaning": "chopsticks",
       "sourceEnglish": "chopsticks",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "젓가락으로는 반찬을 먹습니다.",
@@ -747,7 +747,7 @@
       "englishMeaning": "spoon",
       "sourceEnglish": "spoon",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "숟가락으로는 밥과 국을 먹습니다.",
@@ -773,7 +773,7 @@
       "englishMeaning": "cubed radish kimchi",
       "sourceEnglish": "cubed radish kimchi",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 깍두기를 좋아해요.",
@@ -799,7 +799,7 @@
       "englishMeaning": "seaweed",
       "sourceEnglish": "seaweed",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 김을 좋아해요.",
@@ -825,7 +825,7 @@
       "englishMeaning": "grilled fish",
       "sourceEnglish": "grilled fish",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저녁에 생선구이를 먹어요.",
@@ -851,7 +851,7 @@
       "englishMeaning": "birthday",
       "sourceEnglish": "birthday",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "중국에서도 생일에 미역국을 먹어요?",
@@ -877,7 +877,7 @@
       "englishMeaning": "daeboreum (full moon day in January)",
       "sourceEnglish": "daeboreum (full moon day in January)",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "정월대보름은 특별한 날이에요.",
@@ -903,7 +903,7 @@
       "englishMeaning": "winter solstice",
       "sourceEnglish": "winter solstice",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v030.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "동지는 겨울의 절기예요.",
@@ -929,7 +929,7 @@
       "englishMeaning": "the hottest days of summer",
       "sourceEnglish": "the hottest days of summer",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v031.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "복날은 여름의 아주 더운 날이에요.",
@@ -955,7 +955,7 @@
       "englishMeaning": "seaweed soup",
       "sourceEnglish": "seaweed soup",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v032.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국에서는 생일에 미역국을 먹어요.",
@@ -981,7 +981,7 @@
       "englishMeaning": "five-grain rice",
       "sourceEnglish": "five-grain rice",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v033.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "오곡밥은 여러 곡식으로 만들어요.",
@@ -1007,7 +1007,7 @@
       "englishMeaning": "red bean porridge",
       "sourceEnglish": "red bean porridge",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v034.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "팥죽은 따뜻한 음식이에요.",
@@ -1033,7 +1033,7 @@
       "englishMeaning": "samgyetang",
       "sourceEnglish": "samgyetang",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v035.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "시원한 냉면이나 삼계탕을 많이 먹어요.",
@@ -1059,7 +1059,7 @@
       "englishMeaning": "in the past",
       "sourceEnglish": "in the past",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v036.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "예전에는 한국에서도 결혼식 날 국수를 먹었어요.",
@@ -1085,7 +1085,7 @@
       "englishMeaning": "fork",
       "sourceEnglish": "fork",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v037.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "식사할 때는 포크와 나이프 대신 숟가락과 젓가락을 사용합니다.",
@@ -1111,7 +1111,7 @@
       "englishMeaning": "to be special",
       "sourceEnglish": "to be special",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v038.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "생일은 특별한 날이에요.",
@@ -1137,7 +1137,7 @@
       "englishMeaning": "day",
       "sourceEnglish": "day",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v039.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "결혼식 날 국수를 대접했어요.",
@@ -1163,7 +1163,7 @@
       "englishMeaning": "raw fish",
       "sourceEnglish": "raw fish",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v040.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "생선회는 신선해야 해요.",
@@ -1189,7 +1189,7 @@
       "englishMeaning": "porridge",
       "sourceEnglish": "porridge",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v041.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "아플 때 죽을 먹어요.",
@@ -1215,7 +1215,7 @@
       "englishMeaning": "to serve",
       "sourceEnglish": "to serve",
       "category": "Food Culture",
-      "image": "/images/chapter-26/vocabulary/food-related-words.webp",
+      "image": "/images/chapter-26/vocabulary/items/ch26-v042.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "결혼식에서 손님들에게 국수를 대접했어요.",

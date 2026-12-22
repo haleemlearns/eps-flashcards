@@ -1,0 +1,1002 @@
+{
+  "chapter": 35,
+  "slug": "chapter-35",
+  "title": "작업장 관리",
+  "englishTitle": "Workplace Management",
+  "description": "Talk about managing the workplace environment and explain precautions for materials-warehouse management using -(으)ㅂ시다 and -(으)ㄹ.",
+  "heroImage": "/images/chapter-35/hero-workplace-management.webp",
+  "categoryDescriptions": {
+    "Workplace Environment Maintenance": "The 12 illustrated workplace-environment terms printed on page 57.",
+    "Workplace Related Words": "Five related words printed in the page 57 blue strip.",
+    "Warehouse Management": "The 10 illustrated warehouse-management terms printed on page 60.",
+    "Warehouse Related Words": "Seven related words printed in the page 60 blue strip."
+  },
+  "practicePattern": {
+    "korean": "작업장을 정리합시다.",
+    "romanization": "Jageopjangeul jeongnihapsida.",
+    "tamilMeaning": "பணியிடத்தை ஒழுங்குபடுத்துவோம்.",
+    "englishMeaning": "Let’s organize the workplace.",
+    "note": "Printed grammar example from page 58; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "proposing-actions-eupsida",
+      "koreanPattern": "-(으)ㅂ시다",
+      "tamilTitle": "ஒரு செயலைக் கூட்டாக முன்மொழியும் -(으)ㅂ시다",
+      "beginnerSummaryTamil": "முறையான சூழலில் ஒன்றாகச் செயலைச் செய்வோம் என்று முன்மொழிய வினைச்சொல்லுடன் -(으)ㅂ시다 சேர்க்கப்படுகிறது. மேலதிகாரியிடமோ வயதில் மூத்தவரிடமோ மரியாதையாகப் பேசும்போது இதைப் பயன்படுத்த முடியாது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து உள்ள வினைச்சொற்கள்",
+          "formula": "동사 받침 ○ → -읍시다 · 먹다 → 먹읍시다",
+          "explanationTamil": "வினைச்சொல் வேரில் இறுதி மெய்யெழுத்து இருந்தால் -읍시다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்கள்",
+          "formula": "동사 받침 X·ㄹ → -ㅂ시다 · 보다 → 봅시다 · 만들다 → 만듭시다",
+          "explanationTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்களுடன் -ㅂ시다 பயன்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업할 때는 반드시 작업복을 입읍시다.",
+          "romanization": "Jageopal ttaeneun bandeusi jageopbogeul ibeupsida.",
+          "tamilMeaning": "வேலை செய்யும்போது கண்டிப்பாக வேலை உடையை அணிவோம்.",
+          "source": "textbook",
+          "sourcePage": 58
+        },
+        {
+          "korean": "작업이 끝나면 작업장을 정리합시다.",
+          "romanization": "Jageobi kkeunnamyeon jageopjangeul jeongnihapsida.",
+          "tamilMeaning": "வேலை முடிந்ததும் பணியிடத்தை ஒழுங்குபடுத்துவோம்.",
+          "source": "textbook",
+          "sourcePage": 58
+        },
+        {
+          "korean": "주말에 다 같이 고향 음식을 만들어 먹읍시다.",
+          "romanization": "Jumare da gachi gohyang eumsigeul mandeureo meogeupsida.",
+          "tamilMeaning": "வார இறுதியில் எல்லோரும் சேர்ந்து சொந்த ஊர் உணவைச் செய்து சாப்பிடுவோம்.",
+          "source": "textbook",
+          "sourcePage": 58
+        },
+        {
+          "korean": "가: 이제 퇴근해도 될까요? 나: 네, 이제 그만 퇴근합시다.",
+          "romanization": "Ga: Ije toegeunhaedo doelkkayo? Na: Ne, ije geuman toegeunhapsida.",
+          "tamilMeaning": "அ: இப்போது வேலை முடிந்து செல்லலாமா? ஆ: ஆம், இத்துடன் வேலை முடித்துச் செல்வோம்.",
+          "source": "textbook",
+          "sourcePage": 58
+        }
+      ],
+      "tipTamil": "윗사람이나 나이가 많은 사람에게 ‘반장님, 일하러 갑시다’처럼 말하는 것은 적절하지 않습니다. ‘-(으)ㄹ까요?’ என்ற கேள்விக்குப் பதிலாகவும் -(으)ㅂ시다 பயன்படுத்தப்படலாம்.",
+      "sourcePages": [
+        58
+      ]
+    },
+    {
+      "id": "future-noun-modifier-eul",
+      "koreanPattern": "-(으)ㄹ",
+      "tamilTitle": "பெயர்ச்சொல்லை எதிர்காலச் செயலால் விவரிக்கும் -(으)ㄹ",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் -(으)ㄹ சேர்த்து அடுத்துவரும் பெயர்ச்சொல்லை விவரிக்கலாம். இது எதிர்காலத்தில் நிகழவிருக்கும் செயல், ஊகம் அல்லது நோக்கத்தைக் குறிக்கும்.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து உள்ள வேர்கள்",
+          "formula": "받침 ○ → -을 · 담다 → 담을",
+          "explanationTamil": "இறுதி மெய்யெழுத்து உள்ள வேருடன் -을 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வேர்கள்",
+          "formula": "받침 X·ㄹ → -ㄹ · 주다 → 줄 · 만들다 → 만들",
+          "explanationTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வேருடன் -ㄹ சேர்க்கப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "제품을 담을 상자가 필요해요.",
+          "romanization": "Jepumeul dameul sangjaga piryohaeyo.",
+          "tamilMeaning": "பொருட்களை வைக்க ஒரு பெட்டி தேவை.",
+          "source": "textbook",
+          "sourcePage": 61
+        },
+        {
+          "korean": "작업에 사용할 공구를 가져오세요.",
+          "romanization": "Jageobe sayonghal gonggureul gajyeooseyo.",
+          "tamilMeaning": "வேலைக்குப் பயன்படுத்த வேண்டிய கருவியைக் கொண்டு வாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 61
+        },
+        {
+          "korean": "동생과 같이 살 집을 찾고 있어요.",
+          "romanization": "Dongsaenggwa gachi sal jibeul chatgo isseoyo.",
+          "tamilMeaning": "தம்பி அல்லது தங்கையுடன் சேர்ந்து வாழ ஒரு வீட்டைத் தேடுகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 61
+        }
+      ],
+      "tipTamil": "இங்கு -(으)ㄹ என்பது பெயர்ச்சொல்லுக்கு முன் வந்து, இன்னும் நிகழாத செயல் அல்லது நோக்கத்தைக் காட்டுகிறது.",
+      "sourcePages": [
+        61
+      ]
+    }
+  ],
+  "source": {
+    "file": "35.pdf (user-provided source)",
+    "pages": "Printed pages 56–65",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 56–65. The chapter opening and objectives, both complete vocabulary spreads and related-word strips, both grammar lessons and exercises, both conversations, pronunciation lesson, speaking practice, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English remain source content; Tamil, romanization, grammar summaries, and vocabulary example sentences are supplementary learner support. Source illustrations and page scans are stored locally as WebP files.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "limitations": [
+      "Tracks 198, 199, 200, 201, and 202 are printed on the supplied pages, but no playable source recordings were supplied or found in repository media or the upload directory. Each is marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. All practice blanks, reading/listening choices, and the three self-assessment boxes remain unanswered or unmarked; only examples already printed in the source are filled.",
+      "Tamil translations, romanization, grammar explanations, and vocabulary example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Workplace Environment Maintenance",
+    "Workplace Related Words",
+    "Warehouse Management",
+    "Warehouse Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch35-v001",
+      "chapter": 35,
+      "korean": "더럽다",
+      "romanization": "deoreopda",
+      "tamilMeaning": "அழுக்காக இருத்தல்.",
+      "englishMeaning": "to be dirty",
+      "sourceEnglish": "to be dirty",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장이 너무 더러워요.",
+        "romanization": "Jageopjangi neomu deoreowoyo.",
+        "tamilMeaning": "பணியிடம் மிகவும் அழுக்காக இருக்கிறது.",
+        "englishMeaning": "The workplace is very dirty.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v002",
+      "chapter": 35,
+      "korean": "엉망이다",
+      "romanization": "eongmang-ida",
+      "tamilMeaning": "ஒழுங்கில்லாமல் இருத்தல்.",
+      "englishMeaning": "to be a mess",
+      "sourceEnglish": "to be a mess",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업대 위가 엉망이에요.",
+        "romanization": "Jageopdae wiga eongmang-ieyo.",
+        "tamilMeaning": "வேலை மேசை முழுவதும் ஒழுங்கில்லாமல் இருக்கிறது.",
+        "englishMeaning": "The workbench is a mess.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v003",
+      "chapter": 35,
+      "korean": "깨끗하다",
+      "romanization": "kkaekkeuthada",
+      "tamilMeaning": "சுத்தமாக இருத்தல்.",
+      "englishMeaning": "to be clean",
+      "sourceEnglish": "to be clean",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장을 깨끗하게 청소합시다.",
+        "romanization": "Jageopjangeul kkaekkeuthage cheongsohapsida.",
+        "tamilMeaning": "பணியிடத்தைச் சுத்தமாகச் சுத்தம் செய்வோம்.",
+        "englishMeaning": "Let’s clean the workplace thoroughly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v004",
+      "chapter": 35,
+      "korean": "정리하다",
+      "romanization": "jeongnihada",
+      "tamilMeaning": "ஒழுங்குபடுத்துதல்.",
+      "englishMeaning": "to arrange/organize",
+      "sourceEnglish": "to arrange/organize",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 도구를 정리해 주세요.",
+        "romanization": "Jageop dogureul jeongnihae juseyo.",
+        "tamilMeaning": "வேலைக் கருவிகளை ஒழுங்குபடுத்துங்கள்.",
+        "englishMeaning": "Please organize the work tools.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v005",
+      "chapter": 35,
+      "korean": "냄새가 심하다",
+      "romanization": "naemsaega simhada",
+      "tamilMeaning": "கடுமையான துர்நாற்றம் வீசுதல்.",
+      "englishMeaning": "to smell bad",
+      "sourceEnglish": "to smell bad",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쓰레기에서 냄새가 심해요.",
+        "romanization": "Sseuregieseo naemsaega simhaeyo.",
+        "tamilMeaning": "குப்பையிலிருந்து கடுமையான துர்நாற்றம் வீசுகிறது.",
+        "englishMeaning": "The garbage smells bad.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v006",
+      "chapter": 35,
+      "korean": "소음이 심하다",
+      "romanization": "soeumi simhada",
+      "tamilMeaning": "அதிக சத்தமாக இருத்தல்.",
+      "englishMeaning": "to be noisy",
+      "sourceEnglish": "to be noisy",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계가 많아서 작업장에 소음이 심해요.",
+        "romanization": "Gigiga manaseo jageopjange soeumi simhaeyo.",
+        "tamilMeaning": "இயந்திரங்கள் அதிகமாக இருப்பதால் பணியிடத்தில் சத்தம் அதிகம்.",
+        "englishMeaning": "There is a lot of noise in the workplace because there are many machines.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v007",
+      "chapter": 35,
+      "korean": "쾌적하다",
+      "romanization": "kwaejeokhada",
+      "tamilMeaning": "இனிமையான சூழலாக இருத்தல்.",
+      "englishMeaning": "to be pleasant",
+      "sourceEnglish": "to be pleasant",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "환기가 잘되는 작업장은 쾌적해요.",
+        "romanization": "Hwangiga jal doeneun jageopjangeun kwaejeokhaeyo.",
+        "tamilMeaning": "நல்ல காற்றோட்டமுள்ள பணியிடம் இனிமையாக இருக்கும்.",
+        "englishMeaning": "A well-ventilated workplace is pleasant.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v008",
+      "chapter": 35,
+      "korean": "치우다",
+      "romanization": "chiuda",
+      "tamilMeaning": "அகற்றுதல்; ஒழுங்குபடுத்துதல்.",
+      "englishMeaning": "to clear up",
+      "sourceEnglish": "to clear up",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퇴근하기 전에 주변을 치워요.",
+        "romanization": "Toegeunhagi jeone jubyeoneul chiwoyo.",
+        "tamilMeaning": "வேலை முடிந்து செல்லும் முன் சுற்றுப்புறத்தை ஒழுங்குபடுத்துங்கள்.",
+        "englishMeaning": "Clear up the area before leaving work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v009",
+      "chapter": 35,
+      "korean": "쓸다",
+      "romanization": "sseulda",
+      "tamilMeaning": "பெருக்குதல்.",
+      "englishMeaning": "to sweep",
+      "sourceEnglish": "to sweep",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 바닥을 쓸어요.",
+        "romanization": "Meonjeo badageul sseureoyo.",
+        "tamilMeaning": "முதலில் தரையைப் பெருக்குங்கள்.",
+        "englishMeaning": "Sweep the floor first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v010",
+      "chapter": 35,
+      "korean": "닦다",
+      "romanization": "dakda",
+      "tamilMeaning": "துடைத்தல்.",
+      "englishMeaning": "to wipe/mop",
+      "sourceEnglish": "to wipe/mop",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "걸레로 작업대를 닦아요.",
+        "romanization": "Geollero jageopdaereul dakkayo.",
+        "tamilMeaning": "துணியால் வேலை மேசையைத் துடைக்கிறேன்.",
+        "englishMeaning": "I wipe the workbench with a cloth.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v011",
+      "chapter": 35,
+      "korean": "환기하다",
+      "romanization": "hwan-gihada",
+      "tamilMeaning": "காற்றோட்டம் ஏற்படுத்துதல்.",
+      "englishMeaning": "to ventilate",
+      "sourceEnglish": "to ventilate",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창문을 열고 작업장을 환기해요.",
+        "romanization": "Changmuneul yeolgo jageopjangeul hwan-gihaeyo.",
+        "tamilMeaning": "ஜன்னலைத் திறந்து பணியிடத்தில் காற்றோட்டம் ஏற்படுத்துங்கள்.",
+        "englishMeaning": "Open the window and ventilate the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v012",
+      "chapter": 35,
+      "korean": "버리다",
+      "romanization": "beorida",
+      "tamilMeaning": "தூக்கி எறிதல்.",
+      "englishMeaning": "to throw away",
+      "sourceEnglish": "to throw away",
+      "category": "Workplace Environment Maintenance",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쓰레기는 분리해서 버리세요.",
+        "romanization": "Sseuregi-neun bullihaeseo beoriseyo.",
+        "tamilMeaning": "குப்பையை வகைப்படுத்தித் தூக்கி எறியுங்கள்.",
+        "englishMeaning": "Sort the garbage before throwing it away.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v013",
+      "chapter": 35,
+      "korean": "작업장",
+      "romanization": "jageopjang",
+      "tamilMeaning": "பணியிடம்.",
+      "englishMeaning": "workplace",
+      "sourceEnglish": "workplace",
+      "category": "Workplace Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장에 작업복이 있어요.",
+        "romanization": "Jageopjange jageopbogi isseoyo.",
+        "tamilMeaning": "பணியிடத்தில் வேலை உடைகள் உள்ளன.",
+        "englishMeaning": "There are work clothes in the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment-related-words"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v014",
+      "chapter": 35,
+      "korean": "작업대",
+      "romanization": "jageopdae",
+      "tamilMeaning": "வேலை மேசை.",
+      "englishMeaning": "workbench",
+      "sourceEnglish": "workbench",
+      "category": "Workplace Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업대 위에 공구가 있어요.",
+        "romanization": "Jageopdae wie gongguga isseoyo.",
+        "tamilMeaning": "வேலை மேசையின் மேல் கருவிகள் உள்ளன.",
+        "englishMeaning": "There are tools on the workbench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment-related-words"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v015",
+      "chapter": 35,
+      "korean": "열다",
+      "romanization": "yeolda",
+      "tamilMeaning": "திறத்தல்.",
+      "englishMeaning": "to open",
+      "sourceEnglish": "to open",
+      "category": "Workplace Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 창문을 열어요.",
+        "romanization": "Meonjeo changmuneul yeoreoyo.",
+        "tamilMeaning": "முதலில் ஜன்னலைத் திறக்கிறேன்.",
+        "englishMeaning": "I open the window first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment-related-words"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v016",
+      "chapter": 35,
+      "korean": "먼저",
+      "romanization": "meonjeo",
+      "tamilMeaning": "முதலில்.",
+      "englishMeaning": "first",
+      "sourceEnglish": "first",
+      "category": "Workplace Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일을 시작하기 전에 먼저 준비해요.",
+        "romanization": "Ireul sijakhagi jeone meonjeo junbihaeyo.",
+        "tamilMeaning": "வேலையைத் தொடங்குவதற்கு முன் முதலில் தயாராகுங்கள்.",
+        "englishMeaning": "Prepare first before starting work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment-related-words"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v017",
+      "chapter": 35,
+      "korean": "도구",
+      "romanization": "dogu",
+      "tamilMeaning": "கருவி.",
+      "englishMeaning": "tool",
+      "sourceEnglish": "tool",
+      "category": "Workplace Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 도구를 가져오세요.",
+        "romanization": "Piryohan dogureul gajyeooseyo.",
+        "tamilMeaning": "தேவையான கருவிகளைக் கொண்டு வாருங்கள்.",
+        "englishMeaning": "Bring the necessary tools.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "workplace-environment-related-words"
+      ],
+      "sourcePage": 57
+    },
+    {
+      "id": "ch35-v018",
+      "chapter": 35,
+      "korean": "물류 창고",
+      "romanization": "mullyu changgo",
+      "tamilMeaning": "சரக்குப் போக்குவரத்துக் கிடங்கு.",
+      "englishMeaning": "logistics warehouse",
+      "sourceEnglish": "logistics warehouse",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물건을 물류 창고에 보관해요.",
+        "romanization": "Mulgoneul mullyu changgo-e bogwanhaeyo.",
+        "tamilMeaning": "பொருட்களை சரக்குக் கிடங்கில் சேமிக்கிறோம்.",
+        "englishMeaning": "We store goods in the logistics warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v019",
+      "chapter": 35,
+      "korean": "냉장 창고",
+      "romanization": "naengjang changgo",
+      "tamilMeaning": "குளிரூட்டப்பட்ட கிடங்கு.",
+      "englishMeaning": "refrigerated warehouse",
+      "sourceEnglish": "refrigerated warehouse",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식품은 냉장 창고에 보관합니다.",
+        "romanization": "Sikpumeun naengjang changgo-e bogwanhamnida.",
+        "tamilMeaning": "உணவுப் பொருட்களை குளிரூட்டப்பட்ட கிடங்கில் சேமிக்கிறோம்.",
+        "englishMeaning": "Food is stored in the refrigerated warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v020",
+      "chapter": 35,
+      "korean": "냉동 창고",
+      "romanization": "naengdong changgo",
+      "tamilMeaning": "உறைவிப்புக் கிடங்கு.",
+      "englishMeaning": "freezer warehouse",
+      "sourceEnglish": "freezer warehouse",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냉동 창고의 온도는 영하 30도예요.",
+        "romanization": "Naengdong changgo-ui ondoreun yeongha samsipdoyeyo.",
+        "tamilMeaning": "உறைவிப்புக் கிடங்கின் வெப்பநிலை மைனஸ் 30 டிகிரி.",
+        "englishMeaning": "The freezer warehouse is at minus 30 degrees.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v021",
+      "chapter": 35,
+      "korean": "컨테이너",
+      "romanization": "keonteineo",
+      "tamilMeaning": "கண்டெய்னர்.",
+      "englishMeaning": "container",
+      "sourceEnglish": "container",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "컨테이너에 자재를 실어요.",
+        "romanization": "Keonteineoe jajaereul sireoyo.",
+        "tamilMeaning": "கண்டெய்னரில் பொருட்களை ஏற்றுகிறோம்.",
+        "englishMeaning": "We load materials into the container.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v022",
+      "chapter": 35,
+      "korean": "자재",
+      "romanization": "jajae",
+      "tamilMeaning": "பொருட்கள்; மூலப்பொருட்கள்.",
+      "englishMeaning": "materials",
+      "sourceEnglish": "materials",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 자재를 확인해요.",
+        "romanization": "Piryohan jajaereul hwaginhaeyo.",
+        "tamilMeaning": "தேவையான பொருட்களைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the materials we need.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v023",
+      "chapter": 35,
+      "korean": "관리하다",
+      "romanization": "gwanrihada",
+      "tamilMeaning": "நிர்வகித்தல்.",
+      "englishMeaning": "to manage",
+      "sourceEnglish": "to manage",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고를 잘 관리해 주세요.",
+        "romanization": "Changgoreul jal gwanrihae juseyo.",
+        "tamilMeaning": "கிடங்கை நன்றாக நிர்வகியுங்கள்.",
+        "englishMeaning": "Please manage the warehouse well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v024",
+      "chapter": 35,
+      "korean": "재고를 파악하다",
+      "romanization": "jaegoreul paakhada",
+      "tamilMeaning": "இருப்புச் சரக்குகளைக் கணக்கிடுதல்.",
+      "englishMeaning": "to check inventory",
+      "sourceEnglish": "to check inventory",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "담당자가 매일 재고를 파악해요.",
+        "romanization": "Damdangjaga maeil jaegoreul paakhaeyo.",
+        "tamilMeaning": "பொறுப்பாளர் தினமும் இருப்புச் சரக்குகளைச் சரிபார்க்கிறார்.",
+        "englishMeaning": "The person in charge checks the inventory every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v025",
+      "chapter": 35,
+      "korean": "보관하다/저장하다",
+      "romanization": "bogwanhada/jeojanghada",
+      "tamilMeaning": "சேமித்தல்.",
+      "englishMeaning": "to store",
+      "sourceEnglish": "to store",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자재를 창고에 보관해요.",
+        "romanization": "Jajaereul changgo-e bogwanhaeyo.",
+        "tamilMeaning": "பொருட்களை கிடங்கில் சேமிக்கிறோம்.",
+        "englishMeaning": "We store the materials in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v026",
+      "chapter": 35,
+      "korean": "온도를 유지하다",
+      "romanization": "ondoreul yujihada",
+      "tamilMeaning": "வெப்பநிலையைப் பராமரித்தல்.",
+      "englishMeaning": "to maintain the temperature",
+      "sourceEnglish": "to maintain the temperature",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냉동 창고는 온도를 유지해야 해요.",
+        "romanization": "Naengdong changgoneun ondoreul yujihaya haeyo.",
+        "tamilMeaning": "உறைவிப்புக் கிடங்கில் வெப்பநிலையைப் பராமரிக்க வேண்டும்.",
+        "englishMeaning": "The freezer warehouse must maintain its temperature.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v027",
+      "chapter": 35,
+      "korean": "덮개를 덮다",
+      "romanization": "deopgaereul deopda",
+      "tamilMeaning": "மூடியால் மூடுதல்.",
+      "englishMeaning": "to cover",
+      "sourceEnglish": "to cover",
+      "category": "Warehouse Management",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자재에 덮개를 덮어요.",
+        "romanization": "Jajae-e deopgaereul deopeoyo.",
+        "tamilMeaning": "பொருட்களின் மீது மூடியைப் போடுங்கள்.",
+        "englishMeaning": "Cover the materials with a cover.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v028",
+      "chapter": 35,
+      "korean": "중요하다",
+      "romanization": "jungyohada",
+      "tamilMeaning": "முக்கியமானதாக இருத்தல்.",
+      "englishMeaning": "to be important",
+      "sourceEnglish": "to be important",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "재고 관리도 중요해요.",
+        "romanization": "Jaego gwallido jungyohaeyo.",
+        "tamilMeaning": "இருப்புச் சரக்கு மேலாண்மையும் முக்கியம்.",
+        "englishMeaning": "Inventory management is important too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v029",
+      "chapter": 35,
+      "korean": "두다",
+      "romanization": "duda",
+      "tamilMeaning": "வைத்தல்.",
+      "englishMeaning": "to place",
+      "sourceEnglish": "to place",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물건을 창고에 두세요.",
+        "romanization": "Mulgoneul changgo-e duseyo.",
+        "tamilMeaning": "பொருட்களை கிடங்கில் வையுங்கள்.",
+        "englishMeaning": "Place the goods in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v030",
+      "chapter": 35,
+      "korean": "담당자",
+      "romanization": "damdangja",
+      "tamilMeaning": "பொறுப்பாளர்.",
+      "englishMeaning": "person in charge",
+      "sourceEnglish": "person in charge",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "담당자가 창고에 있어요.",
+        "romanization": "Damdangjaga changgo-e isseoyo.",
+        "tamilMeaning": "பொறுப்பாளர் கிடங்கில் இருக்கிறார்.",
+        "englishMeaning": "The person in charge is in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v031",
+      "chapter": 35,
+      "korean": "옮기다",
+      "romanization": "omgida",
+      "tamilMeaning": "நகர்த்துதல்.",
+      "englishMeaning": "to move",
+      "sourceEnglish": "to move",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자재를 창고로 옮겨요.",
+        "romanization": "Jajaereul changgoro omgyeoyo.",
+        "tamilMeaning": "பொருட்களைக் கிடங்கிற்கு நகர்த்துகிறோம்.",
+        "englishMeaning": "We move the materials to the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v032",
+      "chapter": 35,
+      "korean": "특히",
+      "romanization": "teukhi",
+      "tamilMeaning": "குறிப்பாக.",
+      "englishMeaning": "especially",
+      "sourceEnglish": "especially",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "특히 냉동 창고의 온도를 확인하세요.",
+        "romanization": "Teukhi naengdong changgo-ui ondoreul hwaginhaseyo.",
+        "tamilMeaning": "குறிப்பாக உறைவிப்புக் கிடங்கின் வெப்பநிலையைச் சரிபாருங்கள்.",
+        "englishMeaning": "Especially check the temperature of the freezer warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v033",
+      "chapter": 35,
+      "korean": "적정 온도",
+      "romanization": "jeokjeong ondo",
+      "tamilMeaning": "உரிய வெப்பநிலை.",
+      "englishMeaning": "proper temperature",
+      "sourceEnglish": "proper temperature",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식품은 적정 온도에서 보관해야 해요.",
+        "romanization": "Sikpumeun jeokjeong ondoeseo bogwanhaeya haeyo.",
+        "tamilMeaning": "உணவுப் பொருட்களை உரிய வெப்பநிலையில் சேமிக்க வேண்டும்.",
+        "englishMeaning": "Food must be stored at the proper temperature.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    },
+    {
+      "id": "ch35-v034",
+      "chapter": 35,
+      "korean": "곧",
+      "romanization": "got",
+      "tamilMeaning": "விரைவில்.",
+      "englishMeaning": "soon",
+      "sourceEnglish": "soon",
+      "category": "Warehouse Related Words",
+      "image": "/images/chapter-35/vocabulary/items/ch35-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "담당자가 곧 올 거예요.",
+        "romanization": "Damdangjaga got ol geoyeyo.",
+        "tamilMeaning": "பொறுப்பாளர் விரைவில் வருவார்.",
+        "englishMeaning": "The person in charge will come soon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-35",
+        "warehouse-management-related-words"
+      ],
+      "sourcePage": 60
+    }
+  ]
+}

@@ -1,0 +1,2025 @@
+{
+  "chapter": 18,
+  "sourceFile": "18.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and checked against the page images. PDF pages 1–10 map in order to printed pages 220–229. The hobby and sports vocabulary, both grammar points, conversations, pronunciation, source practice, useful expression, leisure-activities culture passage/chart, self-assessment, reading/listening questions, and printed listening script were reviewed. All source-answer blanks remain unanswered.",
+  "limitations": [
+    "Audio tracks 113–117 are printed in the source but no playable recordings were supplied or found in the repository. They are marked unavailable.",
+    "No answer key is included in the supplied pages. Source picture prompts and reading/listening items remain unanswered.",
+    "Tamil translations and English sentence translations are supplementary learner support; printed English glosses and dialogue translations are retained as source text.",
+    "The cited leisure statistics are from the 2023 survey shown in the textbook and have not been independently updated."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 220,
+      "title": {
+        "korean": "취미",
+        "sourceEnglish": "Hobbies",
+        "learnerTamil": "பொழுதுபோக்குகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-220.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "취미",
+            "sourceEnglish": "Hobbies",
+            "learnerTamil": "பொழுதுபோக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 220,
+            "verification": "verified"
+          }
+        },
+        {
+          "id": "hobby-opening-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "취미와 축구",
+            "learnerEnglish": "Hobbies and soccer",
+            "learnerTamil": "பொழுதுபோக்குகளும் கால்பந்தும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 220,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/hero-hobbies.webp",
+            "alt": "The chapter-opening image of people playing soccer, cropped from the supplied printed page.",
+            "width": 1337,
+            "height": 865
+          },
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "저는 축구하는 것을 좋아해요.",
+                  "learnerEnglish": "I like playing soccer.",
+                  "learnerTamil": "எனக்குக் கால்பந்து விளையாடுவது பிடிக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "저도 축구를 좋아해요. 이번 주말에 같이 축구할까요?",
+                  "learnerEnglish": "I like soccer too. Shall we play soccer together this weekend?",
+                  "learnerTamil": "எனக்கும் கால்பந்து பிடிக்கும். இந்த வார இறுதியில் சேர்ந்து கால்பந்து விளையாடலாமா?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 220,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -는 것, -(으)ㄹ까요?",
+              "learnerEnglish": "Grammar: -는 것; -(으)ㄹ까요?",
+              "learnerTamil": "இலக்கணம்: -는 것; -(으)ㄹ까요?"
+            },
+            {
+              "korean": "취미 관련 어휘 · 운동 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Hobbies · Vocabulary Related to Sports",
+              "learnerTamil": "பொழுதுபோக்குகள் மற்றும் விளையாட்டுகள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "한국인의 여가 생활",
+              "sourceEnglish": "Korea People's Leisure Activities",
+              "learnerTamil": "கொரியர்களின் ஓய்வு நேரச் செயல்பாடுகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 220,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "취미에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about hobbies.",
+              "learnerTamil": "பொழுதுபோக்குகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "좋아하는 운동에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about favorite sports.",
+              "learnerTamil": "பிடித்த விளையாட்டுகளைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 221,
+      "title": {
+        "korean": "어휘 1 · 취미 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Hobbies",
+        "learnerTamil": "சொற்களஞ்சியம் 1 · பொழுதுபோக்குகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-221.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "indoor-hobbies-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "실내",
+            "sourceEnglish": "Indoors",
+            "learnerTamil": "உட்புறச் செயல்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v001",
+            "ch18-v002",
+            "ch18-v003",
+            "ch18-v004",
+            "ch18-v005",
+            "ch18-v006",
+            "ch18-v007",
+            "ch18-v008",
+            "ch18-v009"
+          ]
+        },
+        {
+          "id": "outdoor-hobbies-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "실외",
+            "sourceEnglish": "Outdoors",
+            "learnerTamil": "வெளிப்புறச் செயல்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v010",
+            "ch18-v011",
+            "ch18-v012",
+            "ch18-v013",
+            "ch18-v014",
+            "ch18-v015"
+          ]
+        },
+        {
+          "id": "hobby-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related Words · printed on the source spread",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · மூலப் பக்கத்தில் அச்சிடப்பட்டவை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v016",
+            "ch18-v017",
+            "ch18-v018",
+            "ch18-v019",
+            "ch18-v020"
+          ]
+        },
+        {
+          "id": "hobby-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/hobby-picture-prompts.webp",
+            "alt": "Printed hiking, drawing, and fishing picture prompts; the three answer lines remain blank.",
+            "width": 1190,
+            "height": 608
+          },
+          "examples": [
+            {
+              "korean": "가: 시간이 있을 때 뭘 해요?",
+              "learnerEnglish": "A: What do you do when you have time?",
+              "learnerTamil": "அ: நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்?"
+            },
+            {
+              "korean": "나: 외국어를 배워요.",
+              "learnerEnglish": "B: I learn a foreign language.",
+              "learnerTamil": "ஆ: வெளிநாட்டு மொழியைக் கற்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "complete-hobby-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hobby-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 시간이 있을 때 뭘 해요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: What do you do when you have time? B: ____________________.",
+                    "learnerTamil": "(1) அ: நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "hobby-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 시간이 있을 때 뭘 해요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: What do you do when you have time? B: ____________________.",
+                    "learnerTamil": "(2) அ: நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "hobby-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 시간이 있을 때 뭘 해요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: What do you do when you have time? B: ____________________.",
+                    "learnerTamil": "(3) அ: நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்? ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "The three picture responses are left open, as in the source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 222,
+      "title": {
+        "korean": "문법 1 · -는 것",
+        "sourceEnglish": "GRAMMAR 1 · -는 것",
+        "learnerTamil": "இலக்கணம் 1 · -는 것"
+      },
+      "image": "/images/chapter-18/source-pages/page-222.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "nominalizing--neun-geot",
+          "kind": "grammar",
+          "title": {
+            "korean": "-는 것",
+            "learnerEnglish": "Turning a verb phrase into a noun phrase",
+            "learnerTamil": "வினைச்சொல்லை பெயர்ச்சொல் சொற்றொடராக மாற்றுதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 222,
+            "verification": "verified",
+            "note": "The first printed example is transcribed exactly as it appears on the source page."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-는 것’은 동사에 붙어 그 동사를 명사처럼 쓰이게 한다.",
+              "sourceEnglish": "‘-는 것’ is attached to a verb to make it function like a noun.",
+              "learnerTamil": "-는 것 என்பது வினைச்சொல்லுடன் சேர்ந்து, அந்த வினையைப் பெயர்ச்சொல் போலப் பயன்படுத்த உதவுகிறது."
+            },
+            {
+              "korean": "‘-는 것이’는 ‘-는 게’로, ‘-는 것을’은 ‘-는 걸’로, ‘-는 것이에요’는 ‘-는 거예요’로 줄여서 사용할 수 있다.",
+              "sourceEnglish": "‘-는 것이’ can be shortened to ‘-는 게’, ‘-는 것을’ to ‘-는 걸’, and ‘-는 것이에요’ to ‘-는 거예요’.",
+              "learnerTamil": "-는 것이 → -는 게, -는 것을 → -는 걸, -는 것이에요 → -는 거예요 எனச் சுருக்கிப் பயன்படுத்தலாம்."
+            },
+            {
+              "korean": "타동사가 ‘-는 것’과 결합하는 경우 그 목적어의 ‘을/를’은 보통 생략된다.",
+              "sourceEnglish": "When a transitive verb is combined with ‘-는 것’, the object marker ‘을/를’ is usually omitted.",
+              "learnerTamil": "செயப்படுபொருள் வினைச்சொல்லுடன் -는 것 சேரும்போது, பொருளைக் குறிக்கும் 을/를 பொதுவாக விடப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "칼로 쓰는 음악 듣는 것을 좋아해요.",
+              "learnerEnglish": "I like listening to music.",
+              "learnerTamil": "இசை கேட்பது எனக்குப் பிடிக்கும்."
+            },
+            {
+              "korean": "옷을 다리는 것이 너무 어려워요.",
+              "learnerEnglish": "Ironing clothes is very difficult.",
+              "learnerTamil": "துணிகளை அயர்ன் செய்வது மிகவும் கடினம்."
+            },
+            {
+              "korean": "저는 한국 음식을 만드는 것이 재미있어요.",
+              "learnerEnglish": "I find making Korean food interesting.",
+              "learnerTamil": "கொரிய உணவு செய்வது எனக்கு சுவாரஸ்யமாக இருக்கிறது."
+            },
+            {
+              "korean": "저는 친구하고 여행하는 게 좋아요.",
+              "learnerEnglish": "I like travelling with a friend.",
+              "learnerTamil": "நண்பருடன் பயணம் செய்வது எனக்குப் பிடிக்கும்."
+            },
+            {
+              "korean": "영화 보는 거 좋아해요.",
+              "learnerEnglish": "I like watching movies.",
+              "learnerTamil": "திரைப்படம் பார்ப்பது எனக்குப் பிடிக்கும்."
+            },
+            {
+              "korean": "가: 여행을 좋아해요? 나: 네, 저는 여행하는 것을 좋아해요."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-18/conversation/nominalization-practice.webp",
+            "alt": "Printed -는 것 practice pictures and empty response lines; no learner answers are supplied.",
+            "width": 1190,
+            "height": 1103
+          },
+          "activities": [
+            {
+              "id": "neun-geot-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "foreign-language-hobby",
+                  "prompt": {
+                    "korean": "(1) 가: 외국어 공부가 힘들어요? 나: 아니요, 저는 ____________ ____________이 재미있어요.",
+                    "learnerEnglish": "(1) A: Is studying a foreign language difficult? B: No, I find ____________ ____________ interesting.",
+                    "learnerTamil": "(1) அ: வெளிநாட்டு மொழிப் படிப்பு கடினமா? ஆ: இல்லை, ____________ ____________ எனக்கு சுவாரஸ்யமாக இருக்கிறது."
+                  }
+                },
+                {
+                  "id": "photo-hobby",
+                  "prompt": {
+                    "korean": "(2) 가: 같이 사진을 찍을래요? 나: 저는 ____________을/를 안 좋아해요.",
+                    "learnerEnglish": "(2) A: Would you like to take a photo together? B: I do not like ____________.",
+                    "learnerTamil": "(2) அ: சேர்ந்து புகைப்படம் எடுக்கலாமா? ஆ: எனக்கு ____________ பிடிக்காது."
+                  }
+                },
+                {
+                  "id": "dorm-hobby",
+                  "prompt": {
+                    "korean": "(3) 가: 왜 기숙사에 살아요? 나: 기숙사가 편해서 ____________이/가 좋아요.",
+                    "learnerEnglish": "(3) A: Why do you live in a dormitory? B: Because it is convenient, I like ____________.",
+                    "learnerTamil": "(3) அ: ஏன் விடுதியில் வாழ்கிறீர்கள்? ஆ: விடுதி வசதியாக இருப்பதால், ____________ எனக்குப் பிடிக்கும்."
+                  }
+                }
+              ],
+              "note": "The source example is shown; response blanks remain unanswered."
+            },
+            {
+              "id": "neun-geot-hobby-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "춤을 추다"
+                },
+                {
+                  "korean": "기타를 치다"
+                },
+                {
+                  "korean": "콘서트를 보다"
+                }
+              ],
+              "note": "The three picture cues are preserved as prompts; no model responses are added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 223,
+      "title": {
+        "korean": "대화 1 · 취미",
+        "sourceEnglish": "CONVERSATION 1 · Hobbies",
+        "learnerTamil": "உரையாடல் 1 · பொழுதுபோக்குகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-223.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hiking-and-movies-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "취미가 뭐예요?",
+            "learnerEnglish": "What is your hobby?",
+            "learnerTamil": "உங்கள் பொழுதுபோக்கு என்ன?"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 223,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/hiking-dialogue.webp",
+            "alt": "Two hikers pictured beside the printed conversation about hobbies and free-time activities.",
+            "width": 923,
+            "height": 804
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "자야 씨는 취미가 뭐예요?",
+                  "sourceEnglish": "Jaya, what is your hobby?",
+                  "learnerTamil": "ஜெயா, உங்கள் பொழுதுபோக்கு என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "제 취미는 등산이에요. 왕민 씨는 시간이 있을 때 뭐 해요?",
+                  "sourceEnglish": "My hobby is hiking. What do you do in your free time, Wangmin?",
+                  "learnerTamil": "என் பொழுதுபோக்கு மலை ஏறுவது. வாங்மின், நேரம் கிடைக்கும் போது நீங்கள் என்ன செய்வீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "저는 영화 보는 것을 좋아해서 영화관에 자주 가요.",
+                  "sourceEnglish": "I like watching movies, so I often go to the cinema.",
+                  "learnerTamil": "திரைப்படம் பார்ப்பது பிடிப்பதால் நான் அடிக்கடி திரையரங்கிற்குச் செல்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "저도 영화 보는 것을 좋아해요.",
+                  "sourceEnglish": "I like watching movies too.",
+                  "learnerTamil": "எனக்கும் திரைப்படம் பார்ப்பது பிடிக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "그럼 자야 씨도 영화관에 자주 가요?",
+                  "sourceEnglish": "Then do you often go to the cinema too, Jaya?",
+                  "learnerTamil": "அப்படியானால் நீங்களும் அடிக்கடி திரையரங்கிற்குச் செல்வீர்களா, ஜெயா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "아니요, 저는 보통 집에서 인터넷으로 영화를 봐요.",
+                  "sourceEnglish": "No, I usually watch movies at home on the internet.",
+                  "learnerTamil": "இல்லை, நான் வழக்கமாக வீட்டில் இணையத்தில் திரைப்படம் பார்ப்பேன்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 113,
+            "status": "unavailable",
+            "note": "Track 113 is printed on page 223, but no playable recording was supplied or found in the repository."
+          }
+        },
+        {
+          "id": "hobby-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதில் சொல்லிப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 223,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "hobby-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 듣고 질문에 답해 보세요.",
+                "sourceEnglish": "Listen to the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைக் கேட்டு கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "wangmin-hobby",
+                  "prompt": {
+                    "korean": "왕민 씨는 취미가 뭐예요?",
+                    "learnerEnglish": "What is Wangmin’s hobby?",
+                    "learnerTamil": "வாங்மினின் பொழுதுபோக்கு என்ன?"
+                  }
+                },
+                {
+                  "id": "jaya-cinema",
+                  "prompt": {
+                    "korean": "자야 씨는 보통 영화관에서 영화를 봐요?",
+                    "learnerEnglish": "Does Jaya usually watch movies at the cinema?",
+                    "learnerTamil": "ஜெயா வழக்கமாகத் திரையரங்கில் திரைப்படம் பார்ப்பாரா?"
+                  }
+                }
+              ],
+              "note": "The printed answer space is open; no responses are supplied."
+            }
+          ]
+        },
+        {
+          "id": "hobby-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 223,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/reading-speaking-cue.webp",
+            "alt": "A person reading, matching one of the hobby expressions in the source speaking activity.",
+            "width": 347,
+            "height": 423
+          },
+          "examples": [
+            {
+              "korean": "가: 취미가 뭐예요?",
+              "learnerEnglish": "A: What is your hobby?",
+              "learnerTamil": "அ: உங்கள் பொழுதுபோக்கு என்ன?"
+            },
+            {
+              "korean": "나: 제 취미는 독서예요. 아지자 씨는 시간이 있을 때 뭐 해요?",
+              "learnerEnglish": "B: My hobby is reading. What do you do when you have time, Ajija?",
+              "learnerTamil": "ஆ: என் பொழுதுபோக்கு வாசிப்பது. அஜிஜா, நேரம் கிடைக்கும் போது என்ன செய்வீர்கள்?"
+            },
+            {
+              "korean": "가: 저는 시간이 있을 때 주로 피아노를 쳐요.",
+              "learnerEnglish": "A: I mainly play the piano when I have time.",
+              "learnerTamil": "அ: நேரம் கிடைக்கும் போது நான் முக்கியமாகப் பியானோ வாசிப்பேன்."
+            },
+            {
+              "korean": "나: 그래요? 저도 피아노를 치는 것을 좋아해요.",
+              "learnerEnglish": "B: Really? I like playing the piano too.",
+              "learnerTamil": "ஆ: அப்படியா? எனக்கும் பியானோ வாசிப்பது பிடிக்கும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "hobby-expression-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용해 취미와 여가 활동에 대해 대화해 보세요.",
+                "learnerEnglish": "Use the provided expressions to talk about hobbies and free-time activities.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி பொழுதுபோக்குகள் மற்றும் ஓய்வு நேரச் செயல்கள் பற்றிப் பேசுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "독서, 피아노를 치다"
+                }
+              ],
+              "note": "The source provides activity cues, not completed learner answers."
+            }
+          ]
+        },
+        {
+          "id": "hobby-speaking-sports-cue",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 223,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/piano-speaking-cue.webp",
+            "alt": "The piano photo printed beside the source speaking prompt.",
+            "width": 347,
+            "height": 422
+          },
+          "activities": [
+            {
+              "id": "hobby-sports-expression-prompt",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용해 취미와 여가 활동에 대해 대화해 보세요.",
+                "learnerEnglish": "Use the provided expressions to talk about hobbies and free-time activities.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி பொழுதுபோக்குகள் மற்றும் ஓய்வு நேரச் செயல்கள் பற்றிப் பேசுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "낚시, 운동 경기를 보다"
+                }
+              ],
+              "note": "The source activity cue is preserved without a completed learner response."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-n-m-ng",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "ㄴ, ㅁ",
+            "sourceEnglish": "PRONUNCIATION · ㄴ, ㅁ",
+            "learnerTamil": "உச்சரிப்பு · ㄴ, ㅁ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 223,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄴ’, ‘ㅁ’은 초성과 종성에서 제 음가대로 발음된다. 그러나 ‘ㅇ’은 초성에는 오지 못하고 종성에만 올 수 있다.",
+              "sourceEnglish": "‘ㄴ’ and ‘ㅁ’ are pronounced as their own sound value both in the initial and final positions. However, ‘ㅇ’ cannot appear as an initial consonant and can only be used as a final consonant.",
+              "learnerTamil": "ㄴ, ㅁ ஆகியவை சொல்லின் தொடக்கத்திலும் இறுதியிலும் தத்தம் ஒலியுடன் உச்சரிக்கப்படுகின்றன. ஆனால் ㅇ தொடக்க மெய்யாக வராது; இறுதி மெய்யாக மட்டுமே வரும்."
+            },
+            {
+              "korean": "(1) 나무, 모기",
+              "learnerEnglish": "(1) 나무, 모기",
+              "learnerTamil": "(1) மரம், கொசு"
+            },
+            {
+              "korean": "(2) 산, 삼, 상 · 간, 감, 강",
+              "learnerEnglish": "(2) 산, 삼, 상 · 간, 감, 강",
+              "learnerTamil": "(2) 산, 삼, 상 · 간, 감, 강 — அச்சிடப்பட்ட ஒலிப் பயிற்சி சொற்கள்."
+            }
+          ],
+          "audio": {
+            "track": 114,
+            "status": "unavailable",
+            "note": "Track 114 accompanies the printed pronunciation practice; no playable recording was supplied or found in the repository."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 224,
+      "title": {
+        "korean": "어휘 2 · 운동 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Sports",
+        "learnerTamil": "சொற்களஞ்சியம் 2 · விளையாட்டுகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-224.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "sports-hada-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "하다",
+            "sourceEnglish": "to do",
+            "learnerTamil": "செய்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 224,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v021",
+            "ch18-v022",
+            "ch18-v023",
+            "ch18-v024",
+            "ch18-v025"
+          ]
+        },
+        {
+          "id": "sports-chida-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "치다",
+            "sourceEnglish": "to hit",
+            "learnerTamil": "அடி"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 224,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v026",
+            "ch18-v027",
+            "ch18-v028",
+            "ch18-v029"
+          ]
+        },
+        {
+          "id": "sports-tada-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "타다",
+            "sourceEnglish": "to ride",
+            "learnerTamil": "ஏறு / சவாரி செய்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 224,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v030",
+            "ch18-v031",
+            "ch18-v032"
+          ]
+        },
+        {
+          "id": "sports-related-word",
+          "kind": "related-words",
+          "title": {
+            "korean": "동호회",
+            "sourceEnglish": "club",
+            "learnerTamil": "விளையாட்டுக் குழு"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 224,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch18-v033"
+          ]
+        },
+        {
+          "id": "sports-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 224,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/sport-picture-prompts.webp",
+            "alt": "Printed basketball, jogging, golf, and skating prompts with all response lines blank.",
+            "width": 1190,
+            "height": 532
+          },
+          "activities": [
+            {
+              "id": "complete-sports-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sports-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 무슨 운동을 해요? 나: ____________________.",
+                    "learnerEnglish": "(1) A: What sport do you do? B: ____________________.",
+                    "learnerTamil": "(1) அ: என்ன விளையாட்டு விளையாடுகிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "sports-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 무슨 운동을 해요? 나: ____________________.",
+                    "learnerEnglish": "(2) A: What sport do you do? B: ____________________.",
+                    "learnerTamil": "(2) அ: என்ன விளையாட்டு விளையாடுகிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "sports-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 무슨 운동을 해요? 나: ____________________.",
+                    "learnerEnglish": "(3) A: What sport do you do? B: ____________________.",
+                    "learnerTamil": "(3) அ: என்ன விளையாட்டு விளையாடுகிறீர்கள்? ஆ: ____________________."
+                  }
+                },
+                {
+                  "id": "sports-picture-4",
+                  "prompt": {
+                    "korean": "(4) 가: 무슨 운동을 해요? 나: ____________________.",
+                    "learnerEnglish": "(4) A: What sport do you do? B: ____________________.",
+                    "learnerTamil": "(4) அ: என்ன விளையாட்டு விளையாடுகிறீர்கள்? ஆ: ____________________."
+                  }
+                }
+              ],
+              "note": "All four printed response lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 225,
+      "title": {
+        "korean": "문법 2 · -(으)ㄹ까요?",
+        "sourceEnglish": "GRAMMAR 2 · -(으)ㄹ까요?",
+        "learnerTamil": "இலக்கணம் 2 · -(으)ㄹ까요?"
+      },
+      "image": "/images/chapter-18/source-pages/page-225.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "suggestion--eulkkayo",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ까요?",
+            "learnerEnglish": "Shall we? · Would you like to?",
+            "learnerTamil": "செய்யலாமா? · என்ன நினைக்கிறீர்கள்?"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 225,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ까요?’는 동사에 붙어 상대방에게 제안하거나 상대방의 의견을 물을 때 사용한다.",
+              "sourceEnglish": "‘-(으)ㄹ까요?’ is attached to a verb to suggest something or ask for someone’s opinion.",
+              "learnerTamil": "-(으)ㄹ까요? என்பது வினைச்சொல்லுடன் சேர்ந்து, ஒருவருக்கு ஏதாவது முன்மொழியவோ அவருடைய கருத்தைக் கேட்கவோ பயன்படுகிறது."
+            },
+            {
+              "korean": "받침 O: -을까요? · 먹다 → 먹을까요?",
+              "sourceEnglish": "With a final consonant: -을까요? · 먹다 → 먹을까요?",
+              "learnerTamil": "இறுதி மெய்யெழுத்து இருந்தால்: -을까요? · 먹다 → 먹을까요?"
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ: -ㄹ까요? · 가다 → 갈까요? · 만들다 → 만들까요?",
+              "sourceEnglish": "With no final consonant or final ㄹ: -ㄹ까요? · 가다 → 갈까요? · 만들다 → 만들까요?",
+              "learnerTamil": "இறுதி மெய்யெழுத்து இல்லாவிட்டாலும் இறுதி ㄹ இருந்தாலும்: -ㄹ까요? · 가다 → 갈까요? · 만들다 → 만들까요?"
+            },
+            {
+              "korean": "내일 같이 점심 먹을까요? 우리 주말에 뭐 할까요? 가: 같이 저녁을 만들까요? 나: 네, 좋아요.",
+              "sourceEnglish": "Shall we have lunch together tomorrow? What shall we do this weekend? A: Shall we make dinner together? B: Yes, sounds good.",
+              "learnerTamil": "நாளை சேர்ந்து மதிய உணவு சாப்பிடலாமா? இந்த வார இறுதியில் என்ன செய்யலாம்? அ: சேர்ந்து இரவு உணவு செய்யலாமா? ஆ: சரி, நல்லது."
+            },
+            {
+              "korean": "‘-아요/어요’도 함께 행동할 것을 제안하거나 상대방의 제안을 승낙할 때 사용할 수 있다. 예: 우리 같이 저녁을 먹어요.",
+              "sourceEnglish": "‘-아요/어요’ can also suggest doing something together or accept a suggestion. Example: 우리 같이 저녁을 먹어요.",
+              "learnerTamil": "-아요/어요 வடிவமும் சேர்ந்து ஏதாவது செய்வதை முன்மொழியவோ முன்மொழிவை ஏற்கவோ பயன்படும். எடுத்துக்காட்டு: 우리 같이 저녁을 먹어요."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "내일 같이 점심 먹을까요?",
+              "learnerEnglish": "Shall we have lunch together tomorrow?",
+              "learnerTamil": "நாளை சேர்ந்து மதிய உணவு சாப்பிடலாமா?"
+            },
+            {
+              "korean": "우리 주말에 뭐 할까요?",
+              "learnerEnglish": "What shall we do this weekend?",
+              "learnerTamil": "இந்த வார இறுதியில் நாம் என்ன செய்யலாம்?"
+            },
+            {
+              "korean": "가: 같이 저녁을 만들까요? 나: 네, 좋아요.",
+              "learnerEnglish": "A: Shall we make dinner together? B: Yes, sounds good.",
+              "learnerTamil": "அ: சேர்ந்து இரவு உணவு செய்யலாமா? ஆ: சரி, நல்லது."
+            },
+            {
+              "korean": "가: 테니스를 치고 싶어요. 나: 같이 테니스를 칠까요?",
+              "learnerEnglish": "A: I want to play tennis. B: Shall we play tennis together?",
+              "learnerTamil": "அ: எனக்கு டென்னிஸ் விளையாட வேண்டும். ஆ: சேர்ந்து டென்னிஸ் விளையாடலாமா?"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-18/conversation/suggestion-practice.webp",
+            "alt": "Printed -(으)ㄹ까요? practice images and blank prompts; no answers are filled in.",
+            "width": 1190,
+            "height": 1027
+          },
+          "activities": [
+            {
+              "id": "suggestion-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "lunch-suggestion",
+                  "prompt": {
+                    "korean": "(1) 가: 같이 ____________? 나: 네, 좋아요. 뭐 먹을까요?",
+                    "learnerEnglish": "(1) A: Shall we ____________ together? B: Yes, sounds good. What shall we eat?",
+                    "learnerTamil": "(1) அ: சேர்ந்து ____________லாமா? ஆ: சரி. என்ன சாப்பிடலாம்?"
+                  }
+                },
+                {
+                  "id": "bowling-suggestion",
+                  "prompt": {
+                    "korean": "(2) 가: 내일 같이 ____________? 나: 미안해요. 내일 시간이 없어요.",
+                    "learnerEnglish": "(2) A: Shall we ____________ together tomorrow? B: Sorry. I do not have time tomorrow.",
+                    "learnerTamil": "(2) அ: நாளை சேர்ந்து ____________லாமா? ஆ: மன்னிக்கவும். நாளை எனக்கு நேரமில்லை."
+                  }
+                },
+                {
+                  "id": "meeting-suggestion",
+                  "prompt": {
+                    "korean": "(3) 가: 우리 몇 시에 ____________? 나: 7시 어때요?",
+                    "learnerEnglish": "(3) A: What time shall we ____________? B: How about seven?",
+                    "learnerTamil": "(3) அ: நாம் எத்தனை மணிக்கு ____________? ஆ: ஏழு மணி எப்படி?"
+                  }
+                }
+              ],
+              "note": "All source blanks remain open; no textbook answer key was supplied."
+            },
+            {
+              "id": "suggestion-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "쇼핑하다"
+                },
+                {
+                  "korean": "축구하다"
+                },
+                {
+                  "korean": "스케이트를 타다"
+                }
+              ],
+              "note": "The printed picture cues are included without generated dialogue answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 226,
+      "title": {
+        "korean": "대화 2 · 운동",
+        "sourceEnglish": "CONVERSATION 2 · Sports",
+        "learnerTamil": "உரையாடல் 2 · விளையாட்டுகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-226.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "soccer-club-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "무슨 운동을 좋아해요?",
+            "learnerEnglish": "What sports do you like?",
+            "learnerTamil": "உங்களுக்கு எந்த விளையாட்டு பிடிக்கும்?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 226,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/soccer-dialogue.webp",
+            "alt": "Soccer players pictured alongside the printed conversation about joining a soccer club.",
+            "width": 864,
+            "height": 376
+          },
+          "dialogue": [
+            {
+              "speaker": "민수",
+              "speakerEnglish": "Minsu",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 무슨 운동을 좋아해요?",
+                  "sourceEnglish": "Agung, what sports do you like?",
+                  "learnerTamil": "அகுங், உங்களுக்கு எந்த விளையாட்டு பிடிக்கும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "저는 축구를 좋아해요. 민수 씨는요?",
+                  "sourceEnglish": "I like soccer. What about you, Minsu?",
+                  "learnerTamil": "எனக்குக் கால்பந்து பிடிக்கும். மின்சு, உங்களுக்கு?"
+                }
+              ]
+            },
+            {
+              "speaker": "민수",
+              "speakerEnglish": "Minsu",
+              "lines": [
+                {
+                  "korean": "저도 축구를 좋아해요. 그래서 토요일마다 동호회 친구들하고 같이 축구를 해요.",
+                  "sourceEnglish": "I like soccer too, so I play soccer with my soccer club friends every Saturday.",
+                  "learnerTamil": "எனக்கும் கால்பந்து பிடிக்கும். அதனால் ஒவ்வொரு சனிக்கிழமையும் விளையாட்டுக் குழு நண்பர்களுடன் சேர்ந்து கால்பந்து விளையாடுகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "그래요? 저도 같이 하고 싶어요.",
+                  "sourceEnglish": "Really? I’d like to join too.",
+                  "learnerTamil": "அப்படியா? நானும் சேர்ந்து விளையாட விரும்புகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "민수",
+              "speakerEnglish": "Minsu",
+              "lines": [
+                {
+                  "korean": "그럼 이번 주말에 같이 축구할까요?",
+                  "sourceEnglish": "Then shall we play soccer together this weekend?",
+                  "learnerTamil": "அப்படியானால் இந்த வார இறுதியில் சேர்ந்து கால்பந்து விளையாடலாமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 좋아요. 이번 주말에 만나요.",
+                  "sourceEnglish": "Yes, sounds good. See you this weekend.",
+                  "learnerTamil": "சரி, நல்லது. இந்த வார இறுதியில் சந்திப்போம்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 115,
+            "status": "unavailable",
+            "note": "Track 115 is printed on page 226, but no playable recording was supplied or found in the repository."
+          }
+        },
+        {
+          "id": "sports-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதில் சொல்லிப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 226,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "sports-conversation-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 듣고 질문에 답해 보세요.",
+                "sourceEnglish": "Listen to the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைக் கேட்டு கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "agung-favorite-sport",
+                  "prompt": {
+                    "korean": "아궁 씨는 무슨 운동을 좋아해요?",
+                    "learnerEnglish": "What sport does Agung like?",
+                    "learnerTamil": "அகுங் எந்த விளையாட்டை விரும்புகிறார்?"
+                  }
+                },
+                {
+                  "id": "weekend-soccer-plan",
+                  "prompt": {
+                    "korean": "민수 씨와 아궁 씨는 이번 주말에 무엇을 할 거예요?",
+                    "learnerEnglish": "What will Minsu and Agung do this weekend?",
+                    "learnerTamil": "மின்சுவும் அகுங்கும் இந்த வார இறுதியில் என்ன செய்வார்கள்?"
+                  }
+                }
+              ],
+              "note": "The source prompts are preserved without answers."
+            }
+          ]
+        },
+        {
+          "id": "sports-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 226,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/basketball-club-cue.webp",
+            "alt": "Friends playing basketball together, matching the source speaking-practice image.",
+            "width": 591,
+            "height": 531
+          },
+          "examples": [
+            {
+              "korean": "가: 무슨 운동을 좋아해요?",
+              "learnerEnglish": "A: What sport do you like?",
+              "learnerTamil": "அ: உங்களுக்கு எந்த விளையாட்டு பிடிக்கும்?"
+            },
+            {
+              "korean": "나: 저는 농구를 좋아해요.",
+              "learnerEnglish": "B: I like basketball.",
+              "learnerTamil": "ஆ: எனக்குக் கூடைப்பந்து பிடிக்கும்."
+            },
+            {
+              "korean": "가: 그래요? 저도 농구를 좋아해요. 이번 주말에 같이 농구할까요?",
+              "learnerEnglish": "A: Really? I like basketball too. Shall we play basketball together this weekend?",
+              "learnerTamil": "அ: அப்படியா? எனக்கும் கூடைப்பந்து பிடிக்கும். இந்த வார இறுதியில் சேர்ந்து விளையாடலாமா?"
+            },
+            {
+              "korean": "나: 네, 좋아요. 같이 농구해요.",
+              "learnerEnglish": "B: Yes, sounds good. Let’s play basketball together.",
+              "learnerTamil": "ஆ: சரி, நல்லது. சேர்ந்து கூடைப்பந்து விளையாடுவோம்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "sports-expression-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "learnerEnglish": "Use the provided expressions to practice a conversation.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "농구, 농구하다"
+                },
+                {
+                  "korean": "배드민턴, 배드민턴을 치다"
+                }
+              ],
+              "note": "The source offers sports vocabulary cues; no response is supplied."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-leave-first",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "먼저 들어가세요.",
+            "sourceEnglish": "You can leave first.",
+            "learnerTamil": "நீங்கள் முதலில் செல்லுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 226,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "먼저 들어가세요.",
+              "sourceEnglish": "You can leave first.",
+              "learnerTamil": "நீங்கள் முதலில் செல்லுங்கள்."
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "가",
+              "lines": [
+                {
+                  "korean": "퇴근 시간인데 집에 안 가요?",
+                  "sourceEnglish": "It’s time to go home, aren’t you leaving?",
+                  "learnerTamil": "வேலை முடியும் நேரமாகிவிட்டதே; நீங்கள் வீட்டிற்குச் செல்லவில்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "나",
+              "lines": [
+                {
+                  "korean": "네, 먼저 들어가세요. 저는 이따가 갈게요.",
+                  "sourceEnglish": "Yes, you can leave first. I’ll leave later.",
+                  "learnerTamil": "ஆம், நீங்கள் முதலில் செல்லுங்கள். நான் சிறிது நேரம் கழித்துச் செல்கிறேன்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 116,
+            "status": "unavailable",
+            "note": "Track 116 accompanies the useful expression on page 226, but no playable recording was supplied or found in the repository."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 227,
+      "title": {
+        "korean": "문화와 정보 · 한국인의 여가 생활",
+        "sourceEnglish": "CULTURE & INFORMATION · Korea People's Leisure Activities",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரியர்களின் ஓய்வு நேரச் செயல்பாடுகள்"
+      },
+      "image": "/images/chapter-18/source-pages/page-227.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korean-leisure-activities",
+          "kind": "culture",
+          "title": {
+            "korean": "한국인의 여가 생활",
+            "sourceEnglish": "Korea People's Leisure Activities",
+            "learnerTamil": "கொரியர்களின் ஓய்வு நேரச் செயல்பாடுகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 227,
+            "verification": "verified",
+            "note": "The passage and chart are transcribed as printed; the cited 2023 survey figures have not been independently updated."
+          },
+          "illustration": {
+            "src": "/images/chapter-18/culture/leisure-activity-chart.webp",
+            "alt": "The printed leisure-satisfaction trend rises from 52.5% in 2020 to 49.7% in 2021, 56.6% in 2022, and 60.7% in 2023. The 2023 activity ranking shows TV 60.8%, walking 43.5%, mobile content and OTT 43.3%, chatting or calls 32.8%, shopping or dining 26.3%, internet search or video editing 25.3%, and meeting friends 22.0%.",
+            "width": 733,
+            "height": 360
+          },
+          "paragraphs": [
+            {
+              "korean": "주 52시간 근무제가 정착되고 출퇴근 시간을 탄력적으로 선택할 수 있는 유연근무제가 확대되면서 한국인들의 여가 시간이 늘어나고 있습니다. 문화체육관광부(2023)에서 실시한 ‘국민여가활동조사’에 따르면, 한국인의 평균 여가 시간은 평일에는 3.6시간, 주말에는 5.5시간이라고 합니다. 한국인 10명 가운데 6명은 자신이 즐기는 문화 및 여가 생활에 만족하고 있는 것으로 나타났습니다. 또한 한국인들이 가장 많이 하는 여가 활동에 대해 조사한 결과, ‘TV 시청’이 60.8%로 가장 높게 나타났습니다. ‘산책 및 걷기’가 43.5%, ‘모바일 콘텐츠 및 OTT 시청’이 43.3%로 그 뒤를 이었습니다. 이어 ‘잡담·통화하기’(32.8%), ‘쇼핑·외식’(26.3%), ‘인터넷 검색·영상 편집’(25.3%), ‘친구와의 만남’(22.0%)의 순이었습니다.",
+              "sourceEnglish": "As the 52 hour work week has been established and the flexible working hours system expands, Koreans’ leisure time is increasing. According to the ‘National Leisure Activity Survey’ conducted by the Ministry of Culture, Sports and Tourism (2023), the average leisure time of Koreans is 3.6 hours on weekdays and 5.5 hours on weekends. Six out of ten Koreans are satisfied with their cultural and leisure activities. In a survey on the most common leisure activities for Koreans, watching TV ranked the highest at 60.8%, followed by taking a walk or power-walking (43.5%) and watching mobile content and streaming platforms (43.3%). This was followed by chatting or talking on the phone (32.8%), shopping or dining out (26.3%), internet browsing or video editing (25.3%), and meeting friends (22%).",
+              "learnerTamil": "வாரத்திற்கு 52 மணி நேர வேலைமுறை நிலைபெற்று, நெகிழ்வான வேலைநேரம் விரிவடைவதால் கொரியர்களின் ஓய்வு நேரம் அதிகரிக்கிறது. 2023 தேசிய ஓய்வு செயல்பாடுகள் ஆய்வின்படி, சராசரி ஓய்வு நேரம் வாரநாள்களில் 3.6 மணி; வார இறுதிகளில் 5.5 மணி. பத்தில் ஆறு பேர் தங்கள் கலாசார மற்றும் ஓய்வு வாழ்க்கையில் திருப்தியடைந்துள்ளனர். அதிகம் தெரிவிக்கப்பட்ட செயல்பாடுகள்: தொலைக்காட்சி 60.8%, நடைப்பயிற்சி 43.5%, மொபைல் உள்ளடக்கம்/OTT 43.3%, உரையாடல்/தொலைபேசி 32.8%, ஷாப்பிங்/வெளியில் உணவருந்துதல் 26.3%, இணையத் தேடல்/வீடியோத் திருத்தம் 25.3%, நண்பர்களைச் சந்தித்தல் 22.0%."
+            },
+            {
+              "korean": "한국에서 일과 삶의 조화로운 균형을 중시하는 사회적 분위기가 확산하면서 여가의 질을 높이려는 사람들의 관심 또한 높아지고 있습니다. 여가에 관한 전문 서적이 출간되기도 하고, 대학에 관련 학과가 개설되기도 하였습니다. 큰 부담 없이 여럿이 즐길 수 있는 파크골프나 풋살과 같은 다양한 스포츠 시설도 증설되고 있습니다.",
+              "sourceEnglish": "As a social atmosphere that values work-life balance spreads in Korea, interest in improving the quality of leisure time is also increasing. Books on leisure are being published, and related departments are being established in universities. Various sports facilities, such as park golf and futsal, which can be enjoyed by many without much burden, are also being made available.",
+              "learnerTamil": "கொரியாவில் வேலை–வாழ்க்கை சமநிலையை மதிக்கும் சமூகச் சூழல் பரவுவதால், ஓய்வு நேரத்தின் தரத்தை உயர்த்துவதிலும் ஆர்வம் அதிகரிக்கிறது. ஓய்வு பற்றிய நூல்கள் வெளியிடப்படுகின்றன; பல்கலைக்கழகங்களில் தொடர்புடைய துறைகள் தொடங்கப்படுகின்றன. பலர் எளிதாகச் சேர்ந்து விளையாடக்கூடிய பார்க் கோல்ஃப், ஃபுட்சால் போன்ற விளையாட்டு வசதிகளும் அதிகரிக்கின்றன."
+            }
+          ]
+        },
+        {
+          "id": "hobbies-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "Self-assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 227,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "취미에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about hobbies.",
+              "learnerTamil": "பொழுதுபோக்குகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "좋아하는 운동에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about favorite sports.",
+              "learnerTamil": "எனக்குப் பிடித்த விளையாட்டுகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "어떤 일을 함께 할 것을 제안할 수 있다.",
+              "sourceEnglish": "I can suggest doing something with somebody.",
+              "learnerTamil": "ஒருவருடன் சேர்ந்து ஏதாவது செய்ய முன்மொழிய முடியும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "hobbies-self-check",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "자신의 학습을 확인하고 각 항목을 체크하세요.",
+                "sourceEnglish": "Review your learning and check each statement.",
+                "learnerTamil": "உங்கள் கற்றலை மதிப்பிட்டு ஒவ்வொரு கூற்றுக்கும் குறியிடுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "취미에 대해 말할 수 있다.",
+                  "sourceEnglish": "I can talk about hobbies.",
+                  "learnerTamil": "பொழுதுபோக்குகளைப் பற்றிப் பேச முடியும்."
+                },
+                {
+                  "korean": "좋아하는 운동에 대해 말할 수 있다.",
+                  "sourceEnglish": "I can talk about favorite sports.",
+                  "learnerTamil": "எனக்குப் பிடித்த விளையாட்டுகளைப் பற்றிப் பேச முடியும்."
+                },
+                {
+                  "korean": "어떤 일을 함께 할 것을 제안할 수 있다.",
+                  "sourceEnglish": "I can suggest doing something with somebody.",
+                  "learnerTamil": "ஒருவருடன் சேர்ந்து ஏதாவது செய்ய முன்மொழிய முடியும்."
+                }
+              ],
+              "note": "All three printed self-assessment checkboxes remain unmarked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 228,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-18/source-pages/page-228.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hobbies-eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 228,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/reading-picture-options.webp",
+            "alt": "The four printed picture choices for reading question 1; no choice is marked.",
+            "width": 1190,
+            "height": 437
+          },
+          "activities": [
+            {
+              "id": "reading-picture-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Choose the picture related to the following statement.",
+                "learnerTamil": "கீழ்கண்ட கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q1",
+                  "prompt": {
+                    "korean": "영화를 보고 있습니다.",
+                    "learnerEnglish": "Watching a movie.",
+                    "learnerTamil": "திரைப்படம் பார்த்துக்கொண்டிருக்கிறார்."
+                  }
+                }
+              ],
+              "note": "The source has picture choices; no picture is selected."
+            },
+            {
+              "id": "reading-underlined-sentence",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "동생이 피아노를 쳤어요.",
+                        "learnerEnglish": "My younger sibling played the piano.",
+                        "learnerTamil": "என் தம்பி/தங்கை பியானோ வாசித்தார்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "주말에 배드민턴을 탔어요.",
+                        "learnerEnglish": "I rode badminton on the weekend.",
+                        "learnerTamil": "வார இறுதியில் பேட்மிண்டன் சவாரி செய்தேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "친구와 테니스를 들었어요.",
+                        "learnerEnglish": "I listened to tennis with a friend.",
+                        "learnerTamil": "நண்பருடன் டென்னிஸ் கேட்டேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "바다가 예뻐서 사진을 찍었어요.",
+                        "learnerEnglish": "The sea was beautiful, so I took a photo.",
+                        "learnerTamil": "கடல் அழகாக இருந்ததால் புகைப்படம் எடுத்தேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are retained without identifying the correct sentence."
+            },
+            {
+              "id": "reading-fill-blank-hobby",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "[3–4] Choose the most appropriate word for each blank.",
+                "learnerTamil": "[3–4] ஒவ்வொரு வெற்றிடத்திற்கும் மிகவும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q3",
+                  "prompt": {
+                    "korean": "제 취미는 ____________________입니다. 그래서 저는 시간이 있을 때마다 바다에 가서 물고기를 잡습니다.",
+                    "learnerEnglish": "My hobby is ____________________. So whenever I have time, I go to the sea and catch fish.",
+                    "learnerTamil": "என் பொழுதுபோக்கு ____________________. அதனால் நேரம் கிடைக்கும் போதெல்லாம் கடலுக்குச் சென்று மீன் பிடிக்கிறேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "여행",
+                        "learnerEnglish": "travel",
+                        "learnerTamil": "பயணம்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "등산",
+                        "learnerEnglish": "hiking",
+                        "learnerTamil": "மலை ஏறுதல்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "낚시",
+                        "learnerEnglish": "fishing",
+                        "learnerTamil": "மீன்பிடித்தல்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "독서",
+                        "learnerEnglish": "reading",
+                        "learnerTamil": "வாசித்தல்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "Source blank and all four options are preserved; none is marked as the answer."
+            },
+            {
+              "id": "reading-fill-blank-sports",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Choose the most appropriate word for the blank.",
+                "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q4",
+                  "prompt": {
+                    "korean": "저는 ____________________을/를 좋아합니다. 주말마다 회사 동료들과 축구를 하거나 배드민턴을 칩니다.",
+                    "learnerEnglish": "I like ____________________. Every weekend, I play soccer or badminton with my coworkers.",
+                    "learnerTamil": "எனக்கு ____________________ பிடிக்கும். ஒவ்வொரு வார இறுதியிலும் அலுவலக நண்பர்களுடன் கால்பந்து அல்லது பேட்மிண்டன் விளையாடுகிறேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "운동",
+                        "learnerEnglish": "sports / exercise",
+                        "learnerTamil": "உடற்பயிற்சி / விளையாட்டு"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "음식",
+                        "learnerEnglish": "food",
+                        "learnerTamil": "உணவு"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "날씨",
+                        "learnerEnglish": "weather",
+                        "learnerTamil": "வானிலை"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "쇼핑",
+                        "learnerEnglish": "shopping",
+                        "learnerTamil": "ஷாப்பிங்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are preserved without selecting an answer."
+            },
+            {
+              "id": "reading-leisure-passage",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "Read the following passage and choose the statement that matches it.",
+                "learnerTamil": "கீழுள்ள பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-q5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "주말보다 평일 평균 여가 시간이 더 많습니다.",
+                        "learnerEnglish": "The average leisure time on weekdays is longer than on weekends.",
+                        "learnerTamil": "வார இறுதியைவிட வாரநாள்களில் சராசரி ஓய்வு நேரம் அதிகம்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "유연근무제의 확대로 여가 시간이 줄어들었습니다.",
+                        "learnerEnglish": "Leisure time has decreased as flexible work has expanded.",
+                        "learnerTamil": "நெகிழ்வான வேலைமுறை விரிவடைந்ததால் ஓய்வு நேரம் குறைந்தது."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "한국 사람들은 야외에서 여가 활동을 하지 않습니다.",
+                        "learnerEnglish": "Koreans do not do leisure activities outdoors.",
+                        "learnerTamil": "கொரியர்கள் வெளியில் ஓய்வு நேரச் செயல்களைச் செய்வதில்லை."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "한국인들은 남는 시간에 텔레비전을 가장 많이 봅니다.",
+                        "learnerEnglish": "Koreans watch television most during their free time.",
+                        "learnerTamil": "ஓய்வு நேரத்தில் கொரியர்கள் அதிகமாகத் தொலைக்காட்சி பார்க்கிறார்கள்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "출퇴근 시간을 자유롭게 선택할 수 있는 유연근무제가 확대되면서 한국인의 여가 시간이 늘어나고 있습니다. 한국인의 평균 여가 시간은 평일에는 3.6시간이며, 주말에는 5.5시간입니다. 한국인들은 여가 시간에 텔레비전 시청을 가장 많이 하며, 모바일 콘텐츠를 보기도 합니다. 그리고 야외에서 산책이나 쇼핑을 하며 시간을 보내는 사람도 있습니다.",
+                      "learnerEnglish": "As flexible working hours expand, Koreans’ leisure time is increasing. The average leisure time is 3.6 hours on weekdays and 5.5 hours on weekends. Koreans most often watch television during leisure time; some also watch mobile content or spend time walking or shopping outdoors.",
+                      "learnerTamil": "நெகிழ்வான வேலைநேரம் விரிவடைவதால் கொரியர்களின் ஓய்வு நேரம் அதிகரிக்கிறது. சராசரி ஓய்வு நேரம் வாரநாள்களில் 3.6 மணி; வார இறுதிகளில் 5.5 மணி. ஓய்வு நேரத்தில் தொலைக்காட்சி பார்ப்பதே அதிகம்; மொபைல் உள்ளடக்கம் பார்ப்பதும், வெளியில் நடப்பதும் அல்லது ஷாப்பிங் செய்வதும் உண்டு."
+                    }
+                  ]
+                }
+              ],
+              "note": "All four statements remain unmarked; no reading answer key was supplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 229,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-18/source-pages/page-229.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hobbies-eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 229,
+            "verification": "verified",
+            "note": "The listening script is transcribed as printed. The audio is unavailable and test questions remain unanswered."
+          },
+          "illustration": {
+            "src": "/images/chapter-18/conversation/listening-sport-options.webp",
+            "alt": "The four printed sports picture choices for listening question 1; no choice is marked.",
+            "width": 1190,
+            "height": 456
+          },
+          "activities": [
+            {
+              "id": "listening-picture-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                "learnerTamil": "கேட்டு, ஒலித்த உள்ளடக்கத்துடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q1",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerTamil": "1."
+                  }
+                }
+              ],
+              "note": "The page presents four sports pictures. No recording or selected picture was supplied."
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[2–3] Listen and choose the answer appropriate for each question.",
+                "learnerTamil": "[2–3] கேட்டு ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 영화가 어려워요.",
+                        "learnerEnglish": "Yes, the movie is difficult.",
+                        "learnerTamil": "ஆம், திரைப்படம் கடினமாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "아니요, 영화를 봐요.",
+                        "learnerEnglish": "No, I watch movies.",
+                        "learnerTamil": "இல்லை, நான் திரைப்படம் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "네, 영화가 재미있어요.",
+                        "learnerEnglish": "Yes, the movie is interesting.",
+                        "learnerTamil": "ஆம், திரைப்படம் சுவாரஸ்யமாக இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 영화를 좋아해요.",
+                        "learnerEnglish": "No, I like movies.",
+                        "learnerTamil": "இல்லை, எனக்குத் திரைப்படங்கள் பிடிக்கும்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-q3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "친구하고 봐요.",
+                        "learnerEnglish": "I watch with a friend.",
+                        "learnerTamil": "நண்பருடன் பார்ப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "경기장에서 봐요.",
+                        "learnerEnglish": "I watch at the stadium.",
+                        "learnerTamil": "விளையாட்டு மைதானத்தில் பார்ப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "야구 경기를 봐요.",
+                        "learnerEnglish": "I watch a baseball game.",
+                        "learnerTamil": "பேஸ்பால் போட்டியைப் பார்ப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "토요일 저녁에 봐요.",
+                        "learnerEnglish": "I watch on Saturday evening.",
+                        "learnerTamil": "சனிக்கிழமை மாலை பார்ப்பேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All printed responses are retained without selecting answers."
+            },
+            {
+              "id": "listening-topic-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                "learnerEnglish": "What are the two people talking about?",
+                "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "취미",
+                        "learnerEnglish": "hobbies",
+                        "learnerTamil": "பொழுதுபோக்குகள்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "직업",
+                        "learnerEnglish": "occupation",
+                        "learnerTamil": "தொழில்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "교통",
+                        "learnerEnglish": "transportation",
+                        "learnerTamil": "போக்குவரத்து"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "성격",
+                        "learnerEnglish": "personality",
+                        "learnerTamil": "ஆளுமை"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices remain unmarked."
+            },
+            {
+              "id": "listening-detail-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                "learnerEnglish": "Which statement matches what you hear?",
+                "learnerTamil": "கேட்ட உள்ளடக்கத்துடன் பொருந்தும் கூற்று எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-q5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "남자는 친구를 만났습니다.",
+                        "learnerEnglish": "The man met a friend.",
+                        "learnerTamil": "ஆண் நண்பரைச் சந்தித்தார்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "남자는 콘서트를 봤습니다.",
+                        "learnerEnglish": "The man went to a concert.",
+                        "learnerTamil": "ஆண் இசை நிகழ்ச்சிக்குச் சென்றார்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "여자는 남자와 배드민턴을 쳤습니다.",
+                        "learnerEnglish": "The woman played badminton with the man.",
+                        "learnerTamil": "பெண் ஆணுடன் பேட்மிண்டன் விளையாடினார்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "두 사람은 주말에 같이 밥을 먹었습니다.",
+                        "learnerEnglish": "The two people ate together on the weekend.",
+                        "learnerTamil": "இருவரும் வார இறுதியில் சேர்ந்து உணவு சாப்பிட்டனர்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed choices are preserved without a selected answer."
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "여",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 무슨 운동을 좋아해요?",
+                  "learnerEnglish": "Wangmin, what sports do you like?",
+                  "learnerTamil": "வாங்மின், உங்களுக்கு எந்த விளையாட்டு பிடிக்கும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "저는 축구를 좋아해요.",
+                  "learnerEnglish": "I like soccer.",
+                  "learnerTamil": "எனக்குக் கால்பந்து பிடிக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "영화가 재미있어요?",
+                  "learnerEnglish": "Is the movie interesting?",
+                  "learnerTamil": "திரைப்படம் சுவாரஸ்யமாக இருக்கிறதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "언제 운동 경기를 봐요?",
+                  "learnerEnglish": "When do you watch sports?",
+                  "learnerTamil": "எப்போது விளையாட்டுப் போட்டிகளைப் பார்ப்பீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "저는 영화 보는 것을 좋아해서 영화관에 자주 가요. 딜로바 씨는요?",
+                  "learnerEnglish": "I like watching movies, so I often go to the cinema. What about you, Dilroba?",
+                  "learnerTamil": "திரைப்படம் பார்ப்பது பிடிப்பதால் நான் அடிக்கடி திரையரங்கிற்குச் செல்கிறேன். தில்ரோபா, உங்களுக்கு?"
+                }
+              ]
+            },
+            {
+              "speaker": "여",
+              "lines": [
+                {
+                  "korean": "저는 등산을 좋아해요.",
+                  "learnerEnglish": "I like hiking.",
+                  "learnerTamil": "எனக்கு மலை ஏறுவது பிடிக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "자야 씨, 주말에 뭐 했어요?",
+                  "learnerEnglish": "Jaya, what did you do on the weekend?",
+                  "learnerTamil": "ஜெயா, வார இறுதியில் என்ன செய்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "여",
+              "lines": [
+                {
+                  "korean": "저는 콘서트를 봤어요. 마두 씨는요?",
+                  "learnerEnglish": "I went to a concert. What about you, Madu?",
+                  "learnerTamil": "நான் இசை நிகழ்ச்சிக்குச் சென்றேன். மது, நீங்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "남",
+              "lines": [
+                {
+                  "korean": "저는 친구를 만났어요. 친구랑 점심을 먹고 공원에 가서 배드민턴을 쳤어요.",
+                  "learnerEnglish": "I met a friend. We had lunch, went to the park, and played badminton.",
+                  "learnerTamil": "நான் நண்பரைச் சந்தித்தேன். நண்பருடன் மதிய உணவு சாப்பிட்டு, பூங்காவுக்குச் சென்று பேட்மிண்டன் விளையாடினேன்."
+                }
+              ]
+            }
+          ],
+          "audio": {
+            "track": 117,
+            "status": "unavailable",
+            "note": "Track 117 is printed on page 229. Only the printed script is supplied; no playable recording was found, and no missing lines are reconstructed."
+          }
+        }
+      ]
+    }
+  ]
+}

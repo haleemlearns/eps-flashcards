@@ -410,6 +410,46 @@ for (const file of files) {
       errors.push(`${file}: Chapter 12 source review must list printed pages 160–169 in order.`);
     }
   }
+  if (expectedNumber === 13) {
+    if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 13 must include all 32 vocabulary entries transcribed from pages 171 and 174.`);
+    const expectedCategoryCounts = { Exercise: 3, Meetings: 3, "Religious life": 3, Relaxation: 3, "Related places": 3, "Time and appointments": 4, "Work and free time": 4, "Feelings and moods": 4, "Related words": 5 };
+    for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+      const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+      if (actualCount !== count) errors.push(`${file}: Chapter 13 category ${category} must contain ${count} source items, not ${actualCount}.`);
+    }
+    const expectedSourceEntries = [
+      ["축구하다", "to play soccer", 171], ["헬스를 하다", "to work out", 171], ["탁구를 치다", "to play table tennis", 171],
+      ["고향 사람을 만나다", "to meet hometown people", 171], ["고향 음식을 먹다", "to eat hometown food", 171],
+      ["친구 집을 방문하다", "to visit a friend's house", 171], ["교회/절/사원에 가다", "to go to church/temple/mosque", 171],
+      ["기도를 하다", "to pray", 171], ["예불을 드리다", "to attend a Buddhist service", 171], ["낮잠을 자다", "to take a nap", 171],
+      ["피시방에서 게임을 하다", "to play games at a PC room", 171], ["노래방에서 노래를 부르다", "to sing (a song) at a karaoke room", 171],
+      ["운동장", "sports field", 171], ["헬스장", "gym", 171], ["탁구장", "table tennis hall", 171],
+      ["시간이 있다", "to have time", 174], ["시간이 없다", "to not have time", 174], ["일이 많다", "to have a lot of work", 174],
+      ["일이 적다", "to have little work", 174], ["약속이 있다", "to have an appointment", 174], ["약속이 없다", "to not have an appointment", 174],
+      ["바쁘다", "to be busy", 174], ["한가하다", "to not be busy", 174], ["기분이 좋다", "to feel good", 174],
+      ["기쁘다", "to be happy", 174], ["슬프다", "to be sad", 174], ["피곤하다", "to be tired", 174],
+      ["재미없다", "to be uninteresting", 174], ["즐겁다", "to be enjoyable", 174], ["심심하다", "to be bored", 174],
+      ["술", "alcohol", 174], ["돼지고기", "pork", 174],
+    ];
+    const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+    if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+      errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 171 and 174.`);
+    }
+    for (const item of chapter.vocabulary) {
+      if (!item.sourceEnglish || ![171, 174].includes(item.sourcePage)) {
+        errors.push(`${file}: Chapter 13 vocabulary ${item.id} needs its printed English gloss and source page 171 or 174.`);
+      }
+      if (item.audio !== null) errors.push(`${file}: Chapter 13 vocabulary ${item.id} must not reference an unsupplied textbook recording.`);
+    }
+    const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+    for (const pattern of ["-(으)ㄹ 거예요", "못"]) {
+      if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 13 must include the source grammar pattern ${pattern}.`);
+    }
+    const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 170 + index);
+    if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+      errors.push(`${file}: Chapter 13 source review must list printed pages 170–179 in order.`);
+    }
+  }
 }
 
 for (const file of bookFiles) {
@@ -731,6 +771,37 @@ for (const file of bookFiles) {
         if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
         if (!item.sourceEnglish || ![161, 164].includes(item.sourcePage)) {
           errors.push(`${file}: Chapter 12 vocabulary ${item.id} needs its printed English gloss and source page 161 or 164.`);
+        }
+      }
+    }
+  }
+  if (expectedNumber === 13) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 170 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 13 Book section must preserve printed pages 170–179 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) errors.push(`${file}: Chapter 13 PDF pages must map in order to the supplied ten-page file.`);
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 13 page must remain explicitly source-verified.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-13/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 13 source scans must use the verified page-170–179 WebP sequence.`);
+    }
+    const chapter13BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter13BlockKinds.has(kind)) errors.push(`${file}: Chapter 13 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([88, 89, 90, 91, 92])) {
+      errors.push(`${file}: Chapter 13 must record unavailable source tracks 88–92 exactly once each.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 32) errors.push(`${file}: Chapter 13 Book section must reference all 32 vocabulary items.`);
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![171, 174].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 13 vocabulary ${item.id} needs its printed English gloss and source page 171 or 174.`);
         }
       }
     }

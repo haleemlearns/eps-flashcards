@@ -1,0 +1,1001 @@
+{
+  "chapter": 13,
+  "slug": "chapter-13",
+  "title": "주말 활동",
+  "englishTitle": "Weekend Activities",
+  "description": "Talk about weekend activities and plans, describe feelings and moods, and use -(으)ㄹ 거예요 and 못 in Korean.",
+  "heroImage": "/images/chapter-13/hero-weekend-activities.webp",
+  "categoryDescriptions": {
+    "Exercise": "Weekend exercise: playing soccer, working out, and table tennis (printed page 171).",
+    "Meetings": "Meeting hometown people, eating hometown food, and visiting a friend (printed page 171).",
+    "Religious life": "Going to a place of worship, praying, and attending a Buddhist service (printed page 171).",
+    "Relaxation": "Taking a nap, playing games at a PC room, and singing at a karaoke room (printed page 171).",
+    "Related places": "Sports field, gym, and table tennis hall terms printed below the page 171 vocabulary panels.",
+    "Time and appointments": "Having or not having time and appointments (printed page 174).",
+    "Work and free time": "Having more or less work, being busy, and not being busy (printed page 174).",
+    "Feelings and moods": "Feeling good, happy, sad, or tired (printed page 174).",
+    "Related words": "The five printed related words on page 174: 재미없다, 즐겁다, 심심하다, 술, 돼지고기."
+  },
+  "practicePattern": {
+    "korean": "주말에 뭐 할 거예요? — 친구하고 탁구를 칠 거예요.",
+    "romanization": "Jumare mwo hal geoyeyo? — Chinguhago takgureul chil geoyeyo.",
+    "tamilMeaning": "வார இறுதியில் என்ன செய்யப் போகிறீர்கள்? — நண்பருடன் மேசைப்பந்து விளையாடப் போகிறேன்.",
+    "englishMeaning": "What are you going to do on the weekend? — I'm going to play table tennis with a friend."
+  },
+  "grammarLessons": [
+    {
+      "id": "future-plans-(으)ㄹ-거예요",
+      "koreanPattern": "-(으)ㄹ 거예요",
+      "tamilTitle": "எதிர்காலத் திட்டம் அல்லது நோக்கத்தைக் குறிக்கும் -(으)ㄹ 거예요",
+      "beginnerSummaryTamil": "வினைச்சொல்லுடன் -(으)ㄹ 거예요 சேர்த்து எதிர்காலத் திட்டம் அல்லது நோக்கத்தைச் சொல்லலாம். முதல் அல்லது இரண்டாம் நபரைப் பற்றிப் பேசும்போது இது திட்டம்/விருப்பத்தைக் குறிக்கும்; மூன்றாம் நபரில் ஊகம் அல்லது சாத்தியத்தைக் குறிக்கலாம்.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் உள்ள வினைச்சொல்லுக்கு -을 거예요 சேர்க்கவும்",
+          "formula": "받침 O + -을 거예요",
+          "explanationTamil": "வினைச்சொல் வேர் இறுதி மெய்யில் முடிந்தால் -을 거예요 சேர்க்கவும். எடுத்துக்காட்டு: 먹다 → 먹을 거예요 (சாப்பிடப் போகிறேன்)."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வேருக்கு -ㄹ 거예요 சேர்க்கவும்",
+          "formula": "받침 X / 받침 ㄹ + -ㄹ 거예요",
+          "explanationTamil": "வினைச்சொல் வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ 거예요 சேர்க்கவும். எடுத்துக்காட்டு: 가다 → 갈 거예요 (செல்லப் போகிறேன்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "밥을 먹을 거예요.",
+          "romanization": "Babeul meogeul geoyeyo.",
+          "tamilMeaning": "சாப்பாடு சாப்பிடப் போகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "korean": "기숙사에서 쉴 거예요.",
+          "romanization": "Gisugsaeseo swil geoyeyo.",
+          "tamilMeaning": "விடுதியில் ஓய்வெடுக்கப் போகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "korean": "고향 음식을 만들 거예요.",
+          "romanization": "Gohyang eumsigeul mandeul geoyeyo.",
+          "tamilMeaning": "சொந்த ஊர் உணவைத் தயாரிக்கப் போகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 172
+        },
+        {
+          "korean": "프영은 지금 회사에 있을 거예요.",
+          "romanization": "Peuyeongeun jigeum hoesae isseul geoyeyo.",
+          "tamilMeaning": "ப்ரியோங் இப்போது நிறுவனத்தில் இருக்கலாம்.",
+          "source": "textbook",
+          "sourcePage": 172
+        }
+      ],
+      "tipTamil": "முதல் அல்லது இரண்டாம் நபருடன் -(으)ㄹ 거예요 திட்டம் அல்லது நோக்கத்தைச் சொல்கிறது. மூன்றாம் நபருடன் அது ஒரு நிகழ்வைப் பற்றிய ஊகத்தைக் குறிக்கலாம்.",
+      "sourcePages": [
+        172
+      ]
+    },
+    {
+      "id": "inability-mot",
+      "koreanPattern": "못",
+      "tamilTitle": "செய்ய இயலாமையைக் குறிக்கும் 못",
+      "beginnerSummaryTamil": "திறன் குறைவு அல்லது வேறு காரணத்தால் ஒரு செயலைச் செய்ய முடியாது என்பதை வினைச்சொல்லுக்கு முன் 못 வைத்து சொல்கிறோம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுக்கு முன் 못 வைக்கவும்",
+          "formula": "못 + வினைச்சொல்",
+          "explanationTamil": "திறன் குறைவு அல்லது வேறு காரணத்தால் செயலைச் செய்ய முடியாதபோது, வினைச்சொல்லுக்கு முன் 못 வைக்கவும். எடுத்துக்காட்டு: 친구를 못 만나요 (நண்பரைச் சந்திக்க முடியவில்லை)."
+        },
+        {
+          "titleTamil": "-하다 வினைச்சொற்களை மறுக்கும் போது இடைப்பட்ட இடத்தில் வைக்கவும்",
+          "formula": "பெயர்ச்சொல் + 못 + 하다",
+          "explanationTamil": "பெயர்ச்சொல் + 하다 வடிவத்தை மறுக்கும் போது, பெயர்ச்சொல்லுக்கும் 하다-க்கும் இடையில் 못 வரும். எடுத்துக்காட்டு: 공부를 못 해요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "시간이 없어서 친구를 못 만나요.",
+          "romanization": "Sigani eopseoseo chingureul mot mannayo.",
+          "tamilMeaning": "நேரமில்லாததால் நண்பரைச் சந்திக்க முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 175
+        },
+        {
+          "korean": "바빠서 밥을 못 먹었어요.",
+          "romanization": "Bappaseo babeul mot meogeosseoyo.",
+          "tamilMeaning": "பிஸியாக இருந்ததால் சாப்பாடு சாப்பிட முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 175
+        },
+        {
+          "korean": "비가 와서 운동을 못 해요.",
+          "romanization": "Biga waseo undongeul mot haeyo.",
+          "tamilMeaning": "மழை பெய்வதால் உடற்பயிற்சி செய்ய முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 175
+        },
+        {
+          "korean": "공부를 못 해요.",
+          "romanization": "Gongbureul mot haeyo.",
+          "tamilMeaning": "படிக்க முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 175
+        }
+      ],
+      "tipTamil": "못 என்பது திறன் அல்லது சூழ்நிலையால் இயலாமையைக் குறிக்கும். 안 என்பது பொதுவான மறுப்பு அல்லது பேசுபவரின் விருப்பத்தால் செய்யாமையைக் குறிக்கும். -지 못하다 என்ற வடிவமும் வினைச்சொல்லுக்குப் பிறகு வந்து இயலாமையைச் சொல்கிறது.",
+      "sourcePages": [
+        175,
+        176
+      ]
+    }
+  ],
+  "source": {
+    "file": "13.pdf (user-provided source)",
+    "pages": "170–179",
+    "notes": "All ten supplied PDF pages were rendered at readable resolution and visually reviewed. PDF pages 1–10 map in order to printed pages 170–179. The 32 vocabulary entries and printed English glosses on pp. 171 and 174, both grammar explanations, all visible conversations and practice prompts, the culture text, self-assessment, reading choices, listening choices, and printed listening script are represented. Full source-page scans and source-derived vocabulary, chapter, conversation, and culture images are included. Tamil meanings and other learner support not printed in the source are supplementary; guided-practice examples are labeled. No blank activity response or listening/reading answer has been supplied.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "limitations": [
+      "The PDF refers to original audio tracks 88–92 but contains no playable recordings. Each track is marked unavailable; no recording has been fabricated or substituted.",
+      "Reading, listening, matching, speaking, and fill-in activities are transcribed with their printed choices or blanks only. No source answer key is present in the supplied PDF; no answers are selected or inferred.",
+      "Tamil translations and learner notes are supplementary. English glosses are retained as printed where supplied; any added example is clearly marked guided-practice."
+    ]
+  },
+  "categories": [
+    "Exercise",
+    "Meetings",
+    "Religious life",
+    "Relaxation",
+    "Related places",
+    "Time and appointments",
+    "Work and free time",
+    "Feelings and moods",
+    "Related words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch13-v001",
+      "chapter": 13,
+      "korean": "축구하다",
+      "romanization": "chukguhada",
+      "tamilMeaning": "கால்பந்து விளையாடுதல்",
+      "englishMeaning": "to play soccer",
+      "sourceEnglish": "to play soccer",
+      "category": "Exercise",
+      "image": "/images/chapter-13/vocabulary/weekend-soccer.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 일요일에 축구를 해요.",
+        "romanization": "Jeoneun iryoire chukgureul haeyo.",
+        "tamilMeaning": "நான் ஞாயிற்றுக்கிழமை கால்பந்து விளையாடுகிறேன்.",
+        "englishMeaning": "I play soccer on Sunday.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "exercise"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v002",
+      "chapter": 13,
+      "korean": "헬스를 하다",
+      "romanization": "helseureul hada",
+      "tamilMeaning": "உடற்பயிற்சி செய்தல்",
+      "englishMeaning": "to work out",
+      "sourceEnglish": "to work out",
+      "category": "Exercise",
+      "image": "/images/chapter-13/vocabulary/weekend-workout.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말에 헬스를 해요.",
+        "romanization": "Jumare helseureul haeyo.",
+        "tamilMeaning": "வார இறுதியில் உடற்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I work out on the weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "exercise"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v003",
+      "chapter": 13,
+      "korean": "탁구를 치다",
+      "romanization": "takgureul chida",
+      "tamilMeaning": "மேசைப்பந்து விளையாடுதல்",
+      "englishMeaning": "to play table tennis",
+      "sourceEnglish": "to play table tennis",
+      "category": "Exercise",
+      "image": "/images/chapter-13/vocabulary/weekend-table-tennis.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구하고 탁구를 칠 거예요.",
+        "romanization": "Chinguhago takgureul chil geoyeyo.",
+        "tamilMeaning": "நண்பருடன் மேசைப்பந்து விளையாடப் போகிறேன்.",
+        "englishMeaning": "I'm going to play table tennis with a friend.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "exercise"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v004",
+      "chapter": 13,
+      "korean": "고향 사람을 만나다",
+      "romanization": "gohyang sarameul mannada",
+      "tamilMeaning": "சொந்த ஊர் மக்களைச் சந்தித்தல்",
+      "englishMeaning": "to meet hometown people",
+      "sourceEnglish": "to meet hometown people",
+      "category": "Meetings",
+      "image": "/images/chapter-13/vocabulary/weekend-hometown-friends.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고향 사람들을 만날 거예요.",
+        "romanization": "Gohyang saramdeureul mannal geoyeyo.",
+        "tamilMeaning": "சொந்த ஊர் மக்களைச் சந்திக்கப் போகிறேன்.",
+        "englishMeaning": "I'm going to meet people from my hometown.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "meetings"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v005",
+      "chapter": 13,
+      "korean": "고향 음식을 먹다",
+      "romanization": "gohyang eumsigeul meokda",
+      "tamilMeaning": "சொந்த ஊர் உணவைச் சாப்பிடுதல்",
+      "englishMeaning": "to eat hometown food",
+      "sourceEnglish": "to eat hometown food",
+      "category": "Meetings",
+      "image": "/images/chapter-13/vocabulary/weekend-hometown-food.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "태국 식당에 가서 고향 음식을 먹을 거예요.",
+        "romanization": "Taeguk sikdange gaseo gohyang eumsigeul meogeul geoyeyo.",
+        "tamilMeaning": "தாய் உணவகத்துக்குச் சென்று சொந்த ஊர் உணவைச் சாப்பிடப் போகிறேன்.",
+        "englishMeaning": "I'm going to a Thai restaurant to eat my hometown food.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "meetings"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v006",
+      "chapter": 13,
+      "korean": "친구 집을 방문하다",
+      "romanization": "chingu jibeul bangmunhada",
+      "tamilMeaning": "நண்பரின் வீட்டுக்குச் செல்லுதல்",
+      "englishMeaning": "to visit a friend's house",
+      "sourceEnglish": "to visit a friend's house",
+      "category": "Meetings",
+      "image": "/images/chapter-13/vocabulary/weekend-friends-house.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주말에 친구 집을 방문해요.",
+        "romanization": "Ibeon jumare chingu jibeul bangmunhaeyo.",
+        "tamilMeaning": "இந்த வார இறுதியில் நண்பரின் வீட்டுக்குச் செல்கிறேன்.",
+        "englishMeaning": "I'm visiting a friend's house this weekend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "meetings"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v007",
+      "chapter": 13,
+      "korean": "교회/절/사원에 가다",
+      "romanization": "gyohoe/jeol/sawone gada",
+      "tamilMeaning": "தேவாலயம்/கோவில்/மசூதிக்குச் செல்லுதல்",
+      "englishMeaning": "to go to church/temple/mosque",
+      "sourceEnglish": "to go to church/temple/mosque",
+      "category": "Religious life",
+      "image": "/images/chapter-13/vocabulary/weekend-worship-sites.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일요일에 교회에 가요.",
+        "romanization": "Iryoire gyohoe-e gayo.",
+        "tamilMeaning": "ஞாயிற்றுக்கிழமை தேவாலயத்துக்குச் செல்கிறேன்.",
+        "englishMeaning": "I go to church on Sunday.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "religious-life"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v008",
+      "chapter": 13,
+      "korean": "기도를 하다",
+      "romanization": "gidoreul hada",
+      "tamilMeaning": "பிரார்த்தனை செய்தல்",
+      "englishMeaning": "to pray",
+      "sourceEnglish": "to pray",
+      "category": "Religious life",
+      "image": "/images/chapter-13/vocabulary/weekend-prayer.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기도를 하고 있습니다.",
+        "romanization": "Gidoreul hago itseumnida.",
+        "tamilMeaning": "பிரார்த்தனை செய்து கொண்டிருக்கிறார்.",
+        "englishMeaning": "Someone is praying.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "religious-life"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v009",
+      "chapter": 13,
+      "korean": "예불을 드리다",
+      "romanization": "yebureul deurida",
+      "tamilMeaning": "புத்த வழிபாட்டில் பங்கேற்றல்",
+      "englishMeaning": "to attend a Buddhist service",
+      "sourceEnglish": "to attend a Buddhist service",
+      "category": "Religious life",
+      "image": "/images/chapter-13/vocabulary/weekend-buddhist-service.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불교 신자들은 절에 가서 예불을 드립니다.",
+        "romanization": "Bulgyo sinjadeureun jeore gaseo yebureul deurimnida.",
+        "tamilMeaning": "புத்த மதத்தினர் கோவிலுக்குச் சென்று வழிபாட்டில் பங்கேற்கிறார்கள்.",
+        "englishMeaning": "Buddhists go to temples to participate in religious services.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "religious-life"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v010",
+      "chapter": 13,
+      "korean": "낮잠을 자다",
+      "romanization": "natjameul jada",
+      "tamilMeaning": "பகல் தூக்கம் எடுப்பது",
+      "englishMeaning": "to take a nap",
+      "sourceEnglish": "to take a nap",
+      "category": "Relaxation",
+      "image": "/images/chapter-13/vocabulary/weekend-nap.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일요일에 낮잠을 자요.",
+        "romanization": "Iryoire natjameul jayo.",
+        "tamilMeaning": "ஞாயிற்றுக்கிழமை பகல் தூக்கம் எடுக்கிறேன்.",
+        "englishMeaning": "I take a nap on Sunday.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "relaxation"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v011",
+      "chapter": 13,
+      "korean": "피시방에서 게임을 하다",
+      "romanization": "pisibangeseo geimeul hada",
+      "tamilMeaning": "பிசி அறையில் விளையாடுதல்",
+      "englishMeaning": "to play games at a PC room",
+      "sourceEnglish": "to play games at a PC room",
+      "category": "Relaxation",
+      "image": "/images/chapter-13/vocabulary/weekend-pc-room.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가: 피시방에서 뭐 할 거예요? 나: 게임을 할 거예요.",
+        "romanization": "Ga: Pisibangeseo mwo hal geoyeyo? Na: Geimeul hal geoyeyo.",
+        "tamilMeaning": "அ: பிசி அறையில் என்ன செய்யப் போகிறீர்கள்? ஆ: விளையாடப் போகிறேன்.",
+        "englishMeaning": "A: What are you going to do at the PC room? B: I am going to play games.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "relaxation"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v012",
+      "chapter": 13,
+      "korean": "노래방에서 노래를 부르다",
+      "romanization": "noraebangeseo noraereul bureuda",
+      "tamilMeaning": "கரோக்கி அறையில் பாடல் பாடுதல்",
+      "englishMeaning": "to sing (a song) at a karaoke room",
+      "sourceEnglish": "to sing (a song) at a karaoke room",
+      "category": "Relaxation",
+      "image": "/images/chapter-13/vocabulary/weekend-karaoke.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구하고 노래방에서 노래를 불러요.",
+        "romanization": "Chinguhago noraebangeseo noraereul bulleoyo.",
+        "tamilMeaning": "நண்பருடன் கரோக்கி அறையில் பாடல் பாடுகிறேன்.",
+        "englishMeaning": "I sing at a karaoke room with a friend.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "relaxation"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v013",
+      "chapter": 13,
+      "korean": "운동장",
+      "romanization": "undongjang",
+      "tamilMeaning": "விளையாட்டு மைதானம்",
+      "englishMeaning": "sports field",
+      "sourceEnglish": "sports field",
+      "category": "Related places",
+      "image": "/images/chapter-13/vocabulary/related-sports-field.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운동장에서 뭐 해요? 축구를 해요.",
+        "romanization": "Undongjangeseo mwo haeyo? Chukgureul haeyo.",
+        "tamilMeaning": "விளையாட்டு மைதானத்தில் என்ன செய்கிறீர்கள்? கால்பந்து விளையாடுகிறேன்.",
+        "englishMeaning": "What do you do at the sports field? I play soccer.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v014",
+      "chapter": 13,
+      "korean": "헬스장",
+      "romanization": "helseujang",
+      "tamilMeaning": "உடற்பயிற்சி கூடம்",
+      "englishMeaning": "gym",
+      "sourceEnglish": "gym",
+      "category": "Related places",
+      "image": "/images/chapter-13/vocabulary/related-gym.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "헬스장에서 운동해요.",
+        "romanization": "Helseujangeseo undonghaeyo.",
+        "tamilMeaning": "உடற்பயிற்சி கூடத்தில் உடற்பயிற்சி செய்கிறேன்.",
+        "englishMeaning": "I work out at the gym.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v015",
+      "chapter": 13,
+      "korean": "탁구장",
+      "romanization": "takgujang",
+      "tamilMeaning": "மேசைப்பந்து அரங்கம்",
+      "englishMeaning": "table tennis hall",
+      "sourceEnglish": "table tennis hall",
+      "category": "Related places",
+      "image": "/images/chapter-13/vocabulary/related-table-tennis-hall.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "탁구장에서 탁구를 쳐요.",
+        "romanization": "Takgujangeseo takgureul chyeoyo.",
+        "tamilMeaning": "மேசைப்பந்து அரங்கத்தில் மேசைப்பந்து விளையாடுகிறேன்.",
+        "englishMeaning": "I play table tennis at a table tennis hall.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-places"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 171
+    },
+    {
+      "id": "ch13-v016",
+      "chapter": 13,
+      "korean": "시간이 있다",
+      "romanization": "sigani itda",
+      "tamilMeaning": "நேரம் இருப்பது",
+      "englishMeaning": "to have time",
+      "sourceEnglish": "to have time",
+      "category": "Time and appointments",
+      "image": "/images/chapter-13/vocabulary/feelings-have-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 시간이 있어요.",
+        "romanization": "Oneureun sigani isseoyo.",
+        "tamilMeaning": "இன்று எனக்கு நேரம் இருக்கிறது.",
+        "englishMeaning": "I have time today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "time-and-appointments"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v017",
+      "chapter": 13,
+      "korean": "시간이 없다",
+      "romanization": "sigani eopda",
+      "tamilMeaning": "நேரமில்லாமல் இருப்பது",
+      "englishMeaning": "to not have time",
+      "sourceEnglish": "to not have time",
+      "category": "Time and appointments",
+      "image": "/images/chapter-13/vocabulary/feelings-no-time.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 없어서 친구를 못 만나요.",
+        "romanization": "Sigani eopseoseo chingureul mot mannayo.",
+        "tamilMeaning": "நேரமில்லாததால் நண்பரைச் சந்திக்க முடியவில்லை.",
+        "englishMeaning": "I can't meet my friend because I don't have time.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "time-and-appointments"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v018",
+      "chapter": 13,
+      "korean": "일이 많다",
+      "romanization": "iri manta",
+      "tamilMeaning": "நிறைய வேலை இருப்பது",
+      "englishMeaning": "to have a lot of work",
+      "sourceEnglish": "to have a lot of work",
+      "category": "Work and free time",
+      "image": "/images/chapter-13/vocabulary/feelings-lots-of-work.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일이 많아서 못 만났어요.",
+        "romanization": "Iri manaseo mot mannasseoyo.",
+        "tamilMeaning": "நிறைய வேலை இருந்ததால் சந்திக்க முடியவில்லை.",
+        "englishMeaning": "I could not meet because I had a lot of work.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "work-and-free-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v019",
+      "chapter": 13,
+      "korean": "일이 적다",
+      "romanization": "iri jeokda",
+      "tamilMeaning": "குறைந்த வேலை இருப்பது",
+      "englishMeaning": "to have little work",
+      "sourceEnglish": "to have little work",
+      "category": "Work and free time",
+      "image": "/images/chapter-13/vocabulary/feelings-little-work.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주는 일이 적어요.",
+        "romanization": "Ibeon juneun iri jeogeoyo.",
+        "tamilMeaning": "இந்த வாரம் வேலை குறைவாக இருக்கிறது.",
+        "englishMeaning": "I have little work this week.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "work-and-free-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v020",
+      "chapter": 13,
+      "korean": "약속이 있다",
+      "romanization": "yaksogi itda",
+      "tamilMeaning": "சந்திப்பு இருப்பது",
+      "englishMeaning": "to have an appointment",
+      "sourceEnglish": "to have an appointment",
+      "category": "Time and appointments",
+      "image": "/images/chapter-13/vocabulary/feelings-appointment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 약속이 있어요.",
+        "romanization": "Oneureun yaksogi isseoyo.",
+        "tamilMeaning": "இன்று எனக்கு ஒரு சந்திப்பு இருக்கிறது.",
+        "englishMeaning": "I have an appointment today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "time-and-appointments"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v021",
+      "chapter": 13,
+      "korean": "약속이 없다",
+      "romanization": "yaksogi eopda",
+      "tamilMeaning": "சந்திப்பு இல்லாமல் இருப்பது",
+      "englishMeaning": "to not have an appointment",
+      "sourceEnglish": "to not have an appointment",
+      "category": "Time and appointments",
+      "image": "/images/chapter-13/vocabulary/feelings-no-appointment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 약속이 없어요.",
+        "romanization": "Oneureun yaksogi eopseoyo.",
+        "tamilMeaning": "இன்று எனக்கு எந்தச் சந்திப்பும் இல்லை.",
+        "englishMeaning": "I don't have an appointment today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "time-and-appointments"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v022",
+      "chapter": 13,
+      "korean": "바쁘다",
+      "romanization": "bappeuda",
+      "tamilMeaning": "பிஸியாக இருப்பது",
+      "englishMeaning": "to be busy",
+      "sourceEnglish": "to be busy",
+      "category": "Work and free time",
+      "image": "/images/chapter-13/vocabulary/feelings-busy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요즘 일이 많아서 바빠요.",
+        "romanization": "Yojeum iri manaseo bappayo.",
+        "tamilMeaning": "இந்த நாட்களில் வேலை அதிகமாக இருப்பதால் பிஸியாக இருக்கிறேன்.",
+        "englishMeaning": "I'm busy because I have a lot of work these days.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "work-and-free-time"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v023",
+      "chapter": 13,
+      "korean": "한가하다",
+      "romanization": "hangahada",
+      "tamilMeaning": "ஓய்வாக இருப்பது",
+      "englishMeaning": "to not be busy",
+      "sourceEnglish": "to not be busy",
+      "category": "Work and free time",
+      "image": "/images/chapter-13/vocabulary/feelings-not-busy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 일요일에는 한가해요.",
+        "romanization": "Ibeon iryoireneun hangahaeyo.",
+        "tamilMeaning": "இந்த ஞாயிற்றுக்கிழமை ஓய்வாக இருக்கிறேன்.",
+        "englishMeaning": "I'm free this Sunday.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "work-and-free-time"
+      ],
+      "difficulty": "medium",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v024",
+      "chapter": 13,
+      "korean": "기분이 좋다",
+      "romanization": "gibuni jota",
+      "tamilMeaning": "நல்ல மனநிலையில் இருப்பது",
+      "englishMeaning": "to feel good",
+      "sourceEnglish": "to feel good",
+      "category": "Feelings and moods",
+      "image": "/images/chapter-13/vocabulary/feelings-good.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 기분이 좋아요.",
+        "romanization": "Oneureun gibuni joayo.",
+        "tamilMeaning": "இன்று என் மனநிலை நன்றாக இருக்கிறது.",
+        "englishMeaning": "I feel good today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "feelings-and-moods"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v025",
+      "chapter": 13,
+      "korean": "기쁘다",
+      "romanization": "gippeuda",
+      "tamilMeaning": "மகிழ்ச்சியாக இருப்பது",
+      "englishMeaning": "to be happy",
+      "sourceEnglish": "to be happy",
+      "category": "Feelings and moods",
+      "image": "/images/chapter-13/vocabulary/feelings-happy.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고향 사람을 만나서 기뻐요.",
+        "romanization": "Gohyang sarameul mannaseo gippeoyo.",
+        "tamilMeaning": "சொந்த ஊர் மக்களைச் சந்தித்ததில் மகிழ்ச்சியாக இருக்கிறேன்.",
+        "englishMeaning": "I'm happy to meet people from my hometown.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "feelings-and-moods"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v026",
+      "chapter": 13,
+      "korean": "슬프다",
+      "romanization": "seulpeuda",
+      "tamilMeaning": "சோகமாக இருப்பது",
+      "englishMeaning": "to be sad",
+      "sourceEnglish": "to be sad",
+      "category": "Feelings and moods",
+      "image": "/images/chapter-13/vocabulary/feelings-sad.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조금 슬퍼요.",
+        "romanization": "Jogeum seulpeoyo.",
+        "tamilMeaning": "கொஞ்சம் சோகமாக இருக்கிறேன்.",
+        "englishMeaning": "I'm a little sad.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "feelings-and-moods"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v027",
+      "chapter": 13,
+      "korean": "피곤하다",
+      "romanization": "pigonhada",
+      "tamilMeaning": "சோர்வாக இருப்பது",
+      "englishMeaning": "to be tired",
+      "sourceEnglish": "to be tired",
+      "category": "Feelings and moods",
+      "image": "/images/chapter-13/vocabulary/feelings-tired.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 일을 많이 해서 피곤해요.",
+        "romanization": "Eoje ireul mani haeseo pigonhaeyo.",
+        "tamilMeaning": "நேற்று நிறைய வேலை செய்ததால் சோர்வாக இருக்கிறேன்.",
+        "englishMeaning": "I'm tired because I worked a lot yesterday.",
+        "source": "textbook"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "feelings-and-moods"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v028",
+      "chapter": 13,
+      "korean": "재미없다",
+      "romanization": "jaemieopda",
+      "tamilMeaning": "சுவாரசியமில்லாமல் இருப்பது",
+      "englishMeaning": "to be uninteresting",
+      "sourceEnglish": "to be uninteresting",
+      "category": "Related words",
+      "image": "/images/chapter-13/vocabulary/related-uninteresting.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 책은 재미없어요.",
+        "romanization": "I chaegeun jaemieopseoyo.",
+        "tamilMeaning": "இந்தப் புத்தகம் சுவாரசியமாக இல்லை.",
+        "englishMeaning": "This book is uninteresting.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v029",
+      "chapter": 13,
+      "korean": "즐겁다",
+      "romanization": "jeulgeopda",
+      "tamilMeaning": "மகிழ்ச்சிகரமாக இருப்பது",
+      "englishMeaning": "to be enjoyable",
+      "sourceEnglish": "to be enjoyable",
+      "category": "Related words",
+      "image": "/images/chapter-13/vocabulary/related-enjoyable.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주말이 즐거워요.",
+        "romanization": "Jumari jeulgeowoyo.",
+        "tamilMeaning": "வார இறுதி மகிழ்ச்சியாக இருக்கிறது.",
+        "englishMeaning": "The weekend is enjoyable.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v030",
+      "chapter": 13,
+      "korean": "심심하다",
+      "romanization": "simsimhada",
+      "tamilMeaning": "சலிப்பாக இருப்பது",
+      "englishMeaning": "to be bored",
+      "sourceEnglish": "to be bored",
+      "category": "Related words",
+      "image": "/images/chapter-13/vocabulary/related-bored.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 심심해요.",
+        "romanization": "Oneureun simsimhaeyo.",
+        "tamilMeaning": "இன்று எனக்குச் சலிப்பாக இருக்கிறது.",
+        "englishMeaning": "I'm bored today.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v031",
+      "chapter": 13,
+      "korean": "술",
+      "romanization": "sul",
+      "tamilMeaning": "மது",
+      "englishMeaning": "alcohol",
+      "sourceEnglish": "alcohol",
+      "category": "Related words",
+      "image": "/images/chapter-13/vocabulary/related-alcohol.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 술을 마시지 않아요.",
+        "romanization": "Jeoneun sureul masiji anayo.",
+        "tamilMeaning": "நான் மது அருந்துவதில்லை.",
+        "englishMeaning": "I do not drink alcohol.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    },
+    {
+      "id": "ch13-v032",
+      "chapter": 13,
+      "korean": "돼지고기",
+      "romanization": "dwaejigogi",
+      "tamilMeaning": "பன்றி இறைச்சி",
+      "englishMeaning": "pork",
+      "sourceEnglish": "pork",
+      "category": "Related words",
+      "image": "/images/chapter-13/vocabulary/related-pork.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "돼지고기를 먹어요.",
+        "romanization": "Dwaejigogireul meogeoyo.",
+        "tamilMeaning": "பன்றி இறைச்சி சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat pork.",
+        "source": "guided-practice"
+      },
+      "tags": [
+        "chapter-13",
+        "weekend-activities",
+        "related-words"
+      ],
+      "difficulty": "easy",
+      "sourcePage": 174
+    }
+  ]
+}

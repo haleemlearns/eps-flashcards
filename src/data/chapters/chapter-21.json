@@ -1,0 +1,1385 @@
+{
+  "chapter": 21,
+  "slug": "chapter-21",
+  "title": "병원",
+  "englishTitle": "Hospital",
+  "description": "Use expressions for hospital registration, ask and answer about symptoms, describe conditions with -(으)면, and make polite requests or give prohibitions with -지 마세요.",
+  "heroImage": "/images/chapter-21/hero-hospital.webp",
+  "categoryDescriptions": {
+    "Hospital Registration and Consultations": "Registration, consultations, examinations, treatment, and prescription vocabulary printed on page 251.",
+    "Hospital Related Words": "Related hospital words printed in the vocabulary strip on page 251.",
+    "Body Parts": "Head and body-part vocabulary labeled on the body diagram on page 254.",
+    "Symptoms": "Common illness and symptom expressions printed on page 254.",
+    "Health Related Words": "Related words printed alongside the body-part and symptom vocabulary on page 254."
+  },
+  "practicePattern": {
+    "korean": "처음 병원에 가면 뭘 해야 돼요? — 접수부터 하세요.",
+    "romanization": "Cheoeum byeongwone gamyeon mwo haeya dwaeyo? — Jeopsu-buteo haseyo.",
+    "tamilMeaning": "முதன்முறையாக மருத்துவமனைக்குச் சென்றால் என்ன செய்ய வேண்டும்? — முதலில் பதிவு செய்யுங்கள்.",
+    "englishMeaning": "What should I do when I first go to a hospital? — Register first.",
+    "note": "Printed model dialogue on page 252; the source exercise blanks remain unanswered."
+  },
+  "grammarLessons": [
+    {
+      "id": "condition--eumyeon",
+      "koreanPattern": "-(으)면",
+      "tamilTitle": "நிபந்தனை அல்லது முன்கணிப்பைக் குறிக்கும் -(으)면",
+      "beginnerSummaryTamil": "ஒரு செயல் அல்லது நிலை மற்றொரு செயலுக்கான நிபந்தனை அல்லது முன்கணிப்பாக இருப்பதைச் சொல்ல வினைச்சொல் அல்லது பெயரடையுடன் -(으)면 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் இருந்தால் -으면 சேர்க்கவும்",
+          "formula": "받침 O: 먹다 → 먹으면",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை அடிவேரில் இறுதி மெய் இருந்தால் -으면 பயன்படுத்தவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால் -면 சேர்க்கவும்",
+          "formula": "받침 X: 아프다 → 아프면",
+          "explanationTamil": "இறுதி மெய் இல்லாத அடிவேருக்கு -면 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "ㄹ-இல் முடியும் அடிவேருக்கும் -면 சேர்க்கவும்",
+          "formula": "살다 → 살면",
+          "explanationTamil": "ㄹ-இல் முடியும் அடிவேருக்குப் பிறகும் -면 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "먹다 → 먹으면",
+          "romanization": "Meokda → meogeumyeon",
+          "tamilMeaning": "சாப்பிடு → சாப்பிட்டால்.",
+          "source": "textbook",
+          "sourcePage": 252
+        },
+        {
+          "korean": "아프다 → 아프면",
+          "romanization": "Apeuda → apeumyeon",
+          "tamilMeaning": "வலிக்கிறது → வலித்தால்.",
+          "source": "textbook",
+          "sourcePage": 252
+        },
+        {
+          "korean": "살다 → 살면",
+          "romanization": "Salda → salmyeon",
+          "tamilMeaning": "வாழ் → வாழ்ந்தால்.",
+          "source": "textbook",
+          "sourcePage": 252
+        },
+        {
+          "korean": "시간이 있으면 공원에서 축구해요.",
+          "romanization": "Sigani isseumyeon gongwoneseo chukguhaeyo.",
+          "tamilMeaning": "நேரம் இருந்தால் பூங்காவில் கால்பந்து விளையாடுவேன்.",
+          "source": "textbook",
+          "sourcePage": 252
+        },
+        {
+          "korean": "아지자 씨 전화번호를 알면 가르쳐 주세요.",
+          "romanization": "Ajija ssi jeonhwabeonhoreul almyeon gareuchyeo juseyo.",
+          "tamilMeaning": "அஜிசாவின் தொலைபேசி எண் தெரிந்தால் சொல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 252
+        },
+        {
+          "korean": "가: 한국에 가면 뭐 하고 싶어요? 나: 한국 회사에서 일하고 싶어요.",
+          "romanization": "Ga: Hanguge gamyeon mwo hago sipeoyo? Na: Hanguk hoesaeseo ilhago sipeoyo.",
+          "tamilMeaning": "அ: கொரியாவுக்குச் சென்றால் என்ன செய்ய விரும்புகிறீர்கள்? ஆ: கொரிய நிறுவனத்தில் வேலை செய்ய விரும்புகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 252
+        }
+      ],
+      "tipTamil": "பெயரடைகளும் வினைச்சொற்களும் இரண்டிலும் இந்த வடிவம் பயன்படும். இறுதி மெய்யை வைத்து -으면 அல்லது -면 என்பதைத் தேர்வு செய்யுங்கள்.",
+      "sourcePages": [
+        252
+      ]
+    },
+    {
+      "id": "prohibition--ji-maseyo",
+      "koreanPattern": "-지 마세요",
+      "tamilTitle": "மரியாதையான வேண்டுகோள் அல்லது தடை: -지 마세요",
+      "beginnerSummaryTamil": "ஒருவரிடம் ஒரு செயலைச் செய்ய வேண்டாம் என்று மரியாதையாகக் கேட்கவும் அல்லது தடை விதிக்கவும் வினைச்சொல் அடிவேருடன் -지 마세요 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அடிவேருடன் -지 마세요 சேர்க்கவும்",
+          "formula": "வினைவேர் + -지 마세요",
+          "explanationTamil": "செய்ய வேண்டாம் என்று மரியாதையாகக் கூற, வினைச்சொல் அடிவேருக்குப் பிறகு -지 마세요 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "செயலைத் தவிர்க்குமாறு கோரவும் அல்லது தடை விதிக்கவும்",
+          "formula": "앉다 → 앉지 마세요 · 들어가다 → 들어가지 마세요",
+          "explanationTamil": "இந்த வடிவம் சாதாரண வேண்டுகோளாகவும் குறிப்பிட்ட செயலைத் தடைசெய்யவும் பயன்படும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "여기에 앉지 마세요.",
+          "romanization": "Yeogie anji maseyo.",
+          "tamilMeaning": "இங்கே உட்கார வேண்டாம்.",
+          "source": "textbook",
+          "sourcePage": 255
+        },
+        {
+          "korean": "신발을 신고 방에 들어가지 마세요.",
+          "romanization": "Sinbareul singo bange deureogaji maseyo.",
+          "tamilMeaning": "காலணிகளை அணிந்துகொண்டு அறைக்குள் செல்ல வேண்டாம்.",
+          "source": "textbook",
+          "sourcePage": 255
+        },
+        {
+          "korean": "눈이 많이 올 때는 등산하지 마세요.",
+          "romanization": "Nuni mani ol ttaeneun deungsanhaji maseyo.",
+          "tamilMeaning": "பனி அதிகமாகப் பெய்யும்போது மலை ஏறச் செல்லாதீர்கள்.",
+          "source": "textbook",
+          "sourcePage": 255
+        },
+        {
+          "korean": "배가 아프면 찬 음식을 먹지 마세요.",
+          "romanization": "Baega apeumyeon chan eumsigeul meokji maseyo.",
+          "tamilMeaning": "வயிறு வலித்தால் குளிர்ந்த உணவைச் சாப்பிடாதீர்கள்.",
+          "source": "textbook",
+          "sourcePage": 256
+        },
+        {
+          "korean": "그리고 말을 많이 하지 마세요.",
+          "romanization": "Geurigo mareul mani haji maseyo.",
+          "tamilMeaning": "மேலும் அதிகமாகப் பேசாதீர்கள்.",
+          "source": "textbook",
+          "sourcePage": 256
+        }
+      ],
+      "tipTamil": "இந்த வடிவம் -지 마세요 என்ற மரியாதையான வடிவில் முடிகிறது; இது கடுமையான கட்டளை மட்டுமல்ல, அன்பான அறிவுரையாகவும் பயன்படும்.",
+      "sourcePages": [
+        255,
+        256
+      ]
+    }
+  ],
+  "source": {
+    "file": "21.pdf (user-provided source)",
+    "pages": "Printed pages 250–259",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 250–259. The opening objectives and dialogue, hospital and body-part vocabulary, both grammar lessons and exercises, both conversations, pronunciation, useful expression, Korean medical-system culture, self-assessment, five reading questions, five listening questions, and the printed listening script are represented. Source exercise blanks and multiple-choice items remain unanswered.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+    ],
+    "limitations": [
+      "Audio tracks 128–132 are printed in the supplied pages, but no playable recordings were supplied or found in the repository. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "No answer key appears in the supplied pages. Grammar blanks, vocabulary picture-dialogue blanks, self-assessment boxes, and reading/listening choices remain unanswered or unmarked.",
+      "Tamil translations, romanization, and vocabulary-card example sentences marked guided-practice are supplementary learner support; printed English glosses and textbook examples remain identified as source text.",
+      "The health-insurance and identification-document notice on page 257 is transcribed as dated May 20, 2024; it is source material, not independent current-policy guidance."
+    ]
+  },
+  "categories": [
+    "Hospital Registration and Consultations",
+    "Hospital Related Words",
+    "Body Parts",
+    "Symptoms",
+    "Health Related Words"
+  ],
+  "vocabulary": [
+    {
+      "korean": "접수를 하다",
+      "romanization": "jeopsureul hada",
+      "tamilMeaning": "மருத்துவமனையில் பதிவு செய்ய",
+      "englishMeaning": "to register",
+      "sourceEnglish": "to register",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/register.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "처음 병원에 가면 접수부터 하세요.",
+        "romanization": "Cheoeum byeongwone gamyeon jeopsu-buteo haseyo.",
+        "tamilMeaning": "முதல்முறையாக மருத்துவமனைக்குச் சென்றால் முதலில் பதிவு செய்யுங்கள்.",
+        "englishMeaning": "When you first go to a hospital, register first.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "registration"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v001",
+      "chapter": 21
+    },
+    {
+      "korean": "기다리다",
+      "romanization": "gidarida",
+      "tamilMeaning": "காத்திருக்க",
+      "englishMeaning": "to wait",
+      "sourceEnglish": "to wait",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/wait.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잠시만 기다리세요.",
+        "romanization": "Jamsiman gidariseyo.",
+        "tamilMeaning": "சிறிது நேரம் காத்திருங்கள்.",
+        "englishMeaning": "Please wait a moment.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "waiting"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v002",
+      "chapter": 21
+    },
+    {
+      "korean": "체온을 재다",
+      "romanization": "cheoneul jaeda",
+      "tamilMeaning": "உடல் வெப்பநிலையை அளக்க",
+      "englishMeaning": "to take one's temperature",
+      "sourceEnglish": "to take one's temperature",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/take-temperature.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "간호사가 체온을 재요.",
+        "romanization": "Ganhosaga cheoneul jaeyo.",
+        "tamilMeaning": "செவிலியர் உடல் வெப்பநிலையை அளக்கிறார்.",
+        "englishMeaning": "The nurse takes the temperature.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "examination"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v003",
+      "chapter": 21
+    },
+    {
+      "korean": "진료를 하다/받다",
+      "romanization": "jillyoreul hada/batda",
+      "tamilMeaning": "மருத்துவ ஆலோசனை வழங்க / பெற",
+      "englishMeaning": "to provide/receive a medical consultation",
+      "sourceEnglish": "to provide/receive a medical consultation",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/consultation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "의사 선생님께 진료를 받았어요.",
+        "romanization": "Uisa seonsaengnimkke jillyoreul badasseoyo.",
+        "tamilMeaning": "மருத்துவரிடம் மருத்துவ ஆலோசனை பெற்றேன்.",
+        "englishMeaning": "I had a consultation with the doctor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "consultation"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v004",
+      "chapter": 21
+    },
+    {
+      "korean": "치료를 하다/받다",
+      "romanization": "chiryoreul hada/batda",
+      "tamilMeaning": "சிகிச்சை அளிக்க / பெற",
+      "englishMeaning": "to provide/receive treatment",
+      "sourceEnglish": "to provide/receive treatment",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/treatment.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요하면 병원에서 치료를 받아요.",
+        "romanization": "Piryohamyeon byeongwoneseo chiryoreul badayo.",
+        "tamilMeaning": "தேவைப்பட்டால் மருத்துவமனையில் சிகிச்சை பெறுங்கள்.",
+        "englishMeaning": "If needed, receive treatment at the hospital.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "treatment"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v005",
+      "chapter": 21
+    },
+    {
+      "korean": "엑스레이를 찍다",
+      "romanization": "eksureireul jjikda",
+      "tamilMeaning": "எக்ஸ்-ரே எடுக்க",
+      "englishMeaning": "to take an x-ray",
+      "sourceEnglish": "to take an x-ray",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/x-ray.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "의사 선생님이 엑스레이를 찍어요.",
+        "romanization": "Uisa seonsaengnimi eksureireul jjigeoyo.",
+        "tamilMeaning": "மருத்துவர் எக்ஸ்-ரே எடுக்கிறார்.",
+        "englishMeaning": "The doctor takes an x-ray.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "examination"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v006",
+      "chapter": 21
+    },
+    {
+      "korean": "주사를 놓다/맞다",
+      "romanization": "jusareul nota/matda",
+      "tamilMeaning": "ஊசி போட / ஊசி பெற",
+      "englishMeaning": "to give/get an injection",
+      "sourceEnglish": "to give/get an injection",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/injection.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주사가 많이 아파요?",
+        "romanization": "Jusaga mani apayo?",
+        "tamilMeaning": "ஊசி மிகவும் வலிக்கிறதா?",
+        "englishMeaning": "Does the injection hurt a lot?",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "treatment"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v007",
+      "chapter": 21
+    },
+    {
+      "korean": "수술을 하다/받다",
+      "romanization": "susureul hada/batda",
+      "tamilMeaning": "அறுவை சிகிச்சை செய்ய / பெற",
+      "englishMeaning": "to perform/undergo surgery",
+      "sourceEnglish": "to perform/undergo surgery",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/surgery.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "큰 병원에서 수술을 받아요.",
+        "romanization": "Keun byeongwoneseo susureul badayo.",
+        "tamilMeaning": "பெரிய மருத்துவமனையில் அறுவை சிகிச்சை பெறுகிறேன்.",
+        "englishMeaning": "I am having surgery at a large hospital.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "treatment"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v008",
+      "chapter": 21
+    },
+    {
+      "korean": "처방을 하다/받다",
+      "romanization": "cheobangeul hada/batda",
+      "tamilMeaning": "மருந்து பரிந்துரைக்க / பரிந்துரையைப் பெற",
+      "englishMeaning": "to prescribe/receive a prescription",
+      "sourceEnglish": "to prescribe/receive a prescription",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/prescribe.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "의사 선생님이 약을 처방해요.",
+        "romanization": "Uisa seonsaengnimi yageul cheobanghaeyo.",
+        "tamilMeaning": "மருத்துவர் மருந்தைப் பரிந்துரைக்கிறார்.",
+        "englishMeaning": "The doctor prescribes medicine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "medicine"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v009",
+      "chapter": 21
+    },
+    {
+      "korean": "약",
+      "romanization": "yak",
+      "tamilMeaning": "மருந்து",
+      "englishMeaning": "medicine",
+      "sourceEnglish": "medicine",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/medicine.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "약을 드시고 따뜻한 물을 많이 드세요.",
+        "romanization": "Yageul deusigo ttatteuthan mureul mani deuseyo.",
+        "tamilMeaning": "மருந்தை எடுத்துக்கொண்டு வெதுவெதுப்பான தண்ணீரை நிறையக் குடியுங்கள்.",
+        "englishMeaning": "Take the medicine and drink plenty of warm water.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "medicine"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v010",
+      "chapter": 21
+    },
+    {
+      "korean": "신분증",
+      "romanization": "sinbunjeung",
+      "tamilMeaning": "அடையாள அட்டை",
+      "englishMeaning": "identification card",
+      "sourceEnglish": "identification card",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/identification-card.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신분증 여기 있어요.",
+        "romanization": "Sinbunjeung yeogi isseoyo.",
+        "tamilMeaning": "இதோ அடையாள அட்டை.",
+        "englishMeaning": "Here is my identification card.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "documents"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v011",
+      "chapter": 21
+    },
+    {
+      "korean": "처방전",
+      "romanization": "cheobangjeon",
+      "tamilMeaning": "மருந்துச் சீட்டு",
+      "englishMeaning": "prescription",
+      "sourceEnglish": "prescription",
+      "category": "Hospital Registration and Consultations",
+      "image": "/images/chapter-21/vocabulary/prescription.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "처방전을 드릴게요.",
+        "romanization": "Cheobangjeoneul deurilgeyo.",
+        "tamilMeaning": "மருந்துச் சீட்டைத் தருகிறேன்.",
+        "englishMeaning": "I will give you a prescription.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "medicine"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v012",
+      "chapter": 21
+    },
+    {
+      "korean": "저희",
+      "romanization": "jeohui",
+      "tamilMeaning": "நாங்கள் / எங்கள் (தாழ்மையான மரியாதை வடிவம்)",
+      "englishMeaning": "we / our (humble form)",
+      "sourceEnglish": "we/our (humble form of 우리)",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/register.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저희 병원에 처음 오셨어요?",
+        "romanization": "Jeohui byeongwone cheoeum osyeosseoyo?",
+        "tamilMeaning": "எங்கள் மருத்துவமனைக்கு முதல்முறையாக வந்துள்ளீர்களா?",
+        "englishMeaning": "Is this your first time at our hospital?",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v013",
+      "chapter": 21
+    },
+    {
+      "korean": "처음",
+      "romanization": "cheoeum",
+      "tamilMeaning": "முதல் முறை",
+      "englishMeaning": "first time",
+      "sourceEnglish": "first time",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/wait.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저희 병원에 처음 오셨어요?",
+        "romanization": "Jeohui byeongwone cheoeum osyeosseoyo?",
+        "tamilMeaning": "எங்கள் மருத்துவமனைக்கு முதல்முறையாக வந்துள்ளீர்களா?",
+        "englishMeaning": "Is this your first time at our hospital?",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v014",
+      "chapter": 21
+    },
+    {
+      "korean": "전화번호",
+      "romanization": "jeonhwabeonho",
+      "tamilMeaning": "தொலைபேசி எண்",
+      "englishMeaning": "phone number",
+      "sourceEnglish": "phone number",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/identification-card.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름과 전화번호를 써 주세요.",
+        "romanization": "Ireumgwa jeonhwabeonhoreul sseo juseyo.",
+        "tamilMeaning": "உங்கள் பெயரையும் தொலைபேசி எண்ணையும் எழுதுங்கள்.",
+        "englishMeaning": "Please write your name and phone number.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v015",
+      "chapter": 21
+    },
+    {
+      "korean": "보호자",
+      "romanization": "bohoja",
+      "tamilMeaning": "பாதுகாவலர் / பொறுப்பாளர்",
+      "englishMeaning": "guardian",
+      "sourceEnglish": "guardian",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/consultation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보호자가 함께 병원에 왔어요.",
+        "romanization": "Bohogaja hamkke byeongwone wasseoyo.",
+        "tamilMeaning": "பாதுகாவலர் உடன் மருத்துவமனைக்கு வந்தார்.",
+        "englishMeaning": "The guardian came to the hospital too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v016",
+      "chapter": 21
+    },
+    {
+      "korean": "진료실",
+      "romanization": "jillyosil",
+      "tamilMeaning": "மருத்துவ ஆலோசனை அறை",
+      "englishMeaning": "consultation room",
+      "sourceEnglish": "consultation room",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/consultation.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름을 부르면 진료실로 들어가세요.",
+        "romanization": "Ireumeul bureumyeon jillyosillo deureogaseyo.",
+        "tamilMeaning": "பெயரை அழைத்ததும் ஆலோசனை அறைக்குள் செல்லுங்கள்.",
+        "englishMeaning": "Go into the consultation room when your name is called.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v017",
+      "chapter": 21
+    },
+    {
+      "korean": "부르다",
+      "romanization": "bureuda",
+      "tamilMeaning": "அழைக்க",
+      "englishMeaning": "to call",
+      "sourceEnglish": "to call",
+      "category": "Hospital Related Words",
+      "image": "/images/chapter-21/vocabulary/wait.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름을 부르면 진료실로 들어가세요.",
+        "romanization": "Ireumeul bureumyeon jillyosillo deureogaseyo.",
+        "tamilMeaning": "பெயரை அழைத்ததும் ஆலோசனை அறைக்குள் செல்லுங்கள்.",
+        "englishMeaning": "Go into the consultation room when your name is called.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 251,
+      "id": "ch21-v018",
+      "chapter": 21
+    },
+    {
+      "korean": "머리",
+      "romanization": "meori",
+      "tamilMeaning": "தலை",
+      "englishMeaning": "head",
+      "sourceEnglish": "head",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/head.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목이 너무 아프고 머리도 아파요.",
+        "romanization": "Mogi neomu apeugo meorido apayo.",
+        "tamilMeaning": "தொண்டை மிகவும் வலிக்கிறது; தலையும் வலிக்கிறது.",
+        "englishMeaning": "My throat hurts a lot, and I have a headache too.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v019",
+      "chapter": 21
+    },
+    {
+      "korean": "귀",
+      "romanization": "gwi",
+      "tamilMeaning": "காது",
+      "englishMeaning": "ear",
+      "sourceEnglish": "ear",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/ear.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "귀가 아프면 병원에 가세요.",
+        "romanization": "Gwiga apeumyeon byeongwone gaseyo.",
+        "tamilMeaning": "காது வலித்தால் மருத்துவமனைக்குச் செல்லுங்கள்.",
+        "englishMeaning": "If your ear hurts, go to the hospital.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v020",
+      "chapter": 21
+    },
+    {
+      "korean": "얼굴",
+      "romanization": "eolgul",
+      "tamilMeaning": "முகம்",
+      "englishMeaning": "face",
+      "sourceEnglish": "face",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/face.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "얼굴이 빨개졌어요.",
+        "romanization": "Eolguri ppalgaejyeosseoyo.",
+        "tamilMeaning": "முகம் சிவந்துவிட்டது.",
+        "englishMeaning": "My face has turned red.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v021",
+      "chapter": 21
+    },
+    {
+      "korean": "눈",
+      "romanization": "nun",
+      "tamilMeaning": "கண்",
+      "englishMeaning": "eye",
+      "sourceEnglish": "eye",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/eye.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "눈이 아파요? 눈이 빨개요.",
+        "romanization": "Nuni apayo? Nuni ppalgaeyo.",
+        "tamilMeaning": "கண் வலிக்கிறதா? கண் சிவந்திருக்கிறது.",
+        "englishMeaning": "Does your eye hurt? Your eye is red.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v022",
+      "chapter": 21
+    },
+    {
+      "korean": "코",
+      "romanization": "ko",
+      "tamilMeaning": "மூக்கு",
+      "englishMeaning": "nose",
+      "sourceEnglish": "nose",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/nose.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "코가 막혀서 숨쉬기 힘들어요.",
+        "romanization": "Koga makhyeoseo sumswigi himdeureoyo.",
+        "tamilMeaning": "மூக்கு அடைத்திருப்பதால் சுவாசிக்கக் கடினமாக இருக்கிறது.",
+        "englishMeaning": "My nose is blocked, so it is hard to breathe.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v023",
+      "chapter": 21
+    },
+    {
+      "korean": "입",
+      "romanization": "ip",
+      "tamilMeaning": "வாய்",
+      "englishMeaning": "mouth",
+      "sourceEnglish": "mouth",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/mouth.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "입을 크게 벌려 보세요.",
+        "romanization": "Ibeul keuge beollyeo boseyo.",
+        "tamilMeaning": "வாயை அகலமாகத் திறந்து பாருங்கள்.",
+        "englishMeaning": "Please open your mouth wide.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v024",
+      "chapter": 21
+    },
+    {
+      "korean": "이",
+      "romanization": "i",
+      "tamilMeaning": "பல்",
+      "englishMeaning": "tooth",
+      "sourceEnglish": "tooth",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/tooth.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이가 아프면 치과에 가세요.",
+        "romanization": "Iga apeumyeon chigwae gaseyo.",
+        "tamilMeaning": "பல் வலித்தால் பல் மருத்துவமனைக்குச் செல்லுங்கள்.",
+        "englishMeaning": "If your tooth hurts, go to the dentist.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v025",
+      "chapter": 21
+    },
+    {
+      "korean": "가슴",
+      "romanization": "gaseum",
+      "tamilMeaning": "மார்பு",
+      "englishMeaning": "chest",
+      "sourceEnglish": "chest",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/chest.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가슴이 답답하면 의사에게 말하세요.",
+        "romanization": "Gaseumi dapdaphamyeon uisa-ege malhaseyo.",
+        "tamilMeaning": "மார்பு இறுக்கமாக இருந்தால் மருத்துவரிடம் சொல்லுங்கள்.",
+        "englishMeaning": "Tell the doctor if your chest feels tight.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v026",
+      "chapter": 21
+    },
+    {
+      "korean": "어깨",
+      "romanization": "eokkae",
+      "tamilMeaning": "தோள்",
+      "englishMeaning": "shoulder",
+      "sourceEnglish": "shoulder",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/shoulder.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "옷을 어깨 위로 올려 주세요.",
+        "romanization": "Oseul eokkae wiro ollyeo juseyo.",
+        "tamilMeaning": "உடையைத் தோளுக்கு மேலே உயர்த்துங்கள்.",
+        "englishMeaning": "Please raise your clothes above your shoulder.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v027",
+      "chapter": 21
+    },
+    {
+      "korean": "팔",
+      "romanization": "pal",
+      "tamilMeaning": "கை (தோளிலிருந்து மணிக்கட்டு வரை)",
+      "englishMeaning": "arm",
+      "sourceEnglish": "arm",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/arm.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "팔을 천천히 움직이세요.",
+        "romanization": "Pareul cheoncheonhi umjigiseyo.",
+        "tamilMeaning": "கையை மெதுவாக அசையுங்கள்.",
+        "englishMeaning": "Move your arm slowly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v028",
+      "chapter": 21
+    },
+    {
+      "korean": "손",
+      "romanization": "son",
+      "tamilMeaning": "கை (உள்ளங்கை மற்றும் விரல்கள்)",
+      "englishMeaning": "hand",
+      "sourceEnglish": "hand",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/hand.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손을 다쳤어요.",
+        "romanization": "Soneul dachyeosseoyo.",
+        "tamilMeaning": "கையில் காயம் ஏற்பட்டது.",
+        "englishMeaning": "I hurt my hand.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v029",
+      "chapter": 21
+    },
+    {
+      "korean": "몸",
+      "romanization": "mom",
+      "tamilMeaning": "உடல்",
+      "englishMeaning": "body",
+      "sourceEnglish": "body",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/body.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "몸이 아프면 쉬세요.",
+        "romanization": "Momi apeumyeon swiseyo.",
+        "tamilMeaning": "உடல் நலமில்லாவிட்டால் ஓய்வெடுங்கள்.",
+        "englishMeaning": "If you feel unwell, get some rest.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v030",
+      "chapter": 21
+    },
+    {
+      "korean": "배",
+      "romanization": "bae",
+      "tamilMeaning": "வயிறு",
+      "englishMeaning": "stomach",
+      "sourceEnglish": "stomach",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/stomach.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배가 아프면 찬 음식을 먹지 마세요.",
+        "romanization": "Baega apeumyeon chan eumsigeul meokji maseyo.",
+        "tamilMeaning": "வயிறு வலித்தால் குளிர்ந்த உணவைச் சாப்பிடாதீர்கள்.",
+        "englishMeaning": "If your stomach hurts, do not eat cold food.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v031",
+      "chapter": 21
+    },
+    {
+      "korean": "허리",
+      "romanization": "heori",
+      "tamilMeaning": "இடுப்பு",
+      "englishMeaning": "waist",
+      "sourceEnglish": "waist",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/waist.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "허리가 아프면 무거운 것을 들지 마세요.",
+        "romanization": "Heoriga apeumyeon mugeoun geoseul deulji maseyo.",
+        "tamilMeaning": "இடுப்பு வலித்தால் கனமான பொருளைத் தூக்காதீர்கள்.",
+        "englishMeaning": "If your waist hurts, do not lift heavy things.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v032",
+      "chapter": 21
+    },
+    {
+      "korean": "손목",
+      "romanization": "sonmok",
+      "tamilMeaning": "மணிக்கட்டு",
+      "englishMeaning": "wrist",
+      "sourceEnglish": "wrist",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/wrist.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손목을 다쳐서 병원에 갔어요.",
+        "romanization": "Sonmogeul dachyeoseo byeongwone gasseoyo.",
+        "tamilMeaning": "மணிக்கட்டில் காயம் ஏற்பட்டதால் மருத்துவமனைக்குச் சென்றேன்.",
+        "englishMeaning": "I went to the hospital because I hurt my wrist.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v033",
+      "chapter": 21
+    },
+    {
+      "korean": "손가락",
+      "romanization": "songarak",
+      "tamilMeaning": "கைவிரல்",
+      "englishMeaning": "finger",
+      "sourceEnglish": "finger",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/finger.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손가락이 아파서 글씨를 쓰기 힘들어요.",
+        "romanization": "Songaragi apaseo geulssireul sseugi himdeureoyo.",
+        "tamilMeaning": "கைவிரல் வலிப்பதால் எழுதுவது கடினமாக இருக்கிறது.",
+        "englishMeaning": "My finger hurts, so it is hard to write.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v034",
+      "chapter": 21
+    },
+    {
+      "korean": "다리",
+      "romanization": "dari",
+      "tamilMeaning": "கால்",
+      "englishMeaning": "leg",
+      "sourceEnglish": "leg",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/leg.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 다리를 다쳤습니다.",
+        "romanization": "Eoje darireul dachyeotseumnida.",
+        "tamilMeaning": "நேற்று காலில் காயம் ஏற்பட்டது.",
+        "englishMeaning": "I injured my leg yesterday.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v035",
+      "chapter": 21
+    },
+    {
+      "korean": "무릎",
+      "romanization": "mureup",
+      "tamilMeaning": "முழங்கால்",
+      "englishMeaning": "knee",
+      "sourceEnglish": "knee",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/knee.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무릎이 아프면 오래 걷지 마세요.",
+        "romanization": "Mureupi apeumyeon orae geotji maseyo.",
+        "tamilMeaning": "முழங்கால் வலித்தால் நீண்ட நேரம் நடக்காதீர்கள்.",
+        "englishMeaning": "If your knee hurts, do not walk for a long time.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v036",
+      "chapter": 21
+    },
+    {
+      "korean": "발목",
+      "romanization": "balmok",
+      "tamilMeaning": "கணுக்கால்",
+      "englishMeaning": "ankle",
+      "sourceEnglish": "ankle",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/ankle.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "발목을 다쳐서 걷기 힘들어요.",
+        "romanization": "Balmogeul dachyeoseo geotgi himdeureoyo.",
+        "tamilMeaning": "கணுக்காலில் காயம் ஏற்பட்டதால் நடப்பது கடினமாக இருக்கிறது.",
+        "englishMeaning": "It is hard to walk because I hurt my ankle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v037",
+      "chapter": 21
+    },
+    {
+      "korean": "발",
+      "romanization": "bal",
+      "tamilMeaning": "பாதம்",
+      "englishMeaning": "foot",
+      "sourceEnglish": "foot",
+      "category": "Body Parts",
+      "image": "/images/chapter-21/vocabulary/foot.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "발이 아파서 신발을 벗었어요.",
+        "romanization": "Bari apaseo sinbareul beoseosseoyo.",
+        "tamilMeaning": "பாதம் வலித்ததால் காலணியைக் கழற்றினேன்.",
+        "englishMeaning": "I took off my shoes because my foot hurt.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "body-parts"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v038",
+      "chapter": 21
+    },
+    {
+      "korean": "감기에 걸리다",
+      "romanization": "gamgie geollida",
+      "tamilMeaning": "சளி பிடிக்க",
+      "englishMeaning": "to catch a cold",
+      "sourceEnglish": "to catch a cold",
+      "category": "Symptoms",
+      "image": "/images/chapter-21/vocabulary/catch-cold.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감기에 걸리면 따뜻한 물을 많이 드세요.",
+        "romanization": "Gamgie geollimyeon ttatteuthan mureul mani deuseyo.",
+        "tamilMeaning": "சளி பிடித்தால் வெதுவெதுப்பான தண்ணீரை நிறையக் குடியுங்கள்.",
+        "englishMeaning": "If you catch a cold, drink plenty of warm water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "symptoms"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v039",
+      "chapter": 21
+    },
+    {
+      "korean": "머리가 아프다",
+      "romanization": "meoriga apeuda",
+      "tamilMeaning": "தலைவலி இருக்க",
+      "englishMeaning": "to have a headache",
+      "sourceEnglish": "to have a headache",
+      "category": "Symptoms",
+      "image": "/images/chapter-21/vocabulary/headache.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목이 너무 아프고 머리도 아파요.",
+        "romanization": "Mogi neomu apeugo meorido apayo.",
+        "tamilMeaning": "தொண்டை மிகவும் வலிக்கிறது; தலையும் வலிக்கிறது.",
+        "englishMeaning": "My throat hurts a lot, and I have a headache too.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "symptoms"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v040",
+      "chapter": 21
+    },
+    {
+      "korean": "배가 아프다",
+      "romanization": "baega apeuda",
+      "tamilMeaning": "வயிற்று வலி இருக்க",
+      "englishMeaning": "to have a stomachache",
+      "sourceEnglish": "to have a stomachache",
+      "category": "Symptoms",
+      "image": "/images/chapter-21/vocabulary/stomachache.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배가 아프면 찬 음식을 먹지 마세요.",
+        "romanization": "Baega apeumyeon chan eumsigeul meokji maseyo.",
+        "tamilMeaning": "வயிறு வலித்தால் குளிர்ந்த உணவைச் சாப்பிடாதீர்கள்.",
+        "englishMeaning": "If your stomach hurts, do not eat cold food.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "symptoms"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v041",
+      "chapter": 21
+    },
+    {
+      "korean": "다리를 다치다",
+      "romanization": "darireul dachida",
+      "tamilMeaning": "காலில் காயம் அடைய",
+      "englishMeaning": "to injure one's leg",
+      "sourceEnglish": "to injure one's leg",
+      "category": "Symptoms",
+      "image": "/images/chapter-21/vocabulary/injured-leg.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 다리를 다쳤습니다.",
+        "romanization": "Eoje darireul dachyeotseumnida.",
+        "tamilMeaning": "நேற்று காலில் காயம் ஏற்பட்டது.",
+        "englishMeaning": "I injured my leg yesterday.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "symptoms"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v042",
+      "chapter": 21
+    },
+    {
+      "korean": "눈병이 나다",
+      "romanization": "nunbyeongi nada",
+      "tamilMeaning": "கண் தொற்று ஏற்பட",
+      "englishMeaning": "to get an eye infection",
+      "sourceEnglish": "to get an eye infection",
+      "category": "Symptoms",
+      "image": "/images/chapter-21/vocabulary/eye-infection.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "눈병이 나서 눈이 빨개졌어요.",
+        "romanization": "Nunbyeongi naseo nuni ppalgaejyeosseoyo.",
+        "tamilMeaning": "கண் தொற்று ஏற்பட்டதால் கண் சிவந்துவிட்டது.",
+        "englishMeaning": "My eye became red because I got an eye infection.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "symptoms"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v043",
+      "chapter": 21
+    },
+    {
+      "korean": "환자",
+      "romanization": "hwanja",
+      "tamilMeaning": "நோயாளர்",
+      "englishMeaning": "patient",
+      "sourceEnglish": "patient",
+      "category": "Health Related Words",
+      "image": "/images/chapter-21/vocabulary/register.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요즘 감기 환자가 많아요.",
+        "romanization": "Yojeum gamgi hwanjaga manayo.",
+        "tamilMeaning": "இந்நாள்களில் சளி நோயாளிகள் அதிகம்.",
+        "englishMeaning": "These days there are many patients with colds.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v044",
+      "chapter": 21
+    },
+    {
+      "korean": "운전하다",
+      "romanization": "unjeonhada",
+      "tamilMeaning": "வாகனம் ஓட்ட",
+      "englishMeaning": "to drive",
+      "sourceEnglish": "to drive",
+      "category": "Health Related Words",
+      "image": "/images/chapter-21/vocabulary/drive.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매일 차를 운전해요.",
+        "romanization": "Jeoneun maeil chareul unjeonhaeyo.",
+        "tamilMeaning": "நான் தினமும் காரை ஓட்டுகிறேன்.",
+        "englishMeaning": "I drive a car every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v045",
+      "chapter": 21
+    },
+    {
+      "korean": "차다",
+      "romanization": "chada",
+      "tamilMeaning": "குளிராக இரு",
+      "englishMeaning": "to be cold",
+      "sourceEnglish": "to be cold",
+      "category": "Health Related Words",
+      "image": "/images/chapter-21/vocabulary/catch-cold.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 바람이 차요.",
+        "romanization": "Oneureun barami chayo.",
+        "tamilMeaning": "இன்று காற்று குளிராக இருக்கிறது.",
+        "englishMeaning": "The wind is cold today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-21",
+        "hospital",
+        "related-words"
+      ],
+      "sourcePage": 254,
+      "id": "ch21-v046",
+      "chapter": 21
+    }
+  ]
+}

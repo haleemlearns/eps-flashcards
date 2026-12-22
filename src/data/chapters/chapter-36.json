@@ -1,0 +1,1278 @@
+{
+  "chapter": 36,
+  "slug": "chapter-36",
+  "title": "출하 관리",
+  "englishTitle": "Shipment Management",
+  "description": "Understand the packaging process and discuss shipment progress using -(으)ㄴ and -겠-.",
+  "heroImage": "/images/chapter-36/hero-shipment-management.webp",
+  "categoryDescriptions": {
+    "Packaging and Loading Work": "Twelve illustrated terms printed on page 67 for packaging and loading work.",
+    "Packaging and Loading Related Words": "Eleven related terms printed in the page 67 blue strip.",
+    "Shipment Management": "Twelve illustrated terms printed on page 70 for goods receipt, dispatch, and delivery.",
+    "Shipment Management Related Words": "Nine related terms printed in the page 70 blue strip."
+  },
+  "practicePattern": {
+    "korean": "그럼, 출하 시간에 맞춰 차에 실어 놓겠습니다.",
+    "romanization": "Geureom, chulha sigane matchwo cha-e sireo nohgesseumnida.",
+    "tamilMeaning": "அப்படியானால், சரக்கு அனுப்பும் நேரத்திற்கேற்ப வாகனத்தில் ஏற்றி வைப்பேன்.",
+    "englishMeaning": "Then, I will load the goods onto the vehicle in time for shipment.",
+    "note": "Printed chapter-opening speech bubble from page 66; romanization and Tamil are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "past-verb-noun-modifier-eun",
+      "koreanPattern": "-(으)ㄴ",
+      "tamilTitle": "கடந்த காலச் செயலைக் குறிக்கும் பெயர்ச்சொல் முன்னொட்டு -(으)ㄴ",
+      "beginnerSummaryTamil": "வினைச்சொல்லுடன் -(으)ㄴ சேர்த்து அடுத்துவரும் பெயர்ச்சொல்லை விவரிக்கலாம். கடந்த காலத்தில் நடந்த செயலை அல்லது முடிந்த செயலின் விளைவு தொடர்வதைக் குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து உள்ள வினைச்சொற்கள்",
+          "formula": "받침 ○ → -은 · 담다 → 담은",
+          "explanationTamil": "வினைச்சொல் வேரில் இறுதி மெய்யெழுத்து இருந்தால் -은 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்கள்",
+          "formula": "받침 X·ㄹ → -ㄴ · 배우다 → 배운 · 만들다 → 만든",
+          "explanationTamil": "இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வினைச்சொற்களுடன் -ㄴ பயன்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "완충재로 싼 제품은 저한테 주세요.",
+          "romanization": "Wanchungjaero ssan jepumeun jeohante juseyo.",
+          "tamilMeaning": "திணிப்புப் பொருளால் பொதியப்பட்ட பொருளை என்னிடம் கொடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 68
+        },
+        {
+          "korean": "제가 여기에 둔 포장 기준서 못 봤어요?",
+          "romanization": "Jega yeogie dun pojang gijunseo mot bwasseoyo?",
+          "tamilMeaning": "நான் இங்கே வைத்த பொதியிடல் வழிமுறைகளைப் பார்க்கவில்லையா?",
+          "source": "textbook",
+          "sourcePage": 68
+        },
+        {
+          "korean": "파렛트에 쌓아 놓은 물건을 창고로 옮기세요.",
+          "romanization": "Paretteue ssaha noeun mulgeoneul changgoro umgiseyo.",
+          "tamilMeaning": "பாலெட்டில் அடுக்கி வைத்த பொருட்களை கிடங்கிற்கு நகர்த்துங்கள்.",
+          "source": "textbook",
+          "sourcePage": 68
+        },
+        {
+          "korean": "저와 친했던 동료가 고향으로 돌아갔어요.",
+          "romanization": "Jeowa chinhaetdeon dongnyoga gohyangeuro doragasseoyo.",
+          "tamilMeaning": "என்னுடன் நெருக்கமாக இருந்த சக ஊழியர் சொந்த ஊருக்குத் திரும்பினார்.",
+          "source": "textbook",
+          "sourcePage": 68
+        }
+      ],
+      "tipTamil": "பெயரடைகளுடன் ‘-던’ அல்லது ‘-았던/었던’ வடிவங்கள் வருகின்றன. எடுத்துக்காட்டு: ‘저와 친했던 동료가 고향으로 돌아갔어요.’",
+      "sourcePages": [
+        68
+      ]
+    },
+    {
+      "id": "speaker-intention-and-prediction-get",
+      "koreanPattern": "-겠-",
+      "tamilTitle": "நோக்கம், கணிப்பு மற்றும் மரியாதையான கூற்றுக்கான -겠-",
+      "beginnerSummaryTamil": "முதலாம் நபர் பேசுபவரின் நோக்கத்தைச் சொல்ல வினைச்சொல்லுடன் -겠- சேர்க்கப்படுகிறது. மரியாதையாகவும் மறைமுகமாகவும் பேசவும், மூன்றாம் நபர் அல்லது சூழ்நிலை குறித்து கணிக்கவும் இது பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "முதலாம் நபரின் நோக்கம்",
+          "formula": "1인칭 주어 + 동사 어간 + -겠- · 분류하다 → 분류하겠습니다",
+          "explanationTamil": "பேசுபவர் தாம் செய்யத் திட்டமிடும் செயலைக் கூறும்போது -겠- பயன்படுத்தப்படுகிறது."
+        },
+        {
+          "titleTamil": "மரியாதையான அல்லது மறைமுகமான கூற்று",
+          "formula": "공손하고 완곡하게 · 처음 뵙겠습니다",
+          "explanationTamil": "மரியாதையாகவும் மென்மையாகவும் பேசும்போது இந்த வடிவம் பயன்படுகிறது."
+        },
+        {
+          "titleTamil": "மூன்றாம் நபர் அல்லது சூழ்நிலை பற்றிய கணிப்பு",
+          "formula": "3인칭 주어 + -겠- · 재고 파악이 쉽겠어요",
+          "explanationTamil": "பேசுபவரின் எண்ணத்தை அடிப்படையாகக் கொண்டு வேறொருவரின் செயல் அல்லது சூழ்நிலையை ஊகிக்கலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "다음부터 회사에 일찍 오겠습니다.",
+          "romanization": "Daeumbuteo hoesae iljjik ogesseumnida.",
+          "tamilMeaning": "இனிமேல் நிறுவனத்திற்கு சீக்கிரமாக வருவேன்.",
+          "source": "textbook",
+          "sourcePage": 71
+        },
+        {
+          "korean": "상자를 크기별로 분류하겠습니다.",
+          "romanization": "Sangjareul keugibyeollo bunryuhagesseumnida.",
+          "tamilMeaning": "பெட்டிகளை அளவு வாரியாக வகைப்படுத்துவேன்.",
+          "source": "textbook",
+          "sourcePage": 71
+        },
+        {
+          "korean": "바로 나가서 덮개로 덮어 놓겠습니다.",
+          "romanization": "Baro nagaseo deopgaero deopeo nohgesseumnida.",
+          "tamilMeaning": "உடனே வெளியே சென்று மூடியால் மூடி வைப்பேன்.",
+          "source": "textbook",
+          "sourcePage": 71
+        },
+        {
+          "korean": "처음 뵙겠습니다.",
+          "romanization": "Cheoeum boepgesseumnida.",
+          "tamilMeaning": "முதன்முறையாகச் சந்திப்பதில் மகிழ்ச்சி.",
+          "source": "textbook",
+          "sourcePage": 71
+        },
+        {
+          "korean": "아궁 씨, 좀 도와주시겠습니까?",
+          "romanization": "Agung ssi, jom dowajusigetseumnikka?",
+          "tamilMeaning": "அகுங், கொஞ்சம் உதவ முடியுமா?",
+          "source": "textbook",
+          "sourcePage": 71
+        },
+        {
+          "korean": "재고 정리를 잘해서 재고 파악이 쉽겠어요.",
+          "romanization": "Jaego jeongrireul jalhaeseo jaego paagi swipgesseoyo.",
+          "tamilMeaning": "இருப்புச் சரக்கை நன்றாக ஒழுங்குபடுத்துவதால் அதைக் கணக்கிடுவது எளிதாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 71
+        }
+      ],
+      "tipTamil": "‘-겠-’ என்பது முதலாம் நபரின் நோக்கம் மட்டுமல்ல; பேச்சாளரின் எண்ணத்தின் அடிப்படையில் மூன்றாம் நபர் அல்லது சூழ்நிலை பற்றி கணிக்கவும் பயன்படுகிறது.",
+      "sourcePages": [
+        71
+      ]
+    }
+  ],
+  "source": {
+    "file": "36.pdf (user-provided source)",
+    "pages": "Printed pages 66–75",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 66–75. The chapter opener and objectives, both complete vocabulary spreads and related-word strips, both grammar lessons and exercises, both conversations, pronunciation lesson, speaking practice, useful expression, Korean-trade article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the source-book sidecar. Source illustrations and original page scans are local WebP assets. Printed Korean and English remain source content; Tamil translations, romanization, grammar summaries, and vocabulary examples are supplementary learner support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "limitations": [
+      "Tracks 203, 204, 205, 206, and 207 are printed in the supplied pages, but no playable source recordings were supplied or found in repository media or the upload directory. Each track is marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. All workbook blanks, reading and listening choices, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are filled.",
+      "Tamil translations, romanization, grammar summaries, and vocabulary example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Packaging and Loading Work",
+    "Packaging and Loading Related Words",
+    "Shipment Management",
+    "Shipment Management Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch36-v001",
+      "chapter": 36,
+      "korean": "싸다/포장하다",
+      "romanization": "ssada / pojanghada",
+      "tamilMeaning": "싸다: சுற்றிப் பொதிதல்; 포장하다: பொதியிடுதல்.",
+      "englishMeaning": "to package",
+      "sourceEnglish": "to package",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "깨지기 쉬운 제품을 완충재로 싸요.",
+        "romanization": "Kkaejigi swiun jepumeul wanchungjaero ssayo.",
+        "tamilMeaning": "உடைந்துவிட எளிதான பொருட்களைத் திணிப்புப் பொருளால் பொதிகிறோம்.",
+        "englishMeaning": "We wrap fragile products in cushioning material.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v002",
+      "chapter": 36,
+      "korean": "담다/넣다",
+      "romanization": "damda / neohda",
+      "tamilMeaning": "உள்ளே இடுதல்; நிரப்பி வைத்தல்.",
+      "englishMeaning": "to put in",
+      "sourceEnglish": "to put in",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업자가 작은 부품을 상자에 넣어요.",
+        "romanization": "Jageopjaga jageun bupumeul sangjae neoeoyo.",
+        "tamilMeaning": "வேலைக்காரர் சிறிய பாகங்களைப் பெட்டிக்குள் வைக்கிறார்.",
+        "englishMeaning": "The worker puts small parts in a box.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v003",
+      "chapter": 36,
+      "korean": "분류하다",
+      "romanization": "bunryuhada",
+      "tamilMeaning": "வகைப்படுத்துதல்.",
+      "englishMeaning": "to sort",
+      "sourceEnglish": "to sort",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "완성된 상품을 크기별로 분류해요.",
+        "romanization": "Wanseongdoen sangpumeul keugibyeollo bunryuhaeyo.",
+        "tamilMeaning": "முடிக்கப்பட்ட பொருட்களை அளவின்படி வகைப்படுத்துகிறோம்.",
+        "englishMeaning": "We sort the finished goods by size.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v004",
+      "chapter": 36,
+      "korean": "묶다",
+      "romanization": "mukda",
+      "tamilMeaning": "கட்டுதல்; பிணைத்தல்.",
+      "englishMeaning": "to tie",
+      "sourceEnglish": "to tie",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 끈으로 단단히 묶어요.",
+        "romanization": "Sangjareul kkeuneuro dandanhi mukkeoyo.",
+        "tamilMeaning": "பெட்டியை கயிறால் உறுதியாகக் கட்டுகிறோம்.",
+        "englishMeaning": "We tie the box securely with a cord.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v005",
+      "chapter": 36,
+      "korean": "밀봉하다",
+      "romanization": "milbonghada",
+      "tamilMeaning": "காற்றுப் புகாதபடி மூடுதல்.",
+      "englishMeaning": "to seal",
+      "sourceEnglish": "to seal",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 테이프로 밀봉해요.",
+        "romanization": "Sangjareul teipeuro milbonghaeyo.",
+        "tamilMeaning": "பெட்டியை ஒட்டுநாடாவால் காற்றுப் புகாதபடி மூடுகிறோம்.",
+        "englishMeaning": "We seal the box with tape.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v006",
+      "chapter": 36,
+      "korean": "라벨을 붙이다",
+      "romanization": "rabeleul buchida",
+      "tamilMeaning": "லேபிள் ஒட்டுதல்.",
+      "englishMeaning": "to attach a label",
+      "sourceEnglish": "to attach a label",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포장한 상자마다 라벨을 붙여요.",
+        "romanization": "Pojanghan sangjamada rabeleul buchyeoyo.",
+        "tamilMeaning": "பொதியப்பட்ட ஒவ்வொரு பெட்டியிலும் லேபிள் ஒட்டுகிறோம்.",
+        "englishMeaning": "We attach a label to each packaged box.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v007",
+      "chapter": 36,
+      "korean": "나르다",
+      "romanization": "nareuda",
+      "tamilMeaning": "சுமந்து கொண்டு செல்லுதல்.",
+      "englishMeaning": "to carry",
+      "sourceEnglish": "to carry",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "완성된 상자를 작업장 밖으로 날라요.",
+        "romanization": "Wanseongdoen sangjareul jageopjang bakke nallayo.",
+        "tamilMeaning": "முடிக்கப்பட்ட பெட்டியை வேலைப்பகுதியிலிருந்து வெளியே எடுத்துச் செல்கிறோம்.",
+        "englishMeaning": "We carry the finished box out of the work area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v008",
+      "chapter": 36,
+      "korean": "쌓다",
+      "romanization": "ssahda",
+      "tamilMeaning": "அடுக்குதல்; குவித்தல்.",
+      "englishMeaning": "to stack",
+      "sourceEnglish": "to stack",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무거운 상자를 아래에 쌓아요.",
+        "romanization": "Mugeoun sangjareul arae-e ssahayo.",
+        "tamilMeaning": "கனமான பெட்டிகளை கீழே அடுக்குகிறோம்.",
+        "englishMeaning": "We stack the heavy boxes at the bottom.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v009",
+      "chapter": 36,
+      "korean": "포장 기준서",
+      "romanization": "pojang gijunseo",
+      "tamilMeaning": "பொதியிடல் வழிமுறைகள்.",
+      "englishMeaning": "packaging instructions",
+      "sourceEnglish": "packaging instructions",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업자는 포장 기준서를 확인해요.",
+        "romanization": "Jageopjaneun pojang gijunseoreul hwaginhaeyo.",
+        "tamilMeaning": "பணியாளர் பொதியிடல் வழிமுறைகளைச் சரிபார்க்கிறார்.",
+        "englishMeaning": "The worker checks the packaging instructions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v010",
+      "chapter": 36,
+      "korean": "완충재",
+      "romanization": "wanchungjae",
+      "tamilMeaning": "அதிர்ச்சி பாதிப்பைத் தணிக்கும் பொருள்.",
+      "englishMeaning": "cushioning material",
+      "sourceEnglish": "cushioning material",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유리 제품을 완충재로 보호해요.",
+        "romanization": "Yuri jepumeul wanchungjaero bohohaeyo.",
+        "tamilMeaning": "கண்ணாடிப் பொருட்களைத் திணிப்புப் பொருளால் பாதுகாக்கிறோம்.",
+        "englishMeaning": "We protect glass products with cushioning material.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v011",
+      "chapter": 36,
+      "korean": "방청지",
+      "romanization": "bangcheongji",
+      "tamilMeaning": "துருப்பிடிக்காமல் தடுக்கும் காகிதம்.",
+      "englishMeaning": "rust-proof paper",
+      "sourceEnglish": "rust-proof paper",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금속 부품을 방청지로 감싸요.",
+        "romanization": "Geumsok bupumeul bangcheongjiro gamssayo.",
+        "tamilMeaning": "உலோகப் பாகங்களை துரு தடுப்புக் காகிதத்தால் சுற்றுகிறோம்.",
+        "englishMeaning": "We wrap the metal parts in rust-proof paper.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v012",
+      "chapter": 36,
+      "korean": "파렛트(팔렛)",
+      "romanization": "paretteu (palret)",
+      "tamilMeaning": "சரக்கு அடுக்கும் தளம்; பாலெட்.",
+      "englishMeaning": "pallet",
+      "sourceEnglish": "pallet",
+      "category": "Packaging and Loading Work",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 파렛트 위에 올려요.",
+        "romanization": "Sangjareul paretteu wie ollyeoyo.",
+        "tamilMeaning": "பெட்டியைப் பாலெட் தளத்தின் மேல் வைக்கிறோம்.",
+        "englishMeaning": "We put the box on the pallet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v013",
+      "chapter": 36,
+      "korean": "깨지다",
+      "romanization": "kkaejida",
+      "tamilMeaning": "உடைதல்.",
+      "englishMeaning": "to break",
+      "sourceEnglish": "to break",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자는 바닥에 떨어지면 깨져요.",
+        "romanization": "Sangjaneun badage tteoreojimyeon kkaejyeoyo.",
+        "tamilMeaning": "பெட்டி தரையில் விழுந்தால் உடைந்து விடும்.",
+        "englishMeaning": "The box will break if it falls on the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v014",
+      "chapter": 36,
+      "korean": "녹슬다",
+      "romanization": "nokseulda",
+      "tamilMeaning": "துருப்பிடித்தல்.",
+      "englishMeaning": "to rust",
+      "sourceEnglish": "to rust",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금속 제품은 습기 때문에 녹슬어요.",
+        "romanization": "Geumsok jepumeun seupgi ttaemune nokseureoyo.",
+        "tamilMeaning": "உலோகப் பொருள் ஈரத்தால் துருப்பிடிக்கிறது.",
+        "englishMeaning": "Metal products rust because of moisture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v015",
+      "chapter": 36,
+      "korean": "업체",
+      "romanization": "eopche",
+      "tamilMeaning": "நிறுவனம்; வணிக நிறுவனம்.",
+      "englishMeaning": "company",
+      "sourceEnglish": "company",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 업체에 제품을 납품해요.",
+        "romanization": "I eopchee jepumeul nappumhaeyo.",
+        "tamilMeaning": "இந்த நிறுவனத்திற்கு பொருட்களை வழங்குகிறோம்.",
+        "englishMeaning": "We deliver products to this company.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v016",
+      "chapter": 36,
+      "korean": "지시하다",
+      "romanization": "jisihada",
+      "tamilMeaning": "அறிவுறுத்துதல்; உத்தரவிடுதல்.",
+      "englishMeaning": "to instruct",
+      "sourceEnglish": "to instruct",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "관리자가 작업 순서를 지시해요.",
+        "romanization": "Gwanlijaga jageop sunseoreul jisihaeyo.",
+        "tamilMeaning": "மேலாளர் வேலை வரிசையை அறிவுறுத்துகிறார்.",
+        "englishMeaning": "The manager instructs us about the work order.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v017",
+      "chapter": 36,
+      "korean": "갖다 놓다",
+      "romanization": "gatda nota",
+      "tamilMeaning": "எடுத்துச் சென்று வைத்தல்.",
+      "englishMeaning": "to bring and put",
+      "sourceEnglish": "to bring and put",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새로 받은 자재를 창고에 갖다 놓아요.",
+        "romanization": "Saero badeun jajaereul changgo-e gatda noayo.",
+        "tamilMeaning": "புதிதாகப் பெற்ற பொருட்களை கிடங்கில் எடுத்துச் சென்று வைக்கிறோம்.",
+        "englishMeaning": "We bring the newly received materials and put them in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v018",
+      "chapter": 36,
+      "korean": "꼼꼼하다",
+      "romanization": "kkomkkomhada",
+      "tamilMeaning": "கவனமாகவும் நுணுக்கமாகவும் இருத்தல்.",
+      "englishMeaning": "to be meticulous",
+      "sourceEnglish": "to be meticulous",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포장할 때 모서리까지 꼼꼼하게 확인해요.",
+        "romanization": "Pojanghal ttae moseorikkaji kkomkkomhage hwaginhaeyo.",
+        "tamilMeaning": "பொதியிடும்போது மூலைகளையும் கவனமாகச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We carefully check even the corners when packaging.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v019",
+      "chapter": 36,
+      "korean": "운송하다",
+      "romanization": "unsonghada",
+      "tamilMeaning": "போக்குவரத்து மூலம் அனுப்புதல்.",
+      "englishMeaning": "to ship/transport",
+      "sourceEnglish": "to ship/transport",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "완성한 제품을 안전하게 운송해요.",
+        "romanization": "Wanseonghan jepumeul anjeonhage unsonghaeyo.",
+        "tamilMeaning": "முடிக்கப்பட்ட பொருட்களைப் பாதுகாப்பாக அனுப்புகிறோம்.",
+        "englishMeaning": "We transport the finished products safely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v020",
+      "chapter": 36,
+      "korean": "손상되다",
+      "romanization": "sonsangdoeda",
+      "tamilMeaning": "சேதமடைதல்.",
+      "englishMeaning": "to get damaged",
+      "sourceEnglish": "to get damaged",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자가 운송 중에 손상됐어요.",
+        "romanization": "Sangjaga unsong junge sonsangdwaesseoyo.",
+        "tamilMeaning": "அனுப்பும் போது பெட்டி சேதமடைந்தது.",
+        "englishMeaning": "The box was damaged during transport.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v021",
+      "chapter": 36,
+      "korean": "신경을 쓰다",
+      "romanization": "singyeongeul sseuda",
+      "tamilMeaning": "கவனம் செலுத்துதல்; அக்கறை காட்டுதல்.",
+      "englishMeaning": "to pay attention",
+      "sourceEnglish": "to pay attention",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "깨지기 쉬운 물건은 포장할 때 신경을 써요.",
+        "romanization": "Kkaejigi swiun mulgeoneun pojanghal ttae singyeongeul sseoyo.",
+        "tamilMeaning": "உடைந்துவிட எளிதான பொருட்களைப் பொதியிடும்போது கவனம் செலுத்துகிறோம்.",
+        "englishMeaning": "We pay attention when packaging fragile goods.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v022",
+      "chapter": 36,
+      "korean": "크기",
+      "romanization": "keugi",
+      "tamilMeaning": "அளவு; பருமன்.",
+      "englishMeaning": "size",
+      "sourceEnglish": "size",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 크기에 맞는 상자를 골라요.",
+        "romanization": "Jepumui keugie manneun sangjareul gollayo.",
+        "tamilMeaning": "பொருளின் அளவுக்குப் பொருந்தும் பெட்டியைத் தேர்ந்தெடுக்கிறோம்.",
+        "englishMeaning": "We choose a box that fits the product size.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v023",
+      "chapter": 36,
+      "korean": "-별",
+      "romanization": "-byeol",
+      "tamilMeaning": "வகை வாரியாக; ஒவ்வொரு வகையின்படி.",
+      "englishMeaning": "by (a category)",
+      "sourceEnglish": "by (a category)",
+      "category": "Packaging and Loading Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품을 크기별로 분류해요.",
+        "romanization": "Jepumeul keugibyeollo bunryuhaeyo.",
+        "tamilMeaning": "பொருட்களை அளவு வாரியாக வகைப்படுத்துகிறோம்.",
+        "englishMeaning": "We sort the products by size.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "packaging-and-loading-related-words"
+      ],
+      "sourcePage": 67
+    },
+    {
+      "id": "ch36-v024",
+      "chapter": 36,
+      "korean": "입고하다",
+      "romanization": "ipgohada",
+      "tamilMeaning": "பொருட்களை கிடங்கில் பெறுதல்.",
+      "englishMeaning": "to receive (goods)",
+      "sourceEnglish": "to receive (goods)",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "입고한 물건의 수량을 확인해요.",
+        "romanization": "Ipgohan mulgeonui suryangeul hwaginhaeyo.",
+        "tamilMeaning": "கிடங்கில் பெறப்பட்ட பொருட்களின் எண்ணிக்கையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the quantity of the received goods.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v025",
+      "chapter": 36,
+      "korean": "출고하다",
+      "romanization": "chulgohada",
+      "tamilMeaning": "பொருட்களை கிடங்கிலிருந்து வெளியேற்றுதல்.",
+      "englishMeaning": "to take out (goods)",
+      "sourceEnglish": "to take out (goods)",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주문한 자재를 창고에서 출고해요.",
+        "romanization": "Jumunhan jajereul changgoeseo chulgohamnida.",
+        "tamilMeaning": "ஆர்டர் செய்த பொருட்களை கிடங்கிலிருந்து வெளியே எடுக்கிறோம்.",
+        "englishMeaning": "We take the ordered materials out of the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v026",
+      "chapter": 36,
+      "korean": "검수하다",
+      "romanization": "geomsuhada",
+      "tamilMeaning": "பரிசோதித்தல்; சரிபார்த்தல்.",
+      "englishMeaning": "to inspect",
+      "sourceEnglish": "to inspect",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출하 전에 제품을 다시 검수해요.",
+        "romanization": "Chulha jeone jepumeul dasi geomsuhaeyo.",
+        "tamilMeaning": "சரக்கு அனுப்புவதற்கு முன் பொருட்களை மீண்டும் பரிசோதிக்கிறோம்.",
+        "englishMeaning": "We inspect the products again before shipping.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v027",
+      "chapter": 36,
+      "korean": "운반하다",
+      "romanization": "unbanhada",
+      "tamilMeaning": "எடுத்துச் செல்லுதல்; கொண்டு செல்லுதல்.",
+      "englishMeaning": "to transport",
+      "sourceEnglish": "to transport",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지게차로 무거운 상자를 운반해요.",
+        "romanization": "Jigecharo mugeoun sangjareul unbanhaeyo.",
+        "tamilMeaning": "ஃபோர்க்லிஃப்ட் மூலம் கனமான பெட்டிகளை எடுத்துச் செல்கிறோம்.",
+        "englishMeaning": "We transport heavy boxes with a forklift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v028",
+      "chapter": 36,
+      "korean": "싣다/적재하다",
+      "romanization": "sitda / jeokjaehada",
+      "tamilMeaning": "ஏற்றுதல்; சரக்கை ஏற்றிவைத்தல்.",
+      "englishMeaning": "to load",
+      "sourceEnglish": "to load",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 트럭에 싣고 출발해요.",
+        "romanization": "Sangjareul teureoge sitgo chulbalhaeyo.",
+        "tamilMeaning": "பெட்டிகளை லாரியில் ஏற்றி புறப்படுகிறோம்.",
+        "englishMeaning": "We load the boxes onto the truck and set off.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v029",
+      "chapter": 36,
+      "korean": "내리다",
+      "romanization": "naerida",
+      "tamilMeaning": "இறக்குதல்; கீழே இறக்குதல்.",
+      "englishMeaning": "to unload",
+      "sourceEnglish": "to unload",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "차에서 제품을 내려요.",
+        "romanization": "Chaeseo jepumeul naeryeoyo.",
+        "tamilMeaning": "வாகனத்திலிருந்து பொருட்களை இறக்குகிறோம்.",
+        "englishMeaning": "We unload the products from the vehicle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v030",
+      "chapter": 36,
+      "korean": "출하하다",
+      "romanization": "chulhahada",
+      "tamilMeaning": "சரக்குகளை அனுப்புதல்.",
+      "englishMeaning": "to ship",
+      "sourceEnglish": "to ship",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘 상품을 창고에서 출하해요.",
+        "romanization": "Oneul sangpumeul changgoeseo chulha haeyo.",
+        "tamilMeaning": "இன்று பொருட்களை கிடங்கிலிருந்து அனுப்புகிறோம்.",
+        "englishMeaning": "We ship the goods from the warehouse today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v031",
+      "chapter": 36,
+      "korean": "납품하다",
+      "romanization": "nappumhada",
+      "tamilMeaning": "பொருட்களை விநியோகித்தல்; வழங்குதல்.",
+      "englishMeaning": "to deliver",
+      "sourceEnglish": "to deliver",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주문한 제품을 거래처에 납품해요.",
+        "romanization": "Jumunhan jepumeul georaecheoe nappumhaeyo.",
+        "tamilMeaning": "ஆர்டர் செய்த பொருட்களை வாடிக்கையாளர் நிறுவனத்திற்கு வழங்குகிறோம்.",
+        "englishMeaning": "We deliver the ordered products to the client company.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v032",
+      "chapter": 36,
+      "korean": "지게차",
+      "romanization": "jigecha",
+      "tamilMeaning": "ஃபோர்க்லிஃப்ட்; சரக்கு தூக்கும் வண்டி.",
+      "englishMeaning": "forklift",
+      "sourceEnglish": "forklift",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업자가 지게차로 상자를 옮겨요.",
+        "romanization": "Jageopjaga jigecharo sangjareul umgyeoyo.",
+        "tamilMeaning": "தொழிலாளர் ஃபோர்க்லிஃப்ட் மூலம் பெட்டியை நகர்த்துகிறார்.",
+        "englishMeaning": "The worker moves the box with a forklift.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v033",
+      "chapter": 36,
+      "korean": "핸드 파렛트(핸드 팔렛)",
+      "romanization": "haendeu paretteu (haendeu palret)",
+      "tamilMeaning": "கைத் தட்டு வண்டி; கைப் பாலெட்.",
+      "englishMeaning": "hand pallet",
+      "sourceEnglish": "hand pallet",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "핸드 파렛트로 무거운 상자를 옮겨요.",
+        "romanization": "Haendeu paretteuro mugeoun sangjareul umgyeoyo.",
+        "tamilMeaning": "கைத் தட்டு வண்டியால் கனமான பெட்டியை நகர்த்துகிறோம்.",
+        "englishMeaning": "We move the heavy box with a hand pallet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v034",
+      "chapter": 36,
+      "korean": "핸드 카트",
+      "romanization": "haendeu kateu",
+      "tamilMeaning": "கை வண்டி; கைத் தள்ளுவண்டி.",
+      "englishMeaning": "hand trolley",
+      "sourceEnglish": "hand trolley",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작은 상자는 핸드 카트로 나르세요.",
+        "romanization": "Jageun sangjaneun haendeu kateuro nareuseyo.",
+        "tamilMeaning": "சிறிய பெட்டிகளை கை வண்டியால் எடுத்துச் செல்லுங்கள்.",
+        "englishMeaning": "Carry the small boxes with a hand trolley.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v035",
+      "chapter": 36,
+      "korean": "대차",
+      "romanization": "daecha",
+      "tamilMeaning": "சரக்கு தள்ளுவண்டி.",
+      "englishMeaning": "dolly",
+      "sourceEnglish": "dolly",
+      "category": "Shipment Management",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "대차에 제품을 올려서 옮겨요.",
+        "romanization": "Daechaa jepumeul ollyeoseo umgyeoyo.",
+        "tamilMeaning": "சரக்கு தள்ளுவண்டியில் பொருட்களை வைத்து நகர்த்துகிறோம்.",
+        "englishMeaning": "We put the products on a dolly and move them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v036",
+      "chapter": 36,
+      "korean": "출하량",
+      "romanization": "chulharyang",
+      "tamilMeaning": "அனுப்பப்படும் சரக்குகளின் அளவு.",
+      "englishMeaning": "shipment volume",
+      "sourceEnglish": "shipment volume",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 출하량이 많아요.",
+        "romanization": "Oneureun chulharyangi manayo.",
+        "tamilMeaning": "இன்று அனுப்பப்படும் சரக்குகளின் அளவு அதிகம்.",
+        "englishMeaning": "The shipment volume is high today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v037",
+      "chapter": 36,
+      "korean": "수량",
+      "romanization": "suryang",
+      "tamilMeaning": "எண்ணிக்கை; அளவு.",
+      "englishMeaning": "quantity",
+      "sourceEnglish": "quantity",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상품의 수량을 빠짐없이 확인해요.",
+        "romanization": "Sangpumui suryangeul ppajimeopsi hwaginhaeyo.",
+        "tamilMeaning": "பொருட்களின் எண்ணிக்கையை விடுபடாமல் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the quantity of the goods without exception.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v038",
+      "chapter": 36,
+      "korean": "빠짐없이",
+      "romanization": "ppajimeopsi",
+      "tamilMeaning": "விடுபடாமல்; அனைத்தையும்.",
+      "englishMeaning": "without exception, perfectly",
+      "sourceEnglish": "without exception, perfectly",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품 목록을 빠짐없이 확인해요.",
+        "romanization": "Jepum mongnogeul ppajimeopsi hwaginhaeyo.",
+        "tamilMeaning": "பொருட்களின் பட்டியலை விடுபடாமல் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the product list without leaving anything out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v039",
+      "chapter": 36,
+      "korean": "수고하다",
+      "romanization": "sugohada",
+      "tamilMeaning": "சிரமப்பட்டு உழைத்தல்; பாடுபடுதல்.",
+      "englishMeaning": "to put in effort",
+      "sourceEnglish": "to put in effort",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘도 수고하셨어요.",
+        "romanization": "Oneuldo sugohasyeosseoyo.",
+        "tamilMeaning": "இன்றும் கடினமாக உழைத்தீர்கள்.",
+        "englishMeaning": "Thank you for your hard work today too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v040",
+      "chapter": 36,
+      "korean": "맞추다",
+      "romanization": "matchuda",
+      "tamilMeaning": "பொருத்துதல்; சரியாகச் சரிசெய்தல்.",
+      "englishMeaning": "to adjust",
+      "sourceEnglish": "to adjust",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주문 수량을 맞춰 상자에 담아요.",
+        "romanization": "Jumun suryangeul matchwo sangjae damayo.",
+        "tamilMeaning": "ஆர்டர் எண்ணிக்கைக்கேற்ப பெட்டிகளில் வைக்கிறோம்.",
+        "englishMeaning": "We put the goods in boxes to match the ordered quantity.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v041",
+      "chapter": 36,
+      "korean": "떨어지다",
+      "romanization": "tteoreojida",
+      "tamilMeaning": "விழுதல்; கீழே விழுதல்.",
+      "englishMeaning": "to fall",
+      "sourceEnglish": "to fall",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자가 바닥으로 떨어지지 않게 조심해요.",
+        "romanization": "Sangjaga badageuro tteoreojiji anke josimhaeyo.",
+        "tamilMeaning": "பெட்டிகள் தரையில் விழாதபடி கவனமாக இருக்கிறோம்.",
+        "englishMeaning": "We take care not to let the boxes fall to the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v042",
+      "chapter": 36,
+      "korean": "밧줄",
+      "romanization": "batjul",
+      "tamilMeaning": "கயிறு.",
+      "englishMeaning": "rope",
+      "sourceEnglish": "rope",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 밧줄로 단단히 묶어요.",
+        "romanization": "Sangjareul batjullo dandanhi mukkeoyo.",
+        "tamilMeaning": "பெட்டிகளை கயிறால் உறுதியாகக் கட்டுகிறோம்.",
+        "englishMeaning": "We tie the boxes securely with rope.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v043",
+      "chapter": 36,
+      "korean": "중량",
+      "romanization": "jungnyang",
+      "tamilMeaning": "எடை; பாரம்.",
+      "englishMeaning": "weight",
+      "sourceEnglish": "weight",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화물의 중량을 확인해요.",
+        "romanization": "Hwamurui jungnyangeul hwaginhaeyo.",
+        "tamilMeaning": "சரக்கின் எடையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the weight of the cargo.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    },
+    {
+      "id": "ch36-v044",
+      "chapter": 36,
+      "korean": "주의하다",
+      "romanization": "juuihada",
+      "tamilMeaning": "கவனமாக இருத்தல்; எச்சரிக்கையாக இருத்தல்.",
+      "englishMeaning": "to take caution",
+      "sourceEnglish": "to take caution",
+      "category": "Shipment Management Related Words",
+      "image": "/images/chapter-36/vocabulary/items/ch36-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운반할 때 주변을 주의해서 살펴요.",
+        "romanization": "Unbanhal ttae jubyeoneul juuihaeseo salpyeoyo.",
+        "tamilMeaning": "எடுத்துச் செல்லும்போது சுற்றுப்புறத்தை கவனமாகப் பார்த்துக் கொள்கிறோம்.",
+        "englishMeaning": "We watch our surroundings carefully while transporting goods.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-36",
+        "shipment-management-related-words"
+      ],
+      "sourcePage": 70
+    }
+  ]
+}

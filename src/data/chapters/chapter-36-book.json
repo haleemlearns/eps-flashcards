@@ -1,0 +1,2008 @@
+{
+  "chapter": 36,
+  "sourceFile": "36.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 66–75. The sidecar preserves the chapter opener and objectives, both complete vocabulary spreads and related-word strips, both grammar rules and all printed exercises, the two conversations and comprehension/speaking prompts, the pronunciation rule and six examples, the useful expression, Korea’s trade article, all three unmarked self-assessment statements, all five reading questions, all five listening questions, and all five printed listening-script items. Tracks 203–207 are marked unavailable because playable recordings were not supplied; no source audio is invented or replaced.",
+  "limitations": [
+    "Tracks 203, 204, 205, 206, and 207 are printed in the supplied pages, but no playable source recordings were supplied or found in repository media or the upload directory. Each track is marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. All workbook blanks, reading and listening choices, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are filled.",
+    "Tamil translations, romanization, grammar summaries, and vocabulary example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 66,
+      "title": {
+        "korean": "출하 관리",
+        "sourceEnglish": "Shipment Management",
+        "learnerTamil": "சரக்கு அனுப்பல் மேலாண்மை"
+      },
+      "image": "/images/chapter-36/source-pages/page-66.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "출하 관리",
+            "sourceEnglish": "Shipment Management",
+            "learnerTamil": "சரக்கு அனுப்பல் மேலாண்மை"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/hero-shipment-management.webp",
+            "alt": "Chapter 36 opening image showing a loaded van outside a shipment warehouse, with the printed title and speech bubbles.",
+            "width": 1655,
+            "height": 1026
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)ㄴ · -겠-",
+              "learnerEnglish": "Grammar: -(으)ㄴ · -겠-",
+              "learnerTamil": "இலக்கணம்: -(으)ㄴ · -겠-"
+            },
+            {
+              "korean": "어휘: 포장 및 적재 작업 관련 어휘 · 출하 관리 관련 어휘",
+              "learnerEnglish": "Vocabulary: packaging and loading work · shipment management",
+              "learnerTamil": "சொற்கள்: பொதியிடல் மற்றும் ஏற்றுதல் · சரக்கு அனுப்பல் மேலாண்மை"
+            },
+            {
+              "korean": "문화와 정보: 한국의 무역 특성",
+              "learnerEnglish": "Culture & Information: Characteristics of Korean Trade",
+              "learnerTamil": "கலாச்சாரத் தகவல்: கொரிய வர்த்தகத்தின் சிறப்பியல்புகள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "출하 준비를 아주 잘했네요.",
+              "sourceEnglish": "You did a very good job preparing the shipment.",
+              "learnerTamil": "சரக்கு அனுப்புவதற்கான தயாரிப்பை நீங்கள் மிகவும் நன்றாகச் செய்துள்ளீர்கள்."
+            },
+            {
+              "korean": "감사합니다. 그럼, 출하 시간에 맞춰 차에 실어 놓겠습니다.",
+              "sourceEnglish": "Thank you. Then, I will load the goods onto the vehicle in time for shipment.",
+              "learnerTamil": "நன்றி. அப்படியானால், சரக்கு அனுப்பும் நேரத்திற்கேற்ப வாகனத்தில் ஏற்றி வைப்பேன்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 66,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "포장 작업 과정에 대해 듣고 이해할 수 있다.",
+              "sourceEnglish": "Can listen to and understand the elements of the packaging process.",
+              "learnerTamil": "பொதியிடும் பணியின் படிகளைக் கேட்டு புரிந்துகொள்ள முடியும்."
+            },
+            {
+              "korean": "출하 작업 진행 상황에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about the progress of the shipping process.",
+              "learnerTamil": "சரக்கு அனுப்பும் பணியின் முன்னேற்றம் பற்றி பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 67,
+      "title": {
+        "korean": "어휘 1 · 포장 및 적재 작업",
+        "sourceEnglish": "Vocabulary 1 · Packaging and Loading Work",
+        "learnerTamil": "சொற்கள் 1 · பொதியிடல் மற்றும் ஏற்றுதல்"
+      },
+      "image": "/images/chapter-36/source-pages/page-67.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "packaging-loading-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "포장 및 적재 작업 관련 어휘",
+            "sourceEnglish": "Packaging and Loading Work",
+            "learnerTamil": "பொதியிடல் மற்றும் ஏற்றுதல் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 67,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/vocabulary/packaging-and-loading-work.webp",
+            "alt": "Printed page 67 vocabulary spread with twelve illustrated packaging and loading terms.",
+            "width": 1367,
+            "height": 1252
+          },
+          "vocabularyIds": [
+            "ch36-v001",
+            "ch36-v002",
+            "ch36-v003",
+            "ch36-v004",
+            "ch36-v005",
+            "ch36-v006",
+            "ch36-v007",
+            "ch36-v008",
+            "ch36-v009",
+            "ch36-v010",
+            "ch36-v011",
+            "ch36-v012"
+          ]
+        },
+        {
+          "id": "packaging-loading-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 67,
+            "verification": "verified",
+            "note": "These eleven Korean terms and printed English glosses appear in the blue related-word strip; they have no separate pictograms."
+          },
+          "illustration": {
+            "src": "/images/chapter-36/vocabulary/packaging-and-loading-related-words.webp",
+            "alt": "Printed page 67 blue related-word strip, preserved locally.",
+            "width": 1312,
+            "height": 163
+          },
+          "vocabularyIds": [
+            "ch36-v013",
+            "ch36-v014",
+            "ch36-v015",
+            "ch36-v016",
+            "ch36-v017",
+            "ch36-v018",
+            "ch36-v019",
+            "ch36-v020",
+            "ch36-v021",
+            "ch36-v022",
+            "ch36-v023"
+          ]
+        },
+        {
+          "id": "packaging-loading-vocabulary-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 67,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "깨지기 쉬우니까 하나씩 조심해서 나르세요.",
+              "learnerEnglish": "Since they can break easily, carry them carefully one by one.",
+              "learnerTamil": "உடைந்துவிட எளிதானதால் ஒவ்வொன்றையும் கவனமாக எடுத்துச் செல்லுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "packaging-loading-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "packaging-loading-exercise-1",
+                  "prompt": {
+                    "korean": "(1) 이물질이 들어갈 수 있으니까 테이프로 상자를 ____________________.",
+                    "learnerEnglish": "Foreign matter could get inside, so ____________________ the box with tape.",
+                    "learnerTamil": "வெளிப்பொருள் உள்ளே செல்லக்கூடும் என்பதால், பெட்டியை ஒட்டுநாடாவால் ____________________."
+                  }
+                },
+                {
+                  "id": "packaging-loading-exercise-2",
+                  "prompt": {
+                    "korean": "(2) 무거운 상자는 아래에, 가벼운 상자는 위에 ____________________.",
+                    "learnerEnglish": "Put the heavy boxes at the bottom and the light boxes on top: ____________________. ",
+                    "learnerTamil": "கனமான பெட்டிகளைக் கீழேயும் இலகுவான பெட்டிகளை மேலேயும் ____________________."
+                  }
+                },
+                {
+                  "id": "packaging-loading-exercise-3",
+                  "prompt": {
+                    "korean": "(3) 녹슬 수 있으니까 방청지로 ____________________.",
+                    "learnerEnglish": "It may rust, so ____________________ it with rust-proof paper.",
+                    "learnerTamil": "துருப்பிடிக்கக்கூடும் என்பதால், துரு தடுப்புக் காகிதத்தால் ____________________."
+                  }
+                },
+                {
+                  "id": "packaging-loading-exercise-4",
+                  "prompt": {
+                    "korean": "(4) 포장이 끝나면 큰 것은 큰 것끼리, 작은 것은 작은 것끼리 ____________________.",
+                    "learnerEnglish": "When packaging is finished, ____________________ large items with large ones and small items with small ones.",
+                    "learnerTamil": "பொதியிடல் முடிந்ததும் பெரியவற்றை பெரியவற்றோடும் சிறியவற்றை சிறியவற்றோடும் ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is completed; all four exercise blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/packaging-vocabulary-exercise.webp",
+                "alt": "Printed page 67 picture-based packaging and loading exercise; the example is shown and four prompts remain blank.",
+                "width": 1328,
+                "height": 829
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 68,
+      "title": {
+        "korean": "문법 1 · -(으)ㄴ",
+        "sourceEnglish": "Grammar 1 · -(으)ㄴ",
+        "learnerTamil": "இலக்கணம் 1 · -(으)ㄴ"
+      },
+      "image": "/images/chapter-36/source-pages/page-68.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "past-noun-modifier-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄴ",
+            "sourceEnglish": "Grammar 1 · -(으)ㄴ",
+            "learnerTamil": "கடந்தகாலச் செயலைக் குறிக்கும் -(으)ㄴ"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 68,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/grammar/past-noun-modifier-pattern.webp",
+            "alt": "Printed page 68 -(으)ㄴ explanation, conjugation table, adjective tip, and examples.",
+            "width": 1367,
+            "height": 739
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄴ’은 동사에 붙어 뒤에 오는 명사를 꾸며 주면서 어떤 일이 과거에 일어난 것임을 나타내거나 완료된 일의 결과가 유지되고 있음을 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄴ’ is attached to a verb to describe the noun that follows and indicates that the action took place in the past or that the result of a completed action is maintained.",
+              "learnerTamil": "‘-(으)ㄴ’ வினைச்சொல்லுடன் சேர்ந்து அடுத்துவரும் பெயர்ச்சொல்லை விவரிக்கிறது; கடந்தகாலச் செயலை அல்லது முடிந்த செயலின் விளைவு தொடர்வதைக் குறிக்கிறது."
+            },
+            {
+              "korean": "받침 ○ → -은 · 담다 → 담은 · 받침 X, 받침 ㄹ → -ㄴ · 배우다 → 배운 · 만들다 → 만든",
+              "learnerEnglish": "A verb stem with a final consonant takes -은; a stem without a final consonant or ending in ㄹ takes -ㄴ.",
+              "learnerTamil": "இறுதி மெய்யெழுத்துள்ள வினைச்சொல் வேருடன் -은 சேர்க்கப்படுகிறது; இறுதி மெய்யெழுத்து இல்லாத அல்லது ㄹ-இல் முடியும் வேருடன் -ㄴ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "형용사에는 ‘-던’이나 ‘-았던/었던’을 붙인다.",
+              "sourceEnglish": "When used with adjectives, it takes the forms ‘-던’ or ‘-았던/었던’.",
+              "learnerTamil": "பெயரடைகளுடன் ‘-던’ அல்லது ‘-았던/었던’ வடிவங்கள் சேர்க்கப்படுகின்றன."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "완충재로 싼 제품은 저한테 주세요.",
+              "learnerEnglish": "Please give me the product wrapped in cushioning material.",
+              "learnerTamil": "திணிப்புப் பொருளால் பொதியப்பட்ட பொருளை என்னிடம் கொடுங்கள்."
+            },
+            {
+              "korean": "제가 여기에 둔 포장 기준서 못 봤어요?",
+              "learnerEnglish": "Have you seen the packaging instructions I put here?",
+              "learnerTamil": "நான் இங்கே வைத்த பொதியிடல் வழிமுறைகளைப் பார்த்தீர்களா?"
+            },
+            {
+              "korean": "파렛트에 쌓아 놓은 물건을 창고로 옮기세요.",
+              "learnerEnglish": "Move the goods stacked on the pallet to the warehouse.",
+              "learnerTamil": "பாலெட்டில் அடுக்கி வைத்த பொருட்களை கிடங்கிற்கு நகர்த்துங்கள்."
+            },
+            {
+              "korean": "저와 친했던 동료가 고향으로 돌아갔어요.",
+              "learnerEnglish": "A coworker who was close to me returned to their hometown.",
+              "learnerTamil": "என்னுடன் நெருக்கமாக இருந்த சக ஊழியர் சொந்த ஊருக்குத் திரும்பினார்."
+            }
+          ]
+        },
+        {
+          "id": "past-noun-modifier-option-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 68,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "어제 작업장을 정리한 사람은 닛차난 씨예요.",
+              "learnerEnglish": "The person who organized the work area yesterday is Nitchanan.",
+              "learnerTamil": "நேற்று வேலைப்பகுதியை ஒழுங்குபடுத்தியவர் நிட்சனன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "past-noun-modifier-option-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "받다"
+                },
+                {
+                  "korean": "붙이다"
+                },
+                {
+                  "korean": "일하다"
+                },
+                {
+                  "korean": "만들다"
+                },
+                {
+                  "korean": "정리하다"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "past-noun-modifier-option-1",
+                  "prompt": {
+                    "korean": "(1) 라벨을 ____________________ 상자는 여기에 쌓아 주세요."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-option-2",
+                  "prompt": {
+                    "korean": "(2) 오후까지 주문을 ____________________ 물건을 포장해야 돼요."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-option-3",
+                  "prompt": {
+                    "korean": "(3) 오전에 공장에서 ____________________ 제품을 주문 업체에 보냈어요."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-option-4",
+                  "prompt": {
+                    "korean": "(4) 회사에서 성실하게 ____________________ 직원에게 휴가를 보내 준다고 해요."
+                  }
+                }
+              ],
+              "note": "The source example and option bank are preserved; all four exercise blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/grammar/past-noun-modifier-option-practice.webp",
+                "alt": "Printed page 68 option-bank exercise with the source example and four unanswered blanks.",
+                "width": 1351,
+                "height": 636
+              }
+            }
+          ]
+        },
+        {
+          "id": "past-noun-modifier-sentence-combining",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 바꾸세요.",
+            "sourceEnglish": "Change the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 68,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "오전에 반장님이 작업을 지시하셨어요. + 그 작업을 아직 못 했어요. → 오전에 반장님이 지시하신 작업을 아직 못 했어요.",
+              "learnerEnglish": "The foreman gave instructions about the work this morning. + I have not done that work yet. → I have not done the work the foreman instructed me to do this morning yet.",
+              "learnerTamil": "காலையில் மேற்பார்வையாளர் பணியை அறிவுறுத்தினார். + அந்தப் பணியை இன்னும் செய்யவில்லை. → காலையில் மேற்பார்வையாளர் அறிவுறுத்திய பணியை இன்னும் செய்யவில்லை."
+            }
+          ],
+          "activities": [
+            {
+              "id": "past-noun-modifier-sentence-combining-prompts",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 바꾸세요.",
+                "sourceEnglish": "Change the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "past-noun-modifier-combine-1",
+                  "prompt": {
+                    "korean": "(1) 방금 자재가 도착했어요. + 그 자재를 작업장에 갖다 놓으세요. → ________________________________."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-combine-2",
+                  "prompt": {
+                    "korean": "(2) 파렛트에 상자를 쌓아 놓았어요. + 그 상자를 창고로 옮기세요. → ________________________________."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-combine-3",
+                  "prompt": {
+                    "korean": "(3) 재고 상품을 상자에 담았어요. + 그 재고 상품을 차에 실었어요. → ________________________________."
+                  }
+                },
+                {
+                  "id": "past-noun-modifier-combine-4",
+                  "prompt": {
+                    "korean": "(4) 제품을 방청지로 싸지 않았어요. + 그 제품은 녹슬 수 있어요. → ________________________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is completed; all four sentence-combining prompts remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/grammar/past-noun-modifier-sentence-combining.webp",
+                "alt": "Printed page 68 sentence-combining exercise with one completed example and four unanswered prompts.",
+                "width": 1351,
+                "height": 716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 69,
+      "title": {
+        "korean": "대화 1 · 포장 작업",
+        "sourceEnglish": "Conversation 1 · Packaging",
+        "learnerTamil": "உரையாடல் 1 · பொதியிடும் வேலை"
+      },
+      "image": "/images/chapter-36/source-pages/page-69.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "packaging-process-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1 · 포장 작업",
+            "sourceEnglish": "Conversation 1 · Packaging",
+            "learnerTamil": "உரையாடல் 1 · பொதியிடும் வேலை"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/conversation/packaging-process-dialogue.webp",
+            "alt": "Printed page 69 conversation about starting packaging, using cushioning material, and stacking boxes by size.",
+            "width": 1372,
+            "height": 893
+          },
+          "audio": {
+            "track": 203,
+            "status": "unavailable",
+            "note": "The supplied page references track 203, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "반장님, 이제 포장 작업을 시작하면 될까요?",
+                  "sourceEnglish": "Banjangnim, can we start the packaging process now?",
+                  "learnerTamil": "மேற்பார்வையாளரே, இப்போது பொதியிடும் வேலையைத் தொடங்கலாமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "상자하고 포장지, 완충재 모두 갖다 놓았지요?",
+                  "sourceEnglish": "You have prepared the boxes, packaging material, and cushioning materials, right?",
+                  "learnerTamil": "பெட்டிகள், பொதியிடும் காகிதம், திணிப்புப் பொருள் ஆகிய அனைத்தையும் கொண்டு வந்து வைத்துவிட்டீர்கள் அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 작업장에 준비해 놓았어요.",
+                  "sourceEnglish": "Yes, I have prepared and put everything on the work space.",
+                  "learnerTamil": "ஆம், வேலைப்பகுதியில் எல்லாவற்றையும் தயாராக வைத்து விட்டேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "포장할 때 완충재로 제품을 꼼꼼하게 싸는 게 중요해요. 그렇게 하지 않으면 운송할 때 제품이 손상될 수 있어요.",
+                  "sourceEnglish": "It’s important to wrap the product carefully with cushioning materials when packaging. If not, the product might get damaged during transport.",
+                  "learnerTamil": "பொதியிடும்போது பொருளைத் திணிப்புப் பொருளால் கவனமாகச் சுற்றுவது முக்கியம். அப்படிச் செய்யாவிட்டால் போக்குவரத்தின் போது பொருள் சேதமடையலாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 신경 써서 할게요. 포장 작업은 5시 전까지 끝내면 되지요?",
+                  "sourceEnglish": "Yes, I’ll make sure to pay attention to that. We should finish the packaging process before 5 o’clock, right?",
+                  "learnerTamil": "சரி, கவனமாகச் செய்கிறேன். பொதியிடும் வேலையை ஐந்து மணிக்கு முன் முடித்தால் போதுமல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "맞아요. 포장이 끝난 상자는 크기별로 분류해서 파렛트에 쌓아 놓으세요.",
+                  "sourceEnglish": "That’s right. Once the packaging is done, sort the boxes by size and stack them on the pallets.",
+                  "learnerTamil": "சரி. பொதியிடல் முடிந்த பெட்டிகளை அளவு வாரியாக வகைப்படுத்தி பாலெட்டுகளில் அடுக்கி வையுங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "packaging-process-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "packaging-process-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "packaging-process-question-1",
+                  "prompt": {
+                    "korean": "① 제품을 포장할 때 뭐가 중요해요?",
+                    "sourceEnglish": "What is important when packaging a product?",
+                    "learnerTamil": "ஒரு பொருளைப் பொதியிடும்போது எது முக்கியம்?"
+                  }
+                },
+                {
+                  "id": "packaging-process-question-2",
+                  "prompt": {
+                    "korean": "② 포장이 끝나면 무엇을 해야 돼요?",
+                    "sourceEnglish": "What should they do after finishing the packaging?",
+                    "learnerTamil": "பொதியிடலை முடித்த பிறகு என்ன செய்ய வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "The two printed conversation questions remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/packaging-answer-me.webp",
+                "alt": "Printed page 69 Answer Me box with two unanswered packaging-conversation questions.",
+                "width": 1364,
+                "height": 237
+              }
+            }
+          ]
+        },
+        {
+          "id": "packaging-process-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 완충재로 제품을 포장했어요. 이제 어떻게 할까요? 나: 포장한 제품을 상자에 담으면 돼요. 가: 네, 알겠습니다.",
+              "learnerEnglish": "A: I packaged the product with cushioning material. What should I do now? B: Put the packaged product in a box. A: Okay, understood.",
+              "learnerTamil": "அ: பொருளைத் திணிப்புப் பொருளால் பொதிந்தேன். இப்போது என்ன செய்ய வேண்டும்? ஆ: பொதிந்த பொருளைப் பெட்டிக்குள் வையுங்கள். அ: சரி, புரிந்தது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "packaging-process-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "완충재로 제품을 포장하다 · 상자에 담다"
+                },
+                {
+                  "korean": "상자에 라벨을 붙이다 · 파렛트에 쌓다"
+                }
+              ],
+              "note": "The printed sample conversation and both cue sets are preserved; no additional responses are supplied.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/packaging-speaking.webp",
+                "alt": "Printed page 69 speaking practice with source sample dialogue and two expression cue sets.",
+                "width": 1331,
+                "height": 499
+              }
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-d-tensing",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · 된소리되기",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · வலியொலியாக மாறுதல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 69,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/pronunciation/d-tensing-pattern.webp",
+            "alt": "Printed page 69 pronunciation rule, unavailable recording marker, and six examples.",
+            "width": 1367,
+            "height": 429
+          },
+          "audio": {
+            "track": 204,
+            "status": "unavailable",
+            "note": "The supplied page references track 204, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "받침 ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ 뒤에 ‘ㄱ, ㄷ, ㅂ, ㅅ, ㅈ’가 연결되는 경우, 앞 자음은 파열되지 않은 [ㄷ]으로 발음하고 뒤 자음은 된소리로 발음한다.",
+              "sourceEnglish": "When the consonants ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ are followed by ‘ㄱ, ㄷ, ㅂ, ㅅ, ㅈ’, the preceding consonant is pronounced as an unreleased [ㄷ] and the following consonant is pronounced as a tense sound.",
+              "learnerTamil": "‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ இறுதி மெய்யெழுத்துகளுக்குப் பின் ‘ㄱ, ㄷ, ㅂ, ㅅ, ㅈ’ வரும்போது, முதல் மெய் வெடிப்பின்றி [ㄷ] என ஒலிக்கும்; அடுத்த மெய் வலியொலியாக ஒலிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "단다[단따] · 술밥[술빱] · 아랫집[아랟찝]"
+            },
+            {
+              "korean": "있던[읻떤] · 낮잠[낟짬] · 꽃다발[꼳따발]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 70,
+      "title": {
+        "korean": "어휘 2 · 출하 관리",
+        "sourceEnglish": "Vocabulary 2 · Shipment Management",
+        "learnerTamil": "சொற்கள் 2 · சரக்கு அனுப்பல் மேலாண்மை"
+      },
+      "image": "/images/chapter-36/source-pages/page-70.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "shipment-management-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "출하 관리 관련 어휘",
+            "sourceEnglish": "Shipment Management",
+            "learnerTamil": "சரக்கு அனுப்பல் மேலாண்மை தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 70,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/vocabulary/shipment-management.webp",
+            "alt": "Printed page 70 shipment-management vocabulary spread with twelve illustrated terms.",
+            "width": 1370,
+            "height": 1187
+          },
+          "vocabularyIds": [
+            "ch36-v024",
+            "ch36-v025",
+            "ch36-v026",
+            "ch36-v027",
+            "ch36-v028",
+            "ch36-v029",
+            "ch36-v030",
+            "ch36-v031",
+            "ch36-v032",
+            "ch36-v033",
+            "ch36-v034",
+            "ch36-v035"
+          ]
+        },
+        {
+          "id": "shipment-management-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 70,
+            "verification": "verified",
+            "note": "These nine Korean terms and printed English glosses appear in the blue related-word strip; they have no separate pictograms."
+          },
+          "illustration": {
+            "src": "/images/chapter-36/vocabulary/shipment-management-related-words.webp",
+            "alt": "Printed page 70 blue related-word strip, preserved locally.",
+            "width": 1311,
+            "height": 126
+          },
+          "vocabularyIds": [
+            "ch36-v036",
+            "ch36-v037",
+            "ch36-v038",
+            "ch36-v039",
+            "ch36-v040",
+            "ch36-v041",
+            "ch36-v042",
+            "ch36-v043",
+            "ch36-v044"
+          ]
+        },
+        {
+          "id": "shipment-management-vocabulary-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 70,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "shipment-management-picture-conversations",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "shipment-management-exercise-1",
+                  "prompt": {
+                    "korean": "(1) 가: 포장이 끝났습니다. 나: 물건이 많지 않으니까 ____________________로 옮깁시다."
+                  }
+                },
+                {
+                  "id": "shipment-management-exercise-2",
+                  "prompt": {
+                    "korean": "(2) 가: 상자가 좀 무겁네요. 나: ____________________로 나르면 괜찮을 거예요."
+                  }
+                },
+                {
+                  "id": "shipment-management-exercise-3",
+                  "prompt": {
+                    "korean": "(3) 가: 오늘은 출하량이 좀 많네요. 나: ____________________로 운반하는 게 좋겠어요."
+                  }
+                },
+                {
+                  "id": "shipment-management-exercise-4",
+                  "prompt": {
+                    "korean": "(4) 가: 반장님이 창고에 있는 물건을 나르라고 하셨어요. 나: 제가 ____________________로 옮길게요."
+                  }
+                }
+              ],
+              "note": "All four printed conversation blanks remain unanswered; the pictures are retained in the source image.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/shipment-vocabulary-practice.webp",
+                "alt": "Printed page 70 picture-based dialogue exercise with four unanswered blanks.",
+                "width": 1364,
+                "height": 915
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 71,
+      "title": {
+        "korean": "문법 2 · -겠-",
+        "sourceEnglish": "Grammar 2 · -겠-",
+        "learnerTamil": "இலக்கணம் 2 · -겠-"
+      },
+      "image": "/images/chapter-36/source-pages/page-71.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "speaker-intention-and-prediction-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-겠-",
+            "sourceEnglish": "Grammar 2 · -겠-",
+            "learnerTamil": "நோக்கம், கணிப்பு மற்றும் மரியாதையான கூற்றுக்கான -겠-"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 71,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/grammar/future-intention-pattern.webp",
+            "alt": "Printed page 71 -겠- explanation, first-person examples, prediction tip, and polite expressions.",
+            "width": 1307,
+            "height": 782
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-겠-’은 동사에 붙어 말하는 사람의 의지를 나타낸다. 주어는 1인칭이 된다.",
+              "sourceEnglish": "‘-겠-’ is attached to a verb to express the speaker’s intention. The subject must be in the first person.",
+              "learnerTamil": "‘-겠-’ வினைச்சொல்லுடன் சேர்ந்து பேசுபவரின் நோக்கத்தைக் குறிக்கிறது; எழுவாய் முதலாம் நபராக இருக்கும்."
+            },
+            {
+              "korean": "※ 공손하고 완곡하게 말할 때도 사용한다.",
+              "sourceEnglish": "It is also used to speak politely and indirectly.",
+              "learnerTamil": "மரியாதையாகவும் மென்மையாகவும் பேசவும் இது பயன்படுகிறது."
+            },
+            {
+              "korean": "‘-겠-’은 또한 동사, 형용사에 붙어 말하는 사람의 생각을 근거로 다른 사람의 일이나 어떤 상황을 추측함을 나타낸다. 주어는 3인칭이 된다.",
+              "sourceEnglish": "‘-겠-’ can also be attached to a verb or adjective to indicate that the speaker is making a prediction about someone’s work or a situation based on their thoughts. The subject must then be in the third person.",
+              "learnerTamil": "‘-겠-’ வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து, பேசுபவரின் எண்ணத்தின் அடிப்படையில் மற்றொருவரின் செயல் அல்லது சூழ்நிலை பற்றிய கணிப்பைக் குறிக்கலாம்; அப்போது எழுவாய் மூன்றாம் நபராக இருக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "다음부터 회사에 일찍 오겠습니다.",
+              "learnerEnglish": "From now on, I will come to work early.",
+              "learnerTamil": "இனிமேல் நிறுவனத்திற்கு சீக்கிரமாக வருவேன்."
+            },
+            {
+              "korean": "상자를 크기별로 분류하겠습니다.",
+              "learnerEnglish": "I will sort the boxes by size.",
+              "learnerTamil": "பெட்டிகளை அளவு வாரியாக வகைப்படுத்துவேன்."
+            },
+            {
+              "korean": "가: 밖에 자재를 쌓아 놓았지요? 오후에 비가 온다고 해요. 나: 바로 나가서 덮개로 덮어 놓겠습니다.",
+              "learnerEnglish": "A: The materials are stacked outside, right? They say it will rain this afternoon. B: I’ll go out right away and cover them with a cover.",
+              "learnerTamil": "அ: பொருட்களை வெளியே அடுக்கி வைத்திருக்கிறோம் அல்லவா? பிற்பகலில் மழை வரும் என்கிறார்கள். ஆ: உடனே வெளியே சென்று மூடியால் மூடி வைப்பேன்."
+            },
+            {
+              "korean": "처음 뵙겠습니다.",
+              "learnerEnglish": "It is nice to meet you.",
+              "learnerTamil": "முதன்முறையாகச் சந்திப்பதில் மகிழ்ச்சி."
+            },
+            {
+              "korean": "아궁 씨, 좀 도와주시겠습니까?",
+              "learnerEnglish": "Agung, could you help me?",
+              "learnerTamil": "அகுங், கொஞ்சம் உதவ முடியுமா?"
+            },
+            {
+              "korean": "재고 정리를 잘해서 재고 파악이 쉽겠어요.",
+              "learnerEnglish": "Since the inventory is organized well, it should be easy to check the stock.",
+              "learnerTamil": "இருப்புச் சரக்கை நன்றாக ஒழுங்குபடுத்துவதால் அதைக் கணக்கிடுவது எளிதாக இருக்கும்."
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-conversation-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 71,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 출하할 상품을 모두 검수했어요. 나: 그럼 트럭에 물건을 싣겠습니다.",
+              "learnerEnglish": "A: I inspected all the goods to be shipped. B: Then I will load the goods onto the truck.",
+              "learnerTamil": "அ: அனுப்ப வேண்டிய பொருட்கள் அனைத்தையும் பரிசோதித்தேன். ஆ: அப்படியானால் பொருட்களை லாரியில் ஏற்றுவேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "speaker-intention-conversation-prompts",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "speaker-intention-conversation-1",
+                  "prompt": {
+                    "korean": "(1) 가: 작업대가 좀 지저분하네요. 나: 제가 금방 ________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-conversation-2",
+                  "prompt": {
+                    "korean": "(2) 가: 작업에 필요한 자재가 도착했어요. 나: 직원들과 가서 자재를 ________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-conversation-3",
+                  "prompt": {
+                    "korean": "(3) 가: 파렛트에 쌓아 놓은 물건을 옮겨야 돼요. 나: 제가 지게차로 ________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-conversation-4",
+                  "prompt": {
+                    "korean": "(4) 가: 물건을 방청지로 다 포장했어요. 나: 그럼 제가 상자에 ________________________________."
+                  }
+                }
+              ],
+              "note": "The printed example is completed; all four dialogue blanks remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/grammar/future-intention-conversation-practice.webp",
+                "alt": "Printed page 71 -겠- conversation exercise with its example and four unanswered prompts.",
+                "width": 1339,
+                "height": 785
+              }
+            }
+          ]
+        },
+        {
+          "id": "speaker-intention-checklist-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+            "sourceEnglish": "Look at the picture and write the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படத்தைப் பார்த்து வாக்கியங்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 71,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "제가 포장 기준서를 확인하겠습니다.",
+              "learnerEnglish": "I will check the packaging instructions.",
+              "learnerTamil": "நான் பொதியிடல் வழிமுறைகளைச் சரிபார்ப்பேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "speaker-intention-checklist-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Look at the picture and write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல படத்தைப் பார்த்து வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "포장 기준서를 확인해야 돼요."
+                },
+                {
+                  "korean": "완충재를 가지고 와야 돼요."
+                },
+                {
+                  "korean": "만든 물건을 창고에 갖다 놓아야 돼요."
+                },
+                {
+                  "korean": "핸드 파렛트로 상자를 운반해야 돼요."
+                },
+                {
+                  "korean": "물건을 트럭에 실어야 돼요."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "speaker-intention-checklist-1",
+                  "prompt": {
+                    "korean": "(1) _____________________________________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-checklist-2",
+                  "prompt": {
+                    "korean": "(2) _____________________________________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-checklist-3",
+                  "prompt": {
+                    "korean": "(3) _____________________________________________________________."
+                  }
+                },
+                {
+                  "id": "speaker-intention-checklist-4",
+                  "prompt": {
+                    "korean": "(4) _____________________________________________________________."
+                  }
+                }
+              ],
+              "note": "The source example and five task-list items are preserved; all four response lines remain blank.",
+              "illustration": {
+                "src": "/images/chapter-36/grammar/future-intention-checklist-practice.webp",
+                "alt": "Printed page 71 checklist writing exercise with one source example and four blank response lines.",
+                "width": 1339,
+                "height": 384
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 72,
+      "title": {
+        "korean": "대화 2 · 출하 작업",
+        "sourceEnglish": "Conversation 2 · Shipment Work",
+        "learnerTamil": "உரையாடல் 2 · சரக்கு அனுப்பும் வேலை"
+      },
+      "image": "/images/chapter-36/source-pages/page-72.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "shipment-progress-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2 · 출하 작업",
+            "sourceEnglish": "Conversation 2 · Shipment Work",
+            "learnerTamil": "உரையாடல் 2 · சரக்கு அனுப்பும் வேலை"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/conversation/shipment-management-dialogue.webp",
+            "alt": "Printed page 72 conversation about checking prepared goods, loading boxes, and safe stacking.",
+            "width": 1372,
+            "height": 909
+          },
+          "audio": {
+            "track": 205,
+            "status": "unavailable",
+            "note": "The supplied page references track 205, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "관리자",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "오늘 납품할 상품은 모두 준비됐지요?",
+                  "sourceEnglish": "Are all the products ready for delivery today?",
+                  "learnerTamil": "இன்று வழங்க வேண்டிய பொருட்கள் அனைத்தும் தயாராக உள்ளன அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "네, 이쪽에 있는 물건들이 오늘 출하할 상품입니다.",
+                  "sourceEnglish": "Yes, the items over here are the products to be shipped today.",
+                  "learnerTamil": "ஆம், இங்கே உள்ள பொருட்கள்தான் இன்று அனுப்ப வேண்டிய சரக்குகள்."
+                }
+              ]
+            },
+            {
+              "speaker": "관리자",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "한번 봅시다. 수량도 맞고 상자에 라벨도 빠짐없이 붙여 놓았네요. 수고했어요.",
+                  "sourceEnglish": "Let’s have a look. The quantities are correct, and all the labels have been attached to the boxes perfectly. Good job.",
+                  "learnerTamil": "ஒருமுறை பார்ப்போம். எண்ணிக்கையும் சரியாக உள்ளது; பெட்டிகளில் எல்லா லேபிள்களையும் விடுபடாமல் ஒட்டியுள்ளீர்கள். நன்றாகச் செய்தீர்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아닙니다. 그럼, 출하 시간에 맞춰서 상자를 차에 실어 놓겠습니다.",
+                  "sourceEnglish": "Thank you. Then, I will load the boxes onto the vehicle in time for the shipping.",
+                  "learnerTamil": "பரவாயில்லை. அப்படியானால், சரக்கு அனுப்பும் நேரத்திற்கேற்ப பெட்டிகளை வாகனத்தில் ஏற்றி வைப்பேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "관리자",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "출하량이 많으니까 지게차로 옮기는 게 좋겠어요. 그리고 차에 상자를 실을 때 너무 높게 쌓지 마세요. 운송할 때 위험할 수 있어요.",
+                  "sourceEnglish": "Since there is a large quantity to be shipped, it’s better to move them with a forklift. Also, don’t stack the boxes too high when loading them onto the vehicle. It could be dangerous during transport.",
+                  "learnerTamil": "அனுப்ப வேண்டிய சரக்குகள் அதிகமாக இருப்பதால் ஃபோர்க்லிஃப்ட் மூலம் நகர்த்துவது நல்லது. மேலும், வாகனத்தில் ஏற்றும்போது பெட்டிகளை மிகவும் உயரமாக அடுக்காதீர்கள். போக்குவரத்தின்போது ஆபத்தாக இருக்கலாம்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shipment-progress-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "shipment-progress-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "shipment-progress-question-1",
+                  "prompt": {
+                    "korean": "① 마두 씨는 어떤 물건을 준비했어요?",
+                    "sourceEnglish": "What kind of items did Madhu prepare?",
+                    "learnerTamil": "மாது எந்த வகையான பொருட்களைத் தயாரித்தார்?"
+                  }
+                },
+                {
+                  "id": "shipment-progress-question-2",
+                  "prompt": {
+                    "korean": "② 차에 상자를 실을 때 마두 씨는 어떤 것을 주의해야 돼요?",
+                    "sourceEnglish": "What does Madhu have to take caution of when loading the boxes into the vehicle?",
+                    "learnerTamil": "வாகனத்தில் பெட்டிகளை ஏற்றும்போது மாது எதைக் கவனிக்க வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "The two printed conversation questions remain unanswered.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/shipment-answer-me.webp",
+                "alt": "Printed page 72 Answer Me box with two unanswered shipment-conversation questions.",
+                "width": 1367,
+                "height": 283
+              }
+            }
+          ]
+        },
+        {
+          "id": "shipment-progress-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "examples": [
+            {
+              "korean": "가: 반장님, 물건을 트럭에 다 실었습니다. 나: 한번 봅시다. 물건이 떨어질 수 있으니까 밧줄로 잘 묶어야 돼요. 가: 다음부터 신경을 써서 적재하겠습니다.",
+              "learnerEnglish": "A: Foreman, I have loaded all the goods onto the truck. B: Let’s have a look. The goods could fall, so you need to tie them securely with rope. A: From now on, I will pay attention when loading.",
+              "learnerTamil": "அ: மேற்பார்வையாளரே, எல்லா பொருட்களையும் லாரியில் ஏற்றிவிட்டேன். ஆ: ஒருமுறை பார்ப்போம். பொருட்கள் விழக்கூடும்; ஆகவே கயிறால் நன்றாகக் கட்ட வேண்டும். அ: இனிமேல் ஏற்றும்போது கவனம் செலுத்துவேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "shipment-progress-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்திப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "물건이 떨어지다 · 밧줄로 잘 묶다 · 신경을 쓰다"
+                },
+                {
+                  "korean": "사고가 나다 · 적재 중량을 지키다 · 주의하다"
+                }
+              ],
+              "note": "The printed sample dialogue and two cue sets are preserved; no additional responses are supplied.",
+              "illustration": {
+                "src": "/images/chapter-36/practice/shipment-speaking.webp",
+                "alt": "Printed page 72 speaking practice with the sample dialogue and two safety-expression cue sets.",
+                "width": 1298,
+                "height": 485
+              }
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-pass-regards",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 안부 전해 주세요.",
+            "sourceEnglish": "USEFUL EXPRESSION · Pass my regards.",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · என் நல்வாழ்த்துகளைத் தெரிவியுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 72,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/useful-expression/pass-my-regards.webp",
+            "alt": "Printed page 72 useful expression 안부 전해 주세요 (Pass my regards) and its example dialogue.",
+            "width": 1325,
+            "height": 314
+          },
+          "audio": {
+            "track": 206,
+            "status": "unavailable",
+            "note": "The supplied page references track 206, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "안부 전해 주세요.",
+              "sourceEnglish": "Pass my regards.",
+              "learnerTamil": "என் நல்வாழ்த்துகளைத் தெரிவியுங்கள்."
+            },
+            {
+              "korean": "가: 오랜만에 프엉 씨를 만나기로 했어요. 나: 안부 전해 주세요.",
+              "sourceEnglish": "A: I’m going to meet Phuong after not having seen her for a long time. B: Pass my regards.",
+              "learnerTamil": "அ: நீண்ட நாட்களுக்குப் பிறகு புவோங்கைச் சந்திக்கப் போகிறேன். ஆ: என் நல்வாழ்த்துகளைத் தெரிவியுங்கள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 73,
+      "title": {
+        "korean": "한국의 무역 특성",
+        "sourceEnglish": "Characteristics of Korean Trade",
+        "learnerTamil": "கொரிய வர்த்தகத்தின் சிறப்பியல்புகள்"
+      },
+      "image": "/images/chapter-36/source-pages/page-73.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korean-trade-characteristics",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 무역 특성",
+            "sourceEnglish": "Characteristics of Korean Trade",
+            "learnerTamil": "கொரிய வர்த்தகத்தின் சிறப்பியல்புகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 73,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/culture/korean-trade-characteristics.webp",
+            "alt": "Printed bilingual page 73 article on Korean trade, with a container ship at a port.",
+            "width": 1431,
+            "height": 1589
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 무역 의존도가 높은 국가라고 할 수 있습니다. 천연자원이 부족하고 내수시장이 작은 편이기 때문에 한국 정부는 지속적으로 수출 주도 정책을 펴 왔습니다. 이와 같은 정책에 따라 한국은 국제 무역을 통하여 성장하기 시작하여 2010년대에는 무역 규모가 1조 달러를 돌파하였습니다.",
+              "sourceEnglish": "Korea is a country with a high dependence on trade. Due to its lack of natural resources and its relatively small domestic market, the Korean government has consistently pursued export-driven policies. As a result Korea began to grow through international trade, and by the 2010s, its trade volume surpassed 1 trillion dollars.",
+              "learnerTamil": "கொரியா வர்த்தகத்தை அதிகம் சார்ந்த நாடாகும். இயற்கை வளங்கள் குறைவாகவும் உள்நாட்டுச் சந்தை சிறியதாகவும் இருப்பதால், கொரிய அரசு தொடர்ந்து ஏற்றுமதி சார்ந்த கொள்கைகளைப் பின்பற்றி வந்துள்ளது. இதன் விளைவாக சர்வதேச வர்த்தகத்தின் மூலம் கொரியா வளரத் தொடங்கி, 2010களில் அதன் வர்த்தக அளவு ஒரு டிரில்லியன் டாலரைத் தாண்டியது."
+            },
+            {
+              "korean": "한국의 무역은 부족한 천연자원은 수입하고, 이를 혁신적인 기술로 가공하여 고부가가치 제품을 만들어 수출하는 특성을 보입니다. 주요 수입 품목은 원유, 천연가스, 철강 원자재, 산업 기계 및 장비, 농산물 및 식료품 등이고, 주요 수출 품목은 반도체, 스마트폰, 자동차, 조선, 석유화학 제품, 배터리 등입니다. 한국과 무역 거래를 가장 많이 하는 국가는 중국이며, 미국, 일본, 베트남 등이 그 뒤를 잇고 있습니다.",
+              "sourceEnglish": "Korea’s trade is characterized by importing scarce natural resources and processing them with innovative technologies to create high value-added products for export. Major imports include crude oil, natural gas, steel raw materials, industrial machinery and equipment, and agricultural products and food. Its key export items are semiconductors, smartphones, automobiles, shipbuilding, petrochemical products, and batteries. Korea’s largest trading partner is China, followed by the United States, Japan, and Vietnam.",
+              "learnerTamil": "குறைவாக உள்ள இயற்கை வளங்களை இறக்குமதி செய்து, புதுமையான தொழில்நுட்பத்தால் அவற்றைச் செயலாக்கி அதிக மதிப்புக் கூட்டிய பொருட்களை ஏற்றுமதி செய்வது கொரிய வர்த்தகத்தின் சிறப்பாகும். கச்சா எண்ணெய், இயற்கை எரிவாயு, எஃகு மூலப்பொருட்கள், தொழில்துறை இயந்திரங்கள் மற்றும் உபகரணங்கள், வேளாண் பொருட்கள் மற்றும் உணவுப் பொருட்கள் முக்கிய இறக்குமதிகள். அரைக்கடத்திகள், திறன்பேசிகள், வாகனங்கள், கப்பல் கட்டுதல், பெட்ரோஇரசாயனப் பொருட்கள், மின்கலங்கள் முக்கிய ஏற்றுமதிப் பொருட்கள். கொரியாவின் மிகப்பெரிய வர்த்தகப் பங்காளர் சீனா; அதற்குப் பின் அமெரிக்கா, ஜப்பான், வியட்நாம் உள்ளன."
+            },
+            {
+              "korean": "무역 의존도가 높은 한국은 다양한 국가와 자유무역협정(FTA)을 체결하여 무역의 장벽을 줄이고, 글로벌 시장에서의 경쟁력을 강화하고 있습니다. 아울러 특정 산업에 대한 의존도를 낮추고, 새로운 시장으로 진출하고자 수출 다변화를 위해 지속적으로 노력하고 있습니다.",
+              "sourceEnglish": "As a country with a high dependence on trade, Korea has signed various Free Trade Agreements (FTAs) with other countries to reduce trade barriers and strengthen its competitiveness in the global market. Additionally, Korea is making continuous efforts to diversify its exports, aiming to lower dependence on specific industries and expand into new markets.",
+              "learnerTamil": "வர்த்தகத்தை அதிகம் சார்ந்துள்ள கொரியா பல நாடுகளுடன் சுதந்திர வர்த்தக ஒப்பந்தங்களில் (FTA) கையெழுத்திட்டு வர்த்தகத் தடைகளைக் குறைத்து, உலகச் சந்தையில் போட்டித்திறனை வலுப்படுத்துகிறது. குறிப்பிட்ட தொழில்களைச் சார்ந்திருப்பதைக் குறைத்து புதிய சந்தைகளில் நுழைய, ஏற்றுமதியைப் பல்வகைப்படுத்தவும் தொடர்ந்து முயற்சி செய்கிறது."
+            }
+          ]
+        },
+        {
+          "id": "shipment-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 73,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the source."
+          },
+          "illustration": {
+            "src": "/images/chapter-36/practice/self-assessment.webp",
+            "alt": "Printed page 73 self-assessment box with all three checkboxes unmarked.",
+            "width": 1328,
+            "height": 357
+          },
+          "selfAssessmentIds": [
+            "understand-packaging-process",
+            "discuss-shipment-progress",
+            "explain-own-tasks"
+          ],
+          "paragraphs": [
+            {
+              "korean": "포장 작업 과정에 대해 듣고 이해할 수 있다.",
+              "sourceEnglish": "I can listen to and understand the elements of the packaging process.",
+              "learnerTamil": "பொதியிடும் பணியின் படிகளைக் கேட்டு புரிந்துகொள்ள முடியும்."
+            },
+            {
+              "korean": "출하 작업 진행 상황에 대해 말할 수 있다.",
+              "sourceEnglish": "I can discuss the progress of the shipping process.",
+              "learnerTamil": "சரக்கு அனுப்பும் பணியின் முன்னேற்றம் பற்றி பேச முடியும்."
+            },
+            {
+              "korean": "자신이 할 일에 대해 상대방에게 말할 수 있다.",
+              "sourceEnglish": "I can tell others about the tasks I will do.",
+              "learnerTamil": "தான் செய்ய வேண்டிய பணிகளை மற்றவரிடம் கூற முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 74,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-36/source-pages/page-74.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 74,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/reading/eps-topik-reading.webp",
+            "alt": "Printed page 74 EPS-TOPIK reading exercise with all five unanswered questions, picture choices, sentence options, and passage.",
+            "width": 1390,
+            "height": 2102
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following statement.",
+              "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+              "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+              "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most appropriate word for the blank.",
+              "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following statement.",
+                    "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "지게차입니다.",
+                      "learnerEnglish": "It is a forklift.",
+                      "learnerTamil": "இது ஒரு ஃபோர்க்லிஃப்ட்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 냉장 창고의 온도를 덮어요.",
+                        "learnerEnglish": "Cover the temperature of the refrigerated warehouse.",
+                        "learnerTamil": "குளிர்பதனக் கிடங்கின் வெப்பநிலையை மூடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 포장한 상자에 라벨을 붙여요.",
+                        "learnerEnglish": "Attach a label to the packaged box.",
+                        "learnerTamil": "பொதியப்பட்ட பெட்டியில் லேபிள் ஒட்டுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 드릴을 사용해서 구멍을 박아요.",
+                        "learnerEnglish": "Use a drill to punch a hole.",
+                        "learnerTamil": "துளையிடும் கருவியைப் பயன்படுத்தி துளையை அடிக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 날씨가 좋으면 콘크리트를 조립해요.",
+                        "learnerEnglish": "If the weather is nice, assemble the concrete.",
+                        "learnerTamil": "வானிலை நன்றாக இருந்தால் கான்கிரீட்டைச் சேர்க்கிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 검수",
+                        "learnerEnglish": "inspection",
+                        "learnerTamil": "பரிசோதனை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 연마",
+                        "learnerEnglish": "polishing",
+                        "learnerTamil": "மெருகூட்டுதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 분류",
+                        "learnerEnglish": "sorting",
+                        "learnerTamil": "வகைப்படுத்துதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 중지",
+                        "learnerEnglish": "stop",
+                        "learnerTamil": "நிறுத்தம்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "제품 포장이 끝나면 크기별로 __________를 합니다. 큰 것은 큰 것끼리, 작은 것은 작은 것끼리 나눠서 쌓습니다.",
+                      "learnerEnglish": "When packaging the products is finished, __________ them by size. Stack large items with large ones and small items with small ones.",
+                      "learnerTamil": "பொருட்களைப் பொதியிட்டதும் அளவு வாரியாக __________ செய்கிறோம். பெரியவற்றைப் பெரியவற்றோடும் சிறியவற்றைச் சிறியவற்றோடும் பிரித்து அடுக்குகிறோம்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What is being described?",
+                    "learnerTamil": "எதைப் பற்றிய விளக்கம் இது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 바이스",
+                        "learnerEnglish": "vise",
+                        "learnerTamil": "வைஸ் கருவி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 첨가제",
+                        "learnerEnglish": "additive",
+                        "learnerTamil": "சேர்க்கைப் பொருள்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 파렛트",
+                        "learnerEnglish": "pallet",
+                        "learnerTamil": "பாலெட்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 완충재",
+                        "learnerEnglish": "cushioning material",
+                        "learnerTamil": "அதிர்ச்சி தணிக்கும் பொருள்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "제품이 운송 중에 손상되지 않도록 보호하는 데 사용하는 재료입니다.",
+                      "learnerEnglish": "A material used to protect products from damage during transport.",
+                      "learnerTamil": "போக்குவரத்தின் போது பொருட்கள் சேதமடையாமல் பாதுகாக்கப் பயன்படுத்தும் பொருள்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 한국은 주로 원유, 천연가스 등을 수출합니다.",
+                        "learnerEnglish": "Korea mainly exports crude oil and natural gas.",
+                        "learnerTamil": "கொரியா முக்கியமாக கச்சா எண்ணெய் மற்றும் இயற்கை எரிவாயுவை ஏற்றுமதி செய்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 한국은 미국과 무역 거래를 가장 많이 합니다.",
+                        "learnerEnglish": "Korea trades most with the United States.",
+                        "learnerTamil": "கொரியா அமெரிக்காவுடன் மிக அதிகமாக வர்த்தகம் செய்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 한국은 무역 시장을 넓히기 위해 노력하고 있습니다.",
+                        "learnerEnglish": "Korea is making efforts to expand its trade markets.",
+                        "learnerTamil": "வர்த்தகச் சந்தைகளை விரிவுபடுத்த கொரியா முயற்சி செய்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 한국은 자유무역협정으로 인해 무역에 어려움이 있습니다.",
+                        "learnerEnglish": "Korea has difficulty trading because of free trade agreements.",
+                        "learnerTamil": "சுதந்திர வர்த்தக ஒப்பந்தங்களால் கொரியாவுக்கு வர்த்தகத்தில் சிரமம் உள்ளது."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국은 천연자원이 부족하고 내수 시장이 작아 정부에서 지속적으로 수출 주도 정책을 펴 왔습니다. 주요 수출 품목은 반도체, 스마트폰 등이고 원유, 천연가스 등을 주로 수입합니다. 한국의 무역 상대국 1위는 중국이며, 미국, 일본 등이 그 뒤를 잇고 있습니다. 한국은 다양한 국가와 자유무역협정을 체결하여 무역의 장벽을 줄이고, 새로운 시장으로 진출하고자 노력하고 있습니다.",
+                      "learnerEnglish": "Korea lacks natural resources and has a small domestic market, so its government has consistently pursued export-led policies. Major exports include semiconductors and smartphones, while crude oil and natural gas are among its main imports. China is Korea’s largest trading partner, followed by the United States and Japan. Korea has signed free trade agreements with various countries to reduce trade barriers and is working to enter new markets.",
+                      "learnerTamil": "இயற்கை வளங்கள் குறைவாகவும் உள்நாட்டுச் சந்தை சிறியதாகவும் இருப்பதால், கொரிய அரசு தொடர்ந்து ஏற்றுமதி சார்ந்த கொள்கைகளைப் பின்பற்றியுள்ளது. அரைக்கடத்திகள், திறன்பேசிகள் முக்கிய ஏற்றுமதிகள்; கச்சா எண்ணெய் மற்றும் இயற்கை எரிவாயு முக்கிய இறக்குமதிகள். கொரியாவின் முதன்மை வர்த்தகப் பங்காளர் சீனா; அதற்குப் பின் அமெரிக்கா, ஜப்பான் உள்ளன. வர்த்தகத் தடைகளைக் குறைத்து புதிய சந்தைகளில் நுழைய பல நாடுகளுடன் சுதந்திர வர்த்தக ஒப்பந்தங்களை கொரியா செய்துள்ளது."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Question 1’s four picture choices are preserved in the source image; no answer is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 75,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-36/source-pages/page-75.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 75,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-36/listening/eps-topik-listening.webp",
+            "alt": "Printed page 75 EPS-TOPIK listening exercise with all five unanswered questions, picture choices, and written options.",
+            "width": 1390,
+            "height": 1478
+          },
+          "audio": {
+            "track": 207,
+            "status": "unavailable",
+            "note": "The supplied page references track 207, but no playable recording was supplied or found in repository media or the upload directory. The track is marked unavailable; no generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you heard.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+              "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you heard.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A worker inspecting goods stacked on a pallet.",
+                        "learnerTamil": "① பாலெட்டில் அடுக்கப்பட்ட பொருட்களை ஒரு தொழிலாளர் பரிசோதிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A worker sorting boxes by size.",
+                        "learnerTamil": "② ஒரு தொழிலாளர் பெட்டிகளை அளவின்படி வகைப்படுத்துகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A worker loading boxes onto a truck.",
+                        "learnerTamil": "③ ஒரு தொழிலாளர் பெட்டிகளை லாரியில் ஏற்றுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A worker stacking goods beside a vehicle.",
+                        "learnerTamil": "④ ஒரு தொழிலாளர் வாகனத்தின் அருகே பொருட்களை அடுக்குகிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the appropriate answer to the question.",
+                    "learnerTamil": "கேட்டு, வினாவிற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 아궁 씨가 운반했어요.",
+                        "learnerEnglish": "Agung transported it.",
+                        "learnerTamil": "அகுங் அதை எடுத்துச் சென்றார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 핸드 파렛트로 운반했어요.",
+                        "learnerEnglish": "It was transported with a hand pallet.",
+                        "learnerTamil": "கைத் தட்டு வண்டியால் எடுத்துச் சென்றோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 점심시간 전에 운반했어요.",
+                        "learnerEnglish": "It was transported before lunchtime.",
+                        "learnerTamil": "மதிய உணவு நேரத்திற்கு முன் எடுத்துச் சென்றோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 오십 상자 정도 운반했어요.",
+                        "learnerEnglish": "About fifty boxes were transported.",
+                        "learnerTamil": "சுமார் ஐம்பது பெட்டிகள் எடுத்துச் செல்லப்பட்டன."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 작동 방법",
+                        "learnerEnglish": "how to operate",
+                        "learnerTamil": "இயக்கும் முறை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 사용 시간",
+                        "learnerEnglish": "time of use",
+                        "learnerTamil": "பயன்படுத்தும் நேரம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 주의 사항",
+                        "learnerEnglish": "precautions",
+                        "learnerTamil": "கவனிக்க வேண்டியவை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 시설 관리",
+                        "learnerEnglish": "facility management",
+                        "learnerTamil": "வசதி மேலாண்மை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 내일 창고 정리를 해야겠어요.",
+                        "learnerEnglish": "I should organize the warehouse tomorrow.",
+                        "learnerTamil": "நாளை கிடங்கை ஒழுங்குபடுத்த வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 지금 가서 얼른 준비해 놓을게요.",
+                        "learnerEnglish": "I’ll go and prepare it right away.",
+                        "learnerTamil": "இப்போது சென்று உடனே தயாராக வைக்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 다음에는 더 잘할 수 있을 거예요.",
+                        "learnerEnglish": "I think I can do better next time.",
+                        "learnerTamil": "அடுத்த முறை இன்னும் நன்றாகச் செய்ய முடியும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 포장 기준서에 있으니까 확인해 보세요.",
+                        "learnerEnglish": "It’s in the packaging instructions, so please check.",
+                        "learnerTamil": "பொதியிடல் வழிமுறைகளில் உள்ளது; சரிபார்த்துப் பாருங்கள்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "여자가 이어서 할 행동은 무엇입니까?",
+                    "learnerEnglish": "What will the woman do next?",
+                    "learnerTamil": "பெண் அடுத்து என்ன செய்வார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 제품을 분류합니다.",
+                        "learnerEnglish": "Sort the products.",
+                        "learnerTamil": "பொருட்களை வகைப்படுத்துவார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 물건을 운반합니다.",
+                        "learnerEnglish": "Transport the goods.",
+                        "learnerTamil": "பொருட்களை எடுத்துச் செல்வார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 방청지를 가지러 갑니다.",
+                        "learnerEnglish": "Go to get the rust-proof paper.",
+                        "learnerTamil": "துரு தடுப்புக் காகிதத்தை எடுக்கச் செல்வார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 동료에게 포장 작업을 부탁합니다.",
+                        "learnerEnglish": "Ask a coworker to do the packaging work.",
+                        "learnerTamil": "சக ஊழியரிடம் பொதியிடும் வேலையைச் செய்யச் சொல்வார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1’s picture choices are preserved in the source image. Track 207 is unavailable; no answer or substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 75,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-36/listening/printed-listening-script.webp",
+            "alt": "Printed page 75 listening script for all five EPS-TOPIK items; the script is not audio.",
+            "width": 1341,
+            "height": 605
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 오전에 무슨 작업을 했어요? 남: 납품할 물건을 트럭에 실었어요.",
+              "learnerEnglish": "1. Woman: What work did you do in the morning? Man: I loaded the goods for delivery onto the truck.",
+              "learnerTamil": "1. பெண்: காலையில் என்ன வேலை செய்தீர்கள்? ஆண்: வழங்க வேண்டிய பொருட்களை லாரியில் ஏற்றினேன்."
+            },
+            {
+              "korean": "2. 여: 어떻게 상자를 운반했어요?",
+              "learnerEnglish": "2. Woman: How did you transport the boxes?",
+              "learnerTamil": "2. பெண்: பெட்டிகளை எப்படிக் கொண்டு சென்றீர்கள்?"
+            },
+            {
+              "korean": "3. 남: 상자를 차에 옮겨 실으면 될까요? 여: 네, 위험할 수 있으니까 너무 높게 쌓지 않도록 하세요.",
+              "learnerEnglish": "3. Man: May I move the boxes and load them onto the vehicle? Woman: Yes. It could be dangerous, so do not stack them too high.",
+              "learnerTamil": "3. ஆண்: பெட்டிகளை வாகனத்திற்கு மாற்றி ஏற்றலாமா? பெண்: ஆம். ஆபத்தாக இருக்கலாம்; ஆகவே அவற்றை மிகவும் உயரமாக அடுக்காதீர்கள்."
+            },
+            {
+              "korean": "4. 여: 상자와 완충재를 얼마나 준비할까요?",
+              "learnerEnglish": "4. Woman: How many boxes and how much cushioning material shall I prepare?",
+              "learnerTamil": "4. பெண்: எத்தனை பெட்டிகளையும் எவ்வளவு திணிப்புப் பொருளையும் தயாரிக்க வேண்டும்?"
+            },
+            {
+              "korean": "5. 남: 아까 부탁한 방청지 갖다 놓았지요? 여: 죄송해요. 제품을 분류하느라 아직 준비 못 했어요. 남: 곧 포장 작업을 시작해야 되니까 얼른 가져오세요. 여: 네, 바로 가서 준비하겠습니다.",
+              "learnerEnglish": "5. Man: You brought and put down the rust-proof paper I asked for earlier, right? Woman: I’m sorry. I haven’t prepared it yet because I was sorting the products. Man: We need to start packaging soon, so please bring it quickly. Woman: Yes, I’ll go and prepare it right away.",
+              "learnerTamil": "5. ஆண்: முன்பு கேட்ட துரு தடுப்புக் காகிதத்தை எடுத்துவந்து வைத்தீர்களா? பெண்: மன்னிக்கவும். பொருட்களை வகைப்படுத்திக் கொண்டிருந்ததால் இன்னும் தயாரிக்கவில்லை. ஆண்: விரைவில் பொதியிடும் வேலையைத் தொடங்க வேண்டும்; ஆகவே சீக்கிரம் எடுத்துவாருங்கள். பெண்: சரி, உடனே சென்று தயாரிக்கிறேன்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

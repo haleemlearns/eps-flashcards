@@ -373,7 +373,8 @@ html.dark .chapter-tile-top { filter: saturate(.7) brightness(.75); }
 /* Chapter study */
 .study-back-link { display: inline-flex; width: fit-content; align-items: center; gap: 6px; padding: 0; border: 0; color: var(--muted); background: transparent; font-size: 10px; font-weight: 680; cursor: pointer; }
 .study-back-link:hover { color: var(--primary-strong); }
-.chapter-detail-page { min-width: 0; }
+/* Keep any horizontal overflow inside its intended tab rail instead of widening the page. */
+.chapter-detail-page { min-width: 0; overflow-x: clip; }
 .chapter-detail-hero { position: relative; display: grid; grid-template-columns: 1.25fr .75fr; min-height: 274px; overflow: hidden; padding: 27px 31px 61px; border: 1px solid rgba(255,255,255,.75); border-radius: 27px; background: linear-gradient(115deg, #e5e1ff, #f1ebff 57%, #f8e5f0); box-shadow: var(--shadow-raised); }
 html.dark .chapter-detail-hero { background: linear-gradient(115deg, #383451, #342e4b 57%, #473449); border-color: rgba(255,255,255,.08); }
 .chapter-hero-copy { position: relative; z-index: 1; }

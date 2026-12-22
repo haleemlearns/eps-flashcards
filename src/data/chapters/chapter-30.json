@@ -146,7 +146,7 @@
   "source": {
     "file": "30.pdf (user-provided source)",
     "pages": "Printed pages 340–349",
-    "notes": "All ten supplied PDF pages were rendered as source scans and visually reviewed. PDF pages 1–10 map in order to printed pages 340–349. Chapter opening and objectives, both vocabulary sections and related-word strips, both grammar lessons and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English are source content; Tamil meanings, romanization, explanations, and added flashcard examples are clearly labeled learner support.",
+    "notes": "All ten supplied PDF pages were rendered as source scans and visually reviewed. PDF pages 1–10 map in order to printed pages 340–349. Chapter opening and objectives, both vocabulary sections and related-word strips, both grammar lessons and unanswered activities, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the book sidecar. Printed Korean and English are source content; Tamil meanings, romanization, explanations, and added flashcard examples are clearly labeled learner support. Vocabulary-card artwork is cropped to one illustration per item. The five related-word entries that have no dedicated printed illustration use the closest relevant illustration from the same vocabulary page; no new artwork was invented.",
     "verificationStatus": "verified",
     "reviewedAt": "2026-12-21",
     "reviewedPages": [
@@ -181,7 +181,7 @@
       "englishMeaning": "stadium",
       "sourceEnglish": "stadium",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v001.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "야구 경기는 큰 경기장에서 열려요.",
@@ -207,7 +207,7 @@
       "englishMeaning": "to watch",
       "sourceEnglish": "to watch",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v002.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "주말에 친구와 야구 경기를 관람해요.",
@@ -233,7 +233,7 @@
       "englishMeaning": "spectator",
       "sourceEnglish": "spectator",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v003.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "경기장에 관중이 많이 모였어요.",
@@ -259,7 +259,7 @@
       "englishMeaning": "spectator seat",
       "sourceEnglish": "spectator seat",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v004.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "관중석에서 경기를 봐요.",
@@ -285,7 +285,7 @@
       "englishMeaning": "professional team",
       "sourceEnglish": "professional team",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v005.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "우리 동네에는 프로 야구 팀이 있어요.",
@@ -311,7 +311,7 @@
       "englishMeaning": "cheering squad",
       "sourceEnglish": "cheering squad",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v006.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "응원단이 경기장에서 춤을 춰요.",
@@ -337,7 +337,7 @@
       "englishMeaning": "cheering chant",
       "sourceEnglish": "cheering chant",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v007.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "팬들이 응원가를 함께 불러요.",
@@ -363,7 +363,7 @@
       "englishMeaning": "to cheer",
       "sourceEnglish": "to cheer",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v008.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구들과 좋아하는 팀을 응원해요.",
@@ -389,7 +389,7 @@
       "englishMeaning": "uniform",
       "sourceEnglish": "uniform",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v009.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "경기 날에 팀 유니폼을 입어요.",
@@ -415,7 +415,7 @@
       "englishMeaning": "fan club",
       "sourceEnglish": "fan club",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v010.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "팬 클럽 회원들과 함께 경기를 봐요.",
@@ -441,7 +441,7 @@
       "englishMeaning": "entry ticket",
       "sourceEnglish": "entry ticket",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v011.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "입장권을 미리 준비했어요.",
@@ -467,7 +467,7 @@
       "englishMeaning": "to reserve (tickets)",
       "sourceEnglish": "to reserve (tickets)",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v012.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "공연 표를 온라인으로 예매해요.",
@@ -493,7 +493,7 @@
       "englishMeaning": "popularity",
       "sourceEnglish": "popularity",
       "category": "Watching Sports",
-      "image": "/images/chapter-30/vocabulary/watching-sports.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v013.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이 팀은 요즘 인기가 많아요.",
@@ -520,7 +520,7 @@
       "englishMeaning": "K-pop",
       "sourceEnglish": "K-pop",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v014.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 K-팝을 자주 들어요.",
@@ -546,7 +546,7 @@
       "englishMeaning": "K-dance",
       "sourceEnglish": "K-dance",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v015.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구와 K-댄스를 배워요.",
@@ -572,7 +572,7 @@
       "englishMeaning": "K-drama",
       "sourceEnglish": "K-drama",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v016.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "주말에 한국 K-드라마를 봐요.",
@@ -598,7 +598,7 @@
       "englishMeaning": "K-food",
       "sourceEnglish": "K-food",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v017.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "해외에서도 K-푸드가 인기가 있어요.",
@@ -624,7 +624,7 @@
       "englishMeaning": "K-beauty",
       "sourceEnglish": "K-beauty",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v018.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "한국 여행에서 K-뷰티 제품을 샀어요.",
@@ -650,7 +650,7 @@
       "englishMeaning": "K-webtoon",
       "sourceEnglish": "K-webtoon",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v019.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "휴대폰으로 K-웹툰을 읽어요.",
@@ -676,7 +676,7 @@
       "englishMeaning": "K-variety show",
       "sourceEnglish": "K-variety show",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v020.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "저는 재미있는 K-예능을 봐요.",
@@ -702,7 +702,7 @@
       "englishMeaning": "singer",
       "sourceEnglish": "singer",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v021.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "좋아하는 가수가 있어요.",
@@ -728,7 +728,7 @@
       "englishMeaning": "K-pop idol",
       "sourceEnglish": "K-pop idol",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v022.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그 아이돌은 해외에서도 인기가 많아요.",
@@ -754,7 +754,7 @@
       "englishMeaning": "actor",
       "sourceEnglish": "actor",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v023.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "그 배우는 연기를 잘해요.",
@@ -780,7 +780,7 @@
       "englishMeaning": "to gain popularity",
       "sourceEnglish": "to gain popularity",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v024.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이 드라마는 여러 나라에서 인기를 끌었어요.",
@@ -806,7 +806,7 @@
       "englishMeaning": "to influence",
       "sourceEnglish": "to influence",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v025.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "음악은 사람들에게 좋은 영향을 줘요.",
@@ -832,7 +832,7 @@
       "englishMeaning": "to dance along",
       "sourceEnglish": "to dance along",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v026.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "친구들과 노래에 맞춰 춤을 따라 춰요.",
@@ -859,7 +859,7 @@
       "englishMeaning": "to sing along",
       "sourceEnglish": "to sing along",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v027.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "가사가 쉬워서 노래를 따라 불러요.",
@@ -886,7 +886,7 @@
       "englishMeaning": "lyrics",
       "sourceEnglish": "lyrics",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v028.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "이 노래는 가사가 재미있어요.",
@@ -913,7 +913,7 @@
       "englishMeaning": "group",
       "sourceEnglish": "group",
       "category": "Hallyu (the Korean Wave)",
-      "image": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+      "image": "/images/chapter-30/vocabulary/items/ch30-v029.webp",
       "audio": null,
       "exampleSentence": {
         "korean": "가수들이 단체로 춤을 춰요.",

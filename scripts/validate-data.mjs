@@ -1006,7 +1006,16 @@ for (const file of files) {
     if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
       errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 341 and 344.`);
     }
+    const chapter30ImagePaths = new Set();
     for (const item of chapter.vocabulary) {
+      const expectedImage = `/images/chapter-30/vocabulary/items/${item.id}.webp`;
+      if (item.image !== expectedImage) {
+        errors.push(`${file}: Chapter 30 vocabulary ${item.id} must use its own item-level image crop (${expectedImage}).`);
+      }
+      if (chapter30ImagePaths.has(item.image)) {
+        errors.push(`${file}: Chapter 30 vocabulary ${item.id} reuses another item's image crop.`);
+      }
+      chapter30ImagePaths.add(item.image);
       if (!item.sourceEnglish || ![341, 344].includes(item.sourcePage)) {
         errors.push(`${file}: Chapter 30 vocabulary ${item.id} needs its printed English gloss and source page 341 or 344.`);
       }

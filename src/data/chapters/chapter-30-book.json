@@ -1,0 +1,1686 @@
+{
+  "chapter": 30,
+  "sourceFile": "30.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered as source scans and visually checked; PDF pages 1–10 map in order to printed pages 340–349. The printed vocabulary, grammar, conversations, pronunciation lesson, useful expression, culture article, activities, self-assessment, reading/listening questions, and all five printed listening-script items were reviewed. Exercise blanks and reading/listening choices remain unanswered, and the three self-assessment boxes remain unmarked. No playable source recording for printed tracks 173–177 was supplied or found among repository media files.",
+  "limitations": [
+    "Printed tracks 173–177 appear in the supplied pages, but no playable recordings were supplied or found in the repository. They are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages include no answer key. Exercise blanks and reading/listening choices remain unanswered, and all three self-assessment checkboxes remain unmarked.",
+    "Tamil translations, romanization, grammar explanations, and added learner examples are supplementary support, distinct from printed Korean and English source content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 340,
+      "title": {
+        "korean": "한국의 대중문화",
+        "sourceEnglish": "Korean Popular Culture",
+        "learnerTamil": "கொரியப் பிரபலக் கலாசாரம்"
+      },
+      "image": "/images/chapter-30/source-pages/page-340.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "한국의 대중문화",
+            "sourceEnglish": "Korean Popular Culture",
+            "learnerTamil": "கொரியப் பிரபலக் கலாசாரம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 340,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/hero-korean-popular-culture.webp",
+            "alt": "Chapter-opening photograph of Korean sports fans cheering in a packed stadium.",
+            "width": 1220,
+            "height": 685
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -는/(으)ㄴ 것 같다 · -기 쉽다, 어렵다",
+              "sourceEnglish": "GRAMMAR",
+              "learnerTamil": "இலக்கணம்: -는/(으)ㄴ 것 같다 · -기 쉽다, 어렵다"
+            },
+            {
+              "korean": "어휘: 경기 관람 관련 어휘 · 한류 관련 어휘",
+              "sourceEnglish": "VOCABULARY · Vocabulary Related to Watching Sports · Vocabulary Related to Hallyu (the Korean Wave)",
+              "learnerTamil": "சொற்கள்: விளையாட்டுப் போட்டிகளைப் பார்ப்பது மற்றும் கொரிய அலை தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 한류 문화",
+              "sourceEnglish": "CULTURE & INFORMATION · Hallyu Culture",
+              "learnerTamil": "கலாச்சாரத் தகவல்: கொரிய அலைக் கலாசாரம்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "경기장에 사람이 많지요?",
+              "learnerEnglish": "There are many people at the stadium, aren't there?",
+              "learnerTamil": "விளையாட்டு அரங்கில் நிறைய பேர் இருக்கிறார்கள், இல்லையா?"
+            },
+            {
+              "korean": "네, 한국에서는 축구가 인기가 많은 것 같아요.",
+              "learnerEnglish": "Yes, it seems that soccer is very popular in Korea.",
+              "learnerTamil": "ஆம், கொரியாவில் கால்பந்து மிகவும் பிரபலமாக இருப்பதாகத் தோன்றுகிறது."
+            }
+          ],
+          "note": "The Korean opening exchange and printed English chapter title are source content. English dialogue translations and Tamil text are supplementary learner support."
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 340,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "프로 스포츠에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about professional sports.",
+              "learnerTamil": "தொழில்முறை விளையாட்டுகளைப் பற்றி வினா கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "한류에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about the Korean Wave.",
+              "learnerTamil": "கொரிய அலை பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 341,
+      "title": {
+        "korean": "경기 관람 관련 어휘",
+        "sourceEnglish": "Watching Sports",
+        "learnerTamil": "விளையாட்டுப் போட்டிகளைப் பார்ப்பது தொடர்பான சொற்கள்"
+      },
+      "image": "/images/chapter-30/source-pages/page-341.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "watching-sports-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "경기 관람 관련 어휘",
+            "sourceEnglish": "Watching Sports",
+            "learnerTamil": "விளையாட்டுப் போட்டிகளைப் பார்ப்பது தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 341,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch30-v001",
+            "ch30-v002",
+            "ch30-v003",
+            "ch30-v004",
+            "ch30-v005",
+            "ch30-v006",
+            "ch30-v007",
+            "ch30-v008",
+            "ch30-v009",
+            "ch30-v010",
+            "ch30-v011",
+            "ch30-v012"
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/vocabulary/watching-sports.webp",
+            "alt": "Printed watching-sports vocabulary illustrations with Korean terms and English glosses.",
+            "width": 1125,
+            "height": 755
+          }
+        },
+        {
+          "id": "watching-sports-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 341,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch30-v013"
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/vocabulary/watching-sports.webp",
+            "alt": "Printed related-word strip for 경기 관람 관련 어휘, including 인기 (popularity).",
+            "width": 1125,
+            "height": 755
+          }
+        },
+        {
+          "id": "watching-sports-picture-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 341,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/practice/watching-sports-exercises.webp",
+            "alt": "Printed sports vocabulary word bank, one completed example, and four unanswered picture sentence prompts.",
+            "width": 1125,
+            "height": 900
+          },
+          "activities": [
+            {
+              "id": "watching-sports-picture-sentences",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "관중",
+                "응원단",
+                "유니폼",
+                "응원가",
+                "입장권"
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 사람들이 응원가를 부르네요."
+                },
+                {
+                  "korean": "(1) 경기장에 __________ 이/가 많네요."
+                },
+                {
+                  "korean": "(2) 사람들이 __________ 을/를 입고 있어요."
+                },
+                {
+                  "korean": "(3) __________ 이/가 좋아하는 프로 팀을 응원해요."
+                },
+                {
+                  "korean": "(4) 앱으로 __________ 을/를 예매했어요."
+                }
+              ],
+              "note": "The [보기] sentence is already completed in the source. All four exercise blanks remain empty; no answers have been added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 342,
+      "title": {
+        "korean": "문법 1 · -는/(으)ㄴ 것 같다",
+        "sourceEnglish": "Grammar 1 · Guessing and Softening an Opinion",
+        "learnerTamil": "இலக்கணம் 1 · ஊகம் மற்றும் மென்மையான கருத்து"
+      },
+      "image": "/images/chapter-30/source-pages/page-342.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "guessing-opinion-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-는/(으)ㄴ 것 같다",
+            "sourceEnglish": "Guessing or Politely Expressing an Opinion",
+            "learnerTamil": "ஊகித்தல் அல்லது கருத்தை மென்மையாகக் கூறுதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 342,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-는/(으)ㄴ 것 같다’는 동사, 형용사에 붙어 현재의 행위나 상태를 추측하거나 자신의 생각을 부드럽게 말할 때 사용한다.",
+              "sourceEnglish": "‘-는/(으)ㄴ 것 같다’ is attached to verbs or adjectives to make a guess about a current action or state, or to politely express one’s opinion.",
+              "learnerTamil": "‘-는/(으)ㄴ 것 같다’ என்பது வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து தற்போதைய செயல் அல்லது நிலையைக் கணிக்கவும், ஒருவரின் கருத்தை மென்மையாகச் சொல்லவும் பயன்படுகிறது."
+            },
+            {
+              "korean": "동사, 있다/없다: -는 것 같다 · 듣다 → 듣는 것 같다",
+              "learnerEnglish": "With verbs, 있다, and 없다, use -는 것 같다; 듣다 becomes 듣는 것 같다.",
+              "learnerTamil": "வினைச்சொற்கள் மற்றும் 있다/없다 உடன் -는 것 같다 பயன்படுத்தவும்."
+            },
+            {
+              "korean": "형용사: 받침 ○ -은 것 같다 · 작다 → 작은 것 같다",
+              "learnerEnglish": "For an adjective stem ending in a final consonant, use -은 것 같다; 작다 becomes 작은 것 같다.",
+              "learnerTamil": "பெயரடை வினையடி மெய்யெழுத்தில் முடிந்தால் -은 것 같다 சேர்க்கவும்."
+            },
+            {
+              "korean": "형용사: 받침 ×, 받침 ‘ㄹ’ -ㄴ 것 같다 · 예쁘다 → 예쁜 것 같다 · 멀다 → 먼 것 같다",
+              "learnerEnglish": "For an adjective stem ending in a vowel or ㄹ, use -ㄴ 것 같다; 멀다 loses ㄹ.",
+              "learnerTamil": "பெயரடை வினையடி உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 것 같다 சேர்க்கவும்; ㄹ நீங்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "지금 비가 오는 것 같아요.",
+              "learnerEnglish": "It seems like it is raining now.",
+              "learnerTamil": "இப்போது மழை பெய்வது போலத் தெரிகிறது."
+            },
+            {
+              "korean": "저 선수는 인기가 많은 것 같아요.",
+              "learnerEnglish": "That player seems very popular.",
+              "learnerTamil": "அந்த வீரர் மிகவும் பிரபலமாக இருப்பதாகத் தெரிகிறது."
+            },
+            {
+              "korean": "자야 씨가 요즘 많이 바쁜 것 같아요.",
+              "learnerEnglish": "Jaya seems very busy these days.",
+              "learnerTamil": "ஜயா இந்நாள்களில் மிகவும் பிஸியாக இருப்பதாகத் தெரிகிறது."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/grammar/guessing-pattern.webp",
+            "alt": "Printed -는/(으)ㄴ 것 같다 explanation, conjugation chart, and three Korean examples.",
+            "width": 1125,
+            "height": 545
+          }
+        },
+        {
+          "id": "guessing-opinion-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성과 말하기 연습",
+            "sourceEnglish": "Sentence Completion and Speaking Practice",
+            "learnerTamil": "வாக்கிய நிறைவு மற்றும் பேச்சுப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 342,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/grammar/guessing-practice.webp",
+            "alt": "One completed grammar model, three unanswered dialogue blanks, and three picture-based speaking prompts.",
+            "width": 1125,
+            "height": 1115
+          },
+          "activities": [
+            {
+              "id": "guessing-opinion-dialogue-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "입다",
+                "인기가 많다",
+                "자다",
+                "작다"
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 신발이 발에 잘 맞아요? 나: 음, 조금 작은 것 같아요."
+                },
+                {
+                  "korean": "(1) 가: 칼로 씨한테 전화해 봤어요? 나: 네, 그런데 전화를 안 받아요. 지금 ____________________."
+                },
+                {
+                  "korean": "(2) 가: 야구 경기는 처음 보는데, 경기장에 관중이 정말 많네요. 나: 네, 한국에서는 프로 야구가 ____________________."
+                },
+                {
+                  "korean": "(3) 가: 다라 씨는 청바지를 자주 ____________________. 청바지를 좋아해요? 나: 네, 편해서 좋아해요."
+                }
+              ],
+              "note": "The [보기] exchange is complete in the source. The three numbered answer blanks remain empty."
+            },
+            {
+              "id": "guessing-opinion-picture-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 동료가 지금 어때요? 나: 기분이 좋은 것 같아요."
+                }
+              ],
+              "imagePromptCount": 3,
+              "note": "The three numbered prompts are pictures only. The printed model is retained; no responses have been supplied for the pictures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 343,
+      "title": {
+        "korean": "대화 1 · 야구 경기",
+        "sourceEnglish": "Conversation 1 · Baseball Game",
+        "learnerTamil": "உரையாடல் 1 · பேஸ்பால் போட்டி"
+      },
+      "image": "/images/chapter-30/source-pages/page-343.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "baseball-game-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1 · 야구 경기",
+            "sourceEnglish": "Conversation 1 · Baseball Game",
+            "learnerTamil": "உரையாடல் 1 · பேஸ்பால் போட்டி"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 343,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 173,
+            "status": "unavailable",
+            "note": "The printed page references track 173, but no playable source recording was supplied or found among repository media files."
+          },
+          "illustration": {
+            "src": "/images/chapter-30/conversation/baseball-game.webp",
+            "alt": "Printed baseball-stadium conversation between Wangmin and Jaya, with two unanswered comprehension questions.",
+            "width": 1125,
+            "height": 865
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "여기가 우리 자리예요. 자야 씨는 한국에서 야구 경기장에 처음 왔지요?",
+                  "sourceEnglish": "These are our seats. Jaya, this is your first time at a baseball stadium in Korea, isn't it?",
+                  "learnerTamil": "இது நம்முடைய இருக்கை. ஜயா, கொரியாவில் பேஸ்பால் அரங்கிற்கு நீங்கள் முதன்முறையாக வந்திருக்கிறீர்கள், இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 처음 왔어요. 그런데 경기장에 사람들이 많네요. 한국에서는 야구가 인기가 많은 것 같아요.",
+                  "sourceEnglish": "Yes, it’s my first time. There are so many people here. It seems baseball is very popular in Korea.",
+                  "learnerTamil": "ஆம், நான் முதன்முறையாக வந்துள்ளேன். இங்கே நிறைய பேர் இருக்கிறார்கள். கொரியாவில் பேஸ்பால் மிகவும் பிரபலமாக இருப்பதாகத் தெரிகிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "맞아요. 인기 있는 팀 경기는 표를 예매하는 게 힘들어요.",
+                  "sourceEnglish": "That’s right. It’s hard to get tickets for popular team games.",
+                  "learnerTamil": "அப்படித்தான். பிரபலமான அணிகளின் போட்டிகளுக்குச் சீட்டுகளை முன்பதிவு செய்வது கடினம்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "음식을 먹는 사람들도 많네요.",
+                  "sourceEnglish": "There are also many people eating food.",
+                  "learnerTamil": "உணவு சாப்பிடும் மக்களும் நிறைய பேர் இருக்கிறார்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "네, 경기를 볼 때 음식을 먹으면 더 맛있어요. 우리도 치킨 먹을까요?",
+                  "sourceEnglish": "Yes, food tastes better while watching a game. Shall we have some fried chicken too?",
+                  "learnerTamil": "ஆம், போட்டியைப் பார்க்கும்போது உணவு இன்னும் சுவையாக இருக்கும். நாமும் சிக்கன் சாப்பிடலாமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "좋아요. 제가 사 올게요.",
+                  "sourceEnglish": "Sounds good. I’ll go buy some.",
+                  "learnerTamil": "சரி. நான் வாங்கி வருகிறேன்."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "baseball-game-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "한국에서 인기 있는 스포츠는 뭐예요?",
+                  "sourceEnglish": "What is a popular sport in Korea?",
+                  "learnerTamil": "கொரியாவில் பிரபலமான விளையாட்டு எது?"
+                },
+                {
+                  "korean": "두 사람은 경기를 보면서 무엇을 먹으려고 해요?",
+                  "sourceEnglish": "What do the two people plan to eat while watching the game?",
+                  "learnerTamil": "போட்டியைப் பார்க்கும்போது இருவரும் என்ன சாப்பிடத் திட்டமிடுகிறார்கள்?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            },
+            {
+              "id": "sports-opinion-speaking",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 축구 경기 입장권을 못 샀어요. 나: 축구가 인기가 많은 것 같아요. 가: 맞아요. 다음에는 일찍 예매할 거예요."
+                },
+                {
+                  "korean": "축구 · 축구가 인기가 많다"
+                },
+                {
+                  "korean": "농구 · 사람들이 농구를 좋아하다"
+                }
+              ],
+              "note": "The printed soccer exchange is the source model. The basketball expression cue is retained without adding a model answer."
+            }
+          ]
+        },
+        {
+          "id": "dtstj-final-assimilation-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · 받침과 ㄴ 소리",
+            "sourceEnglish": "Pronunciation · Final-Consonant Assimilation",
+            "learnerTamil": "உச்சரிப்பு · இறுதி மெய்யெழுத்தின் ஒலிமாற்றம்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 343,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 174,
+            "status": "unavailable",
+            "note": "The printed page references track 174, but no playable source recording was supplied or found among repository media files."
+          },
+          "paragraphs": [
+            {
+              "korean": "받침 ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’은 ‘ㄴ, ㅁ’ 앞에서 [ㄴ]으로 발음한다.",
+              "sourceEnglish": "When the final consonants ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ are followed by ‘ㄴ, ㅁ’, they are pronounced as [ㄴ].",
+              "learnerTamil": "இறுதி மெய்யெழுத்துகள் ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ என்பவற்றுக்குப் பின் ‘ㄴ’ அல்லது ‘ㅁ’ வந்தால், அவை [ㄴ] என்று ஒலிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 닫는[단는] · 밭만[반만] · 웃는[운는]",
+              "learnerTamil": "(1) அடைப்பது [단는] · வயல் மட்டும் [반만] · சிரிப்பது [운는]"
+            },
+            {
+              "korean": "(2) 있는[인는] · 맞는[만는] · 꽃망울[꼰망울]",
+              "learnerTamil": "(2) இருப்பது [인는] · சரியான [만는] · மலர்மொட்டு [꼰망울]"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/pronunciation/dtstj-final-assimilation.webp",
+            "alt": "Printed pronunciation rule and six examples of ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ before ㄴ or ㅁ.",
+            "width": 1125,
+            "height": 435
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 344,
+      "title": {
+        "korean": "한류 관련 어휘",
+        "sourceEnglish": "Hallyu (the Korean Wave)",
+        "learnerTamil": "கொரிய அலை தொடர்பான சொற்கள்"
+      },
+      "image": "/images/chapter-30/source-pages/page-344.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hallyu-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "한류 관련 어휘",
+            "sourceEnglish": "Hallyu (the Korean Wave)",
+            "learnerTamil": "கொரிய அலை தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 344,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch30-v014",
+            "ch30-v015",
+            "ch30-v016",
+            "ch30-v017",
+            "ch30-v018",
+            "ch30-v019",
+            "ch30-v020",
+            "ch30-v021",
+            "ch30-v022",
+            "ch30-v023",
+            "ch30-v024",
+            "ch30-v025"
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+            "alt": "Printed Hallyu vocabulary illustrations with Korean terms and English glosses.",
+            "width": 1125,
+            "height": 725
+          }
+        },
+        {
+          "id": "hallyu-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 344,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch30-v026",
+            "ch30-v027",
+            "ch30-v028",
+            "ch30-v029"
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/vocabulary/hallyu-vocabulary.webp",
+            "alt": "Printed Hallyu related-word strip for dancing along, singing along, lyrics, and group.",
+            "width": 1125,
+            "height": 725
+          }
+        },
+        {
+          "id": "hallyu-picture-exercise",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 알맞은 것을 골라 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations with the correct options.",
+            "learnerTamil": "படங்களைப் பார்த்துச் சரியான சொல்லைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 344,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/practice/hallyu-vocabulary-exercises.webp",
+            "alt": "Printed Hallyu vocabulary word bank and four unanswered picture-based conversation prompts.",
+            "width": 1125,
+            "height": 935
+          },
+          "activities": [
+            {
+              "id": "hallyu-picture-dialogues",
+              "kind": "writing",
+              "instructions": {
+                "korean": "그림을 보고 알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations with the correct options.",
+                "learnerTamil": "படங்களைப் பார்த்துச் சரியான சொல்லைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "K-팝",
+                "K-웹툰",
+                "가수",
+                "K-드라마"
+              ],
+              "promptItems": [
+                {
+                  "korean": "(1) 가: 휴대폰으로 만화를 봐요? 나: 네, __________ 을/를 보고 있어요."
+                },
+                {
+                  "korean": "(2) 가: 노래를 좋아해요? 나: 네, __________ 을/를 좋아해요."
+                },
+                {
+                  "korean": "(3) 가: 지금 뭘 봐요? 나: __________ 을/를 봐요."
+                },
+                {
+                  "korean": "(4) 가: 좋아하는 __________ 이/가 있어요? 나: 저는 김선재를 좋아해요."
+                }
+              ],
+              "note": "All four numbered exercise blanks remain empty. The printed word bank is preserved without supplying choices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 345,
+      "title": {
+        "korean": "문법 2 · -기 쉽다, 어렵다",
+        "sourceEnglish": "Grammar 2 · Ease and Difficulty",
+        "learnerTamil": "இலக்கணம் 2 · எளிமை மற்றும் கடினம்"
+      },
+      "image": "/images/chapter-30/source-pages/page-345.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "ease-difficulty-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-기 쉽다, 어렵다",
+            "sourceEnglish": "Ease or Difficulty of an Action",
+            "learnerTamil": "ஒரு செயலைச் செய்வதன் எளிமை அல்லது கடினம்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 345,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-기 쉽다, 어렵다’는 동사에 붙어 그 행위를 하기가 쉽거나 어려움을 나타낸다.",
+              "sourceEnglish": "‘-기 쉽다, 어렵다’ is attached to verbs to express that it is easy or difficult to do something.",
+              "learnerTamil": "‘-기 쉽다, 어렵다’ என்பது வினைச்சொல்லுடன் சேர்ந்து அந்தச் செயலைச் செய்வது எளிதா கடினமா என்பதைக் குறிக்கிறது."
+            },
+            {
+              "korean": "월세가 싼 집을 구하기 어려워요. · 만들기 쉬운 음식이 뭐예요? · 한국어로 문자 메시지를 보내기 어려워요.",
+              "learnerEnglish": "It is difficult to find a house with low rent. · What food is easy to make? · Sending text messages in Korean is difficult.",
+              "learnerTamil": "குறைந்த வாடகையுள்ள வீட்டைக் கண்டுபிடிப்பது கடினம். · எளிதாகச் செய்யக்கூடிய உணவு எது? · கொரிய மொழியில் குறுஞ்செய்தி அனுப்புவது கடினம்."
+            },
+            {
+              "korean": "‘-기’는 ‘쉽다, 어렵다’뿐만 아니라 ‘좋다, 싫다, 편하다, 불편하다’ 등의 형용사와도 함께 사용할 수 있다.",
+              "sourceEnglish": "‘-기’ can be used not only with ‘쉽다 (easy)’ and ‘어렵다 (difficult)’ but also with adjectives such as ‘좋다 (good), 싫다 (dislike), 편하다 (comfortable), 불편하다 (uncomfortable)’. ",
+              "learnerTamil": "‘-기’ என்பது ‘எளிது’, ‘கடினம்’ என்பவற்றுடன் மட்டுமல்லாமல் ‘நல்லது’, ‘விருப்பமின்மை’, ‘வசதியானது’, ‘வசதியற்றது’ போன்ற பெயரடைகளுடனும் பயன்படுத்தலாம்."
+            },
+            {
+              "korean": "이 공원은 산책하기 좋아요. · 이 옷은 입기 편해요.",
+              "learnerEnglish": "This park is good for taking a walk. · These clothes are comfortable to wear.",
+              "learnerTamil": "இந்தப் பூங்காவில் நடைப்பயிற்சி செய்வது நல்லது. · இந்த உடையை அணிவது வசதியாக இருக்கிறது."
+            },
+            {
+              "korean": "‘-기’는 ‘-는 것이’로 바꿀 수 있다. · 명절에는 기차표를 예매하기 어려워요. → 명절에는 기차표를 예매하는 것이 어려워요.",
+              "learnerEnglish": "-기 can be replaced with -는 것이. During holidays, it is difficult to reserve train tickets.",
+              "learnerTamil": "-기-ஐ -는 것이 என்று மாற்றலாம். பண்டிகைக் காலத்தில் ரயில் டிக்கெட்டை முன்பதிவு செய்வது கடினம்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/grammar/easy-difficult-pattern.webp",
+            "alt": "Printed -기 쉽다/어렵다 rule, examples, adjective usage tip, and -는 것이 substitution.",
+            "width": 1125,
+            "height": 565
+          }
+        },
+        {
+          "id": "ease-difficulty-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "문장과 대화 완성",
+            "learnerEnglish": "Sentence and Dialogue Completion",
+            "learnerTamil": "வாக்கியம் மற்றும் உரையாடல் நிறைவு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 345,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/grammar/easy-difficult-practice.webp",
+            "alt": "Printed model sentences and two exercises with all learner answer blanks left empty.",
+            "width": 1125,
+            "height": 1095
+          },
+          "activities": [
+            {
+              "id": "ease-difficulty-sentence-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "[보기] 일어나다, 힘들다 → 아침에 일어나기 힘들어요."
+                },
+                {
+                  "korean": "(1) 따라 부르다, 어렵다 → 이 노래는 ______________________________."
+                },
+                {
+                  "korean": "(2) 따라 추다, 쉽다 → 이 춤은 ______________________________."
+                },
+                {
+                  "korean": "(3) 운전하다, 어렵다 → 비가 와서 ______________________________."
+                },
+                {
+                  "korean": "(4) 출근하다, 편하다 → 집이 가까워서 ______________________________."
+                }
+              ],
+              "note": "Only the printed [보기] model is completed. All four numbered sentence blanks remain empty."
+            },
+            {
+              "id": "ease-difficulty-dialogue-completion",
+              "kind": "writing",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+                "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "wordBank": [
+                "만나다",
+                "따라 부르다",
+                "집을 구하다",
+                "표를 사다"
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 가: 요즘 프영 씨를 자주 봐요? 나: 아니요, 프영 씨가 바빠서 만나기 어려워요."
+                },
+                {
+                  "korean": "(1) 가: 닛차난 씨, 무슨 노래를 좋아해요? 나: ‘여름밤’을 좋아해요. 가사도 좋고 ______________________________."
+                },
+                {
+                  "korean": "(2) 가: 자야 씨가 좋아하는 아이돌이 콘서트를 하는데 자야 씨도 가요? 나: 아니요, 못 가요. 그 아이돌의 인기가 너무 많아서 ______________________________."
+                },
+                {
+                  "korean": "(3) 가: 민민아웅 씨, 이사했어요? 나: 아니요, 요즘 월세가 너무 비싸요. ______________________________."
+                }
+              ],
+              "note": "The printed [보기] dialogue is complete. All three numbered dialogue blanks remain empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 346,
+      "title": {
+        "korean": "대화 2 · K-팝",
+        "sourceEnglish": "Conversation 2 · K-pop",
+        "learnerTamil": "உரையாடல் 2 · K-pop"
+      },
+      "image": "/images/chapter-30/source-pages/page-346.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "kpop-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2 · K-팝",
+            "sourceEnglish": "Conversation 2 · K-pop",
+            "learnerTamil": "உரையாடல் 2 · K-pop"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 346,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 175,
+            "status": "unavailable",
+            "note": "The printed page references track 175, but no playable source recording was supplied or found among repository media files."
+          },
+          "illustration": {
+            "src": "/images/chapter-30/conversation/kpop-conversation.webp",
+            "alt": "Printed conversation between Wangmin and Nitchanan about listening to K-pop and why it is enjoyable.",
+            "width": 1125,
+            "height": 825
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "닛차난 씨 뭐 해요?",
+                  "sourceEnglish": "Nitchanan, what are you doing?",
+                  "learnerTamil": "நிட்சானன், என்ன செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "K-팝을 듣고 있어요.",
+                  "sourceEnglish": "I’m listening to K-pop.",
+                  "learnerTamil": "நான் K-pop இசையைக் கேட்டுக்கொண்டிருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "그래요? 닛차난 씨는 K-팝을 정말 좋아하는 것 같아요.",
+                  "sourceEnglish": "Really? You seem to really like K-pop.",
+                  "learnerTamil": "அப்படியா? உங்களுக்கு K-pop மிகவும் பிடிக்கும் போலத் தெரிகிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "네, 맞아요. 고향에 있을 때부터 K-팝을 좋아했어요.",
+                  "sourceEnglish": "Yes, that’s right. I’ve liked K-pop since I was back in my hometown.",
+                  "learnerTamil": "ஆம், சரி. சொந்த ஊரில் இருந்த காலத்திலிருந்தே எனக்கு K-pop பிடிக்கும்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "K-팝을 왜 좋아해요?",
+                  "sourceEnglish": "Why do you like K-pop?",
+                  "learnerTamil": "உங்களுக்கு K-pop ஏன் பிடிக்கும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "K-팝은 가사가 재미있고 따라 부르기 쉬워요. 그리고 가수들이 단체로 춤을 추는 것이 멋있어요.",
+                  "sourceEnglish": "K-pop lyrics are fun, and it’s easy to sing along. Also, the way the singers dance in groups is so cool.",
+                  "learnerTamil": "K-pop பாடல் வரிகள் சுவாரஸ்யமாக உள்ளன; அவற்றுடன் சேர்ந்து பாடுவதும் எளிது. மேலும், பாடகர்கள் குழுவாக நடனமாடுவது மிகவும் அருமையாக இருக்கிறது."
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "id": "kpop-conversation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளியுங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "닛차난 씨는 언제부터 K-팝을 좋아했어요?",
+                  "sourceEnglish": "How long has Nitchanan liked K-pop?",
+                  "learnerTamil": "நிட்சானனுக்கு எப்போதிலிருந்து K-pop பிடிக்கும்?"
+                },
+                {
+                  "korean": "닛차난 씨가 K-팝을 좋아하는 이유는 뭐예요?",
+                  "sourceEnglish": "Why does Nitchanan like K-pop?",
+                  "learnerTamil": "நிட்சானனுக்கு K-pop பிடிப்பதற்கான காரணம் என்ன?"
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            },
+            {
+              "id": "kpop-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்டுள்ள சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "K-팝을 배우다 · 노래 · 따라 부르다 · K-댄스를 배우다 · 춤 · 따라 추다"
+                },
+                {
+                  "korean": "[보기] 가: K-팝을 배우고 싶은데 어떤 노래가 쉬워요? 나: 이 노래가 따라 부르기 쉬워요. 가: 가르쳐 줘서 고마워요."
+                }
+              ],
+              "note": "The printed example exchange is retained as the source model; no additional response is supplied."
+            }
+          ]
+        },
+        {
+          "id": "see-you-next-time-expression",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 다음에 뵙겠습니다",
+            "sourceEnglish": "Useful Expression · See you next time",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · அடுத்த முறை சந்திப்போம்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 346,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 176,
+            "status": "unavailable",
+            "note": "The printed page references track 176, but no playable source recording was supplied or found among repository media files."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음에 뵙겠습니다.",
+              "sourceEnglish": "See you next time.",
+              "learnerTamil": "அடுத்த முறை சந்திப்போம்."
+            },
+            {
+              "korean": "가: 잘 지내시고 가끔 놀러 오세요.",
+              "sourceEnglish": "Take care, and drop by sometime.",
+              "learnerTamil": "அ: நலமாக இருங்கள்; அவ்வப்போது வந்து செல்லுங்கள்."
+            },
+            {
+              "korean": "나: 네, 반장님도 잘 지내세요. 다음에 뵙겠습니다.",
+              "sourceEnglish": "Yes, you too, Banjangnim. See you next time.",
+              "learnerTamil": "ஆ: ஆம், தலைவரே, நீங்களும் நலமாக இருங்கள். அடுத்த முறை சந்திப்போம்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/useful-expression/see-you-next-time.webp",
+            "alt": "Printed useful expression 다음에 뵙겠습니다 with its Korean dialogue and English translation.",
+            "width": 1125,
+            "height": 465
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 347,
+      "title": {
+        "korean": "한류 문화",
+        "sourceEnglish": "Hallyu Culture",
+        "learnerTamil": "கொரிய அலைக் கலாசாரம்"
+      },
+      "image": "/images/chapter-30/source-pages/page-347.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hallyu-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한류 문화",
+            "sourceEnglish": "Hallyu Culture",
+            "learnerTamil": "கொரிய அலைக் கலாசாரம்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 347,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-30/culture/hallyu-culture.webp",
+            "alt": "Complete printed Hallyu culture article, its printed English translations, and two culture illustrations.",
+            "width": 1125,
+            "height": 1205
+          },
+          "paragraphs": [
+            {
+              "korean": "한류는 한국의 음악, 드라마, 영화, 패션, 뷰티 등의 다양한 콘텐츠가 세계 여러 국가에서 사랑받고 소비되는 것을 의미하는데, 한국 문화의 다양성과 매력을 세계에 알리는 데 큰 역할을 합니다.",
+              "sourceEnglish": "Hallyu refers to the global popularity and consumption of various Korean content, including music, dramas, movies, fashion, and beauty. It plays a significant role in promoting the diversity and charm of Korean culture worldwide.",
+              "learnerTamil": "இசை, நாடகங்கள், திரைப்படங்கள், ஃபேஷன், அழகுப் பராமரிப்பு உள்ளிட்ட பல்வேறு கொரியப் படைப்புகள் உலக நாடுகளில் விரும்பப்பட்டு பயன்படுத்தப்படுவதையே ‘கொரிய அலை’ குறிக்கிறது. கொரியக் கலாசாரத்தின் பன்முகத்தன்மையையும் கவர்ச்சியையும் உலகிற்கு அறிமுகப்படுத்துவதில் இது முக்கியப் பங்கு வகிக்கிறது."
+            },
+            {
+              "korean": "K-팝(K-pop)은 다양한 음악 장르와 멋진 안무, 화려한 무대로 사랑을 받고 있습니다. 방탄소년단(BTS), 블랙핑크(BLACKPINK), 뉴진스(NEW JEANS) 등의 아이돌 그룹이 해외에서 큰 인기를 끌며 한류의 중심이 되고 있습니다. K-드라마(K-drama)는 흥미진진한 이야기, 배우의 실감 나는 연기, 아름다운 영상 등으로 큰 인기를 얻고 있습니다. ‘도깨비’, ‘미스터 선샤인’, ‘태양의 후예’, ‘오징어 게임’ 등이 대표적인 작품입니다.",
+              "sourceEnglish": "K-pop is loved for its diverse music genres, impressive choreography, and dazzling performances. Idol groups like BTS, BLACKPINK, and New Jeans are at the forefront of Hallyu, gaining immense popularity overseas. K-dramas are also popular due to their intriguing stories, acting with feeling, and beautiful cinematography, with notable examples including ‘Goblin’, ‘Mr. Sunshine’, ‘Descendants of the Sun’, and ‘Squid Game’.",
+              "learnerTamil": "பலவகையான இசை வகைகள், கவர்ச்சியான நடன அமைப்புகள், பிரமிக்க வைக்கும் மேடை நிகழ்ச்சிகள் ஆகியவற்றால் K-pop விரும்பப்படுகிறது. BTS, BLACKPINK, New Jeans போன்ற ஐடல் குழுக்கள் வெளிநாடுகளில் பெரும் புகழ் பெற்று கொரிய அலையின் மையமாக உள்ளன. சுவாரஸ்யமான கதைகள், உணர்வுபூர்வமான நடிப்பு, அழகான காட்சியமைப்பு ஆகியவற்றால் K-drama-களும் பிரபலமாக உள்ளன. ‘Goblin’, ‘Mr. Sunshine’, ‘Descendants of the Sun’, ‘Squid Game’ ஆகியவை குறிப்பிடத்தக்க படைப்புகள்."
+            },
+            {
+              "korean": "또한 한국의 패션과 뷰티도 인기를 얻고 있는데, 특히 한국 K-팝 아이돌의 패션 스타일과 메이크업이 세계적인 트렌드를 이끌고 있습니다. 한국의 스킨케어 제품은 한국 여행에서 꼭 구매하는 물품 중의 하나가 되었습니다.",
+              "sourceEnglish": "Additionally, Korean fashion and beauty trends are gaining popularity, particularly the styles and makeup of K-pop idols which are setting global trends. Korean skincare products have become a must-buy item for travelers to Korea.",
+              "learnerTamil": "கொரிய ஃபேஷனும் அழகுப் பராமரிப்பும் பிரபலமடைந்து வருகின்றன. குறிப்பாக, கொரிய K-pop ஐடல்களின் உடை அலங்காரமும் ஒப்பனையும் உலகளாவிய போக்குகளை உருவாக்குகின்றன. கொரியாவுக்குப் பயணம் செய்பவர்கள் கட்டாயம் வாங்கும் பொருட்களில் கொரிய சருமப் பராமரிப்புப் பொருட்களும் ஒன்றாகிவிட்டன."
+            }
+          ]
+        },
+        {
+          "id": "hallyu-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self Assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 347,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the supplied source."
+          },
+          "illustration": {
+            "src": "/images/chapter-30/practice/self-assessment.webp",
+            "alt": "Three printed self-assessment statements with all three checkboxes empty.",
+            "width": 1125,
+            "height": 425
+          },
+          "paragraphs": [
+            {
+              "korean": "프로 스포츠에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about professional sports.",
+              "learnerTamil": "தொழில்முறை விளையாட்டுகளைப் பற்றி வினா கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "한류에 대한 대화를 할 수 있다.",
+              "sourceEnglish": "I can have conversations about the Korean Wave.",
+              "learnerTamil": "கொரிய அலை பற்றிய உரையாடல்களில் ஈடுபட முடியும்."
+            },
+            {
+              "korean": "현재 상황이나 상태를 추측하여 말할 수 있다.",
+              "sourceEnglish": "I can express speculation about the current situation or state.",
+              "learnerTamil": "தற்போதைய சூழ்நிலை அல்லது நிலையை ஊகித்துக் கூற முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 348,
+      "title": {
+        "korean": "읽기 문제",
+        "sourceEnglish": "Reading Questions",
+        "learnerTamil": "வாசிப்பு வினாக்கள்"
+      },
+      "image": "/images/chapter-30/source-pages/page-348.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 문제",
+            "learnerEnglish": "EPS-TOPIK Reading Questions",
+            "learnerTamil": "EPS-TOPIK வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 348,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+              "learnerEnglish": "Choose the sentence with the correct underlined part.",
+              "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most appropriate word for the blank.",
+              "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[3~4] 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+              "learnerEnglish": "For questions 3–4, choose the appropriate expression for the blank and complete the sentence.",
+              "learnerTamil": "3–4 ஆம் வினாக்களுக்கு, காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "인쇄된 다섯 문제와 선택지를 확인하세요.",
+                "learnerEnglish": "Review the five printed questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "1. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 내일 9시까지 꼭 오면 돼요.",
+                        "learnerTamil": "நாளை 9 மணிக்குள் கண்டிப்பாக வர வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 푸깝 씨, 기분 나쁘지 마세요.",
+                        "learnerTamil": "புகாப் அவர்களே, மனம் வருந்த வேண்டாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 저는 내년에 제주도에 가 봤습니다.",
+                        "learnerTamil": "நான் அடுத்த ஆண்டு ஜேஜு தீவுக்குச் சென்று பார்த்தேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 자야 씨는 K-드라마를 자주 보는 것 같아요.",
+                        "learnerTamil": "ஜயா அடிக்கடி K-drama பார்ப்பதாகத் தெரிகிறது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "2. 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "요즘 __________ 이/가 인기를 끌고 있습니다. 그래서 한국에 여행 와서 화장품을 사는 사람들이 많습니다.",
+                      "learnerTamil": "இந்நாள்களில் __________ பிரபலமடைந்து வருகிறது. அதனால் கொரியாவுக்குப் பயணம் செய்து அழகுப் பொருட்களை வாங்கும் மக்கள் அதிகம்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① K-뷰티",
+                        "learnerTamil": "கொரிய அழகு மற்றும் அழகுப் பராமரிப்பு (K-beauty)"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② K-푸드",
+                        "learnerTamil": "கொரிய உணவு (K-food)"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ K-웹툰",
+                        "learnerTamil": "கொரிய இணையக் காமிக்ஸ் (K-webtoon)"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ K-예능",
+                        "learnerTamil": "கொரியப் பொழுதுபோக்கு நிகழ்ச்சி (K-variety show)"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "3. 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "저와 친구는 한국 아이돌을 좋아해서 콘서트에 가려고 했습니다. 그런데 그 아이돌이 인기가 너무 많아서 __________. 우리는 콘서트에 못 가서 속상했습니다.",
+                      "learnerTamil": "நானும் என் நண்பரும் கொரிய ஐடல்களை விரும்புவதால் கச்சேரிக்குச் செல்ல நினைத்தோம். ஆனால் அந்த ஐடல் மிகவும் பிரபலமாக இருந்ததால் __________. கச்சேரிக்குச் செல்ல முடியாமல் நாங்கள் வருந்தினோம்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 선물을 주고 싶었습니다",
+                        "learnerTamil": "பரிசு கொடுக்க விரும்பினோம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 앱으로 입장권을 샀습니다",
+                        "learnerTamil": "செயலி மூலம் நுழைவுச்சீட்டு வாங்கினோம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 표를 예매할 수 없었습니다",
+                        "learnerTamil": "சீட்டுகளை முன்பதிவு செய்ய முடியவில்லை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 행사에 참여하기로 했습니다",
+                        "learnerTamil": "நிகழ்ச்சியில் பங்கேற்க முடிவு செய்தோம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "4. 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerTamil": "காலியிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யுங்கள்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "지난 주말에 동료와 야구를 보러 갔습니다. 우리는 좋아하는 팀을 응원하고 치킨도 먹었습니다. 즐거운 주말이었습니다. 한국의 프로 야구는 정말 __________.",
+                      "learnerTamil": "கடந்த வார இறுதியில் சக ஊழியருடன் பேஸ்பால் பார்க்கச் சென்றோம். எங்களுக்குப் பிடித்த அணியை உற்சாகப்படுத்தி சிக்கனும் சாப்பிட்டோம். மகிழ்ச்சியான வார இறுதி அது. கொரியத் தொழில்முறை பேஸ்பால் உண்மையிலேயே __________."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 가기 힘듭니다",
+                        "learnerTamil": "செல்வது கடினம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 보기 어렵습니다",
+                        "learnerTamil": "பார்ப்பது கடினம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 피곤한 것 같습니다",
+                        "learnerTamil": "சோர்வாக இருப்பதாகத் தெரிகிறது"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 재미있는 것 같습니다",
+                        "learnerTamil": "சுவாரஸ்யமாக இருப்பதாகத் தெரிகிறது"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerTamil": "பின்வரும் பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한류는 한국 문화의 다양성과 매력을 세계에 알리는 데 큰 역할을 합니다. K-팝은 멋진 댄스와 화려한 무대로 사랑을 받고 있습니다. 방탄소년단(BTS), 블랙핑크(BLACKPINK) 등의 아이돌 그룹이 해외에서 큰 인기를 끌며 한류의 중심이 되고 있습니다. K-드라마는 흥미진진한 이야기와 배우의 실감 나는 연기, 아름다운 영상 등으로 큰 인기를 얻고 있습니다.",
+                      "learnerTamil": "கொரியக் கலாசாரத்தின் பன்முகத்தன்மையையும் கவர்ச்சியையும் உலகிற்கு அறிமுகப்படுத்துவதில் கொரிய அலை முக்கியப் பங்கு வகிக்கிறது. K-pop அழகான நடனங்களாலும் கவர்ச்சியான மேடை நிகழ்ச்சிகளாலும் விரும்பப்படுகிறது. BTS, BLACKPINK போன்ற ஐடல் குழுக்கள் வெளிநாடுகளில் பெரும் புகழ் பெற்று கொரிய அலையின் மையமாக உள்ளன. சுவாரஸ்யமான கதைகள், உணர்வுபூர்வமான நடிப்பு, அழகான காட்சிகள் ஆகியவற்றால் K-drama-களும் பிரபலமாக உள்ளன."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① K-드라마는 멋진 댄스로 사랑을 받고 있습니다.",
+                        "learnerTamil": "K-drama அழகான நடனங்களால் விரும்பப்படுகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 한국의 아이돌 그룹은 해외에서 인기가 없습니다.",
+                        "learnerTamil": "கொரிய ஐடல் குழுக்கள் வெளிநாடுகளில் பிரபலமில்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ K-팝은 아름다운 영상으로 인기를 얻고 있습니다.",
+                        "learnerTamil": "அழகான காட்சிகளால் K-pop பிரபலமடைந்துள்ளது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 한류는 한국 문화의 매력을 세계에 알리고 있습니다.",
+                        "learnerTamil": "கொரிய அலை, கொரியக் கலாசாரத்தின் கவர்ச்சியை உலகிற்கு அறிமுகப்படுத்துகிறது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions and all choices are preserved with no selected answer. Tamil translations are supplementary learner support."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/reading/eps-topik-reading.webp",
+            "alt": "Complete printed EPS-TOPIK reading page with five multiple-choice questions; no choices are marked.",
+            "width": 1220,
+            "height": 1640
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 349,
+      "title": {
+        "korean": "듣기 문제와 듣기지문",
+        "sourceEnglish": "Listening Questions and Script",
+        "learnerTamil": "கேட்டல் வினாக்களும் அச்சிடப்பட்ட உரையும்"
+      },
+      "image": "/images/chapter-30/source-pages/page-349.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 문제",
+            "learnerEnglish": "EPS-TOPIK Listening Questions",
+            "learnerTamil": "EPS-TOPIK கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 349,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 177,
+            "status": "unavailable",
+            "note": "The printed page references track 177, but no playable source recording was supplied or found among repository media files."
+          },
+          "paragraphs": [
+            {
+              "korean": "[2~3] 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "For questions 2–3, listen and choose the most appropriate response.",
+              "learnerTamil": "2–3 ஆம் வினாக்களுக்கு, கேட்டு தொடர்ந்து வரும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[4~5] 다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "For questions 4–5, choose the statement that matches what you heard.",
+              "learnerTamil": "4–5 ஆம் வினாக்களுக்கு, கேட்ட தகவலுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Review the five printed questions and choices. The original recording for track 177 was not supplied.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வினாக்களையும் தேர்வுகளையும் பாருங்கள். 177 ஆம் தடத்திற்கான மூல ஒலிப்பதிவு வழங்கப்படவில்லை."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "1. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "korean": "① 생일",
+                        "learnerTamil": "பிறந்தநாள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "korean": "② 응원",
+                        "learnerTamil": "உற்சாகப்படுத்துதல்; ஆதரவு"
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "korean": "③ 쇼핑",
+                        "learnerTamil": "கடைக்குச் சென்று பொருள் வாங்குதல்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "korean": "④ 공연",
+                        "learnerTamil": "மேடை நிகழ்ச்சி"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerTamil": "2 ஆம் வினா."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 저는 K-팝을 자주 들어요.",
+                        "learnerTamil": "நான் K-pop இசையை அடிக்கடி கேட்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 저는 좋아하는 배우가 있어요.",
+                        "learnerTamil": "எனக்குப் பிடித்த நடிகர் ஒருவர் இருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 저는 K-팝 아이돌을 좋아해요.",
+                        "learnerTamil": "எனக்கு K-pop ஐடல் கலைஞர்கள் பிடிக்கும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 이 가수의 노래가 정말 좋아요.",
+                        "learnerTamil": "இந்தப் பாடகரின் பாடல் உண்மையிலேயே அருமையாக உள்ளது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerTamil": "3 ஆம் வினா."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 좋아요. 우리 집에서 볼까요?",
+                        "learnerTamil": "சரி. நம் வீட்டில் பார்க்கலாமா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 좋아요. 유니폼을 입었어요?",
+                        "learnerTamil": "சரி. சீருடையை அணிந்தீர்களா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 좋아요. 입장권을 예매할까요?",
+                        "learnerTamil": "சரி. நுழைவுச்சீட்டை முன்பதிவு செய்யலாமா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 좋아요. 야구 경기를 관람했어요?",
+                        "learnerTamil": "சரி. பேஸ்பால் போட்டியைப் பார்த்தீர்களா?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerTamil": "4 ஆம் வினா."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 남자는 유니폼을 샀습니다.",
+                        "learnerTamil": "ஆண் சீருடை வாங்கினார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 응원단은 유니폼을 입고 있습니다.",
+                        "learnerTamil": "உற்சாகக் குழு சீருடை அணிந்துள்ளது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 두 사람은 콘서트를 보러 갔습니다.",
+                        "learnerTamil": "இருவரும் கச்சேரி பார்க்கச் சென்றார்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 여자는 유니폼 파는 사이트를 압니다.",
+                        "learnerTamil": "சீருடை விற்கும் இணையதளம் பெண்ணுக்குத் தெரியும்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerTamil": "5 ஆம் வினா."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 여자는 김밥을 가게에서 샀습니다.",
+                        "learnerTamil": "பெண் கடையில் கிம்பாப் வாங்கினார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 남자는 예전에 김밥을 먹어 봤습니다.",
+                        "learnerTamil": "ஆண் முன்பு கிம்பாப் சாப்பிட்டுப் பார்த்திருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 남자는 김밥 파는 가게를 알고 싶습니다.",
+                        "learnerTamil": "கிம்பாப் விற்கும் கடையை ஆண் தெரிந்துகொள்ள விரும்புகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 김밥은 외국에서도 인기를 끌고 있습니다.",
+                        "learnerTamil": "கிம்பாப் வெளிநாடுகளிலும் பிரபலமடைந்து வருகிறது."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions and choices remain unanswered. The original source recording for track 177 is unavailable; Tamil option translations are supplementary learner support."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/listening/eps-topik-listening.webp",
+            "alt": "Printed EPS-TOPIK listening page with five unanswered multiple-choice questions and track 177 cue.",
+            "width": 1125,
+            "height": 995
+          }
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 349,
+            "verification": "verified",
+            "note": "The five printed script items are reproduced in order. No playable recording for track 177 was supplied or found among repository media files."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 여기 사람들이 왜 이렇게 많아요? 여: 근처에서 아이돌 그룹의 콘서트가 있어요.",
+              "learnerTamil": "1. ஆண்: இங்கே ஏன் இவ்வளவு பேர் இருக்கிறார்கள்? பெண்: அருகில் ஓர் ஐடல் குழுவின் கச்சேரி நடக்கிறது."
+            },
+            {
+              "korean": "2. 남: 닛차난 씨, 좋아하는 가수가 있어요?",
+              "learnerTamil": "2. ஆண்: நிட்சானன், உங்களுக்குப் பிடித்த பாடகர் இருக்கிறாரா?"
+            },
+            {
+              "korean": "3. 여: 야구 경기를 보러 가고 싶은데 왕민 씨도 같이 갈래요?",
+              "learnerTamil": "3. பெண்: பேஸ்பால் போட்டியைப் பார்க்கச் செல்ல விரும்புகிறேன். வாங்மின், நீங்களும் கூட வருகிறீர்களா?"
+            },
+            {
+              "korean": "4. 여: 응원단이 입고 있는 옷이 멋있어요. 저도 사고 싶어요. 남: 우리도 유니폼을 살 수 있어요. 인터넷으로 사면 돼요. 여: 유니폼 파는 사이트 좀 가르쳐 주세요.",
+              "learnerTamil": "4. பெண்: உற்சாகக் குழு அணிந்திருக்கும் உடை அழகாக இருக்கிறது. நானும் வாங்க விரும்புகிறேன். ஆண்: நாமும் சீருடை வாங்கலாம். இணையத்தில் வாங்கினால் போதும். பெண்: சீருடை விற்கும் இணையதளத்தைச் சொல்லுங்கள்."
+            },
+            {
+              "korean": "5. 남: 김밥을 처음 먹어 봤는데 정말 맛있네요. 여: 제가 만들었어요. 김밥은 먹기 편하고 맛있어서 요즘 외국에서도 인기가 많아요. 남: 저도 김밥 만드는 방법을 배우고 싶어요.",
+              "learnerTamil": "5. ஆண்: கிம்பாப் முதன்முறையாகச் சாப்பிட்டேன்; உண்மையிலேயே சுவையாக இருக்கிறது. பெண்: நான்தான் செய்தேன். கிம்பாப் சாப்பிட வசதியாகவும் சுவையாகவும் இருப்பதால் இந்நாள்களில் வெளிநாடுகளிலும் பிரபலமாக உள்ளது. ஆண்: நானும் கிம்பாப் செய்யும் முறையைக் கற்றுக்கொள்ள விரும்புகிறேன்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-30/listening/printed-listening-script.webp",
+            "alt": "All five printed listening-script items from page 349, in source order.",
+            "width": 1125,
+            "height": 665
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1752 @@
+{
+  "chapter": 26,
+  "sourceFile": "26.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually checked. PDF pages 1–10 map to printed pages 300–309. The book sidecar preserves the chapter opening and objectives, vocabulary and related words, both grammar lessons and unanswered exercises, both conversations, pronunciation, useful expression, dining-culture article, unmarked self-assessment, all reading/listening prompts and choices, and the printed listening script. No playable source audio or answer key was supplied.",
+  "limitations": [
+    "Audio tracks 153–157 are printed in the supplied pages, but no playable recordings were supplied. They are marked unavailable; generated speech is not represented as textbook audio.",
+    "The supplied source contains no answer key. Grammar and vocabulary blanks, conversation questions, reading and listening choices remain unanswered, and all self-assessment checkboxes remain unmarked.",
+    "Tamil meanings, romanization, and any learner translations beyond the source's printed English are supplementary learner support; printed English glosses and translations are preserved where available."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 300,
+      "title": {
+        "korean": "한국의 주거 문화와 음식 문화",
+        "sourceEnglish": "Korean Housing Culture and Food Culture",
+        "learnerTamil": "கொரிய வீட்டு மற்றும் உணவுக் கலாசாரம்"
+      },
+      "image": "/images/chapter-26/source-pages/page-300.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "한국의 주거 문화와 음식 문화",
+            "sourceEnglish": "Korean Housing Culture and Food Culture",
+            "learnerTamil": "கொரிய வீட்டு மற்றும் உணவுக் கலாசாரம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 300,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/hero-hanok.webp",
+            "alt": "Chapter 26 cover showing visitors talking in front of a hanok; the cover labels housing and food culture and shows the opening exchange.",
+            "width": 1410,
+            "height": 1525
+          },
+          "examples": [
+            {
+              "korean": "집 구경 좀 해도 돼요?",
+              "learnerEnglish": "May I take a look around the house?"
+            },
+            {
+              "korean": "네, 천천히 구경하세요.",
+              "learnerEnglish": "Yes, take your time looking."
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 300,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -아도/어도 되다 · -는데/(으)ㄴ데(대조)",
+              "learnerEnglish": "Grammar: permission with -아도/어도 되다 · contrast with -는데/(으)ㄴ데."
+            },
+            {
+              "korean": "어휘: 주거 문화 · 음식 문화",
+              "learnerEnglish": "Vocabulary: Housing Culture · Food Culture."
+            },
+            {
+              "korean": "문화와 정보: 한국의 식사 예절",
+              "learnerEnglish": "Culture & Information: Korean Dining Etiquette."
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 300,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 주거 문화에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about the housing culture in Korea.",
+              "learnerTamil": "கொரியாவின் வீட்டு கலாசாரத்தைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "여러 나라의 음식 문화를 비교하여 말할 수 있다.",
+              "sourceEnglish": "Can compare food cultures of different countries.",
+              "learnerTamil": "வெவ்வேறு நாடுகளின் உணவுக் கலாசாரங்களை ஒப்பிட்டுப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 301,
+      "title": {
+        "korean": "어휘 1 · 주거 문화",
+        "sourceEnglish": "VOCABULARY · Housing Culture",
+        "learnerTamil": "சொற்களஞ்சியம் · வீட்டு கலாசாரம்"
+      },
+      "image": "/images/chapter-26/source-pages/page-301.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "housing-culture-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "주거 문화",
+            "sourceEnglish": "Housing Culture",
+            "learnerTamil": "வீட்டு கலாசாரம்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch26-v001",
+            "ch26-v002",
+            "ch26-v003",
+            "ch26-v004",
+            "ch26-v005",
+            "ch26-v006",
+            "ch26-v007",
+            "ch26-v008",
+            "ch26-v009",
+            "ch26-v010",
+            "ch26-v011",
+            "ch26-v012",
+            "ch26-v013",
+            "ch26-v014"
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/vocabulary/housing-vocabulary.webp",
+            "alt": "Printed hanok and apartment diagrams labeling the house and apartment features used in the vocabulary set.",
+            "width": 1356,
+            "height": 1213
+          }
+        },
+        {
+          "id": "housing-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch26-v015",
+            "ch26-v016",
+            "ch26-v017",
+            "ch26-v018"
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/vocabulary/housing-related-words.webp",
+            "alt": "Printed related-word strip: 답답하다, 마음에 들다, 난방, and 둘러보다.",
+            "width": 1325,
+            "height": 100
+          }
+        },
+        {
+          "id": "housing-word-choice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "சரியான சொல்லைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "housing-feature-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "apartment-entrance-door",
+                  "prompt": {
+                    "korean": "(1) 한옥에는 대문이 있지만 아파트에는 __________ 이/가 있어요."
+                  }
+                },
+                {
+                  "id": "hanok-floor-space",
+                  "prompt": {
+                    "korean": "(2) 아파트에서는 사람들이 소파에 앉지만 한옥에서는 __________ 에 앉아요."
+                  }
+                },
+                {
+                  "id": "hanok-laundry-space",
+                  "prompt": {
+                    "korean": "(3) 아파트에서는 베란다에 빨래를 널지만 한옥에서는 __________ 에 빨래를 널어요."
+                  }
+                },
+                {
+                  "id": "hanok-family-gathering",
+                  "prompt": {
+                    "korean": "(4) 한옥에서는 가족끼리 __________ 에 앉아 얘기를 하지만 아파트에서는 거실에 앉아 얘기해요."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "마당"
+                },
+                {
+                  "korean": "마루"
+                },
+                {
+                  "korean": "방바닥"
+                },
+                {
+                  "korean": "현관문"
+                }
+              ],
+              "note": "The printed word bank and four sentence blanks are reproduced without filling in the answers."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/practice/housing-word-choice.webp",
+            "alt": "Printed word bank and four unanswered housing-vocabulary fill-in-the-blank sentences.",
+            "width": 1363,
+            "height": 543
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 302,
+      "title": {
+        "korean": "문법 1 · -아도/어도 되다",
+        "sourceEnglish": "GRAMMAR · -아도/어도 되다",
+        "learnerTamil": "இலக்கணம் · -아도/어도 되다"
+      },
+      "image": "/images/chapter-26/source-pages/page-302.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "permission-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-아도/어도 되다",
+            "sourceEnglish": "Expressing permission",
+            "learnerTamil": "அனுமதியை வெளிப்படுத்துதல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 302,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/grammar/permission-pattern.webp",
+            "alt": "Printed permission-pattern explanation, conjugation table, and example.",
+            "width": 1350,
+            "height": 463
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-아도/어도 되다’는 동사, 형용사에 붙어 어떤 행위나 상태를 허용함을 나타낸다.",
+              "sourceEnglish": "‘-아도/어도 되다’ is attached to verbs or adjectives to express permission for a certain action or state."
+            },
+            {
+              "korean": "ㅏ, ㅗ: -아도 되다 · 가다 → 가도 되다"
+            },
+            {
+              "korean": "ㅓ, ㅜ, ㅣ …: -어도 되다 · 먹다 → 먹어도 되다"
+            },
+            {
+              "korean": "-하다: -해도 되다 · 운동하다 → 운동해도 되다"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "예: 이 빵을 먹어도 돼요?",
+              "learnerEnglish": "Example: May I eat this bread?"
+            },
+            {
+              "korean": "가: 방바닥에 앉아야 돼요?",
+              "learnerEnglish": "A: Do I have to sit on the floor?"
+            },
+            {
+              "korean": "나: 아니요, 소파에 앉아도 돼요.",
+              "learnerEnglish": "B: No, you may sit on the sofa."
+            }
+          ]
+        },
+        {
+          "id": "permission-exercises",
+          "kind": "activity",
+          "title": {
+            "korean": "문법 연습 · 허락을 구하고 답하기",
+            "sourceEnglish": "Grammar Practice · Asking for and Giving Permission",
+            "learnerTamil": "இலக்கணப் பயிற்சி · அனுமதி கேட்டு பதிலளித்தல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 302,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/grammar/permission-exercises.webp",
+            "alt": "Printed permission-grammar word bank, one example, and unanswered sentence and picture-dialogue exercises.",
+            "width": 1363,
+            "height": 1330
+          },
+          "examples": [
+            {
+              "korean": "보기: 어두우면 불을 켜도 돼요.",
+              "learnerEnglish": "Example: If it is dark, you may turn on the light."
+            },
+            {
+              "korean": "가: 좀 더운데 창문을 열어도 돼요? 나: 네, 창문을 여세요.",
+              "learnerEnglish": "A: It is a little hot; may I open the window? B: Yes, open the window."
+            }
+          ],
+          "activities": [
+            {
+              "id": "permission-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "permission-tired",
+                  "prompt": {
+                    "korean": "(1) 피곤하면 _______________________________."
+                  }
+                },
+                {
+                  "id": "permission-cold",
+                  "prompt": {
+                    "korean": "(2) 추우면 _______________________________."
+                  }
+                },
+                {
+                  "id": "permission-stifled",
+                  "prompt": {
+                    "korean": "(3) 답답하면 _______________________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "불을 켜다"
+                },
+                {
+                  "korean": "창문을 닫다"
+                },
+                {
+                  "korean": "마당에 나가다"
+                },
+                {
+                  "korean": "방바닥에 눕다"
+                }
+              ]
+            },
+            {
+              "id": "permission-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "permission-flowerpot",
+                  "prompt": {
+                    "korean": "(1) 가: 화분을 ____________________?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: 네, 베란다로 옮기세요."
+                    }
+                  ]
+                },
+                {
+                  "id": "permission-delivery",
+                  "prompt": {
+                    "korean": "(2) 가: 택배를 ____________________?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: 아니요, 대문 앞에 두고 가면 안 돼요."
+                    }
+                  ]
+                },
+                {
+                  "id": "permission-tea-on-maru",
+                  "prompt": {
+                    "korean": "(3) 가: 마루에서 차를 ____________________?"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "나: 네, 마루에서 ____________________."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 303,
+      "title": {
+        "korean": "대화 1 · 한옥 구경",
+        "sourceEnglish": "CONVERSATION · Looking around a hanok",
+        "learnerTamil": "உரையாடல் · ஹனோக்கைச் சுற்றிப் பார்ப்பது"
+      },
+      "image": "/images/chapter-26/source-pages/page-303.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "hanok-visit-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "한옥 구경",
+            "sourceEnglish": "Looking around a hanok",
+            "learnerTamil": "ஹனோக்கைச் சுற்றிப் பார்ப்பது"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 303,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 153,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 153, but no playable recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/conversation/hanok-visit.webp",
+            "alt": "Printed conversation about visiting a hanok, with the source photo and two unanswered comprehension prompts.",
+            "width": 1363,
+            "height": 888
+          },
+          "dialogue": [
+            {
+              "speaker": "디안",
+              "speakerEnglish": "Dian",
+              "lines": [
+                {
+                  "korean": "집이 정말 예쁘네요. 집 구경 좀 해도 돼요?",
+                  "sourceEnglish": "Your house is very beautiful. May I take a look around your house?"
+                }
+              ]
+            },
+            {
+              "speaker": "과장",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "그럼요. 천천히 구경하세요.",
+                  "sourceEnglish": "Of course. Take your time looking."
+                }
+              ]
+            },
+            {
+              "speaker": "디안",
+              "speakerEnglish": "Dian",
+              "lines": [
+                {
+                  "korean": "과장님은 왜 한옥에서 살아요?",
+                  "sourceEnglish": "Why do you live in a hanok?"
+                }
+              ]
+            },
+            {
+              "speaker": "과장",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "작년 여름까지는 아파트에서 살았어요. 그런데 너무 답답해서 이 집으로 이사했어요. 마당이 넓고 나무가 많아서 마음에 들었어요.",
+                  "sourceEnglish": "I lived in an apartment until last summer. But I felt too stifled, so I moved to this house. I liked that it has a large yard with many trees."
+                }
+              ]
+            },
+            {
+              "speaker": "디안",
+              "speakerEnglish": "Dian",
+              "lines": [
+                {
+                  "korean": "한옥은 마당이 있어서 참 좋네요. 마당에 나가 봐도 돼요?",
+                  "sourceEnglish": "Hanoks are really nice because they have a yard. May I go into the yard?"
+                }
+              ]
+            },
+            {
+              "speaker": "과장",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "그럼요. 날씨가 좋으니까 우리 마당에서 차를 마셔요.",
+                  "sourceEnglish": "Sure. The weather is nice, so let's have tea in the yard."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hanok-conversation-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 303,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "hanok-comprehension-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 질문에 답해 보세요.",
+                "sourceEnglish": "Read the conversation and answer the questions."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "manager-residence",
+                  "prompt": {
+                    "korean": "① 과장님은 어디에서 살아요?",
+                    "learnerEnglish": "Where does the manager live?"
+                  }
+                },
+                {
+                  "id": "manager-apartment-reason",
+                  "prompt": {
+                    "korean": "② 과장님은 아파트에서 사는 것을 왜 좋아하지 않았어요?",
+                    "learnerEnglish": "Why did the manager not like living in an apartment?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "housing-permission-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 303,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/practice/permission-speaking.webp",
+            "alt": "Printed pair-speaking activity using hanok/apartment expressions and a completed model dialogue.",
+            "width": 1338,
+            "height": 488
+          },
+          "examples": [
+            {
+              "korean": "가: 한옥을 구경해도 돼요? 나: 그럼요. 천천히 보세요."
+            },
+            {
+              "korean": "가: 마당에 나가도 돼요? 나: 네, 나가도 돼요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "permission-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현으로 짝과 대화를 만들어 보세요.",
+                "learnerEnglish": "Use the printed expressions to make a dialogue with a partner."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "한옥을 구경하다 · 마당에 나가다"
+                },
+                {
+                  "korean": "아파트를 둘러보다 · 안방에 들어가다"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "double-final-consonant-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "겹받침 + 모음",
+            "sourceEnglish": "Double final consonant + vowel",
+            "learnerTamil": "இரட்டை இறுதி மெய் + உயிர்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 303,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 154,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 154, but no playable pronunciation recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/pronunciation/double-final-consonant.webp",
+            "alt": "Printed pronunciation rule and examples for double final consonants before vowel-initial particles or endings.",
+            "width": 1338,
+            "height": 393
+          },
+          "paragraphs": [
+            {
+              "korean": "겹받침이 모음으로 시작된 조사나 어미, 접미사에 연결되는 경우에는, 뒤엣것만을 뒤 음절 첫소리로 옮겨 발음한다.",
+              "sourceEnglish": "When a double final consonant is followed by a particle, ending, or suffix that starts with a vowel, the latter consonant of the double consonant is pronounced as the initial consonant of the following syllable."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 닭이 [달기] · 값이 [갑씨] · 젊음 [절믐]"
+            },
+            {
+              "korean": "(2) 앉아 [안자] · 넓어 [널버] · 없어 [업써]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 304,
+      "title": {
+        "korean": "어휘 2 · 음식 문화",
+        "sourceEnglish": "VOCABULARY · Food Culture",
+        "learnerTamil": "சொற்களஞ்சியம் · உணவுக் கலாசாரம்"
+      },
+      "image": "/images/chapter-26/source-pages/page-304.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "food-culture-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "음식 문화",
+            "sourceEnglish": "Food Culture",
+            "learnerTamil": "உணவுக் கலாசாரம்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 304,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch26-v019",
+            "ch26-v020",
+            "ch26-v021",
+            "ch26-v022",
+            "ch26-v023",
+            "ch26-v024",
+            "ch26-v025",
+            "ch26-v026",
+            "ch26-v027",
+            "ch26-v028",
+            "ch26-v029",
+            "ch26-v030",
+            "ch26-v031",
+            "ch26-v032",
+            "ch26-v033",
+            "ch26-v034",
+            "ch26-v035"
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/vocabulary/food-vocabulary.webp",
+            "alt": "Printed Korean meal, side dishes, birthday foods, seasonal foods, and bilingual vocabulary labels.",
+            "width": 1363,
+            "height": 1113
+          }
+        },
+        {
+          "id": "food-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "sourceEnglish": "Related Words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 304,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch26-v036",
+            "ch26-v037",
+            "ch26-v038",
+            "ch26-v039",
+            "ch26-v040",
+            "ch26-v041",
+            "ch26-v042"
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/vocabulary/food-related-words.webp",
+            "alt": "Printed related-word strip for food and dining: 예전, 포크, 특별하다, 날, 생선회, 죽, and 대접하다.",
+            "width": 1350,
+            "height": 113
+          }
+        },
+        {
+          "id": "seasonal-food-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 304,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/practice/food-vocabulary-exercises.webp",
+            "alt": "Printed sample food dialogue and four unanswered questions about seasonal and birthday foods.",
+            "width": 1363,
+            "height": 605
+          },
+          "examples": [
+            {
+              "korean": "가: 한국 사람들은 보통 뭘 먹어요?",
+              "learnerEnglish": "A: What do people in Korea usually eat?"
+            },
+            {
+              "korean": "나: 밥하고 국, 반찬을 먹어요.",
+              "learnerEnglish": "B: They eat rice, soup, and side dishes."
+            }
+          ],
+          "activities": [
+            {
+              "id": "seasonal-and-birthday-food-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "winter-solstice-food",
+                  "prompt": {
+                    "korean": "(1) 가: 한국 사람들은 동지에 뭘 먹어요? 나: ______________________________."
+                  }
+                },
+                {
+                  "id": "birthday-food",
+                  "prompt": {
+                    "korean": "(2) 가: 한국 사람들은 생일에 뭘 먹어요? 나: ______________________________."
+                  }
+                },
+                {
+                  "id": "daeboreum-food",
+                  "prompt": {
+                    "korean": "(3) 가: 한국 사람들은 정월대보름에 뭘 먹어요? 나: ______________________________."
+                  }
+                },
+                {
+                  "id": "bongnal-food",
+                  "prompt": {
+                    "korean": "(4) 가: 한국 사람들은 복날에 뭘 먹어요? 나: ______________________________."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 305,
+      "title": {
+        "korean": "문법 2 · -는데/(으)ㄴ데",
+        "sourceEnglish": "GRAMMAR · -는데/(으)ㄴ데",
+        "learnerTamil": "இலக்கணம் · -는데/(으)ㄴ데"
+      },
+      "image": "/images/chapter-26/source-pages/page-305.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "contrast-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-는데/(으)ㄴ데(대조)",
+            "sourceEnglish": "Contrast",
+            "learnerTamil": "முரண்பாடு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 305,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/grammar/contrast-pattern.webp",
+            "alt": "Printed contrast grammar explanation, verb/adjective conjugation table, and source examples.",
+            "width": 1363,
+            "height": 563
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-는데/(으)ㄴ데’는 동사, 형용사에 붙어 앞의 내용과 대조되는 상황이나 결과가 뒤의 내용으로 이어짐을 나타낸다.",
+              "sourceEnglish": "The suffix ‘-는데/(으)ㄴ데’ is attached to verbs and adjectives to indicate that the following content presents a situation or result that is in contrast to the previous content."
+            },
+            {
+              "korean": "동사, 있다/없다: -는데 · 먹다 → 먹는데 · 자다 → 자는데 · 있다 → 있는데"
+            },
+            {
+              "korean": "형용사, 받침 O: -은데 · 작다 → 작은데"
+            },
+            {
+              "korean": "형용사, 받침 X 또는 받침 ‘ㄹ’: -ㄴ데 · 예쁘다 → 예쁜데 · 멀다 → 먼데"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "떡볶이는 매운데 김밥은 안 매워요."
+            },
+            {
+              "korean": "이번 주는 바쁜데 다음 주는 한가해요."
+            },
+            {
+              "korean": "토요일은 출근하는데 일요일은 출근을 안 해요."
+            }
+          ]
+        },
+        {
+          "id": "contrast-grammar-exercises",
+          "kind": "activity",
+          "title": {
+            "korean": "대조 표현 연습",
+            "sourceEnglish": "Practicing contrast expressions",
+            "learnerTamil": "முரண்பாட்டு இணைப்புப் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 305,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/grammar/contrast-practice.webp",
+            "alt": "Printed contrast-grammar example, food-preference blanks, and country food-culture comparison prompts.",
+            "width": 1363,
+            "height": 1230
+          },
+          "examples": [
+            {
+              "korean": "보기: 마루는 넓은데 방은 좁아요."
+            },
+            {
+              "korean": "보기: 한국 사람들은 젓가락을 사용하는데 우리 나라 사람들은 포크를 사용해요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "food-preference-contrast",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "chicken-samgyetang-contrast",
+                  "prompt": {
+                    "korean": "(1) 치킨은 _______________________________."
+                  }
+                },
+                {
+                  "id": "fish-contrast",
+                  "prompt": {
+                    "korean": "(2) 생선구이는 _______________________________."
+                  }
+                },
+                {
+                  "id": "seaweed-radish-contrast",
+                  "prompt": {
+                    "korean": "(3) 김은 _______________________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "치킨, 좋아하다 · 삼계탕, 안 좋아하다"
+                },
+                {
+                  "korean": "생선구이, 먹다 · 생선회, 안 먹다"
+                },
+                {
+                  "korean": "김, 좋아하다 · 깍두기, 싫어하다"
+                }
+              ]
+            },
+            {
+              "id": "compare-food-cultures",
+              "kind": "writing",
+              "instructions": {
+                "korean": "한국과 여러분 나라의 음식 문화를 비교해 보세요.",
+                "sourceEnglish": "Compare the food cultures of Korea and your country."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 밥 · 빵"
+                },
+                {
+                  "korean": "(2) 맵다 · 맵지 않다"
+                },
+                {
+                  "korean": "(3) 미역국 · 케이크"
+                }
+              ],
+              "note": "The printed model comparing chopsticks and forks is shown above; the three comparison responses remain open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 306,
+      "title": {
+        "korean": "대화 2 · 생일과 음식 문화",
+        "sourceEnglish": "CONVERSATION · Birthdays and Food Culture",
+        "learnerTamil": "உரையாடல் · பிறந்தநாளும் உணவுக் கலாசாரமும்"
+      },
+      "image": "/images/chapter-26/source-pages/page-306.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "birthday-food-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "생일 음식과 결혼식 음식",
+            "sourceEnglish": "Birthday and Wedding Foods",
+            "learnerTamil": "பிறந்தநாள் மற்றும் திருமண உணவுகள்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 306,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 155,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 155, but no playable recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/conversation/birthday-food-culture.webp",
+            "alt": "Printed conversation comparing Korean and Chinese birthday and wedding foods.",
+            "width": 1363,
+            "height": 838
+          },
+          "dialogue": [
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 중국에서도 생일에 미역국을 먹어요?",
+                  "sourceEnglish": "Wangmin, do you also eat seaweed soup on birthdays in China?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "아니요, 한국에서는 생일에 미역국을 먹는데 중국에서는 국수를 먹어요. 국수는 생일에도 먹고 결혼식 날에도 먹어요.",
+                  "sourceEnglish": "No, in Korea, you eat seaweed soup on birthdays, but in China, we eat noodles. We eat noodles on birthdays and also at weddings."
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "예전에는 한국에서도 결혼식 날 국수를 먹었어요. 결혼식에서 손님들에게 국수를 대접했어요.",
+                  "sourceEnglish": "In Korea, people also used to eat noodles at weddings. At the wedding, noodles were served to the guests."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "그래요? 한국에서도 국수는 좋은 날 먹는 음식이네요.",
+                  "sourceEnglish": "Oh really? So in Korea people also eat noodles on good days."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "birthday-food-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 306,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "birthday-food-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 질문에 답해 보세요.",
+                "sourceEnglish": "Read the conversation and answer the questions."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "china-birthday-food",
+                  "prompt": {
+                    "korean": "① 중국에서는 생일에 뭘 먹어요?",
+                    "learnerEnglish": "What do people eat on birthdays in China?"
+                  }
+                },
+                {
+                  "id": "noodles-occasions",
+                  "prompt": {
+                    "korean": "② 한국과 중국에서 국수는 언제 먹는 음식이에요?",
+                    "learnerEnglish": "When do people eat noodles in Korea and China?"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-culture-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 306,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/practice/food-speaking.webp",
+            "alt": "Printed food-culture pair-speaking activity about favorite side dishes and food prices.",
+            "width": 1363,
+            "height": 563
+          },
+          "examples": [
+            {
+              "korean": "가: 제일 좋아하는 반찬이 뭐예요? 나: 저는 김을 좋아해요."
+            },
+            {
+              "korean": "가: 고향에서도 자주 먹었어요? 나: 아니요, 한국에서는 김이 싼데 고향에서는 김이 비싸요."
+            }
+          ],
+          "activities": [
+            {
+              "id": "food-culture-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 짝과 대화해 보세요.",
+                "learnerEnglish": "Use the printed expressions to practice a dialogue with a partner."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "반찬 · 김 · 김이 싸다 · 김이 비싸다"
+                },
+                {
+                  "korean": "국 · 미역국 · 미역국을 먹다 · 미역국을 안 먹다"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-look-around",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "구경 좀 할게요.",
+            "sourceEnglish": "Can I take a look?",
+            "learnerTamil": "சுற்றிப் பார்க்கலாமா?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 306,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 156,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 156, but no playable recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/useful-expression/look-around.webp",
+            "alt": "Printed useful expression 구경 좀 할게요 and a short shoe-shop exchange.",
+            "width": 1363,
+            "height": 355
+          },
+          "examples": [
+            {
+              "korean": "가: 안녕하세요? 신발 구경 좀 할게요.",
+              "sourceEnglish": "A: Hello? Can I take a look at the shoes?"
+            },
+            {
+              "korean": "나: 네, 구경하세요. 운동화는 여기, 구두는 저쪽에 있어요.",
+              "sourceEnglish": "B: Yes, please. The sneakers are here, and the dress shoes are over there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 307,
+      "title": {
+        "korean": "문화와 정보 · 한국의 식사 예절",
+        "sourceEnglish": "CULTURE & INFORMATION · Korean Dining Etiquette",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரிய உணவு மேசை ஒழுக்கம்"
+      },
+      "image": "/images/chapter-26/source-pages/page-307.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korean-dining-etiquette",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 식사 예절",
+            "sourceEnglish": "Korean Dining Etiquette",
+            "learnerTamil": "கொரிய உணவு மேசை ஒழுக்கம்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 307,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/culture/korean-dining-etiquette.webp",
+            "alt": "Printed Korean dining-etiquette article and illustrations about elders, table manners, shared dishes, and mealtime greetings.",
+            "width": 1363,
+            "height": 1526
+          },
+          "paragraphs": [
+            {
+              "korean": "어느 나라에나 식사할 때 지켜야 하는 예절이 있습니다. 한국도 예외는 아닙니다. 식사를 위해 식탁이나 밥상에 앉을 때, 어른이 중앙의 좋은 자리에 앉을 수 있도록 배려합니다. 식사를 시작할 때는 어른이 먼저 수저를 든 다음에 아랫사람이 수저를 들고, 어른이 먼저 식사를 시작한 다음에 아랫사람이 먹기 시작합니다. 혹시 식사를 먼저 마쳐도 어른이 식사를 끝내기 전까지는 자리에서 일어나지 않습니다.",
+              "sourceEnglish": "Every country has its own dining etiquette that must be followed, and Korea is no exception. When sitting at the table for a meal, it's customary to allow the eldest to sit in the central, most honored seat. When beginning the meal, the elder starts by picking up their spoon first, followed by those younger. Even if you finish your meal first, you should not leave the table until the elder has finished eating."
+            },
+            {
+              "korean": "식사할 때는 포크와 나이프 대신 숟가락과 젓가락을 사용하는데, 숟가락으로는 밥과 국을 먹고, 젓가락으로는 반찬을 먹습니다. 그러나 요즘은 밥도 젓가락으로 먹는 사람들이 많아졌습니다. 숟가락과 젓가락은 동시에 들지 말아야 하며, 밥그릇이나 국그릇을 손으로 들고 먹으면 안 됩니다. 보통 밥과 국은 개인별로 먹지만 반찬은 함께 나눠 먹습니다. 예전에는 찌개나 찜을 여러 사람이 함께 먹기도 했지만 요즘은 개인 접시에 덜어서 먹는 사람이 많습니다.",
+              "sourceEnglish": "In Korea, spoons and chopsticks are used instead of forks and knives. Spoons are used for rice and soup, while chopsticks are used for side dishes. However, these days, many people also eat rice with chopsticks. You should not hold both the spoon and the chopsticks in one hand, and it is considered impolite to hold the rice or soup bowl with your hand while eating. Usually, rice and soup are eaten individually, but side dishes are shared. In the past, people would eat stew or braised dishes from a shared pot, but nowadays, more people prefer to serve themselves on individual plates."
+            },
+            {
+              "korean": "그리고 식사 중에 의자에 발을 얹거나 음식 씹는 소리를 크게 내는 것은 좋지 않습니다. 음식을 먹기 전에는 ‘잘 먹겠습니다.’, 다 먹은 후에는 ‘잘 먹었습니다.’라고 인사를 합니다.",
+              "sourceEnglish": "It's also considered impolite to put your feet on the chair or make loud chewing noises during the meal. Before eating, you should say, 잘 먹겠습니다 (I will eat well), and after finishing, 잘 먹었습니다 (I ate well)."
+            }
+          ]
+        },
+        {
+          "id": "chapter-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self-assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 307,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the supplied page."
+          },
+          "selfAssessmentIds": [
+            "talk-about-korean-housing-culture",
+            "compare-food-cultures",
+            "use-permission-expressions"
+          ],
+          "illustration": {
+            "src": "/images/chapter-26/practice/self-assessment.webp",
+            "alt": "Printed self-assessment statements with all three checkboxes left empty.",
+            "width": 1363,
+            "height": 268
+          },
+          "paragraphs": [
+            {
+              "korean": "한국의 주거 문화에 대해 이야기할 수 있다.",
+              "sourceEnglish": "I can talk about the housing culture in Korea."
+            },
+            {
+              "korean": "여러 나라의 음식 문화를 비교하여 말할 수 있다.",
+              "sourceEnglish": "I can compare the food cultures of different countries."
+            },
+            {
+              "korean": "어떤 행위나 상태를 허락하는 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use expressions to give permission for a certain action or state."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 308,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-26/source-pages/page-308.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 문제",
+            "learnerEnglish": "Reading Questions",
+            "learnerTamil": "வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 308,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-26/reading/eps-topik-reading.webp",
+            "alt": "Complete printed EPS-TOPIK reading page with five unanswered multiple-choice questions.",
+            "width": 1363,
+            "height": 1780
+          },
+          "paragraphs": [
+            {
+              "korean": "[1~2] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[Questions 1–2] Choose the most appropriate word for each blank."
+            },
+            {
+              "korean": "3. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오."
+            },
+            {
+              "korean": "4. 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오."
+            },
+            {
+              "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "인쇄된 다섯 문제를 읽고 답을 고르십시오.",
+                "learnerEnglish": "Read the five printed questions and choose an answer."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "1. 밥을 먹을 때에는 숟가락을 쓰고 반찬을 먹을 때는 젓가락을 __________.",
+                    "learnerEnglish": "When eating rice, use a spoon; when eating side dishes, __________ with chopsticks."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 비교합니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 정리합니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 포장합니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 사용합니다"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "2. 한국은 제 고향보다 춥습니다. 날씨가 쌀쌀해지면 __________ 을/를 해야 됩니다.",
+                    "learnerEnglish": "Korea is colder than my hometown. When the weather gets chilly, I have to __________."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 난방"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 냉방"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 수리"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 교환"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "3. 다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence in which the underlined part is correct."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 이 의자에 좀 앉아도 돼요?"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 사무실 앞에 주차해도 돼요?"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 여기에서 담배를 피워도 돼요?"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 극장에서 사진을 찍어도 돼요?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "4. 빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerEnglish": "Choose the appropriate expression to fill in the blank."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 마음에 듭니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 넓고 깨끗합니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 교통이 편리합니다"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 보증금이 저렴합니다"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "나는 지난 주말에 이사를 했습니다. 새집 근처에는 공원이 있어서 산책을 할 수 있고 마트도 가깝습니다. 새집이 정말 __________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "5. 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 밥을 먹을 때 어린 사람이 먼저 먹습니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 그릇을 들고 먹는 것은 예절에 어긋납니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 보통 밥과 국을 사람들이 함께 나눠 먹습니다."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 반찬은 숟가락이나 젓가락으로 먹으면 됩니다."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 식사를 시작할 때는 어른이 먼저 음식을 드신 다음에 아랫사람이 먹습니다. 숟가락으로는 밥과 국을 먹고, 젓가락으로는 반찬을 먹습니다. 그러나 숟가락과 젓가락을 동시에 들지 말아야 하며, 밥그릇이나 국그릇을 손으로 들고 먹으면 안 됩니다. 보통 밥과 국은 개인별로 먹지만 반찬은 함께 나눠 먹습니다."
+                    }
+                  ]
+                }
+              ],
+              "note": "No answer key was supplied; all five questions and choices remain unmarked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 309,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-26/source-pages/page-309.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 문제",
+            "learnerEnglish": "Listening Questions",
+            "learnerTamil": "கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 309,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 157,
+            "status": "unavailable",
+            "note": "The supplied PDF prints track 157, but no playable recording was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/listening/eps-topik-listening.webp",
+            "alt": "Printed EPS-TOPIK listening questions 1–5; all choices remain unanswered.",
+            "width": 1363,
+            "height": 1150
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which statement matches what you heard?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "인쇄된 다섯 문제와 선택지를 확인하세요. 원본 녹음은 제공되지 않았습니다.",
+                "learnerEnglish": "Review the five printed questions and choices. The original recording was not supplied."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "korean": "① 네, 마당이 있어요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "korean": "② 네, 마당이 깨끗해요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 마당이 좁아요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 마당이 시원해요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "2. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 음식"
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 계절"
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 여행"
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 휴가"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "3. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate response."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 초대해 주셔서 감사해요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 나도 한번 먹어 보고 싶어요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 친구들과 축하 파티를 하려고요."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 어머니가 미역국을 끓여 주셨어요."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "4. [4~5] 다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "[Questions 4–5] Which statement matches what you heard?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 남자는 얼마 전에 한옥으로 이사를 했습니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 남자는 여자에게 새 집을 소개하고 있습니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 여자는 아파트 생활이 불편하다고 생각합니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 여자는 마당이 넓은 집에서 살아 보고 싶었습니다."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "5. [4~5] 다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "[Questions 4–5] Which statement matches what you heard?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 두 사람은 오늘 결혼식을 했습니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 두 사람은 곧 식사하러 갈 것입니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 여자는 건강을 위해서 국수를 먹습니다."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 남자는 고기보다 국수를 더 좋아합니다."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source audio for track 157 was not included; all five questions and choices remain unmarked."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 309,
+            "verification": "verified",
+            "note": "Printed script only. No playable recording or answer key was supplied."
+          },
+          "illustration": {
+            "src": "/images/chapter-26/listening/printed-listening-script.webp",
+            "alt": "All five Korean dialogue items printed under the listening-script heading.",
+            "width": 1363,
+            "height": 655
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 마당이 넓어요?"
+            },
+            {
+              "korean": "2. 남: 한국 사람들은 더운 여름에 뭘 먹어요? 여: 시원한 냉면이나 삼계탕을 많이 먹어요."
+            },
+            {
+              "korean": "3. 남: 어제가 생일이었지요? 맛있는 거 먹었어요?"
+            },
+            {
+              "korean": "4. 여: 이사 축하해요. 드디어 한옥에서 살게 되었네요. 아파트보다 불편한 게 많을 텐데 괜찮겠어요? 남: 물론 불편하겠지요. 그래도 마당이 넓은 집에서 꼭 살아 보고 싶었어요. 여: 마당에 꽃이 피면 더 좋을 것 같네요. 참 예쁜 집이에요."
+            },
+            {
+              "korean": "5. 남: 신랑, 신부가 정말 예쁘네요. 프엉 씨, 결혼식도 끝났으니 빨리 밥 먹으러 갑시다. 여: 밥이 아니라 국수를 먹어야죠. 신랑, 신부가 행복하게 오래 살기를 바라면서요. 남: 그래도 저는 국수보다는 밥이 더 좋아요."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

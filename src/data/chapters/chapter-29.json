@@ -1,0 +1,1011 @@
+{
+  "chapter": 29,
+  "slug": "chapter-29",
+  "title": "한국의 예절",
+  "englishTitle": "Korean Etiquette",
+  "description": "Talk about public etiquette and actions that should not be done using -(으)ㄹ 수 있다/없다 and -(으)면 안 되다.",
+  "heroImage": "/images/chapter-29/hero-korean-etiquette.webp",
+  "categoryDescriptions": {
+    "Public Etiquette": "Etiquette in public places and related vocabulary printed on page 331.",
+    "Disrespectful Actions": "Actions to avoid towards elders and during meals, with related words printed on page 334."
+  },
+  "practicePattern": {
+    "korean": "한국에서는 밥그릇을 들고 밥을 먹으면 안 돼요.",
+    "romanization": "Hangugeseoneun bapgeureuseul deulgo babeul meogeumyeon an dwaeyo.",
+    "tamilMeaning": "கொரியாவில் சாப்பிடும்போது சாதக் கிண்ணத்தைத் தூக்கிப் பிடித்துச் சாப்பிடக்கூடாது.",
+    "englishMeaning": "In Korea, you shouldn't hold the rice bowl while eating.",
+    "note": "Korean opening example printed on page 330; Tamil meaning and romanization are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "ability-possibility-eul-su-itta-eopda",
+      "koreanPattern": "-(으)ㄹ 수 있다, 없다",
+      "tamilTitle": "ஒரு செயலைச் செய்ய முடியும் அல்லது முடியாது என்பதைக் குறிக்கும் -(으)ㄹ 수 있다, 없다",
+      "beginnerSummaryTamil": "வினைச்சொல்லுடன் சேர்ந்து ஒரு செயலைச் செய்யும் திறன் அல்லது சாத்தியம் உண்டு அல்லது இல்லை என்பதைக் குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வினையடி",
+          "formula": "받침 உள்ள வினையடி + -을 수 있다/없다 · 찍다 → 찍을 수 있다/없다",
+          "explanationTamil": "வினையடி மெய்யெழுத்தில் முடிந்தால் -을 수 있다 அல்லது -을 수 없다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினையடி",
+          "formula": "받침 없음/ㄹ + -ㄹ 수 있다/없다 · 전화하다 → 전화할 수 있다/없다 · 만들다 → 만들 수 있다/없다",
+          "explanationTamil": "வினையடி உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ 수 있다/없다 பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "박물관에서 사진을 찍을 수 없어요.",
+          "romanization": "Bangmulgwaneseo sajineul jjigeul su eopseoyo.",
+          "tamilMeaning": "அருங்காட்சியகத்தில் படம் எடுக்க முடியாது.",
+          "source": "textbook",
+          "sourcePage": 332
+        },
+        {
+          "korean": "목이 부어서 말을 할 수 없어요.",
+          "romanization": "Mogi bu-eoseo mareul hal su eopseoyo.",
+          "tamilMeaning": "தொண்டை வீங்கியதால் பேச முடியாது.",
+          "source": "textbook",
+          "sourcePage": 332
+        },
+        {
+          "korean": "기숙사에서 음식을 만들 수 있어요.",
+          "romanization": "Gisuksaeseo eumsigeul mandeul su isseoyo.",
+          "tamilMeaning": "விடுதியில் உணவு சமைக்க முடியும்.",
+          "source": "textbook",
+          "sourcePage": 332
+        }
+      ],
+      "tipTamil": "-(으)ㄹ 수 있다/없다 என்பது ஒரு செயலைச் செய்யும் திறன் அல்லது சாத்தியத்தை வலியுறுத்துகிறது; -(으)ㄹ 줄 알다/모르다 என்பது அதை எப்படிச் செய்வது தெரியும் என்பதைக் குறிக்கிறது.",
+      "sourcePages": [
+        332
+      ]
+    },
+    {
+      "id": "prohibition-eumyeon-an-doeda",
+      "koreanPattern": "-(으)면 안 되다",
+      "tamilTitle": "ஒரு செயல் தடைசெய்யப்பட்டதைக் குறிக்கும் -(으)면 안 되다",
+      "beginnerSummaryTamil": "வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து ஒரு செயல் அல்லது நிலை கூடாது என்று தடை செய்வதைக் குறிக்கிறது.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வினையடி",
+          "formula": "받침 உள்ள வினையடி + -으면 안 되다 · 먹다 → 먹으면 안 되다",
+          "explanationTamil": "வினையடி மெய்யெழுத்தில் முடிந்தால் -으면 안 되다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினையடி",
+          "formula": "받침 없음/ㄹ + -면 안 되다 · 주다 → 주면 안 되다 · 만들다 → 만들면 안 되다",
+          "explanationTamil": "வினையடி உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -면 안 되다 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "여기에서 사진을 찍으면 안 돼요.",
+          "romanization": "Yeogieseo sajineul jjigeumyeon an dwaeyo.",
+          "tamilMeaning": "இங்கே படம் எடுக்கக்கூடாது.",
+          "source": "textbook",
+          "sourcePage": 335
+        },
+        {
+          "korean": "집 안에 신발을 신고 들어가면 안 돼요.",
+          "romanization": "Jib ane sinbareul singo deureogamyeon an dwaeyo.",
+          "tamilMeaning": "வீட்டுக்குள் காலணிகளை அணிந்துகொண்டு செல்லக்கூடாது.",
+          "source": "textbook",
+          "sourcePage": 335
+        },
+        {
+          "korean": "작업 시간에 휴대폰을 사용하면 안 됩니다.",
+          "romanization": "Jageop sigane hyudaephoneul sayonghamyeon an doemnida.",
+          "tamilMeaning": "வேலை நேரத்தில் கைப்பேசியைப் பயன்படுத்தக்கூடாது.",
+          "source": "textbook",
+          "sourcePage": 335
+        }
+      ],
+      "tipTamil": "கேள்வி வடிவில் வந்தால் அனுமதி கேட்பதைக் குறிக்கலாம்; அனுமதிக்கான எதிர் வடிவம் -아도/어도 되다.",
+      "sourcePages": [
+        335
+      ]
+    }
+  ],
+  "source": {
+    "file": "29.pdf (user-provided source)",
+    "pages": "Printed pages 330–339",
+    "notes": "All ten supplied PDF pages were rendered and visually checked against the original scans. PDF pages 1–10 map in order to printed pages 330–339. The chapter opening and objectives, both vocabulary spreads and related-word strips, both grammar lessons and unanswered practice, both conversations, pronunciation, useful expression, culture article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented. Full-page scans and lesson crops are included. Printed English glosses and source translations are retained; Tamil meanings, romanization, and learner translations are supplementary support.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339
+    ],
+    "limitations": [
+      "Printed audio tracks 168–172 are referenced in the supplied pages, but no playable recordings were supplied. They are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages include no answer key. Exercise blanks and reading/listening choices remain unanswered, and the three self-assessment checkboxes remain unmarked.",
+      "Tamil meanings, romanization, and learner translations are supplementary learner support."
+    ]
+  },
+  "categories": [
+    "Public Etiquette",
+    "Disrespectful Actions"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch29-v001",
+      "chapter": 29,
+      "korean": "떠들다",
+      "romanization": "tteodeulda",
+      "tamilMeaning": "சத்தமாகப் பேசுதல்.",
+      "englishMeaning": "to make noise",
+      "sourceEnglish": "to make noise",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도서관에서 떠들면 안 돼요.",
+        "romanization": "Doseogwaneseo tteodeulmyeon an dwaeyo.",
+        "tamilMeaning": "நூலகத்தில் சத்தமாகப் பேசக்கூடாது.",
+        "englishMeaning": "You must not make noise in the library.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v002",
+      "chapter": 29,
+      "korean": "뛰어다니다",
+      "romanization": "ttwieodanida",
+      "tamilMeaning": "ஓடி அலையுதல்.",
+      "englishMeaning": "to run around",
+      "sourceEnglish": "to run around",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마트에서 뛰어다니면 안 돼요.",
+        "romanization": "Mateueseo ttwieodanimeon an dwaeyo.",
+        "tamilMeaning": "கடையில் ஓடி அலையக்கூடாது.",
+        "englishMeaning": "You must not run around in the store.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v003",
+      "chapter": 29,
+      "korean": "새치기하다",
+      "romanization": "saechigihada",
+      "tamilMeaning": "வரிசையில் முந்திச் செல்லுதல்.",
+      "englishMeaning": "to cut in line",
+      "sourceEnglish": "to cut in line",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "줄에서 새치기하면 안 돼요.",
+        "romanization": "Jureseo saechigihamyeon an dwaeyo.",
+        "tamilMeaning": "வரிசையில் முந்திச் செல்லக்கூடாது.",
+        "englishMeaning": "You must not cut in line.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v004",
+      "chapter": 29,
+      "korean": "침을 뱉다",
+      "romanization": "chimeul baetda",
+      "tamilMeaning": "துப்புதல்.",
+      "englishMeaning": "to spit",
+      "sourceEnglish": "to spit",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "길에 침을 뱉으면 안 돼요.",
+        "romanization": "Gire chimeul baeteumyeon an dwaeyo.",
+        "tamilMeaning": "தெருவில் துப்பக்கூடாது.",
+        "englishMeaning": "You must not spit on the street.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v005",
+      "chapter": 29,
+      "korean": "담배를 피우다",
+      "romanization": "dambaereul piuda",
+      "tamilMeaning": "சிகரெட் புகைத்தல்.",
+      "englishMeaning": "to smoke (a cigarette)",
+      "sourceEnglish": "to smoke (a cigarette)",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금연 구역에서 담배를 피우면 안 돼요.",
+        "romanization": "Geumyeon guyeogeseo dambaereul piumyeon an dwaeyo.",
+        "tamilMeaning": "புகைபிடிக்கத் தடை செய்யப்பட்ட பகுதியில் சிகரெட் புகைக்கக்கூடாது.",
+        "englishMeaning": "You must not smoke in a non-smoking area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v006",
+      "chapter": 29,
+      "korean": "담배꽁초를 버리다",
+      "romanization": "dambaekkongchoreul beorida",
+      "tamilMeaning": "சிகரெட் துண்டை வீசுதல்.",
+      "englishMeaning": "to toss away cigarette butts",
+      "sourceEnglish": "to toss away cigarette butts",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "담배꽁초를 쓰레기통에 버려요.",
+        "romanization": "Dambaekkongchoreul sseuregitonge beoryeoyo.",
+        "tamilMeaning": "சிகரெட் துண்டுகளை குப்பைத்தொட்டியில் போடுங்கள்.",
+        "englishMeaning": "Put cigarette butts in the trash can.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v007",
+      "chapter": 29,
+      "korean": "무단 횡단을 하다",
+      "romanization": "mudan hoengdaneul hada",
+      "tamilMeaning": "அனுமதியற்ற இடத்தில் சாலையைக் கடத்தல்.",
+      "englishMeaning": "to jaywalk",
+      "sourceEnglish": "to jaywalk",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "길을 무단 횡단하면 안 돼요.",
+        "romanization": "Gireul mudan hoengdanhamyeon an dwaeyo.",
+        "tamilMeaning": "சாலையை அனுமதியற்ற இடத்தில் கடக்கக்கூடாது.",
+        "englishMeaning": "You must not jaywalk.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v008",
+      "chapter": 29,
+      "korean": "신호를 위반하다",
+      "romanization": "sinhoreul wibanhada",
+      "tamilMeaning": "போக்குவரத்து சிக்னல் விதியை மீறுதல்.",
+      "englishMeaning": "to violate traffic signals",
+      "sourceEnglish": "to violate traffic signals",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신호를 위반하면 안 돼요.",
+        "romanization": "Sinhoreul wibanhameon an dwaeyo.",
+        "tamilMeaning": "போக்குவரத்து சிக்னல் விதியை மீறக்கூடாது.",
+        "englishMeaning": "You must not violate traffic signals.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v009",
+      "chapter": 29,
+      "korean": "(주차 금지 구역에) 주차하다",
+      "romanization": "(jucha geumji guyeoge) juchahada",
+      "tamilMeaning": "நிறுத்தத் தடை செய்யப்பட்ட பகுதியில் வாகனத்தை நிறுத்துதல்.",
+      "englishMeaning": "to park (in a no-parking zone)",
+      "sourceEnglish": "to park (in a no-parking zone)",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주차 금지 구역에 주차하면 안 돼요.",
+        "romanization": "Jucha geumji guyeoge juchahamyeon an dwaeyo.",
+        "tamilMeaning": "நிறுத்தத் தடை செய்யப்பட்ட பகுதியில் வாகனத்தை நிறுத்தக்கூடாது.",
+        "englishMeaning": "You must not park in a no-parking zone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v010",
+      "chapter": 29,
+      "korean": "음식물을 반입하다",
+      "romanization": "eumsingmureul baniphada",
+      "tamilMeaning": "உணவு அல்லது பானங்களை உள்ளே கொண்டுசெல்லுதல்.",
+      "englishMeaning": "to bring food or drinks",
+      "sourceEnglish": "to bring food or drinks",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "박물관에 음식물을 반입할 수 없어요.",
+        "romanization": "Bangmulgwane eumsingmureul baniphal su eopseoyo.",
+        "tamilMeaning": "அருங்காட்சியகத்திற்குள் உணவையும் பானங்களையும் கொண்டு செல்ல முடியாது.",
+        "englishMeaning": "You can't bring food or drinks into the museum.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v011",
+      "chapter": 29,
+      "korean": "전시품을 만지다",
+      "romanization": "jeonsipumeul manjida",
+      "tamilMeaning": "காட்சிப் பொருட்களைத் தொடுதல்.",
+      "englishMeaning": "to touch exhibits",
+      "sourceEnglish": "to touch exhibits",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "박물관에서 전시품을 만지면 안 돼요.",
+        "romanization": "Bangmulgwaneseo jeonsipumeul manjimyeon an dwaeyo.",
+        "tamilMeaning": "அருங்காட்சியகத்தில் காட்சிப் பொருட்களைத் தொடக்கூடாது.",
+        "englishMeaning": "You must not touch the exhibits in the museum.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v012",
+      "chapter": 29,
+      "korean": "도서관",
+      "romanization": "doseogwan",
+      "tamilMeaning": "நூலகம்.",
+      "englishMeaning": "library",
+      "sourceEnglish": "library",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도서관에서 책을 읽어요.",
+        "romanization": "Doseogwaneseo chaegeul ilgeoyo.",
+        "tamilMeaning": "நூலகத்தில் புத்தகம் படிக்கிறேன்.",
+        "englishMeaning": "I read a book in the library.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v013",
+      "chapter": 29,
+      "korean": "박물관",
+      "romanization": "bangmulgwan",
+      "tamilMeaning": "அருங்காட்சியகம்.",
+      "englishMeaning": "museum",
+      "sourceEnglish": "museum",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 박물관에 가요.",
+        "romanization": "Naeil bangmulgwane gayo.",
+        "tamilMeaning": "நாளை அருங்காட்சியகத்திற்குச் செல்கிறேன்.",
+        "englishMeaning": "I am going to the museum tomorrow.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v014",
+      "chapter": 29,
+      "korean": "길",
+      "romanization": "gil",
+      "tamilMeaning": "தெரு; சாலை.",
+      "englishMeaning": "street",
+      "sourceEnglish": "street",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "길에서 뛰어다니면 안 돼요.",
+        "romanization": "Gireseo ttwieodanimeon an dwaeyo.",
+        "tamilMeaning": "தெருவில் ஓடி அலையக்கூடாது.",
+        "englishMeaning": "You must not run around in the street.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v015",
+      "chapter": 29,
+      "korean": "흡연 구역",
+      "romanization": "heubyeon guyeok",
+      "tamilMeaning": "புகைப்பிடிக்கும் பகுதி.",
+      "englishMeaning": "smoking area",
+      "sourceEnglish": "smoking area",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "흡연 구역에서 담배를 피워도 돼요.",
+        "romanization": "Heubyeon guyeogeseo dambaereul piwodo dwaeyo.",
+        "tamilMeaning": "புகைப்பிடிக்கும் பகுதியில் சிகரெட் புகைக்கலாம்.",
+        "englishMeaning": "You may smoke in the smoking area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v016",
+      "chapter": 29,
+      "korean": "금연 구역",
+      "romanization": "geumyeon guyeok",
+      "tamilMeaning": "புகைபிடிக்கத் தடை செய்யப்பட்ட பகுதி.",
+      "englishMeaning": "non-smoking area",
+      "sourceEnglish": "non-smoking area",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기는 금연 구역이에요.",
+        "romanization": "Yeogineun geumyeon guyeogieyo.",
+        "tamilMeaning": "இது புகைபிடிக்கத் தடை செய்யப்பட்ட பகுதி.",
+        "englishMeaning": "This is a non-smoking area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v017",
+      "chapter": 29,
+      "korean": "잠깐",
+      "romanization": "jamkkan",
+      "tamilMeaning": "சிறிது நேரம்.",
+      "englishMeaning": "for a moment",
+      "sourceEnglish": "for a moment",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기에서 잠깐 기다려 주세요.",
+        "romanization": "Yeogieseo jamkkan gidaryeo juseyo.",
+        "tamilMeaning": "இங்கே சிறிது நேரம் காத்திருக்கவும்.",
+        "englishMeaning": "Please wait here for a moment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v018",
+      "chapter": 29,
+      "korean": "먼저",
+      "romanization": "meonjeo",
+      "tamilMeaning": "முதலில்.",
+      "englishMeaning": "first",
+      "sourceEnglish": "first",
+      "category": "Public Etiquette",
+      "image": "/images/chapter-29/vocabulary/public-etiquette.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 들어가세요.",
+        "romanization": "Meonjeo deureogaseyo.",
+        "tamilMeaning": "முதலில் உள்ளே செல்லுங்கள்.",
+        "englishMeaning": "Please go in first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "public-etiquette",
+        "related-words"
+      ],
+      "sourcePage": 331
+    },
+    {
+      "id": "ch29-v019",
+      "chapter": 29,
+      "korean": "손을 흔들다",
+      "romanization": "soneul heundeulda",
+      "tamilMeaning": "கைகளை அசைத்தல்.",
+      "englishMeaning": "to wave (one's) hands",
+      "sourceEnglish": "to wave (one's) hands",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른께 손을 흔들면 안 돼요.",
+        "romanization": "Eoreunkke soneul heundeulmyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்களிடம் கையசைக்கக்கூடாது.",
+        "englishMeaning": "You should not wave your hands at elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v020",
+      "chapter": 29,
+      "korean": "반말을 하다",
+      "romanization": "banmareul hada",
+      "tamilMeaning": "மரியாதை நிலை இல்லாத சாதாரண மொழியில் பேசுதல்.",
+      "englishMeaning": "to speak using non-honorific language",
+      "sourceEnglish": "to speak using non-honorific language",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른들께 반말을 하면 안 돼요.",
+        "romanization": "Eoreundeulkke banmareul hamyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்களிடம் மரியாதையற்ற சாதாரண மொழியில் பேசக்கூடாது.",
+        "englishMeaning": "You must not speak informally to elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v021",
+      "chapter": 29,
+      "korean": "다리를 꼬고 앉다",
+      "romanization": "darireul kkogo anjda",
+      "tamilMeaning": "கால்மேல் கால் போட்டு அமருதல்.",
+      "englishMeaning": "to sit cross-legged",
+      "sourceEnglish": "to sit cross-legged",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른 앞에서 다리를 꼬고 앉으면 안 돼요.",
+        "romanization": "Eoreun apeseo darireul kkogo anjeumyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்களின் முன்னால் கால்மேல் கால் போட்டு உட்காரக்கூடாது.",
+        "englishMeaning": "You must not sit cross-legged in front of elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v022",
+      "chapter": 29,
+      "korean": "이름을 부르다",
+      "romanization": "ireumeul bureuda",
+      "tamilMeaning": "பெயரால் அழைத்தல்.",
+      "englishMeaning": "to call by name",
+      "sourceEnglish": "to call by name",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른의 이름을 부르면 안 돼요.",
+        "romanization": "Eoreunui ireumeul bureumyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்களைப் பெயரால் அழைக்கக்கூடாது.",
+        "englishMeaning": "You should not call elders by their first name.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v023",
+      "chapter": 29,
+      "korean": "한 손으로 물건을 주다",
+      "romanization": "han soneuro mulgeoneul juda",
+      "tamilMeaning": "ஒரு கையால் பொருளைக் கொடுத்தல்.",
+      "englishMeaning": "to give things with one hand",
+      "sourceEnglish": "to give things with one hand",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른께 물건을 한 손으로 드리면 안 돼요.",
+        "romanization": "Eoreunkke mulgeoneul han soneuro deurimyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்களிடம் பொருளை ஒரு கையால் கொடுக்கக்கூடாது.",
+        "englishMeaning": "You should not give something to an elder with one hand.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v024",
+      "chapter": 29,
+      "korean": "소리를 내다",
+      "romanization": "sorireul naeda",
+      "tamilMeaning": "சத்தம் எழுப்புதல்.",
+      "englishMeaning": "to make noise",
+      "sourceEnglish": "to make noise",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식사할 때 큰 소리를 내면 안 돼요.",
+        "romanization": "Siksahal ttae keun sorireul naemyeon an dwaeyo.",
+        "tamilMeaning": "சாப்பிடும்போது சத்தமாக ஒலி எழுப்பக்கூடாது.",
+        "englishMeaning": "You must not make loud noises while eating.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v025",
+      "chapter": 29,
+      "korean": "밥그릇을 들고 먹다",
+      "romanization": "bapgeureuseul deulgo meokda",
+      "tamilMeaning": "சாதக் கிண்ணத்தைத் தூக்கிப் பிடித்தபடி சாப்பிடுதல்.",
+      "englishMeaning": "to hold the rice bowl while eating",
+      "sourceEnglish": "to hold the rice bowl while eating",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서는 밥그릇을 들고 먹으면 안 돼요.",
+        "romanization": "Hangugeseoneun bapgeureuseul deulgo meogeumyeon an dwaeyo.",
+        "tamilMeaning": "கொரியாவில் சாப்பிடும்போது சாதக் கிண்ணத்தைத் தூக்கிப் பிடித்துச் சாப்பிடக்கூடாது.",
+        "englishMeaning": "In Korea, you shouldn't hold the rice bowl while eating.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v026",
+      "chapter": 29,
+      "korean": "코를 풀다",
+      "romanization": "koreul pulda",
+      "tamilMeaning": "மூக்கைச் சிந்துதல்.",
+      "englishMeaning": "to blow (one's) nose",
+      "sourceEnglish": "to blow (one's) nose",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식사할 때 코를 풀면 안 돼요.",
+        "romanization": "Siksahal ttae koreul pulmyeon an dwaeyo.",
+        "tamilMeaning": "சாப்பிடும்போது மூக்கைச் சிந்தக்கூடாது.",
+        "englishMeaning": "You must not blow your nose while eating.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v027",
+      "chapter": 29,
+      "korean": "수저를 같이 들다",
+      "romanization": "sujeoreul gachi deulda",
+      "tamilMeaning": "கரண்டியையும் குச்சிகளையும் ஒன்றாகப் பிடித்தல்.",
+      "englishMeaning": "to hold the spoon and chopsticks together",
+      "sourceEnglish": "to hold the spoon and chopsticks together",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수저를 같이 들면 안 돼요.",
+        "romanization": "Sujeoreul gachi deulmyeon an dwaeyo.",
+        "tamilMeaning": "கரண்டியையும் குச்சிகளையும் ஒரே நேரத்தில் பிடிக்கக்கூடாது.",
+        "englishMeaning": "You should not hold the spoon and chopsticks together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v028",
+      "chapter": 29,
+      "korean": "어른보다 먼저 식사하다",
+      "romanization": "eoreunboda meonjeo siksahada",
+      "tamilMeaning": "முதியவர்களுக்கு முன்னதாகச் சாப்பிடத் தொடங்குதல்.",
+      "englishMeaning": "to start eating before the elders",
+      "sourceEnglish": "to start eating before the elders",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어른보다 먼저 식사하면 안 돼요.",
+        "romanization": "Eoreunboda meonjeo siksahamyeon an dwaeyo.",
+        "tamilMeaning": "பெரியவர்கள் சாப்பிடுவதற்கு முன் சாப்பிடக்கூடாது.",
+        "englishMeaning": "You must not start eating before the elders.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v029",
+      "chapter": 29,
+      "korean": "인사하다",
+      "romanization": "insahada",
+      "tamilMeaning": "வணக்கம் தெரிவித்தல்.",
+      "englishMeaning": "to greet",
+      "sourceEnglish": "to greet",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "만나면 먼저 인사해요.",
+        "romanization": "Mannamyeon meonjeo insahaeyo.",
+        "tamilMeaning": "சந்தித்தால் முதலில் வணக்கம் சொல்லுங்கள்.",
+        "englishMeaning": "Greet people first when you meet them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions",
+        "related-words"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v030",
+      "chapter": 29,
+      "korean": "또",
+      "romanization": "tto",
+      "tamilMeaning": "மேலும்; அதுவும்.",
+      "englishMeaning": "also",
+      "sourceEnglish": "also",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "또 다른 예절이 있어요.",
+        "romanization": "Tto dareun yejeori isseoyo.",
+        "tamilMeaning": "மேலும் ஒரு ஒழுக்க விதி இருக்கிறது.",
+        "englishMeaning": "There is another etiquette rule, too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions",
+        "related-words"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v031",
+      "chapter": 29,
+      "korean": "실수",
+      "romanization": "silsu",
+      "tamilMeaning": "தவறு.",
+      "englishMeaning": "mistake",
+      "sourceEnglish": "mistake",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서 실수를 했어요.",
+        "romanization": "Hangugeseo silsureul haesseoyo.",
+        "tamilMeaning": "கொரியாவில் ஒரு தவறு செய்தேன்.",
+        "englishMeaning": "I made a mistake in Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions",
+        "related-words"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v032",
+      "chapter": 29,
+      "korean": "지키다",
+      "romanization": "jikida",
+      "tamilMeaning": "விதிகளைப் பின்பற்றுதல்; காத்தல்.",
+      "englishMeaning": "to follow (rules)",
+      "sourceEnglish": "to follow (rules)",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공공장소에서 예절을 지켜요.",
+        "romanization": "Gonggongjangsoeseo yejeoreul jikyeoyo.",
+        "tamilMeaning": "பொது இடங்களில் ஒழுக்க விதிகளைப் பின்பற்றுங்கள்.",
+        "englishMeaning": "Follow etiquette rules in public places.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions",
+        "related-words"
+      ],
+      "sourcePage": 334
+    },
+    {
+      "id": "ch29-v033",
+      "chapter": 29,
+      "korean": "자리",
+      "romanization": "jari",
+      "tamilMeaning": "இருக்கை; இடம்.",
+      "englishMeaning": "place",
+      "sourceEnglish": "place",
+      "category": "Disrespectful Actions",
+      "image": "/images/chapter-29/vocabulary/disrespectful-actions.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "교통 약자를 위한 자리가 있어요.",
+        "romanization": "Gyotong yakjareul wihan jariga isseoyo.",
+        "tamilMeaning": "போக்குவரத்தில் உதவி தேவைப்படுவோருக்காக ஒதுக்கப்பட்ட இருக்கை உள்ளது.",
+        "englishMeaning": "There is a seat reserved for people who need assistance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-29",
+        "korean-etiquette",
+        "disrespectful-actions",
+        "related-words"
+      ],
+      "sourcePage": 334
+    }
+  ]
+}

@@ -1,0 +1,1918 @@
+{
+  "chapter": 20,
+  "sourceFile": "20.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 240–249. The Internet and smartphone vocabulary, grammar explanations and practice, both conversations, pronunciation, useful expression, delivery-app culture and self-assessment, five reading questions, five listening questions and printed script were checked against the source pages. Exercise blanks and choice questions remain unanswered.",
+  "limitations": [
+    "Audio tracks 123–127 are printed in the source, but no playable recordings were supplied or found in the repository. They are marked unavailable.",
+    "No answer key is included. Source blanks, reading/listening choices and self-assessment checkboxes remain unanswered or unmarked.",
+    "Tamil translations, romanization and vocabulary-card examples marked guided-practice are supplementary learner support.",
+    "Some related-word vocabulary cards reuse nearby source illustrations because the printed related-word strips do not include separate pictures.",
+    "The page 249 listening script is transcribed as printed; no missing audio responses are invented."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 240,
+      "title": {
+        "korean": "인터넷과 스마트폰",
+        "sourceEnglish": "The Internet and Smartphones",
+        "learnerTamil": "இணையமும் திறன்பேசிகளும்"
+      },
+      "image": "/images/chapter-20/source-pages/page-240.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "인터넷과 스마트폰",
+            "sourceEnglish": "The Internet and Smartphones",
+            "learnerTamil": "இணையமும் திறன்பேசிகளும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 240,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/hero-internet-smartphones.webp",
+            "alt": "Two people use a laptop together in the chapter-opening photograph.",
+            "width": 1519,
+            "height": 826,
+            "caption": {
+              "learnerEnglish": "Chapter-opening photograph from printed page 240.",
+              "learnerTamil": "அச்சிடப்பட்ட பக்கம் 240-இலுள்ள தொடக்கப் புகைப்படம்."
+            }
+          },
+          "examples": [
+            {
+              "korean": "지금 뭐 해요?",
+              "learnerEnglish": "What are you doing now?",
+              "learnerTamil": "இப்போது என்ன செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "호텔을 검색하고 있어요.",
+              "learnerEnglish": "I am searching for a hotel.",
+              "learnerTamil": "நான் ஒரு ஹோட்டலைத் தேடிக்கொண்டிருக்கிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 240,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -고 있다(진행) · -(으)ㄹ래요",
+              "learnerEnglish": "Grammar: progressive actions with -고 있다 and intentions with -(으)ㄹ래요.",
+              "learnerTamil": "இலக்கணம்: தொடர்ச்சிச் செயல்களுக்கு -고 있다; விருப்பம் அல்லது நோக்கத்திற்கு -(으)ㄹ래요."
+            },
+            {
+              "korean": "인터넷 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to the Internet",
+              "learnerTamil": "இணையம் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "스마트폰 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Smartphones",
+              "learnerTamil": "திறன்பேசி தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "배달 앱",
+              "sourceEnglish": "Delivery Apps",
+              "learnerTamil": "உணவு விநியோகச் செயலிகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 240,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "인터넷 생활에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about life on the internet.",
+              "learnerTamil": "இணைய வாழ்க்கையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "스마트폰 사용에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about smartphone use.",
+              "learnerTamil": "திறன்பேசி பயன்பாட்டைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 241,
+      "title": {
+        "korean": "어휘 1 · 인터넷 관련 어휘",
+        "sourceEnglish": "VOCABULARY · Internet",
+        "learnerTamil": "சொற்களஞ்சியம் · இணையம்"
+      },
+      "image": "/images/chapter-20/source-pages/page-241.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "internet-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "인터넷 관련 어휘",
+            "sourceEnglish": "Internet Vocabulary",
+            "learnerTamil": "இணையம் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 241,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch20-v001",
+            "ch20-v002",
+            "ch20-v003",
+            "ch20-v004",
+            "ch20-v005",
+            "ch20-v006",
+            "ch20-v007",
+            "ch20-v008",
+            "ch20-v009",
+            "ch20-v010",
+            "ch20-v011",
+            "ch20-v012"
+          ]
+        },
+        {
+          "id": "internet-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words · printed vocabulary strip",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · அச்சிடப்பட்ட சொல் வரிசை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 241,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch20-v013",
+            "ch20-v014",
+            "ch20-v015"
+          ]
+        },
+        {
+          "id": "internet-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하십시오.",
+            "learnerEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 241,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/practice/internet-picture-sentences.webp",
+            "alt": "Four printed Internet vocabulary picture prompts with blank sentence lines; no responses are filled in.",
+            "width": 1253,
+            "height": 873
+          },
+          "activities": [
+            {
+              "id": "internet-picture-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하십시오.",
+                "learnerEnglish": "Complete the sentences from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "internet-sentence-video-chat",
+                  "prompt": {
+                    "korean": "(1) 저는 가족들하고 자주 __________________을/를 해요.",
+                    "learnerEnglish": "(1) I often __________________ with my family.",
+                    "learnerTamil": "(1) நான் குடும்பத்தினருடன் அடிக்கடி __________________ செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "internet-sentence-email",
+                  "prompt": {
+                    "korean": "(2) 아침에 회사에서 __________________을/를 보냈어요.",
+                    "learnerEnglish": "(2) I sent __________________ at the office this morning.",
+                    "learnerTamil": "(2) இன்று காலை அலுவலகத்தில் __________________ அனுப்பினேன்."
+                  }
+                },
+                {
+                  "id": "internet-sentence-search",
+                  "prompt": {
+                    "korean": "(3) 저는 모르는 것이 있을 때 __________________을/를 해요.",
+                    "learnerEnglish": "(3) When there is something I do not know, I __________________.",
+                    "learnerTamil": "(3) எனக்குத் தெரியாத ஒன்று இருக்கும்போது நான் __________________ செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "internet-sentence-blog",
+                  "prompt": {
+                    "korean": "(4) 한국에 와서 __________________에 글을 쓰고 있어요.",
+                    "learnerEnglish": "(4) Since coming to Korea, I have been writing posts on __________________.",
+                    "learnerTamil": "(4) கொரியாவுக்கு வந்த பிறகு __________________-இல் பதிவுகள் எழுதிக்கொண்டிருக்கிறேன்."
+                  }
+                }
+              ],
+              "note": "The four printed answer spaces remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 242,
+      "title": {
+        "korean": "문법 1 · -고 있다(진행)",
+        "sourceEnglish": "GRAMMAR · Progressive Actions",
+        "learnerTamil": "இலக்கணம் · தொடர்ச்சிச் செயல்கள்"
+      },
+      "image": "/images/chapter-20/source-pages/page-242.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "progressive-actions",
+          "kind": "grammar",
+          "title": {
+            "korean": "-고 있다(진행)",
+            "learnerEnglish": "Actions in progress or continuing",
+            "learnerTamil": "நடைபெற்றுக்கொண்டிருக்கும் அல்லது தொடரும் செயல்கள்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 242,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-고 있다’는 동사에 붙어 어떤 행위가 진행 중이거나 계속됨을 나타낸다.",
+              "sourceEnglish": "‘-고 있다’ is attached to a verb to show that an action is in progress or is continuing.",
+              "learnerTamil": "ஒரு செயல் நடைபெற்று கொண்டிருக்கிறது அல்லது தொடர்ந்து நடைபெறுகிறது என்பதைக் காட்ட வினைச்சொல்லுடன் -고 있다 சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "어떤 행위가 현재를 포함하여 일정 기간 반복적으로 지속되는 경우에도 사용할 수 있다.",
+              "sourceEnglish": "It can also be used when an action is repeated continuously over a certain period, including the present.",
+              "learnerTamil": "தற்போதைய காலத்தையும் உள்ளடக்கிய ஒரு காலப்பகுதியில் செயல் மீண்டும் மீண்டும் தொடரும்போதும் இந்த வடிவத்தைப் பயன்படுத்தலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "예 마두 씨가 식당에서 점심을 먹고 있어요.",
+              "sourceEnglish": "Example: Madu is eating lunch at a restaurant.",
+              "learnerTamil": "எடுத்துக்காட்டு: மாது உணவகத்தில் மதிய உணவு சாப்பிட்டுக்கொண்டிருக்கிறார்."
+            },
+            {
+              "korean": "유수프 씨는 지금 일하고 있어요.",
+              "sourceEnglish": "Yusuf is working now.",
+              "learnerTamil": "யூசுப் இப்போது வேலை செய்துகொண்டிருக்கிறார்."
+            },
+            {
+              "korean": "가: 지금 뭐 하고 있어요? 나: 회사에 가고 있어요.",
+              "sourceEnglish": "A: What are you doing now? B: I am going to the company.",
+              "learnerTamil": "அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: நிறுவனத்திற்குச் சென்றுகொண்டிருக்கிறேன்."
+            },
+            {
+              "korean": "예 동생은 학교에 다니고 있어요.",
+              "sourceEnglish": "Example: My younger sibling attends school.",
+              "learnerTamil": "எடுத்துக்காட்டு: என் தம்பி/தங்கை பள்ளிக்குச் சென்று வருகிறார்."
+            },
+            {
+              "korean": "[보기] 가: 프영 씨가 뭘 하고 있어요? 나: 화상 채팅을 하고 있어요.",
+              "sourceEnglish": "Speaking example: What is Phuong doing? — She is video-chatting.",
+              "learnerTamil": "பேச்சுப் பயிற்சி எடுத்துக்காட்டு: ஃப்ரியோங் என்ன செய்துகொண்டிருக்கிறார்? — அவர் காணொலி அரட்டை செய்துகொண்டிருக்கிறார்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-20/practice/progressive-actions.webp",
+            "alt": "The source page shows the -고 있다 practice, four options in a word bank, blank conversation completions, and picture-based speaking prompts; blanks remain unanswered.",
+            "width": 1253,
+            "height": 1172
+          },
+          "activities": [
+            {
+              "id": "progressive-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+                "learnerTamil": "சரியானதைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "progressive-example",
+                  "prompt": {
+                    "korean": "[보기] 가: 지금 뭐 하고 있어요? 나: 블로그에 글을 쓰고 있어요.",
+                    "learnerEnglish": "Example: A: What are you doing now? B: I am writing a post on my blog.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: வலைப்பதிவில் ஒரு பதிவை எழுதிக்கொண்டிருக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "progressive-internet-cafe",
+                  "prompt": {
+                    "korean": "(1) 가: 지금 뭐 하고 있어요? 나: 인터넷 카페에서 ____________________.",
+                    "learnerEnglish": "(1) A: What are you doing now? B: ____________________ at an internet cafe.",
+                    "learnerTamil": "(1) அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: இணையக் கஃபேவில் ____________________."
+                  }
+                },
+                {
+                  "id": "progressive-bag",
+                  "prompt": {
+                    "korean": "(2) 가: 지금 뭐 하고 있어요? 나: 가방이 필요해서 ____________________.",
+                    "learnerEnglish": "(2) A: What are you doing now? B: I need a bag, so ____________________.",
+                    "learnerTamil": "(2) அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: பை தேவைப்படுவதால் ____________________."
+                  }
+                },
+                {
+                  "id": "progressive-internet",
+                  "prompt": {
+                    "korean": "(3) 가: 지금 뭐 하고 있어요? 나: 인터넷으로 ____________________.",
+                    "learnerEnglish": "(3) A: What are you doing now? B: On the internet, ____________________.",
+                    "learnerTamil": "(3) அ: இப்போது என்ன செய்கிறீர்கள்? ஆ: இணையம் வழியாக ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "글을 쓰다 · 기차표를 사다 · 쇼핑 사이트에서 쇼핑하다 · 배드민턴 동호회를 찾다",
+                  "learnerTamil": "பதிவு எழுதுதல் · ரயில் பயணச்சீட்டு வாங்குதல் · ஷாப்பிங் தளத்தில் வாங்குதல் · பேட்மிண்டன் குழுவைத் தேடுதல்"
+                }
+              ],
+              "note": "The printed word bank and example are retained; all three answer lines remain blank."
+            },
+            {
+              "id": "progressive-speaking-practice",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "친구들이 무엇을 하고 있어요? [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "What are these friends doing? Practice speaking as shown in the example.",
+                "learnerTamil": "இந்த நண்பர்கள் என்ன செய்கிறார்கள்? எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "progressive-friend-darrindu",
+                  "prompt": {
+                    "korean": "(1) 다린두",
+                    "learnerEnglish": "(1) Darrindu",
+                    "learnerTamil": "(1) தரிந்து"
+                  }
+                },
+                {
+                  "id": "progressive-friend-dian",
+                  "prompt": {
+                    "korean": "(2) 디안",
+                    "learnerEnglish": "(2) Dian",
+                    "learnerTamil": "(2) தியான்"
+                  }
+                },
+                {
+                  "id": "progressive-friend-minminaung",
+                  "prompt": {
+                    "korean": "(3) 민민아웅",
+                    "learnerEnglish": "(3) Min Min Aung",
+                    "learnerTamil": "(3) மின் மின் ஆங்"
+                  }
+                }
+              ],
+              "note": "The source illustrates three speaking cues without supplying completed responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 243,
+      "title": {
+        "korean": "대화 1 · 블로그",
+        "sourceEnglish": "CONVERSATION · Blogging",
+        "learnerTamil": "உரையாடல் · வலைப்பதிவு"
+      },
+      "image": "/images/chapter-20/source-pages/page-243.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "blog-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "Conversation 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 243,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/conversation/blog-writing.webp",
+            "alt": "Wangmin is using a computer to write on a blog.",
+            "width": 923,
+            "height": 804,
+            "caption": {
+              "learnerEnglish": "Conversation illustration from printed page 243.",
+              "learnerTamil": "அச்சிடப்பட்ட பக்கம் 243-இன் உரையாடல் படம்."
+            }
+          },
+          "audio": {
+            "track": 123,
+            "status": "unavailable",
+            "note": "Track 123 is printed on page 243; no playable textbook recording was supplied or found in the repository."
+          },
+          "dialogue": [
+            {
+              "speaker": "프영",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 지금 뭐 해요?",
+                  "sourceEnglish": "Wangmin, what are you doing right now?",
+                  "learnerTamil": "வாங்மின், இப்போது என்ன செய்கிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "블로그에 글을 쓰고 있어요.",
+                  "sourceEnglish": "I am writing a post on my blog.",
+                  "learnerTamil": "வலைப்பதிவில் ஒரு பதிவை எழுதிக்கொண்டிருக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "프영",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "블로그가 있어요? 어떤 블로그예요?",
+                  "sourceEnglish": "You have a blog? What kind of blog is it?",
+                  "learnerTamil": "உங்களிடம் வலைப்பதிவு இருக்கிறதா? அது என்ன வகையான வலைப்பதிவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "한국 생활 소개 블로그예요. 고향 친구들한테 한국 생활을 소개해요.",
+                  "sourceEnglish": "It is a blog introducing my life in Korea. I talk about my life in Korea to my friends back home.",
+                  "learnerTamil": "கொரிய வாழ்க்கையை அறிமுகப்படுத்தும் வலைப்பதிவு. சொந்த ஊர் நண்பர்களுக்கு கொரிய வாழ்க்கையை அறிமுகப்படுத்துகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "프영",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "블로그에 글을 자주 써요?",
+                  "sourceEnglish": "Do you often write on your blog?",
+                  "learnerTamil": "வலைப்பதிவில் அடிக்கடி எழுதுகிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "네, 시간이 있을 때마다 써요.",
+                  "sourceEnglish": "Yes, I write whenever I have time.",
+                  "learnerTamil": "ஆம், நேரம் கிடைக்கும் போதெல்லாம் எழுதுகிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "han-te-language-tip",
+          "kind": "grammar",
+          "title": {
+            "korean": "한테",
+            "learnerEnglish": "Spoken-language particle · 한테",
+            "learnerTamil": "பேச்சு வழக்கில் பயன்படும் -한테"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 243,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘한테’는 사람이나 동물을 나타내는 명사와 결합하여 그 명사가 어떤 행위의 영향을 받는 대상임을 나타낸다. 주로 구어에서 사용되며, 격식적인 상황이나 문어에서는 ‘에게’가 사용된다.",
+              "sourceEnglish": "‘한테’ combines with nouns referring to people or animals to indicate that the noun is the one affected by an action. It is mainly used in spoken language, while ‘에게’ is used in formal or written contexts.",
+              "learnerTamil": "한테 என்பது மனிதர் அல்லது விலங்கைக் குறிக்கும் பெயர்ச்சொல்லுடன் சேர்ந்து, அந்தப் பெயர்ச்சொல் ஒரு செயலால் பாதிக்கப்படும் இலக்கைக் குறிக்கிறது. இது பெரும்பாலும் பேச்சு வழக்கில் பயன்படும்; முறையான அல்லது எழுத்து வழக்கில் 에게 பயன்படுகிறது."
+            }
+          ]
+        },
+        {
+          "id": "blog-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요! · Answer Me!",
+            "sourceEnglish": "Answer Me!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 243,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "blog-comprehension-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 물음에 답해 보세요.",
+                "learnerEnglish": "Read the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைப் படித்து கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "blog-q1",
+                  "prompt": {
+                    "korean": "왕민 씨는 지금 뭐 하고 있어요?",
+                    "sourceEnglish": "What is Wangmin doing right now?",
+                    "learnerTamil": "வாங்மின் இப்போது என்ன செய்துகொண்டிருக்கிறார்?"
+                  }
+                },
+                {
+                  "id": "blog-q2",
+                  "prompt": {
+                    "korean": "왕민 씨는 블로그에 어떤 글을 써요?",
+                    "sourceEnglish": "What kind of posts does Wangmin write on the blog?",
+                    "learnerTamil": "வாங்மின் வலைப்பதிவில் என்ன வகையான பதிவுகளை எழுதுகிறார்?"
+                  }
+                }
+              ],
+              "note": "The two printed comprehension questions are retained without answers."
+            }
+          ]
+        },
+        {
+          "id": "internet-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 243,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/conversation/internet-search-speaking.webp",
+            "alt": "Learners use computers in the printed speaking-practice photograph.",
+            "width": 591,
+            "height": 531
+          },
+          "examples": [
+            {
+              "korean": "가: 마두 씨, 지금 뭐 해요? 나: 게임하고 있어요. 민민아웅 씨는 뭐 하고 있어요? 가: 저는 인터넷 검색을 하고 있어요.",
+              "learnerEnglish": "A: Madu, what are you doing now? B: I am playing a game. Min Min Aung, what are you doing? A: I am searching the internet.",
+              "learnerTamil": "அ: மாது, இப்போது என்ன செய்கிறீர்கள்? ஆ: விளையாடிக்கொண்டிருக்கிறேன். மின் மின் ஆங், நீங்கள் என்ன செய்கிறீர்கள்? அ: இணையத்தில் தேடுகிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "internet-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하세요.",
+                "learnerEnglish": "Use the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்துங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "게임하다 · 인터넷 검색을 하다",
+                  "learnerEnglish": "play a game · search the internet",
+                  "learnerTamil": "விளையாடு · இணையத்தில் தேடு"
+                },
+                {
+                  "korean": "채팅하다 · 인터넷 카페의 글을 읽다",
+                  "learnerEnglish": "chat · read posts in an internet cafe",
+                  "learnerTamil": "அரட்டை செய் · இணையக் கஃபே பதிவுகளை வாசி"
+                }
+              ],
+              "note": "The cue expressions are provided; no additional answer is supplied."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-g-kk-k",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · ㄱ, ㄲ, ㅋ",
+            "sourceEnglish": "PRONUNCIATION · ㄱ, ㄲ, ㅋ",
+            "learnerTamil": "உச்சரிப்பு · ㄱ, ㄲ, ㅋ"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 243,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 124,
+            "status": "unavailable",
+            "note": "Track 124 is printed on page 243; the printed explanation and examples are included, but no playable recording was supplied or found."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄱ, ㄲ, ㅋ’는 초성에서는 서로 다르게 발음되는데 종성에서는 모두 파열되지 않은 [ㄱ]으로 발음된다.",
+              "sourceEnglish": "‘ㄱ, ㄲ, ㅋ’ are pronounced differently in the initial position, but are all pronounced as the unreleased [ㄱ] in the final position.",
+              "learnerTamil": "ㄱ, ㄲ, ㅋ ஆகியவை சொல்லின் தொடக்கத்தில் வேறுபட்டு ஒலிக்கும்; இறுதியில் மூன்றும் வெடிப்பில்லாத [ㄱ] ஒலியாக உச்சரிக்கப்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 가 : 까 : 카",
+              "learnerEnglish": "(1) ga : kka : kha",
+              "learnerTamil": "கொரிய உயிர்மெய் ஒலிகளுக்கான எடுத்துக்காட்டு: 가, 까, 카."
+            },
+            {
+              "korean": "(2) 국 : 밖 : 부엌",
+              "learnerEnglish": "(2) guk : bak : bueok",
+              "learnerTamil": "கொரியச் சொல் எடுத்துக்காட்டுகள்: 국, 밖, 부엌."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 244,
+      "title": {
+        "korean": "어휘 2 · 스마트폰 관련 어휘",
+        "sourceEnglish": "VOCABULARY · Smartphones",
+        "learnerTamil": "சொற்களஞ்சியம் · திறன்பேசிகள்"
+      },
+      "image": "/images/chapter-20/source-pages/page-244.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "smartphone-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "스마트폰 관련 어휘",
+            "sourceEnglish": "Smartphone Vocabulary",
+            "learnerTamil": "திறன்பேசி தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 244,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch20-v016",
+            "ch20-v017",
+            "ch20-v018",
+            "ch20-v019",
+            "ch20-v020",
+            "ch20-v021",
+            "ch20-v022",
+            "ch20-v023",
+            "ch20-v024",
+            "ch20-v025",
+            "ch20-v026",
+            "ch20-v027"
+          ]
+        },
+        {
+          "id": "smartphone-related-words",
+          "kind": "related-words",
+          "title": {
+            "learnerEnglish": "Related words · printed vocabulary strip",
+            "learnerTamil": "தொடர்புடைய சொற்கள் · அச்சிடப்பட்ட சொல் வரிசை"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 244,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch20-v028",
+            "ch20-v029",
+            "ch20-v030",
+            "ch20-v031"
+          ]
+        },
+        {
+          "id": "smartphone-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "learnerEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 244,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/practice/smartphone-picture-sentences.webp",
+            "alt": "Four printed smartphone vocabulary prompts with blank sentence lines; no responses are filled in.",
+            "width": 1253,
+            "height": 542
+          },
+          "activities": [
+            {
+              "id": "smartphone-picture-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "learnerEnglish": "Complete the sentences from the pictures.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "smartphone-sentence-apps",
+                  "prompt": {
+                    "korean": "(1) 재미있는 __________________이/가 많아요.",
+                    "learnerEnglish": "(1) There are many interesting __________________.",
+                    "learnerTamil": "(1) சுவாரஸ்யமான __________________ பல உள்ளன."
+                  }
+                },
+                {
+                  "id": "smartphone-sentence-comment",
+                  "prompt": {
+                    "korean": "(2) 인터넷 카페의 글에 __________________.",
+                    "learnerEnglish": "(2) __________________ on a post in the internet cafe.",
+                    "learnerTamil": "(2) இணையக் கஃபே பதிவில் __________________."
+                  }
+                },
+                {
+                  "id": "smartphone-sentence-messenger",
+                  "prompt": {
+                    "korean": "(3) 저는 __________________(으)로 친구하고 이야기해요.",
+                    "learnerEnglish": "(3) I talk with a friend using __________________.",
+                    "learnerTamil": "(3) நான் __________________ மூலம் நண்பருடன் பேசுகிறேன்."
+                  }
+                },
+                {
+                  "id": "smartphone-sentence-download",
+                  "prompt": {
+                    "korean": "(4) 스마트폰에 음악을 __________________.",
+                    "learnerEnglish": "(4) __________________ music to a smartphone.",
+                    "learnerTamil": "(4) திறன்பேசியில் இசையை __________________."
+                  }
+                }
+              ],
+              "note": "All four printed sentence-completion blanks remain empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 245,
+      "title": {
+        "korean": "문법 2 · -(으)ㄹ래요",
+        "sourceEnglish": "GRAMMAR · -(으)ㄹ래요",
+        "learnerTamil": "இலக்கணம் · -(으)ㄹ래요"
+      },
+      "image": "/images/chapter-20/source-pages/page-245.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "intention-will",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ래요",
+            "learnerEnglish": "Expressing intention",
+            "learnerTamil": "விருப்பம் அல்லது நோக்கம்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 245,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ래요’는 동사에 붙어 의향을 나타낸다. 주로 친한 사람 사이에서 격식 없이 이야기할 때 사용한다.",
+              "sourceEnglish": "‘-(으)ㄹ래요’ is attached to a verb to express one’s intention. It is mainly used in informal conversations among close people.",
+              "learnerTamil": "வினைச்சொல்லுடன் -(으)ㄹ래요 சேர்த்து விருப்பம் அல்லது நோக்கத்தைச் சொல்லலாம். இது நெருக்கமானவர்களிடையே முறைசாரா உரையாடலில் பொதுவாகப் பயன்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "받침 O: 먹다 → 먹을래요",
+              "learnerEnglish": "With a final consonant: 먹다 → 먹을래요",
+              "learnerTamil": "இறுதி மெய்யுடன்: 먹다 → 먹을래요."
+            },
+            {
+              "korean": "받침 X, 받침 ㄹ: 가다 → 갈래요 · 만들다 → 만들래요",
+              "learnerEnglish": "With no final consonant or a final ㄹ: 가다 → 갈래요 · 만들다 → 만들래요",
+              "learnerTamil": "இறுதி மெய் இல்லாதபோது அல்லது இறுதி ㄹ இருக்கும்போது: 가다 → 갈래요 · 만들다 → 만들래요."
+            },
+            {
+              "korean": "저는 책을 읽을래요. 디안 씨는 뭐 할래요?",
+              "learnerEnglish": "I will read a book. Dian, what will you do?",
+              "learnerTamil": "நான் புத்தகம் வாசிக்கிறேன். தியான், நீங்கள் என்ன செய்ய விரும்புகிறீர்கள்?"
+            },
+            {
+              "korean": "피곤해서 집에 갈래요.",
+              "learnerEnglish": "I am tired, so I will go home.",
+              "learnerTamil": "சோர்வாக இருப்பதால் வீட்டிற்குச் செல்வேன்."
+            },
+            {
+              "korean": "가: 저녁에 같이 한국 음식을 만들래요? 나: 네, 좋아요.",
+              "learnerEnglish": "A: Shall we make Korean food together this evening? B: Yes, sounds good.",
+              "learnerTamil": "அ: இன்று மாலை சேர்ந்து கொரிய உணவு செய்யலாமா? ஆ: ஆம், நல்ல யோசனை."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-20/practice/intention-conversations.webp",
+            "alt": "The printed -(으)ㄹ래요 practice includes three picture prompts and two messaging conversations with unanswered blanks.",
+            "width": 1253,
+            "height": 1215
+          },
+          "activities": [
+            {
+              "id": "intention-picture-conversations",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "intention-picture-example",
+                  "prompt": {
+                    "korean": "[보기] 가: 뭘 먹을래요? 나: 저는 짜장면을 먹을래요.",
+                    "learnerEnglish": "Example: A: What would you like to eat? B: I will have jjajangmyeon.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அ: என்ன சாப்பிட விரும்புகிறீர்கள்? ஆ: நான் ஜஜாங்மியான் சாப்பிடுகிறேன்."
+                  }
+                },
+                {
+                  "id": "intention-picture-milk",
+                  "prompt": {
+                    "korean": "(1) 가: 뭘 마실래요? 나: 저는 ____________________.",
+                    "learnerEnglish": "(1) A: What would you like to drink? B: I will have ____________________.",
+                    "learnerTamil": "(1) அ: என்ன குடிக்க விரும்புகிறீர்கள்? ஆ: நான் ____________________ குடிக்கிறேன்."
+                  }
+                },
+                {
+                  "id": "intention-picture-sns",
+                  "prompt": {
+                    "korean": "(2) 가: 뭘 할래요? 나: 저는 ____________________.",
+                    "learnerEnglish": "(2) A: What would you like to do? B: I will ____________________.",
+                    "learnerTamil": "(2) அ: என்ன செய்ய விரும்புகிறீர்கள்? ஆ: நான் ____________________."
+                  }
+                },
+                {
+                  "id": "intention-picture-music",
+                  "prompt": {
+                    "korean": "(3) 가: 뭘 할래요? 나: 저는 ____________________.",
+                    "learnerEnglish": "(3) A: What would you like to do? B: I will ____________________.",
+                    "learnerTamil": "(3) அ: என்ன செய்ய விரும்புகிறீர்கள்? ஆ: நான் ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is retained; all three picture-prompt replies remain blank."
+            },
+            {
+              "id": "intention-messenger-conversations",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "모바일 메신저로 이야기하고 있어요. 대화를 완성하세요.",
+                "sourceEnglish": "You are talking through a messaging app. Complete the conversation.",
+                "learnerTamil": "கைப்பேசி செய்திச் செயலியில் பேசுகிறீர்கள். உரையாடலை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "intention-messenger-film",
+                  "prompt": {
+                    "korean": "(1) 친구 프영: 이번 토요일에 영화 볼래요?\n나: 네, 좋아요. 저도 영화를 보고 싶었어요. 어디에서 ____________________?\n친구 프영: 동대문 어때요?\n나: 좋아요. 동대문에서 만나요. 영화를 보고 뭐 할까요?\n친구 프영: 같이 저녁을 ____________________? 동대문에 좋은 식당이 있어요.\n나: 네, 좋아요!",
+                    "learnerEnglish": "(1) Friend Phuong: Would you like to watch a movie this Saturday?\nMe: Sure. I wanted to watch a movie too. Where shall we ____________________?\nFriend Phuong: How about Dongdaemun?\nMe: Good. Let us meet in Dongdaemun. What shall we do after the movie?\nFriend Phuong: Shall we ____________________ together? There is a good restaurant in Dongdaemun.\nMe: Yes, sounds good!",
+                    "learnerTamil": "(1) நண்பர் ஃப்ரியோங்: இந்த சனிக்கிழமை படம் பார்க்கலாமா?\nநான்: சரி. நானும் படம் பார்க்க விரும்பினேன். எங்கே ____________________?\nநண்பர் ஃப்ரியோங்: தொங்தேமுன் எப்படி?\nநான்: சரி. தொங்தேமுனில் சந்திப்போம். படம் பார்த்த பிறகு என்ன செய்யலாம்?\nநண்பர் ஃப்ரியோங்: சேர்ந்து இரவு உணவு ____________________? தொங்தேமுனில் நல்ல உணவகம் இருக்கிறது.\nநான்: ஆம், சரி!"
+                  }
+                },
+                {
+                  "id": "intention-messenger-park-dinner",
+                  "prompt": {
+                    "korean": "(2) 고향 친구 다라: 오늘 저녁에 같이 저녁 먹고 공원에서 ____________________?\n나: 좋아요. 저도 공원에서 산책하고 싶었어요.\n고향 친구 다라: 저녁은 어디에서 뭘 먹을까요?\n나: 회사 근처 식당에서 ____________________?",
+                    "learnerEnglish": "(2) Friend Dara back home: Shall we have dinner together tonight and ____________________ in the park?\nMe: Sounds good. I wanted to take a walk in the park too.\nFriend Dara: Where shall we eat dinner?\nMe: Shall we ____________________ at a restaurant near my office?",
+                    "learnerTamil": "(2) சொந்த ஊர் நண்பர் தாரா: இன்று மாலை சேர்ந்து இரவு உணவு சாப்பிட்டு பூங்காவில் ____________________?\nநான்: சரி. நானும் பூங்காவில் நடக்க விரும்பினேன்.\nசொந்த ஊர் நண்பர் தாரா: இரவு உணவை எங்கே சாப்பிடலாம்?\nநான்: அலுவலகத்திற்கு அருகிலுள்ள உணவகத்தில் ____________________?"
+                  }
+                }
+              ],
+              "note": "The printed messaging dialogue blanks are preserved without suggested completions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 246,
+      "title": {
+        "korean": "대화 2 · SNS",
+        "sourceEnglish": "CONVERSATION · Social Media",
+        "learnerTamil": "உரையாடல் · சமூக வலைதளம்"
+      },
+      "image": "/images/chapter-20/source-pages/page-246.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "sns-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "Conversation 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 246,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/conversation/sns-sharing.webp",
+            "alt": "Nitchanan shows Jinsu a social-media page on her smartphone.",
+            "width": 923,
+            "height": 804,
+            "caption": {
+              "learnerEnglish": "Conversation illustration from printed page 246.",
+              "learnerTamil": "அச்சிடப்பட்ட பக்கம் 246-இன் உரையாடல் படம்."
+            }
+          },
+          "audio": {
+            "track": 125,
+            "status": "unavailable",
+            "note": "Track 125 is printed on page 246; no playable textbook recording was supplied or found in the repository."
+          },
+          "dialogue": [
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "닛차난 씨도 SNS를 해요?",
+                  "sourceEnglish": "Do you use social media too, Nitchanan?",
+                  "learnerTamil": "நிச்சனன், நீங்களும் சமூக வலைதளம் பயன்படுத்துகிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "네, 저도 SNS를 해요. SNS에 사진을 자주 올려요.",
+                  "sourceEnglish": "Yes, I do. I often post photos on social media.",
+                  "learnerTamil": "ஆம், நானும் சமூக வலைதளம் பயன்படுத்துகிறேன். அதில் அடிக்கடி புகைப்படங்களைப் பதிவிடுகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "어떤 사진을 올려요?",
+                  "sourceEnglish": "What kind of photos do you post?",
+                  "learnerTamil": "என்ன வகையான புகைப்படங்களைப் பதிவிடுகிறீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "저는 주로 맛집 사진을 올려요. 이게 제 SNS예요.",
+                  "sourceEnglish": "I mostly post photos of famous restaurants. This is my social media.",
+                  "learnerTamil": "நான் பெரும்பாலும் பிரபலமான உணவகங்களின் புகைப்படங்களைப் பதிவிடுகிறேன். இதுதான் என் சமூக வலைதளம்."
+                }
+              ]
+            },
+            {
+              "speaker": "진수",
+              "speakerEnglish": "Jinsu",
+              "lines": [
+                {
+                  "korean": "닛차난 씨 아이디 좀 가르쳐 줄래요? 닛차난 씨 사진을 보고 싶어요.",
+                  "sourceEnglish": "Can you give me your ID, Nitchanan? I’d like to see your photos.",
+                  "learnerTamil": "நிச்சனன், உங்கள் பயனர் அடையாள எண்ணைச் சொல்ல முடியுமா? உங்கள் புகைப்படங்களைப் பார்க்க விரும்புகிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "닛차난",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "네, 좋아요. 진수 씨 아이디도 가르쳐 주세요.",
+                  "sourceEnglish": "Sure! Please give me your ID too.",
+                  "learnerTamil": "சரி. ஜின்சு, உங்கள் பயனர் அடையாள எண்ணையும் சொல்லுங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sns-comprehension",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요! · Answer Me!",
+            "sourceEnglish": "Answer Me!",
+            "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 246,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "sns-comprehension-questions",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화를 읽고 물음에 답해 보세요.",
+                "learnerEnglish": "Read the conversation and answer the questions.",
+                "learnerTamil": "உரையாடலைப் படித்து கேள்விகளுக்குப் பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sns-q1",
+                  "prompt": {
+                    "korean": "진수 씨와 닛차난 씨는 무엇에 대해 이야기해요?",
+                    "sourceEnglish": "What are Jinsu and Nitchanan talking about?",
+                    "learnerTamil": "ஜின்சுவும் நிச்சனனும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  }
+                },
+                {
+                  "id": "sns-q2",
+                  "prompt": {
+                    "korean": "닛차난 씨는 SNS에 어떤 사진을 주로 올려요?",
+                    "sourceEnglish": "What kind of photos does Nitchanan mostly post on social media?",
+                    "learnerTamil": "நிச்சனன் சமூக வலைதளத்தில் பெரும்பாலும் என்ன புகைப்படங்களைப் பதிவிடுகிறார்?"
+                  }
+                }
+              ],
+              "note": "The two printed comprehension questions are retained without answers."
+            }
+          ]
+        },
+        {
+          "id": "sns-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 246,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/conversation/sns-speaking.webp",
+            "alt": "Friends take photos with their smartphones in the printed speaking-practice photograph.",
+            "width": 592,
+            "height": 413
+          },
+          "examples": [
+            {
+              "korean": "가: 닛차난 씨도 SNS를 해요? 나: 네, 저는 SNS에 여행 사진을 자주 올려요.",
+              "learnerEnglish": "A: Do you use social media too, Nitchanan? B: Yes, I often post travel photos on social media.",
+              "learnerTamil": "அ: நிச்சனன், நீங்களும் சமூக வலைதளம் பயன்படுத்துகிறீர்களா? ஆ: ஆம், அதில் அடிக்கடி பயணப் புகைப்படங்களைப் பதிவிடுகிறேன்."
+            },
+            {
+              "korean": "가: 아이디 좀 가르쳐 줄래요? 사진을 보고 싶어요. 나: 네, 좋아요.",
+              "learnerEnglish": "A: Could you give me your ID? I would like to see the photos. B: Sure.",
+              "learnerTamil": "அ: உங்கள் பயனர் அடையாள எண்ணைச் சொல்ல முடியுமா? புகைப்படங்களைப் பார்க்க விரும்புகிறேன். ஆ: சரி."
+            }
+          ],
+          "activities": [
+            {
+              "id": "sns-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하세요.",
+                "learnerEnglish": "Use the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்துங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "여행 사진 · 아이디 좀 가르쳐 주다 · 사진을 보다",
+                  "learnerEnglish": "travel photos · give me your ID · look at photos",
+                  "learnerTamil": "பயணப் புகைப்படங்கள் · பயனர் அடையாள எண்ணைச் சொல்லிக் கொடு · புகைப்படங்களைப் பார்"
+                },
+                {
+                  "korean": "글 · SNS 좀 보여 주다 · 글을 읽다",
+                  "learnerEnglish": "post · show me your social media · read a post",
+                  "learnerTamil": "பதிவு · சமூக வலைதளத்தைக் காட்டு · பதிவை வாசி"
+                }
+              ],
+              "note": "The cue phrases are preserved; no extra response is supplied."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-here-it-is",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "유용한 표현 · 여기 있습니다.",
+            "sourceEnglish": "USEFUL EXPRESSION · Here it is.",
+            "learnerTamil": "பயனுள்ள சொற்றொடர் · இதோ இருக்கிறது."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 246,
+            "verification": "verified"
+          },
+          "audio": {
+            "track": 126,
+            "status": "unavailable",
+            "note": "Track 126 is printed on page 246; no playable textbook recording was supplied or found in the repository."
+          },
+          "examples": [
+            {
+              "korean": "가: 고객님, 신분증 좀 보여 주세요.",
+              "sourceEnglish": "A: May I see your identification card, please?",
+              "learnerTamil": "அ: வாடிக்கையாளரே, உங்கள் அடையாள அட்டையைக் காட்டுங்கள்."
+            },
+            {
+              "korean": "나: 네, 여기 있습니다.",
+              "sourceEnglish": "B: Yes, here it is.",
+              "learnerTamil": "ஆ: சரி, இதோ இருக்கிறது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 247,
+      "title": {
+        "korean": "문화와 정보 · 배달 앱",
+        "sourceEnglish": "CULTURE & INFORMATION · Delivery Apps",
+        "learnerTamil": "கலாசாரமும் தகவலும் · உணவு விநியோகச் செயலிகள்"
+      },
+      "image": "/images/chapter-20/source-pages/page-247.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "delivery-app-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "배달 앱",
+            "sourceEnglish": "Delivery Apps",
+            "learnerTamil": "உணவு விநியோகச் செயலிகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 247,
+            "verification": "verified",
+            "note": "The printed culture passage and English translation are transcribed; delivery-app practices are presented as the textbook describes them."
+          },
+          "illustration": {
+            "src": "/images/chapter-20/culture/delivery-app-phone.webp",
+            "alt": "A smartphone displays a Korean food-delivery app, as shown in the source culture section.",
+            "width": 453,
+            "height": 876
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 음식 배달 문화가 매우 발달한 나라입니다. 전화나 앱을 통하여 원하는 음식을 원하는 장소로 빠르고 간편하게 배달시킬 수 있습니다. 특히 최근에는 ‘배달 앱’의 등장으로 음식을 배달시키는 것이 더욱 편리해졌습니다.",
+              "sourceEnglish": "In Korea, the culture of food delivery is highly popular. You can easily and quickly order the food you want to be delivered to your desired location via phone or through apps. Recently, with the rise of delivery apps, ordering food has become even more convenient.",
+              "learnerTamil": "கொரியாவில் உணவு விநியோகப் பழக்கம் மிகவும் வளர்ந்துள்ளது. தொலைபேசி அல்லது செயலி மூலம் விரும்பிய உணவை விரும்பிய இடத்திற்கு விரைவாகவும் எளிதாகவும் வரவழைக்கலாம். குறிப்பாக, அண்மையில் உணவு விநியோகச் செயலிகள் வந்ததால் உணவை வரவழைப்பது இன்னும் வசதியாகியுள்ளது."
+            },
+            {
+              "korean": "배달 앱을 이용하면 식당과 메뉴에 대한 정보를 손쉽게 얻을 수 있습니다. 사용자들은 배달 앱을 통해 한식, 중식, 양식, 분식 등 여러 종류의 음식 중 자신이 원하는 음식을 선택하여 배달시킬 수 있습니다. 주문할 때는 다른 사용자들이 남긴 평점과 리뷰를 참고하여 자신에게 맞는 메뉴를 고를 수도 있습니다.",
+              "sourceEnglish": "By using a delivery app you can easily get information about restaurants and their menus. Users can choose from various types of food such as Korean, Chinese, Western, or bunshik (Korean quick snacks), and have it delivered. When ordering, you can refer to ratings and reviews left by other users to choose the menu that suits you.",
+              "learnerTamil": "விநியோகச் செயலியைப் பயன்படுத்தினால் உணவகங்கள் மற்றும் அவற்றின் மெனுக்கள் பற்றிய தகவலை எளிதாகப் பெறலாம். கொரிய, சீன, மேற்கத்திய உணவு, சிற்றுண்டி போன்ற பல வகைகளிலிருந்து விரும்பிய உணவைத் தேர்ந்தெடுத்து வரவழைக்கலாம். ஆர்டர் செய்யும்போது மற்ற பயனர்கள் அளித்த மதிப்பீடுகளையும் கருத்துகளையும் பார்த்து ஏற்ற மெனுவைத் தேர்ந்தெடுக்கலாம்."
+            },
+            {
+              "korean": "배달 앱은 현금, 신용 카드, 간편 결제, 휴대폰 결제 등 다양한 결제 수단을 지원하기 때문에 사용자들이 편리하게 결제할 수 있습니다. 게다가 배달 앱을 처음 이용하는 사람들에게 할인을 해 주거나 쿠폰을 주는 등 다양한 혜택을 제공하기도 합니다. 또한 주문한 음식이 현재 조리 중인지, 배달 중인지를 실시간으로 확인할 수도 있습니다. 이러한 편리함 때문에 한국 사람들은 ‘배달 앱’을 많이 사용합니다.",
+              "sourceEnglish": "Delivery apps support various payment methods such as cash, credit card, quick payment, and mobile payment, allowing users to pay conveniently. Additionally, they often offer discounts or coupons to first time users. You can also check in real time whether the food is still being prepared or if it's out for delivery. Because of these conveniences, many people in Korea use delivery apps.",
+              "learnerTamil": "விநியோகச் செயலிகள் பணம், கடன் அட்டை, விரைவு மின்னணுக் கட்டணம், கைப்பேசி கட்டணம் உள்ளிட்ட பல்வேறு கட்டண முறைகளை ஆதரிக்கின்றன. முதன்முறையாகப் பயன்படுத்துபவர்களுக்கு தள்ளுபடி அல்லது கூப்பன்களும் வழங்கப்படுகின்றன. உணவு தயாராகிறதா அல்லது விநியோகத்தில் உள்ளதா என்பதையும் நேரடியாகப் பார்க்கலாம். இத்தகைய வசதிகளால் கொரியாவில் பலர் உணவு விநியோகச் செயலிகளைப் பயன்படுத்துகிறார்கள்."
+            }
+          ]
+        },
+        {
+          "id": "delivery-courier-photo",
+          "kind": "culture",
+          "title": {
+            "learnerEnglish": "Delivery in everyday life",
+            "learnerTamil": "அன்றாட வாழ்க்கையில் உணவு விநியோகம்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 247,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-20/culture/delivery-courier.webp",
+            "alt": "A food courier rides a delivery scooter, pictured alongside the printed delivery-app passage.",
+            "width": 812,
+            "height": 568,
+            "caption": {
+              "learnerEnglish": "Source photograph from the culture page.",
+              "learnerTamil": "கலாசாரப் பக்கத்திலுள்ள மூலப் புகைப்படம்."
+            }
+          }
+        },
+        {
+          "id": "internet-smartphone-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self-assessment",
+            "sourceEnglish": "SELF-ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 247,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes remain unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-20/practice/self-assessment.webp",
+            "alt": "The three printed self-assessment statements and their empty checkboxes.",
+            "width": 1245,
+            "height": 314
+          },
+          "paragraphs": [
+            {
+              "korean": "인터넷 생활에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about life on the internet.",
+              "learnerTamil": "இணைய வாழ்க்கையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "스마트폰 사용에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about smartphone use.",
+              "learnerTamil": "திறன்பேசி பயன்பாட்டைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "자신의 의사를 나타내거나 상대방의 의사를 물을 수 있다.",
+              "sourceEnglish": "I can express my intentions or ask about someone else's.",
+              "learnerTamil": "எனது விருப்பத்தைச் சொல்லவும் மற்றவரின் விருப்பத்தைக் கேட்கவும் முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 248,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-20/source-pages/page-248.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-internet-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING",
+            "learnerTamil": "வாசிப்பு"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 248,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "reading-related-word",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 단어와 관계있는 것은 무엇입니까?",
+                "learnerEnglish": "Which word is related to the following word?",
+                "learnerTamil": "கீழுள்ள சொல்லுடன் தொடர்புடையது எது?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-internet-cafe-related-word",
+                  "prompt": {
+                    "korean": "인터넷 카페",
+                    "learnerEnglish": "internet cafe",
+                    "learnerTamil": "இணையக் கஃபே"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "집들이",
+                        "learnerEnglish": "housewarming party",
+                        "learnerTamil": "புதுமனை புகுவிழா"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "보증금",
+                        "learnerEnglish": "deposit",
+                        "learnerTamil": "முன்பணம்"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "이모티콘",
+                        "learnerEnglish": "emoticon",
+                        "learnerTamil": "எமோடிகான்"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "회원 가입",
+                        "learnerEnglish": "sign up",
+                        "learnerTamil": "உறுப்பினராகச் சேர்தல்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed choices remain unmarked."
+            },
+            {
+              "id": "reading-correct-intention-form",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                "learnerEnglish": "Choose the sentence with the correctly underlined part.",
+                "learnerTamil": "கீழ்க்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-intention-forms",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "Question 2"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "이메일을 쓰을래요?",
+                        "learnerEnglish": "Would you like to write an e-mail?",
+                        "learnerTamil": "மின்னஞ்சல் எழுத விரும்புகிறீர்களா?"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "아침에 뭘 먹을래요?",
+                        "learnerEnglish": "What would you like to eat in the morning?",
+                        "learnerTamil": "காலையில் என்ன சாப்பிட விரும்புகிறீர்கள்?"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "어디에서 만들을래요?",
+                        "learnerEnglish": "Where would you like to make it?",
+                        "learnerTamil": "எங்கே செய்ய விரும்புகிறீர்கள்?"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "같이 음악을 들을래요?",
+                        "learnerEnglish": "Would you like to listen to music together?",
+                        "learnerTamil": "சேர்ந்து இசை கேட்க விரும்புகிறீர்களா?"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All four printed sentence choices are retained without selecting an answer.",
+              "illustration": {
+                "src": "/images/chapter-20/reading/intentions-underlines.webp",
+                "alt": "The four printed question 2 options with their original underlines; no answer is marked.",
+                "width": 1253,
+                "height": 171
+              }
+            },
+            {
+              "id": "reading-blog-fill-blank",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                "learnerEnglish": "Choose the most appropriate word for the blank.",
+                "learnerTamil": "வெற்றிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-blog-fill-blank",
+                  "prompt": {
+                    "korean": "저는 글 쓰는 것을 좋아합니다. 요즘은 __________________에 한국 생활이나 문화를 소개하는 글을 쓰고 있습니다.",
+                    "learnerEnglish": "I like writing. These days, I am writing posts introducing life and culture in Korea on __________________.",
+                    "learnerTamil": "எனக்கு எழுதுவது பிடிக்கும். இப்போது கொரிய வாழ்க்கை அல்லது கலாசாரத்தை அறிமுகப்படுத்தும் பதிவுகளை __________________-இல் எழுதுகிறேன்."
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "메뉴판",
+                        "learnerEnglish": "menu board",
+                        "learnerTamil": "மெனுப் பட்டியல்"
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "요리법",
+                        "learnerEnglish": "recipe",
+                        "learnerTamil": "சமையல் முறை"
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "블로그",
+                        "learnerEnglish": "blog",
+                        "learnerTamil": "வலைப்பதிவு"
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "동호회",
+                        "learnerEnglish": "club",
+                        "learnerTamil": "ஆர்வக் குழு"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed blank and four choices remain unanswered."
+            },
+            {
+              "id": "reading-sns-travel",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "[4–5] Read the following and choose the statement that matches it.",
+                "learnerTamil": "[4–5] பின்வரும் உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-sns-travel-message",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "Question 4"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "아웅: 이번 제주도 여행도 너무 좋았어요. 지난번에는 비가 왔는데 이번에는 날씨도 좋았고 음식도 맛있었어요. 다음 휴가도 같이 가요. 마두: 저도요. 제 SNS에 여행 사진을 올렸으니까 보러 오세요.",
+                      "learnerEnglish": "Aung: I really enjoyed this Jeju trip too. It rained last time, but this time the weather was nice and the food was delicious. Let us go together on our next vacation too. Madu: Me too. I posted travel photos on my social media, so come and see them.",
+                      "learnerTamil": "ஆங்: இந்த ஜெஜு பயணமும் மிகவும் நன்றாக இருந்தது. கடந்த முறை மழை பெய்தது; இந்த முறை வானிலையும் நன்றாக இருந்தது, உணவும் சுவையாக இருந்தது. அடுத்த விடுமுறையிலும் சேர்ந்து செல்வோம். மாது: நானும் அப்படித்தான். என் சமூக வலைதளத்தில் பயணப் புகைப்படங்களைப் பதிவிட்டுள்ளேன்; வந்து பாருங்கள்."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "이번 휴가 때 제주도에 비가 왔습니다.",
+                        "learnerEnglish": "It rained on Jeju during this vacation.",
+                        "learnerTamil": "இந்த விடுமுறையில் ஜெஜுவில் மழை பெய்தது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "마두 씨 SNS에 여행 사진이 있습니다.",
+                        "learnerEnglish": "There are travel photos on Madu’s social media.",
+                        "learnerTamil": "மாதுவின் சமூக வலைதளத்தில் பயணப் புகைப்படங்கள் உள்ளன."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아웅 씨는 제주도에 처음 가 봤습니다.",
+                        "learnerEnglish": "Aung visited Jeju for the first time.",
+                        "learnerTamil": "ஆங் முதன்முறையாக ஜெஜுவுக்குச் சென்றார்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "휴가 때 먹은 음식은 맛이 없었습니다.",
+                        "learnerEnglish": "The food eaten on vacation did not taste good.",
+                        "learnerTamil": "விடுமுறையில் சாப்பிட்ட உணவு சுவையாக இல்லை."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The source chat and four choices are preserved without marking an answer.",
+              "illustration": {
+                "src": "/images/chapter-20/reading/sns-message.webp",
+                "alt": "Printed smartphone chat for reading question 4; the dialogue is shown without a selected option.",
+                "width": 517,
+                "height": 413
+              }
+            },
+            {
+              "id": "reading-delivery-app",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                "learnerEnglish": "[4–5] Read the following and choose the statement that matches it.",
+                "learnerTamil": "[4–5] பின்வரும் உரையைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-delivery-app-passage",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "Question 5"
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "한국에서는 전화나 앱을 통해 음식을 배달시키는 사람들이 많습니다. 특히 ‘배달 앱’을 이용하면 식당의 메뉴와 사용자들의 평점을 볼 수 있고 음식이 언제 배달되는지 확인할 수도 있습니다. 그리고 현금 외에도 카드, 휴대폰 등의 다양한 결제 수단이 있어 편리할 뿐만 아니라 할인을 해 주거나 쿠폰을 주기 때문에 인기가 많습니다.",
+                      "learnerEnglish": "Many people in Korea order food for delivery by phone or app. Delivery apps let users see restaurant menus and ratings and check when food will arrive. They are also popular because they support payment methods such as cards and mobile payment and may offer discounts or coupons.",
+                      "learnerTamil": "கொரியாவில் பலர் தொலைபேசி அல்லது செயலி மூலம் உணவை வரவழைக்கிறார்கள். விநியோகச் செயலியில் உணவக மெனு, பயனர் மதிப்பீடு, உணவு எப்போது வரும் என்பதைக் காணலாம். அட்டைகள் மற்றும் கைப்பேசி கட்டணம் போன்ற பல முறைகள் இருப்பதாலும் தள்ளுபடி அல்லது கூப்பன்கள் கிடைப்பதாலும் இவை பிரபலமாக உள்ளன."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "배달 앱은 현금 결제가 안 됩니다.",
+                        "learnerEnglish": "Delivery apps do not allow cash payment.",
+                        "learnerTamil": "விநியோகச் செயலிகளில் ரொக்கமாகச் செலுத்த முடியாது."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "앱으로 주문하면 할인을 받지 못합니다.",
+                        "learnerEnglish": "You cannot get a discount when ordering through an app.",
+                        "learnerTamil": "செயலி மூலம் ஆர்டர் செய்தால் தள்ளுபடி கிடைக்காது."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "음식을 주문할 때 전화가 앱보다 편합니다.",
+                        "learnerEnglish": "Ordering food by phone is more convenient than using an app.",
+                        "learnerTamil": "உணவு ஆர்டர் செய்யும்போது செயலியை விட தொலைபேசி வசதியானது."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "앱을 사용하면 배달 시간을 알 수 있습니다.",
+                        "learnerEnglish": "You can find out the delivery time by using an app.",
+                        "learnerTamil": "செயலியைப் பயன்படுத்தினால் விநியோக நேரத்தை அறியலாம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The printed passage and four choices remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 249,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-20/source-pages/page-249.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-internet-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING",
+            "learnerTamil": "கேட்டல்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 249,
+            "verification": "verified",
+            "note": "No unprinted replies to listening questions 3–5 are reconstructed."
+          },
+          "audio": {
+            "track": 127,
+            "status": "unavailable",
+            "note": "Track 127 is printed on page 249. Only the printed five-item script is transcribed; no playable source recording was supplied or found in the repository."
+          },
+          "activities": [
+            {
+              "id": "listening-picture-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                "learnerTamil": "கேட்டு, கேள்வியில் கூறியதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-picture-choice",
+                  "prompt": {
+                    "korean": "1.",
+                    "learnerEnglish": "Question 1"
+                  }
+                }
+              ],
+              "note": "The four printed picture choices are unmarked.",
+              "illustration": {
+                "src": "/images/chapter-20/listening/picture-choices.webp",
+                "alt": "Four numbered, unmarked picture choices from listening question 1 on page 249.",
+                "width": 1137,
+                "height": 242
+              }
+            },
+            {
+              "id": "listening-wifi-question",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "남자는 왜 여자를 불렀습니까?",
+                "learnerEnglish": "Why did the man call the woman?",
+                "learnerTamil": "ஆண் ஏன் பெண்ணை அழைத்தார்?"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-wifi-password",
+                  "prompt": {
+                    "korean": "2.",
+                    "learnerEnglish": "Question 2"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "비밀번호를 물어보려고",
+                        "learnerEnglish": "To ask for the password.",
+                        "learnerTamil": "கடவுச்சொல்லைக் கேட்பதற்காக."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "와이파이를 신청하려고",
+                        "learnerEnglish": "To apply for Wi-Fi.",
+                        "learnerTamil": "வைஃபைக்கு விண்ணப்பிப்பதற்காக."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "비밀번호를 알려 주려고",
+                        "learnerEnglish": "To tell someone the password.",
+                        "learnerTamil": "கடவுச்சொல்லைச் சொல்லிக் கொடுப்பதற்காக."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "와이파이를 취소하려고",
+                        "learnerEnglish": "To cancel Wi-Fi.",
+                        "learnerTamil": "வைஃபையை ரத்து செய்வதற்காக."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "The four printed choices remain unmarked."
+            },
+            {
+              "id": "listening-response-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "[3~5] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                "learnerEnglish": "[3–5] Listen and choose the answer that fits each question.",
+                "learnerTamil": "[3–5] கேட்டு ஒவ்வொரு கேள்விக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-text-message-response",
+                  "prompt": {
+                    "korean": "3.",
+                    "learnerEnglish": "Question 3"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "네, 메시지예요.",
+                        "learnerEnglish": "Yes, it is a message.",
+                        "learnerTamil": "ஆம், அது ஒரு செய்தி."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "네, 메시지를 쓸게요.",
+                        "learnerEnglish": "Yes, I will write a message.",
+                        "learnerTamil": "ஆம், நான் செய்தி எழுதுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "아니요, 메시지를 보냈어요.",
+                        "learnerEnglish": "No, I sent a message.",
+                        "learnerTamil": "இல்லை, நான் செய்தி அனுப்பினேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "아니요, 메시지를 확인했어요.",
+                        "learnerEnglish": "No, I checked the message.",
+                        "learnerTamil": "இல்லை, நான் செய்தியைச் சரிபார்த்தேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-korean-drama",
+                  "prompt": {
+                    "korean": "4.",
+                    "learnerEnglish": "Question 4"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "주말에 봐요.",
+                        "learnerEnglish": "I watch it on the weekend.",
+                        "learnerTamil": "வார இறுதியில் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "세 시간 봐요.",
+                        "learnerEnglish": "I watch for three hours.",
+                        "learnerTamil": "மூன்று மணி நேரம் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "친구하고 봐요.",
+                        "learnerEnglish": "I watch it with a friend.",
+                        "learnerTamil": "நண்பருடன் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "오티티(OTT)로 봐요.",
+                        "learnerEnglish": "I watch it on OTT.",
+                        "learnerTamil": "OTT வழியாகப் பார்க்கிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-homepage-access",
+                  "prompt": {
+                    "korean": "5.",
+                    "learnerEnglish": "Question 5"
+                  },
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": {
+                        "korean": "2시간 동안 했어요.",
+                        "learnerEnglish": "I did it for two hours.",
+                        "learnerTamil": "இரண்டு மணி நேரம் செய்தேன்."
+                      }
+                    },
+                    {
+                      "id": "2",
+                      "text": {
+                        "korean": "마두 씨하고 같이 했어요.",
+                        "learnerEnglish": "I did it together with Madu.",
+                        "learnerTamil": "மாதுவுடன் சேர்ந்து செய்தேன்."
+                      }
+                    },
+                    {
+                      "id": "3",
+                      "text": {
+                        "korean": "어제 저녁에 들어가 봤어요.",
+                        "learnerEnglish": "I accessed it yesterday evening.",
+                        "learnerTamil": "நேற்று மாலை அதில் நுழைந்து பார்த்தேன்."
+                      }
+                    },
+                    {
+                      "id": "4",
+                      "text": {
+                        "korean": "회사 홈페이지에 로그인을 했어요.",
+                        "learnerEnglish": "I logged in to the company homepage.",
+                        "learnerTamil": "நிறுவனத்தின் முகப்புப் பக்கத்தில் உள்நுழைந்தேன்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All printed choices remain unmarked."
+            }
+          ],
+          "paragraphs": [
+            {
+              "korean": "듣기지문",
+              "learnerEnglish": "Printed listening script",
+              "learnerTamil": "அச்சிடப்பட்ட கேட்கும் உரை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "1. 여: 주말에 뭐 했어요? 남: 고향에 있는 가족들과 화상 채팅을 했어요.",
+              "learnerEnglish": "1. Woman: What did you do on the weekend? Man: I video-chatted with my family back home.",
+              "learnerTamil": "1. பெண்: வார இறுதியில் என்ன செய்தீர்கள்? ஆண்: சொந்த ஊரில் உள்ள குடும்பத்தினருடன் காணொலி அரட்டை செய்தேன்."
+            },
+            {
+              "korean": "2. 남: 저기요. 여기 와이파이 비밀번호가 뭐예요? 여: 잠시만요. 가르쳐 드릴게요.",
+              "learnerEnglish": "2. Man: Excuse me, what is the Wi-Fi password here? Woman: One moment. I will tell you.",
+              "learnerTamil": "2. ஆண்: மன்னிக்கவும், இங்குள்ள வைஃபை கடவுச்சொல் என்ன? பெண்: ஒரு நிமிடம். சொல்லித் தருகிறேன்."
+            },
+            {
+              "korean": "3. 여: 어제 문자 메시지를 못 받았어요?",
+              "learnerEnglish": "3. Woman: Did you not receive the text message yesterday?",
+              "learnerTamil": "3. பெண்: நேற்று குறுஞ்செய்தி கிடைக்கவில்லையா?"
+            },
+            {
+              "korean": "4. 남: 한국 드라마는 어떻게 봐요?",
+              "learnerEnglish": "4. Man: How do you watch Korean dramas?",
+              "learnerTamil": "4. ஆண்: கொரிய நாடகங்களை எப்படி பார்க்கிறீர்கள்?"
+            },
+            {
+              "korean": "5. 여: 언제 마지막으로 홈페이지에 접속했어요?",
+              "learnerEnglish": "5. Woman: When did you last access the homepage?",
+              "learnerTamil": "5. பெண்: கடைசியாக எப்போது முகப்புப் பக்கத்தைத் திறந்தீர்கள்?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

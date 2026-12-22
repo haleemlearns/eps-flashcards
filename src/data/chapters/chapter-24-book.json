@@ -1,0 +1,2000 @@
+{
+  "chapter": 24,
+  "sourceFile": "24.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually checked against the source. PDF pages 1–10 map to printed pages 280–289. Source vocabulary, grammar explanations and exercises, two conversations, pronunciation, useful expression, culture text, self-assessment, EPS-TOPIK reading and listening questions, and the printed listening script were reviewed. No playable audio or answer key was supplied.",
+  "limitations": [
+    "Audio tracks 143–147 are printed in the supplied pages, but no playable recordings were supplied; each is marked unavailable.",
+    "The source contains no answer key. Practice blanks, matching items, EPS-TOPIK choices, and self-assessment boxes remain uncompleted or unmarked.",
+    "Learner-facing Tamil and romanization are supplementary support; original English vocabulary labels and dialogue translations are preserved where printed.",
+    "Bank hours, account-opening requirements, services, and exchange-rate examples are reproduced as textbook material and are not independently verified as current financial guidance."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 280,
+      "title": {
+        "korean": "은행",
+        "sourceEnglish": "Bank",
+        "learnerTamil": "வங்கி"
+      },
+      "image": "/images/chapter-24/source-pages/page-280.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "은행",
+            "sourceEnglish": "Bank",
+            "learnerTamil": "வங்கி"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 280,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-24/hero-bank.webp",
+            "alt": "Opening photograph from the supplied chapter showing visitors using bank ATMs.",
+            "width": 1508,
+            "height": 827
+          },
+          "paragraphs": [
+            {
+              "korean": "은행",
+              "sourceEnglish": "Bank",
+              "learnerTamil": "வங்கி"
+            }
+          ]
+        },
+        {
+          "id": "opening-bank-visit",
+          "kind": "conversation",
+          "title": {
+            "korean": "은행 방문 목적 말하기",
+            "sourceEnglish": "Stating the purpose of a bank visit",
+            "learnerTamil": "வங்கி வருகையின் நோக்கத்தைக் கூறுதல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 280,
+            "verification": "verified"
+          },
+          "dialogue": [
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "어떻게 오셨어요?",
+                  "learnerEnglish": "What brings you here?",
+                  "learnerTamil": "எதற்காக வந்தீர்கள்?"
+                }
+              ]
+            },
+            {
+              "speaker": "고객",
+              "speakerEnglish": "Bank visitor",
+              "lines": [
+                {
+                  "korean": "통장하고 체크 카드를 만들려고 왔어요.",
+                  "learnerEnglish": "I came to open a bankbook account and get a debit card.",
+                  "learnerTamil": "வங்கிப் புத்தகமும் டெபிட் கார்டும் பெற வந்தேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chapter-topic-overview",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "문법 · 어휘 · 문화와 정보",
+            "sourceEnglish": "GRAMMAR · VOCABULARY · CULTURE & INFORMATION",
+            "learnerTamil": "இலக்கணம் · சொற்களஞ்சியம் · கலாசாரமும் தகவலும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 280,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)려고 · -(으)면 되다",
+              "sourceEnglish": "Grammar: expressing purpose with -(으)려고 and sufficiency with -(으)면 되다.",
+              "learnerTamil": "இலக்கணம்: நோக்கத்தைக் குறிக்கும் -(으)려고; போதுமான செயலைக் குறிக்கும் -(으)면 되다."
+            },
+            {
+              "korean": "계좌 관련 어휘 · 은행 업무 관련 어휘",
+              "sourceEnglish": "Vocabulary related to bank accounts · Vocabulary related to banking",
+              "learnerTamil": "வங்கிக் கணக்கு தொடர்பான சொற்கள் · வங்கிப் பணிகள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "한국의 은행",
+              "sourceEnglish": "Banks in Korea",
+              "learnerTamil": "கொரியாவில் உள்ள வங்கிகள்"
+            }
+          ]
+        },
+        {
+          "id": "chapter-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் இலக்குகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 280,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "은행을 방문한 목적에 대해 말할 수 있다.",
+              "sourceEnglish": "Can state the purpose of a bank visit.",
+              "learnerTamil": "வங்கிக்கு வந்ததன் நோக்கத்தைக் கூற முடியும்."
+            },
+            {
+              "korean": "은행 이용에 필요한 기본적인 표현을 사용할 수 있다.",
+              "sourceEnglish": "Can use basic expressions needed for banking.",
+              "learnerTamil": "வங்கிச் சேவைக்குத் தேவையான அடிப்படைச் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 281,
+      "title": {
+        "korean": "어휘 1 · 계좌 관련 어휘",
+        "sourceEnglish": "VOCABULARY · Bank Accounts",
+        "learnerTamil": "சொற்களஞ்சியம் · வங்கிக் கணக்குகள்"
+      },
+      "image": "/images/chapter-24/source-pages/page-281.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "bankbook-and-account-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "통장과 계좌",
+            "sourceEnglish": "Bankbook and account",
+            "learnerTamil": "வங்கிப் புத்தகமும் கணக்கும்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 281,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch24-v001",
+            "ch24-v002",
+            "ch24-v003",
+            "ch24-v004",
+            "ch24-v005",
+            "ch24-v006",
+            "ch24-v007",
+            "ch24-v008",
+            "ch24-v009",
+            "ch24-v010"
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/vocabulary/bankbook-labels.webp",
+            "alt": "Textbook bankbook diagram labeling the account holder, account number, seal, signature, transaction date, withdrawn and deposited amounts, and remaining amount.",
+            "width": 757,
+            "height": 662
+          }
+        },
+        {
+          "id": "bank-counter-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "은행 창구",
+            "sourceEnglish": "Bank counter",
+            "learnerTamil": "வங்கி கவுண்டர்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 281,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch24-v011",
+            "ch24-v012",
+            "ch24-v013",
+            "ch24-v014",
+            "ch24-v015"
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/vocabulary/bank-counter-and-forms.webp",
+            "alt": "Textbook illustration of customers at bank counters with labels for taking a ticket, the counter, application form, debit card, and filling out a form.",
+            "width": 1256,
+            "height": 495
+          }
+        },
+        {
+          "id": "bank-application-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "은행 업무 관련 표현",
+            "sourceEnglish": "Related banking expressions",
+            "learnerTamil": "வங்கிப் பணிகள் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 281,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch24-v016",
+            "ch24-v017",
+            "ch24-v018",
+            "ch24-v019",
+            "ch24-v020",
+            "ch24-v021",
+            "ch24-v022"
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/vocabulary/bank-account-terms.webp",
+            "alt": "Printed vocabulary strip for residence, proof, mobile banking, document, apply, prepare, and use.",
+            "width": 1310,
+            "height": 149
+          }
+        },
+        {
+          "id": "bank-visit-word-completion",
+          "kind": "activity",
+          "title": {
+            "korean": "은행 방문 어휘 연습",
+            "sourceEnglish": "Bank Visit Vocabulary Practice",
+            "learnerTamil": "வங்கி வருகைச் சொல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 281,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "bank-visit-fill-in",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "பொருத்தமான சொற்களைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "bank-visit-sequence",
+                  "prompt": {
+                    "korean": "저는 어제 한국에서 처음 은행에 갔어요.\n(1) __________와/과 필요한 (2) __________을/를 준비해서 갔어요.\n은행에 가서 먼저 (3) __________을/를 뽑았어요.\n그리고 창구에서 (4) __________와/과 (5) __________을/를 만들었어요.",
+                    "learnerEnglish": "Yesterday, I went to a bank in Korea for the first time. I went after preparing (1) __________ and the necessary (2) __________. First, I took (3) __________. Then, at the counter, I made (4) __________ and (5) __________.",
+                    "learnerTamil": "நேற்று கொரியாவில் முதன்முறையாக வங்கிக்குச் சென்றேன். (1) __________ மற்றும் தேவையான (2) __________ ஆகியவற்றைத் தயாரித்துச் சென்றேன். முதலில் (3) __________ எடுத்தேன். பின்னர் கவுண்டரில் (4) __________ மற்றும் (5) __________ செய்தேன்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "서류",
+                  "learnerEnglish": "document",
+                  "learnerTamil": "ஆவணம்"
+                },
+                {
+                  "korean": "통장",
+                  "learnerEnglish": "bankbook",
+                  "learnerTamil": "வங்கிப் புத்தகம்"
+                },
+                {
+                  "korean": "번호표",
+                  "learnerEnglish": "ticket number",
+                  "learnerTamil": "வரிசை எண் சீட்டு"
+                },
+                {
+                  "korean": "신분증",
+                  "learnerEnglish": "identification card",
+                  "learnerTamil": "அடையாள அட்டை"
+                },
+                {
+                  "korean": "체크 카드",
+                  "learnerEnglish": "debit card",
+                  "learnerTamil": "டெபிட் கார்டு"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/bank-visit-fill-in.webp",
+                "alt": "The printed page 281 exercise with five word choices and five unanswered blanks.",
+                "width": 1324,
+                "height": 635
+              },
+              "note": "The supplied page has no answer key; all five blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 282,
+      "title": {
+        "korean": "문법 1 · -(으)려고",
+        "sourceEnglish": "GRAMMAR · -(으)려고",
+        "learnerTamil": "இலக்கணம் · -(으)려고"
+      },
+      "image": "/images/chapter-24/source-pages/page-282.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "intention-purpose-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)려고",
+            "sourceEnglish": "Expressing intention or purpose",
+            "learnerTamil": "நோக்கம் அல்லது எண்ணத்தைக் குறித்தல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 282,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)려고’는 동사에 붙어 뒤의 행위를 하는 의도나 목적을 나타낸다.",
+              "sourceEnglish": "“-(으)려고” is attached to verbs to indicate the intention or purpose of doing the action.",
+              "learnerTamil": "ஒரு செயலைச் செய்வதற்கான எண்ணம் அல்லது நோக்கத்தைக் காட்ட “-(으)려고” வினைச்சொல்லுடன் சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "받침 ○: -으려고 · 읽다 → 읽으려고",
+              "learnerEnglish": "With a final consonant: -으려고 · 읽다 → 읽으려고",
+              "learnerTamil": "இறுதி மெய் இருந்தால் -으려고 சேர்க்கவும்."
+            },
+            {
+              "korean": "받침 ×, 받침 ㄹ: -려고 · 마시다 → 마시려고 · 만들다 → 만들려고",
+              "learnerEnglish": "With no final consonant or final ㄹ: -려고 · 마시다 → 마시려고 · 만들다 → 만들려고",
+              "learnerTamil": "இறுதி மெய் இல்லாத அல்லது ㄹ-இல் முடியும் வினையடிக்கு -려고 சேர்க்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "휴가 때 입으려고 옷을 샀어요.",
+              "learnerEnglish": "I bought clothes to wear on vacation.",
+              "learnerTamil": "விடுமுறையில் அணிவதற்காக ஆடை வாங்கினேன்."
+            },
+            {
+              "korean": "방 청소를 하려고 창문을 열었어요.",
+              "learnerEnglish": "I opened the window to clean the room.",
+              "learnerTamil": "அறையைச் சுத்தம் செய்வதற்காக ஜன்னலைத் திறந்தேன்."
+            },
+            {
+              "korean": "가: 주말에 뭘 할 거예요? 나: 친구와 놀려고 시내에 갈 거예요.",
+              "learnerEnglish": "A: What are you going to do on the weekend? B: I am going downtown to spend time with a friend.",
+              "learnerTamil": "அ: வார இறுதியில் என்ன செய்யப் போகிறீர்கள்? ஆ: நண்பருடன் நேரம் செலவிட நகரத்திற்குச் செல்வேன்."
+            },
+            {
+              "korean": "가: 어떻게 오셨어요? 나: 통장을 만들려고 왔어요.",
+              "learnerEnglish": "A: What brings you here? B: I came to open a bankbook account.",
+              "learnerTamil": "அ: எதற்காக வந்தீர்கள்? ஆ: வங்கிப் புத்தகம் திறக்க வந்தேன்."
+            }
+          ]
+        },
+        {
+          "id": "intention-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관련 항목 연결하기",
+            "sourceEnglish": "Matching Practice",
+            "learnerTamil": "பொருத்தமானவற்றை இணைத்தல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 282,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "intention-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "[보기]와 같이 알맞은 것을 연결하고 문장을 쓰세요.",
+                "sourceEnglish": "Connect the related items and write the sentences as shown in the example.",
+                "learnerTamil": "[எடுத்துக்காட்டு] போலப் பொருத்தமானவற்றை இணைத்து வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "intention-matching-example",
+                  "prompt": {
+                    "korean": "[보기] 신분증을 만들려고 사진을 찍었어요.",
+                    "learnerEnglish": "Example: I took a photo to make an identification card.",
+                    "learnerTamil": "எடுத்துக்காட்டு: அடையாள அட்டை தயாரிக்கப் புகைப்படம் எடுத்தேன்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "[보기] 신분증을 만들다",
+                  "learnerEnglish": "Example: make an identification card",
+                  "learnerTamil": "எடுத்துக்காட்டு: அடையாள அட்டை தயாரித்தல்"
+                },
+                {
+                  "korean": "(1) 체크 카드를 신청하다",
+                  "learnerEnglish": "(1) apply for a debit card",
+                  "learnerTamil": "(1) டெபிட் கார்டுக்கு விண்ணப்பித்தல்"
+                },
+                {
+                  "korean": "(2) 은행에 가다",
+                  "learnerEnglish": "(2) go to the bank",
+                  "learnerTamil": "(2) வங்கிக்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "(3) 휴가 때 여행하다",
+                  "learnerEnglish": "(3) travel during vacation",
+                  "learnerTamil": "(3) விடுமுறையில் பயணம் செய்தல்"
+                },
+                {
+                  "korean": "숙소를 예약하다",
+                  "learnerEnglish": "reserve accommodation",
+                  "learnerTamil": "தங்குமிடத்தை முன்பதிவு செய்தல்"
+                },
+                {
+                  "korean": "사진을 찍다",
+                  "learnerEnglish": "take a photo",
+                  "learnerTamil": "புகைப்படம் எடுத்தல்"
+                },
+                {
+                  "korean": "외국인 등록증을 준비하다",
+                  "learnerEnglish": "prepare a residence card",
+                  "learnerTamil": "வெளிநாட்டவர் பதிவு அட்டையைத் தயாரித்தல்"
+                },
+                {
+                  "korean": "신청서를 작성하다",
+                  "learnerEnglish": "fill out an application form",
+                  "learnerTamil": "விண்ணப்பப் படிவத்தை நிரப்புதல்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/intention-matching.webp",
+                "alt": "The source matching exercise with the printed example and three unanswered pairs.",
+                "width": 1270,
+                "height": 581
+              },
+              "note": "Only the printed [보기] example is completed in the source; the three numbered matches are left unanswered."
+            }
+          ]
+        },
+        {
+          "id": "intention-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림 보고 대화 완성하기",
+            "sourceEnglish": "Picture Dialogue Practice",
+            "learnerTamil": "படத்தைப் பார்த்து உரையாடலை நிறைவு செய்தல்"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 282,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "intention-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து [எடுத்துக்காட்டு] போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "intention-mobile-banking",
+                  "prompt": {
+                    "korean": "가: 왜 그 앱을 다운로드했어요? 나: ____________________. (모바일 뱅킹을 신청하다)",
+                    "learnerEnglish": "A: Why did you download that app? B: ____________________. (apply for mobile banking)",
+                    "learnerTamil": "அ: அந்தச் செயலியை ஏன் பதிவிறக்கம் செய்தீர்கள்? ஆ: ____________________. (மொபைல் வங்கிச் சேவைக்கு விண்ணப்பித்தல்)"
+                  }
+                },
+                {
+                  "id": "intention-exchange-coins",
+                  "prompt": {
+                    "korean": "가: 어떻게 오셨어요? 나: ____________________. (동전을 지폐로 바꾸다)",
+                    "learnerEnglish": "A: What brings you here? B: ____________________. (exchange coins for bills)",
+                    "learnerTamil": "அ: எதற்காக வந்தீர்கள்? ஆ: ____________________. (நாணயங்களை நோட்டுகளாக மாற்றுதல்)"
+                  }
+                },
+                {
+                  "id": "intention-fill-out-form",
+                  "prompt": {
+                    "korean": "가: 왜 창구에 갔어요? 나: ____________________. (신청서를 작성하다)",
+                    "learnerEnglish": "A: Why did you go to the counter? B: ____________________. (fill out an application form)",
+                    "learnerTamil": "அ: ஏன் கவுண்டருக்குச் சென்றீர்கள்? ஆ: ____________________. (விண்ணப்பப் படிவத்தை நிரப்புதல்)"
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/intention-dialogues.webp",
+                "alt": "The source picture-dialogue exercise with its printed model and three unanswered prompts.",
+                "width": 1270,
+                "height": 729
+              },
+              "note": "The printed [보기] model is “통장을 만들려고 왔어요”; the three picture prompts remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 283,
+      "title": {
+        "korean": "대화 · 은행 업무",
+        "sourceEnglish": "CONVERSATION · Banking",
+        "learnerTamil": "உரையாடல் · வங்கிப் பணி"
+      },
+      "image": "/images/chapter-24/source-pages/page-283.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "account-opening-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "통장과 체크 카드 만들기",
+            "sourceEnglish": "Opening an account and getting a debit card",
+            "learnerTamil": "வங்கிப் புத்தகமும் டெபிட் கார்டும் பெறுதல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 283,
+            "verification": "verified"
+          },
+          "dialogue": [
+            {
+              "speaker": "닛찬",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "통장하고 체크 카드를 만들려고 왔는데요.",
+                  "sourceEnglish": "I’m here to open a bank account and get a debit card.",
+                  "learnerTamil": "வங்கிப் புத்தகமும் டெபிட் கார்டும் பெற வந்தேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "은행원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "신분증과 도장, 거주지 증명 서류를 가지고 오셨어요?",
+                  "sourceEnglish": "Did you bring your identification card, seal, and proof of residence?",
+                  "learnerTamil": "அடையாள அட்டை, முத்திரை, வசிப்பிடச் சான்று ஆவணம் ஆகியவற்றைக் கொண்டு வந்தீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "닛찬",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "네, 그런데 도장이 없는데요.",
+                  "sourceEnglish": "Yes, but I don’t have a seal.",
+                  "learnerTamil": "ஆம், ஆனால் என்னிடம் முத்திரை இல்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "은행원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "그럼 서명도 괜찮습니다. 먼저 이 서류를 작성해 주세요.",
+                  "sourceEnglish": "Then a signature is also fine. First, please fill out this document.",
+                  "learnerTamil": "அப்படியானால் கையொப்பமும் பரவாயில்லை. முதலில் இந்த ஆவணத்தை நிரப்புங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "닛찬",
+              "speakerEnglish": "Nitchanan",
+              "lines": [
+                {
+                  "korean": "그리고 모바일 뱅킹도 이용하고 싶은데 어떻게 해야 돼요?",
+                  "sourceEnglish": "Also, I’d like to use mobile banking. How can I do that?",
+                  "learnerTamil": "மேலும், மொபைல் வங்கிச் சேவையையும் பயன்படுத்த விரும்புகிறேன். அதை எப்படி செய்வது?"
+                }
+              ]
+            },
+            {
+              "speaker": "은행원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "휴대 전화에 은행 앱을 다운로드하면 이용할 수 있어요.",
+                  "sourceEnglish": "You can use it by downloading the bank app on your mobile phone.",
+                  "learnerTamil": "கைப்பேசியில் வங்கி செயலியைப் பதிவிறக்கம் செய்தால் அதைப் பயன்படுத்தலாம்."
+                }
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/conversation/account-opening-counter.webp",
+            "alt": "The source photograph of a bank employee assisting a customer with account-opening documents.",
+            "width": 554,
+            "height": 513
+          },
+          "activities": [
+            {
+              "id": "account-opening-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "account-opening-reason",
+                  "prompt": {
+                    "korean": "닛찬 씨는 왜 은행에 왔어요?",
+                    "sourceEnglish": "Why did Nitchanan come to the bank?",
+                    "learnerTamil": "நிட்சனன் ஏன் வங்கிக்கு வந்தார்?"
+                  }
+                },
+                {
+                  "id": "mobile-banking-how",
+                  "prompt": {
+                    "korean": "모바일 뱅킹은 어떻게 이용할 수 있어요?",
+                    "sourceEnglish": "How can mobile banking be used?",
+                    "learnerTamil": "மொபைல் வங்கிச் சேவையை எப்படிப் பயன்படுத்தலாம்?"
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/conversation/account-opening-counter.webp",
+                "alt": "Bank counter scene accompanying the two unanswered comprehension questions.",
+                "width": 554,
+                "height": 513
+              },
+              "note": "The source prints the questions but supplies no answer key."
+            }
+          ],
+          "audio": {
+            "track": 143,
+            "status": "unavailable",
+            "note": "Track 143 is printed on page 283; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "account-opening-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 283,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 체크 카드를 만들려고 왔는데요. 나: 통장이 있으세요? 가: 네, 지난주에 만들었어요. 나: 그럼 은행 창구로 가세요.",
+              "learnerEnglish": "A: I came to get a debit card. B: Do you have a bankbook? A: Yes, I made one last week. B: Then please go to the bank counter.",
+              "learnerTamil": "அ: டெபிட் கார்டு பெற வந்தேன். ஆ: வங்கிப் புத்தகம் இருக்கிறதா? அ: ஆம், கடந்த வாரம் திறந்தேன். ஆ: அப்படியானால் வங்கி கவுண்டருக்குச் செல்லுங்கள்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/practice/account-opening-speaking.webp",
+            "alt": "The source speaking-practice panel with two suggested banking scenarios and a completed model dialogue.",
+            "width": 1269,
+            "height": 446
+          }
+        },
+        {
+          "id": "final-consonant-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "홑받침 + 모음",
+            "sourceEnglish": "Final consonant followed by a vowel",
+            "learnerTamil": "இறுதி மெய் + உயிரெழுத்து"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 283,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "홑받침이 모음으로 시작된 조사나 어미, 접미사에 연결되는 경우에는, 제 음가대로 뒤 음절의 첫소리로 옮겨 발음한다.",
+              "sourceEnglish": "When a syllable with a final consonant is followed by a particle, ending, or suffix that starts with a vowel, the final consonant is pronounced as the initial sound of the following syllable.",
+              "learnerTamil": "இறுதி மெய்யுடன் முடியும் அசைக்குப் பிறகு உயிரெழுத்தில் தொடங்கும் உருபு, வினைமுடிவு அல்லது பின்னொட்டு வந்தால், அந்த இறுதி மெய் அதன் இயல்பான ஒலியுடன் அடுத்த அசையின் தொடக்கத்தில் உச்சரிக்கப்படுகிறது."
+            },
+            {
+              "korean": "(1) 옷이[오시] · 꽃을[꼬츨] · 낯이[나지] · 밭에[바테] · 앞에[아페]",
+              "learnerEnglish": "(1) 옷이 [오시] · 꽃을 [꼬츨] · 낯이 [나지] · 밭에 [바테] · 앞에 [아페]",
+              "learnerTamil": "(1) பாடப்புத்தகத்தில் காட்டப்பட்ட இணைந்த உச்சரிப்பு வடிவங்கள்."
+            },
+            {
+              "korean": "(2) 국이[구기] · 있어[이써] · 깎아[까까] · 꽂아[꼬자]",
+              "learnerEnglish": "(2) 국이 [구기] · 있어 [이써] · 깎아 [까까] · 꽂아 [꼬자]",
+              "learnerTamil": "(2) பாடப்புத்தகத்தில் காட்டப்பட்ட இணைந்த உச்சரிப்பு வடிவங்கள்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/practice/final-consonant-pronunciation.webp",
+            "alt": "The source pronunciation panel explaining liaison from a final consonant to a following vowel.",
+            "width": 1269,
+            "height": 460
+          },
+          "audio": {
+            "track": 144,
+            "status": "unavailable",
+            "note": "Track 144 is printed on page 283; no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 284,
+      "title": {
+        "korean": "어휘 2 · 은행 업무 관련 어휘",
+        "sourceEnglish": "VOCABULARY · Banking",
+        "learnerTamil": "சொற்களஞ்சியம் · வங்கிப் பணிகள்"
+      },
+      "image": "/images/chapter-24/source-pages/page-284.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "banking-and-atm-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "ATM과 은행 업무",
+            "sourceEnglish": "ATM and banking",
+            "learnerTamil": "ATM மற்றும் வங்கிப் பணிகள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 284,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch24-v023",
+            "ch24-v024",
+            "ch24-v025",
+            "ch24-v026",
+            "ch24-v027",
+            "ch24-v028",
+            "ch24-v029",
+            "ch24-v030",
+            "ch24-v031",
+            "ch24-v032",
+            "ch24-v033",
+            "ch24-v034",
+            "ch24-v035",
+            "ch24-v036",
+            "ch24-v037",
+            "ch24-v038",
+            "ch24-v039",
+            "ch24-v040"
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/vocabulary/atm-operations.webp",
+            "alt": "The printed ATM diagram labels deposits, balance inquiry, withdrawals, transfers, bank transfers, and bankbook updates; nearby illustrations show currency exchange and exchange-rate changes.",
+            "width": 1310,
+            "height": 1148
+          }
+        },
+        {
+          "id": "atm-word-completion",
+          "kind": "activity",
+          "title": {
+            "korean": "ATM 어휘 연습",
+            "sourceEnglish": "ATM Vocabulary Practice",
+            "learnerTamil": "ATM சொல் பயிற்சி"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 284,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "atm-operations-fill-in",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "பொருத்தமானவற்றைத் தேர்ந்தெடுத்து [எடுத்துக்காட்டு] போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "atm-actions",
+                  "prompt": {
+                    "korean": "오늘 점심시간에 은행에 갔습니다. 사람이 많아서 [보기] 현금 인출기에서 돈을 찾았습니다.\n돈을 찾을 때에는 (1) __________ 버튼을 누르고, 돈을 넣을 때에는 (2) __________ 버튼을 누릅니다. 그리고 통장의 거래 내역을 확인하고 싶으면 (3) __________ 버튼을 누르고 통장을 넣어야 합니다.",
+                    "learnerEnglish": "I went to the bank at lunchtime today. It was crowded, so I withdrew money from an ATM. To take out money, press the (1) __________ button; to put money in, press the (2) __________ button. To check the bankbook transaction history, insert the bankbook and press the (3) __________ button.",
+                    "learnerTamil": "இன்று மதிய உணவு நேரத்தில் வங்கிக்குச் சென்றேன். கூட்டமாக இருந்ததால் [எடுத்துக்காட்டு] பண எடுப்பானில் பணம் எடுத்தேன். பணம் எடுக்க (1) __________ பொத்தானையும், பணம் செலுத்த (2) __________ பொத்தானையும் அழுத்துங்கள். வங்கிப் புத்தகத்தின் பரிவர்த்தனை வரலாற்றைப் பார்க்க விரும்பினால், புத்தகத்தைச் செலுத்தி (3) __________ பொத்தானை அழுத்த வேண்டும்."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "입금",
+                  "learnerEnglish": "deposit",
+                  "learnerTamil": "பணம் வைப்பு"
+                },
+                {
+                  "korean": "출금",
+                  "learnerEnglish": "withdrawal",
+                  "learnerTamil": "பணம் எடுத்தல்"
+                },
+                {
+                  "korean": "통장 정리",
+                  "learnerEnglish": "bankbook update",
+                  "learnerTamil": "வங்கிப் புத்தகப் பதிவு புதுப்பித்தல்"
+                },
+                {
+                  "korean": "현금 인출기",
+                  "learnerEnglish": "ATM",
+                  "learnerTamil": "பண எடுப்பான்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/atm-operations-fill-in.webp",
+                "alt": "The printed page 284 ATM word-choice exercise with its example and three unanswered blanks.",
+                "width": 1324,
+                "height": 581
+              },
+              "note": "The example is printed in the source; the three numbered blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 285,
+      "title": {
+        "korean": "문법 2 · -(으)면 되다",
+        "sourceEnglish": "GRAMMAR · -(으)면 되다",
+        "learnerTamil": "இலக்கணம் · -(으)면 되다"
+      },
+      "image": "/images/chapter-24/source-pages/page-285.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "sufficiency-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)면 되다",
+            "sourceEnglish": "Expressing sufficiency",
+            "learnerTamil": "போதுமான செயலைக் குறித்தல்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 285,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)면 되다’는 동사, 형용사에 붙어 어떤 행위가 이루어지거나 어떤 상태가 갖추어지기만 하면 문제가 없음을 나타낸다.",
+              "sourceEnglish": "“-(으)면 되다” is attached to verbs or adjectives to show that it is sufficient if a certain action is completed or a certain state is achieved.",
+              "learnerTamil": "ஒரு செயல் நடந்தாலோ ஒரு நிலை ஏற்பட்டாலோ போதும் என்பதைக் குறிக்க “-(으)면 되다” வினைச்சொல் அல்லது பெயரடையுடன் சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "받침 ○: -으면 되다 · 읽다 → 읽으면 되다",
+              "learnerEnglish": "With a final consonant: -으면 되다 · 읽다 → 읽으면 되다",
+              "learnerTamil": "இறுதி மெய் இருந்தால் -으면 되다 சேர்க்கவும்."
+            },
+            {
+              "korean": "받침 ×, 받침 ㄹ: -면 되다 · 오다 → 오면 되다 · 만들다 → 만들면 되다",
+              "learnerEnglish": "With no final consonant or final ㄹ: -면 되다 · 오다 → 오면 되다 · 만들다 → 만들면 되다",
+              "learnerTamil": "இறுதி மெய் இல்லாத அல்லது ㄹ-இல் முடியும் அடிவேருக்கு -면 되다 சேர்க்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "국이 싱거우면 소금을 넣으면 돼요.",
+              "learnerEnglish": "If the soup is bland, just add salt.",
+              "learnerTamil": "சூப் உப்பில்லாமல் இருந்தால் உப்பு சேர்த்தால் போதும்."
+            },
+            {
+              "korean": "자야 씨를 만나고 싶으면 사무실로 가면 돼요.",
+              "learnerEnglish": "If you want to meet Jaya, you can go to the office.",
+              "learnerTamil": "ஜயாவைச் சந்திக்க விரும்பினால் அலுவலகத்திற்குச் சென்றால் போதும்."
+            },
+            {
+              "korean": "체크 카드가 없으면 만들면 돼요.",
+              "learnerEnglish": "If you do not have a debit card, you can get one.",
+              "learnerTamil": "டெபிட் கார்டு இல்லையெனில் ஒன்றைச் செய்தால் போதும்."
+            }
+          ]
+        },
+        {
+          "id": "sufficiency-sentence-completion",
+          "kind": "activity",
+          "title": {
+            "korean": "문장 완성하기",
+            "sourceEnglish": "Sentence Completion",
+            "learnerTamil": "வாக்கிய நிறைவு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 285,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "sufficiency-options",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "பொருத்தமானவற்றைத் தேர்ந்தெடுத்து [எடுத்துக்காட்டு] போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sufficiency-day-off",
+                  "prompt": {
+                    "korean": "휴일에도 돈을 찾고 싶으면 ____________________.",
+                    "learnerEnglish": "If you want to withdraw money even on a holiday, ____________________.",
+                    "learnerTamil": "விடுமுறை நாளிலும் பணம் எடுக்க விரும்பினால், ____________________."
+                  }
+                },
+                {
+                  "id": "sufficiency-residence-card",
+                  "prompt": {
+                    "korean": "외국인 등록증이 없으면 ____________________.",
+                    "learnerEnglish": "If you do not have a residence card, ____________________.",
+                    "learnerTamil": "வெளிநாட்டவர் பதிவு அட்டை இல்லையெனில், ____________________."
+                  }
+                },
+                {
+                  "id": "sufficiency-currency",
+                  "prompt": {
+                    "korean": "환전을 하고 싶으면 ____________________.",
+                    "learnerEnglish": "If you want to exchange currency, ____________________.",
+                    "learnerTamil": "நாணயத்தை மாற்ற விரும்பினால், ____________________."
+                  }
+                }
+              ],
+              "promptItems": [
+                {
+                  "korean": "은행에 가다",
+                  "learnerEnglish": "go to the bank",
+                  "learnerTamil": "வங்கிக்குச் செல்லுதல்"
+                },
+                {
+                  "korean": "메시지를 보내다",
+                  "learnerEnglish": "send a message",
+                  "learnerTamil": "செய்தி அனுப்புதல்"
+                },
+                {
+                  "korean": "여권을 보여 주다",
+                  "learnerEnglish": "show a passport",
+                  "learnerTamil": "கடவுச்சீட்டைக் காட்டுதல்"
+                },
+                {
+                  "korean": "체크 카드를 만들다",
+                  "learnerEnglish": "get a debit card",
+                  "learnerTamil": "டெபிட் கார்டு பெறுதல்"
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/sufficiency-sentences.webp",
+                "alt": "The printed page 285 word bank and three unanswered sufficiency-grammar blanks.",
+                "width": 1270,
+                "height": 446
+              },
+              "note": "The source example “전화를 안 받으면 메시지를 보내면 돼요.” is reproduced in the image; numbered items remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "sufficiency-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림 보고 대화 완성하기",
+            "sourceEnglish": "Picture Dialogue Practice",
+            "learnerTamil": "படத்தைப் பார்த்து உரையாடலை நிறைவு செய்தல்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 285,
+            "verification": "verified"
+          },
+          "activities": [
+            {
+              "id": "sufficiency-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து [எடுத்துக்காட்டு] போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "sufficiency-no-seal",
+                  "prompt": {
+                    "korean": "가: 도장이 없어요. 나: 그럼 ____________________. (서명을 하다)",
+                    "learnerEnglish": "A: I do not have a seal. B: Then ____________________. (sign)",
+                    "learnerTamil": "அ: என்னிடம் முத்திரை இல்லை. ஆ: அப்படியானால் ____________________. (கையொப்பமிடுதல்)"
+                  }
+                },
+                {
+                  "id": "sufficiency-learn-guitar",
+                  "prompt": {
+                    "korean": "가: 기타를 배우고 싶어요. 나: 그럼 ____________________. (동호회에 가입하다)",
+                    "learnerEnglish": "A: I want to learn guitar. B: Then ____________________. (join a club)",
+                    "learnerTamil": "அ: கிட்டார் கற்க விரும்புகிறேன். ஆ: அப்படியானால் ____________________. (குழுவில் சேருதல்)"
+                  }
+                },
+                {
+                  "id": "sufficiency-cash-withdrawal",
+                  "prompt": {
+                    "korean": "가: 돈을 찾고 싶은데 은행에 가야 돼요? 나: 아니요, ____________________. (현금 인출기를 이용하다)",
+                    "learnerEnglish": "A: I want to withdraw money. Do I have to go to the bank? B: No, ____________________. (use an ATM)",
+                    "learnerTamil": "அ: பணம் எடுக்க வங்கிக்குச் செல்ல வேண்டுமா? ஆ: இல்லை, ____________________. (பண எடுப்பானைப் பயன்படுத்துதல்)"
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/practice/sufficiency-dialogues.webp",
+                "alt": "The printed page 285 picture-dialogue practice with a completed model and three unanswered prompts.",
+                "width": 1270,
+                "height": 824
+              },
+              "note": "The model answer on the page is “8시 30분까지 오면 돼요”; all three numbered prompts remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 286,
+      "title": {
+        "korean": "대화 · 환전",
+        "sourceEnglish": "CONVERSATION · Currency Exchange",
+        "learnerTamil": "உரையாடல் · நாணய மாற்றம்"
+      },
+      "image": "/images/chapter-24/source-pages/page-286.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "currency-exchange-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "환전하기",
+            "sourceEnglish": "Exchanging currency",
+            "learnerTamil": "நாணயத்தை மாற்றுதல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 286,
+            "verification": "verified"
+          },
+          "dialogue": [
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "어서 오세요. 뭘 도와드릴까요?",
+                  "sourceEnglish": "Welcome! How can I help you?",
+                  "learnerTamil": "வரவேற்கிறோம்! உங்களுக்கு எப்படி உதவலாம்?"
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "달러를 한국 돈으로 바꾸고 싶어요. 오늘 환율이 어떻게 돼요?",
+                  "sourceEnglish": "I’d like to exchange dollars for Korean won. What’s the exchange rate today?",
+                  "learnerTamil": "டாலரை கொரியப் பணமாக மாற்ற விரும்புகிறேன். இன்றைய மாற்று விகிதம் என்ன?"
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "1달러에 1,350원입니다. 요즘 환율이 조금 올랐습니다.",
+                  "sourceEnglish": "It’s 1,350 won per dollar. The rate has gone up a bit recently.",
+                  "learnerTamil": "ஒரு டாலருக்கு 1,350 வோன். சமீபத்தில் மாற்று விகிதம் சற்றே உயர்ந்துள்ளது."
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "그럼 500달러를 바꿔 주세요. 신분증도 필요하지요?",
+                  "sourceEnglish": "Then please exchange 500 dollars for me. You need my identification card as well, right?",
+                  "learnerTamil": "அப்படியானால் 500 டாலர்களை மாற்றித் தாருங்கள். அடையாள அட்டையும் தேவையல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "직원",
+              "speakerEnglish": "Bank employee",
+              "lines": [
+                {
+                  "korean": "네, 신분증하고 달러를 같이 주시면 됩니다.",
+                  "sourceEnglish": "Yes, please give me your identification card and the dollars together.",
+                  "learnerTamil": "ஆம், அடையாள அட்டையையும் டாலர்களையும் சேர்த்துக் கொடுத்தால் போதும்."
+                }
+              ]
+            },
+            {
+              "speaker": "프엉",
+              "speakerEnglish": "Phuong",
+              "lines": [
+                {
+                  "korean": "여기 신분증과 500달러 있습니다.",
+                  "sourceEnglish": "Here’s my identification card and the 500 dollars.",
+                  "learnerTamil": "இதோ அடையாள அட்டையும் 500 டாலர்களும்."
+                }
+              ]
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/conversation/exchanging-currency.webp",
+            "alt": "The source photograph illustrating the exchange of Korean won and US dollars.",
+            "width": 560,
+            "height": 489
+          },
+          "activities": [
+            {
+              "id": "currency-exchange-answer-me",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대답해 봐요!",
+                "sourceEnglish": "Answer me!",
+                "learnerTamil": "பதிலளித்துப் பாருங்கள்!"
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "currency-required-items",
+                  "prompt": {
+                    "korean": "환전할 때 뭐가 필요해요?",
+                    "sourceEnglish": "What is needed when exchanging currency?",
+                    "learnerTamil": "நாணயத்தை மாற்றும்போது என்ன தேவை?"
+                  }
+                },
+                {
+                  "id": "current-exchange-rate",
+                  "prompt": {
+                    "korean": "요즘 환율이 어때요?",
+                    "sourceEnglish": "How is the exchange rate these days?",
+                    "learnerTamil": "சமீபத்தில் மாற்று விகிதம் எப்படி உள்ளது?"
+                  }
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/conversation/currency-exchange-dialogue.webp",
+                "alt": "The full printed currency-exchange conversation panel and its two unanswered comprehension questions from page 286.",
+                "width": 1283,
+                "height": 1094
+              },
+              "note": "The source prints the questions but supplies no answer key."
+            }
+          ],
+          "audio": {
+            "track": 145,
+            "status": "unavailable",
+            "note": "Track 145 is printed on page 286; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "currency-exchange-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பாருங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 286,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "• 환전을 하다, 신분증\n• 예금하다, 통장",
+              "learnerEnglish": "• exchange currency, identification card\n• deposit money, bankbook",
+              "learnerTamil": "• நாணயத்தை மாற்றுதல், அடையாள அட்டை\n• பணம் வைப்புச் செய்தல், வங்கிப் புத்தகம்"
+            },
+            {
+              "korean": "가: 어서 오세요. 뭘 도와드릴까요? 나: 환전을 하려고 왔는데요. 가: 현금과 신분증을 주시면 돼요.",
+              "learnerEnglish": "A: Welcome! How can I help you? B: I came to exchange currency. A: You can give me the cash and your identification card.",
+              "learnerTamil": "அ: வரவேற்கிறோம்! எப்படி உதவலாம்? ஆ: நாணயத்தை மாற்ற வந்தேன். அ: பணத்தையும் அடையாள அட்டையையும் கொடுத்தால் போதும்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/practice/currency-exchange-speaking.webp",
+            "alt": "The printed speaking prompt and completed currency-exchange model dialogue.",
+            "width": 1283,
+            "height": 473
+          }
+        },
+        {
+          "id": "useful-expression-can-i-sit",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "여기 앉아도 돼요?",
+            "sourceEnglish": "Can I sit here?",
+            "learnerTamil": "நான் இங்கே உட்காரலாமா?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 286,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "가: 실례합니다. 여기 앉아도 돼요?",
+              "sourceEnglish": "A: Excuse me. Can I sit here?",
+              "learnerTamil": "அ: மன்னிக்கவும். நான் இங்கே உட்காரலாமா?"
+            },
+            {
+              "korean": "나: 네, 앉으세요.",
+              "sourceEnglish": "B: Yes, please sit.",
+              "learnerTamil": "ஆ: ஆம், உட்காருங்கள்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/practice/asking-to-sit.webp",
+            "alt": "The printed useful-expression box for asking permission to sit here.",
+            "width": 1283,
+            "height": 338
+          },
+          "audio": {
+            "track": 146,
+            "status": "unavailable",
+            "note": "Track 146 is printed on page 286; no playable recording was supplied."
+          }
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 287,
+      "title": {
+        "korean": "문화와 정보 · 한국의 은행",
+        "sourceEnglish": "CULTURE & INFORMATION · Banks in Korea",
+        "learnerTamil": "கலாசாரமும் தகவலும் · கொரியாவில் உள்ள வங்கிகள்"
+      },
+      "image": "/images/chapter-24/source-pages/page-287.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "banks-and-bank-accounts-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 은행",
+            "sourceEnglish": "Banks in Korea",
+            "learnerTamil": "கொரியாவில் உள்ள வங்கிகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 287,
+            "verification": "verified",
+            "note": "Bank hours, account-opening requirements, services, and descriptions are transcribed from the textbook and are not independently verified as current financial guidance."
+          },
+          "paragraphs": [
+            {
+              "korean": "한국에서 생활할 때 필요한 것 중의 하나는 은행 계좌를 개설하는 것입니다. 계좌가 있어야 예금, 송금, 외환 거래 등 다양한 금융 서비스를 이용할 수 있습니다. 회사에서 받는 임금도 보통 개인 계좌로 이체되기 때문에 한국에서 생활하기 위해서는 은행 계좌가 꼭 있어야 합니다.",
+              "sourceEnglish": "One of the necessities for living in Korea is opening a bank account. You need an account to use various financial services, such as making deposits, sending money, and exchanging currencies. Wages from a company are usually transferred to a personal account, so a bank account is essential for living in Korea.",
+              "learnerTamil": "கொரியாவில் வாழ்வதற்குத் தேவையானவற்றில் ஒன்று வங்கிக் கணக்கைத் திறப்பதாகும். கணக்கு இருந்தால்தான் வைப்பு, பணம் அனுப்புதல், அந்நியச் செலாவணி போன்ற பல்வேறு நிதிச் சேவைகளைப் பயன்படுத்தலாம். நிறுவனத்திலிருந்து கிடைக்கும் ஊதியமும் பொதுவாக தனிப்பட்ட கணக்குக்கு மாற்றப்படுவதால், கொரியாவில் வாழ வங்கிக் கணக்கு அவசியம்."
+            },
+            {
+              "korean": "계좌를 개설할 때는 여권, 외국인 등록증과 함께 임대 계약서나 공과금 청구서와 같이 한국 내 거주지를 증명할 수 있는 서류가 필요합니다. 그리고 은행마다 외국인 고객을 위한 서비스가 다르기 때문에 해당 은행의 웹사이트나 고객센터를 통해 구체적인 사항을 확인한 후 가장 적합한 은행을 선택하는 것이 좋습니다.",
+              "sourceEnglish": "When opening an account, you need your passport, residence card, and a proof of address in Korea like a lease contract or utility bill. The services available to foreign customers vary by bank, so it’s a good idea to check specific details on the bank’s website or customer service center to choose the most suitable bank.",
+              "learnerTamil": "கணக்கைத் திறக்கும்போது கடவுச்சீட்டு, வெளிநாட்டவர் பதிவு அட்டை, மேலும் வாடகை ஒப்பந்தம் அல்லது பயன்பாட்டுக் கட்டண ரசீது போன்ற கொரியாவில் வசிப்பிடத்தை நிரூபிக்கும் ஆவணம் தேவை. வெளிநாட்டு வாடிக்கையாளர்களுக்கான சேவைகள் வங்கிக்கு வங்கி மாறுபடும்; எனவே பொருத்தமான வங்கியைத் தேர்வுசெய்யும் முன் அதன் இணையதளம் அல்லது வாடிக்கையாளர் சேவை மையத்தில் விவரங்களைச் சரிபார்ப்பது நல்லது."
+            },
+            {
+              "korean": "한국의 은행은 보통 평일 오전 9시부터 오후 4시까지 영업을 하고, 공휴일이나 주말에는 문을 열지 않습니다. 그래서 바쁜 직장인들은 은행을 직접 방문하기보다 가까운 곳에 있는 ATM을 이용하거나 인터넷이나 스마트폰을 이용하여 은행 일을 보는 경우가 많습니다.",
+              "sourceEnglish": "Most banks in Korea operate from 9:00 AM to 4:00 PM on weekdays and are closed on weekends and public holidays. Therefore, busy workers often use nearby ATMs or handle their banking needs via the internet or on their smartphone rather than visiting the bank in person.",
+              "learnerTamil": "கொரிய வங்கிகள் பொதுவாக வாரநாட்களில் காலை 9 மணி முதல் மாலை 4 மணி வரை செயல்படும்; பொது விடுமுறை மற்றும் வார இறுதிகளில் திறக்கப்படாது. எனவே பிஸியான ஊழியர்கள் நேரில் செல்வதற்குப் பதிலாக அருகிலுள்ள ATM-ஐப் பயன்படுத்தவோ இணையம் அல்லது கைப்பேசி வழியாக வங்கிப் பணிகளைச் செய்யவோ செய்கிறார்கள்."
+            },
+            {
+              "korean": "최근에는 영업점 없이 인터넷이나 모바일 앱을 통해 은행 업무를 처리하는 인터넷전문은행도 생겼습니다. 다양한 금융 서비스를 편리하게 이용할 수 있어 인터넷전문은행 고객이 점차 늘고 있습니다.",
+              "sourceEnglish": "Recently, internet-only banks without physical branches have emerged, allowing customers to handle banking tasks through the internet or mobile apps. The convenience of using various financial services has led to a growing number of customers using internet-only banks.",
+              "learnerTamil": "சமீபத்தில் கிளைகள் இல்லாமல் இணையம் அல்லது மொபைல் செயலி வழியாக வங்கிப் பணிகளைச் செய்யும் இணைய-மட்டும் வங்கிகளும் உருவாகியுள்ளன. பல்வேறு நிதிச் சேவைகளை வசதியாகப் பயன்படுத்த முடிவதால், அத்தகைய வங்கிகளின் வாடிக்கையாளர்கள் படிப்படியாக அதிகரித்து வருகின்றனர்."
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/culture/bank-branches.webp",
+            "alt": "The page 287 illustration of customers receiving service at bank counters.",
+            "width": 500,
+            "height": 203
+          }
+        },
+        {
+          "id": "banks-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "Self-assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 287,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the supplied page."
+          },
+          "selfAssessmentIds": [
+            "state-purpose-of-bank-visit",
+            "use-basic-banking-expressions",
+            "express-purpose-or-intention"
+          ],
+          "paragraphs": [
+            {
+              "korean": "은행을 방문한 목적에 대해 말할 수 있다.",
+              "sourceEnglish": "I can state the purpose of my bank visit.",
+              "learnerTamil": "வங்கிக்கு வந்ததன் நோக்கத்தைக் கூற முடியும்."
+            },
+            {
+              "korean": "은행 이용에 필요한 기본적인 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use basic expressions needed for banking.",
+              "learnerTamil": "வங்கிச் சேவைக்குத் தேவையான அடிப்படைச் சொற்றொடர்களைப் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "어떤 행위에 대한 목적이나 의도를 표현할 수 있다.",
+              "sourceEnglish": "I can express the purpose or intention of an action.",
+              "learnerTamil": "ஒரு செயலின் நோக்கம் அல்லது எண்ணத்தை வெளிப்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 288,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-24/source-pages/page-288.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기 문제",
+            "sourceEnglish": "Reading Questions",
+            "learnerTamil": "வாசிப்பு வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 288,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 문항을 읽고 알맞은 답을 고르십시오.",
+              "learnerEnglish": "Read each question and choose the appropriate answer.",
+              "learnerTamil": "ஒவ்வொரு வினாவையும் வாசித்து பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오. [4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "[Questions 2–3] Choose the best word for the blank. [Questions 4–5] Read the passage and choose the matching statement.",
+              "learnerTamil": "[2–3] காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும். [4–5] உரையை வாசித்து பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "읽기 문제를 풀어 보세요.",
+                "learnerEnglish": "Try the reading questions.",
+                "learnerTamil": "வாசிப்பு வினாக்களை முயற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-bank-related-word",
+                  "prompt": {
+                    "korean": "1. 다음 단어와 관계있는 것은 무엇입니까?",
+                    "learnerEnglish": "1. Which word is related to the following word?",
+                    "learnerTamil": "1. பின்வரும் சொல்லுடன் தொடர்புடையது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "r1-1",
+                      "text": {
+                        "korean": "소포",
+                        "learnerEnglish": "parcel",
+                        "learnerTamil": "பார்சல்"
+                      }
+                    },
+                    {
+                      "id": "r1-2",
+                      "text": {
+                        "korean": "통장",
+                        "learnerEnglish": "bankbook",
+                        "learnerTamil": "வங்கிப் புத்தகம்"
+                      }
+                    },
+                    {
+                      "id": "r1-3",
+                      "text": {
+                        "korean": "메뉴판",
+                        "learnerEnglish": "menu",
+                        "learnerTamil": "உணவுப் பட்டியல்"
+                      }
+                    },
+                    {
+                      "id": "r1-4",
+                      "text": {
+                        "korean": "처방전",
+                        "learnerEnglish": "prescription",
+                        "learnerTamil": "மருந்துச் சீட்டு"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "은행",
+                      "learnerEnglish": "bank",
+                      "learnerTamil": "வங்கி"
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-atm",
+                  "prompt": {
+                    "korean": "2. [2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "2. [Questions 2–3] Choose the most appropriate word for the blank.",
+                    "learnerTamil": "2. [2–3] காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r2-1",
+                      "text": {
+                        "korean": "계산기",
+                        "learnerEnglish": "calculator",
+                        "learnerTamil": "கணிப்பான்"
+                      }
+                    },
+                    {
+                      "id": "r2-2",
+                      "text": {
+                        "korean": "세탁기",
+                        "learnerEnglish": "washing machine",
+                        "learnerTamil": "துணி துவைக்கும் இயந்திரம்"
+                      }
+                    },
+                    {
+                      "id": "r2-3",
+                      "text": {
+                        "korean": "휴대 전화",
+                        "learnerEnglish": "mobile phone",
+                        "learnerTamil": "கைப்பேசி"
+                      }
+                    },
+                    {
+                      "id": "r2-4",
+                      "text": {
+                        "korean": "현금 인출기",
+                        "learnerEnglish": "ATM",
+                        "learnerTamil": "பண எடுப்பான்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "저는 돈을 찾거나 보낼 때 __________을/를 이용합니다. 카드를 넣고 버튼만 누르면 되니까 편리합니다.",
+                      "learnerEnglish": "When I withdraw or send money, I use __________. It is convenient because I only have to insert a card and press a button.",
+                      "learnerTamil": "பணம் எடுக்கவோ அனுப்பவோ நான் __________ பயன்படுத்துகிறேன். அட்டையைச் செலுத்தி பொத்தானை அழுத்தினால் போதும் என்பதால் வசதியாக உள்ளது."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-currency-exchange",
+                  "prompt": {
+                    "korean": "3. [2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "3. [Questions 2–3] Choose the most appropriate word for the blank.",
+                    "learnerTamil": "3. [2–3] காலியிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r3-1",
+                      "text": {
+                        "korean": "송금",
+                        "learnerEnglish": "money transfer",
+                        "learnerTamil": "பணம் அனுப்புதல்"
+                      }
+                    },
+                    {
+                      "id": "r3-2",
+                      "text": {
+                        "korean": "입금",
+                        "learnerEnglish": "deposit",
+                        "learnerTamil": "பணம் வைப்பு"
+                      }
+                    },
+                    {
+                      "id": "r3-3",
+                      "text": {
+                        "korean": "환전",
+                        "learnerEnglish": "currency exchange",
+                        "learnerTamil": "நாணய மாற்றம்"
+                      }
+                    },
+                    {
+                      "id": "r3-4",
+                      "text": {
+                        "korean": "예금",
+                        "learnerEnglish": "bank deposit",
+                        "learnerTamil": "வங்கி வைப்பு"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "고향에서 바꿔 온 한국 돈을 다 썼습니다. 월급날까지 10일이나 남아서 우리 나라 돈을 한국 돈으로 __________을 하려고 합니다.",
+                      "learnerEnglish": "I have spent all the Korean money I exchanged back home. There are still ten days until payday, so I plan to exchange my country’s money for Korean won.",
+                      "learnerTamil": "சொந்த ஊரில் மாற்றி கொண்டுவந்த கொரியப் பணம் முழுவதையும் செலவழித்துவிட்டேன். சம்பள நாள் வர இன்னும் பத்து நாட்கள் இருப்பதால், என் நாட்டுப் பணத்தை கொரியப் பணமாக __________ செய்ய நினைக்கிறேன்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-bankbook-content",
+                  "prompt": {
+                    "korean": "4. [4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "4. [Questions 4–5] Read the following and choose the statement that matches it.",
+                    "learnerTamil": "4. [4–5] பின்வருவதை வாசித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r4-1",
+                      "text": {
+                        "korean": "예금주는 민민아웅입니다.",
+                        "learnerEnglish": "The account holder is Min Min Aung.",
+                        "learnerTamil": "கணக்கு உரிமையாளர் மின் மின் ஆங்."
+                      }
+                    },
+                    {
+                      "id": "r4-2",
+                      "text": {
+                        "korean": "이 사람은 통장에 서명을 했습니다.",
+                        "learnerEnglish": "This person signed the bankbook.",
+                        "learnerTamil": "இந்த நபர் வங்கிப் புத்தகத்தில் கையொப்பமிட்டுள்ளார்."
+                      }
+                    },
+                    {
+                      "id": "r4-3",
+                      "text": {
+                        "korean": "이 사람은 돈을 한 번도 찾지 않았습니다.",
+                        "learnerEnglish": "This person has never withdrawn money.",
+                        "learnerTamil": "இந்த நபர் ஒருபோதும் பணம் எடுத்ததில்லை."
+                      }
+                    },
+                    {
+                      "id": "r4-4",
+                      "text": {
+                        "korean": "이 사람의 연락처는 067-1236-4185입니다.",
+                        "learnerEnglish": "This person’s contact number is 067-1236-4185.",
+                        "learnerTamil": "இந்த நபரின் தொடர்பு எண் 067-1236-4185."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국 은행 · 예금주 민민아웅 님 · 계좌번호: 067-1236-4185 · 도장(서명)",
+                      "learnerEnglish": "Korea Bank · Account holder: Min Min Aung · Account number: 067-1236-4185 · Seal (signature)",
+                      "learnerTamil": "கொரியா வங்கி · கணக்கு உரிமையாளர்: மின் மின் ஆங் · கணக்கு எண்: 067-1236-4185 · முத்திரை (கையொப்பம்)"
+                    },
+                    {
+                      "korean": "거래 내역: 20250818 · 20250926 · 20251130; 찾으신 금액: CD 50,000; 맡기신 금액: 자야 100,000, 흥혜인 2,000,000; 남은 금액: 1,100,000 · 1,050,000 · 3,050,000",
+                      "learnerEnglish": "Transaction dates and amounts as shown in the printed bankbook.",
+                      "learnerTamil": "அச்சிடப்பட்ட வங்கிப் புத்தகத்தில் காட்டப்பட்ட பரிவர்த்தனைத் தேதிகளும் தொகைகளும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-banks-in-korea",
+                  "prompt": {
+                    "korean": "5. [4~5] 다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "5. [Questions 4–5] Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "5. [4–5] உரையை வாசித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "r5-1",
+                      "text": {
+                        "korean": "인터넷전문은행의 영업점이 많아지고 있습니다.",
+                        "learnerEnglish": "The number of branches of internet-only banks is increasing.",
+                        "learnerTamil": "இணைய-மட்டும் வங்கிகளின் கிளைகள் அதிகரித்து வருகின்றன."
+                      }
+                    },
+                    {
+                      "id": "r5-2",
+                      "text": {
+                        "korean": "주말에 은행 업무를 보려면 4시까지 가야 합니다.",
+                        "learnerEnglish": "To do banking on the weekend, you must go by 4 o’clock.",
+                        "learnerTamil": "வார இறுதியில் வங்கிப் பணி செய்ய 4 மணிக்குள் செல்ல வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "r5-3",
+                      "text": {
+                        "korean": "인터넷전문은행을 이용하는 사람은 별로 없습니다.",
+                        "learnerEnglish": "Very few people use internet-only banks.",
+                        "learnerTamil": "இணைய-மட்டும் வங்கிகளைப் பயன்படுத்துபவர்கள் மிகக் குறைவு."
+                      }
+                    },
+                    {
+                      "id": "r5-4",
+                      "text": {
+                        "korean": "스마트폰으로 은행 업무를 보는 직장인이 많습니다.",
+                        "learnerEnglish": "Many workers do banking on their smartphones.",
+                        "learnerTamil": "பல ஊழியர்கள் கைப்பேசியில் வங்கிப் பணிகளைச் செய்கிறார்கள்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국의 은행은 평일에는 오전 9시부터 오후 4시까지 영업하지만, 공휴일이나 주말에는 문을 열지 않습니다. 그래서 직장인들은 ATM이나 스마트폰을 이용해서 은행 업무를 보는 경우가 많습니다. 최근에는 영업점이 없이 인터넷이나 모바일 앱을 통해 은행 업무를 처리하는 인터넷전문은행도 생겨서 이를 이용하는 고객이 많아지고 있습니다.",
+                      "learnerEnglish": "Banks in Korea are open from 9:00 AM to 4:00 PM on weekdays, but they are closed on public holidays and weekends. Therefore, many workers use ATMs or smartphones for banking. Recently, internet-only banks without branches have also appeared, and more customers are using them.",
+                      "learnerTamil": "கொரிய வங்கிகள் வாரநாட்களில் காலை 9 மணி முதல் மாலை 4 மணி வரை திறந்திருக்கும்; பொது விடுமுறை அல்லது வார இறுதிகளில் திறக்கப்படாது. எனவே ஊழியர்கள் ATM அல்லது கைப்பேசியைப் பயன்படுத்தி வங்கிப் பணிகளைச் செய்கிறார்கள். சமீபத்தில் கிளைகள் இல்லாமல் இணையம் அல்லது மொபைல் செயலி வழியாகச் செயல்படும் இணைய-மட்டும் வங்கிகளும் உருவாகியுள்ளன; அவற்றைப் பயன்படுத்தும் வாடிக்கையாளர்கள் அதிகரிக்கின்றனர்."
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/reading/eps-topik-reading-questions.webp",
+                "alt": "The full set of five printed EPS-TOPIK reading questions and options from page 288.",
+                "width": 1310,
+                "height": 1904
+              },
+              "note": "The supplied textbook pages contain no answer key; none of the five questions has a marked choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 289,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-24/source-pages/page-289.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기 문제",
+            "sourceEnglish": "Listening Questions",
+            "learnerTamil": "கேட்டல் வினாக்கள்"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 289,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[4~5] 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[Questions 4–5] Listen and choose the most appropriate response.",
+              "learnerTamil": "[4–5] கேட்டு, அதற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "듣기 문제를 풀어 보세요.",
+                "learnerEnglish": "Try the listening questions.",
+                "learnerTamil": "கேட்டல் வினாக்களை முயற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-picture-choice",
+                  "prompt": {
+                    "korean": "1. 다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "1. Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "1. கேட்டு, கேட்டதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "l1-1",
+                      "text": {
+                        "korean": "① 그림 1",
+                        "learnerEnglish": "Picture 1",
+                        "learnerTamil": "படம் 1"
+                      }
+                    },
+                    {
+                      "id": "l1-2",
+                      "text": {
+                        "korean": "② 그림 2",
+                        "learnerEnglish": "Picture 2",
+                        "learnerTamil": "படம் 2"
+                      }
+                    },
+                    {
+                      "id": "l1-3",
+                      "text": {
+                        "korean": "③ 그림 3",
+                        "learnerEnglish": "Picture 3",
+                        "learnerTamil": "படம் 3"
+                      }
+                    },
+                    {
+                      "id": "l1-4",
+                      "text": {
+                        "korean": "④ 그림 4",
+                        "learnerEnglish": "Picture 4",
+                        "learnerTamil": "படம் 4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-visit-purpose",
+                  "prompt": {
+                    "korean": "2. 남자는 왜 여기에 왔습니까?",
+                    "learnerEnglish": "2. Why did the man come here?",
+                    "learnerTamil": "2. அந்த ஆண் ஏன் இங்கு வந்தார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l2-1",
+                      "text": {
+                        "korean": "돈을 보내려고",
+                        "learnerEnglish": "to send money",
+                        "learnerTamil": "பணம் அனுப்ப"
+                      }
+                    },
+                    {
+                      "id": "l2-2",
+                      "text": {
+                        "korean": "돈을 찾으려고",
+                        "learnerEnglish": "to withdraw money",
+                        "learnerTamil": "பணம் எடுக்க"
+                      }
+                    },
+                    {
+                      "id": "l2-3",
+                      "text": {
+                        "korean": "통장을 만들려고",
+                        "learnerEnglish": "to open a bankbook account",
+                        "learnerTamil": "வங்கிப் புத்தகம் திறக்க"
+                      }
+                    },
+                    {
+                      "id": "l2-4",
+                      "text": {
+                        "korean": "통장을 정리하려고",
+                        "learnerEnglish": "to update a bankbook",
+                        "learnerTamil": "வங்கிப் புத்தகப் பதிவைப் புதுப்பிக்க"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-banking-topic",
+                  "prompt": {
+                    "korean": "3. 두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "3. What are the two people talking about?",
+                    "learnerTamil": "3. அந்த இருவர் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "l3-1",
+                      "text": {
+                        "korean": "입금",
+                        "learnerEnglish": "deposit",
+                        "learnerTamil": "பணம் வைப்பு"
+                      }
+                    },
+                    {
+                      "id": "l3-2",
+                      "text": {
+                        "korean": "송금",
+                        "learnerEnglish": "money transfer",
+                        "learnerTamil": "பணம் அனுப்புதல்"
+                      }
+                    },
+                    {
+                      "id": "l3-3",
+                      "text": {
+                        "korean": "출금",
+                        "learnerEnglish": "withdrawal",
+                        "learnerTamil": "பணம் எடுத்தல்"
+                      }
+                    },
+                    {
+                      "id": "l3-4",
+                      "text": {
+                        "korean": "잔액",
+                        "learnerEnglish": "balance",
+                        "learnerTamil": "மீதித் தொகை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-exchange-response",
+                  "prompt": {
+                    "korean": "4. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "4. Listen and choose the most appropriate response.",
+                    "learnerTamil": "4. கேட்டு, அதற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "l4-1",
+                      "text": {
+                        "korean": "어제 돈을 찾았어요?",
+                        "learnerEnglish": "Did you withdraw money yesterday?",
+                        "learnerTamil": "நேற்று பணம் எடுத்தீர்களா?"
+                      }
+                    },
+                    {
+                      "id": "l4-2",
+                      "text": {
+                        "korean": "신분증도 같이 주세요.",
+                        "learnerEnglish": "Please give me your identification card too.",
+                        "learnerTamil": "அடையாள அட்டையையும் சேர்த்துக் கொடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "l4-3",
+                      "text": {
+                        "korean": "얼마나 바꿔 드릴까요?",
+                        "learnerEnglish": "How much would you like to exchange?",
+                        "learnerTamil": "எவ்வளவு மாற்றித் தர வேண்டும்?"
+                      }
+                    },
+                    {
+                      "id": "l4-4",
+                      "text": {
+                        "korean": "외국인 등록증이 없어요.",
+                        "learnerEnglish": "I do not have a residence card.",
+                        "learnerTamil": "என்னிடம் வெளிநாட்டவர் பதிவு அட்டை இல்லை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-mobile-banking-response",
+                  "prompt": {
+                    "korean": "5. 다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "5. Listen and choose the most appropriate response.",
+                    "learnerTamil": "5. கேட்டு, அதற்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "l5-1",
+                      "text": {
+                        "korean": "현금 인출기에서 해 보세요.",
+                        "learnerEnglish": "Try doing it at the ATM.",
+                        "learnerTamil": "பண எடுப்பானில் செய்து பாருங்கள்."
+                      }
+                    },
+                    {
+                      "id": "l5-2",
+                      "text": {
+                        "korean": "은행 앱을 다운로드하세요.",
+                        "learnerEnglish": "Download the bank app.",
+                        "learnerTamil": "வங்கி செயலியைப் பதிவிறக்குங்கள்."
+                      }
+                    },
+                    {
+                      "id": "l5-3",
+                      "text": {
+                        "korean": "체크 카드를 만들어 보세요.",
+                        "learnerEnglish": "Try getting a debit card.",
+                        "learnerTamil": "டெபிட் கார்டு பெற முயற்சி செய்யுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "l5-4",
+                      "text": {
+                        "korean": "은행에서 환전할 수 있어요.",
+                        "learnerEnglish": "You can exchange currency at the bank.",
+                        "learnerTamil": "வங்கியில் நாணயத்தை மாற்றலாம்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "illustration": {
+                "src": "/images/chapter-24/listening/eps-topik-listening-questions.webp",
+                "alt": "All five printed EPS-TOPIK listening questions and options from page 289; the first item uses four source illustrations.",
+                "width": 1310,
+                "height": 1904
+              },
+              "note": "Track 147 is printed but no playable recording was supplied. The five source choices remain unmarked."
+            }
+          ],
+          "audio": {
+            "track": 147,
+            "status": "unavailable",
+            "note": "Track 147 is printed on page 289; no playable recording was supplied."
+          }
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "sourceEnglish": "Printed Listening Script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்டல் உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 289,
+            "verification": "verified",
+            "note": "Printed script only; no playable recording or answer key was supplied."
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 통장을 만들려고 왔는데요. 남: 그럼 저기에서 먼저 번호표를 뽑으세요.",
+              "learnerEnglish": "1. Woman: I came to open a bankbook account. Man: Then please take a ticket number over there first.",
+              "learnerTamil": "1. பெண்: வங்கிப் புத்தகம் திறக்க வந்தேன். ஆண்: அப்படியானால் முதலில் அங்கே வரிசை எண் சீட்டை எடுங்கள்."
+            },
+            {
+              "korean": "2. 남: 현금 인출기에서 출금을 하고 싶은데 어떻게 하면 돼요? 여: 통장을 넣고 이 버튼을 누르시면 됩니다.",
+              "learnerEnglish": "2. Man: I want to withdraw money at the ATM. What should I do? Woman: Insert your bankbook and press this button.",
+              "learnerTamil": "2. ஆண்: பண எடுப்பானில் பணம் எடுக்க விரும்புகிறேன். என்ன செய்ய வேண்டும்? பெண்: வங்கிப் புத்தகத்தைச் செலுத்தி இந்தப் பொத்தானை அழுத்துங்கள்."
+            },
+            {
+              "korean": "3. 남: 어제 은행에 가서 뭘 했어요? 여: 고향에 돈을 좀 보냈어요.",
+              "learnerEnglish": "3. Man: What did you do at the bank yesterday? Woman: I sent some money to my hometown.",
+              "learnerTamil": "3. ஆண்: நேற்று வங்கிக்குச் சென்று என்ன செய்தீர்கள்? பெண்: சொந்த ஊருக்குச் சிறிது பணம் அனுப்பினேன்."
+            },
+            {
+              "korean": "4. 여: 이 돈을 한국 돈으로 바꿔 주세요.",
+              "learnerEnglish": "4. Woman: Please exchange this money for Korean won.",
+              "learnerTamil": "4. பெண்: இந்தப் பணத்தை கொரியப் பணமாக மாற்றித் தாருங்கள்."
+            },
+            {
+              "korean": "5. 남: 모바일 뱅킹을 사용하고 싶은데 어떻게 하면 돼요?",
+              "learnerEnglish": "5. Man: I want to use mobile banking. What should I do?",
+              "learnerTamil": "5. ஆண்: மொபைல் வங்கிச் சேவையைப் பயன்படுத்த விரும்புகிறேன். என்ன செய்ய வேண்டும்?"
+            }
+          ],
+          "illustration": {
+            "src": "/images/chapter-24/listening/eps-topik-listening-questions.webp",
+            "alt": "The printed listening page with the five-item script at the bottom; the script is text only and not a recording.",
+            "width": 1310,
+            "height": 1904
+          }
+        }
+      ]
+    }
+  ]
+}

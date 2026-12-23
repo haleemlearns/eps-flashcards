@@ -1,0 +1,1042 @@
+{
+  "chapter": 46,
+  "slug": "chapter-46",
+  "title": "사육 관리",
+  "englishTitle": "Livestock Management",
+  "description": "Learn vocabulary for farm animals, feed, and barn cleaning, talk about past experience with -(으)ㄴ 적이 있다, 없다, say that you make or let someone do something with -게 하다, and read about meat consumption in Korea.",
+  "heroImage": "/images/chapter-46/hero-livestock-management.webp",
+  "categoryDescriptions": {
+    "Livestock and Farming": "Seven farm animals and three kinds of livestock farming pictured on page 167.",
+    "Feed and Equipment": "Nine words for feed, feeding tools, and barn equipment on page 167.",
+    "Feeding Livestock Related Words": "Two useful words printed in the page 167 related-word strip.",
+    "Barns and Equipment": "Three kinds of farm buildings, manure, hay, and equipment pictured on page 170.",
+    "Barn Cleaning Steps": "The six steps of the barn-cleaning flow chart on page 170, in printed order.",
+    "Barn Cleaning Related Words": "The one useful word printed in the page 170 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "소를 키워 본 적이 있어요?",
+    "romanization": "Soreul kiwo bon jeogi isseoyo?",
+    "tamilMeaning": "நீங்கள் மாடு வளர்த்திருக்கிறீர்களா?",
+    "englishMeaning": "Have you ever raised a cow?",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "past-experience-eun-jeogi-itda",
+      "koreanPattern": "-(으)ㄴ 적이 있다, 없다",
+      "tamilTitle": "‘செய்திருக்கிறேன் / செய்ததில்லை’ என்று அனுபவத்தைச் சொல்லுதல்",
+      "beginnerSummaryTamil": "கடந்த காலத்தில் ஒன்றைச் செய்த அனுபவம் இருக்கிறது என்றால் -(으)ㄴ 적이 있다, இல்லை என்றால் -(으)ㄴ 적이 없다 என்று வினைச்சொல்லுடன் சேர்த்துச் சொல்ல வேண்டும்.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் இருந்தால்",
+          "formula": "받침 ○ + -은 적이 있다, 없다 · 먹다 → 먹은 적이 있다, 없다",
+          "explanationTamil": "வினைச்சொல்லின் வேரில் இறுதி மெய் இருந்தால் -은 적이 있다, 없다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால்",
+          "formula": "받침 × + -ㄴ 적이 있다, 없다 · 가다 → 간 적이 있다, 없다",
+          "explanationTamil": "வேரில் இறுதி மெய் இல்லாவிட்டால் -ㄴ 적이 있다, 없다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் ㄹ என்றால்",
+          "formula": "받침 ‘ㄹ’ → -ㄴ 적이 있다, 없다 · 만들다 → 만든 적이 있다, 없다",
+          "explanationTamil": "வேர் ㄹ இல் முடிந்தால் அந்த ㄹ நீங்கி, அதன் இடத்தில் ㄴ வரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "떡볶이를 먹어 본 적이 없어요.",
+          "romanization": "Tteokbokkireul meogeo bon jeogi eopseoyo.",
+          "tamilMeaning": "நான் தொக்பொக்கி சாப்பிட்டதில்லை.",
+          "source": "textbook",
+          "sourcePage": 168
+        },
+        {
+          "korean": "고향에서 닭을 키운 적이 있어요.",
+          "romanization": "Gohyangeseo dalgeul kiun jeogi isseoyo.",
+          "tamilMeaning": "சொந்த ஊரில் கோழி வளர்த்திருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 168
+        },
+        {
+          "korean": "양우 농가에서 일해 본 적이 있어요.",
+          "romanization": "Yangu nonggaeseo ilhae bon jeogi isseoyo.",
+          "tamilMeaning": "மாடு வளர்க்கும் பண்ணையில் வேலை செய்திருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 168
+        }
+      ],
+      "tipTamil": "‘செய்து பார்த்த அனுபவம்’ என்று சொல்ல -아/어 보다 உடன் சேர்த்து -아/어 본 적이 있다, 없다 என்று அடிக்கடி சொல்வார்கள்: 먹어 본 적이 없어요, 일해 본 적이 있어요.",
+      "sourcePages": [
+        168
+      ]
+    },
+    {
+      "id": "make-or-let-someone-ge-hada",
+      "koreanPattern": "-게 하다",
+      "tamilTitle": "மற்றவரை ஒன்றைச் செய்ய வைத்தல் அல்லது செய்ய அனுமதித்தல்",
+      "beginnerSummaryTamil": "வேறொருவரை ஒரு வேலையைச் செய்ய வைப்பதையோ செய்ய அனுமதிப்பதையோ சொல்ல வினைச்சொல்லுடன் -게 하다 சேர்க்கப்படுகிறது. தமிழில் ‘…செய்ய வைத்தார்’ அல்லது ‘…செய்ய விட்டார்’ என்று சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் + -게 하다",
+          "formula": "옮기다 → 옮기게 하다 · 가져오다 → 가져오게 하다",
+          "explanationTamil": "வினைச்சொல்லின் 다-வை நீக்கி -게 하다 சேர்க்கவும். இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் வடிவம் மாறாது."
+        },
+        {
+          "titleTamil": "யாரைச் செய்ய வைக்கிறோம்: -에게",
+          "formula": "A이/가 B에게 …-게 하다",
+          "explanationTamil": "வேலையைச் செய்ய வைப்பவர் A; உண்மையில் வேலையைச் செய்பவர் B. B-க்குப் பின் -에게 அல்லது -한테 வரும்."
+        },
+        {
+          "titleTamil": "பெயரடை + -게 하다",
+          "formula": "시끄럽다 → 시끄럽게 하다",
+          "explanationTamil": "பெயரடையுடன் சேரும்போது ஒன்றை அந்த நிலைக்கு ஆக்குதல் என்று பொருள்படும்: 시끄럽게 하다 = சத்தம் உண்டாக்குதல்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "소가 시원한 물을 자주 마시게 하세요.",
+          "romanization": "Soga siwonhan mureul jaju masige haseyo.",
+          "tamilMeaning": "மாடுகளை அடிக்கடி குளிர்ந்த தண்ணீர் குடிக்க வையுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 171
+        },
+        {
+          "korean": "아지자 씨가 다린두 씨에게 상자를 옮기게 했어요.",
+          "romanization": "Ajija ssiga Darindu ssiege sangjareul omgige haesseoyo.",
+          "tamilMeaning": "அசிசா தரிந்துவைப் பெட்டியை எடுத்துச் செல்ல வைத்தார்.",
+          "source": "textbook",
+          "sourcePage": 171
+        },
+        {
+          "korean": "아궁 씨가 마두 씨에게 공구를 가져오게 했어요.",
+          "romanization": "Agung ssiga Madu ssiege gonggureul gajyeooge haesseoyo.",
+          "tamilMeaning": "அகுங் மாதுவைக் கருவியைக் கொண்டு வர வைத்தார்.",
+          "source": "textbook",
+          "sourcePage": 171
+        },
+        {
+          "korean": "도서관에서 시끄럽게 하면 안 돼요.",
+          "romanization": "Doseogwaneseo sikkeureopge hamyeon an dwaeyo.",
+          "tamilMeaning": "நூலகத்தில் சத்தம் போடக் கூடாது.",
+          "source": "textbook",
+          "sourcePage": 171
+        }
+      ],
+      "tipTamil": "வேலையைச் செய்பவருக்கு -에게 சேர்க்க மறக்காதீர்கள். 다린두 씨가 옮겼어요 = தரிந்து தானே எடுத்துச் சென்றார்; 다린두 씨에게 옮기게 했어요 = தரிந்துவை எடுத்துச் செல்ல வைத்தார்.",
+      "sourcePages": [
+        171
+      ]
+    }
+  ],
+  "source": {
+    "file": "46.pdf (user-provided source)",
+    "pages": "Printed pages 166–175",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 166–175. The source-book sidecar preserves the opener and objectives, the page 167 feeding vocabulary and unanswered picture conversations, the page 170 barn-cleaning vocabulary, flow chart, and unanswered text, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the meat consumption article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "limitations": [
+      "Tracks 253, 254, 255, 256, and 257 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture conversations, sentence writing, the experience chart, text completion, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Six feed and equipment words on page 167, the related words, and the six barn-cleaning steps on page 170 are printed without their own picture, so their flashcards show the printed text box instead of a photo.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Livestock and Farming",
+    "Feed and Equipment",
+    "Feeding Livestock Related Words",
+    "Barns and Equipment",
+    "Barn Cleaning Steps",
+    "Barn Cleaning Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch46-v001",
+      "chapter": 46,
+      "korean": "소",
+      "romanization": "so",
+      "tamilMeaning": "மாடு.",
+      "englishMeaning": "cow",
+      "sourceEnglish": "cow",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할아버지가 소를 키워요.",
+        "romanization": "Harabeojiga soreul kiwoyo.",
+        "tamilMeaning": "தாத்தா மாடு வளர்க்கிறார்.",
+        "englishMeaning": "My grandfather raises cows.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v002",
+      "chapter": 46,
+      "korean": "양우",
+      "romanization": "yangu",
+      "tamilMeaning": "மாடு வளர்ப்பு.",
+      "englishMeaning": "cattle farming",
+      "sourceEnglish": "cattle farming",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 마을은 양우로 유명해요.",
+        "romanization": "Uri maeureun yanguro yumyeonghaeyo.",
+        "tamilMeaning": "எங்கள் ஊர் மாடு வளர்ப்புக்குப் பெயர் பெற்றது.",
+        "englishMeaning": "Our village is famous for cattle farming.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v003",
+      "chapter": 46,
+      "korean": "돼지",
+      "romanization": "dwaeji",
+      "tamilMeaning": "பன்றி.",
+      "englishMeaning": "pig",
+      "sourceEnglish": "pig",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아기 돼지가 귀여워요.",
+        "romanization": "Agi dwaejiga gwiyeowoyo.",
+        "tamilMeaning": "பன்றிக்குட்டி அழகாக உள்ளது.",
+        "englishMeaning": "The baby pig is cute.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v004",
+      "chapter": 46,
+      "korean": "양돈",
+      "romanization": "yangdon",
+      "tamilMeaning": "பன்றி வளர்ப்பு.",
+      "englishMeaning": "pig farming",
+      "sourceEnglish": "pig farming",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 양돈 기술을 배우고 있어요.",
+        "romanization": "Jeoneun yangdon gisureul baeugo isseoyo.",
+        "tamilMeaning": "நான் பன்றி வளர்ப்புத் தொழில்நுட்பத்தைக் கற்றுக்கொண்டிருக்கிறேன்.",
+        "englishMeaning": "I am learning pig farming skills.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v005",
+      "chapter": 46,
+      "korean": "닭",
+      "romanization": "dak",
+      "tamilMeaning": "கோழி.",
+      "englishMeaning": "chicken",
+      "sourceEnglish": "chicken",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "닭이 마당에 있어요.",
+        "romanization": "Dalgi madange isseoyo.",
+        "tamilMeaning": "கோழி முற்றத்தில் உள்ளது.",
+        "englishMeaning": "The chicken is in the yard.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v006",
+      "chapter": 46,
+      "korean": "양계",
+      "romanization": "yanggye",
+      "tamilMeaning": "கோழி வளர்ப்பு.",
+      "englishMeaning": "poultry farming",
+      "sourceEnglish": "poultry farming",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삼촌은 양계 일을 해요.",
+        "romanization": "Samchoneun yanggye ireul haeyo.",
+        "tamilMeaning": "சித்தப்பா கோழி வளர்ப்பு வேலை செய்கிறார்.",
+        "englishMeaning": "My uncle works in poultry farming.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v007",
+      "chapter": 46,
+      "korean": "양",
+      "romanization": "yang",
+      "tamilMeaning": "செம்மறி ஆடு.",
+      "englishMeaning": "sheep",
+      "sourceEnglish": "sheep",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양이 풀을 먹어요.",
+        "romanization": "Yangi pureul meogeoyo.",
+        "tamilMeaning": "செம்மறி ஆடு புல் தின்கிறது.",
+        "englishMeaning": "The sheep eats grass.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v008",
+      "chapter": 46,
+      "korean": "오리",
+      "romanization": "ori",
+      "tamilMeaning": "வாத்து.",
+      "englishMeaning": "duck",
+      "sourceEnglish": "duck",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오리가 물에서 놀아요.",
+        "romanization": "Origa mureseo norayo.",
+        "tamilMeaning": "வாத்து தண்ணீரில் விளையாடுகிறது.",
+        "englishMeaning": "The duck plays in the water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v009",
+      "chapter": 46,
+      "korean": "말",
+      "romanization": "mal",
+      "tamilMeaning": "குதிரை.",
+      "englishMeaning": "horse",
+      "sourceEnglish": "horse",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "말은 빨리 달려요.",
+        "romanization": "Mareun ppalli dallyeoyo.",
+        "tamilMeaning": "குதிரை வேகமாக ஓடும்.",
+        "englishMeaning": "Horses run fast.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v010",
+      "chapter": 46,
+      "korean": "토끼",
+      "romanization": "tokki",
+      "tamilMeaning": "முயல்.",
+      "englishMeaning": "rabbit",
+      "sourceEnglish": "rabbit",
+      "category": "Livestock and Farming",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "토끼가 당근을 좋아해요.",
+        "romanization": "Tokkiga danggeuneul joahaeyo.",
+        "tamilMeaning": "முயலுக்குக் கேரட் பிடிக்கும்.",
+        "englishMeaning": "The rabbit likes carrots.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "livestock-and-farming"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v011",
+      "chapter": 46,
+      "korean": "사료/먹이",
+      "romanization": "saryo/meogi",
+      "tamilMeaning": "தீவனம் / இரை.",
+      "englishMeaning": "feed/food",
+      "sourceEnglish": "feed/food",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사료 한 포대가 무거워요.",
+        "romanization": "Saryo han podaega mugeowoyo.",
+        "tamilMeaning": "ஒரு மூட்டைத் தீவனம் கனமாக உள்ளது.",
+        "englishMeaning": "One sack of feed is heavy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v012",
+      "chapter": 46,
+      "korean": "짚",
+      "romanization": "jip",
+      "tamilMeaning": "வைக்கோல்.",
+      "englishMeaning": "straw",
+      "sourceEnglish": "straw",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥에 짚을 깔았어요.",
+        "romanization": "Badage jipeul kkarasseoyo.",
+        "tamilMeaning": "தரையில் வைக்கோலை விரித்தேன்.",
+        "englishMeaning": "I spread straw on the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v013",
+      "chapter": 46,
+      "korean": "바가지",
+      "romanization": "bagaji",
+      "tamilMeaning": "கைப்பிடிக் கிண்ணம்.",
+      "englishMeaning": "bowl with handle",
+      "sourceEnglish": "bowl with handle",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바가지로 물을 퍼요.",
+        "romanization": "Bagajiro mureul peoyo.",
+        "tamilMeaning": "கைப்பிடிக் கிண்ணத்தால் தண்ணீர் அள்ளுகிறேன்.",
+        "englishMeaning": "I scoop water with a bowl with a handle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v014",
+      "chapter": 46,
+      "korean": "급이기",
+      "romanization": "geubigi",
+      "tamilMeaning": "தீவனமூட்டி.",
+      "englishMeaning": "feeder",
+      "sourceEnglish": "feeder",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "급이기를 새것으로 바꿨어요.",
+        "romanization": "Geubigireul saegeoseuro bakkwosseoyo.",
+        "tamilMeaning": "தீவனமூட்டியைப் புதியதாக மாற்றினோம்.",
+        "englishMeaning": "We replaced the feeder with a new one.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v015",
+      "chapter": 46,
+      "korean": "사료조",
+      "romanization": "saryojo",
+      "tamilMeaning": "தீவனத் தொட்டி.",
+      "englishMeaning": "feed bin",
+      "sourceEnglish": "feed bin",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사료조가 비어 있어요.",
+        "romanization": "Saryojoga bieo isseoyo.",
+        "tamilMeaning": "தீவனத் தொட்டி காலியாக உள்ளது.",
+        "englishMeaning": "The feed bin is empty.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v016",
+      "chapter": 46,
+      "korean": "급수기",
+      "romanization": "geupsugi",
+      "tamilMeaning": "நீரூட்டி.",
+      "englishMeaning": "waterer",
+      "sourceEnglish": "waterer",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "급수기에서 물이 안 나와요.",
+        "romanization": "Geupsugieseo muri an nawayo.",
+        "tamilMeaning": "நீரூட்டியிலிருந்து தண்ணீர் வரவில்லை.",
+        "englishMeaning": "No water comes out of the waterer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v017",
+      "chapter": 46,
+      "korean": "배합 사료",
+      "romanization": "baehap saryo",
+      "tamilMeaning": "கலப்புத் தீவனம்.",
+      "englishMeaning": "compound feed",
+      "sourceEnglish": "compound feed",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 배합 사료를 주문했어요.",
+        "romanization": "Eoje baehap saryoreul jumunhaesseoyo.",
+        "tamilMeaning": "நேற்று கலப்புத் தீவனம் ஆர்டர் செய்தேன்.",
+        "englishMeaning": "I ordered compound feed yesterday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v018",
+      "chapter": 46,
+      "korean": "조사료",
+      "romanization": "josaryo",
+      "tamilMeaning": "நார்த்தீவனம்.",
+      "englishMeaning": "coarse forage",
+      "sourceEnglish": "coarse forage",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조사료는 섬유질이 많아요.",
+        "romanization": "Josaryoneun seomyujiri manayo.",
+        "tamilMeaning": "நார்த்தீவனத்தில் நார்ச்சத்து அதிகம்.",
+        "englishMeaning": "Coarse forage has a lot of fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v019",
+      "chapter": 46,
+      "korean": "계량컵",
+      "romanization": "gyeryangkeop",
+      "tamilMeaning": "அளவுக் கோப்பை.",
+      "englishMeaning": "measuring cup",
+      "sourceEnglish": "measuring cup",
+      "category": "Feed and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계량컵으로 물의 양을 재요.",
+        "romanization": "Gyeryangkeobeuro murui yangeul jaeyo.",
+        "tamilMeaning": "அளவுக் கோப்பையால் தண்ணீரின் அளவை அளக்கிறேன்.",
+        "englishMeaning": "I measure the amount of water with a measuring cup.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feed-and-equipment"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v020",
+      "chapter": 46,
+      "korean": "키우다",
+      "romanization": "kiuda",
+      "tamilMeaning": "வளர்த்தல்.",
+      "englishMeaning": "to raise",
+      "sourceEnglish": "to raise",
+      "category": "Feeding Livestock Related Words",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "집에서 고양이를 키워요.",
+        "romanization": "Jibeseo goyangireul kiwoyo.",
+        "tamilMeaning": "வீட்டில் பூனை வளர்க்கிறேன்.",
+        "englishMeaning": "I raise a cat at home.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feeding-livestock-related-words"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v021",
+      "chapter": 46,
+      "korean": "농장",
+      "romanization": "nongjang",
+      "tamilMeaning": "பண்ணை.",
+      "englishMeaning": "farm",
+      "sourceEnglish": "farm",
+      "category": "Feeding Livestock Related Words",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "농장이 집에서 멀어요.",
+        "romanization": "Nongjangi jibeseo meoreoyo.",
+        "tamilMeaning": "பண்ணை வீட்டிலிருந்து தூரத்தில் உள்ளது.",
+        "englishMeaning": "The farm is far from home.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "feeding-livestock-related-words"
+      ],
+      "sourcePage": 167
+    },
+    {
+      "id": "ch46-v022",
+      "chapter": 46,
+      "korean": "소 농장/소 축사",
+      "romanization": "so nongjang/so chuksa",
+      "tamilMeaning": "மாட்டுப் பண்ணை / கொட்டில்.",
+      "englishMeaning": "cow farm/cow barn",
+      "sourceEnglish": "cow farm/cow barn",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소 축사에 소가 열 마리 있어요.",
+        "romanization": "So chuksae soga yeol mari isseoyo.",
+        "tamilMeaning": "மாட்டுக் கொட்டிலில் பத்து மாடுகள் உள்ளன.",
+        "englishMeaning": "There are ten cows in the cow barn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v023",
+      "chapter": 46,
+      "korean": "돼지 농장/돼지 축사",
+      "romanization": "dwaeji nongjang/dwaeji chuksa",
+      "tamilMeaning": "பன்றிப் பண்ணை / கொட்டில்.",
+      "englishMeaning": "pig farm/pig barn",
+      "sourceEnglish": "pig farm/pig barn",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "돼지 농장에서 3년 일했어요.",
+        "romanization": "Dwaeji nongjangeseo samnyeon ilhaesseoyo.",
+        "tamilMeaning": "பன்றிப் பண்ணையில் மூன்று ஆண்டுகள் வேலை செய்தேன்.",
+        "englishMeaning": "I worked at a pig farm for three years.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v024",
+      "chapter": 46,
+      "korean": "닭 농장/양계장",
+      "romanization": "dak nongjang/yanggyejang",
+      "tamilMeaning": "கோழிப் பண்ணை.",
+      "englishMeaning": "chicken farm/poultry house",
+      "sourceEnglish": "chicken farm/poultry house",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양계장에서 달걀을 모아요.",
+        "romanization": "Yanggyejangeseo dalgyareul moayo.",
+        "tamilMeaning": "கோழிப் பண்ணையில் முட்டைகளைச் சேகரிக்கிறேன்.",
+        "englishMeaning": "I gather eggs at the poultry house.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v025",
+      "chapter": 46,
+      "korean": "분뇨",
+      "romanization": "bunnyo",
+      "tamilMeaning": "சாணம்; கழிவு.",
+      "englishMeaning": "manure",
+      "sourceEnglish": "manure",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "분뇨 냄새가 심해요.",
+        "romanization": "Bunnyo naemsaega simhaeyo.",
+        "tamilMeaning": "சாணத்தின் நாற்றம் அதிகமாக உள்ளது.",
+        "englishMeaning": "The smell of manure is strong.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v026",
+      "chapter": 46,
+      "korean": "분뇨 탱크",
+      "romanization": "bunnyo taengkeu",
+      "tamilMeaning": "சாணக் கழிவுத் தொட்டி.",
+      "englishMeaning": "manure tank",
+      "sourceEnglish": "manure tank",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "분뇨 탱크가 꽉 찼어요.",
+        "romanization": "Bunnyo taengkeuga kkwak chasseoyo.",
+        "tamilMeaning": "சாணக் கழிவுத் தொட்டி நிரம்பிவிட்டது.",
+        "englishMeaning": "The manure tank is full.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v027",
+      "chapter": 46,
+      "korean": "건초",
+      "romanization": "geoncho",
+      "tamilMeaning": "உலர் புல்.",
+      "englishMeaning": "hay",
+      "sourceEnglish": "hay",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건초를 창고에 쌓아 두었어요.",
+        "romanization": "Geonchoreul changgoe ssaa dueosseoyo.",
+        "tamilMeaning": "உலர் புல்லைக் கிடங்கில் அடுக்கி வைத்தேன்.",
+        "englishMeaning": "I stacked the hay in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v028",
+      "chapter": 46,
+      "korean": "트랙터",
+      "romanization": "teuraekteo",
+      "tamilMeaning": "டிராக்டர்.",
+      "englishMeaning": "tractor",
+      "sourceEnglish": "tractor",
+      "category": "Barns and Equipment",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "트랙터로 건초를 옮겨요.",
+        "romanization": "Teuraekteoro geonchoreul omgyeoyo.",
+        "tamilMeaning": "டிராக்டரால் உலர் புல்லை எடுத்துச் செல்கிறேன்.",
+        "englishMeaning": "I move the hay with a tractor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barns-and-equipment"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v029",
+      "chapter": 46,
+      "korean": "소를 다른 우방으로 이동시켜요.",
+      "romanization": "soreul dareun ubangeuro idongsikyeoyo",
+      "tamilMeaning": "மாடுகளை இடம் மாற்றுதல்.",
+      "englishMeaning": "Move the cows to another stall.",
+      "sourceEnglish": "Move the cows to another stall.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소하기 전에 소를 다른 우방으로 이동시켜요.",
+        "romanization": "Cheongsohagi jeone soreul dareun ubangeuro idongsikyeoyo.",
+        "tamilMeaning": "சுத்தம் செய்வதற்கு முன் மாடுகளை வேறு தடுப்பறைக்கு மாற்றுகிறோம்.",
+        "englishMeaning": "Before cleaning, we move the cows to another stall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v030",
+      "chapter": 46,
+      "korean": "톱밥과 분뇨를 치워요.",
+      "romanization": "topbapgwa bunnyoreul chiwoyo",
+      "tamilMeaning": "மரத்தூள், சாணம் அகற்றல்.",
+      "englishMeaning": "Remove the sawdust and manure.",
+      "sourceEnglish": "Remove the sawdust and manure.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삽으로 톱밥과 분뇨를 치워요.",
+        "romanization": "Sabeuro topbapgwa bunnyoreul chiwoyo.",
+        "tamilMeaning": "மண்வாரியால் மரத்தூளையும் சாணத்தையும் அகற்றுகிறோம்.",
+        "englishMeaning": "We remove the sawdust and manure with a shovel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v031",
+      "chapter": 46,
+      "korean": "물청소를 해요.",
+      "romanization": "mulcheongsoreul haeyo",
+      "tamilMeaning": "தண்ணீரால் கழுவுதல்.",
+      "englishMeaning": "Wash with water.",
+      "sourceEnglish": "Wash with water.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "축사 바닥은 물청소를 해요.",
+        "romanization": "Chuksa badageun mulcheongsoreul haeyo.",
+        "tamilMeaning": "கொட்டில் தரையைத் தண்ணீரால் கழுவுகிறோம்.",
+        "englishMeaning": "We wash the barn floor with water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v032",
+      "chapter": 46,
+      "korean": "분무기로 소독약을 뿌려요.",
+      "romanization": "bunmugiro sodogyageul ppuryeoyo",
+      "tamilMeaning": "கிருமிநாசினி தெளித்தல்.",
+      "englishMeaning": "Spray disinfectant using a sprayer.",
+      "sourceEnglish": "Spray disinfectant using a sprayer.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마스크를 쓰고 분무기로 소독약을 뿌려요.",
+        "romanization": "Maseukeureul sseugo bunmugiro sodogyageul ppuryeoyo.",
+        "tamilMeaning": "முகக்கவசம் அணிந்து தெளிப்பானால் கிருமிநாசினி தெளிக்கிறோம்.",
+        "englishMeaning": "We put on a mask and spray disinfectant using a sprayer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v033",
+      "chapter": 46,
+      "korean": "바닥을 말려요.",
+      "romanization": "badageul mallyeoyo",
+      "tamilMeaning": "தரையை உலர்த்துதல்.",
+      "englishMeaning": "Dry the floor.",
+      "sourceEnglish": "Dry the floor.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창문을 열고 바닥을 말려요.",
+        "romanization": "Changmuneul yeolgo badageul mallyeoyo.",
+        "tamilMeaning": "ஜன்னலைத் திறந்து தரையை உலர்த்துகிறோம்.",
+        "englishMeaning": "We open the windows and dry the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v034",
+      "chapter": 46,
+      "korean": "소를 다시 우방으로 이동시켜요.",
+      "romanization": "soreul dasi ubangeuro idongsikyeoyo",
+      "tamilMeaning": "மாடுகளைத் திரும்ப விடுதல்.",
+      "englishMeaning": "Move the cows back to the stall.",
+      "sourceEnglish": "Move the cows back to the stall.",
+      "category": "Barn Cleaning Steps",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소가 끝나면 소를 다시 우방으로 이동시켜요.",
+        "romanization": "Cheongsoga kkeunnamyeon soreul dasi ubangeuro idongsikyeoyo.",
+        "tamilMeaning": "சுத்தம் முடிந்ததும் மாடுகளை மீண்டும் தடுப்பறைக்கு மாற்றுகிறோம்.",
+        "englishMeaning": "When the cleaning is done, we move the cows back to the stall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-steps"
+      ],
+      "sourcePage": 170
+    },
+    {
+      "id": "ch46-v035",
+      "chapter": 46,
+      "korean": "톱밥",
+      "romanization": "topbap",
+      "tamilMeaning": "மரத்தூள்.",
+      "englishMeaning": "sawdust",
+      "sourceEnglish": "sawdust",
+      "category": "Barn Cleaning Related Words",
+      "image": "/images/chapter-46/vocabulary/items/ch46-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새 톱밥이 도착했어요.",
+        "romanization": "Sae topbabi dochakhaesseoyo.",
+        "tamilMeaning": "புதிய மரத்தூள் வந்து சேர்ந்தது.",
+        "englishMeaning": "The new sawdust has arrived.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-46",
+        "barn-cleaning-related-words"
+      ],
+      "sourcePage": 170
+    }
+  ]
+}

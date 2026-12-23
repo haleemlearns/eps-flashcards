@@ -1,0 +1,1755 @@
+{
+  "chapter": 45,
+  "slug": "chapter-45",
+  "title": "농작물 재배",
+  "englishTitle": "Crop Cultivation",
+  "description": "Learn vocabulary for paddy, field, and orchard work, talk about tentative plans with -(으)ㄹ까 하다, say what to do instead with -지 말고, and read about smart farms in Korea.",
+  "heroImage": "/images/chapter-45/hero-crop-cultivation.webp",
+  "categoryDescriptions": {
+    "Field Crops": "Seventeen places, tools, and tasks labeled in the paddy and field scene on page 157.",
+    "Crops and Harvesting": "The word for crop, three harvesting verbs, and seven crops grouped by how they are harvested on page 157.",
+    "Field Crops Related Words": "Ten useful words printed in the page 157 related-word strip.",
+    "Orchard Cultivation": "Thirteen tasks and tools labeled in the orchard scene on page 160.",
+    "Fruit": "The word for fruit and seven pictured fruits on page 160.",
+    "Orchard Cultivation Related Words": "Five useful words printed in the page 160 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "작은 것은 따지 말고 큰 것만 따세요.",
+    "romanization": "Jageun geoseun ttaji malgo keun geonman ttaseyo.",
+    "tamilMeaning": "சிறியவற்றைப் பறிக்காமல் பெரியவற்றை மட்டும் பறியுங்கள்.",
+    "englishMeaning": "Don't pick the small ones; pick only the big ones.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble after 아니요. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "tentative-plan-eulkka-hada",
+      "koreanPattern": "-(으)ㄹ까 하다",
+      "tamilTitle": "‘செய்யலாமா என்று நினைக்கிறேன்’ என்ற உறுதியாகாத திட்டம்",
+      "beginnerSummaryTamil": "இன்னும் உறுதியாக முடிவு செய்யவில்லை, ஆனால் ஒன்றைச் செய்யும் எண்ணம் இருக்கிறது என்று சொல்ல வினைச்சொல்லுடன் -(으)ㄹ까 하다 சேர்க்கப்படுகிறது. எழுவாய் எப்போதும் ‘நான்’ அல்லது ‘நாங்கள்’ (தன்மை) ஆக இருக்கும்.",
+      "rules": [
+        {
+          "titleTamil": "இறுதி மெய் இருந்தால்",
+          "formula": "받침 ○ + -을까 하다 · 읽다 → 읽을까 하다",
+          "explanationTamil": "வினைச்சொல்லின் வேரில் இறுதி மெய் இருந்தால் -을까 하다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இல்லாவிட்டால்",
+          "formula": "받침 × + -ㄹ까 하다 · 자다 → 잘까 하다",
+          "explanationTamil": "வேரில் இறுதி மெய் இல்லாவிட்டால் -ㄹ까 하다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் ㄹ என்றால்",
+          "formula": "받침 ‘ㄹ’ → -ㄹ까 하다 · 열다 → 열까 하다",
+          "explanationTamil": "வேர் ㄹ இல் முடிந்தால் கூடுதல் ㄹ வராது; நேரடியாக 까 하다 சேரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "날씨가 추우니까 오늘은 따뜻한 음식을 먹을까 해요.",
+          "romanization": "Nalssiga chuunikka oneureun ttatteuthan eumsigeul meogeulkka haeyo.",
+          "tamilMeaning": "குளிராக இருப்பதால் இன்று சூடான உணவு சாப்பிடலாமா என்று நினைக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 158
+        },
+        {
+          "korean": "내일은 밭에 씨앗을 뿌릴까 해요.",
+          "romanization": "Naeireun bate ssiaseul ppurilkka haeyo.",
+          "tamilMeaning": "நாளை தோட்டத்தில் விதை தூவலாமா என்று நினைக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 158
+        },
+        {
+          "korean": "가: 닛차난 씨, 점심 먹고 뭘 할 거예요? · 나: 저는 작업장 청소를 할까 해요.",
+          "romanization": "Ga: Nitchanan ssi, jeomsim meokgo mwol hal geoyeyo? · Na: Jeoneun jageopjang cheongsoreul halkka haeyo.",
+          "tamilMeaning": "அ: நிட்சனன், மதிய உணவு சாப்பிட்ட பிறகு என்ன செய்யப் போகிறீர்கள்? · ஆ: நான் வேலை இடத்தைச் சுத்தம் செய்யலாமா என்று நினைக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 158
+        }
+      ],
+      "tipTamil": "-(으)ㄹ 거예요 முடிவான திட்டத்தைச் சொல்லும்; -(으)ㄹ까 해요 இன்னும் மாறக்கூடிய திட்டத்தைச் சொல்லும். மற்றவரின் திட்டத்தைப் பற்றிச் சொல்ல இதைப் பயன்படுத்த வேண்டாம்.",
+      "sourcePages": [
+        158
+      ]
+    },
+    {
+      "id": "not-this-but-that-ji-malgo",
+      "koreanPattern": "-지 말고",
+      "tamilTitle": "‘இதைச் செய்யாமல் அதைச் செய்யுங்கள்’ என்று சொல்லுதல்",
+      "beginnerSummaryTamil": "முதல் செயலைச் செய்ய வேண்டாம், அதற்குப் பதிலாக அடுத்த செயலைச் செய்ய வேண்டும் என்று சொல்ல வினைச்சொல்லுடன் -지 말고 சேர்க்கப்படுகிறது. தமிழில் ‘…ஆமல்’ அல்லது ‘…வேண்டாம்; அதற்குப் பதிலாக…’ என்று சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் + -지 말고",
+          "formula": "담다 → 담지 말고 · 끄다 → 끄지 말고",
+          "explanationTamil": "வினைச்சொல்லின் 다-வை நீக்கி -지 말고 சேர்க்கவும். இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் வடிவம் மாறாது."
+        },
+        {
+          "titleTamil": "பின் பகுதி: கட்டளை அல்லது அழைப்பு",
+          "formula": "A-지 말고 B-(으)세요 / B-(으)ㅂ시다",
+          "explanationTamil": "பின்வரும் பகுதி பெரும்பாலும் -(으)세요 (செய்யுங்கள்) அல்லது -(으)ㅂ시다 (செய்வோம்) என்று முடியும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "사과를 상자에 담지 말고 분류 작업부터 하세요.",
+          "romanization": "Sagwareul sangjae damji malgo bullyu jageopbuteo haseyo.",
+          "tamilMeaning": "ஆப்பிள்களைப் பெட்டியில் இடாமல் முதலில் வகைப்படுத்தும் வேலையைச் செய்யுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 161
+        },
+        {
+          "korean": "오늘은 너무 추우니까 작업을 하지 말고 쉽시다.",
+          "romanization": "Oneureun neomu chuunikka jageobeul haji malgo swipsida.",
+          "tamilMeaning": "இன்று மிகவும் குளிராக இருப்பதால் வேலை செய்யாமல் ஓய்வெடுப்போம்.",
+          "source": "textbook",
+          "sourcePage": 161
+        },
+        {
+          "korean": "더우니까 에어컨을 끄지 말고 켜 두세요.",
+          "romanization": "Deounikka eeokeoneul kkeuji malgo kyeo duseyo.",
+          "tamilMeaning": "வெப்பமாக இருப்பதால் ஏர் கண்டிஷனரை அணைக்காமல் இயங்க விட்டுவிடுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 161
+        }
+      ],
+      "tipTamil": "-지 마세요 ‘செய்யாதீர்கள்’ என்று மட்டும் சொல்லி முடியும்; -지 말고 அதற்குப் பதிலாக என்ன செய்ய வேண்டும் என்பதையும் சேர்த்துச் சொல்லும்.",
+      "sourcePages": [
+        161
+      ]
+    }
+  ],
+  "source": {
+    "file": "45.pdf (user-provided source)",
+    "pages": "Printed pages 156–165",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 156–165. The source-book sidecar preserves the opener and objectives, the page 157 field-crop vocabulary and unanswered picture sentences, the page 160 orchard vocabulary and unanswered picture conversations, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the smart farm article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "limitations": [
+      "Tracks 248, 249, 250, 251, and 252 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Sentence and conversation completion, picture conversations, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "In the page 162 conversation, the fifth turn is labeled 사장님 although the other matching turns are labeled 반장님. The printed label is kept and noted beside the dialogue. Printed English wording such as “water deers” on page 159 is also kept as printed.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Field Crops",
+    "Crops and Harvesting",
+    "Field Crops Related Words",
+    "Orchard Cultivation",
+    "Fruit",
+    "Orchard Cultivation Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch45-v001",
+      "chapter": 45,
+      "korean": "논",
+      "romanization": "non",
+      "tamilMeaning": "நெல் வயல்.",
+      "englishMeaning": "paddy",
+      "sourceEnglish": "paddy",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "논에 물이 많아요.",
+        "romanization": "None muri manayo.",
+        "tamilMeaning": "நெல் வயலில் தண்ணீர் அதிகமாக உள்ளது.",
+        "englishMeaning": "There is a lot of water in the paddy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v002",
+      "chapter": 45,
+      "korean": "비닐하우스",
+      "romanization": "binilhauseu",
+      "tamilMeaning": "பசுமைக்குடில்.",
+      "englishMeaning": "greenhouse",
+      "sourceEnglish": "greenhouse",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비닐하우스에서 딸기를 키워요.",
+        "romanization": "Binilhauseueseo ttalgireul kiwoyo.",
+        "tamilMeaning": "பசுமைக்குடிலில் ஸ்ட்ராபெர்ரி வளர்க்கிறேன்.",
+        "englishMeaning": "I grow strawberries in a greenhouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v003",
+      "chapter": 45,
+      "korean": "모판",
+      "romanization": "mopan",
+      "tamilMeaning": "நாற்றங்கால்.",
+      "englishMeaning": "seedbed",
+      "sourceEnglish": "seedbed",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모판을 논으로 옮겨요.",
+        "romanization": "Mopaneul noneuro omgyeoyo.",
+        "tamilMeaning": "நாற்றங்காலை நெல் வயலுக்கு எடுத்துச் செல்கிறேன்.",
+        "englishMeaning": "I move the seedbed to the paddy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v004",
+      "chapter": 45,
+      "korean": "파종 상자/육모 상자",
+      "romanization": "pajong sangja/yungmo sangja",
+      "tamilMeaning": "விதை / நாற்றுத் தட்டு.",
+      "englishMeaning": "sowing tray/seedling tray",
+      "sourceEnglish": "sowing tray/seedling tray",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파종 상자에 흙을 담아요.",
+        "romanization": "Pajong sangjae heulgeul damayo.",
+        "tamilMeaning": "விதைத் தட்டில் மண்ணை நிரப்புகிறேன்.",
+        "englishMeaning": "I put soil in the sowing tray.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v005",
+      "chapter": 45,
+      "korean": "모내기를 하다",
+      "romanization": "monaegireul hada",
+      "tamilMeaning": "நெல் நாற்று நடுதல்.",
+      "englishMeaning": "to plant rice seedlings",
+      "sourceEnglish": "to plant rice seedlings",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "5월에 모내기를 해요.",
+        "romanization": "Owore monaegireul haeyo.",
+        "tamilMeaning": "மே மாதத்தில் நெல் நாற்று நடுகிறோம்.",
+        "englishMeaning": "We plant rice seedlings in May.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v006",
+      "chapter": 45,
+      "korean": "호스로 물을 대다",
+      "romanization": "hoseuro mureul daeda",
+      "tamilMeaning": "ஹோஸால் நீர் பாய்ச்சுதல்.",
+      "englishMeaning": "to water with a hose",
+      "sourceEnglish": "to water with a hose",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침에 호스로 물을 대요.",
+        "romanization": "Achime hoseuro mureul daeyo.",
+        "tamilMeaning": "காலையில் ஹோஸ் குழாயால் நீர் பாய்ச்சுகிறேன்.",
+        "englishMeaning": "I water with a hose in the morning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v007",
+      "chapter": 45,
+      "korean": "밭",
+      "romanization": "bat",
+      "tamilMeaning": "தோட்டம்; பயிர் நிலம்.",
+      "englishMeaning": "field",
+      "sourceEnglish": "field",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밭에서 배추를 키워요.",
+        "romanization": "Bateseo baechureul kiwoyo.",
+        "tamilMeaning": "தோட்டத்தில் சீன முட்டைக்கோஸ் வளர்க்கிறேன்.",
+        "englishMeaning": "I grow cabbage in the field.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v008",
+      "chapter": 45,
+      "korean": "지주대",
+      "romanization": "jijudae",
+      "tamilMeaning": "தாங்கு கம்பு.",
+      "englishMeaning": "support post",
+      "sourceEnglish": "support post",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고추 모종 옆에 지주대를 세워요.",
+        "romanization": "Gochu mojong yeope jijudaereul sewoyo.",
+        "tamilMeaning": "மிளகாய் நாற்றுகளுக்கு அருகில் தாங்கு கம்புகளை நடுகிறேன்.",
+        "englishMeaning": "I put up support posts next to the pepper seedlings.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v009",
+      "chapter": 45,
+      "korean": "울타리망을 설치하다/치다",
+      "romanization": "ultarimangeul seolchihada/chida",
+      "tamilMeaning": "வலை வேலி அமைத்தல்.",
+      "englishMeaning": "to set up/erect a net fence",
+      "sourceEnglish": "to set up/erect a net fence",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고라니 때문에 울타리망을 설치했어요.",
+        "romanization": "Gorani ttaemune ultarimangeul seolchihaesseoyo.",
+        "tamilMeaning": "நீர் மான்கள் வருவதால் வலை வேலி அமைத்தோம்.",
+        "englishMeaning": "We set up a net fence because of the water deer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v010",
+      "chapter": 45,
+      "korean": "씨앗을 뿌리다",
+      "romanization": "ssiaseul ppurida",
+      "tamilMeaning": "விதை தூவுதல்.",
+      "englishMeaning": "to sow seeds",
+      "sourceEnglish": "to sow seeds",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "봄에 씨앗을 뿌려요.",
+        "romanization": "Bome ssiaseul ppuryeoyo.",
+        "tamilMeaning": "வசந்த காலத்தில் விதை தூவுகிறோம்.",
+        "englishMeaning": "We sow seeds in spring.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v011",
+      "chapter": 45,
+      "korean": "모종을 심다",
+      "romanization": "mojongeul simda",
+      "tamilMeaning": "நாற்று நடுதல்.",
+      "englishMeaning": "to plant seedlings",
+      "sourceEnglish": "to plant seedlings",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어제 고추 모종을 심었어요.",
+        "romanization": "Eoje gochu mojongeul simeosseoyo.",
+        "tamilMeaning": "நேற்று மிளகாய் நாற்றுகளை நட்டேன்.",
+        "englishMeaning": "I planted pepper seedlings yesterday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v012",
+      "chapter": 45,
+      "korean": "비료",
+      "romanization": "biryo",
+      "tamilMeaning": "உரம்.",
+      "englishMeaning": "fertilizer",
+      "sourceEnglish": "fertilizer",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에 비료가 있어요.",
+        "romanization": "Changgoe biryoga isseoyo.",
+        "tamilMeaning": "கிடங்கில் உரம் உள்ளது.",
+        "englishMeaning": "There is fertilizer in the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v013",
+      "chapter": 45,
+      "korean": "거름을 주다",
+      "romanization": "georeumeul juda",
+      "tamilMeaning": "எரு இடுதல்.",
+      "englishMeaning": "to apply fertilizer",
+      "sourceEnglish": "to apply fertilizer",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배추밭에 거름을 줘요.",
+        "romanization": "Baechubate georeumeul jwoyo.",
+        "tamilMeaning": "சீன முட்டைக்கோஸ் தோட்டத்திற்கு எரு இடுகிறேன்.",
+        "englishMeaning": "I apply fertilizer to the cabbage field.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v014",
+      "chapter": 45,
+      "korean": "삽",
+      "romanization": "sap",
+      "tamilMeaning": "மண்வாரி.",
+      "englishMeaning": "shovel",
+      "sourceEnglish": "shovel",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삽으로 흙을 옮겨요.",
+        "romanization": "Sabeuro heulgeul omgyeoyo.",
+        "tamilMeaning": "மண்வாரியால் மண்ணை அள்ளி இடம் மாற்றுகிறேன்.",
+        "englishMeaning": "I move the soil with a shovel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v015",
+      "chapter": 45,
+      "korean": "호미",
+      "romanization": "homi",
+      "tamilMeaning": "களைக்கொத்து.",
+      "englishMeaning": "hoe",
+      "sourceEnglish": "hoe",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "호미를 깨끗하게 씻어요.",
+        "romanization": "Homireul kkaekkeuthage ssiseoyo.",
+        "tamilMeaning": "களைக்கொத்தைச் சுத்தமாகக் கழுவுகிறேன்.",
+        "englishMeaning": "I wash the hoe clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v016",
+      "chapter": 45,
+      "korean": "곡괭이",
+      "romanization": "gokgwaengi",
+      "tamilMeaning": "குந்தாலி.",
+      "englishMeaning": "pickaxe",
+      "sourceEnglish": "pickaxe",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "곡괭이는 무거워요.",
+        "romanization": "Gokgwaengineun mugeowoyo.",
+        "tamilMeaning": "குந்தாலி கனமாக உள்ளது.",
+        "englishMeaning": "The pickaxe is heavy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v017",
+      "chapter": 45,
+      "korean": "경운기",
+      "romanization": "gyeongungi",
+      "tamilMeaning": "கை உழவு இயந்திரம்.",
+      "englishMeaning": "rotary tiller",
+      "sourceEnglish": "rotary tiller",
+      "category": "Field Crops",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경운기로 밭을 갈아요.",
+        "romanization": "Gyeongungiro bateul garayo.",
+        "tamilMeaning": "கை உழவு இயந்திரத்தால் நிலத்தை உழுகிறேன்.",
+        "englishMeaning": "I plow the field with a rotary tiller.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v018",
+      "chapter": 45,
+      "korean": "농작물",
+      "romanization": "nongjangmul",
+      "tamilMeaning": "பயிர்; விளைபொருள்.",
+      "englishMeaning": "crop",
+      "sourceEnglish": "crop",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 와서 농작물이 잘 자라요.",
+        "romanization": "Biga waseo nongjangmuri jal jarayo.",
+        "tamilMeaning": "மழை பெய்ததால் பயிர்கள் நன்றாக வளர்கின்றன.",
+        "englishMeaning": "It rained, so the crops are growing well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v019",
+      "chapter": 45,
+      "korean": "따다",
+      "romanization": "ttada",
+      "tamilMeaning": "பறித்தல்.",
+      "englishMeaning": "to pick",
+      "sourceEnglish": "to pick",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빨간 고추만 따요.",
+        "romanization": "Ppalgan gochuman ttayo.",
+        "tamilMeaning": "சிவப்பு மிளகாயை மட்டும் பறிக்கிறேன்.",
+        "englishMeaning": "I pick only the red peppers.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v020",
+      "chapter": 45,
+      "korean": "고추",
+      "romanization": "gochu",
+      "tamilMeaning": "மிளகாய்.",
+      "englishMeaning": "pepper",
+      "sourceEnglish": "pepper",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 고추는 매워요.",
+        "romanization": "I gochuneun maewoyo.",
+        "tamilMeaning": "இந்த மிளகாய் காரமாக உள்ளது.",
+        "englishMeaning": "This pepper is spicy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v021",
+      "chapter": 45,
+      "korean": "오이",
+      "romanization": "oi",
+      "tamilMeaning": "வெள்ளரிக்காய்.",
+      "englishMeaning": "cucumber",
+      "sourceEnglish": "cucumber",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오이가 아주 커요.",
+        "romanization": "Oiga aju keoyo.",
+        "tamilMeaning": "வெள்ளரிக்காய் மிகவும் பெரியதாக உள்ளது.",
+        "englishMeaning": "The cucumber is very big.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v022",
+      "chapter": 45,
+      "korean": "호박",
+      "romanization": "hobak",
+      "tamilMeaning": "பூசணிக்காய்.",
+      "englishMeaning": "pumpkin",
+      "sourceEnglish": "pumpkin",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "호박으로 국을 끓여요.",
+        "romanization": "Hobageuro gugeul kkeuryeoyo.",
+        "tamilMeaning": "பூசணிக்காயால் சூப் செய்கிறேன்.",
+        "englishMeaning": "I make soup with pumpkin.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v023",
+      "chapter": 45,
+      "korean": "뽑다",
+      "romanization": "ppopda",
+      "tamilMeaning": "பிடுங்குதல்.",
+      "englishMeaning": "to pull out",
+      "sourceEnglish": "to pull out",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밭에서 무를 뽑아요.",
+        "romanization": "Bateseo mureul ppobayo.",
+        "tamilMeaning": "தோட்டத்தில் முள்ளங்கியைப் பிடுங்குகிறேன்.",
+        "englishMeaning": "I pull out radishes in the field.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v024",
+      "chapter": 45,
+      "korean": "배추",
+      "romanization": "baechu",
+      "tamilMeaning": "சீன முட்டைக்கோஸ்.",
+      "englishMeaning": "cabbage",
+      "sourceEnglish": "cabbage",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배추로 김치를 만들어요.",
+        "romanization": "Baechuro gimchireul mandeureoyo.",
+        "tamilMeaning": "சீன முட்டைக்கோஸால் கிம்ச்சி செய்கிறேன்.",
+        "englishMeaning": "I make kimchi with cabbage.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v025",
+      "chapter": 45,
+      "korean": "무",
+      "romanization": "mu",
+      "tamilMeaning": "முள்ளங்கி.",
+      "englishMeaning": "radish",
+      "sourceEnglish": "radish",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무가 크고 무거워요.",
+        "romanization": "Muga keugo mugeowoyo.",
+        "tamilMeaning": "முள்ளங்கி பெரியதாகவும் கனமாகவும் உள்ளது.",
+        "englishMeaning": "The radish is big and heavy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v026",
+      "chapter": 45,
+      "korean": "캐다",
+      "romanization": "kaeda",
+      "tamilMeaning": "தோண்டி எடுத்தல்.",
+      "englishMeaning": "to dig",
+      "sourceEnglish": "to dig",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "할머니와 고구마를 캤어요.",
+        "romanization": "Halmeoniwa gogumareul kaesseoyo.",
+        "tamilMeaning": "பாட்டியுடன் சர்க்கரைவள்ளிக்கிழங்கைத் தோண்டி எடுத்தேன்.",
+        "englishMeaning": "I dug up sweet potatoes with my grandmother.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v027",
+      "chapter": 45,
+      "korean": "고구마",
+      "romanization": "goguma",
+      "tamilMeaning": "சர்க்கரைவள்ளிக் கிழங்கு.",
+      "englishMeaning": "sweet potato",
+      "sourceEnglish": "sweet potato",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고구마를 구워서 먹어요.",
+        "romanization": "Gogumareul guwoseo meogeoyo.",
+        "tamilMeaning": "சர்க்கரைவள்ளிக்கிழங்கைச் சுட்டுச் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I roast sweet potatoes and eat them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v028",
+      "chapter": 45,
+      "korean": "감자",
+      "romanization": "gamja",
+      "tamilMeaning": "உருளைக்கிழங்கு.",
+      "englishMeaning": "potato",
+      "sourceEnglish": "potato",
+      "category": "Crops and Harvesting",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시장에서 감자를 샀어요.",
+        "romanization": "Sijangeseo gamjareul sasseoyo.",
+        "tamilMeaning": "சந்தையில் உருளைக்கிழங்கு வாங்கினேன்.",
+        "englishMeaning": "I bought potatoes at the market.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "crops-and-harvesting"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v029",
+      "chapter": 45,
+      "korean": "낫",
+      "romanization": "nat",
+      "tamilMeaning": "அரிவாள்.",
+      "englishMeaning": "sickle",
+      "sourceEnglish": "sickle",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "낫이 날카로우니까 조심하세요.",
+        "romanization": "Nasi nalkarounikka josimhaseyo.",
+        "tamilMeaning": "அரிவாள் கூர்மையானது; கவனமாக இருங்கள்.",
+        "englishMeaning": "The sickle is sharp, so be careful.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v030",
+      "chapter": 45,
+      "korean": "고라니",
+      "romanization": "gorani",
+      "tamilMeaning": "நீர் மான்.",
+      "englishMeaning": "water deer",
+      "sourceEnglish": "water deer",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산에서 고라니를 봤어요.",
+        "romanization": "Saneseo goranireul bwasseoyo.",
+        "tamilMeaning": "மலையில் நீர் மானைப் பார்த்தேன்.",
+        "englishMeaning": "I saw a water deer on the mountain.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v031",
+      "chapter": 45,
+      "korean": "잎사귀",
+      "romanization": "ipsagwi",
+      "tamilMeaning": "இலை.",
+      "englishMeaning": "leaf",
+      "sourceEnglish": "leaf",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가을에 잎사귀가 떨어져요.",
+        "romanization": "Gaeure ipsagwiga tteoreojyeoyo.",
+        "tamilMeaning": "இலையுதிர் காலத்தில் இலைகள் உதிர்கின்றன.",
+        "englishMeaning": "The leaves fall in autumn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v032",
+      "chapter": 45,
+      "korean": "나뭇가지",
+      "romanization": "namutgaji",
+      "tamilMeaning": "மரக்கிளை.",
+      "englishMeaning": "tree branch",
+      "sourceEnglish": "tree branch",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바람에 나뭇가지가 부러졌어요.",
+        "romanization": "Barame namutgajiga bureojyeosseoyo.",
+        "tamilMeaning": "காற்றில் மரக்கிளை முறிந்தது.",
+        "englishMeaning": "The tree branch broke in the wind.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v033",
+      "chapter": 45,
+      "korean": "트랙터",
+      "romanization": "teuraekteo",
+      "tamilMeaning": "டிராக்டர்.",
+      "englishMeaning": "tractor",
+      "sourceEnglish": "tractor",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 트랙터를 운전할 수 있어요.",
+        "romanization": "Jeoneun teuraekteoreul unjeonhal su isseoyo.",
+        "tamilMeaning": "என்னால் டிராக்டர் ஓட்ட முடியும்.",
+        "englishMeaning": "I can drive a tractor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v034",
+      "chapter": 45,
+      "korean": "케이블타이",
+      "romanization": "keibeultai",
+      "tamilMeaning": "கேபிள் டை.",
+      "englishMeaning": "cable tie",
+      "sourceEnglish": "cable tie",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "케이블타이로 전선을 묶어요.",
+        "romanization": "Keibeultairo jeonseoneul mukkeoyo.",
+        "tamilMeaning": "கேபிள் டையால் மின்கம்பிகளைக் கட்டுகிறேன்.",
+        "englishMeaning": "I tie the wires with a cable tie.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v035",
+      "chapter": 45,
+      "korean": "파이다",
+      "romanization": "paida",
+      "tamilMeaning": "தோண்டப்படுதல்.",
+      "englishMeaning": "to be dug",
+      "sourceEnglish": "to be dug",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 많이 와서 길이 파였어요.",
+        "romanization": "Biga mani waseo giri payeosseoyo.",
+        "tamilMeaning": "மழை அதிகமாகப் பெய்ததால் பாதையில் பள்ளம் விழுந்தது.",
+        "englishMeaning": "It rained a lot, so holes were dug in the road.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v036",
+      "chapter": 45,
+      "korean": "따 먹다",
+      "romanization": "tta meokda",
+      "tamilMeaning": "பறித்துச் சாப்பிடுதல்.",
+      "englishMeaning": "to pick and eat",
+      "sourceEnglish": "to pick and eat",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구와 딸기를 따 먹었어요.",
+        "romanization": "Chinguwa ttalgireul tta meogeosseoyo.",
+        "tamilMeaning": "நண்பருடன் ஸ்ட்ராபெர்ரி பறித்துச் சாப்பிட்டேன்.",
+        "englishMeaning": "I picked and ate strawberries with a friend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v037",
+      "chapter": 45,
+      "korean": "벼를 베다",
+      "romanization": "byeoreul beda",
+      "tamilMeaning": "நெல் அறுத்தல்.",
+      "englishMeaning": "to cut rice stalks",
+      "sourceEnglish": "to cut rice stalks",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "10월에 벼를 베요.",
+        "romanization": "Siwore byeoreul beyo.",
+        "tamilMeaning": "அக்டோபர் மாதத்தில் நெல் அறுக்கிறோம்.",
+        "englishMeaning": "We cut the rice stalks in October.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v038",
+      "chapter": 45,
+      "korean": "넘어지다",
+      "romanization": "neomeojida",
+      "tamilMeaning": "விழுதல்; சாய்தல்.",
+      "englishMeaning": "to fall over",
+      "sourceEnglish": "to fall over",
+      "category": "Field Crops Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바람이 불어서 나무가 넘어졌어요.",
+        "romanization": "Barami bureoseo namuga neomeojyeosseoyo.",
+        "tamilMeaning": "காற்று வீசியதால் மரம் சாய்ந்தது.",
+        "englishMeaning": "The wind blew, so the tree fell over.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "field-crops-related-words"
+      ],
+      "sourcePage": 157
+    },
+    {
+      "id": "ch45-v039",
+      "chapter": 45,
+      "korean": "과수원",
+      "romanization": "gwasuwon",
+      "tamilMeaning": "பழத்தோட்டம்.",
+      "englishMeaning": "orchard",
+      "sourceEnglish": "orchard",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "과수원에 사과나무가 많아요.",
+        "romanization": "Gwasuwone sagwanamuga manayo.",
+        "tamilMeaning": "பழத்தோட்டத்தில் ஆப்பிள் மரங்கள் அதிகமாக உள்ளன.",
+        "englishMeaning": "There are many apple trees in the orchard.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v040",
+      "chapter": 45,
+      "korean": "봉지를 씌우다",
+      "romanization": "bongjireul ssuiuda",
+      "tamilMeaning": "பையால் மூடுதல்.",
+      "englishMeaning": "to cover with a bag",
+      "sourceEnglish": "to cover with a bag",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배에 종이 봉지를 씌워요.",
+        "romanization": "Baee jongi bongjireul ssuiwoyo.",
+        "tamilMeaning": "பேரிக்காய்களைக் காகிதப் பையால் மூடுகிறேன்.",
+        "englishMeaning": "I cover the pears with paper bags.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v041",
+      "chapter": 45,
+      "korean": "수확하다",
+      "romanization": "suhwakhada",
+      "tamilMeaning": "அறுவடை செய்தல்.",
+      "englishMeaning": "to harvest",
+      "sourceEnglish": "to harvest",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가을에 사과를 수확해요.",
+        "romanization": "Gaeure sagwareul suhwakhaeyo.",
+        "tamilMeaning": "இலையுதிர் காலத்தில் ஆப்பிள் அறுவடை செய்கிறோம்.",
+        "englishMeaning": "We harvest apples in autumn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v042",
+      "chapter": 45,
+      "korean": "사다리",
+      "romanization": "sadari",
+      "tamilMeaning": "ஏணி.",
+      "englishMeaning": "ladder",
+      "sourceEnglish": "ladder",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사다리가 높아서 무서워요.",
+        "romanization": "Sadariga nopaseo museowoyo.",
+        "tamilMeaning": "ஏணி உயரமாக இருப்பதால் பயமாக உள்ளது.",
+        "englishMeaning": "The ladder is high, so I am scared.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v043",
+      "chapter": 45,
+      "korean": "마스크를 쓰다",
+      "romanization": "maseukeureul sseuda",
+      "tamilMeaning": "முகக்கவசம் அணிதல்.",
+      "englishMeaning": "to wear a mask",
+      "sourceEnglish": "to wear a mask",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼지가 많아서 마스크를 써요.",
+        "romanization": "Meonjiga manaseo maseukeureul sseoyo.",
+        "tamilMeaning": "தூசி அதிகமாக இருப்பதால் முகக்கவசம் அணிகிறேன்.",
+        "englishMeaning": "It is dusty, so I wear a mask.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v044",
+      "chapter": 45,
+      "korean": "농약을 뿌리다",
+      "romanization": "nongyageul ppurida",
+      "tamilMeaning": "பூச்சிக்கொல்லி தெளித்தல்.",
+      "englishMeaning": "to spray pesticides",
+      "sourceEnglish": "to spray pesticides",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바람이 불 때 농약을 뿌리지 마세요.",
+        "romanization": "Barami bul ttae nongyageul ppuriji maseyo.",
+        "tamilMeaning": "காற்று வீசும்போது பூச்சிக்கொல்லி தெளிக்காதீர்கள்.",
+        "englishMeaning": "Do not spray pesticides when the wind is blowing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v045",
+      "chapter": 45,
+      "korean": "장갑을 끼다",
+      "romanization": "janggabeul kkida",
+      "tamilMeaning": "கையுறை அணிதல்.",
+      "englishMeaning": "to wear gloves",
+      "sourceEnglish": "to wear gloves",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업하기 전에 장갑을 끼세요.",
+        "romanization": "Jageophagi jeone janggabeul kkiseyo.",
+        "tamilMeaning": "வேலை செய்வதற்கு முன் கையுறை அணியுங்கள்.",
+        "englishMeaning": "Put on gloves before you work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v046",
+      "chapter": 45,
+      "korean": "예초기",
+      "romanization": "yechogi",
+      "tamilMeaning": "புல்வெட்டும் இயந்திரம்.",
+      "englishMeaning": "weed cutter",
+      "sourceEnglish": "weed cutter",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v046.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예초기 소리가 커요.",
+        "romanization": "Yechogi soriga keoyo.",
+        "tamilMeaning": "புல்வெட்டும் இயந்திரத்தின் சத்தம் அதிகமாக உள்ளது.",
+        "englishMeaning": "The weed cutter is loud.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v047",
+      "chapter": 45,
+      "korean": "잡초를 제거하다",
+      "romanization": "japchoreul jegeohada",
+      "tamilMeaning": "களை அகற்றுதல்.",
+      "englishMeaning": "to remove weeds",
+      "sourceEnglish": "to remove weeds",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v047.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 온 후에 잡초를 제거해요.",
+        "romanization": "Biga on hue japchoreul jegeohaeyo.",
+        "tamilMeaning": "மழை பெய்த பிறகு களைகளை அகற்றுகிறேன்.",
+        "englishMeaning": "I remove the weeds after it rains.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v048",
+      "chapter": 45,
+      "korean": "나르다",
+      "romanization": "nareuda",
+      "tamilMeaning": "சுமந்து செல்லுதல்.",
+      "englishMeaning": "to carry",
+      "sourceEnglish": "to carry",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v048.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 사람이 상자를 날라요.",
+        "romanization": "Du sarami sangjareul nallayo.",
+        "tamilMeaning": "இருவர் பெட்டிகளைச் சுமந்து செல்கிறார்கள்.",
+        "englishMeaning": "Two people carry the boxes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v049",
+      "chapter": 45,
+      "korean": "모으다",
+      "romanization": "moeuda",
+      "tamilMeaning": "சேகரித்தல்.",
+      "englishMeaning": "to gather",
+      "sourceEnglish": "to gather",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v049.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "딴 과일을 한곳에 모아요.",
+        "romanization": "Ttan gwaireul hangose moayo.",
+        "tamilMeaning": "பறித்த பழங்களை ஒரே இடத்தில் சேகரிக்கிறேன்.",
+        "englishMeaning": "I gather the picked fruit in one place.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v050",
+      "chapter": 45,
+      "korean": "상자에 담다",
+      "romanization": "sangjae damda",
+      "tamilMeaning": "பெட்டியில் இடுதல்.",
+      "englishMeaning": "to put into a box",
+      "sourceEnglish": "to put into a box",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v050.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포도를 상자에 담아요.",
+        "romanization": "Podoreul sangjae damayo.",
+        "tamilMeaning": "திராட்சையைப் பெட்டியில் இடுகிறேன்.",
+        "englishMeaning": "I put the grapes into a box.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v051",
+      "chapter": 45,
+      "korean": "트럭에 싣다",
+      "romanization": "teureoge sitda",
+      "tamilMeaning": "லாரியில் ஏற்றுதல்.",
+      "englishMeaning": "to load onto a truck",
+      "sourceEnglish": "to load onto a truck",
+      "category": "Orchard Cultivation",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v051.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배추를 트럭에 실어요.",
+        "romanization": "Baechureul teureoge sireoyo.",
+        "tamilMeaning": "சீன முட்டைக்கோஸை லாரியில் ஏற்றுகிறேன்.",
+        "englishMeaning": "I load the cabbages onto a truck.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-cultivation"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v052",
+      "chapter": 45,
+      "korean": "과일",
+      "romanization": "gwail",
+      "tamilMeaning": "பழம்.",
+      "englishMeaning": "fruit",
+      "sourceEnglish": "fruit",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v052.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 과일을 좋아해요.",
+        "romanization": "Jeoneun gwaireul joahaeyo.",
+        "tamilMeaning": "எனக்குப் பழங்கள் பிடிக்கும்.",
+        "englishMeaning": "I like fruit.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v053",
+      "chapter": 45,
+      "korean": "복숭아",
+      "romanization": "boksunga",
+      "tamilMeaning": "பீச் பழம்.",
+      "englishMeaning": "peach",
+      "sourceEnglish": "peach",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v053.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "복숭아가 달고 맛있어요.",
+        "romanization": "Boksungaga dalgo masisseoyo.",
+        "tamilMeaning": "பீச் பழம் இனிப்பாகவும் சுவையாகவும் உள்ளது.",
+        "englishMeaning": "The peach is sweet and delicious.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v054",
+      "chapter": 45,
+      "korean": "참외",
+      "romanization": "chamoe",
+      "tamilMeaning": "கொரிய முலாம்பழம்.",
+      "englishMeaning": "oriental melon",
+      "sourceEnglish": "oriental melon",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v054.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여름에 참외를 많이 먹어요.",
+        "romanization": "Yeoreume chamoereul mani meogeoyo.",
+        "tamilMeaning": "கோடைக்காலத்தில் கொரிய முலாம்பழத்தை அதிகம் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat a lot of oriental melons in summer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v055",
+      "chapter": 45,
+      "korean": "배",
+      "romanization": "bae",
+      "tamilMeaning": "பேரிக்காய்.",
+      "englishMeaning": "pear",
+      "sourceEnglish": "pear",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v055.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배를 깎아서 먹어요.",
+        "romanization": "Baereul kkakkaseo meogeoyo.",
+        "tamilMeaning": "பேரிக்காயைத் தோல் சீவிச் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I peel the pear and eat it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v056",
+      "chapter": 45,
+      "korean": "감",
+      "romanization": "gam",
+      "tamilMeaning": "பெர்சிமன் பழம்.",
+      "englishMeaning": "persimmon",
+      "sourceEnglish": "persimmon",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v056.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감나무에 감이 많아요.",
+        "romanization": "Gamnamue gami manayo.",
+        "tamilMeaning": "பெர்சிமன் மரத்தில் பழங்கள் அதிகமாக உள்ளன.",
+        "englishMeaning": "There are many persimmons on the persimmon tree.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v057",
+      "chapter": 45,
+      "korean": "귤",
+      "romanization": "gyul",
+      "tamilMeaning": "மாண்டரின் ஆரஞ்சு.",
+      "englishMeaning": "tangerine",
+      "sourceEnglish": "tangerine",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v057.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "귤을 한 상자 샀어요.",
+        "romanization": "Gyureul han sangja sasseoyo.",
+        "tamilMeaning": "ஒரு பெட்டி மாண்டரின் ஆரஞ்சு வாங்கினேன்.",
+        "englishMeaning": "I bought a box of tangerines.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v058",
+      "chapter": 45,
+      "korean": "블루베리",
+      "romanization": "beulluberi",
+      "tamilMeaning": "புளூபெர்ரி.",
+      "englishMeaning": "blueberry",
+      "sourceEnglish": "blueberry",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v058.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "블루베리는 작고 동그래요.",
+        "romanization": "Beulluberineun jakgo donggeuraeyo.",
+        "tamilMeaning": "புளூபெர்ரி சிறியதாகவும் உருண்டையாகவும் இருக்கும்.",
+        "englishMeaning": "Blueberries are small and round.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v059",
+      "chapter": 45,
+      "korean": "포도",
+      "romanization": "podo",
+      "tamilMeaning": "திராட்சை.",
+      "englishMeaning": "grape",
+      "sourceEnglish": "grape",
+      "category": "Fruit",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v059.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포도를 씻어서 드세요.",
+        "romanization": "Podoreul ssiseoseo deuseyo.",
+        "tamilMeaning": "திராட்சையைக் கழுவிச் சாப்பிடுங்கள்.",
+        "englishMeaning": "Wash the grapes before you eat them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "fruit"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v060",
+      "chapter": 45,
+      "korean": "살짝",
+      "romanization": "saljjak",
+      "tamilMeaning": "லேசாக; மெதுவாக.",
+      "englishMeaning": "lightly",
+      "sourceEnglish": "lightly",
+      "category": "Orchard Cultivation Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v060.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문을 살짝 닫아 주세요.",
+        "romanization": "Muneul saljjak dada juseyo.",
+        "tamilMeaning": "கதவை மெதுவாக மூடுங்கள்.",
+        "englishMeaning": "Please close the door lightly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-related-words"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v061",
+      "chapter": 45,
+      "korean": "익다",
+      "romanization": "ikda",
+      "tamilMeaning": "பழுத்தல்.",
+      "englishMeaning": "to ripen",
+      "sourceEnglish": "to ripen",
+      "category": "Orchard Cultivation Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v061.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감이 아직 안 익었어요.",
+        "romanization": "Gami ajik an igeosseoyo.",
+        "tamilMeaning": "பெர்சிமன் பழம் இன்னும் பழுக்கவில்லை.",
+        "englishMeaning": "The persimmons have not ripened yet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-related-words"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v062",
+      "chapter": 45,
+      "korean": "붉다",
+      "romanization": "bukda",
+      "tamilMeaning": "சிவப்பாக இருத்தல்.",
+      "englishMeaning": "to be red",
+      "sourceEnglish": "to be red",
+      "category": "Orchard Cultivation Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v062.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 사과는 색이 붉어요.",
+        "romanization": "I sagwaneun saegi bulgeoyo.",
+        "tamilMeaning": "இந்த ஆப்பிள் சிவப்பு நிறத்தில் உள்ளது.",
+        "englishMeaning": "This apple is red.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-related-words"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v063",
+      "chapter": 45,
+      "korean": "변하다",
+      "romanization": "byeonhada",
+      "tamilMeaning": "மாறுதல்.",
+      "englishMeaning": "to change",
+      "sourceEnglish": "to change",
+      "category": "Orchard Cultivation Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v063.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가을에 나뭇잎 색이 변해요.",
+        "romanization": "Gaeure namunnip saegi byeonhaeyo.",
+        "tamilMeaning": "இலையுதிர் காலத்தில் இலைகளின் நிறம் மாறுகிறது.",
+        "englishMeaning": "The color of the leaves changes in autumn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-45",
+        "orchard-related-words"
+      ],
+      "sourcePage": 160
+    },
+    {
+      "id": "ch45-v064",
+      "chapter": 45,
+      "korean": "손자국이 남다",
+      "romanization": "sonjagugi namda",
+      "tamilMeaning": "கைத்தடம் பதிதல்.",
+      "englishMeaning": "to have handprints",
+      "sourceEnglish": "to have handprints",
+      "category": "Orchard Cultivation Related Words",
+      "image": "/images/chapter-45/vocabulary/items/ch45-v064.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유리에 손자국이 남았어요.",
+        "romanization": "Yurie sonjagugi namasseoyo.",
+        "tamilMeaning": "கண்ணாடியில் கைத்தடம் பதிந்துள்ளது.",
+        "englishMeaning": "There are handprints on the glass.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-45",
+        "orchard-related-words"
+      ],
+      "sourcePage": 160
+    }
+  ]
+}

@@ -1,0 +1,2156 @@
+{
+  "chapter": 45,
+  "sourceFile": "45.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-23",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 156–165. The sidecar preserves the opener and objectives, all 64 vocabulary entries from pages 157 and 160, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the smart farm article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 248–252 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 248, 249, 250, 251, and 252 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. Sentence and conversation completion, picture conversations, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "In the page 162 conversation, the fifth turn is labeled 사장님 although the other matching turns are labeled 반장님. The printed label is kept and noted beside the dialogue. Printed English wording such as “water deers” on page 159 is also kept as printed.",
+    "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 156,
+      "title": {
+        "korean": "농작물 재배",
+        "sourceEnglish": "Crop Cultivation",
+        "learnerTamil": "பயிர்ச் சாகுபடி"
+      },
+      "image": "/images/chapter-45/source-pages/page-156.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "농작물 재배",
+            "sourceEnglish": "Crop Cultivation",
+            "learnerTamil": "பயிர்ச் சாகுபடி"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 156,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/hero-crop-cultivation.webp",
+            "alt": "Printed page 156 Chapter 45 opener showing a worker in a cap and gloves picking oranges into a blue crate, plus two speech bubbles about which fruit to pick.",
+            "width": 1655,
+            "height": 1570
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)ㄹ까 하다 · -지 말고",
+              "learnerEnglish": "Grammar: -(으)ㄹ까 하다 · -지 말고"
+            },
+            {
+              "korean": "전작 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Field Crops",
+              "learnerTamil": "வயல் பயிர்கள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "과수 재배 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Orchard Cultivation",
+              "learnerTamil": "பழமரச் சாகுபடி தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 스마트팜",
+              "sourceEnglish": "Culture & Information: Smart Farms",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: ஸ்மார்ட் பண்ணைகள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "이것도 딸까요?",
+              "learnerEnglish": "Shall I pick this one too?",
+              "learnerTamil": "இதையும் பறிக்கட்டுமா?"
+            },
+            {
+              "korean": "아니요. 작은 것은 따지 말고 큰 것만 따세요.",
+              "learnerEnglish": "No. Don't pick the small ones; pick only the big ones.",
+              "learnerTamil": "வேண்டாம். சிறியவற்றைப் பறிக்காமல் பெரியவற்றை மட்டும் பறியுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 156,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "농작물 재배에 필요한 어휘와 표현을 사용할 수 있다.",
+              "sourceEnglish": "Can use the vocabulary and expressions needed for farm work.",
+              "learnerTamil": "பயிர்ச் சாகுபடிக்குத் தேவையான சொற்களையும் சொற்றொடர்களையும் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "작업 중 금지 사항에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about prohibited actions during work.",
+              "learnerTamil": "வேலையின்போது செய்யக் கூடாதவற்றைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 157,
+      "title": {
+        "korean": "어휘 1 · 전작",
+        "sourceEnglish": "VOCABULARY 1 · Field Crops",
+        "learnerTamil": "சொற்கள் 1 · வயல் பயிர்கள்"
+      },
+      "image": "/images/chapter-45/source-pages/page-157.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "field-crops-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "전작 관련 어휘",
+            "sourceEnglish": "Field Crops",
+            "learnerTamil": "வயல் பயிர்கள் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 157,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/vocabulary/field-crops.webp",
+            "alt": "Printed page 157 farm scene with seventeen labels across a paddy and a field, above photos of seven crops grouped under picking, pulling out, and digging.",
+            "width": 1344,
+            "height": 1362
+          },
+          "vocabularyIds": [
+            "ch45-v001",
+            "ch45-v002",
+            "ch45-v003",
+            "ch45-v004",
+            "ch45-v005",
+            "ch45-v006",
+            "ch45-v007",
+            "ch45-v008",
+            "ch45-v009",
+            "ch45-v010",
+            "ch45-v011",
+            "ch45-v012",
+            "ch45-v013",
+            "ch45-v014",
+            "ch45-v015",
+            "ch45-v016",
+            "ch45-v017"
+          ]
+        },
+        {
+          "id": "crops-and-harvesting-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "농작물",
+            "sourceEnglish": "crop",
+            "learnerTamil": "பயிர்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 157,
+            "verification": "verified",
+            "note": "Below the scene, the page groups seven crops by harvesting verb: 따다 (고추, 오이, 호박), 뽑다 (배추, 무), and 캐다 (고구마, 감자)."
+          },
+          "vocabularyIds": [
+            "ch45-v018",
+            "ch45-v019",
+            "ch45-v020",
+            "ch45-v021",
+            "ch45-v022",
+            "ch45-v023",
+            "ch45-v024",
+            "ch45-v025",
+            "ch45-v026",
+            "ch45-v027",
+            "ch45-v028"
+          ]
+        },
+        {
+          "id": "field-crops-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 157,
+            "verification": "verified",
+            "note": "The blue strip below the page 157 vocabulary contains ten related words."
+          },
+          "vocabularyIds": [
+            "ch45-v029",
+            "ch45-v030",
+            "ch45-v031",
+            "ch45-v032",
+            "ch45-v033",
+            "ch45-v034",
+            "ch45-v035",
+            "ch45-v036",
+            "ch45-v037",
+            "ch45-v038"
+          ]
+        },
+        {
+          "id": "field-work-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 157,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/field-work-sentences.webp",
+            "alt": "Printed page 157 four-item word bank, one completed example, and three pictures of field work beside unanswered sentences.",
+            "width": 1340,
+            "height": 559
+          },
+          "examples": [
+            {
+              "korean": "감자를 캐고 있어요.",
+              "learnerEnglish": "I am digging up potatoes.",
+              "learnerTamil": "உருளைக்கிழங்கைத் தோண்டி எடுத்துக்கொண்டிருக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "field-work-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "주다",
+                  "learnerEnglish": "to give; to apply",
+                  "learnerTamil": "கொடுத்தல்; இடுதல்"
+                },
+                {
+                  "korean": "뽑다",
+                  "learnerEnglish": "to pull out",
+                  "learnerTamil": "பிடுங்குதல்"
+                },
+                {
+                  "korean": "캐다",
+                  "learnerEnglish": "to dig up",
+                  "learnerTamil": "தோண்டி எடுத்தல்"
+                },
+                {
+                  "korean": "파다",
+                  "learnerEnglish": "to dig",
+                  "learnerTamil": "தோண்டுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "field-work-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 배추를 ____________________.",
+                    "learnerEnglish": "(1) ____________________ the cabbage.",
+                    "learnerTamil": "(1) சீன முட்டைக்கோஸை ____________________."
+                  }
+                },
+                {
+                  "id": "field-work-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 거름을 ____________________.",
+                    "learnerEnglish": "(2) ____________________ the fertilizer.",
+                    "learnerTamil": "(2) எருவை ____________________."
+                  }
+                },
+                {
+                  "id": "field-work-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 땅을 ____________________.",
+                    "learnerEnglish": "(3) ____________________ the ground.",
+                    "learnerTamil": "(3) நிலத்தை ____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the word bank and three sentence blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 158,
+      "title": {
+        "korean": "문법 1 · -(으)ㄹ까 하다",
+        "sourceEnglish": "GRAMMAR 1 · -(으)ㄹ까 하다",
+        "learnerTamil": "இலக்கணம் 1 · -(으)ㄹ까 하다"
+      },
+      "image": "/images/chapter-45/source-pages/page-158.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eulkka-hada-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ까 하다",
+            "learnerEnglish": "Grammar: -(으)ㄹ까 하다",
+            "learnerTamil": "உறுதியாகாத திட்டத்தைச் சொல்லும் -(으)ㄹ까 하다"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 158,
+            "verification": "verified",
+            "note": "The printed English explanation does not translate the Korean sentence 주어는 1인칭이 된다 (the subject is the first person)."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/grammar/eulkka-hada-pattern.webp",
+            "alt": "Printed page 158 explanation, conjugation table, and examples for -(으)ㄹ까 하다.",
+            "width": 1340,
+            "height": 755
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ까 하다’는 동사에 붙어 확실하게 정하지는 않았지만 할 의지가 있음을 나타낸다. 주어는 1인칭이 된다.",
+              "sourceEnglish": "‘-(으)ㄹ까 하다’ attaches to a verb to express that an intention to do something has not yet been decided for certain.",
+              "learnerEnglish": "The subject is the first person (I or we).",
+              "learnerTamil": "‘-(으)ㄹ까 하다’ வினைச்சொல்லுடன் சேர்ந்து, உறுதியாக முடிவு செய்யாவிட்டாலும் ஒன்றைச் செய்யும் எண்ணம் இருப்பதைக் காட்டுகிறது. எழுவாய் தன்மை (நான் / நாங்கள்) ஆக இருக்கும்."
+            },
+            {
+              "korean": "받침 ○: -을까 하다 (읽다 → 읽을까 하다)\n받침 ×, 받침 ‘ㄹ’: -ㄹ까 하다 (자다 → 잘까 하다, 열다 → 열까 하다)",
+              "learnerEnglish": "After a final consonant use -을까 하다; after a vowel or a final ㄹ use -ㄹ까 하다.",
+              "learnerTamil": "இறுதி மெய் இருந்தால் -을까 하다; இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ இருந்தால் -ㄹ까 하다."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "날씨가 추우니까 오늘은 따뜻한 음식을 먹을까 해요.",
+              "learnerEnglish": "It is cold, so I am thinking of eating something warm today.",
+              "learnerTamil": "குளிராக இருப்பதால் இன்று சூடான உணவு சாப்பிடலாமா என்று நினைக்கிறேன்."
+            },
+            {
+              "korean": "내일은 밭에 씨앗을 뿌릴까 해요.",
+              "learnerEnglish": "I am thinking of sowing seeds in the field tomorrow.",
+              "learnerTamil": "நாளை தோட்டத்தில் விதை தூவலாமா என்று நினைக்கிறேன்."
+            },
+            {
+              "korean": "가: 닛차난 씨, 점심 먹고 뭘 할 거예요?\n나: 저는 작업장 청소를 할까 해요.",
+              "learnerEnglish": "A: Nitchanan, what will you do after lunch?\nB: I am thinking of cleaning the workplace.",
+              "learnerTamil": "அ: நிட்சனன், மதிய உணவு சாப்பிட்ட பிறகு என்ன செய்யப் போகிறீர்கள்?\nஆ: நான் வேலை இடத்தைச் சுத்தம் செய்யலாமா என்று நினைக்கிறேன்."
+            }
+          ]
+        },
+        {
+          "id": "eulkka-hada-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 ‘-(으)ㄹ까 하다’를 사용해 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations using ‘-(으)ㄹ까 하다’.",
+            "learnerTamil": "படங்களைப் பார்த்து ‘-(으)ㄹ까 하다’ பயன்படுத்தி உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 158,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/eulkka-hada-conversations.webp",
+            "alt": "Printed page 158 four pictures with verb labels beside unanswered conversations about plans on a farm.",
+            "width": 1340,
+            "height": 537
+          },
+          "activities": [
+            {
+              "id": "eulkka-hada-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 ‘-(으)ㄹ까 하다’를 사용해 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations using ‘-(으)ㄹ까 하다’.",
+                "learnerTamil": "படங்களைப் பார்த்து ‘-(으)ㄹ까 하다’ பயன்படுத்தி உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "eulkka-hada-conversation-1",
+                  "prompt": {
+                    "korean": "(1) [따다] 가: 오후에 뭘 할 거예요?\n나: 오이를 ____________________.",
+                    "learnerEnglish": "(1) [to pick] A: What will you do in the afternoon?\nB: ____________________ the cucumbers.",
+                    "learnerTamil": "(1) [பறித்தல்] அ: பிற்பகலில் என்ன செய்யப் போகிறீர்கள்?\nஆ: வெள்ளரிக்காயை ____________________."
+                  }
+                },
+                {
+                  "id": "eulkka-hada-conversation-2",
+                  "prompt": {
+                    "korean": "(2) [심다] 가: 내일은 뭘 할 거예요?\n나: 밭에 모종을 ____________________.",
+                    "learnerEnglish": "(2) [to plant] A: What will you do tomorrow?\nB: ____________________ the seedlings in the field.",
+                    "learnerTamil": "(2) [நடுதல்] அ: நாளை என்ன செய்யப் போகிறீர்கள்?\nஆ: தோட்டத்தில் நாற்றுகளை ____________________."
+                  }
+                },
+                {
+                  "id": "eulkka-hada-conversation-3",
+                  "prompt": {
+                    "korean": "(3) [사다] 가: 뭘 사실 거예요?\n나: 파종 상자를 ____________________.",
+                    "learnerEnglish": "(3) [to buy] A: What will you buy?\nB: ____________________ sowing trays.",
+                    "learnerTamil": "(3) [வாங்குதல்] அ: என்ன வாங்கப் போகிறீர்கள்?\nஆ: விதைத் தட்டுகளை ____________________."
+                  }
+                },
+                {
+                  "id": "eulkka-hada-conversation-4",
+                  "prompt": {
+                    "korean": "(4) [설치하다] 가: 주말에 뭘 하실 거예요?\n나: 비닐하우스를 ____________________.",
+                    "learnerEnglish": "(4) [to set up] A: What will you do on the weekend?\nB: ____________________ the greenhouse.",
+                    "learnerTamil": "(4) [அமைத்தல்] அ: வார இறுதியில் என்ன செய்யப் போகிறீர்கள்?\nஆ: பசுமைக்குடிலை ____________________."
+                  }
+                }
+              ],
+              "note": "The verb in square brackets is the label printed under each picture. All four blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "eulkka-hada-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 158,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/eulkka-hada-speaking.webp",
+            "alt": "Printed page 158 completed example about moving fertilizer with a cart and four picture pairs that match a farm task with a tool.",
+            "width": 1340,
+            "height": 756
+          },
+          "examples": [
+            {
+              "korean": "가: 어떻게 비료를 옮길 거예요?\n나: 수레로 옮길까 해요.",
+              "learnerEnglish": "A: How will you move the fertilizer?\nB: I am thinking of moving it with a cart.",
+              "learnerTamil": "அ: உரத்தை எப்படி எடுத்துச் செல்லப் போகிறீர்கள்?\nஆ: தள்ளுவண்டியில் எடுத்துச் செல்லலாமா என்று நினைக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eulkka-hada-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல படங்களைப் பார்த்து உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 모판을 옮기다 → 트랙터",
+                  "learnerEnglish": "(1) move the seedbed → tractor",
+                  "learnerTamil": "(1) நாற்றங்காலை எடுத்துச் செல்லுதல் → டிராக்டர்"
+                },
+                {
+                  "korean": "(2) 감자를 캐다 → 호미",
+                  "learnerEnglish": "(2) dig up potatoes → hoe",
+                  "learnerTamil": "(2) உருளைக்கிழங்கைத் தோண்டி எடுத்தல் → களைக்கொத்து"
+                },
+                {
+                  "korean": "(3) 벼를 베다 → 낫",
+                  "learnerEnglish": "(3) cut rice stalks → sickle",
+                  "learnerTamil": "(3) நெல் அறுத்தல் → அரிவாள்"
+                },
+                {
+                  "korean": "(4) 밭에 물을 주다 → 호스",
+                  "learnerEnglish": "(4) water the field → hose",
+                  "learnerTamil": "(4) தோட்டத்திற்கு நீர் விடுதல் → ஹோஸ் குழாய்"
+                }
+              ],
+              "note": "Only the printed example is complete; the four picture pairs remain speaking prompts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 159,
+      "title": {
+        "korean": "대화 1 · 전작",
+        "sourceEnglish": "CONVERSATION 1 · Field Crops",
+        "learnerTamil": "உரையாடல் 1 · வயல் பயிர்கள்"
+      },
+      "image": "/images/chapter-45/source-pages/page-159.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "damaged-field-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 159,
+            "verification": "verified",
+            "note": "Printed audio track 248; no playable recording was supplied or found. The printed English “the field is a mess. the ground is dug up” and “water deers” is kept as printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/conversation/damaged-field-dialogue.webp",
+            "alt": "Printed page 159 conversation between Thalindu and the farm owner about a field damaged by water deer, with a photo of a worker holding wire netting.",
+            "width": 1344,
+            "height": 894
+          },
+          "audio": {
+            "track": 248,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "사장님, 밭이 엉망이에요. 땅도 파이고 나뭇가지들도 다 부러졌어요.",
+                  "sourceEnglish": "Sajangnim, the field is a mess. the ground is dug up and the tree branches are all broken.",
+                  "learnerTamil": "முதலாளி, தோட்டம் அலங்கோலமாக இருக்கிறது. நிலமும் தோண்டப்பட்டு, மரக்கிளைகளும் எல்லாம் முறிந்துவிட்டன."
+                }
+              ]
+            },
+            {
+              "speaker": "사장님",
+              "speakerEnglish": "Sajangnim",
+              "lines": [
+                {
+                  "korean": "이런, 밤에 고라니가 내려와서 열매와 잎사귀를 따 먹은 것 같네요.",
+                  "sourceEnglish": "Oh no, it seems like the water deers came down at night and ate the fruits and leaves.",
+                  "learnerTamil": "அடடா, இரவில் நீர் மான்கள் இறங்கி வந்து காய்களையும் இலைகளையும் பறித்துத் தின்றுவிட்டன போலிருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "여기 보니까 울타리망 밑으로 들어온 것 같아요.",
+                  "sourceEnglish": "It looks like they got in under the net fence here.",
+                  "learnerTamil": "இங்கே பார்த்தால், வலை வேலிக்கு அடியில் நுழைந்து வந்தது போலிருக்கிறது."
+                }
+              ]
+            },
+            {
+              "speaker": "사장님",
+              "speakerEnglish": "Sajangnim",
+              "lines": [
+                {
+                  "korean": "그러네요. 울타리망을 튼튼한 것으로 다시 쳐야겠어요. 창고에 울타리망이 있는데 좀 갖다주세요.",
+                  "sourceEnglish": "Right, we should put up a sturdier net fence. There is one in the warehouse, could you go get it please?",
+                  "learnerTamil": "ஆமாம். உறுதியான வலை வேலியை மீண்டும் அமைக்க வேண்டும். கிடங்கில் வலை வேலி இருக்கிறது; கொஞ்சம் கொண்டு வாருங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "다린두",
+              "speakerEnglish": "Thalindu",
+              "lines": [
+                {
+                  "korean": "네. 여기 지주대도 넘어져서 다시 박아야겠어요.",
+                  "sourceEnglish": "Sure. Also, the support posts have fallen over, so we’ll have to put them back in place.",
+                  "learnerTamil": "சரி. இங்கே தாங்கு கம்புகளும் சாய்ந்துவிட்டதால் மீண்டும் அடித்து நட வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "사장님",
+              "speakerEnglish": "Sajangnim",
+              "lines": [
+                {
+                  "korean": "그럼 망치하고 케이블타이도 같이 가져오세요.",
+                  "sourceEnglish": "Then bring the hammer and cable ties as well.",
+                  "learnerTamil": "அப்படியானால் சுத்தியலையும் கேபிள் டைகளையும் சேர்த்துக் கொண்டு வாருங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damaged-field-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 159,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/damaged-field-answer-me.webp",
+            "alt": "Printed page 159 two unanswered comprehension questions about the problem in the field and what to bring from the warehouse.",
+            "width": 1344,
+            "height": 239
+          },
+          "activities": [
+            {
+              "id": "damaged-field-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "damaged-field-question-1",
+                  "prompt": {
+                    "korean": "밭에 무슨 문제가 있어요?",
+                    "sourceEnglish": "What problem is there in the field?",
+                    "learnerTamil": "தோட்டத்தில் என்ன பிரச்சினை?"
+                  }
+                },
+                {
+                  "id": "damaged-field-question-2",
+                  "prompt": {
+                    "korean": "다린두 씨는 창고에서 뭘 가져와야 돼요?",
+                    "sourceEnglish": "What should Thalindu bring from the warehouse?",
+                    "learnerTamil": "தரிந்து கிடங்கிலிருந்து என்ன கொண்டு வர வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "field-work-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 159,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/field-work-speaking.webp",
+            "alt": "Printed page 159 completed sample dialogue and two speaking cue sets about field work, beside a drawing of a worker filling a paddy with water.",
+            "width": 1344,
+            "height": 448
+          },
+          "examples": [
+            {
+              "korean": "가: 오늘은 뭘 할 거예요?\n나: 논에 물을 댈까 해요. 곧 모내기를 한다고 해서요.\n가: 그래요? 그럼 같이 합시다. 호스를 가져올게요.",
+              "learnerEnglish": "A: What will you do today?\nB: I am thinking of watering the paddy. They say we will plant the rice seedlings soon.\nA: Really? Then let’s do it together. I’ll bring the hose.",
+              "learnerTamil": "அ: இன்று என்ன செய்யப் போகிறீர்கள்?\nஆ: நெல் வயலுக்கு நீர் பாய்ச்சலாமா என்று நினைக்கிறேன். விரைவில் நெல் நாற்று நடுவார்கள் என்று சொன்னார்கள்.\nஅ: அப்படியா? அப்படியானால் சேர்ந்து செய்வோம். நான் ஹோஸ் குழாயைக் கொண்டு வருகிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "field-work-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "논에 물을 대다 · 모내기를 하다 · 호스",
+                  "learnerEnglish": "water the paddy · plant rice seedlings · hose",
+                  "learnerTamil": "நெல் வயலுக்கு நீர் பாய்ச்சுதல் · நெல் நாற்று நடுதல் · ஹோஸ் குழாய்"
+                },
+                {
+                  "korean": "밭에 거름을 주다 · 모종을 심다 · 거름",
+                  "learnerEnglish": "apply fertilizer to the field · plant seedlings · fertilizer",
+                  "learnerTamil": "தோட்டத்திற்கு எரு இடுதல் · நாற்று நடுதல் · எரு"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "nh-lh-hieut-dropping-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 159,
+            "verification": "verified",
+            "note": "Printed audio track 249; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/pronunciation/nh-lh-hieut-dropping.webp",
+            "alt": "Printed page 159 pronunciation rule for silent ㅎ after ㄶ or ㅀ before a vowel, with four examples.",
+            "width": 1344,
+            "height": 337
+          },
+          "audio": {
+            "track": 249,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄶ, ㅀ’ 뒤에 모음으로 시작된 어미나 접미사가 결합되는 경우에는 ‘ㅎ’를 발음하지 않는다.",
+              "sourceEnglish": "When an ending or a suffix starting with a vowel is attached after ‘ㄶ’ or ‘ㅀ’, the ‘ㅎ’ is not pronounced.",
+              "learnerTamil": "‘ㄶ, ㅀ’-க்குப் பின் உயிரெழுத்தில் தொடங்கும் விகுதி அல்லது பின்னொட்டு சேரும்போது ‘ㅎ’ உச்சரிக்கப்படாது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 않아요[아나요] · 않을까요?[아늘까요]",
+              "learnerEnglish": "do not · might it not?",
+              "learnerTamil": "செய்வதில்லை · அப்படி இருக்காதா?"
+            },
+            {
+              "korean": "(2) 싫어요[시러요] · 닳았어[다라써]",
+              "learnerEnglish": "I dislike it · it wore out",
+              "learnerTamil": "பிடிக்கவில்லை · தேய்ந்துவிட்டது"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 160,
+      "title": {
+        "korean": "어휘 2 · 과수 재배",
+        "sourceEnglish": "VOCABULARY 2 · Orchard Cultivation",
+        "learnerTamil": "சொற்கள் 2 · பழமரச் சாகுபடி"
+      },
+      "image": "/images/chapter-45/source-pages/page-160.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "orchard-cultivation-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "과수 재배 관련 어휘",
+            "sourceEnglish": "Orchard Cultivation",
+            "learnerTamil": "பழமரச் சாகுபடி தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 160,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/vocabulary/orchard-cultivation.webp",
+            "alt": "Printed page 160 orchard scene with thirteen labels for tasks and tools, above photos of seven fruits.",
+            "width": 1345,
+            "height": 1393
+          },
+          "vocabularyIds": [
+            "ch45-v039",
+            "ch45-v040",
+            "ch45-v041",
+            "ch45-v042",
+            "ch45-v043",
+            "ch45-v044",
+            "ch45-v045",
+            "ch45-v046",
+            "ch45-v047",
+            "ch45-v048",
+            "ch45-v049",
+            "ch45-v050",
+            "ch45-v051"
+          ]
+        },
+        {
+          "id": "fruit-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "과일",
+            "sourceEnglish": "fruit",
+            "learnerTamil": "பழங்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 160,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch45-v052",
+            "ch45-v053",
+            "ch45-v054",
+            "ch45-v055",
+            "ch45-v056",
+            "ch45-v057",
+            "ch45-v058",
+            "ch45-v059"
+          ]
+        },
+        {
+          "id": "orchard-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 160,
+            "verification": "verified",
+            "note": "The blue strip below the page 160 vocabulary contains five related words."
+          },
+          "vocabularyIds": [
+            "ch45-v060",
+            "ch45-v061",
+            "ch45-v062",
+            "ch45-v063",
+            "ch45-v064"
+          ]
+        },
+        {
+          "id": "orchard-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 160,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/orchard-conversations.webp",
+            "alt": "Printed page 160 four-item word bank and four pictures beside unanswered conversations about fruit work and weeding.",
+            "width": 1340,
+            "height": 548
+          },
+          "activities": [
+            {
+              "id": "orchard-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "담다",
+                  "learnerEnglish": "to put into",
+                  "learnerTamil": "இடுதல்; நிரப்புதல்"
+                },
+                {
+                  "korean": "따다",
+                  "learnerEnglish": "to pick",
+                  "learnerTamil": "பறித்தல்"
+                },
+                {
+                  "korean": "씌우다",
+                  "learnerEnglish": "to cover",
+                  "learnerTamil": "மூடுதல்"
+                },
+                {
+                  "korean": "제거하다",
+                  "learnerEnglish": "to remove",
+                  "learnerTamil": "அகற்றுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "orchard-conversation-1",
+                  "prompt": {
+                    "korean": "(1) 가: 뭘 할까요?\n나: 비닐하우스에 가서 딸기를 ____________________.",
+                    "learnerEnglish": "(1) A: What shall I do?\nB: Go to the greenhouse and ____________________ the strawberries.",
+                    "learnerTamil": "(1) அ: நான் என்ன செய்யட்டும்?\nஆ: பசுமைக்குடிலுக்குச் சென்று ஸ்ட்ராபெர்ரியை ____________________."
+                  }
+                },
+                {
+                  "id": "orchard-conversation-2",
+                  "prompt": {
+                    "korean": "(2) 가: 뭘 했어요?\n나: 귤을 상자에 ____________________.",
+                    "learnerEnglish": "(2) A: What did you do?\nB: ____________________ the tangerines in a box.",
+                    "learnerTamil": "(2) அ: என்ன செய்தீர்கள்?\nஆ: மாண்டரின் ஆரஞ்சுகளைப் பெட்டியில் ____________________."
+                  }
+                },
+                {
+                  "id": "orchard-conversation-3",
+                  "prompt": {
+                    "korean": "(3) 가: 뭘 해야 돼요?\n나: 예초기로 잡초를 ____________________.",
+                    "learnerEnglish": "(3) A: What do I have to do?\nB: ____________________ the weeds with a weed cutter.",
+                    "learnerTamil": "(3) அ: என்ன செய்ய வேண்டும்?\nஆ: புல்வெட்டும் இயந்திரத்தால் களைகளை ____________________."
+                  }
+                },
+                {
+                  "id": "orchard-conversation-4",
+                  "prompt": {
+                    "korean": "(4) 가: 뭘 하고 있어요?\n나: 복숭아에 봉지를 ____________________.",
+                    "learnerEnglish": "(4) A: What are you doing?\nB: ____________________ bags on the peaches.",
+                    "learnerTamil": "(4) அ: என்ன செய்துகொண்டிருக்கிறீர்கள்?\nஆ: பீச் பழங்களுக்குப் பை ____________________."
+                  }
+                }
+              ],
+              "note": "No example is completed on the page; the word bank and all four conversation blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 161,
+      "title": {
+        "korean": "문법 2 · -지 말고",
+        "sourceEnglish": "GRAMMAR 2 · -지 말고",
+        "learnerTamil": "இலக்கணம் 2 · -지 말고"
+      },
+      "image": "/images/chapter-45/source-pages/page-161.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "ji-malgo-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-지 말고",
+            "learnerEnglish": "Grammar: -지 말고",
+            "learnerTamil": "‘இதைச் செய்யாமல் அதைச் செய்’ என்று சொல்லும் -지 말고"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 161,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/grammar/ji-malgo-pattern.webp",
+            "alt": "Printed page 161 explanation of -지 말고 with three examples about sorting apples, resting on a cold day, and an air conditioner.",
+            "width": 1340,
+            "height": 567
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-지 말고’는 동사에 붙어 앞 절의 행위 대신에 뒤 절의 행위를 해야 함을 나타낸다.",
+              "sourceEnglish": "‘-지 말고’ is attached to a verb to indicate that the action in the following clause should be done instead of the action in the preceding clause.",
+              "learnerTamil": "‘-지 말고’ வினைச்சொல்லுடன் சேர்ந்து, முன்பகுதியில் உள்ள செயலுக்குப் பதிலாகப் பின்பகுதியில் உள்ள செயலைச் செய்ய வேண்டும் என்பதைக் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "사과를 상자에 담지 말고 분류 작업부터 하세요.",
+              "learnerEnglish": "Don’t put the apples in the box; do the sorting first.",
+              "learnerTamil": "ஆப்பிள்களைப் பெட்டியில் இடாமல் முதலில் வகைப்படுத்தும் வேலையைச் செய்யுங்கள்."
+            },
+            {
+              "korean": "오늘은 너무 추우니까 작업을 하지 말고 쉽시다.",
+              "learnerEnglish": "It is too cold today, so let’s rest instead of working.",
+              "learnerTamil": "இன்று மிகவும் குளிராக இருப்பதால் வேலை செய்யாமல் ஓய்வெடுப்போம்."
+            },
+            {
+              "korean": "더우니까 에어컨을 끄지 말고 켜 두세요.",
+              "learnerEnglish": "It is hot, so don’t turn off the air conditioner; leave it on.",
+              "learnerTamil": "வெப்பமாக இருப்பதால் ஏர் கண்டிஷனரை அணைக்காமல் இயங்க விட்டுவிடுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "ji-malgo-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 161,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/ji-malgo-sentences.webp",
+            "alt": "Printed page 161 four-item word bank, one completed example, and three unanswered sentences using -지 말고.",
+            "width": 1340,
+            "height": 372
+          },
+          "examples": [
+            {
+              "korean": "마스크를 벗지 말고 쓰고 하세요.",
+              "learnerEnglish": "Don’t take off your mask; do it with the mask on.",
+              "learnerTamil": "முகக்கவசத்தைக் கழற்றாமல் அணிந்துகொண்டே செய்யுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "ji-malgo-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options as shown in the example.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "벗다",
+                  "learnerEnglish": "to take off",
+                  "learnerTamil": "கழற்றுதல்"
+                },
+                {
+                  "korean": "두다",
+                  "learnerEnglish": "to put; to leave",
+                  "learnerTamil": "வைத்தல்"
+                },
+                {
+                  "korean": "뿌리다",
+                  "learnerEnglish": "to scatter; to spray",
+                  "learnerTamil": "தூவுதல்; தெளித்தல்"
+                },
+                {
+                  "korean": "올라가다",
+                  "learnerEnglish": "to go up",
+                  "learnerTamil": "ஏறுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "ji-malgo-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 참외를 거기에 ____________________ 저쪽으로 옮기세요.",
+                    "learnerEnglish": "(1) ____________________ the oriental melons there; move them over there.",
+                    "learnerTamil": "(1) கொரிய முலாம்பழங்களை அங்கே ____________________ அந்தப் பக்கம் எடுத்துச் செல்லுங்கள்."
+                  }
+                },
+                {
+                  "id": "ji-malgo-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 아직 비료를 ____________________ 기다리세요.",
+                    "learnerEnglish": "(2) ____________________ the fertilizer yet; wait.",
+                    "learnerTamil": "(2) இப்போதைக்கு உரத்தை ____________________ காத்திருங்கள்."
+                  }
+                },
+                {
+                  "id": "ji-malgo-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 사다리에 ____________________ 아래에서 따세요.",
+                    "learnerEnglish": "(3) ____________________ the ladder; pick them from below.",
+                    "learnerTamil": "(3) ஏணியில் ____________________ கீழிருந்து பறியுங்கள்."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the word bank and three sentence blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "ji-malgo-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 161,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/ji-malgo-picture-conversations.webp",
+            "alt": "Printed page 161 four picture pairs marked with a red cross and a red circle, beside unanswered conversations.",
+            "width": 1340,
+            "height": 974
+          },
+          "activities": [
+            {
+              "id": "ji-malgo-picture-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "ji-malgo-picture-1",
+                  "prompt": {
+                    "korean": "(1) 가: 잡초를 뽑을까요?\n나: 네. 그런데 뿌리가 깊으니까 손으로 ____________________ 호미를 사용하세요.",
+                    "learnerEnglish": "(1) A: Shall I pull out the weeds?\nB: Yes. But the roots are deep, so ____________________ by hand; use a hoe.",
+                    "learnerTamil": "(1) அ: களைகளைப் பிடுங்கட்டுமா?\nஆ: ஆம். ஆனால் வேர்கள் ஆழமாக இருப்பதால் கையால் ____________________ களைக்கொத்தைப் பயன்படுத்துங்கள்."
+                  }
+                },
+                {
+                  "id": "ji-malgo-picture-2",
+                  "prompt": {
+                    "korean": "(2) 가: 상자를 옮길까요?\n나: 네. 그런데 무거우니까 손으로 ____________________ 수레로 옮기세요.",
+                    "learnerEnglish": "(2) A: Shall I move the boxes?\nB: Yes. But they are heavy, so ____________________ by hand; move them with a cart.",
+                    "learnerTamil": "(2) அ: பெட்டிகளை எடுத்துச் செல்லட்டுமா?\nஆ: ஆம். ஆனால் கனமாக இருப்பதால் கையால் ____________________ தள்ளுவண்டியில் எடுத்துச் செல்லுங்கள்."
+                  }
+                },
+                {
+                  "id": "ji-malgo-picture-3",
+                  "prompt": {
+                    "korean": "(3) 가: 사과를 더 딸까요?\n나: 아니요. 사과를 ____________________ 분류해서 상자에 담으세요.",
+                    "learnerEnglish": "(3) A: Shall I pick more apples?\nB: No. ____________________ the apples; sort them and put them in boxes.",
+                    "learnerTamil": "(3) அ: இன்னும் ஆப்பிள்களைப் பறிக்கட்டுமா?\nஆ: வேண்டாம். ஆப்பிள்களை ____________________ வகைப்படுத்திப் பெட்டியில் இடுங்கள்."
+                  }
+                },
+                {
+                  "id": "ji-malgo-picture-4",
+                  "prompt": {
+                    "korean": "(4) 가: 복숭아 나무에 농약을 칠까요?\n나: 아니요. 지금 농약을 ____________________ 봉지부터 씌우세요.",
+                    "learnerEnglish": "(4) A: Shall I spray pesticide on the peach trees?\nB: No. ____________________ the pesticide now; cover them with bags first.",
+                    "learnerTamil": "(4) அ: பீச் மரங்களுக்குப் பூச்சிக்கொல்லி தெளிக்கட்டுமா?\nஆ: வேண்டாம். இப்போது பூச்சிக்கொல்லியை ____________________ முதலில் பைகளால் மூடுங்கள்."
+                  }
+                }
+              ],
+              "note": "In each printed pair, the red cross marks what not to do and the red circle marks what to do. All four blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 162,
+      "title": {
+        "korean": "대화 2 · 과수 재배",
+        "sourceEnglish": "CONVERSATION 2 · Orchard Cultivation",
+        "learnerTamil": "உரையாடல் 2 · பழமரச் சாகுபடி"
+      },
+      "image": "/images/chapter-45/source-pages/page-162.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "peach-picking-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 162,
+            "verification": "verified",
+            "note": "Printed audio track 250; no playable recording was supplied or found. The fifth turn is labeled 사장님 in print although the other matching turns are labeled 반장님; the printed label is kept."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/conversation/peach-picking-dialogue.webp",
+            "alt": "Printed page 162 conversation between a foreman and Aziza about how to pick peaches, with a photo of a worker picking peaches into a blue bucket.",
+            "width": 1345,
+            "height": 1015
+          },
+          "audio": {
+            "track": 250,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "주말에 비가 온다고 하니까 오늘은 복숭아부터 땁시다.",
+                  "sourceEnglish": "Let's pick the peaches today since it's supposed to rain on the weekend.",
+                  "learnerTamil": "வார இறுதியில் மழை பெய்யும் என்று சொல்வதால் இன்று முதலில் பீச் பழங்களைப் பறிப்போம்."
+                }
+              ]
+            },
+            {
+              "speaker": "아지자",
+              "speakerEnglish": "Aziza",
+              "lines": [
+                {
+                  "korean": "복숭아를 처음 따 보는데 어떻게 하면 돼요?",
+                  "sourceEnglish": "This is my first time picking peaches, how do I do it?",
+                  "learnerTamil": "நான் முதல் முறையாகப் பீச் பறிக்கிறேன்; எப்படிச் செய்ய வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "먼저 복숭아 나뭇가지를 위로 올리세요. 그리고 초록색 복숭아는 따지 말고 붉은 복숭아만 따면 돼요.",
+                  "sourceEnglish": "First, lift the peach branch upward. Don’t pick the green peaches, just pick the red ones.",
+                  "learnerTamil": "முதலில் பீச் மரக்கிளையை மேலே உயர்த்துங்கள். பச்சை நிறப் பீச்களைப் பறிக்காமல் சிவந்த பீச்களை மட்டும் பறித்தால் போதும்."
+                }
+              ]
+            },
+            {
+              "speaker": "아지자",
+              "speakerEnglish": "Aziza",
+              "lines": [
+                {
+                  "korean": "그런데 복숭아를 손으로 따요?",
+                  "sourceEnglish": "Oh, peaches are picked by hand?",
+                  "learnerTamil": "ஆனால் பீச் பழங்களைக் கையால் பறிக்க வேண்டுமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "사장님",
+              "speakerEnglish": "Sajangnim",
+              "lines": [
+                {
+                  "korean": "네. 익은 복숭아는 옆으로 살짝 돌리면 쉽게 딸 수 있어요. 복숭아에 털이 있으니까 장갑을 벗지 말고 꼭 끼고 따세요.",
+                  "sourceEnglish": "Yes. You can easily pick ripe peaches by gently turning them sideways. Since peaches have fuzz, don't take your gloves off, keep them on and pick the peaches.",
+                  "learnerTamil": "ஆம். பழுத்த பீச்சைப் பக்கவாட்டில் லேசாகத் திருப்பினால் எளிதாகப் பறிக்கலாம். பீச்சில் மெல்லிய முடிகள் இருப்பதால் கையுறையைக் கழற்றாமல் கண்டிப்பாக அணிந்து பறியுங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "아지자",
+              "speakerEnglish": "Aziza",
+              "lines": [
+                {
+                  "korean": "이렇게 따면 돼요?",
+                  "sourceEnglish": "Is this the right way to pick them?",
+                  "learnerTamil": "இப்படிப் பறித்தால் சரியா?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "맞아요. 그런데 복숭아를 손으로 세게 누르면 손자국이 남고 검은색으로 변하니까 조심해야 돼요.",
+                  "sourceEnglish": "That's right. But if you press the peaches too hard with your hand, it will leave handprints and turn black, so be careful.",
+                  "learnerTamil": "சரிதான். ஆனால் பீச்சைக் கையால் பலமாக அழுத்தினால் கைத்தடம் பதிந்து கறுப்பு நிறமாக மாறிவிடும்; அதனால் கவனமாக இருக்க வேண்டும்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "peach-picking-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 162,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/peach-picking-answer-me.webp",
+            "alt": "Printed page 162 two unanswered comprehension questions about Aziza's work today and how to pick peaches.",
+            "width": 1345,
+            "height": 234
+          },
+          "activities": [
+            {
+              "id": "peach-picking-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "peach-picking-question-1",
+                  "prompt": {
+                    "korean": "아지자 씨는 오늘 무슨 일을 할 거예요?",
+                    "sourceEnglish": "What will Aziza do today?",
+                    "learnerTamil": "அசிசா இன்று என்ன வேலை செய்யப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "peach-picking-question-2",
+                  "prompt": {
+                    "korean": "복숭아는 어떻게 따요?",
+                    "sourceEnglish": "How do they pick the peaches?",
+                    "learnerTamil": "பீச் பழங்களை எப்படிப் பறிக்கிறார்கள்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "orchard-work-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 162,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/orchard-work-speaking.webp",
+            "alt": "Printed page 162 completed sample dialogue and two speaking cue sets about apples, beside a drawing of a worker putting apples into a box.",
+            "width": 1345,
+            "height": 448
+          },
+          "examples": [
+            {
+              "korean": "가: 사과를 상자에 담아서 트럭에 실어 주세요.\n나: 이 사과를 다 상자에 담으면 돼요?\n가: 아니요. 작은 사과는 상자에 담지 말고 큰 사과만 담으세요.",
+              "learnerEnglish": "A: Please put the apples in boxes and load them onto the truck.\nB: Shall I put all these apples in the boxes?\nA: No. Don’t put the small apples in the boxes; put in only the big ones.",
+              "learnerTamil": "அ: ஆப்பிள்களைப் பெட்டியில் இட்டு லாரியில் ஏற்றுங்கள்.\nஆ: இந்த ஆப்பிள்கள் எல்லாவற்றையும் பெட்டியில் இட வேண்டுமா?\nஅ: வேண்டாம். சிறிய ஆப்பிள்களைப் பெட்டியில் இடாமல் பெரிய ஆப்பிள்களை மட்டும் இடுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "orchard-work-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "상자에 담다 · 트럭에 싣다",
+                  "learnerEnglish": "put into a box · load onto a truck",
+                  "learnerTamil": "பெட்டியில் இடுதல் · லாரியில் ஏற்றுதல்"
+                },
+                {
+                  "korean": "따다 · 나무 밑으로 옮기다",
+                  "learnerEnglish": "pick · move under the tree",
+                  "learnerTamil": "பறித்தல் · மரத்தடிக்கு எடுத்துச் செல்லுதல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-i-almost-died",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "죽을 뻔했어요.",
+            "sourceEnglish": "I almost died.",
+            "learnerTamil": "சாகப் போனேன் போலிருந்தது (மிகவும் கஷ்டப்பட்டேன்)."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 162,
+            "verification": "verified",
+            "note": "Printed audio track 251; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/useful-expression/i-almost-died.webp",
+            "alt": "Printed page 162 useful expression 죽을 뻔했어요, meaning ‘I almost died,’ with a short exchange about moving many boxes alone.",
+            "width": 1345,
+            "height": 307
+          },
+          "audio": {
+            "track": 251,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 이 많은 상자를 혼자 다 옮겼어요?",
+              "sourceEnglish": "Did you move all these boxes by yourself?",
+              "learnerTamil": "அ: இவ்வளவு பெட்டிகளையும் தனியாகவே எடுத்துச் சென்றீர்களா?"
+            },
+            {
+              "korean": "나: 네, 힘들어서 죽을 뻔했어요.",
+              "sourceEnglish": "Yes, it was so hard, I almost died.",
+              "learnerTamil": "ஆ: ஆம், மிகவும் கஷ்டமாக இருந்தது; உயிரே போய்விடும் போலிருந்தது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 163,
+      "title": {
+        "korean": "문화와 정보 · 스마트팜",
+        "sourceEnglish": "CULTURE & INFORMATION · Smart Farms",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · ஸ்மார்ட் பண்ணைகள்"
+      },
+      "image": "/images/chapter-45/source-pages/page-163.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "smart-farms-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "스마트팜",
+            "sourceEnglish": "Smart Farms",
+            "learnerTamil": "ஸ்மார்ட் பண்ணைகள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 163,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/culture/smart-farms.webp",
+            "alt": "Printed page 163 article on smart farms, with a photo of strawberries growing in a greenhouse and a photo of a wheeled robot arm among rows of leafy vegetables.",
+            "width": 1344,
+            "height": 1693
+          },
+          "paragraphs": [
+            {
+              "korean": "스마트팜은 농업에 정보통신기술(ICT)을 접목하여 농작물을 효율적으로 관리하는 농업 시스템입니다. 스마트팜은 농작물의 생산성을 향상시키고 노동력을 절감하게 해 주며 친환경 농업을 실현하는 데 도움을 줍니다. 스마트팜은 딸기, 수박 등의 과일류부터 상추, 청경채 등의 채소류와 바질, 로즈마리 등의 허브류에 이르기까지 다양한 농작물을 재배하는 데 활용되고 있으며 미래 농업의 중요한 요소로 더욱 주목받고 있습니다.",
+              "sourceEnglish": "Smart farms leverage Information and Communication Technology (ICT) to efficiently manage crops. They enhance productivity, reduce labor requirements, and promote eco-friendly farming practices. From strawberries, watermelons, and other fruits to vegetables like lettuce and bokchoy, and even herbs like basil and rosemary, smart farms are used to grow a wide range of crops. They are increasingly recognized as a key component of future agriculture.",
+              "learnerTamil": "ஸ்மார்ட் பண்ணை என்பது விவசாயத்துடன் தகவல் தொடர்புத் தொழில்நுட்பத்தை (ICT) இணைத்துப் பயிர்களைத் திறம்பட நிர்வகிக்கும் விவசாய அமைப்பு. இது பயிர்களின் உற்பத்தித்திறனை உயர்த்தி, தேவைப்படும் உழைப்பைக் குறைத்து, சுற்றுச்சூழலுக்கு உகந்த விவசாயத்தை நடைமுறைப்படுத்த உதவுகிறது. ஸ்ட்ராபெர்ரி, தர்பூசணி போன்ற பழங்கள் முதல் லெட்யூஸ், பொக்சோய் போன்ற காய்கறிகள், துளசி வகை, ரோஸ்மேரி போன்ற மூலிகைகள் வரை பலவகைப் பயிர்களை வளர்க்க இது பயன்படுத்தப்படுகிறது; எதிர்கால விவசாயத்தின் முக்கியக் கூறாக மேலும் கவனம் பெற்று வருகிறது."
+            },
+            {
+              "korean": "스마트팜은 농작물의 성장 환경을 관리하기 위하여 센서와 네트워크 기술을 활용하고, 성장 조건을 최적화하기 위하여 빅데이터와 인공지능 기술을 활용합니다. 이와 같은 스마트팜 기술은 농작물의 수확량과 품질을 향상시키고 자원을 효율적으로 관리할 수 있도록 해 줍니다.",
+              "sourceEnglish": "Smart farms use sensors and network technology to manage crop growth environments and leverage big data and artificial intelligence to optimize growing conditions. These technologies improve crop yields and quality, and allow for efficient resource management.",
+              "learnerTamil": "ஸ்மார்ட் பண்ணைகள் பயிர்களின் வளர்ச்சிச் சூழலை நிர்வகிக்க உணரிகளையும் (சென்சார்) வலையமைப்புத் தொழில்நுட்பத்தையும் பயன்படுத்துகின்றன; வளர்ச்சி நிலைமைகளை மிகவும் உகந்ததாக்கப் பெருந்தரவையும் (big data) செயற்கை நுண்ணறிவையும் பயன்படுத்துகின்றன. இத்தகைய தொழில்நுட்பம் பயிர்களின் விளைச்சலையும் தரத்தையும் உயர்த்தி, வளங்களைத் திறம்பட நிர்வகிக்க உதவுகிறது."
+            },
+            {
+              "korean": "한국은 스마트팜 분야에서 빠르게 성장하고 있는 국가 중 하나입니다. 한국 정부는 스마트팜을 미래 농업의 핵심 분야로 인식하고, 다양한 정책으로 스마트팜의 보급과 발전을 지원하고 있습니다. 그 결과 스마트팜 기술이 빠르게 보급되고 있으며, 스마트팜 농업의 시장 규모도 2021년 이후 연평균 약 15% 정도의 성장률을 보일 정도로 크게 확대되었습니다.",
+              "sourceEnglish": "South Korea has been rapidly advancing in the smart farming sector. The government recognizes smart farming as a key area for future agriculture and supports its expansion and development through various policies. As a result, smart farming technology is spreading quickly, and the market for smart farming has seen significant growth, with an annual growth rate of about 15% since 2021.",
+              "learnerTamil": "ஸ்மார்ட் பண்ணைத் துறையில் வேகமாக வளர்ந்து வரும் நாடுகளில் கொரியாவும் ஒன்று. கொரிய அரசாங்கம் ஸ்மார்ட் பண்ணைகளை எதிர்கால விவசாயத்தின் மையத் துறையாகக் கருதி, பல்வேறு கொள்கைகள் மூலம் அவற்றின் பரவலுக்கும் வளர்ச்சிக்கும் ஆதரவு அளிக்கிறது. இதன் விளைவாக ஸ்மார்ட் பண்ணைத் தொழில்நுட்பம் வேகமாகப் பரவி வருகிறது; அதன் சந்தை அளவும் 2021 முதல் ஆண்டுக்குச் சராசரியாக ஏறக்குறைய 15% வளர்ச்சி விகிதத்தைக் காட்டும் அளவுக்குப் பெரிதாக விரிவடைந்துள்ளது."
+            }
+          ]
+        },
+        {
+          "id": "crop-cultivation-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 163,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/practice/self-assessment.webp",
+            "alt": "Printed page 163 three self-assessment statements with all checkboxes blank.",
+            "width": 1344,
+            "height": 371
+          },
+          "selfAssessmentIds": [
+            "farm-work-vocabulary",
+            "crop-and-orchard-methods",
+            "prohibited-actions-at-work"
+          ],
+          "paragraphs": [
+            {
+              "korean": "농작물 재배에 필요한 어휘와 표현을 사용할 수 있다.",
+              "sourceEnglish": "I can use vocabulary and expressions needed for farm work.",
+              "learnerTamil": "பயிர்ச் சாகுபடிக்குத் தேவையான சொற்களையும் சொற்றொடர்களையும் என்னால் பயன்படுத்த முடியும்."
+            },
+            {
+              "korean": "작물 재배와 과수 재배 방법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about crop cultivation and orchard cultivation methods.",
+              "learnerTamil": "பயிர்ச் சாகுபடி, பழமரச் சாகுபடி முறைகளைப் பற்றி என்னால் கேட்டுப் பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "작업 중 금지 사항에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about prohibited actions during work.",
+              "learnerTamil": "வேலையின்போது செய்யக் கூடாதவற்றைப் பற்றி என்னால் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 164,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-45/source-pages/page-164.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 164,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-45/reading/eps-topik-reading.webp",
+            "alt": "Printed page 164 EPS-TOPIK reading section with five questions about farm work and smart farms, and no marked answers.",
+            "width": 1345,
+            "height": 2060
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following statement.",
+              "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 빈칸에 들어갈 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[2–3] Choose the most suitable word for each blank.",
+              "learnerTamil": "[2–3] ஒவ்வொரு வெற்றிடத்திற்கும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음은 무엇에 대한 설명입니까?",
+              "learnerEnglish": "What does the following describe?",
+              "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பின்வரும் பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following statement.",
+                    "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A person rolling out black plastic sheeting over a ridge of soil.",
+                        "learnerTamil": "① ஒருவர் மண் பாத்தியின் மீது கருப்பு பிளாஸ்டிக் விரிப்பை விரிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A person sitting beside a plant with red pods, with a yellow bucket nearby.",
+                        "learnerTamil": "② ஒருவர் சிவப்புக் காய்கள் உள்ள செடிக்கு அருகில் அமர்ந்திருக்கிறார்; பக்கத்தில் மஞ்சள் வாளி உள்ளது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A person carrying a tray of green seedlings.",
+                        "learnerTamil": "③ ஒருவர் பச்சை நாற்றுத் தட்டை எடுத்துச் செல்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A masked person spraying a grassy field.",
+                        "learnerTamil": "④ முகக்கவசம் அணிந்த ஒருவர் புல் நிறைந்த நிலத்தில் மருந்து தெளிக்கிறார்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "고추를 따고 있습니다.",
+                      "learnerEnglish": "Someone is picking peppers.",
+                      "learnerTamil": "மிளகாய் பறித்துக்கொண்டிருக்கிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்குப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 씨앗",
+                        "learnerEnglish": "① seeds",
+                        "learnerTamil": "① விதை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 농약",
+                        "learnerEnglish": "② pesticide",
+                        "learnerTamil": "② பூச்சிக்கொல்லி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 거름",
+                        "learnerEnglish": "③ fertilizer",
+                        "learnerTamil": "③ எரு"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 낙엽",
+                        "learnerEnglish": "④ fallen leaves",
+                        "learnerTamil": "④ உதிர்ந்த இலைகள்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "모종을 심기 전에 ____________________을 뿌립니다. 그러면 땅에 영양분이 많아져서 작물이 튼튼하게 자랄 수 있습니다.",
+                      "learnerEnglish": "Before planting the seedlings, we spread ____________________. Then the soil gains more nutrients, and the crops can grow strong.",
+                      "learnerTamil": "நாற்று நடுவதற்கு முன் ____________________ தூவுகிறோம். அப்போது மண்ணில் சத்துகள் அதிகரித்துப் பயிர்கள் வலுவாக வளர முடியும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்குப் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 옮기면",
+                        "learnerEnglish": "① if you move",
+                        "learnerTamil": "① எடுத்துச் சென்றால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 뽑으면",
+                        "learnerEnglish": "② if you pull out",
+                        "learnerTamil": "② பிடுங்கினால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 씌우면",
+                        "learnerEnglish": "③ if you cover",
+                        "learnerTamil": "③ மூடினால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 박으면",
+                        "learnerEnglish": "④ if you hammer in",
+                        "learnerTamil": "④ அடித்து நட்டால்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "포도에 봉지를 ____________________ 농약이 포도에 닿지 않습니다. 그리고 비에 맞지 않고 새가 먹는 것도 방지할 수 있어서 좋습니다.",
+                      "learnerEnglish": "____________________ bags on the grapes, the pesticide does not touch them. It is also good because they do not get rained on and birds are kept from eating them.",
+                      "learnerTamil": "திராட்சைக்குப் பை ____________________ பூச்சிக்கொல்லி திராட்சையில் படாது. மேலும் மழையில் நனையாது, பறவைகள் தின்பதையும் தடுக்க முடிவதால் நல்லது."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What does the following describe?",
+                    "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 삽",
+                        "learnerEnglish": "① shovel",
+                        "learnerTamil": "① மண்வாரி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 호미",
+                        "learnerEnglish": "② hoe",
+                        "learnerTamil": "② களைக்கொத்து"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 곡괭이",
+                        "learnerEnglish": "③ pickaxe",
+                        "learnerTamil": "③ குந்தாலி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 모종삽",
+                        "learnerEnglish": "④ garden trowel",
+                        "learnerTamil": "④ சிறிய கைக்கரண்டி (நாற்று நடும் கருவி)"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "밭에서 고구마를 캐거나 잡초의 뿌리를 제거할 때 손에 들고 사용하는 작업 도구입니다.",
+                      "learnerEnglish": "It is a work tool that you hold in your hand when digging up sweet potatoes or removing the roots of weeds in the field.",
+                      "learnerTamil": "தோட்டத்தில் சர்க்கரைவள்ளிக்கிழங்கைத் தோண்டி எடுக்கும்போதும் களைகளின் வேர்களை அகற்றும்போதும் கையில் பிடித்துப் பயன்படுத்தும் வேலைக் கருவி."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பின்வரும் பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 스마트팜은 정부의 지원 없이 운영되고 있습니다.",
+                        "learnerEnglish": "① Smart farms are run without government support.",
+                        "learnerTamil": "① ஸ்மார்ட் பண்ணைகள் அரசாங்க ஆதரவு இல்லாமல் நடத்தப்படுகின்றன."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 스마트팜 방식을 이용하면 사람이 해야 할 일이 많아집니다.",
+                        "learnerEnglish": "② Using the smart farm method increases the work people have to do.",
+                        "learnerTamil": "② ஸ்மார்ட் பண்ணை முறையைப் பயன்படுத்தினால் மனிதர்கள் செய்ய வேண்டிய வேலை அதிகரிக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 한국에서는 스마트팜 방식으로 쌈채소를 재배하지 않습니다.",
+                        "learnerEnglish": "③ In Korea, leafy wrap vegetables are not grown with the smart farm method.",
+                        "learnerTamil": "③ கொரியாவில் ஸ்மார்ட் பண்ணை முறையில் இலைக் காய்கறிகள் வளர்க்கப்படுவதில்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 스마트팜은 농작물의 성장을 위해 인공지능 기술을 활용합니다.",
+                        "learnerEnglish": "④ Smart farms use artificial intelligence technology for crop growth.",
+                        "learnerTamil": "④ ஸ்மார்ட் பண்ணைகள் பயிர்களின் வளர்ச்சிக்காகச் செயற்கை நுண்ணறிவுத் தொழில்நுட்பத்தைப் பயன்படுத்துகின்றன."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "스마트팜은 생산성을 향상시키기 위하여 정보통신기술을 활용하는 농업 방식입니다. 빅데이터와 인공지능 기술을 활용하여 농작물의 성장 조건을 최적화하기 때문에 노동력을 줄이는 데도 도움을 줍니다. 한국에서는 스마트팜을 활용하여 과일, 쌈채소뿐만 아니라 허브류 재배도 하고 있습니다. 그리고 정부에서는 스마트팜 보급과 발전을 위해 다양한 정책으로 지원하고 있습니다.",
+                      "learnerEnglish": "A smart farm is a way of farming that uses information and communication technology to raise productivity. Because it uses big data and artificial intelligence to optimize the growing conditions of crops, it also helps to reduce labor. In Korea, smart farms are used to grow not only fruit and leafy wrap vegetables but also herbs. The government also supports the spread and development of smart farms with various policies.",
+                      "learnerTamil": "ஸ்மார்ட் பண்ணை என்பது உற்பத்தித்திறனை உயர்த்தத் தகவல் தொடர்புத் தொழில்நுட்பத்தைப் பயன்படுத்தும் விவசாய முறை. பெருந்தரவையும் செயற்கை நுண்ணறிவையும் பயன்படுத்திப் பயிர்களின் வளர்ச்சி நிலைமைகளை உகந்ததாக்குவதால் உழைப்பைக் குறைக்கவும் உதவுகிறது. கொரியாவில் ஸ்மார்ட் பண்ணைகளில் பழங்கள், இலைக் காய்கறிகள் மட்டுமல்லாமல் மூலிகைகளும் வளர்க்கப்படுகின்றன. மேலும், ஸ்மார்ட் பண்ணைகளின் பரவலுக்கும் வளர்ச்சிக்கும் அரசாங்கம் பல்வேறு கொள்கைகள் மூலம் ஆதரவு அளிக்கிறது."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Question 1's picture choices are described for accessibility; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 165,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-45/source-pages/page-165.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 165,
+            "verification": "verified",
+            "note": "Printed audio track 252; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/listening/eps-topik-listening.webp",
+            "alt": "Printed page 165 EPS-TOPIK listening section with four picture choices, four multiple-choice groups, and no marked answers.",
+            "width": 1344,
+            "height": 1426
+          },
+          "audio": {
+            "track": 252,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "[2–3] Listen and choose the answer that fits each question.",
+              "learnerTamil": "[2–3] கேட்டு, ஒவ்வொரு வினாவுக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which of the following matches what you heard?",
+              "learnerTamil": "பின்வருவனவற்றில் நீங்கள் கேட்டதுடன் பொருந்துவது எது?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A person putting red fruit into a cardboard box.",
+                        "learnerTamil": "① ஒருவர் சிவப்புப் பழங்களை அட்டைப் பெட்டியில் இடுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A person loading a yellow crate onto a small truck.",
+                        "learnerTamil": "② ஒருவர் மஞ்சள் கூடையைச் சிறிய லாரியில் ஏற்றுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A person spraying trees with a hose.",
+                        "learnerTamil": "③ ஒருவர் ஹோஸ் குழாயால் மரங்களுக்குத் தெளிக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A person reaching up to a fruit tree, with a yellow bucket beside them.",
+                        "learnerTamil": "④ ஒருவர் பழ மரத்தை நோக்கிக் கையை நீட்டுகிறார்; பக்கத்தில் மஞ்சள் வாளி உள்ளது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு, வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 배추를 담을게요.",
+                        "learnerEnglish": "① Yes, I’ll put the cabbage in.",
+                        "learnerTamil": "① ஆம், சீன முட்டைக்கோஸை இடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 아니요, 배추가 있어요.",
+                        "learnerEnglish": "② No, there is cabbage.",
+                        "learnerTamil": "② இல்லை, சீன முட்டைக்கோஸ் இருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 네, 배추를 뽑아 주세요.",
+                        "learnerEnglish": "③ Yes, please pull out the cabbage.",
+                        "learnerTamil": "③ ஆம், சீன முட்டைக்கோஸைப் பிடுங்குங்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 배추를 좋아해요.",
+                        "learnerEnglish": "④ No, I like cabbage.",
+                        "learnerTamil": "④ இல்லை, எனக்குச் சீன முட்டைக்கோஸ் பிடிக்கும்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு, வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 점심 먹고 칠 거예요.",
+                        "learnerEnglish": "① I’ll spray after lunch.",
+                        "learnerTamil": "① மதிய உணவுக்குப் பிறகு தெளிப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 과수원에서 칠 거예요.",
+                        "learnerEnglish": "② I’ll spray in the orchard.",
+                        "learnerTamil": "② பழத்தோட்டத்தில் தெளிப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 다린두 씨가 칠 거예요.",
+                        "learnerEnglish": "③ Thalindu will spray.",
+                        "learnerTamil": "③ தரிந்து தெளிப்பார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 세 시간 동안 칠 거예요.",
+                        "learnerEnglish": "④ I’ll spray for three hours.",
+                        "learnerTamil": "④ மூன்று மணி நேரம் தெளிப்பேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 빨리 해서 다행이에요.",
+                        "learnerEnglish": "① I’m glad you did it quickly.",
+                        "learnerTamil": "① சீக்கிரம் செய்தது நல்லதாகப் போயிற்று."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 야생 동물이 많이 와요.",
+                        "learnerEnglish": "② Many wild animals come.",
+                        "learnerTamil": "② காட்டு விலங்குகள் அதிகமாக வருகின்றன."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 힘드니까 저도 같이 해요.",
+                        "learnerEnglish": "③ It’s hard work, so I’ll do it with you.",
+                        "learnerTamil": "③ கடினமான வேலை என்பதால் நானும் சேர்ந்து செய்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 울타리망이 무거워서 힘들었어요.",
+                        "learnerEnglish": "④ The net fence was heavy, so it was hard.",
+                        "learnerTamil": "④ வலை வேலி கனமாக இருந்ததால் கஷ்டமாக இருந்தது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which of the following matches what you heard?",
+                    "learnerTamil": "பின்வருவனவற்றில் நீங்கள் கேட்டதுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 남자는 밭이 어디인지 모릅니다.",
+                        "learnerEnglish": "① The man does not know where the field is.",
+                        "learnerTamil": "① தோட்டம் எங்கே இருக்கிறது என்று ஆணுக்குத் தெரியாது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 여자는 삽을 가지고 밭에 갈 것입니다.",
+                        "learnerEnglish": "② The woman will go to the field with the shovel.",
+                        "learnerTamil": "② பெண் மண்வாரியை எடுத்துக்கொண்டு தோட்டத்திற்குச் செல்வார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 남자는 비닐을 밭에 가져다 두었습니다.",
+                        "learnerEnglish": "③ The man took the plastic sheeting to the field.",
+                        "learnerTamil": "③ ஆண் பிளாஸ்டிக் விரிப்பைத் தோட்டத்தில் கொண்டுபோய் வைத்தார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 여자는 창고에 가서 삽을 찾아왔습니다.",
+                        "learnerEnglish": "④ The woman went to the warehouse and brought back the shovel.",
+                        "learnerTamil": "④ பெண் கிடங்கிற்குச் சென்று மண்வாரியை எடுத்து வந்தார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1's picture choices are described for accessibility; no option is selected and no substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 165,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-45/listening/printed-listening-script.webp",
+            "alt": "Printed page 165 five-item listening script; the source script is not a playable recording.",
+            "width": 1344,
+            "height": 523
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 사장님, 이제 뭘 할까요?\n남: 저쪽에 있는 사과를 따 주세요.",
+              "learnerEnglish": "1. Woman: Sajangnim, what shall I do now?\nMan: Please pick the apples over there.",
+              "learnerTamil": "1. பெண்: முதலாளி, இப்போது என்ன செய்யட்டும்?\nஆண்: அந்தப் பக்கம் உள்ள ஆப்பிள்களைப் பறியுங்கள்."
+            },
+            {
+              "korean": "2. 남: 배추를 뽑을까요?",
+              "learnerEnglish": "2. Man: Shall I pull out the cabbage?",
+              "learnerTamil": "2. ஆண்: சீன முட்டைக்கோஸைப் பிடுங்கட்டுமா?"
+            },
+            {
+              "korean": "3. 여: 언제 농약을 칠 거예요?",
+              "learnerEnglish": "3. Woman: When will you spray the pesticide?",
+              "learnerTamil": "3. பெண்: எப்போது பூச்சிக்கொல்லி தெளிப்பீர்கள்?"
+            },
+            {
+              "korean": "4. 여: 밤마다 야생 동물이 자꾸 내려와서 울타리망을 설치할까 해요.",
+              "learnerEnglish": "4. Woman: Wild animals keep coming down every night, so I am thinking of setting up a net fence.",
+              "learnerTamil": "4. பெண்: ஒவ்வொரு இரவும் காட்டு விலங்குகள் அடிக்கடி இறங்கி வருவதால் வலை வேலி அமைக்கலாமா என்று நினைக்கிறேன்."
+            },
+            {
+              "korean": "5. 남: 수레 위에 있던 비닐 못 봤어요? 밭에 가져가야 하는데 없네요.\n여: 제가 미리 가져다 두었어요. 창고에서 삽도 꺼내 놓고요.\n남: 고마워요. 그럼 삽 챙겨서 밭에 먼저 가 있을게요.",
+              "learnerEnglish": "5. Man: Have you seen the plastic sheeting that was on the cart? I have to take it to the field, but it’s not here.\nWoman: I already took it there. I also took the shovel out of the warehouse.\nMan: Thank you. Then I’ll take the shovel and go to the field first.",
+              "learnerTamil": "5. ஆண்: தள்ளுவண்டியின் மேல் இருந்த பிளாஸ்டிக் விரிப்பைப் பார்த்தீர்களா? தோட்டத்திற்கு எடுத்துச் செல்ல வேண்டும், ஆனால் காணவில்லை.\nபெண்: நான் முன்பே கொண்டுபோய் வைத்துவிட்டேன். கிடங்கிலிருந்து மண்வாரியையும் எடுத்து வைத்திருக்கிறேன்.\nஆண்: நன்றி. அப்படியானால் மண்வாரியை எடுத்துக்கொண்டு நான் முதலில் தோட்டத்திற்குச் சென்றிருக்கிறேன்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

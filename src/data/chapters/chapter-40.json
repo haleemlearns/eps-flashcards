@@ -1,0 +1,1068 @@
+{
+  "chapter": 40,
+  "slug": "chapter-40",
+  "title": "플라스틱 고무 성형",
+  "englishTitle": "Plastic and Rubber Molding",
+  "description": "Use expressions for mixing and measuring, describe product defects and corrective actions, use -는 대신에 and -나/(으)ㄴ가 보다, and learn about eco-friendly energy.",
+  "heroImage": "/images/chapter-40/hero-plastic-rubber-molding.webp",
+  "categoryDescriptions": {
+    "Mixing": "Four illustrated mixing words printed on page 107.",
+    "Measuring": "Ten illustrated measuring words and tools printed on page 107.",
+    "Mixing and Measuring Related Words": "Two related words printed in the page 107 blue strip.",
+    "Product Defects": "Seven illustrated product-defect terms printed on page 110.",
+    "Actions": "Eight illustrated actions for responding to defects printed on page 110.",
+    "Product Defect Related Words": "Five related words printed in the page 110 blue strip."
+  },
+  "practicePattern": {
+    "korean": "온도가 너무 높은가 봐요.",
+    "romanization": "Ondoga neomu nopeunga bwayo.",
+    "tamilMeaning": "வெப்பநிலை மிகவும் அதிகமாக இருப்பதாகத் தெரிகிறது.",
+    "englishMeaning": "It seems the temperature is too high.",
+    "note": "Printed in the chapter-opening speech bubble. Romanization, Tamil, and English are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "instead-of-neun-daesine",
+      "koreanPattern": "-는 대신에",
+      "tamilTitle": "ஒரு செயலுக்குப் பதிலாக மற்றொரு செயலைச் சொல்லும் -는 대신에",
+      "beginnerSummaryTamil": "ஒரு செயலைச் செய்வதற்குப் பதிலாக வேறொரு செயலைச் செய்வதைக் குறிக்க, வினைச்சொல்லுடன் ‘-는 대신에’ சேர்க்கப்படுகிறது. பெயர்ச்சொல்லுக்குப் பின் ‘대신에’ பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -는 대신에",
+          "formula": "동사 어간 + -는 대신에 · 가다 → 가는 대신에",
+          "explanationTamil": "ஒரு செயலைச் செய்யாமல், அதற்குப் பதிலாக அடுத்த செயலைச் செய்வதைச் சொல்ல வினைச்சொல்லுடன் -는 대신에 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன் 대신에",
+          "formula": "명사 + 대신에 · 절단 가위 대신에",
+          "explanationTamil": "ஒரு பொருளுக்குப் பதிலாக வேறொரு பொருளைப் பயன்படுத்தும்போது பெயர்ச்சொல்லுக்குப் பின் 대신에 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "망치로 두드리는 대신에 드라이버로 조여 보세요.",
+          "romanization": "Mangchiro dudeurineun daesine deuraibeoro joyeo boseyo.",
+          "tamilMeaning": "சுத்தியலால் அடிப்பதற்குப் பதிலாக ஸ்க்ரூடிரைவரால் இறுக்கிப் பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 108
+        },
+        {
+          "korean": "오늘 자하라 씨를 못 만나는 대신에 주말에 만나기로 했어요.",
+          "romanization": "Oneul Jahara ssireul mot mannaneun daesine jumare mannagiro haesseoyo.",
+          "tamilMeaning": "இன்று ஜஹாராவைச் சந்திக்க முடியாததால், அதற்குப் பதிலாக வார இறுதியில் சந்திக்க முடிவு செய்தோம்.",
+          "source": "textbook",
+          "sourcePage": 108
+        },
+        {
+          "korean": "휴가 때 고향에 가는 대신에 동료들과 여행을 가려고 합니다.",
+          "romanization": "Hyuga ttae gohyange ganeun daesine dongnyodeulgwa yeohaengeul garyeogo hamnida.",
+          "tamilMeaning": "விடுமுறையில் சொந்த ஊருக்குச் செல்வதற்குப் பதிலாக, சக ஊழியர்களுடன் பயணம் செல்லத் திட்டமிடுகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 108
+        },
+        {
+          "korean": "절단 가위 대신에 전기 절단기를 사용해 보세요.",
+          "romanization": "Jeoldan gaw wi daesine jeongi jeoldangireul sayonghae boseyo.",
+          "tamilMeaning": "வெட்டுக் கத்தரிக்குப் பதிலாக மின்சார வெட்டுக் கருவியைப் பயன்படுத்திப் பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 108
+        },
+        {
+          "korean": "내일은 닛차난 씨 대신에 자하라 씨가 혼합 작업을 할 거예요.",
+          "romanization": "Naeireun Nitchanan ssi daesine Jahara ssiga honhap jageobeul hal geoyeyo.",
+          "tamilMeaning": "நாளை நிட்சனனுக்குப் பதிலாக ஜஹாரா கலக்கும் வேலையைச் செய்வார்.",
+          "source": "textbook",
+          "sourcePage": 108
+        }
+      ],
+      "tipTamil": "வினைச்சொல்லுக்குப் பிறகு வரும் 대신에-க்கு முன் -는 சேர்க்கப்படுகிறது; பெயர்ச்சொல்லுக்குப் பின் நேரடியாக 대신에 வருகிறது.",
+      "sourcePages": [
+        108
+      ]
+    },
+    {
+      "id": "speculation-na-(eu)n-ga-boda",
+      "koreanPattern": "-나/(으)ㄴ가 보다",
+      "tamilTitle": "ஒரு சூழலை வைத்து ஊகிப்பதைக் குறிக்கும் -나/(으)ㄴ가 보다",
+      "beginnerSummaryTamil": "ஒரு உண்மை அல்லது சூழலை அடிப்படையாகக் கொண்டு ஊகத்தைச் சொல்ல, வினைச்சொல் அல்லது பெயரடையுடன் ‘-나/(으)ㄴ가 보다’ சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்கள் மற்றும் 있다/없다",
+          "formula": "동사, 있다/없다 + -나 보다 · 먹다 → 먹나 보다 · 일하다 → 일하나 보다",
+          "explanationTamil": "வினைச்சொல் அல்லது 있다/없다 உடன் -나 보다 சேர்த்து சூழலிலிருந்து ஊகத்தைச் சொல்லுங்கள்."
+        },
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் பெயரடைகள்",
+          "formula": "받침 O → -은가 보다 · 많다 → 많은가 보다",
+          "explanationTamil": "பெயரடை வேரில் இறுதி மெய் இருந்தால் -은가 보다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் பெயரடைகள்",
+          "formula": "받침 X, ㄹ → -ㄴ가 보다 · 바쁘다 → 바쁜가 보다 · 힘들다 → 힘든가 보다",
+          "explanationTamil": "பெயரடை வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄴ가 보다 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "밤 9시인데 아직도 사람들이 일하나 봐요.",
+          "romanization": "Bam ahopsi-inde ajikdo saramdeuri ilhana bwayo.",
+          "tamilMeaning": "இரவு ஒன்பது மணி; மக்கள் இன்னும் வேலை செய்கிறார்கள் போலிருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 111
+        },
+        {
+          "korean": "오늘도 야근을 해요? 일이 많은가 봐요.",
+          "romanization": "Oneuldo yageuneul haeyo? Iri maneunga bwayo.",
+          "tamilMeaning": "இன்றும் கூடுதல் நேரம் வேலை செய்கிறீர்களா? வேலை அதிகமாக இருக்கிறது போலிருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 111
+        },
+        {
+          "korean": "칼로 씨가 오늘도 출근을 안 했어요. 많이 아픈가 봐요.",
+          "romanization": "Kallo ssiga oneuldo chulgeuneul an haesseoyo. Mani apeunga bwayo.",
+          "tamilMeaning": "காலோ இன்று கூட வேலைக்கு வரவில்லை. மிகவும் உடல்நலமில்லாமல் இருக்கிறார் போலிருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 111
+        }
+      ],
+      "tipTamil": "வினைச்சொற்களுக்கு -나 보다; பெயரடைகளுக்கு 받침 உள்ளதா என்பதைப் பார்த்து -은가 보다 அல்லது -ㄴ가 보다 பயன்படுத்துங்கள்.",
+      "sourcePages": [
+        111
+      ]
+    }
+  ],
+  "source": {
+    "file": "40.pdf (user-provided source)",
+    "pages": "Printed pages 106–115",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 106–115. The chapter opener and objectives, page 107 mixing/measuring vocabulary and unanswered matching task, both grammar lessons and their unanswered exercises, both conversations and speaking prompts, pronunciation rule and examples, page 110 defect vocabulary and unanswered picture dialogues, eco-friendly-energy article, three unmarked self-assessment statements, five reading questions, five listening questions, and all five printed listening-script items are represented in the source-book sidecar.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "limitations": [
+      "Tracks 223, 224, 225, 226, and 227 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Matching tasks, workbook blanks, reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Mixing",
+    "Measuring",
+    "Mixing and Measuring Related Words",
+    "Product Defects",
+    "Actions",
+    "Product Defect Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch40-v001",
+      "chapter": 40,
+      "korean": "혼합하다",
+      "romanization": "honhaphada",
+      "tamilMeaning": "கலக்குதல்.",
+      "englishMeaning": "to mix",
+      "sourceEnglish": "to mix",
+      "category": "Mixing",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원재료와 첨가제를 혼합해요.",
+        "romanization": "Wonjaeryowa cheomgajereul honhaphaeyo.",
+        "tamilMeaning": "மூலப்பொருளையும் சேர்க்கைப் பொருளையும் கலக்கிறோம்.",
+        "englishMeaning": "Mix the raw material and additive.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "mixing"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v002",
+      "chapter": 40,
+      "korean": "원재료",
+      "romanization": "wonjaeryo",
+      "tamilMeaning": "மூலப்பொருள்.",
+      "englishMeaning": "raw material",
+      "sourceEnglish": "raw material",
+      "category": "Mixing",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원재료를 전자 저울로 측정해요.",
+        "romanization": "Wonjaeryoreul jeonja jeoullo cheukjeonghaeyo.",
+        "tamilMeaning": "மூலப்பொருளை மின்னணு தராசால் அளவிடுகிறோம்.",
+        "englishMeaning": "Measure the raw material with an electronic scale.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "mixing"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v003",
+      "chapter": 40,
+      "korean": "첨가제",
+      "romanization": "cheomgaje",
+      "tamilMeaning": "சேர்க்கைப் பொருள்.",
+      "englishMeaning": "additive",
+      "sourceEnglish": "additive",
+      "category": "Mixing",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "첨가제의 비율을 먼저 확인해요.",
+        "romanization": "Cheomgajeui biyureul meonjeo hwaginhaeyo.",
+        "tamilMeaning": "சேர்க்கைப் பொருளின் விகிதத்தை முதலில் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the additive ratio first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "mixing"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v004",
+      "chapter": 40,
+      "korean": "혼합기",
+      "romanization": "honhapgi",
+      "tamilMeaning": "கலக்கும் இயந்திரம்.",
+      "englishMeaning": "mixer",
+      "sourceEnglish": "mixer",
+      "category": "Mixing",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업이 끝나면 혼합기를 청소해요.",
+        "romanization": "Jageobi kkeunnamyeon honhapgireul cheongsohaeyo.",
+        "tamilMeaning": "வேலை முடிந்ததும் கலக்கும் இயந்திரத்தைச் சுத்தம் செய்கிறோம்.",
+        "englishMeaning": "Clean the mixer when the work is finished.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "mixing"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v005",
+      "chapter": 40,
+      "korean": "측정하다",
+      "romanization": "cheukjeonghada",
+      "tamilMeaning": "அளவிடுதல்.",
+      "englishMeaning": "to measure",
+      "sourceEnglish": "to measure",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 무게를 정확하게 측정해요.",
+        "romanization": "Jepumui muge-reul jeonghwakhage cheukjeonghaeyo.",
+        "tamilMeaning": "தயாரிப்பின் எடையைத் துல்லியமாக அளவிடுகிறோம்.",
+        "englishMeaning": "Measure the product's weight accurately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v006",
+      "chapter": 40,
+      "korean": "접시 저울",
+      "romanization": "jeopsi jeoul",
+      "tamilMeaning": "தட்டு தராசு.",
+      "englishMeaning": "pan scale",
+      "sourceEnglish": "pan scale",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "접시 저울로 재료의 무게를 재요.",
+        "romanization": "Jeopsi jeoullo jaeryoui muge-reul jaeyo.",
+        "tamilMeaning": "தட்டு தராசால் பொருளின் எடையை அளக்கிறோம்.",
+        "englishMeaning": "Weigh the material with a pan scale.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v007",
+      "chapter": 40,
+      "korean": "전자 저울",
+      "romanization": "jeonja jeoul",
+      "tamilMeaning": "மின்னணு தராசு.",
+      "englishMeaning": "electronic scale",
+      "sourceEnglish": "electronic scale",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전자 저울로 중량을 측정하세요.",
+        "romanization": "Jeonja jeoullo jungnyangeul cheukjeonghaseyo.",
+        "tamilMeaning": "மின்னணு தராசால் நிறையை அளவிடுங்கள்.",
+        "englishMeaning": "Measure the weight with an electronic scale.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v008",
+      "chapter": 40,
+      "korean": "무게를 재다, 중량을 측정하다",
+      "romanization": "muge-reul jaeda, jungnyangeul cheukjeonghada",
+      "tamilMeaning": "எடையை அளத்தல்; நிறையை அளவிடுதல்.",
+      "englishMeaning": "to weigh, to measure weight",
+      "sourceEnglish": "to weigh, to measure weight",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원재료의 중량을 먼저 재요.",
+        "romanization": "Wonjaeryoui jungnyangeul meonjeo jaeyo.",
+        "tamilMeaning": "மூலப்பொருளின் நிறையை முதலில் அளக்கிறோம்.",
+        "englishMeaning": "Weigh the raw material first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v009",
+      "chapter": 40,
+      "korean": "가로",
+      "romanization": "garo",
+      "tamilMeaning": "அகலம்.",
+      "englishMeaning": "width",
+      "sourceEnglish": "width",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 가로를 재요.",
+        "romanization": "Jepumui garoreul jaeyo.",
+        "tamilMeaning": "தயாரிப்பின் அகலத்தை அளக்கிறோம்.",
+        "englishMeaning": "Measure the product's width.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v010",
+      "chapter": 40,
+      "korean": "세로",
+      "romanization": "sero",
+      "tamilMeaning": "செங்குத்து நீளம்.",
+      "englishMeaning": "vertical length",
+      "sourceEnglish": "vertical length",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 세로를 재요.",
+        "romanization": "Jepumui seroreul jaeyo.",
+        "tamilMeaning": "தயாரிப்பின் செங்குத்து நீளத்தை அளக்கிறோம்.",
+        "englishMeaning": "Measure the product's vertical length.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v011",
+      "chapter": 40,
+      "korean": "자",
+      "romanization": "ja",
+      "tamilMeaning": "அளவுகோல்.",
+      "englishMeaning": "ruler",
+      "sourceEnglish": "ruler",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자로 길이를 재요.",
+        "romanization": "Jaro gireul jaeyo.",
+        "tamilMeaning": "அளவுகோலால் நீளத்தை அளக்கிறோம்.",
+        "englishMeaning": "Measure the length with a ruler.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v012",
+      "chapter": 40,
+      "korean": "줄자",
+      "romanization": "julja",
+      "tamilMeaning": "அளவிடும் நாடா.",
+      "englishMeaning": "tape measure",
+      "sourceEnglish": "tape measure",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "줄자로 부품의 길이를 재요.",
+        "romanization": "Juljaro bupumui gireul jaeyo.",
+        "tamilMeaning": "அளவிடும் நாடாவால் பாகத்தின் நீளத்தை அளக்கிறோம்.",
+        "englishMeaning": "Measure the part's length with a tape measure.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v013",
+      "chapter": 40,
+      "korean": "버니어 캘리퍼스",
+      "romanization": "beonieo kaellipeoseu",
+      "tamilMeaning": "வெர்னியர் கலிப்பர்.",
+      "englishMeaning": "vernier calipers",
+      "sourceEnglish": "vernier calipers",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "버니어 캘리퍼스로 길이를 측정해요.",
+        "romanization": "Beonieo kaellipeoseuro gireul cheukjeonghaeyo.",
+        "tamilMeaning": "வெர்னியர் கலிப்பரால் நீளத்தை அளவிடுகிறோம்.",
+        "englishMeaning": "Measure the length with vernier calipers.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v014",
+      "chapter": 40,
+      "korean": "길이를 측정하다",
+      "romanization": "gireul cheukjeonghada",
+      "tamilMeaning": "நீளத்தை அளவிடுதல்.",
+      "englishMeaning": "to measure length",
+      "sourceEnglish": "to measure length",
+      "category": "Measuring",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부품의 길이를 정확하게 측정해요.",
+        "romanization": "Bupumui gireul jeonghwakhage cheukjeonghaeyo.",
+        "tamilMeaning": "பாகத்தின் நீளத்தைத் துல்லியமாக அளவிடுகிறோம்.",
+        "englishMeaning": "Measure the part's length accurately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "measuring"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v015",
+      "chapter": 40,
+      "korean": "비율",
+      "romanization": "biyul",
+      "tamilMeaning": "விகிதம்.",
+      "englishMeaning": "ratio",
+      "sourceEnglish": "ratio",
+      "category": "Mixing and Measuring Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원재료와 첨가제의 비율을 확인해요.",
+        "romanization": "Wonjaeryowa cheomgajeui biyureul hwaginhaeyo.",
+        "tamilMeaning": "மூலப்பொருள் மற்றும் சேர்க்கைப் பொருளின் விகிதத்தைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the ratio of raw material to additive.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "mixing-measuring-related"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v016",
+      "chapter": 40,
+      "korean": "투입하다",
+      "romanization": "tuiphada",
+      "tamilMeaning": "உள்ளிடுதல்; சேர்த்தல்.",
+      "englishMeaning": "to insert",
+      "sourceEnglish": "to insert",
+      "category": "Mixing and Measuring Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원재료를 혼합기에 투입해요.",
+        "romanization": "Wonjaeryoreul honhapgie tuiphaeyo.",
+        "tamilMeaning": "மூலப்பொருளை கலக்கும் இயந்திரத்தில் சேர்க்கிறோம்.",
+        "englishMeaning": "Insert the raw material into the mixer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "mixing-measuring-related"
+      ],
+      "sourcePage": 107
+    },
+    {
+      "id": "ch40-v017",
+      "chapter": 40,
+      "korean": "검사하다",
+      "romanization": "geomsahada",
+      "tamilMeaning": "ஆய்வு செய்தல்.",
+      "englishMeaning": "to inspect",
+      "sourceEnglish": "to inspect",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품에 불량이 있는지 검사해요.",
+        "romanization": "Jepume bullyangi inneunji geomsa-haeyo.",
+        "tamilMeaning": "தயாரிப்பில் குறைபாடு உள்ளதா என ஆய்வு செய்கிறோம்.",
+        "englishMeaning": "Inspect the product for defects.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v018",
+      "chapter": 40,
+      "korean": "불량품이 나오다",
+      "romanization": "bullyangpumi naoda",
+      "tamilMeaning": "குறைபாடுள்ள பொருள் வெளிவருதல்.",
+      "englishMeaning": "to come out as a defective product",
+      "sourceEnglish": "to come out as a defective product",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계에서 불량품이 나왔어요.",
+        "romanization": "Gigyeeseo bullyangpumi nawasseoyo.",
+        "tamilMeaning": "இயந்திரத்திலிருந்து குறைபாடுள்ள பொருள் வெளியானது.",
+        "englishMeaning": "A defective product came out of the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v019",
+      "chapter": 40,
+      "korean": "휘다",
+      "romanization": "hwida",
+      "tamilMeaning": "வளைதல்.",
+      "englishMeaning": "to bend, to be bent",
+      "sourceEnglish": "to bend, to be bent",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도가 너무 낮으면 제품이 휠 수 있어요.",
+        "romanization": "Ondoga neomu naj-eumyeon jepumi hwil su isseoyo.",
+        "tamilMeaning": "வெப்பநிலை மிகவும் குறைந்தால் தயாரிப்பு வளைந்து போகலாம்.",
+        "englishMeaning": "If the temperature is too low, the product may bend.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v020",
+      "chapter": 40,
+      "korean": "성형이 덜 되다",
+      "romanization": "seonghyeongi deol doeda",
+      "tamilMeaning": "முழுமையற்ற வார்ப்பாக உருவாகுதல்.",
+      "englishMeaning": "to have incomplete molding",
+      "sourceEnglish": "to have incomplete molding",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 성형이 덜 됐어요.",
+        "romanization": "Jepumui seonghyeongi deol dwaesseoyo.",
+        "tamilMeaning": "தயாரிப்பின் வார்ப்பு முழுமையடையவில்லை.",
+        "englishMeaning": "The product was not molded completely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v021",
+      "chapter": 40,
+      "korean": "깨지다",
+      "romanization": "kkaejida",
+      "tamilMeaning": "உடைதல்.",
+      "englishMeaning": "to break",
+      "sourceEnglish": "to break",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "압력이 너무 높으면 제품이 깨질 수 있어요.",
+        "romanization": "Amnyeogi neomu nopeumyeon jepumi kkaejil su isseoyo.",
+        "tamilMeaning": "அழுத்தம் மிகவும் அதிகமாக இருந்தால் தயாரிப்பு உடையலாம்.",
+        "englishMeaning": "If the pressure is too high, the product may break.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v022",
+      "chapter": 40,
+      "korean": "검은 점이 생기다",
+      "romanization": "geomeun jeomi saenggida",
+      "tamilMeaning": "கருப்புப் புள்ளிகள் தோன்றுதல்.",
+      "englishMeaning": "to have black spots appear",
+      "sourceEnglish": "to have black spots appear",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품 표면에 검은 점이 생겼어요.",
+        "romanization": "Jepum pyomyeone geomeun jeomi saenggyeosseoyo.",
+        "tamilMeaning": "தயாரிப்பின் மேற்பரப்பில் கருப்புப் புள்ளிகள் தோன்றின.",
+        "englishMeaning": "Black spots appeared on the product's surface.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v023",
+      "chapter": 40,
+      "korean": "검은 줄이 생기다",
+      "romanization": "geomeun juli saenggida",
+      "tamilMeaning": "கருப்புக் கோடுகள் தோன்றுதல்.",
+      "englishMeaning": "to have black lines appear",
+      "sourceEnglish": "to have black lines appear",
+      "category": "Product Defects",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품에 검은 줄이 생겼어요.",
+        "romanization": "Jepume geomeun juli saenggyeosseoyo.",
+        "tamilMeaning": "தயாரிப்பில் கருப்புக் கோடுகள் தோன்றின.",
+        "englishMeaning": "Black lines appeared on the product.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defects"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v024",
+      "chapter": 40,
+      "korean": "작동을 중지하다",
+      "romanization": "jakdongeul jungjihada",
+      "tamilMeaning": "இயக்கத்தை நிறுத்துதல்.",
+      "englishMeaning": "to stop the operation",
+      "sourceEnglish": "to stop the operation",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불량품이 나오면 기계 작동을 중지하세요.",
+        "romanization": "Bullyangpumi naomyeon gigye jakdongeul jungjihaseyo.",
+        "tamilMeaning": "குறைபாடுள்ள பொருள் வந்தால் இயந்திரத்தின் இயக்கத்தை நிறுத்துங்கள்.",
+        "englishMeaning": "Stop the machine if a defective product comes out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v025",
+      "chapter": 40,
+      "korean": "살펴보다",
+      "romanization": "salpyeoboda",
+      "tamilMeaning": "கவனமாகப் பார்த்தல்.",
+      "englishMeaning": "to take a look",
+      "sourceEnglish": "to take a look",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계에 다른 원인이 있는지 살펴봅시다.",
+        "romanization": "Gigyee dareun wonini inneunji salpyeobopsida.",
+        "tamilMeaning": "இயந்திரத்தில் வேறு காரணம் உள்ளதா என்று கவனமாகப் பார்ப்போம்.",
+        "englishMeaning": "Let's take a look to see if there is another cause in the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v026",
+      "chapter": 40,
+      "korean": "압력",
+      "romanization": "amnyeok",
+      "tamilMeaning": "அழுத்தம்.",
+      "englishMeaning": "pressure",
+      "sourceEnglish": "pressure",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "압력이 너무 높아요.",
+        "romanization": "Amnyeogi neomu nopayo.",
+        "tamilMeaning": "அழுத்தம் மிகவும் அதிகமாக உள்ளது.",
+        "englishMeaning": "The pressure is too high.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v027",
+      "chapter": 40,
+      "korean": "압력을 낮추다",
+      "romanization": "amnyeogeul natchuda",
+      "tamilMeaning": "அழுத்தத்தைக் குறைத்தல்.",
+      "englishMeaning": "to lower the pressure",
+      "sourceEnglish": "to lower the pressure",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "압력을 조금 낮추세요.",
+        "romanization": "Amnyeogeul jogeum natchuseyo.",
+        "tamilMeaning": "அழுத்தத்தைச் சிறிது குறையுங்கள்.",
+        "englishMeaning": "Lower the pressure a little.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v028",
+      "chapter": 40,
+      "korean": "압력을 높이다",
+      "romanization": "amnyeogeul nopida",
+      "tamilMeaning": "அழுத்தத்தை உயர்த்துதல்.",
+      "englishMeaning": "to raise the pressure",
+      "sourceEnglish": "to raise the pressure",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요하면 압력을 높여요.",
+        "romanization": "Piryohamyeon amnyeogeul nopyeoyo.",
+        "tamilMeaning": "தேவைப்பட்டால் அழுத்தத்தை உயர்த்துகிறோம்.",
+        "englishMeaning": "Raise the pressure if needed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v029",
+      "chapter": 40,
+      "korean": "온도를 조절하다",
+      "romanization": "ondoreul jojeolhada",
+      "tamilMeaning": "வெப்பநிலையைச் சரிசெய்தல்.",
+      "englishMeaning": "to adjust the temperature",
+      "sourceEnglish": "to adjust the temperature",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품에 맞게 온도를 조절하세요.",
+        "romanization": "Jepume matge ondoreul jojeolhaseyo.",
+        "tamilMeaning": "தயாரிப்புக்கு ஏற்றவாறு வெப்பநிலையைச் சரிசெய்யுங்கள்.",
+        "englishMeaning": "Adjust the temperature to suit the product.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v030",
+      "chapter": 40,
+      "korean": "온도를 낮추다",
+      "romanization": "ondoreul natchuda",
+      "tamilMeaning": "வெப்பநிலையைக் குறைத்தல்.",
+      "englishMeaning": "to lower the temperature",
+      "sourceEnglish": "to lower the temperature",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도가 너무 높으면 온도를 낮추세요.",
+        "romanization": "Ondoga neomu nopeumyeon ondoreul natchuseyo.",
+        "tamilMeaning": "வெப்பநிலை மிகவும் அதிகமாக இருந்தால் அதைக் குறையுங்கள்.",
+        "englishMeaning": "Lower the temperature if it is too high.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v031",
+      "chapter": 40,
+      "korean": "온도를 높이다",
+      "romanization": "ondoreul nopida",
+      "tamilMeaning": "வெப்பநிலையை உயர்த்துதல்.",
+      "englishMeaning": "to raise the temperature",
+      "sourceEnglish": "to raise the temperature",
+      "category": "Actions",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요하면 온도를 조금 높이세요.",
+        "romanization": "Piryohamyeon ondoreul jogeum nopyeuseyo.",
+        "tamilMeaning": "தேவைப்பட்டால் வெப்பநிலையைச் சிறிது உயர்த்துங்கள்.",
+        "englishMeaning": "Raise the temperature a little if needed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-actions"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v032",
+      "chapter": 40,
+      "korean": "제품",
+      "romanization": "jepum",
+      "tamilMeaning": "தயாரிப்பு.",
+      "englishMeaning": "product",
+      "sourceEnglish": "product",
+      "category": "Product Defect Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품의 표면을 검사해요.",
+        "romanization": "Jepumui pyomyeoneul geomsa-haeyo.",
+        "tamilMeaning": "தயாரிப்பின் மேற்பரப்பை ஆய்வு செய்கிறோம்.",
+        "englishMeaning": "Inspect the product's surface.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defect-related"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v033",
+      "chapter": 40,
+      "korean": "이상이 있다",
+      "romanization": "isangi itda",
+      "tamilMeaning": "கோளாறு இருத்தல்.",
+      "englishMeaning": "to have an issue",
+      "sourceEnglish": "to have an issue",
+      "category": "Product Defect Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품에 이상이 있어요.",
+        "romanization": "Jepume isangi isseoyo.",
+        "tamilMeaning": "தயாரிப்பில் கோளாறு உள்ளது.",
+        "englishMeaning": "There is an issue with the product.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-related"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v034",
+      "chapter": 40,
+      "korean": "표면",
+      "romanization": "pyomyeon",
+      "tamilMeaning": "மேற்பரப்பு.",
+      "englishMeaning": "surface",
+      "sourceEnglish": "surface",
+      "category": "Product Defect Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제품 표면을 잘 살펴보세요.",
+        "romanization": "Jepum pyomyeoneul jal salpyeoboseyo.",
+        "tamilMeaning": "தயாரிப்பின் மேற்பரப்பை நன்றாகப் பாருங்கள்.",
+        "englishMeaning": "Take a careful look at the product's surface.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defect-related"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v035",
+      "chapter": 40,
+      "korean": "원인",
+      "romanization": "wonin",
+      "tamilMeaning": "காரணம்.",
+      "englishMeaning": "cause",
+      "sourceEnglish": "cause",
+      "category": "Product Defect Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불량품이 나온 원인을 찾아요.",
+        "romanization": "Bullyangpumi naon wonineul chajayo.",
+        "tamilMeaning": "குறைபாடுள்ள பொருள் வந்ததற்கான காரணத்தைக் கண்டறிகிறோம்.",
+        "englishMeaning": "Find the cause of the defective product.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-40",
+        "product-defect-related"
+      ],
+      "sourcePage": 110
+    },
+    {
+      "id": "ch40-v036",
+      "chapter": 40,
+      "korean": "조치를 취하다",
+      "romanization": "jochireul chwihada",
+      "tamilMeaning": "நடவடிக்கை எடுத்தல்.",
+      "englishMeaning": "to take action",
+      "sourceEnglish": "to take action",
+      "category": "Product Defect Related Words",
+      "image": "/images/chapter-40/vocabulary/items/ch40-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문제가 생기면 필요한 조치를 취하세요.",
+        "romanization": "Munje-ga saenggimyeon piryohan jochireul chwihaseyo.",
+        "tamilMeaning": "பிரச்சினை ஏற்பட்டால் தேவையான நடவடிக்கையை எடுங்கள்.",
+        "englishMeaning": "Take the necessary action if a problem occurs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-40",
+        "product-defect-related"
+      ],
+      "sourcePage": 110
+    }
+  ]
+}

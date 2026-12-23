@@ -1,0 +1,1148 @@
+{
+  "chapter": 39,
+  "slug": "chapter-39",
+  "title": "금속 가공",
+  "englishTitle": "Metal Processing",
+  "description": "Name workplace tools and describe how they are used, discuss cutting and welding, report instructions with -(으)라고 하다, and talk about actions done before another action with -기 전에.",
+  "heroImage": "/images/chapter-39/hero-metal-processing.webp",
+  "categoryDescriptions": {
+    "Workplace Tools": "Eight illustrated workplace tools printed on page 97.",
+    "Tool Usage": "Eight illustrated tool-use phrases printed on page 97.",
+    "Cutting": "Eight illustrated cutting terms printed on page 100.",
+    "Welding": "Seven illustrated welding terms printed on page 100.",
+    "Cutting and Welding Related Words": "Eight related terms printed in the page 100 blue word strip."
+  },
+  "practicePattern": {
+    "korean": "반장님이 용접 작업을 하라고 했어요.",
+    "romanization": "Banjangnimi yongjeop jageobeul harago haesseoyo.",
+    "tamilMeaning": "மேற்பார்வையாளர் வெல்டிங் வேலை செய்யச் சொன்னார்.",
+    "englishMeaning": "The foreman told me to do welding work.",
+    "note": "Printed in the chapter-opening speech bubble. Romanization, Tamil, and English are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "reported-command-(eu)rago-hada",
+      "koreanPattern": "-(으)라고 하다",
+      "tamilTitle": "பிறர் கூறிய கட்டளையைத் தெரிவிக்கும் -(으)라고 하다",
+      "beginnerSummaryTamil": "ஒருவர் கொடுத்த கட்டளை அல்லது அறிவுறுத்தலை வேறொருவரிடம் தெரிவிக்க, வினைச்சொல்லுடன் -(으)라고 하다 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வினை வேர்கள்",
+          "formula": "받침 O → -으라고 하다 · 먹다 → 먹으라고 하다",
+          "explanationTamil": "வினை வேர் மெய்யெழுத்தில் முடிந்தால் -으라고 하다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினை வேர்கள்",
+          "formula": "받침 X, ㄹ → -라고 하다 · 배우다 → 배우라고 하다 · 만들다 → 만들라고 하다",
+          "explanationTamil": "வினை வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -라고 하다 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "செய்ய வேண்டாம் என்ற அறிவுறுத்தல்",
+          "formula": "-지 말라고 하다",
+          "explanationTamil": "செயலைத் தவிர்க்கும்படி கூறிய அறிவுறுத்தலைத் தெரிவிக்க -지 말라고 하다 பயன்படுத்தப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "닛차난 씨가 자재에 덮개를 덮으라고 했어요.",
+          "romanization": "Nitchanan ssiga jajae-e deopgaereul deopeurago haesseoyo.",
+          "tamilMeaning": "நாட்சனன், பொருட்களின் மீது மூடியைப் போடச் சொன்னார்.",
+          "source": "textbook",
+          "sourcePage": 98
+        },
+        {
+          "korean": "마두 씨가 작업장을 청소하라고 했어요.",
+          "romanization": "Madu ssiga jageopjangeul cheongsoharago haesseoyo.",
+          "tamilMeaning": "மா டு வேலைப்பகுதியைச் சுத்தம் செய்யச் சொன்னார்.",
+          "source": "textbook",
+          "sourcePage": 98
+        },
+        {
+          "korean": "반장님이 내일까지 제품을 다 만들라고 했어요.",
+          "romanization": "Banjangnimi naeilkkaji jepumeul da mandeulrago haesseoyo.",
+          "tamilMeaning": "மேற்பார்வையாளர் நாளைக்குள் எல்லாப் பொருட்களையும் தயாரிக்கச் சொன்னார்.",
+          "source": "textbook",
+          "sourcePage": 98
+        },
+        {
+          "korean": "아궁 씨가 출근 시간에 늦지 말라고 했어요.",
+          "romanization": "Agung ssiga chulgeun sigane neutji mallago haesseoyo.",
+          "tamilMeaning": "அகுங் வேலைக்கு வரும் நேரத்தில் தாமதிக்க வேண்டாம் என்று சொன்னார்.",
+          "source": "textbook",
+          "sourcePage": 98
+        }
+      ],
+      "tipTamil": "பிறர் கொடுத்த உத்தரவைத் தெரிவிக்க -(으)라고 하다 பயன்படுத்தப்படுகிறது; தவிர்க்கச் சொல்லும் கட்டளைக்கு -지 말라고 하다 பயன்படும்.",
+      "sourcePages": [
+        98
+      ]
+    },
+    {
+      "id": "before-action-gi-jeone",
+      "koreanPattern": "-기 전에",
+      "tamilTitle": "ஒரு செயலுக்கு முன் என்பதைச் சொல்லும் -기 전에",
+      "beginnerSummaryTamil": "ஒரு செயலைச் செய்வதற்கு முன் மற்றொரு செயலைச் செய்வதைச் சொல்ல வினைச்சொல்லுடன் -기 전에 சேர்க்கப்படுகிறது. பெயர்ச்சொல்லுக்குப் பின் 전에 வரும்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -기 전에",
+          "formula": "동사 어간 + -기 전에 · 시작하다 → 시작하기 전에",
+          "explanationTamil": "முன்னதாக நடைபெறும் செயலைக் குறிப்பிட வினைச்சொல்லுடன் -기 전에 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன் 전에",
+          "formula": "명사 + 전에 · 퇴근 전에",
+          "explanationTamil": "பெயர்ச்சொல்லுக்குப் பிறகு 전에 சேர்த்து நேரத்திற்கு முன்பான நிலையைச் சொல்லலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업을 시작하기 전에 먼저 작업복을 입어요.",
+          "romanization": "Jageobeul sijakhagi jeone meonjeo jageopbogeul ibeoyo.",
+          "tamilMeaning": "வேலையைத் தொடங்குவதற்கு முன் முதலில் வேலை உடையை அணிகிறோம்.",
+          "source": "textbook",
+          "sourcePage": 101
+        },
+        {
+          "korean": "상자에 담기 전에 제품을 크기별로 분류하세요.",
+          "romanization": "Sangjae damgi jeone jepumeul keugibyeollo bunryuhaseyo.",
+          "tamilMeaning": "பெட்டியில் அடைப்பதற்கு முன் பொருட்களை அளவின்படி வகைப்படுத்துங்கள்.",
+          "source": "textbook",
+          "sourcePage": 101
+        },
+        {
+          "korean": "라벨을 붙이기 전에 상자를 밀봉합니다.",
+          "romanization": "Rabeleul buchigi jeone sangjareul milbonghamnida.",
+          "tamilMeaning": "லேபிளை ஒட்டுவதற்கு முன் பெட்டியை மூடி அடைக்கிறோம்.",
+          "source": "textbook",
+          "sourcePage": 101
+        },
+        {
+          "korean": "퇴근 전에 작업장을 정리합니다.",
+          "romanization": "Toegeun jeone jageopjangeul jeongrihamnida.",
+          "tamilMeaning": "வேலையிலிருந்து செல்லும் முன் வேலைப்பகுதியை ஒழுங்குபடுத்துகிறோம்.",
+          "source": "textbook",
+          "sourcePage": 101
+        },
+        {
+          "korean": "10분 전에 출근했어요.",
+          "romanization": "Sip bun jeone chulgeunhaesseoyo.",
+          "tamilMeaning": "பத்து நிமிடங்களுக்கு முன்பு வேலைக்கு வந்தேன்.",
+          "source": "textbook",
+          "sourcePage": 101
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொல்லுடன் -기 சேர்க்காமல், பெயர்ச்சொல் + 전에 என்ற அமைப்பைப் பயன்படுத்துங்கள்.",
+      "sourcePages": [
+        101
+      ]
+    }
+  ],
+  "source": {
+    "file": "39.pdf (user-provided source)",
+    "pages": "Printed pages 96–105",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 96–105. The chapter opener and objectives, page 97 tool vocabulary and matching exercise, both grammar lessons and their unanswered exercises, both conversations and speaking prompts, pronunciation rule and examples, page 100 cutting/welding vocabulary and picture exercise, useful expression, grinder-safety article, unmarked self-assessment, five reading questions, five listening questions, and five printed listening-script items are represented in the source-book sidecar.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "limitations": [
+      "Tracks 218, 219, 220, 221, and 222 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. All workbook blanks, matching tasks, reading and listening questions, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Workplace Tools",
+    "Tool Usage",
+    "Cutting",
+    "Welding",
+    "Cutting and Welding Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch39-v001",
+      "chapter": 39,
+      "korean": "망치",
+      "romanization": "mangchi",
+      "tamilMeaning": "சுத்தியல்.",
+      "englishMeaning": "hammer",
+      "sourceEnglish": "hammer",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "망치로 못을 박아요.",
+        "romanization": "Mangchiro moseul bagayo.",
+        "tamilMeaning": "சுத்தியலால் ஆணியை அடிக்கிறோம்.",
+        "englishMeaning": "Hammer a nail with a hammer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v002",
+      "chapter": 39,
+      "korean": "전기 드릴",
+      "romanization": "jeongi deuril",
+      "tamilMeaning": "மின்சாரத் துளையிடும் கருவி.",
+      "englishMeaning": "electric drill",
+      "sourceEnglish": "electric drill",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기 드릴로 나무에 구멍을 뚫어요.",
+        "romanization": "Jeongi deurillo namue gumeongeul ttureoyo.",
+        "tamilMeaning": "மின்சாரத் துளையிடும் கருவியால் மரத்தில் துளையிடுகிறோம்.",
+        "englishMeaning": "Drill a hole in the wood with an electric drill.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v003",
+      "chapter": 39,
+      "korean": "쇠톱",
+      "romanization": "soetom",
+      "tamilMeaning": "உலோகக் கைஅறுவாள்.",
+      "englishMeaning": "hacksaw",
+      "sourceEnglish": "hacksaw",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쇠톱으로 파이프를 잘라요.",
+        "romanization": "Soetomeuro paipeureul jallayo.",
+        "tamilMeaning": "உலோகக் கைஅறுவாளால் குழாயை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut the pipe with a hacksaw.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v004",
+      "chapter": 39,
+      "korean": "줄",
+      "romanization": "jul",
+      "tamilMeaning": "உலோகத்தைத் தேய்க்கும் கோப்பு.",
+      "englishMeaning": "file",
+      "sourceEnglish": "file",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "줄로 금속 표면을 다듬어요.",
+        "romanization": "Jullo geumsok pyomyeoneul dadeumeoyo.",
+        "tamilMeaning": "கோப்பால் உலோகத்தின் மேற்பரப்பைச் செம்மைப்படுத்துகிறோம்.",
+        "englishMeaning": "Smooth the metal surface with a file.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v005",
+      "chapter": 39,
+      "korean": "정",
+      "romanization": "jeong",
+      "tamilMeaning": "உளி.",
+      "englishMeaning": "chisel",
+      "sourceEnglish": "chisel",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정으로 돌을 쪼아요.",
+        "romanization": "Jeongeuro doreul jjwayo.",
+        "tamilMeaning": "உளியால் கல்லைச் செதுக்குகிறோம்.",
+        "englishMeaning": "Chisel the stone with a chisel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v006",
+      "chapter": 39,
+      "korean": "리머",
+      "romanization": "rimeo",
+      "tamilMeaning": "துளையைச் செம்மைப்படுத்தும் ரீமர்.",
+      "englishMeaning": "reamer",
+      "sourceEnglish": "reamer",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "리머로 구멍을 다듬어요.",
+        "romanization": "Rimeoro gumeongeul dadeumeoyo.",
+        "tamilMeaning": "ரீமரால் துளையைச் செம்மைப்படுத்துகிறோம்.",
+        "englishMeaning": "Smooth the hole with a reamer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v007",
+      "chapter": 39,
+      "korean": "금 긋기 바늘",
+      "romanization": "geum geutgi baneul",
+      "tamilMeaning": "உலோகத்தில் கோடு குறிக்கும் ஊசி.",
+      "englishMeaning": "scriber",
+      "sourceEnglish": "scriber",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금 긋기 바늘로 금을 그어요.",
+        "romanization": "Geum geutgi baneullo geumeul geueoyo.",
+        "tamilMeaning": "கோடு குறிக்கும் ஊசியால் உலோகத்தில் கோடு வரைகிறோம்.",
+        "englishMeaning": "Draw a line with a scriber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v008",
+      "chapter": 39,
+      "korean": "바이스",
+      "romanization": "baiseu",
+      "tamilMeaning": "பொருளைப் பிடித்து நிலைநிறுத்தும் வைஸ்.",
+      "englishMeaning": "vise",
+      "sourceEnglish": "vise",
+      "category": "Workplace Tools",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바이스로 파이프를 고정해요.",
+        "romanization": "Baiseuro paipeureul gojeonghaeyo.",
+        "tamilMeaning": "வைஸால் குழாயை உறுதியாகப் பிடிக்கிறோம்.",
+        "englishMeaning": "Secure the pipe in a vise.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "workplace-tools"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v009",
+      "chapter": 39,
+      "korean": "못을 박다",
+      "romanization": "moseul bakda",
+      "tamilMeaning": "ஆணியை அடித்தல்.",
+      "englishMeaning": "to hammer a nail",
+      "sourceEnglish": "to hammer a nail",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "망치로 못을 박아요.",
+        "romanization": "Mangchiro moseul bagayo.",
+        "tamilMeaning": "சுத்தியலால் ஆணியை அடிக்கிறோம்.",
+        "englishMeaning": "Hammer a nail with a hammer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v010",
+      "chapter": 39,
+      "korean": "구멍을 뚫다",
+      "romanization": "gumeongeul ttulda",
+      "tamilMeaning": "துளையிடுதல்.",
+      "englishMeaning": "to drill a hole",
+      "sourceEnglish": "to drill a hole",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기 드릴로 구멍을 뚫어요.",
+        "romanization": "Jeongi deurillo gumeongeul ttureoyo.",
+        "tamilMeaning": "மின்சாரத் துளையிடும் கருவியால் துளையிடுகிறோம்.",
+        "englishMeaning": "Drill a hole with an electric drill.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v011",
+      "chapter": 39,
+      "korean": "파이프를 자르다",
+      "romanization": "paipeureul jareuda",
+      "tamilMeaning": "குழாயை வெட்டுதல்.",
+      "englishMeaning": "to cut a pipe",
+      "sourceEnglish": "to cut a pipe",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쇠톱으로 파이프를 잘라요.",
+        "romanization": "Soetomeuro paipeureul jallayo.",
+        "tamilMeaning": "உலோகக் கைஅறுவாளால் குழாயை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut a pipe with a hacksaw.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v012",
+      "chapter": 39,
+      "korean": "금속을 깎다",
+      "romanization": "geumsogeul kkakda",
+      "tamilMeaning": "உலோகத்தைத் தேய்த்துச் செம்மைப்படுத்துதல்.",
+      "englishMeaning": "to shave metal",
+      "sourceEnglish": "to shave metal",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "줄로 금속을 깎아요.",
+        "romanization": "Jullo geumsogeul kkakkayo.",
+        "tamilMeaning": "கோப்பால் உலோகத்தைத் தேய்த்துச் செம்மைப்படுத்துகிறோம்.",
+        "englishMeaning": "Shave the metal with a file.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v013",
+      "chapter": 39,
+      "korean": "돌을 쪼다",
+      "romanization": "doreul jjoda",
+      "tamilMeaning": "கல்லைச் செதுக்குதல்.",
+      "englishMeaning": "to chisel stone",
+      "sourceEnglish": "to chisel stone",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정으로 돌을 쪼아요.",
+        "romanization": "Jeongeuro doreul jjwayo.",
+        "tamilMeaning": "உளியால் கல்லைச் செதுக்குகிறோம்.",
+        "englishMeaning": "Chisel stone with a chisel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v014",
+      "chapter": 39,
+      "korean": "구멍을 다듬다",
+      "romanization": "gumeongeul dadeumda",
+      "tamilMeaning": "துளையைச் செம்மைப்படுத்துதல்.",
+      "englishMeaning": "to smooth a hole",
+      "sourceEnglish": "to smooth a hole",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "리머로 구멍을 다듬어요.",
+        "romanization": "Rimeoro gumeongeul dadeumeoyo.",
+        "tamilMeaning": "ரீமரால் துளையைச் செம்மைப்படுத்துகிறோம்.",
+        "englishMeaning": "Smooth a hole with a reamer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v015",
+      "chapter": 39,
+      "korean": "금을 긋다",
+      "romanization": "geumeul geutda",
+      "tamilMeaning": "கோடு வரையுதல்.",
+      "englishMeaning": "to draw a line",
+      "sourceEnglish": "to draw a line",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "금 긋기 바늘로 금을 그어요.",
+        "romanization": "Geum geutgi baneullo geumeul geueoyo.",
+        "tamilMeaning": "கோடு குறிக்கும் ஊசியால் கோடு வரைகிறோம்.",
+        "englishMeaning": "Draw a line with a scriber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v016",
+      "chapter": 39,
+      "korean": "물체를 고정하다",
+      "romanization": "mulchereul gojeonghada",
+      "tamilMeaning": "பொருளை உறுதியாகப் பிடித்தல்.",
+      "englishMeaning": "to fix/fasten an object",
+      "sourceEnglish": "to fix/fasten an object",
+      "category": "Tool Usage",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업하기 전에 물체를 바이스로 고정해요.",
+        "romanization": "Jageophagi jeone mulchereul baiseuro gojeonghaeyo.",
+        "tamilMeaning": "வேலைக்கு முன் பொருளை வைஸால் உறுதியாகப் பிடிக்கிறோம்.",
+        "englishMeaning": "Fix the object in a vise before working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "tool-usage"
+      ],
+      "sourcePage": 97
+    },
+    {
+      "id": "ch39-v017",
+      "chapter": 39,
+      "korean": "절단하다",
+      "romanization": "jeoldanhada",
+      "tamilMeaning": "வெட்டுதல்; துண்டித்தல்.",
+      "englishMeaning": "to cut",
+      "sourceEnglish": "to cut",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "판금 가위로 얇은 철판을 절단해요.",
+        "romanization": "Pangeum gawiro yalbeun cheolpaneul jeoldanhaeyo.",
+        "tamilMeaning": "உலோகத் தகடு வெட்டும் கத்தரியால் மெல்லிய தகட்டை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut a thin metal plate with sheet metal shears.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v018",
+      "chapter": 39,
+      "korean": "판금 가위",
+      "romanization": "pangeum gawi",
+      "tamilMeaning": "உலோகத் தகடு வெட்டும் கத்தரி.",
+      "englishMeaning": "sheet metal shears",
+      "sourceEnglish": "sheet metal shears",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "판금 가위로 얇은 철판을 잘라요.",
+        "romanization": "Pangeum gawiro yalbeun cheolpaneul jallayo.",
+        "tamilMeaning": "உலோகத் தகடு வெட்டும் கத்தரியால் மெல்லிய தகட்டை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut a thin metal plate with sheet metal shears.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v019",
+      "chapter": 39,
+      "korean": "절단기",
+      "romanization": "jeoldangi",
+      "tamilMeaning": "வெட்டுக் கருவி.",
+      "englishMeaning": "cutter",
+      "sourceEnglish": "cutter",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "절단기로 금속을 잘라요.",
+        "romanization": "Jeoldangiro geumsogeul jallayo.",
+        "tamilMeaning": "வெட்டுக் கருவியால் உலோகத்தை வெட்டுகிறோம்.",
+        "englishMeaning": "Cut the metal with a cutter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v020",
+      "chapter": 39,
+      "korean": "전기 절단기",
+      "romanization": "jeongi jeoldangi",
+      "tamilMeaning": "மின்சார வெட்டுக் கருவி.",
+      "englishMeaning": "chop saw",
+      "sourceEnglish": "chop saw",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두꺼운 철판은 전기 절단기로 잘라요.",
+        "romanization": "Dukkeoun cheolpaneun jeongi jeoldangiro jallayo.",
+        "tamilMeaning": "தடிமனான உலோகத் தகட்டை மின்சார வெட்டுக் கருவியால் வெட்டுகிறோம்.",
+        "englishMeaning": "Cut thick metal with a chop saw.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v021",
+      "chapter": 39,
+      "korean": "굵다",
+      "romanization": "gukda",
+      "tamilMeaning": "விட்டத்தில் தடிமனாக இருத்தல்.",
+      "englishMeaning": "to be thick (in diameter)",
+      "sourceEnglish": "to be thick (in diameter)",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 파이프는 굵어요.",
+        "romanization": "I paipeuneun gulgeoyo.",
+        "tamilMeaning": "இந்தக் குழாய் விட்டத்தில் தடிமனாக உள்ளது.",
+        "englishMeaning": "This pipe is thick in diameter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v022",
+      "chapter": 39,
+      "korean": "가늘다",
+      "romanization": "ganeulda",
+      "tamilMeaning": "விட்டத்தில் மெல்லியதாக இருத்தல்.",
+      "englishMeaning": "to be thin (in diameter)",
+      "sourceEnglish": "to be thin (in diameter)",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 철사는 가늘어요.",
+        "romanization": "I cheolsaneun ganeureoyo.",
+        "tamilMeaning": "இந்தக் கம்பி விட்டத்தில் மெல்லியதாக உள்ளது.",
+        "englishMeaning": "This wire is thin in diameter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v023",
+      "chapter": 39,
+      "korean": "두껍다",
+      "romanization": "dukkeopda",
+      "tamilMeaning": "தடிமனாக இருத்தல்.",
+      "englishMeaning": "to be thick",
+      "sourceEnglish": "to be thick",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두꺼운 철판은 자르기 어려워요.",
+        "romanization": "Dukkeoun cheolpaneun jareugi eoryeowoyo.",
+        "tamilMeaning": "தடிமனான உலோகத் தகட்டை வெட்டுவது கடினம்.",
+        "englishMeaning": "Thick metal plates are difficult to cut.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v024",
+      "chapter": 39,
+      "korean": "얇다",
+      "romanization": "yalda",
+      "tamilMeaning": "மெல்லியதாக இருத்தல்.",
+      "englishMeaning": "to be thin",
+      "sourceEnglish": "to be thin",
+      "category": "Cutting",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 금속판은 얇아요.",
+        "romanization": "I geumsokpaneun yalbayo.",
+        "tamilMeaning": "இந்த உலோகத் தகடு மெல்லியதாக உள்ளது.",
+        "englishMeaning": "This metal plate is thin.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v025",
+      "chapter": 39,
+      "korean": "용접하다",
+      "romanization": "yongjeophada",
+      "tamilMeaning": "வெல்டிங் செய்தல்; பற்றவைப்புச் செய்தல்.",
+      "englishMeaning": "to weld",
+      "sourceEnglish": "to weld",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업자는 철판을 용접해요.",
+        "romanization": "Jageopjaneun cheolpaneul yongjeophaeyo.",
+        "tamilMeaning": "தொழிலாளர் உலோகத் தகட்டை வெல்டிங் செய்கிறார்.",
+        "englishMeaning": "The worker welds the metal plate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v026",
+      "chapter": 39,
+      "korean": "토치",
+      "romanization": "tochi",
+      "tamilMeaning": "வெல்டிங் டார்ச்.",
+      "englishMeaning": "torch",
+      "sourceEnglish": "torch",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "토치로 금속을 가열해요.",
+        "romanization": "Tochiro geumsogeul gayeolhaeyo.",
+        "tamilMeaning": "டார்ச்சால் உலோகத்தைச் சூடாக்குகிறோம்.",
+        "englishMeaning": "Heat the metal with a torch.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v027",
+      "chapter": 39,
+      "korean": "용접봉",
+      "romanization": "yongjeopbong",
+      "tamilMeaning": "வெல்டிங் கம்பி.",
+      "englishMeaning": "welding rod",
+      "sourceEnglish": "welding rod",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "용접봉을 준비해 주세요.",
+        "romanization": "Yongjeopbongeul junbihae juseyo.",
+        "tamilMeaning": "வெல்டிங் கம்பியைத் தயாராக வையுங்கள்.",
+        "englishMeaning": "Please prepare the welding rod.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v028",
+      "chapter": 39,
+      "korean": "가스 용접기",
+      "romanization": "gaseu yongjeopgi",
+      "tamilMeaning": "வாயு வெல்டிங் கருவி.",
+      "englishMeaning": "gas welder",
+      "sourceEnglish": "gas welder",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "얇은 철판은 가스 용접기로 작업해요.",
+        "romanization": "Yalbeun cheolpaneun gaseu yongjeopgiro jageophaeyo.",
+        "tamilMeaning": "மெல்லிய உலோகத் தகட்டில் வாயு வெல்டிங் கருவியால் வேலை செய்கிறோம்.",
+        "englishMeaning": "Use a gas welder for thin metal plates.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v029",
+      "chapter": 39,
+      "korean": "전기 용접기",
+      "romanization": "jeongi yongjeopgi",
+      "tamilMeaning": "மின்சார வெல்டிங் கருவி.",
+      "englishMeaning": "electric welder",
+      "sourceEnglish": "electric welder",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기 용접기로 철판을 용접해요.",
+        "romanization": "Jeongi yongjeopgiro cheolpaneul yongjeophaeyo.",
+        "tamilMeaning": "மின்சார வெல்டிங் கருவியால் உலோகத் தகட்டை வெல்டிங் செய்கிறோம்.",
+        "englishMeaning": "Weld the metal plate with an electric welder.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v030",
+      "chapter": 39,
+      "korean": "불꽃을 조절하다",
+      "romanization": "bulkkocheul jojeolhada",
+      "tamilMeaning": "சுடரைக் கட்டுப்படுத்துதல்.",
+      "englishMeaning": "to adjust the flame",
+      "sourceEnglish": "to adjust the flame",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "용접하기 전에 불꽃을 조절해요.",
+        "romanization": "Yongjeophagi jeone bulkkocheul jojeolhaeyo.",
+        "tamilMeaning": "வெல்டிங் செய்வதற்கு முன் சுடரைக் கட்டுப்படுத்துகிறோம்.",
+        "englishMeaning": "Adjust the flame before welding.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v031",
+      "chapter": 39,
+      "korean": "불꽃이 튀다",
+      "romanization": "bulkkoti twida",
+      "tamilMeaning": "தீப்பொறிகள் பறத்தல்.",
+      "englishMeaning": "to have sparks fly",
+      "sourceEnglish": "to have sparks fly",
+      "category": "Welding",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "용접할 때 불꽃이 튈 수 있어요.",
+        "romanization": "Yongjeophal ttae bulkkoti twil su isseoyo.",
+        "tamilMeaning": "வெல்டிங் செய்யும்போது தீப்பொறிகள் பறக்கலாம்.",
+        "englishMeaning": "Sparks may fly during welding.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "welding"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v032",
+      "chapter": 39,
+      "korean": "두께",
+      "romanization": "dukke",
+      "tamilMeaning": "தடிமன்.",
+      "englishMeaning": "thickness",
+      "sourceEnglish": "thickness",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "철판의 두께를 재요.",
+        "romanization": "Cheolpanui dukke-reul jaeyo.",
+        "tamilMeaning": "உலோகத் தகட்டின் தடிமனை அளக்கிறோம்.",
+        "englishMeaning": "Measure the thickness of the metal plate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v033",
+      "chapter": 39,
+      "korean": "속도가 빠르다/느리다",
+      "romanization": "sokdoga ppareuda/neurida",
+      "tamilMeaning": "வேகம் அதிகமாக/குறைவாக இருத்தல்.",
+      "englishMeaning": "to have fast/slow speed",
+      "sourceEnglish": "to have fast/slow speed",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계의 속도가 너무 빨라요.",
+        "romanization": "Gigyeui sokdoga neomu ppallayo.",
+        "tamilMeaning": "இயந்திரத்தின் வேகம் மிகவும் அதிகமாக உள்ளது.",
+        "englishMeaning": "The machine speed is too fast.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v034",
+      "chapter": 39,
+      "korean": "소화기",
+      "romanization": "sohwagi",
+      "tamilMeaning": "தீயணைப்பான்.",
+      "englishMeaning": "fire extinguisher",
+      "sourceEnglish": "fire extinguisher",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장에 소화기를 비치해요.",
+        "romanization": "Jageopjange sohwagireul bichihayo.",
+        "tamilMeaning": "வேலைப்பகுதியில் தீயணைப்பானை வைத்திருக்கிறோம்.",
+        "englishMeaning": "Keep a fire extinguisher in the work area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v035",
+      "chapter": 39,
+      "korean": "불꽃이 세다/약하다",
+      "romanization": "bulkkoti seda/yakhada",
+      "tamilMeaning": "சுடர் வலுவாக/பலவீனமாக இருத்தல்.",
+      "englishMeaning": "to have a strong/weak flame",
+      "sourceEnglish": "to have a strong/weak flame",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "용접할 때 불꽃이 너무 세지 않은지 확인해요.",
+        "romanization": "Yongjeophal ttae bulkkoti neomu seji aneunji hwaginhaeyo.",
+        "tamilMeaning": "வெல்டிங் செய்யும்போது சுடர் மிக வலுவாக இல்லையா எனச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check whether the flame is too strong when welding.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v036",
+      "chapter": 39,
+      "korean": "준비하다",
+      "romanization": "junbihada",
+      "tamilMeaning": "தயாரித்தல்.",
+      "englishMeaning": "to prepare",
+      "sourceEnglish": "to prepare",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 전에 공구를 준비해요.",
+        "romanization": "Jageop jeone gonggureul junbihaeyo.",
+        "tamilMeaning": "வேலைக்கு முன் கருவிகளைத் தயாரிக்கிறோம்.",
+        "englishMeaning": "Prepare the tools before working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v037",
+      "chapter": 39,
+      "korean": "조절기",
+      "romanization": "jojeolgi",
+      "tamilMeaning": "அழுத்தக் கட்டுப்படுத்தி; ரெகுலேட்டர்.",
+      "englishMeaning": "regulator",
+      "sourceEnglish": "regulator",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가스 용접기의 조절기를 확인해요.",
+        "romanization": "Gaseu yongjeopgiui jojeolgireul hwaginhaeyo.",
+        "tamilMeaning": "வாயு வெல்டிங் கருவியின் ரெகுலேட்டரைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the gas welder's regulator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v038",
+      "chapter": 39,
+      "korean": "밀리미터",
+      "romanization": "millimiteo",
+      "tamilMeaning": "மில்லிமீட்டர்.",
+      "englishMeaning": "millimeter (mm)",
+      "sourceEnglish": "millimeter (mm)",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "철판 두께는 5밀리미터예요.",
+        "romanization": "Cheolpan dukke-neun o millimiteo-yeyo.",
+        "tamilMeaning": "உலோகத் தகட்டின் தடிமன் 5 மில்லிமீட்டர்.",
+        "englishMeaning": "The metal plate is 5 millimeters thick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    },
+    {
+      "id": "ch39-v039",
+      "chapter": 39,
+      "korean": "가스가 새다",
+      "romanization": "gaseuga saeda",
+      "tamilMeaning": "வாயு கசிதல்.",
+      "englishMeaning": "to leak gas",
+      "sourceEnglish": "to leak gas",
+      "category": "Cutting and Welding Related Words",
+      "image": "/images/chapter-39/vocabulary/items/ch39-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업하기 전에 가스가 새는지 확인하세요.",
+        "romanization": "Jageophagi jeone gaseuga saeneunji hwaginhaseyo.",
+        "tamilMeaning": "வேலை தொடங்குவதற்கு முன் வாயு கசிகிறதா எனச் சரிபாருங்கள்.",
+        "englishMeaning": "Check for gas leaks before working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-39",
+        "cutting-welding-related"
+      ],
+      "sourcePage": 100
+    }
+  ]
+}

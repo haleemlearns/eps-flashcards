@@ -1,0 +1,2156 @@
+{
+  "chapter": 39,
+  "sourceFile": "39.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-21",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 96–105. The sidecar preserves the opener and objectives, the page 97 tool vocabulary and matching exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, pronunciation and its examples, the page 100 cutting/welding vocabulary and picture exercise, useful expression, grinder-safety article, three unmarked self-assessment statements, five reading questions, five listening questions, and all five printed listening-script items. Tracks 218–222 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 218, 219, 220, 221, and 222 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. All workbook blanks, matching tasks, reading and listening questions, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 96,
+      "title": {
+        "korean": "금속 가공",
+        "sourceEnglish": "Metal Processing",
+        "learnerTamil": "உலோகச் செயலாக்கம்"
+      },
+      "image": "/images/chapter-39/source-pages/page-96.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "금속 가공",
+            "sourceEnglish": "Metal Processing",
+            "learnerTamil": "உலோகச் செயலாக்கம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/hero-metal-processing.webp",
+            "alt": "Printed page 96 chapter opener showing workers welding metal and the unit speech bubbles.",
+            "width": 1655,
+            "height": 1470
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)라고 하다 · -기 전에",
+              "learnerEnglish": "Grammar: -(으)라고 하다 · -기 전에",
+              "learnerTamil": "இலக்கணம்: -(으)라고 하다 · -기 전에"
+            },
+            {
+              "korean": "어휘: 작업용 공구 · 절단 및 용접",
+              "learnerEnglish": "Vocabulary: Workplace Tools · Cutting and Welding",
+              "learnerTamil": "சொற்கள்: வேலைக்கான கருவிகள் · வெட்டுதல் மற்றும் வெல்டிங்"
+            },
+            {
+              "korean": "문화와 정보: 그라인더 사용 시 주의 사항",
+              "learnerEnglish": "Culture & Information: Safety Precautions When Using a Grinder",
+              "learnerTamil": "கலாச்சாரத் தகவல்: கிரைண்டரைப் பயன்படுத்தும்போது கவனிக்க வேண்டியவை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "오늘은 무슨 일을 해요?",
+              "learnerEnglish": "What work are you doing today?",
+              "learnerTamil": "இன்று என்ன வேலை செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "반장님이 용접 작업을 하라고 했어요.",
+              "learnerEnglish": "The foreman told me to do welding work.",
+              "learnerTamil": "மேற்பார்வையாளர் வெல்டிங் வேலை செய்யச் சொன்னார்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 96,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "공구의 이름과 사용 방법을 말할 수 있다.",
+              "sourceEnglish": "Can talk about the names and usages of tools.",
+              "learnerTamil": "கருவிகளின் பெயர்களையும் பயன்பாட்டு முறைகளையும் கூற முடியும்."
+            },
+            {
+              "korean": "절단과 용접 작업에 대해 이야기할 수 있다.",
+              "sourceEnglish": "Can talk about cutting and welding work.",
+              "learnerTamil": "வெட்டுதல் மற்றும் வெல்டிங் வேலையைப் பற்றிப் பேச முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 97,
+      "title": {
+        "korean": "어휘 1 · 작업용 공구",
+        "sourceEnglish": "Vocabulary 1 · Workplace Tools",
+        "learnerTamil": "சொற்கள் 1 · வேலைக்கான கருவிகள்"
+      },
+      "image": "/images/chapter-39/source-pages/page-97.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "workplace-tools-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "공구 종류",
+            "sourceEnglish": "types of tools",
+            "learnerTamil": "கருவிகளின் வகைகள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 97,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/vocabulary/workplace-tools.webp",
+            "alt": "Printed page 97 types-of-tools panel with eight illustrated tools.",
+            "width": 1360,
+            "height": 760
+          },
+          "vocabularyIds": [
+            "ch39-v001",
+            "ch39-v002",
+            "ch39-v003",
+            "ch39-v004",
+            "ch39-v005",
+            "ch39-v006",
+            "ch39-v007",
+            "ch39-v008"
+          ]
+        },
+        {
+          "id": "workplace-tool-usage-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "공구 사용법",
+            "sourceEnglish": "tool usage",
+            "learnerTamil": "கருவிப் பயன்பாடு"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 97,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/vocabulary/workplace-tool-usage.webp",
+            "alt": "Printed page 97 tool-usage panel with eight illustrated actions and printed English glosses.",
+            "width": 1360,
+            "height": 620
+          },
+          "vocabularyIds": [
+            "ch39-v009",
+            "ch39-v010",
+            "ch39-v011",
+            "ch39-v012",
+            "ch39-v013",
+            "ch39-v014",
+            "ch39-v015",
+            "ch39-v016"
+          ]
+        },
+        {
+          "id": "workplace-tools-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것을 연결하고 [보기]와 같이 문장을 쓰세요.",
+            "sourceEnglish": "Connect the related items and write the sentences as shown in the example.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 97,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/workplace-tools-matching.webp",
+            "alt": "Printed page 97 tool-to-action matching exercise; one example is connected and four answers remain blank.",
+            "width": 1440,
+            "height": 835
+          },
+          "examples": [
+            {
+              "korean": "[보기] 금 긋기 바늘 → 금을 긋다\n금 긋기 바늘로 금을 그어요.",
+              "learnerEnglish": "[Example] Scriber → draw a line\nDraw a line with a scriber.",
+              "learnerTamil": "[எடுத்துக்காட்டு] கோடு குறிக்கும் ஊசி → கோடு வரையுதல்\nகோடு குறிக்கும் ஊசியால் கோடு வரையுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "workplace-tools-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것을 연결하고 [보기]와 같이 문장을 쓰세요.",
+                "learnerEnglish": "Connect the related items and write the sentences as shown in the example.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 쇠톱",
+                  "learnerEnglish": "(1) hacksaw",
+                  "learnerTamil": "(1) உலோகக் கைஅறுவாள்"
+                },
+                {
+                  "korean": "(2) 줄",
+                  "learnerEnglish": "(2) file",
+                  "learnerTamil": "(2) உலோகக் கோப்பு"
+                },
+                {
+                  "korean": "(3) 망치",
+                  "learnerEnglish": "(3) hammer",
+                  "learnerTamil": "(3) சுத்தியல்"
+                },
+                {
+                  "korean": "(4) 전기 드릴",
+                  "learnerEnglish": "(4) electric drill",
+                  "learnerTamil": "(4) மின்சாரத் துளையிடும் கருவி"
+                },
+                {
+                  "korean": "못을 박다",
+                  "learnerEnglish": "to hammer a nail",
+                  "learnerTamil": "ஆணியை அடித்தல்"
+                },
+                {
+                  "korean": "구멍을 뚫다",
+                  "learnerEnglish": "to drill a hole",
+                  "learnerTamil": "துளையிடுதல்"
+                },
+                {
+                  "korean": "금을 긋다",
+                  "learnerEnglish": "to draw a line (example)",
+                  "learnerTamil": "கோடு வரையுதல் (எடுத்துக்காட்டு)"
+                },
+                {
+                  "korean": "금속을 깎다",
+                  "learnerEnglish": "to shave metal",
+                  "learnerTamil": "உலோகத்தைத் தேய்த்தல்"
+                },
+                {
+                  "korean": "파이프를 자르다",
+                  "learnerEnglish": "to cut a pipe",
+                  "learnerTamil": "குழாயை வெட்டுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "workplace-tools-match-1",
+                  "prompt": {
+                    "korean": "(1) ________________________________________________________________.",
+                    "learnerEnglish": "(1) ________________________________________________________________.",
+                    "learnerTamil": "(1) ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "workplace-tools-match-2",
+                  "prompt": {
+                    "korean": "(2) ________________________________________________________________.",
+                    "learnerEnglish": "(2) ________________________________________________________________.",
+                    "learnerTamil": "(2) ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "workplace-tools-match-3",
+                  "prompt": {
+                    "korean": "(3) ________________________________________________________________.",
+                    "learnerEnglish": "(3) ________________________________________________________________.",
+                    "learnerTamil": "(3) ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "workplace-tools-match-4",
+                  "prompt": {
+                    "korean": "(4) ________________________________________________________________.",
+                    "learnerEnglish": "(4) ________________________________________________________________.",
+                    "learnerTamil": "(4) ________________________________________________________________."
+                  }
+                }
+              ],
+              "note": "The printed scriber example is complete; the four remaining matches and sentences are unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 98,
+      "title": {
+        "korean": "문법 1 · -(으)라고 하다",
+        "sourceEnglish": "Grammar 1 · -(으)라고 하다",
+        "learnerTamil": "இலக்கணம் 1 · -(으)라고 하다"
+      },
+      "image": "/images/chapter-39/source-pages/page-98.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "reported-command-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)라고 하다",
+            "learnerEnglish": "-(으)라고 하다",
+            "learnerTamil": "பிறர் கூறிய கட்டளையைத் தெரிவிக்கும் -(으)라고 하다"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 98,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/grammar/reported-command-pattern.webp",
+            "alt": "Printed page 98 reported-command rule, conjugation table, examples, and negative-command form.",
+            "width": 1440,
+            "height": 835
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)라고 하다’는 동사에 붙여 다른 사람이 명령한 내용을 전달할 때 사용한다.",
+              "sourceEnglish": "‘-(으)라고 하다’ is attached to a verb to relay a command from someone else.",
+              "learnerTamil": "வேறொருவர் கொடுத்த கட்டளையைத் தெரிவிக்க வினைச்சொல்லுடன் ‘-(으)라고 하다’ சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "받침이 있으면 ‘-으라고 하다’를 쓰고, 받침이 없거나 받침이 ‘ㄹ’이면 ‘-라고 하다’를 쓴다.",
+              "learnerEnglish": "Use ‘-으라고 하다’ after a verb stem with a final consonant; use ‘-라고 하다’ after a vowel or ㄹ.",
+              "learnerTamil": "வினை வேர் மெய்யெழுத்தில் முடிந்தால் ‘-으라고 하다’; உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் ‘-라고 하다’ பயன்படுத்தப்படுகிறது."
+            },
+            {
+              "korean": "하지 못하게 하는 내용을 전달할 때는 ‘-지 말라고 하다’를 사용한다.",
+              "sourceEnglish": "When relaying instructions to stop doing something, ‘-지 말라고 하다’ is used.",
+              "learnerTamil": "ஏதாவது செய்ய வேண்டாம் என்ற அறிவுறுத்தலைத் தெரிவிக்க ‘-지 말라고 하다’ பயன்படுத்தப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "먹다 → 먹으라고 하다",
+              "learnerEnglish": "to eat → tell someone to eat",
+              "learnerTamil": "சாப்பிடு → சாப்பிடச் சொல்"
+            },
+            {
+              "korean": "배우다 → 배우라고 하다 · 만들다 → 만들라고 하다",
+              "learnerEnglish": "to learn → tell someone to learn · to make → tell someone to make",
+              "learnerTamil": "கற்றுக்கொள் → கற்றுக்கொள்ளச் சொல் · செய் → செய்யச் சொல்"
+            },
+            {
+              "korean": "닛차난 씨가 자재에 덮개를 덮으라고 했어요.",
+              "learnerEnglish": "Nitchanan told someone to cover the materials.",
+              "learnerTamil": "நிட்சனன் பொருட்களின் மீது மூடியைப் போடச் சொன்னார்."
+            },
+            {
+              "korean": "마두 씨가 작업장을 청소하라고 했어요.",
+              "learnerEnglish": "Madhu said to clean the workplace.",
+              "learnerTamil": "மா டு வேலைப்பகுதியைச் சுத்தம் செய்யச் சொன்னார்."
+            },
+            {
+              "korean": "반장님이 내일까지 제품을 다 만들라고 했어요.",
+              "learnerEnglish": "The foreman said to finish all the products by tomorrow.",
+              "learnerTamil": "மேற்பார்வையாளர் நாளைக்குள் எல்லாப் பொருட்களையும் தயாரிக்கச் சொன்னார்."
+            },
+            {
+              "korean": "아궁 씨가 출근 시간에 늦지 말라고 했어요.",
+              "learnerEnglish": "Agung said not to be late for work.",
+              "learnerTamil": "அகுங் வேலைக்கு வரும் நேரத்தில் தாமதிக்க வேண்டாம் என்று சொன்னார்."
+            }
+          ]
+        },
+        {
+          "id": "reported-command-picture-dialogues",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 98,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/reported-command-picture-dialogues.webp",
+            "alt": "Printed page 98 reported-command conversation exercise with one completed example and four unanswered prompts.",
+            "width": 1440,
+            "height": 590
+          },
+          "examples": [
+            {
+              "korean": "[보기] 자를 곳에 금을 그으세요.\n자를 곳에 금을 그으라고 했어요.",
+              "learnerEnglish": "[Example] Draw a line where it should be cut.\nThey said to draw a line where it should be cut.",
+              "learnerTamil": "[எடுத்துக்காட்டு] வெட்ட வேண்டிய இடத்தில் கோடு வரையுங்கள்.\nவெட்ட வேண்டிய இடத்தில் கோடு வரையச் சொன்னார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "reported-command-picture-dialogues",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+                "learnerEnglish": "Look at the pictures and complete the conversations as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "못을 박으세요.",
+                  "learnerEnglish": "Hammer a nail.",
+                  "learnerTamil": "ஆணியை அடியுங்கள்."
+                },
+                {
+                  "korean": "파이프를 자르세요.",
+                  "learnerEnglish": "Cut the pipe.",
+                  "learnerTamil": "குழாயை வெட்டுங்கள்."
+                },
+                {
+                  "korean": "바이스로 물체를 고정하세요.",
+                  "learnerEnglish": "Secure the object in a vise.",
+                  "learnerTamil": "பொருளை வைஸால் உறுதியாகப் பிடியுங்கள்."
+                },
+                {
+                  "korean": "전기 드릴로 구멍을 뚫으세요.",
+                  "learnerEnglish": "Drill a hole with an electric drill.",
+                  "learnerTamil": "மின்சாரத் துளையிடும் கருவியால் துளையிடுங்கள்."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "reported-command-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 진수 씨가 뭐라고 했어요?\n나: ________________________________________________________________.",
+                    "learnerEnglish": "(1) A: What did Jinsu say? B: ________________________________________________________________.",
+                    "learnerTamil": "(1) அ: ஜின்சு என்ன சொன்னார்? ஆ: ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "reported-command-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 진수 씨가 뭐라고 했어요?\n나: ________________________________________________________________.",
+                    "learnerEnglish": "(2) A: What did Jinsu say? B: ________________________________________________________________.",
+                    "learnerTamil": "(2) அ: ஜின்சு என்ன சொன்னார்? ஆ: ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "reported-command-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 진수 씨가 뭐라고 했어요?\n나: ________________________________________________________________.",
+                    "learnerEnglish": "(3) A: What did Jinsu say? B: ________________________________________________________________.",
+                    "learnerTamil": "(3) அ: ஜின்சு என்ன சொன்னார்? ஆ: ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "reported-command-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 진수 씨가 뭐라고 했어요?\n나: ________________________________________________________________.",
+                    "learnerEnglish": "(4) A: What did Jinsu say? B: ________________________________________________________________.",
+                    "learnerTamil": "(4) அ: ஜின்சு என்ன சொன்னார்? ஆ: ________________________________________________________________."
+                  }
+                }
+              ],
+              "note": "The printed example is complete; all four pictured response blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "reported-command-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the picture and complete the sentences as shown in the example.",
+            "learnerTamil": "படத்தைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 98,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/reported-command-picture-sentences.webp",
+            "alt": "Printed page 98 reported-instruction exercise with a completed example and three unanswered sentences.",
+            "width": 1440,
+            "height": 800
+          },
+          "examples": [
+            {
+              "korean": "[보기] 반장님이 도면을 보고 부품을 가져오라고 했어요.",
+              "learnerEnglish": "[Example] The foreman said to look at the blueprint and bring the parts.",
+              "learnerTamil": "[எடுத்துக்காட்டு] வரைபடத்தைப் பார்த்து பாகங்களைக் கொண்டு வரும்படி மேற்பார்வையாளர் சொன்னார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "reported-command-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "learnerEnglish": "Look at the picture and complete the sentences as shown in the example.",
+                "learnerTamil": "படத்தைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "공구가 미끄러우니까 잘 잡으세요.",
+                  "learnerEnglish": "The tool is slippery, so hold it tightly.",
+                  "learnerTamil": "கருவி வழுக்குவதால் நன்றாகப் பிடியுங்கள்."
+                },
+                {
+                  "korean": "밀링 작업을 할 때 가죽 장갑을 끼세요.",
+                  "learnerEnglish": "Wear leather gloves when doing milling work.",
+                  "learnerTamil": "மில்லிங் வேலையின்போது தோல் கையுறைகளை அணியுங்கள்."
+                },
+                {
+                  "korean": "사용한 공구는 공구함에 넣으세요.",
+                  "learnerEnglish": "Put the used tools in the toolbox.",
+                  "learnerTamil": "பயன்படுத்திய கருவிகளை கருவிப்பெட்டியில் வையுங்கள்."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "reported-command-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 반장님이 ________________________________________________________________.",
+                    "learnerEnglish": "(1) The foreman ________________________________________________________________.",
+                    "learnerTamil": "(1) மேற்பார்வையாளர் ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "reported-command-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 반장님이 ________________________________________________________________.",
+                    "learnerEnglish": "(2) The foreman ________________________________________________________________.",
+                    "learnerTamil": "(2) மேற்பார்வையாளர் ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "reported-command-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 반장님이 ________________________________________________________________.",
+                    "learnerEnglish": "(3) The foreman ________________________________________________________________.",
+                    "learnerTamil": "(3) மேற்பார்வையாளர் ________________________________________________________________."
+                  }
+                }
+              ],
+              "note": "The printed example is complete; all three reported-command blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 99,
+      "title": {
+        "korean": "대화 1 · 파이프 절단",
+        "sourceEnglish": "Conversation 1 · Cutting a Pipe",
+        "learnerTamil": "உரையாடல் 1 · குழாயை வெட்டுதல்"
+      },
+      "image": "/images/chapter-39/source-pages/page-99.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "pipe-cutting-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 1",
+            "sourceEnglish": "Conversation 1",
+            "learnerTamil": "உரையாடல் 1"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 99,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/conversation/pipe-cutting-dialogue.webp",
+            "alt": "Printed page 99 dialogue about cutting a pipe with a hacksaw and securing it in a vise.",
+            "width": 1440,
+            "height": 1005
+          },
+          "audio": {
+            "track": 218,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 바쁘지 않으면 나 좀 도와줄래요?",
+                  "sourceEnglish": "Agung, can you help me if you're not too busy?",
+                  "learnerTamil": "அகுங், நீங்கள் மிகவும் வேலையாக இல்லையென்றால் எனக்கு உதவ முடியுமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "네, 무슨 일이에요?",
+                  "sourceEnglish": "Sure, what's up?",
+                  "learnerTamil": "சரி, என்ன விஷயம்?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "반장님이 여기 있는 파이프를 자르라고 했어요. 그런데 잘 못 자르겠어요.",
+                  "sourceEnglish": "Banjangnim told me to cut the pipes here, but I can't seem to do it well.",
+                  "learnerTamil": "இங்கே உள்ள குழாயை வெட்டும்படி மேற்பார்வையாளர் சொன்னார். ஆனால் என்னால் சரியாக வெட்ட முடியவில்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "먼저 파이프를 바이스로 고정하세요. 그러면 움직이지 않아서 자르기 쉬울 거예요.",
+                  "sourceEnglish": "First, secure the pipe with a vise. That way, it won't move and cutting will be easier.",
+                  "learnerTamil": "முதலில் குழாயை வைஸால் உறுதியாகப் பிடியுங்கள். அப்படிச் செய்தால் அது நகராது; வெட்டுவது எளிதாகும்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아, 그러면 얼른 바이스를 가져올게요. 알려 줘서 고마워요.",
+                  "sourceEnglish": "Ah, okay. I'll quickly get the vise. Thanks for telling me.",
+                  "learnerTamil": "ஆ, அப்படியானால் உடனே வைஸைக் கொண்டு வருகிறேன். சொல்லித் தந்ததற்கு நன்றி."
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "아니에요. 그런데 쇠톱으로 작업할 때에는 장갑을 꼭 끼고 하세요.",
+                  "sourceEnglish": "No problem. Also, make sure to wear gloves when working with the hacksaw.",
+                  "learnerTamil": "பரவாயில்லை. ஆனால் உலோகக் கைஅறுவாளால் வேலை செய்யும்போது கட்டாயம் கையுறைகளை அணியுங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pipe-cutting-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 99,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/pipe-cutting-answer-me.webp",
+            "alt": "Printed page 99 Answer Me box with two unanswered comprehension questions.",
+            "width": 1440,
+            "height": 265
+          },
+          "activities": [
+            {
+              "id": "pipe-cutting-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "pipe-cutting-question-1",
+                  "prompt": {
+                    "korean": "반장님은 마두 씨에게 무슨 일을 시켰어요?",
+                    "sourceEnglish": "What task did Banjangnim assign to Madhu?",
+                    "learnerTamil": "மா டுவிடம் மேற்பார்வையாளர் என்ன வேலை செய்யச் சொன்னார்?"
+                  }
+                },
+                {
+                  "id": "pipe-cutting-question-2",
+                  "prompt": {
+                    "korean": "파이프를 자를 때 바이스가 왜 필요해요?",
+                    "sourceEnglish": "Why is a vise necessary when cutting the pipe?",
+                    "learnerTamil": "குழாயை வெட்டும்போது வைஸ் ஏன் தேவை?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "workplace-tools-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 99,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/workplace-tools-speaking.webp",
+            "alt": "Printed page 99 speaking example with two tool-and-action cue sets.",
+            "width": 1440,
+            "height": 535
+          },
+          "examples": [
+            {
+              "korean": "가: 뭘 찾고 있어요?\n나: 망치를 찾고 있어요.\n가: 망치는 왜요?\n나: 반장님이 못을 박으라고 했어요.",
+              "learnerEnglish": "A: What are you looking for? B: I'm looking for a hammer. A: Why do you need a hammer? B: The foreman told me to hammer a nail.",
+              "learnerTamil": "அ: எதைத் தேடுகிறீர்கள்? ஆ: சுத்தியலைத் தேடுகிறேன். அ: சுத்தியல் எதற்கு? ஆ: ஆணியை அடிக்கும்படி மேற்பார்வையாளர் சொன்னார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "workplace-tools-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "learnerEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "망치, 못을 박다",
+                  "learnerEnglish": "hammer; to hammer a nail",
+                  "learnerTamil": "சுத்தியல்; ஆணியை அடித்தல்"
+                },
+                {
+                  "korean": "쇠톱, 파이프를 자르다",
+                  "learnerEnglish": "hacksaw; to cut a pipe",
+                  "learnerTamil": "உலோகக் கைஅறுவாள்; குழாயை வெட்டுதல்"
+                }
+              ],
+              "note": "The source's first dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "n-m-tensing-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음 · 된소리되기",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு · வலியொலியாக மாறுதல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 99,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/pronunciation/n-m-tensing-pattern.webp",
+            "alt": "Printed page 99 pronunciation rule for final ㄴ and ㅁ before ㄱ, ㄷ, ㅅ, and ㅈ, with five examples.",
+            "width": 1440,
+            "height": 435
+          },
+          "audio": {
+            "track": 219,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "어간의 받침 ‘ㄴ, ㅁ’ 뒤에 결합되는 어미의 첫소리 ‘ㄱ, ㄷ, ㅅ, ㅈ’은 된소리로 발음한다.",
+              "sourceEnglish": "When the final consonants ‘ㄴ’ and ‘ㅁ’ in verb stems are followed by the initial consonants ‘ㄱ, ㄷ, ㅅ, ㅈ’ of endings, ‘ㄱ, ㄷ, ㅅ, ㅈ’ are pronounced as tense sounds.",
+              "learnerTamil": "வினை வேர்களின் இறுதி மெய்களான ㄴ, ㅁ-ஐத் தொடர்ந்து வரும் முடிவுகளின் தொடக்க மெய்களான ㄱ, ㄷ, ㅅ, ㅈ வலியொலியாக உச்சரிக்கப்படும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "신고[신꼬] · 안고[안꼬] · 껴안다[껴안따]"
+            },
+            {
+              "korean": "남고[남꼬] · 더듬지[더듬찌]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 100,
+      "title": {
+        "korean": "어휘 2 · 절단 및 용접",
+        "sourceEnglish": "Vocabulary 2 · Cutting and Welding",
+        "learnerTamil": "சொற்கள் 2 · வெட்டுதல் மற்றும் வெல்டிங்"
+      },
+      "image": "/images/chapter-39/source-pages/page-100.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "cutting-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "절단",
+            "sourceEnglish": "cutting",
+            "learnerTamil": "வெட்டுதல்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 100,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/vocabulary/cutting-terms.webp",
+            "alt": "Printed page 100 cutting panel with eight illustrated terms.",
+            "width": 1415,
+            "height": 680
+          },
+          "vocabularyIds": [
+            "ch39-v017",
+            "ch39-v018",
+            "ch39-v019",
+            "ch39-v020",
+            "ch39-v021",
+            "ch39-v022",
+            "ch39-v023",
+            "ch39-v024"
+          ]
+        },
+        {
+          "id": "welding-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "용접",
+            "sourceEnglish": "welding",
+            "learnerTamil": "வெல்டிங்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 100,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/vocabulary/welding-terms.webp",
+            "alt": "Printed page 100 welding panel with seven illustrated terms.",
+            "width": 1415,
+            "height": 580
+          },
+          "vocabularyIds": [
+            "ch39-v025",
+            "ch39-v026",
+            "ch39-v027",
+            "ch39-v028",
+            "ch39-v029",
+            "ch39-v030",
+            "ch39-v031"
+          ]
+        },
+        {
+          "id": "cutting-welding-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 100,
+            "verification": "verified",
+            "note": "The eight Korean terms and printed English glosses appear in the blue related-word strip."
+          },
+          "illustration": {
+            "src": "/images/chapter-39/vocabulary/cutting-welding-related-words.webp",
+            "alt": "Printed page 100 blue related-word strip with eight terms.",
+            "width": 1390,
+            "height": 180
+          },
+          "vocabularyIds": [
+            "ch39-v032",
+            "ch39-v033",
+            "ch39-v034",
+            "ch39-v035",
+            "ch39-v036",
+            "ch39-v037",
+            "ch39-v038",
+            "ch39-v039"
+          ]
+        },
+        {
+          "id": "cutting-welding-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences with the correct options.",
+            "learnerTamil": "படங்களைப் பார்த்து சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 100,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/cutting-welding-picture-sentences.webp",
+            "alt": "Printed page 100 picture-and-word-bank exercise with five unanswered blanks.",
+            "width": 1440,
+            "height": 770
+          },
+          "activities": [
+            {
+              "id": "cutting-welding-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 알맞은 것을 골라 문장을 완성하세요.",
+                "learnerEnglish": "Look at the pictures and complete the sentences with the correct options.",
+                "learnerTamil": "படங்களைப் பார்த்து சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "불꽃",
+                  "learnerEnglish": "flame",
+                  "learnerTamil": "சுடர்"
+                },
+                {
+                  "korean": "토치",
+                  "learnerEnglish": "torch",
+                  "learnerTamil": "டார்ச்"
+                },
+                {
+                  "korean": "용접봉",
+                  "learnerEnglish": "welding rod",
+                  "learnerTamil": "வெல்டிங் கம்பி"
+                },
+                {
+                  "korean": "판금 가위",
+                  "learnerEnglish": "sheet metal shears",
+                  "learnerTamil": "உலோகத் தகடு வெட்டும் கத்தரி"
+                },
+                {
+                  "korean": "전기 절단기",
+                  "learnerEnglish": "chop saw",
+                  "learnerTamil": "மின்சார வெட்டுக் கருவி"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "cutting-welding-sentence-1",
+                  "prompt": {
+                    "korean": "용접 작업: 이을 부분에 (1) ____________________을/를 대고 (2) ____________________(으)로 용접을 합니다.",
+                    "learnerEnglish": "Welding: Place (1) ____________________ against the joint and weld with (2) ____________________.",
+                    "learnerTamil": "வெல்டிங்: இணைக்க வேண்டிய இடத்தில் (1) ____________________ வைத்து, (2) ____________________ கொண்டு வெல்டிங் செய்யுங்கள்."
+                  }
+                },
+                {
+                  "id": "cutting-welding-sentence-2",
+                  "prompt": {
+                    "korean": "이때 (3) ____________________이/가 튀는 걸 조심해야 합니다.",
+                    "learnerEnglish": "At this time, be careful of (3) ____________________ flying.",
+                    "learnerTamil": "அப்போது (3) ____________________ பறப்பதை கவனமாகத் தவிர்க்க வேண்டும்."
+                  }
+                },
+                {
+                  "id": "cutting-welding-sentence-3",
+                  "prompt": {
+                    "korean": "절단 작업: 두꺼운 금속이나 목재를 자를 때는 (4) ____________________을/를 사용하지만, 얇은 금속판을 자를 때는 (5) ____________________을/를 사용합니다.",
+                    "learnerEnglish": "Cutting: Use (4) ____________________ for thick metal or wood, but use (5) ____________________ to cut thin metal sheets.",
+                    "learnerTamil": "வெட்டுதல்: தடிமனான உலோகம் அல்லது மரத்தை வெட்ட (4) ____________________ பயன்படுத்துங்கள்; மெல்லிய உலோகத் தகட்டை வெட்ட (5) ____________________ பயன்படுத்துங்கள்."
+                  }
+                }
+              ],
+              "note": "All five printed word-bank blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 101,
+      "title": {
+        "korean": "문법 2 · -기 전에",
+        "sourceEnglish": "Grammar 2 · -기 전에",
+        "learnerTamil": "இலக்கணம் 2 · -기 전에"
+      },
+      "image": "/images/chapter-39/source-pages/page-101.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "before-action-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-기 전에",
+            "learnerEnglish": "-기 전에",
+            "learnerTamil": "ஒரு செயலுக்கு முன் என்பதைச் சொல்லும் -기 전에"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 101,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/grammar/before-action-pattern.webp",
+            "alt": "Printed page 101 -기 전에 rule with verb and noun examples.",
+            "width": 1440,
+            "height": 670
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-기 전에’는 동사에 붙어 앞의 행위보다 뒤의 행위를 먼저 함을 나타낸다.",
+              "sourceEnglish": "‘-기 전에’ attaches to verbs and expresses that the action that follows happened prior to the preceding action.",
+              "learnerTamil": "ஒரு செயலுக்கு முன் மற்றொரு செயலைச் செய்வதைக் குறிக்க ‘-기 전에’ வினைச்சொல்லுடன் சேர்க்கப்படுகிறது."
+            },
+            {
+              "korean": "명사와 함께 사용할 때는 ‘명사 전에’의 구성으로 사용한다.",
+              "sourceEnglish": "When used with nouns it takes the form ‘noun 전에’.",
+              "learnerTamil": "பெயர்ச்சொல்லுடன் ‘பெயர்ச்சொல் + 전에’ என்ற அமைப்பைப் பயன்படுத்தலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업을 시작하기 전에 먼저 작업복을 입어요.",
+              "learnerEnglish": "Put on your work clothes before starting work.",
+              "learnerTamil": "வேலையைத் தொடங்குவதற்கு முன் வேலை உடையை அணியுங்கள்."
+            },
+            {
+              "korean": "상자에 담기 전에 제품을 크기별로 분류하세요.",
+              "learnerEnglish": "Sort the products by size before putting them in the box.",
+              "learnerTamil": "பெட்டியில் அடைப்பதற்கு முன் பொருட்களை அளவின்படி வகைப்படுத்துங்கள்."
+            },
+            {
+              "korean": "라벨을 붙이기 전에 상자를 밀봉합니다.",
+              "learnerEnglish": "Seal the box before attaching the label.",
+              "learnerTamil": "லேபிளை ஒட்டுவதற்கு முன் பெட்டியை மூடி அடைக்கிறோம்."
+            },
+            {
+              "korean": "퇴근 전에 작업장을 정리합니다.",
+              "learnerEnglish": "Organize the workplace before leaving work.",
+              "learnerTamil": "வேலையிலிருந்து செல்லும் முன் வேலைப்பகுதியை ஒழுங்குபடுத்துகிறோம்."
+            },
+            {
+              "korean": "10분 전에 출근했어요.",
+              "learnerEnglish": "I arrived at work ten minutes ago.",
+              "learnerTamil": "பத்து நிமிடங்களுக்கு முன்பு வேலைக்கு வந்தேன்."
+            }
+          ]
+        },
+        {
+          "id": "before-action-picture-sentences",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 101,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/before-action-picture-sentences.webp",
+            "alt": "Printed page 101 -기 전에 picture exercise with one completed example and three unanswered prompts.",
+            "width": 1440,
+            "height": 625
+          },
+          "examples": [
+            {
+              "korean": "[보기] 용접하기 전에 불꽃을 조절합니다.",
+              "learnerEnglish": "[Example] Adjust the flame before welding.",
+              "learnerTamil": "[எடுத்துக்காட்டு] வெல்டிங் செய்வதற்கு முன் சுடரைக் கட்டுப்படுத்துங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "before-action-picture-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 문장을 완성하세요.",
+                "learnerEnglish": "Look at the pictures and complete the sentences as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "두꺼운 철판을 절단하다",
+                  "learnerEnglish": "cut a thick metal plate",
+                  "learnerTamil": "தடிமனான உலோகத் தகட்டை வெட்டுதல்"
+                },
+                {
+                  "korean": "파이프를 자르다",
+                  "learnerEnglish": "cut a pipe",
+                  "learnerTamil": "குழாயை வெட்டுதல்"
+                },
+                {
+                  "korean": "제품을 주문하다",
+                  "learnerEnglish": "order products",
+                  "learnerTamil": "பொருட்களை ஆர்டர் செய்தல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "before-action-sentence-1",
+                  "prompt": {
+                    "korean": "(1) ______________________________ 자를 곳에 금을 긋습니다. (두꺼운 철판을 절단하다)",
+                    "learnerEnglish": "(1) ______________________________ Draw a line where the thick metal plate will be cut.",
+                    "learnerTamil": "(1) ______________________________ தடிமனான உலோகத் தகட்டை வெட்ட வேண்டிய இடத்தில் கோடு வரையுங்கள்."
+                  }
+                },
+                {
+                  "id": "before-action-sentence-2",
+                  "prompt": {
+                    "korean": "(2) ______________________________ 바이스로 고정합니다. (파이프를 자르다)",
+                    "learnerEnglish": "(2) ______________________________ Secure it in a vise. (cut a pipe)",
+                    "learnerTamil": "(2) ______________________________ வைஸால் உறுதியாகப் பிடியுங்கள். (குழாயை வெட்டுதல்)"
+                  }
+                },
+                {
+                  "id": "before-action-sentence-3",
+                  "prompt": {
+                    "korean": "(3) ______________________________ 재고를 파악합니다. (제품을 주문하다)",
+                    "learnerEnglish": "(3) ______________________________ Check the inventory. (order products)",
+                    "learnerTamil": "(3) ______________________________ சரக்கு இருப்பை அறியுங்கள். (பொருட்களை ஆர்டர் செய்தல்)"
+                  }
+                }
+              ],
+              "note": "The printed example is complete; all three picture-sentence blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "before-action-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하고 [보기]와 같이 문장을 쓰세요.",
+            "sourceEnglish": "Connect the related items and write the sentences as shown in the example.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 101,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/before-action-matching-practice.webp",
+            "alt": "Printed page 101 matching exercise with one completed example and three unanswered lines.",
+            "width": 1440,
+            "height": 900
+          },
+          "examples": [
+            {
+              "korean": "[보기] 조립 작업을 하기 전에 공구를 가져오세요.",
+              "learnerEnglish": "[Example] Bring the tools before doing the assembly work.",
+              "learnerTamil": "[எடுத்துக்காட்டு] பொருத்தும் வேலையைச் செய்வதற்கு முன் கருவிகளைக் கொண்டு வாருங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "before-action-matching-practice",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하고 [보기]와 같이 문장을 쓰세요.",
+                "learnerEnglish": "Connect the related items and write the sentences as shown in the example.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைத்து எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "철판을 자르다",
+                  "learnerEnglish": "cut a metal plate",
+                  "learnerTamil": "உலோகத் தகட்டை வெட்டுதல்"
+                },
+                {
+                  "korean": "차에 상품을 싣다",
+                  "learnerEnglish": "load the goods into the car",
+                  "learnerTamil": "பொருட்களை வாகனத்தில் ஏற்றுதல்"
+                },
+                {
+                  "korean": "작업장을 청소하다",
+                  "learnerEnglish": "clean the workplace",
+                  "learnerTamil": "வேலைப்பகுதியைச் சுத்தம் செய்தல்"
+                },
+                {
+                  "korean": "치수를 재다",
+                  "learnerEnglish": "measure the dimensions",
+                  "learnerTamil": "அளவுகளை அளத்தல்"
+                },
+                {
+                  "korean": "환기를 하다",
+                  "learnerEnglish": "ventilate",
+                  "learnerTamil": "காற்றோட்டம் செய்தல்"
+                },
+                {
+                  "korean": "수량을 확인하다",
+                  "learnerEnglish": "check the quantity",
+                  "learnerTamil": "எண்ணிக்கையைச் சரிபார்த்தல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "before-action-match-1",
+                  "prompt": {
+                    "korean": "(1) ________________________________________________________________.",
+                    "learnerEnglish": "(1) ________________________________________________________________.",
+                    "learnerTamil": "(1) ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "before-action-match-2",
+                  "prompt": {
+                    "korean": "(2) ________________________________________________________________.",
+                    "learnerEnglish": "(2) ________________________________________________________________.",
+                    "learnerTamil": "(2) ________________________________________________________________."
+                  }
+                },
+                {
+                  "id": "before-action-match-3",
+                  "prompt": {
+                    "korean": "(3) ________________________________________________________________.",
+                    "learnerEnglish": "(3) ________________________________________________________________.",
+                    "learnerTamil": "(3) ________________________________________________________________."
+                  }
+                }
+              ],
+              "note": "The printed example match and sentence are complete; three remaining matches and sentences are unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 102,
+      "title": {
+        "korean": "대화 2 · 용접 작업",
+        "sourceEnglish": "Conversation 2 · Welding Work",
+        "learnerTamil": "உரையாடல் 2 · வெல்டிங் வேலை"
+      },
+      "image": "/images/chapter-39/source-pages/page-102.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "welding-process-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화 2",
+            "sourceEnglish": "Conversation 2",
+            "learnerTamil": "உரையாடல் 2"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 102,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/conversation/welding-process-dialogue.webp",
+            "alt": "Printed page 102 dialogue about choosing a gas or electric welder and checking for gas leaks.",
+            "width": 1440,
+            "height": 950
+          },
+          "audio": {
+            "track": 220,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "반장님, 오늘 용접 작업을 해야 되는데요. 전기 용접기와 가스 용접기 중에서 어느 게 좋을까요?",
+                  "sourceEnglish": "Banjangnim, I need to do welding today. Should I use the electric welder or the gas welder?",
+                  "learnerTamil": "மேற்பார்வையாளரே, இன்று வெல்டிங் வேலை செய்ய வேண்டும். மின்சார வெல்டிங் கருவி அல்லது வாயு வெல்டிங் கருவி—எது நல்லது?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "철판 두께가 어떻게 돼요?",
+                  "sourceEnglish": "What's the thickness of the metal plate?",
+                  "learnerTamil": "உலோகத் தகட்டின் தடிமன் எவ்வளவு?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "5밀리미터예요.",
+                  "sourceEnglish": "It's 5 millimeters.",
+                  "learnerTamil": "அது 5 மில்லிமீட்டர்."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "그러면 가스 용접기로 합시다. 얇은 철판은 가스 용접기로 작업하는 게 더 좋아요.",
+                  "sourceEnglish": "Then, let's use the gas welder. It's better to use the gas welder for thin metal plates.",
+                  "learnerTamil": "அப்படியானால் வாயு வெல்டிங் கருவியைப் பயன்படுத்துவோம். மெல்லிய உலோகத் தகடுகளுக்கு வாயு வெல்டிங் கருவி சிறந்தது."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "알겠습니다. 용접 방향은 오른쪽에서 왼쪽으로 해야 되지요?",
+                  "sourceEnglish": "Got it. The welding direction should be from right to left, correct?",
+                  "learnerTamil": "புரிந்தது. வெல்டிங் திசை வலமிருந்து இடமாக இருக்க வேண்டும்தானே?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "맞아요. 얇은 철판은 그렇게 하는 게 좋아요. 그리고 작업을 시작하기 전에 가스가 새는지 꼭 확인하세요.",
+                  "sourceEnglish": "Yes, for thin metal plates, that's the best way. Also, make sure to check for gas leaks before you start working.",
+                  "learnerTamil": "சரி. மெல்லிய உலோகத் தகடுகளுக்கு அப்படிச் செய்வது நல்லது. மேலும், வேலையைத் தொடங்குவதற்கு முன் வாயு கசிகிறதா என்பதை நிச்சயமாகச் சரிபாருங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "welding-process-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 102,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/welding-process-answer-me.webp",
+            "alt": "Printed page 102 Answer Me box with two unanswered comprehension questions.",
+            "width": 1440,
+            "height": 275
+          },
+          "activities": [
+            {
+              "id": "welding-process-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "welding-process-question-1",
+                  "prompt": {
+                    "korean": "마두 씨는 오늘 무슨 일을 할 거예요?",
+                    "sourceEnglish": "What work is Madhu going to do today?",
+                    "learnerTamil": "மா டு இன்று என்ன வேலை செய்யப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "welding-process-question-2",
+                  "prompt": {
+                    "korean": "마두 씨는 용접 작업을 하기 전에 뭘 먼저 해야 돼요?",
+                    "sourceEnglish": "What should Madhu do first before starting the welding work?",
+                    "learnerTamil": "வெல்டிங் வேலையைத் தொடங்குவதற்கு முன் மா டு முதலில் என்ன செய்ய வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "welding-process-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 102,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/welding-process-speaking.webp",
+            "alt": "Printed page 102 speaking practice with one completed example and two cue sets.",
+            "width": 1440,
+            "height": 550
+          },
+          "examples": [
+            {
+              "korean": "가: 용접 작업을 할 때는 뭘 주의해야 돼요?\n나: 용접기를 사용하기 전에 불꽃을 조절해야 돼요. 불꽃에 다치지 않게 조심하세요.\n가: 네, 명심하겠습니다.",
+              "learnerEnglish": "A: What should I be careful about when welding? B: Adjust the flame before using the welder. Be careful not to get hurt by the flame. A: Yes, I'll keep that in mind.",
+              "learnerTamil": "அ: வெல்டிங் செய்யும்போது எதில் கவனமாக இருக்க வேண்டும்? ஆ: வெல்டிங் கருவியைப் பயன்படுத்துவதற்கு முன் சுடரைக் கட்டுப்படுத்துங்கள். சுடரால் காயமடையாமல் கவனமாக இருங்கள். அ: சரி, நினைவில் வைத்துக்கொள்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "welding-process-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "learnerEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "용접 작업, 용접기를 사용하다, 불꽃을 조절하다, 불꽃에 다치다",
+                  "learnerEnglish": "welding work; use a welder; adjust the flame; get hurt by a flame",
+                  "learnerTamil": "வெல்டிங் வேலை; வெல்டிங் கருவியைப் பயன்படுத்துதல்; சுடரைக் கட்டுப்படுத்துதல்; சுடரால் காயமடைதல்"
+                },
+                {
+                  "korean": "절단 작업, 쇠톱으로 자르다, 바이스로 고정하다, 손을 다치다",
+                  "learnerEnglish": "cutting work; cut with a hacksaw; secure in a vise; hurt one's hand",
+                  "learnerTamil": "வெட்டும் வேலை; உலோகக் கைஅறுவாளால் வெட்டுதல்; வைஸால் பிடித்தல்; கையில் காயமடைதல்"
+                }
+              ],
+              "note": "The printed example conversation is complete; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-is-that-true",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "그게 정말이에요?",
+            "sourceEnglish": "Is that true?",
+            "learnerTamil": "அது உண்மையா?"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 102,
+            "verification": "verified",
+            "note": "Audio track 221 accompanies the useful expression; the printed two-line dialogue is preserved here."
+          },
+          "illustration": {
+            "src": "/images/chapter-39/useful-expression/is-that-true.webp",
+            "alt": "Printed page 102 useful expression 그게 정말이에요? and its short dialogue.",
+            "width": 1440,
+            "height": 440
+          },
+          "audio": {
+            "track": 221,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 민수 씨가 어제 입원했대요.",
+              "sourceEnglish": "A: I heard that Minsu was hospitalized yesterday.",
+              "learnerTamil": "அ: மின்சு நேற்று மருத்துவமனையில் அனுமதிக்கப்பட்டதாகக் கேள்விப்பட்டேன்."
+            },
+            {
+              "korean": "나: 그게 정말이에요?",
+              "sourceEnglish": "B: Is that true?",
+              "learnerTamil": "ஆ: அது உண்மையா?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 103,
+      "title": {
+        "korean": "그라인더 사용 시 주의 사항",
+        "sourceEnglish": "Safety Precautions When Using a Grinder",
+        "learnerTamil": "கிரைண்டரைப் பயன்படுத்தும்போது கவனிக்க வேண்டியவை"
+      },
+      "image": "/images/chapter-39/source-pages/page-103.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "grinder-safety-article",
+          "kind": "culture",
+          "title": {
+            "korean": "그라인더 사용 시 주의 사항",
+            "sourceEnglish": "Safety Precautions When Using a Grinder",
+            "learnerTamil": "கிரைண்டரைப் பயன்படுத்தும்போது கவனிக்க வேண்டியவை"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 103,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/culture/grinder-safety-article.webp",
+            "alt": "Printed page 103 safety article with grinder photos and the self-assessment panel below.",
+            "width": 1500,
+            "height": 1795
+          },
+          "paragraphs": [
+            {
+              "korean": "그라인더는 빠른 속도로 회전하는 원반 형태의 날을 가진 전동 공구로, 물체를 절단하거나 물체의 표면을 매끄럽게 갈 때 사용합니다. 그라인더를 이용하면 작업을 쉽게 할 수 있지만 작업 시 큰 상해를 입을 수 있으므로 특별히 조심해야 합니다.",
+              "sourceEnglish": "A grinder is a power tool with a disc-shaped blade that rotates at high speeds, used for cutting materials or smoothing surfaces. While a grinder can make tasks easier, it can also cause severe injuries if not used carefully, so it is essential to exercise caution while operating it.",
+              "learnerTamil": "கிரைண்டர் என்பது வேகமாகச் சுழலும் வட்ட வடிவக் கத்தியைக் கொண்ட மின்சாரக் கருவி. பொருட்களை வெட்டவோ மேற்பரப்பை மென்மையாக்கித் தேய்க்கவோ இது பயன்படுகிறது. வேலையை எளிதாக்கினாலும், பயன்படுத்தும்போது கடுமையான காயங்கள் ஏற்படலாம்; எனவே மிகுந்த கவனம் அவசியம்."
+            },
+            {
+              "korean": "먼저, 전원을 꽂을 때는 그라인더의 전원 스위치가 꺼진(OFF) 상태인지를 확인해야 합니다. 그라인더의 날을 교체할 때도 반드시 전원을 끈 상태에서 작업해야 합니다. 또한 작업 전에는 보안경이나 방진 마스크 등과 같은 보호구를 착용하고, 그라인더에 안전커버(방호덮개)를 장착해야 합니다. 화재가 발생할 가능성이 있기 때문에 주변을 정리하고 소화기를 비치해야 하는 것도 잊어서는 안 됩니다.",
+              "sourceEnglish": "First, make sure the grinder's power is switched off when plugging it in. When replacing the grinder's disk, also always ensure the power is turned off. Additionally, put on protective gear such as safety goggles or a dust mask, and install the protective shield on the grinder before starting work. Since there is a risk of fire, remember to keep the area tidy and have a fire extinguisher readily available.",
+              "learnerTamil": "முதலில், மின்சார இணைப்பைச் சேர்க்கும்போது கிரைண்டரின் சுவிட்ச் அணைக்கப்பட்டுள்ளதா (OFF) என்பதை உறுதிசெய்யுங்கள். கத்தியைக் மாற்றும்போதும் மின்சாரத்தை அணைத்த பிறகே வேலை செய்ய வேண்டும். வேலையைத் தொடங்குவதற்கு முன் பாதுகாப்புக் கண்ணாடி அல்லது தூசி முகக்கவசம் போன்ற பாதுகாப்பு உபகரணங்களை அணிந்து, கிரைண்டரில் பாதுகாப்புக் கவசத்தைப் பொருத்துங்கள். தீ ஏற்படும் அபாயம் இருப்பதால் சுற்றுப்புறத்தைச் சுத்தமாக வைத்துக் கொண்டு தீயணைப்பானையும் அருகில் வைக்க வேண்டும்."
+            },
+            {
+              "korean": "작업 중에 과부하가 걸리면 그라인더가 위로 솟구쳐 오르거나 절단하는 재료가 앞으로 튕겨져 나가는 킥백(Kickback) 현상이 나타날 수 있기 때문에 아주 조심해야 합니다. 바닥에 물체를 놓아두고 절단 작업을 할 때는 그라인더의 날이 안쪽(왼쪽)으로 향하게 잡아야 합니다. 그라인더의 올바른 사용법만 익혀도 위험으로부터 자신을 보호할 수 있습니다.",
+              "sourceEnglish": "While operating a grinder, be very cautious not to overload it. If this happens, kickback can occur, throwing cut materials into the air or at the operator. When cutting objects placed on the floor, hold the grinder with the wheel facing inward to the left. By mastering the correct use of the grinder, you can protect yourself from potential hazards.",
+              "learnerTamil": "வேலை செய்யும்போது கிரைண்டருக்கு அதிக சுமை கொடுக்காமல் மிகவும் கவனமாக இருக்க வேண்டும். அதிக சுமை ஏற்பட்டால் கருவி மேலே துள்ளலாம் அல்லது வெட்டப்படும் பொருள் முன்னால் பாயும் ‘கிக்பேக்’ நிகழ்வு ஏற்படலாம். தரையில் உள்ள பொருட்களை வெட்டும்போது, கிரைண்டரின் சக்கரம் உள்புறமாக (இடப்புறமாக) நோக்கி இருக்குமாறு பிடியுங்கள். சரியான முறையில் பயன்படுத்தக் கற்றுக்கொண்டால் அபாயங்களிலிருந்து உங்களைப் பாதுகாத்துக்கொள்ளலாம்."
+            }
+          ]
+        },
+        {
+          "id": "metal-processing-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요",
+            "sourceEnglish": "self assessment",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 103,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are unmarked in the source."
+          },
+          "illustration": {
+            "src": "/images/chapter-39/practice/self-assessment.webp",
+            "alt": "Printed page 103 self-assessment panel with all three checkboxes unmarked.",
+            "width": 1440,
+            "height": 400
+          },
+          "selfAssessmentIds": [
+            "talk-about-tools-and-uses",
+            "talk-about-cutting-and-welding",
+            "relay-instructions-to-others"
+          ],
+          "paragraphs": [
+            {
+              "korean": "공구의 이름과 사용 방법을 말할 수 있다.",
+              "sourceEnglish": "I can talk about the names and usages of tools.",
+              "learnerTamil": "கருவிகளின் பெயர்களையும் பயன்பாட்டு முறைகளையும் கூற முடியும்."
+            },
+            {
+              "korean": "절단과 용접 작업에 대해 이야기할 수 있다.",
+              "sourceEnglish": "I can talk about cutting and welding work.",
+              "learnerTamil": "வெட்டுதல் மற்றும் வெல்டிங் வேலையைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "지시받은 내용을 다른 사람에게 전달할 수 있다.",
+              "sourceEnglish": "I can relay instructions that I have received to others.",
+              "learnerTamil": "பெற்ற அறிவுறுத்தல்களை மற்றவர்களிடம் தெரிவிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 104,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-39/source-pages/page-104.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 104,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/reading/eps-topik-reading.webp",
+            "alt": "Printed page 104 EPS-TOPIK reading exercise with five unanswered questions and their choices.",
+            "width": 1505,
+            "height": 2175
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following statement.",
+              "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following statement.",
+                    "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "stimulus": [
+                    {
+                      "korean": "쇠톱입니다.",
+                      "learnerEnglish": "It is a hacksaw.",
+                      "learnerTamil": "இது ஓர் உலோகக் கைஅறுவாள்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "다음 단어와 의미가 비슷한 말은 무엇입니까?",
+                    "learnerEnglish": "Which word has a similar meaning to the following word?",
+                    "learnerTamil": "பின்வரும் சொல்லுக்கு ஒத்த பொருளுடைய சொல் எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 조립하다",
+                        "learnerEnglish": "to assemble",
+                        "learnerTamil": "பொருத்துதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 혼합하다",
+                        "learnerEnglish": "to mix",
+                        "learnerTamil": "கலத்தல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 절단하다",
+                        "learnerEnglish": "to cut",
+                        "learnerTamil": "வெட்டுதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 조절하다",
+                        "learnerEnglish": "to control",
+                        "learnerTamil": "கட்டுப்படுத்துதல்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "자르다",
+                      "learnerEnglish": "to cut",
+                      "learnerTamil": "வெட்டுதல்"
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "[3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오. (3)",
+                    "learnerEnglish": "[3–4] Choose the most appropriate word for the blank. (3)",
+                    "learnerTamil": "[3–4] வெற்றிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும். (3)"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 두께",
+                        "learnerEnglish": "thickness",
+                        "learnerTamil": "தடிமன்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 깊이",
+                        "learnerEnglish": "depth",
+                        "learnerTamil": "ஆழம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 길이",
+                        "learnerEnglish": "length",
+                        "learnerTamil": "நீளம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 무게",
+                        "learnerEnglish": "weight",
+                        "learnerTamil": "எடை"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "__________가 얇은 철판은 판금 가위로 자르면 됩니다. 그러나 두꺼운 철판은 전기 절단기로 잘라야 합니다.",
+                      "learnerEnglish": "A metal plate with a small __________ can be cut with sheet metal shears, but a thick plate must be cut with a chop saw.",
+                      "learnerTamil": "__________ குறைவான உலோகத் தகட்டை உலோகத் தகடு வெட்டும் கத்தரியால் வெட்டலாம்; தடிமனான தகட்டை மின்சார வெட்டுக் கருவியால் வெட்ட வேண்டும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "[3~4] 빈칸에 들어갈 가장 알맞은 것을 고르십시오. (4)",
+                    "learnerEnglish": "[3–4] Choose the most appropriate words for the blank. (4)",
+                    "learnerTamil": "[3–4] வெற்றிடத்திற்குப் பொருத்தமான சொல்லைத் தேர்ந்தெடுக்கவும். (4)"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 깎아야 합니다",
+                        "learnerEnglish": "should shave",
+                        "learnerTamil": "தேய்க்க வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 고정해야 합니다",
+                        "learnerEnglish": "should secure",
+                        "learnerTamil": "உறுதியாகப் பிடிக்க வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 끊어야 합니다",
+                        "learnerEnglish": "should break/cut off",
+                        "learnerTamil": "துண்டிக்க வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 측정해야 합니다",
+                        "learnerEnglish": "should measure",
+                        "learnerTamil": "அளக்க வேண்டும்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "파이프가 움직이면 자르기 힘듭니다. 움직이지 않게 파이프를 ____________________.",
+                      "learnerEnglish": "If the pipe moves, it is hard to cut. ____________________ the pipe so that it does not move.",
+                      "learnerTamil": "குழாய் நகர்ந்தால் வெட்டுவது கடினம். நகராமல் இருக்க குழாயை ____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பின்வரும் பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 그라인더의 날은 전원을 켠 상태에서 교체합니다.",
+                        "learnerEnglish": "Replace the grinder blade while the power is on.",
+                        "learnerTamil": "மின்சாரம் இயக்கப்பட்டிருக்கும்போது கிரைண்டர் கத்தியை மாற்றுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 그라인더로 작업할 때에는 보안경을 써야 합니다.",
+                        "learnerEnglish": "Wear safety goggles when working with a grinder.",
+                        "learnerTamil": "கிரைண்டரால் வேலை செய்யும்போது பாதுகாப்புக் கண்ணாடி அணிய வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 그라인더로 작업할 때에 마스크는 쓰지 않아도 됩니다.",
+                        "learnerEnglish": "You do not need to wear a mask when working with a grinder.",
+                        "learnerTamil": "கிரைண்டரால் வேலை செய்யும்போது முகக்கவசம் அணியத் தேவையில்லை."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 물체를 바닥에 놓고 작업할 때에는 날이 밖으로 향해야 합니다.",
+                        "learnerEnglish": "When working with an object on the floor, the blade should face outward.",
+                        "learnerTamil": "தரையில் உள்ள பொருளில் வேலை செய்யும்போது கத்தி வெளிப்புறமாக நோக்க வேண்டும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "그라인더로 작업할 때는 큰 상해를 입을 수 있으므로 조심해야 합니다. 그라인더의 날을 교체할 때에는 반드시 전원을 꺼야 합니다. 그리고 바닥에 물체를 놓아두고 절단 작업을 할 때는 그라인더의 날이 안쪽(왼쪽)으로 향하게 잡아야 합니다. 또한 작업 전에는 보안경이나 방진 마스크 등과 같은 보호구를 착용해야 합니다.",
+                      "learnerEnglish": "When working with a grinder, be careful because it can cause serious injury. Always switch off the power before replacing the grinder blade. When cutting an object placed on the floor, hold the grinder with the blade facing inward (to the left). Before work, wear protective equipment such as safety goggles or a dust mask.",
+                      "learnerTamil": "கிரைண்டரால் வேலை செய்யும்போது கடுமையான காயம் ஏற்படலாம் என்பதால் கவனமாக இருங்கள். அதன் கத்தியை மாற்றுவதற்கு முன் மின்சாரத்தை கட்டாயம் அணைக்க வேண்டும். தரையில் பொருளை வைத்து வெட்டும்போது கத்தி உள்புறமாக (இடப்புறமாக) நோக்குமாறு பிடிக்க வேண்டும். வேலைக்கு முன் பாதுகாப்புக் கண்ணாடி அல்லது தூசி முகக்கவசம் போன்ற பாதுகாப்பு உபகரணங்களை அணிய வேண்டும்."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Question 1 picture choices are preserved in the source illustration; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 105,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-39/source-pages/page-105.webp",
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 105,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-39/listening/eps-topik-listening.webp",
+            "alt": "Printed page 105 EPS-TOPIK listening exercise with four picture choices and four multiple-choice groups; no answers are marked.",
+            "width": 1505,
+            "height": 1515
+          },
+          "audio": {
+            "track": 222,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you heard.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen and choose the answer that fits the question.",
+              "learnerTamil": "கேட்டு வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+              "learnerEnglish": "What are the two people talking about?",
+              "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which statement matches what you heard?",
+              "learnerTamil": "கேட்ட தகவலுடன் பொருந்துவது எது?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you heard.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  }
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 잘할 수 있어요.",
+                        "learnerEnglish": "Yes, I can do it well.",
+                        "learnerTamil": "ஆம், என்னால் நன்றாகச் செய்ய முடியும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 네, 해 보고 싶어요.",
+                        "learnerEnglish": "Yes, I want to try.",
+                        "learnerTamil": "ஆம், முயற்சி செய்து பார்க்க விரும்புகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 힘들지 않아요.",
+                        "learnerEnglish": "No, it is not difficult.",
+                        "learnerTamil": "இல்லை, கடினமாக இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 어려운 것 같아요.",
+                        "learnerEnglish": "No, I think it is difficult.",
+                        "learnerTamil": "இல்லை, கடினமாக இருக்கும் என்று நினைக்கிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசுகிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 작업 규칙",
+                        "learnerEnglish": "work rules",
+                        "learnerTamil": "வேலை விதிகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 작업 도구",
+                        "learnerEnglish": "work tools",
+                        "learnerTamil": "வேலைக் கருவிகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 작업 순서",
+                        "learnerEnglish": "work sequence",
+                        "learnerTamil": "வேலை வரிசை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 작업 장소",
+                        "learnerEnglish": "workplace",
+                        "learnerTamil": "வேலை இடம்"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 네, 공구함에 잘 넣어 놓겠습니다.",
+                        "learnerEnglish": "Yes, I will put them neatly in the toolbox.",
+                        "learnerTamil": "ஆம், கருவிப்பெட்டியில் நன்றாக வைத்துவிடுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 네, 물건이 있는지 확인하겠습니다.",
+                        "learnerEnglish": "Yes, I will check whether the items are there.",
+                        "learnerTamil": "ஆம், பொருட்கள் உள்ளனவா எனச் சரிபார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 네, 다치지 않도록 주의하겠습니다.",
+                        "learnerEnglish": "Yes, I will be careful not to get hurt.",
+                        "learnerTamil": "ஆம், காயமடையாமல் கவனமாக இருப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 네, 잘 보이는 곳에 보관하겠습니다.",
+                        "learnerEnglish": "Yes, I will store them somewhere easy to see.",
+                        "learnerTamil": "ஆம், தெளிவாகத் தெரியும் இடத்தில் வைப்பேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which statement matches what you heard?",
+                    "learnerTamil": "கேட்ட தகவலுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 남자는 방금 작업을 마쳤습니다.",
+                        "learnerEnglish": "The man just finished working.",
+                        "learnerTamil": "ஆண் இப்போதுதான் வேலையை முடித்தார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 남자는 용접봉을 찾고 있었습니다.",
+                        "learnerEnglish": "The man was looking for a welding rod.",
+                        "learnerTamil": "ஆண் வெல்டிங் கம்பியைத் தேடிக்கொண்டிருந்தார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 여자는 자하라 씨를 찾고 있습니다.",
+                        "learnerEnglish": "The woman is looking for Zahara.",
+                        "learnerTamil": "பெண் சஹாராவைத் தேடிக்கொண்டிருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 자하라 씨는 지금 절단 작업을 합니다.",
+                        "learnerEnglish": "Zahara is doing cutting work now.",
+                        "learnerTamil": "சஹாரா இப்போது வெட்டும் வேலையைச் செய்கிறார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1's picture choices are preserved in the source illustration; no response or substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 105,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-39/listening/printed-listening-script.webp",
+            "alt": "Printed page 105 five-item listening script; the source script is not a playable recording.",
+            "width": 1480,
+            "height": 675
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 공구함에 망치가 있을 거예요. 몇 개 갖다줄까요?\n남: 두 개 갖다주세요. 고맙습니다.",
+              "learnerEnglish": "1. Woman: There should be a hammer in the toolbox. How many should I bring?\nMan: Please bring two. Thank you.",
+              "learnerTamil": "1. பெண்: கருவிப்பெட்டியில் சுத்தியல் இருக்கும். எத்தனை கொண்டு வரட்டும்?\nஆண்: இரண்டு கொண்டு வாருங்கள். நன்றி."
+            },
+            {
+              "korean": "2. 여: 용접이 힘들어요?",
+              "learnerEnglish": "2. Woman: Is welding difficult?",
+              "learnerTamil": "2. பெண்: வெல்டிங் செய்வது கடினமா?"
+            },
+            {
+              "korean": "3. 남: 반장님이 표면을 깎으라고 하셨는데, 뭘로 깎아야 돼요?\n여: 이건 금속이라서 줄로 깎아야 돼요. 공구함에 줄이 있을 거예요.",
+              "learnerEnglish": "3. Man: The foreman told me to shave the surface. What should I use?\nWoman: This is metal, so you should use a file. There should be one in the toolbox.",
+              "learnerTamil": "3. ஆண்: மேற்பரப்பைத் தேய்க்கும்படி மேற்பார்வையாளர் சொன்னார். எதனால் தேய்க்க வேண்டும்?\nபெண்: இது உலோகம் என்பதால் கோப்பால் தேய்க்க வேண்டும். கருவிப்பெட்டியில் ஒன்று இருக்கும்."
+            },
+            {
+              "korean": "4. 남: 용접할 때 불꽃이 튈 수 있으니까 조심하세요.",
+              "learnerEnglish": "4. Man: Be careful because sparks may fly while welding.",
+              "learnerTamil": "4. ஆண்: வெல்டிங் செய்யும்போது தீப்பொறிகள் பறக்கலாம்; கவனமாக இருங்கள்."
+            },
+            {
+              "korean": "5. 여: 마두 씨, 절단 작업은 다 끝났어요?\n남: 네, 방금 다 했어요.\n여: 그럼 자하라 씨한테 용접봉 좀 가져다주세요. 아까부터 찾고 있었어요.",
+              "learnerEnglish": "5. Woman: Madhu, have you finished the cutting work?\nMan: Yes, I just finished it.\nWoman: Then please take a welding rod to Zahara. She has been looking for one for a while.",
+              "learnerTamil": "5. பெண்: மா டு, வெட்டும் வேலை முழுவதும் முடிந்துவிட்டதா?\nஆண்: ஆம், இப்போதுதான் முடித்தேன்.\nபெண்: அப்படியானால் சஹாராவிடம் ஒரு வெல்டிங் கம்பியைக் கொண்டு செல்லுங்கள். அவர் சிறிது நேரமாகத் தேடிக்கொண்டிருக்கிறார்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

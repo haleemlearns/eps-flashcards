@@ -1,0 +1,1094 @@
+{
+  "chapter": 60,
+  "slug": "chapter-60",
+  "title": "근로자 보험",
+  "englishTitle": "Employment Insurance",
+  "description": "Learn insurance and benefit vocabulary, use -는 바람에 and -(으)려면, discuss industrial accident compensation and insurance for foreign workers, and understand the Four Major Social Insurances.",
+  "heroImage": "/images/chapter-60/hero-employment-insurance.webp",
+  "categoryDescriptions": {
+    "Insurance and Insurance Benefits": "Seven illustrated insurance and benefit expressions printed on page 307.",
+    "Four Major Social Insurances": "National Pension, Health Insurance, Employment Insurance, and Industrial Accident Compensation Insurance shown on page 307.",
+    "Insurance-Related Words": "Eight related words printed in the page 307 vocabulary panel.",
+    "Illness, Injury, and Employment-Related Events": "Eight illustrated illness, injury, employment, and compensation terms printed on page 310.",
+    "Insurance Exclusive to Foreign Workers": "Four types of insurance for foreign workers shown on page 310.",
+    "Foreign Worker Insurance-Related Words": "Seven related terms printed in the page 310 vocabulary panel."
+  },
+  "practicePattern": {
+    "korean": "보험금을 신청하려면 병원 진단서가 필요합니다.",
+    "romanization": "Boheomgeumeul sincheongharyeomyeon byeongwon jindanseoga piryo-hamnida.",
+    "tamilMeaning": "காப்பீட்டுத் தொகைக்கு விண்ணப்பிக்க மருத்துவமனைச் சான்றிதழ் தேவை.",
+    "englishMeaning": "You need a hospital medical certificate to apply for insurance benefits.",
+    "note": "The two Korean lines appear in the chapter-opening speech bubbles. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "cause-neun-baramye",
+      "koreanPattern": "-는 바람에",
+      "tamilTitle": "எதிர்பாராத அல்லது எதிர்மறை விளைவுக்கான காரணத்தைக் குறிக்கும் -는 바람에",
+      "beginnerSummaryTamil": "எதிர்பாராத அல்லது விரும்பத்தகாத விளைவுக்கான காரணத்தைச் சொல்ல வினைச்சொல் வேருடன் ‘-는 바람에’ சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -는 바람에",
+          "formula": "동사 어간 + -는 바람에 · 오다 → 오는 바람에 · 다치다 → 다치는 바람에",
+          "explanationTamil": "முதல் வாக்கியத்தில் கூறப்படும் செயல், எதிர்பாராத அல்லது எதிர்மறையான முடிவை ஏற்படுத்திய காரணம் என்பதைச் சொல்ல -는 바람에 பயன்படுத்துங்கள்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "안전화를 안 신는 바람에 바닥에 미끄러졌어요.",
+          "romanization": "Anjeonhwareul an sinneun barame badage mikkeureojyeosseoyo.",
+          "tamilMeaning": "பாதுகாப்புக் காலணியை அணியாததால் தரையில் வழுக்கிவிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 308
+        },
+        {
+          "korean": "비가 너무 많이 오는 바람에 오후 작업을 못 했어요.",
+          "romanization": "Biga neomu mani oneun barame ohu jageobeul mot haesseoyo.",
+          "tamilMeaning": "மிக அதிகமாக மழை பெய்ததால் பிற்பகல் வேலையைச் செய்ய முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 308
+        },
+        {
+          "korean": "가: 왜 여행을 못 갔어요?\n나: 감기에 걸리는 바람에 못 갔어요.",
+          "romanization": "Ga: Wae yeohaengeul mot gasseoyo? Na: Gamgie geollineun barame mot gasseoyo.",
+          "tamilMeaning": "அ: ஏன் பயணம் செல்ல முடியவில்லை? ஆ: சளி பிடித்ததால் செல்ல முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 308
+        }
+      ],
+      "tipTamil": "-는 바람에-க்கு முன் வரும் வினைச்சொல், அடுத்த பகுதியில் வரும் விரும்பத்தகாத விளைவுக்கான காரணமாக இருக்கும்.",
+      "sourcePages": [
+        308
+      ]
+    },
+    {
+      "id": "purpose-or-condition-(eu)ryeomyeon",
+      "koreanPattern": "-(으)려면",
+      "tamilTitle": "ஒரு செயலைச் செய்ய நிபந்தனை அல்லது தேவையைச் சொல்லும் -(으)려면",
+      "beginnerSummaryTamil": "முதல் பகுதியில் கூறிய செயலைச் செய்ய விரும்பினால் அல்லது அது நிகழ வேண்டும் என்றால், இரண்டாம் பகுதியில் தேவையான செயலைக் கூற -(으)려면 பயன்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள வினைச்சொற்கள்",
+          "formula": "받침 O → -으려면 · 먹다 → 먹으려면",
+          "explanationTamil": "வினைச்சொல் வேரில் இறுதி மெய் இருந்தால் -으려면 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினைச்சொற்கள்",
+          "formula": "받침 X, ㄹ → -려면 · 가다 → 가려면 · 놀다 → 놀려면",
+          "explanationTamil": "வினைச்சொல் வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -려면 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "점심을 먹으려면 구내식당으로 가면 돼요.",
+          "romanization": "Jeomsimeul meogeuryeomyeon gunaesikdang-euro gamyeon dwaeyo.",
+          "tamilMeaning": "மதிய உணவு சாப்பிட வேண்டுமென்றால் நிறுவன உணவகத்திற்குச் செல்லலாம்.",
+          "source": "textbook",
+          "sourcePage": 311
+        },
+        {
+          "korean": "쉽게 잡초를 없애려면 예초기를 사용하세요.",
+          "romanization": "Swipge japchoreul eopsaeryeomyeon yecho-gireul sayonghaseyo.",
+          "tamilMeaning": "களைகளை எளிதாக அகற்ற வேண்டுமென்றால் புல்வெட்டும் கருவியைப் பயன்படுத்துங்கள்.",
+          "source": "textbook",
+          "sourcePage": 311
+        },
+        {
+          "korean": "불고기를 만들려면 고기와 채소를 사야 돼요.",
+          "romanization": "Bulgogireul mandeullyeomyeon gogiwa chaesoreul saya dwaeyo.",
+          "tamilMeaning": "புல்கோகி செய்ய வேண்டுமென்றால் இறைச்சியும் காய்கறிகளும் வாங்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 311
+        }
+      ],
+      "tipTamil": "받침 உள்ள வினைச்சொற்களுக்கு -으려면; உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வினைச்சொற்களுக்கு -려면 சேர்க்கவும்.",
+      "sourcePages": [
+        311
+      ]
+    }
+  ],
+  "source": {
+    "file": "60.pdf (user-provided source)",
+    "pages": "Printed pages 306–315",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 306–315. The chapter opener and objectives, all 38 vocabulary entries and both unanswered word-bank exercises, both grammar explanations and exercises, the industrial-accident and return-cost-insurance conversations, speaking prompts, pronunciation rule, useful expression, two foreign-worker-insurance tables, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items are represented in the source-book sidecar.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315
+    ],
+    "limitations": [
+      "Tracks 323, 324, 325, 326, and 327 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Both word-bank exercises, grammar exercises, speaking prompts, reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Insurance and Insurance Benefits",
+    "Four Major Social Insurances",
+    "Insurance-Related Words",
+    "Illness, Injury, and Employment-Related Events",
+    "Insurance Exclusive to Foreign Workers",
+    "Foreign Worker Insurance-Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch60-v001",
+      "chapter": 60,
+      "korean": "보험에 가입하다",
+      "romanization": "boheome gaiphada",
+      "tamilMeaning": "காப்பீட்டில் சேருதல்.",
+      "englishMeaning": "to sign up for insurance",
+      "sourceEnglish": "to sign up for insurance",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사업주는 근로자를 위해 보험에 가입해요.",
+        "romanization": "Saeopjuneun geunrojarul wihae boheome gaiphaeyo.",
+        "tamilMeaning": "வேலை வழங்குபவர் பணியாளருக்காகக் காப்பீட்டில் சேர்கிறார்.",
+        "englishMeaning": "The employer signs up for insurance on behalf of the worker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v002",
+      "chapter": 60,
+      "korean": "보험료를 내다/납입하다",
+      "romanization": "boheomnyoreul naeda/napiphada",
+      "tamilMeaning": "காப்பீட்டுக் கட்டணத்தைச் செலுத்துதல்.",
+      "englishMeaning": "to pay insurance premiums",
+      "sourceEnglish": "to pay insurance premiums",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험료를 세 번으로 나누어서 낼 수 있어요.",
+        "romanization": "Boheomnyoreul se beoneuro nanueoseo nael su isseoyo.",
+        "tamilMeaning": "காப்பீட்டுக் கட்டணத்தை மூன்று தவணைகளாகப் பிரித்துச் செலுத்தலாம்.",
+        "englishMeaning": "You can pay the insurance premium in three installments.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v003",
+      "chapter": 60,
+      "korean": "보험금을 청구하다",
+      "romanization": "boheomgeumeul cheongguhada",
+      "tamilMeaning": "காப்பீட்டுத் தொகையைக் கோருதல்.",
+      "englishMeaning": "to claim insurance benefits",
+      "sourceEnglish": "to claim insurance benefits",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 서류를 준비해서 보험금을 청구하세요.",
+        "romanization": "Piryohan seoryureul junbihaeseo boheomgeumeul cheongguhaseyo.",
+        "tamilMeaning": "தேவையான ஆவணங்களைத் தயார் செய்து காப்பீட்டுத் தொகையைக் கோருங்கள்.",
+        "englishMeaning": "Prepare the required documents and claim the insurance benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v004",
+      "chapter": 60,
+      "korean": "지급 심사를 받다",
+      "romanization": "jigeup simsareul batda",
+      "tamilMeaning": "கட்டண வழங்கல் மதிப்பாய்வுக்கு உட்படுதல்.",
+      "englishMeaning": "to go through review",
+      "sourceEnglish": "to go through review",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험금을 받으려면 먼저 지급 심사를 받아야 해요.",
+        "romanization": "Boheomgeumeul badeuryeomyeon meonjeo jigeup simsareul badaya haeyo.",
+        "tamilMeaning": "காப்பீட்டுத் தொகையைப் பெற முதலில் வழங்கல் மதிப்பாய்வுக்கு உட்பட வேண்டும்.",
+        "englishMeaning": "You must go through a review before receiving insurance benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v005",
+      "chapter": 60,
+      "korean": "보험금을 받다/타다",
+      "romanization": "boheomgeumeul batda/tada",
+      "tamilMeaning": "காப்பீட்டுத் தொகையைப் பெறுதல்.",
+      "englishMeaning": "to receive/collect insurance benefits",
+      "sourceEnglish": "to receive/collect insurance benefits",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서류를 제출한 후 보험금을 받았어요.",
+        "romanization": "Seoryureul jechulhan hu boheomgeumeul badasseoyo.",
+        "tamilMeaning": "ஆவணங்களைச் சமர்ப்பித்த பிறகு காப்பீட்டுத் தொகையைப் பெற்றேன்.",
+        "englishMeaning": "I received the insurance benefits after submitting the documents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v006",
+      "chapter": 60,
+      "korean": "휴업 급여",
+      "romanization": "hyueop geubyeo",
+      "tamilMeaning": "வேலைநிறுத்தக் காலப் பயன்தொகை.",
+      "englishMeaning": "temporary layoff benefits",
+      "sourceEnglish": "temporary layoff benefits",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일을 못 해서 휴업 급여를 신청했어요.",
+        "romanization": "Ireul mot haeseo hyueop geubyeoreul sincheonghaesseoyo.",
+        "tamilMeaning": "வேலை செய்ய முடியாததால் தற்காலிக வேலைநிறுத்தப் பயன்தொகைக்கு விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for temporary layoff benefits because I could not work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v007",
+      "chapter": 60,
+      "korean": "장애 보상금",
+      "romanization": "jangae bosanggeum",
+      "tamilMeaning": "மாற்றுத்திறனுக்கான இழப்பீடு.",
+      "englishMeaning": "disability compensation",
+      "sourceEnglish": "disability compensation",
+      "category": "Insurance and Insurance Benefits",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장애 보상금을 신청하려면 서류를 제출해야 해요.",
+        "romanization": "Jangae bosanggeumeul sincheongharyeomyeon seoryureul jechulhaeya haeyo.",
+        "tamilMeaning": "மாற்றுத்திறனுக்கான இழப்பீட்டுக்கு விண்ணப்பிக்க ஆவணங்களைச் சமர்ப்பிக்க வேண்டும்.",
+        "englishMeaning": "You need to submit documents to apply for disability compensation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "insurance-benefits"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v008",
+      "chapter": 60,
+      "korean": "국민연금",
+      "romanization": "gungminyeongeum",
+      "tamilMeaning": "தேசிய ஓய்வூதியம்.",
+      "englishMeaning": "National Pension",
+      "sourceEnglish": "National Pension",
+      "category": "Four Major Social Insurances",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국민연금은 노후의 소득을 보장해요.",
+        "romanization": "Gungminyeongeumeun nohuui soddeugeul bojanghaeyo.",
+        "tamilMeaning": "தேசிய ஓய்வூதியம் முதுமைக்கால வருமானத்தை உறுதிசெய்கிறது.",
+        "englishMeaning": "The National Pension guarantees income in old age.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "four-major-social-insurances"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v009",
+      "chapter": 60,
+      "korean": "건강보험",
+      "romanization": "geongangboheom",
+      "tamilMeaning": "சுகாதாரக் காப்பீடு.",
+      "englishMeaning": "Health Insurance",
+      "sourceEnglish": "Health Insurance",
+      "category": "Four Major Social Insurances",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건강보험은 질병이나 부상으로 인한 의료비를 지원해요.",
+        "romanization": "Geongangboheomeun jilbyeongina busangeuro inan uiryobireul jiwonhaeyo.",
+        "tamilMeaning": "நோய் அல்லது காயத்தால் ஏற்படும் மருத்துவச் செலவுகளுக்கு சுகாதாரக் காப்பீடு உதவுகிறது.",
+        "englishMeaning": "Health Insurance supports medical expenses caused by illness or injury.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "four-major-social-insurances"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v010",
+      "chapter": 60,
+      "korean": "고용보험",
+      "romanization": "goyongboheom",
+      "tamilMeaning": "வேலைவாய்ப்புக் காப்பீடு.",
+      "englishMeaning": "Employment Insurance",
+      "sourceEnglish": "Employment Insurance",
+      "category": "Four Major Social Insurances",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고용보험은 실직 등으로 소득이 없을 때 생활을 지원해요.",
+        "romanization": "Goyongboheomeun siljik deungeuro soddeugi eopseul ttae saenghwareul jiwonhaeyo.",
+        "tamilMeaning": "வேலையிழப்பால் வருமானம் இல்லாதபோது வாழ்க்கைச் செலவுகளுக்கு வேலைவாய்ப்புக் காப்பீடு உதவுகிறது.",
+        "englishMeaning": "Employment Insurance supports living expenses when income is unavailable due to unemployment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "four-major-social-insurances"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v011",
+      "chapter": 60,
+      "korean": "산재보험",
+      "romanization": "sanjaeboheom",
+      "tamilMeaning": "தொழிலிட விபத்துக் காப்பீடு.",
+      "englishMeaning": "Industrial Accident Compensation Insurance",
+      "sourceEnglish": "Industrial Accident Compensation Insurance",
+      "category": "Four Major Social Insurances",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일을 하다가 다치면 산재보험금을 받을 수 있어요.",
+        "romanization": "Ireul hadaga dachimyeon sanjaeboheomgeumeul badeul su isseoyo.",
+        "tamilMeaning": "வேலை செய்யும்போது காயமடைந்தால் தொழிலிட விபத்துக் காப்பீட்டுத் தொகையைப் பெறலாம்.",
+        "englishMeaning": "If you are injured at work, you can receive industrial accident compensation benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "four-major-social-insurances"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v012",
+      "chapter": 60,
+      "korean": "입증",
+      "romanization": "ipjeung",
+      "tamilMeaning": "நிரூபித்தல்.",
+      "englishMeaning": "proof",
+      "sourceEnglish": "proof",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고 입증 서류를 제출하세요.",
+        "romanization": "Sago ipjeung seoryureul jechulhaseyo.",
+        "tamilMeaning": "விபத்தை நிரூபிக்கும் ஆவணங்களைச் சமர்ப்பியுங்கள்.",
+        "englishMeaning": "Submit the accident proof documents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v013",
+      "chapter": 60,
+      "korean": "의료비",
+      "romanization": "uiryobi",
+      "tamilMeaning": "மருத்துவச் செலவுகள்.",
+      "englishMeaning": "medical expenses",
+      "sourceEnglish": "medical expenses",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "의료비 혜택을 받을 수 있어요.",
+        "romanization": "Uiryobi hyetaegeul badeul su isseoyo.",
+        "tamilMeaning": "மருத்துவச் செலவுத் தள்ளுபடியைப் பெறலாம்.",
+        "englishMeaning": "You can receive medical expense benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v014",
+      "chapter": 60,
+      "korean": "누구나",
+      "romanization": "nuguna",
+      "tamilMeaning": "யாராக இருந்தாலும்.",
+      "englishMeaning": "anyone",
+      "sourceEnglish": "anyone",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "누구나 보험 혜택을 받을 수 있어요.",
+        "romanization": "Nuguna boheom hyetaegeul badeul su isseoyo.",
+        "tamilMeaning": "யாராக இருந்தாலும் காப்பீட்டுப் பயனைப் பெறலாம்.",
+        "englishMeaning": "Anyone can receive insurance benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v015",
+      "chapter": 60,
+      "korean": "혜택",
+      "romanization": "hyetaek",
+      "tamilMeaning": "பயன்; நன்மை.",
+      "englishMeaning": "benefit",
+      "sourceEnglish": "benefit",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험 혜택을 받을 수 있다고 친구에게 알려 주세요.",
+        "romanization": "Boheom hyetaegeul badeul su itdago chinguege allyeo juseyo.",
+        "tamilMeaning": "காப்பீட்டுப் பயனைப் பெறலாம் என்று நண்பரிடம் சொல்லுங்கள்.",
+        "englishMeaning": "Tell your friend that they can receive insurance benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v016",
+      "chapter": 60,
+      "korean": "병원비",
+      "romanization": "byeongwonbi",
+      "tamilMeaning": "மருத்துவமனைச் செலவு.",
+      "englishMeaning": "medical bills",
+      "sourceEnglish": "medical bills",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "병원비가 많이 나올까 봐 걱정돼요.",
+        "romanization": "Byeongwonbiga mani naolkkabwa geokjeongdwaeyo.",
+        "tamilMeaning": "மருத்துவமனைச் செலவு அதிகமாகுமோ என்று கவலைப்படுகிறேன்.",
+        "englishMeaning": "I am worried the medical bills may be high.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v017",
+      "chapter": 60,
+      "korean": "사업주",
+      "romanization": "saeopju",
+      "tamilMeaning": "வேலை வழங்குபவர்.",
+      "englishMeaning": "employer",
+      "sourceEnglish": "employer",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사업주는 산재보험에 가입해야 해요.",
+        "romanization": "Saeopjuneun sanjaeboheome gaiphaeya haeyo.",
+        "tamilMeaning": "வேலை வழங்குபவர் தொழிலிட விபத்துக் காப்பீட்டில் சேர வேண்டும்.",
+        "englishMeaning": "The employer must sign up for industrial accident compensation insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v018",
+      "chapter": 60,
+      "korean": "체하다",
+      "romanization": "chehada",
+      "tamilMeaning": "அஜீரணமாகுதல்.",
+      "englishMeaning": "to feel indigestion",
+      "sourceEnglish": "to feel indigestion",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밥을 너무 빨리 먹어서 체했어요.",
+        "romanization": "Babeul neomu ppalli meogeoseo chehaesseoyo.",
+        "tamilMeaning": "மிக விரைவாகச் சாப்பிட்டதால் அஜீரணமானது.",
+        "englishMeaning": "I ate too quickly and got indigestion.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v019",
+      "chapter": 60,
+      "korean": "입원하다",
+      "romanization": "ibwonhada",
+      "tamilMeaning": "மருத்துவமனையில் அனுமதிக்கப்படுதல்.",
+      "englishMeaning": "to be hospitalized",
+      "sourceEnglish": "to be hospitalized",
+      "category": "Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다리를 다쳐서 한 달 동안 입원했어요.",
+        "romanization": "Darireul dachyeoseo han dal dongan ibwonhaesseoyo.",
+        "tamilMeaning": "காலில் காயம் ஏற்பட்டதால் ஒரு மாதம் மருத்துவமனையில் இருந்தேன்.",
+        "englishMeaning": "I was hospitalized for a month because I injured my leg.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "insurance-related-words"
+      ],
+      "sourcePage": 307
+    },
+    {
+      "id": "ch60-v020",
+      "chapter": 60,
+      "korean": "질병",
+      "romanization": "jilbyeong",
+      "tamilMeaning": "நோய்.",
+      "englishMeaning": "illness",
+      "sourceEnglish": "illness",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "질병에 걸리면 병원에 가세요.",
+        "romanization": "Jilbyeonge geollimyeon byeongwone gaseyo.",
+        "tamilMeaning": "நோய் ஏற்பட்டால் மருத்துவமனைக்குச் செல்லுங்கள்.",
+        "englishMeaning": "Go to the hospital if you become ill.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v021",
+      "chapter": 60,
+      "korean": "상해",
+      "romanization": "sanghae",
+      "tamilMeaning": "காயம்.",
+      "englishMeaning": "injury",
+      "sourceEnglish": "injury",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일을 하다가 상해를 입었어요.",
+        "romanization": "Ireul hadaga sanghaereul ibeosseoyo.",
+        "tamilMeaning": "வேலை செய்யும்போது காயமடைந்தேன்.",
+        "englishMeaning": "I was injured while working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v022",
+      "chapter": 60,
+      "korean": "장애",
+      "romanization": "jangae",
+      "tamilMeaning": "மாற்றுத்திறன்.",
+      "englishMeaning": "disability",
+      "sourceEnglish": "disability",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장애 보상금에 대해 상담을 받았어요.",
+        "romanization": "Jangae bosanggeume daehae sangdameul badasseoyo.",
+        "tamilMeaning": "மாற்றுத்திறனுக்கான இழப்பீடு குறித்து ஆலோசனை பெற்றேன்.",
+        "englishMeaning": "I received counseling about disability compensation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v023",
+      "chapter": 60,
+      "korean": "사망",
+      "romanization": "samang",
+      "tamilMeaning": "மரணம்.",
+      "englishMeaning": "death",
+      "sourceEnglish": "death",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험은 사망이나 질병에 대비하기 위한 제도예요.",
+        "romanization": "Boheomeun samangina jilbyeonge daebihagi wihan jedoyeyo.",
+        "tamilMeaning": "காப்பீடு என்பது மரணம் அல்லது நோய்க்கு எதிராகத் தயாராகும் திட்டமாகும்.",
+        "englishMeaning": "Insurance is a system to prepare for death or illness.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v024",
+      "chapter": 60,
+      "korean": "재해",
+      "romanization": "jaehae",
+      "tamilMeaning": "பேரிடர்; விபத்து.",
+      "englishMeaning": "disaster",
+      "sourceEnglish": "disaster",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "재해로 일을 못 하면 보험 혜택을 확인하세요.",
+        "romanization": "Jaehaero ireul mot hamyeon boheom hyetaegeul hwaginhaseyo.",
+        "tamilMeaning": "பேரிடரால் வேலை செய்ய முடியாவிட்டால் காப்பீட்டுப் பயனைச் சரிபாருங்கள்.",
+        "englishMeaning": "Check your insurance benefits if a disaster prevents you from working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v025",
+      "chapter": 60,
+      "korean": "체불 임금",
+      "romanization": "chebul imgeum",
+      "tamilMeaning": "நிலுவையில் உள்ள ஊதியம்.",
+      "englishMeaning": "unpaid wages",
+      "sourceEnglish": "unpaid wages",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체불 임금이 있으면 고용노동부에 신고하세요.",
+        "romanization": "Chebul imgeumi isseumyeon goyongnodongbue singohaseyo.",
+        "tamilMeaning": "நிலுவை ஊதியம் இருந்தால் வேலைவாய்ப்பு மற்றும் தொழிலாளர் அமைச்சகத்தில் புகார் அளியுங்கள்.",
+        "englishMeaning": "Report unpaid wages to the Ministry of Employment and Labor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v026",
+      "chapter": 60,
+      "korean": "퇴직금",
+      "romanization": "toejikgeum",
+      "tamilMeaning": "பணிநிறைவு கொடுப்பனவு.",
+      "englishMeaning": "severance pay",
+      "sourceEnglish": "severance pay",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "외국인 근로자도 퇴직금을 받을 수 있어요.",
+        "romanization": "Oegugin geunrojado toejikgeumeul badeul su isseoyo.",
+        "tamilMeaning": "வெளிநாட்டுப் பணியாளர்களும் பணிநிறைவு கொடுப்பனவைப் பெறலாம்.",
+        "englishMeaning": "Foreign workers can also receive severance pay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v027",
+      "chapter": 60,
+      "korean": "벌금",
+      "romanization": "beolgeum",
+      "tamilMeaning": "அபராதம்.",
+      "englishMeaning": "fine",
+      "sourceEnglish": "fine",
+      "category": "Illness, Injury, and Employment-Related Events",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "교통 규칙을 어기면 벌금을 낼 수 있어요.",
+        "romanization": "Gyotong gyuchigeul eogimyeon beolgeumeul nael su isseoyo.",
+        "tamilMeaning": "போக்குவரத்து விதியை மீறினால் அபராதம் செலுத்த வேண்டியிருக்கும்.",
+        "englishMeaning": "You may have to pay a fine if you break a traffic rule.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "illness-injury-employment-events"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v028",
+      "chapter": 60,
+      "korean": "출국만기보험",
+      "romanization": "chulgukmangi boheom",
+      "tamilMeaning": "புறப்படும் கால நிறைவுக் காப்பீடு.",
+      "englishMeaning": "Departure Guarantee Insurance",
+      "sourceEnglish": "Departure Guarantee Insurance",
+      "category": "Insurance Exclusive to Foreign Workers",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출국 전에 출국만기보험금을 신청하고 싶어요.",
+        "romanization": "Chulguk jeone chulgukmangi boheomgeumeul sincheonghago sipeoyo.",
+        "tamilMeaning": "புறப்படுவதற்கு முன் Departure Guarantee காப்பீட்டுத் தொகைக்கு விண்ணப்பிக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to apply for the Departure Guarantee Insurance benefits before leaving.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v029",
+      "chapter": 60,
+      "korean": "귀국비용보험",
+      "romanization": "gwiguk biyong boheom",
+      "tamilMeaning": "தாய்நாட்டிற்குத் திரும்பும் செலவுக் காப்பீடு.",
+      "englishMeaning": "Return Cost Insurance",
+      "sourceEnglish": "Return Cost Insurance",
+      "category": "Insurance Exclusive to Foreign Workers",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "외국인 근로자는 귀국비용보험에 가입해야 해요.",
+        "romanization": "Oegugin geunrojaneun gwiguk biyong boheome gaiphaeya haeyo.",
+        "tamilMeaning": "வெளிநாட்டுப் பணியாளர்கள் தாய்நாட்டிற்குத் திரும்பும் செலவுக் காப்பீட்டில் சேர வேண்டும்.",
+        "englishMeaning": "Foreign workers should sign up for Return Cost Insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v030",
+      "chapter": 60,
+      "korean": "임금체불보증보험",
+      "romanization": "imgeum chebul bojeung boheom",
+      "tamilMeaning": "நிலுவை ஊதிய உத்தரவாதக் காப்பீடு.",
+      "englishMeaning": "Pay Guarantee Insurance",
+      "sourceEnglish": "Pay Guarantee Insurance",
+      "category": "Insurance Exclusive to Foreign Workers",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 임금체불보증보험에 가입해 두었어요.",
+        "romanization": "Hoesaeseo imgeum chebul bojeung boheome gaiphae dueosseoyo.",
+        "tamilMeaning": "நிறுவனம் ஊதிய உத்தரவாதக் காப்பீட்டில் ஏற்கெனவே சேர்ந்துள்ளது.",
+        "englishMeaning": "The company has signed up for Pay Guarantee Insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v031",
+      "chapter": 60,
+      "korean": "상해보험",
+      "romanization": "sanghae boheom",
+      "tamilMeaning": "காயத்திற்கான காப்பீடு.",
+      "englishMeaning": "Personal Injury Insurance",
+      "sourceEnglish": "Personal Injury Insurance",
+      "category": "Insurance Exclusive to Foreign Workers",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상해보험에 가입하면 사고에 대비할 수 있어요.",
+        "romanization": "Sanghae boheome gaiphamyeon sago-e daebihal su isseoyo.",
+        "tamilMeaning": "காயக் காப்பீட்டில் சேர்ந்தால் விபத்துக்கு எதிராகத் தயாராக இருக்கலாம்.",
+        "englishMeaning": "You can prepare for accidents by signing up for Personal Injury Insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v032",
+      "chapter": 60,
+      "korean": "일시금",
+      "romanization": "ilsigeum",
+      "tamilMeaning": "மொத்தத் தொகை.",
+      "englishMeaning": "lump sum",
+      "sourceEnglish": "lump sum",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험료를 일시금으로 내거나 나누어 낼 수 있어요.",
+        "romanization": "Boheomnyoreul ilsigeumeuro naegeona nanueo nael su isseoyo.",
+        "tamilMeaning": "காப்பீட்டுத் தவணையை மொத்தமாகவோ பிரித்தோ செலுத்தலாம்.",
+        "englishMeaning": "You can pay the premium in a lump sum or in installments.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v033",
+      "chapter": 60,
+      "korean": "진단서",
+      "romanization": "jindanseo",
+      "tamilMeaning": "மருத்துவச் சான்றிதழ்.",
+      "englishMeaning": "medical certificate",
+      "sourceEnglish": "medical certificate",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험금을 신청하려면 병원 진단서가 필요해요.",
+        "romanization": "Boheomgeumeul sincheongharyeomyeon byeongwon jindanseoga piryohaeyo.",
+        "tamilMeaning": "காப்பீட்டுத் தொகைக்கு விண்ணப்பிக்க மருத்துவமனைச் சான்றிதழ் தேவை.",
+        "englishMeaning": "You need a hospital medical certificate to apply for insurance benefits.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v034",
+      "chapter": 60,
+      "korean": "보험 약정",
+      "romanization": "boheom yakjeong",
+      "tamilMeaning": "காப்பீட்டு ஒப்பந்தம்.",
+      "englishMeaning": "insurance contract",
+      "sourceEnglish": "insurance contract",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "취업 교육을 받을 때 보험 약정을 체결할 수 있어요.",
+        "romanization": "Chwieop gyoyugeul badeul ttae boheom yakjeongeul chegyeolhal su isseoyo.",
+        "tamilMeaning": "வேலைவாய்ப்புப் பயிற்சி பெறும்போது காப்பீட்டு ஒப்பந்தத்தை மேற்கொள்ளலாம்.",
+        "englishMeaning": "You can conclude an insurance contract during employment training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v035",
+      "chapter": 60,
+      "korean": "부담없다",
+      "romanization": "budameopda",
+      "tamilMeaning": "சுமையில்லாத; பாரமில்லாத.",
+      "englishMeaning": "to be burden-free",
+      "sourceEnglish": "to be burden-free",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부담없이 고향에 돌아가려면 보험에 가입하세요.",
+        "romanization": "Budameopsi gohyange doragaryeomyeon boheome gaiphaseyo.",
+        "tamilMeaning": "சுமையின்றித் தாய்நாட்டிற்குத் திரும்பக் காப்பீட்டில் சேருங்கள்.",
+        "englishMeaning": "Sign up for insurance if you want to return home without a financial burden.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v036",
+      "chapter": 60,
+      "korean": "체결하다",
+      "romanization": "chegyeolhada",
+      "tamilMeaning": "ஒப்பந்தம் செய்தல்.",
+      "englishMeaning": "to conclude",
+      "sourceEnglish": "to conclude",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험 약정을 체결했어요.",
+        "romanization": "Boheom yakjeongeul chegyeolhaesseoyo.",
+        "tamilMeaning": "காப்பீட்டு ஒப்பந்தத்தை மேற்கொண்டேன்.",
+        "englishMeaning": "I concluded the insurance contract.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v037",
+      "chapter": 60,
+      "korean": "사고 입증 서류",
+      "romanization": "sago ipjeung seoryu",
+      "tamilMeaning": "விபத்தை நிரூபிக்கும் ஆவணம்.",
+      "englishMeaning": "accident proof document",
+      "sourceEnglish": "accident proof document",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고 입증 서류를 준비해서 제출하세요.",
+        "romanization": "Sago ipjeung seoryureul junbihaeseo jechulhaseyo.",
+        "tamilMeaning": "விபத்தை நிரூபிக்கும் ஆவணங்களைத் தயார் செய்து சமர்ப்பியுங்கள்.",
+        "englishMeaning": "Prepare and submit the accident proof documents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    },
+    {
+      "id": "ch60-v038",
+      "chapter": 60,
+      "korean": "출국예정사실 확인서",
+      "romanization": "chulguk yejeong sasil hwag-inseo",
+      "tamilMeaning": "எதிர்பார்க்கப்படும் புறப்பாட்டுச் சான்றிதழ்.",
+      "englishMeaning": "certificate of expected departure",
+      "sourceEnglish": "certificate of expected departure",
+      "category": "Foreign Worker Insurance-Related Words",
+      "image": "/images/chapter-60/vocabulary/items/ch60-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출국예정사실 확인서를 보험사에 제출하세요.",
+        "romanization": "Chulguk yejeong sasil hwag-inseoreul boheomsae jechulhaseyo.",
+        "tamilMeaning": "எதிர்பார்க்கப்படும் புறப்பாட்டுச் சான்றிதழை காப்பீட்டு நிறுவனத்தில் சமர்ப்பியுங்கள்.",
+        "englishMeaning": "Submit the certificate of expected departure to the insurance company.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-60",
+        "foreign-worker-insurance-related"
+      ],
+      "sourcePage": 310
+    }
+  ]
+}

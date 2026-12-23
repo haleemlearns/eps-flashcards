@@ -1197,13 +1197,13 @@ html.dark .review-rating { filter: saturate(.8) brightness(.82); }
 /* Practice, separate supplementary exams, and portable progress */
 .vocabulary-tamil, .vocabulary-english { display: flex; min-width: 0; flex-direction: column; gap: 1px; }
 .vocabulary-tamil > span, .vocabulary-english > span { color: var(--faint); font-size: 6px; font-weight: 820; letter-spacing: .55px; text-transform: uppercase; }
-.vocabulary-tamil strong, .vocabulary-english strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vocabulary-tamil strong, .vocabulary-english strong { display: block; }
 .vocabulary-tamil strong { font-family: "Noto Sans Tamil", Inter, sans-serif; }
 .chapter-word-tamil, .chapter-word-english { display: flex; min-width: 0; flex-direction: column; gap: 1px; white-space: normal; }
 .chapter-word-tamil > span, .chapter-word-english > span { color: var(--faint); font-size: 6px; font-weight: 810; letter-spacing: .4px; text-transform: uppercase; }
-.chapter-word-tamil strong, .chapter-word-english strong { overflow: hidden; font-size: inherit; font-weight: inherit; text-overflow: ellipsis; white-space: nowrap; }
+.chapter-word-tamil strong, .chapter-word-english strong { font-size: inherit; font-weight: inherit; }
 .chapter-word-tamil strong { font-family: "Noto Sans Tamil", Inter, sans-serif; }
-.chapter-word-english small { overflow: hidden; color: var(--muted); font-size: 7px; text-overflow: ellipsis; white-space: nowrap; }
+.chapter-word-english small { color: var(--muted); font-size: 7px; }
 .revision-row-copy { display: flex; flex-direction: column; align-items: flex-start; }
 .revision-gloss-labels { display: flex; align-items: center; gap: 5px; color: var(--faint); font-size: 6px; font-weight: 740; letter-spacing: .35px; text-transform: uppercase; }
 .revision-gloss-labels i { font-style: normal; }

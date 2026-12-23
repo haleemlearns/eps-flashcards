@@ -1,0 +1,1057 @@
+{
+  "chapter": 43,
+  "slug": "chapter-43",
+  "title": "건축 시공",
+  "englishTitle": "Building Construction",
+  "description": "Learn vocabulary for tying rebar and assembling formwork, make inferences with -(으)ㄹ 텐데 and -(으)ㄹ걸요, and explore heavy machinery at construction sites.",
+  "heroImage": "/images/chapter-43/hero-building-construction.webp",
+  "categoryDescriptions": {
+    "Rebar Reinforcement": "Twelve pictured materials, tools, and actions for arranging rebar and pouring concrete on page 137.",
+    "Rebar Reinforcement Related Words": "Eleven useful words printed in the page 137 related-word strip.",
+    "Formwork Assembly": "Six pictured formwork terms plus the flat tie and wedge pin labeled in the page 140 photo.",
+    "Formwork Assembly Related Words": "Five useful words printed in the page 140 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "체결 상태를 점검해야 되니까 하루 이틀 정도는 기다려야 할걸요.",
+    "romanization": "Chegyeol sangtaereul jeomgeomhaeya doenikka haru iteul jeongdoneun gidaryeoya halgeollyo.",
+    "tamilMeaning": "இணைப்பின் நிலையைச் சரிபார்க்க வேண்டும் என்பதால் அநேகமாக ஒன்று அல்லது இரண்டு நாட்கள் காத்திருக்க வேண்டும்.",
+    "englishMeaning": "We have to check the fastening, so we will probably need to wait a day or two.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "inference-background-eul-tende",
+      "koreanPattern": "-(으)ㄹ 텐데",
+      "tamilTitle": "ஒரு நிலையை ஊகித்து, அதைப் பின்னணியாகச் சொல்லும் -(으)ㄹ 텐데",
+      "beginnerSummaryTamil": "முதல் பகுதியில் ‘இப்படி இருக்கும்’ என்று ஒரு சூழலை ஊகித்து, அந்த ஊகத்தைப் பின்னர் வரும் அறிவுரை, கேள்வி அல்லது பரிந்துரைக்கு பின்னணியாகக் காட்ட வினைச்சொல் அல்லது பெயரடையுடன் -(으)ㄹ 텐데 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள வேர்கள்",
+          "formula": "받침 O → -을 텐데 · 넣다 → 넣을 텐데",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேரில் இறுதி மெய் இருந்தால் -을 텐데 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ-இல் முடியும் வேர்கள்",
+          "formula": "받침 X, ㄹ → -ㄹ 텐데 · 치우다 → 치울 텐데 · 만들다 → 만들 텐데",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄹ 텐데 சேர்க்கவும்; ㄹ-இல் முடிந்தால் அந்த ㄹ-உடனேயே 텐데 வரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "내일은 타설 작업이 많을 텐데 미리 배근 상태를 확인해 봅시다.",
+          "romanization": "Naeireun taseol jageobi maneul tende miri baegeun sangtaereul hwaginhae bopsida.",
+          "tamilMeaning": "நாளை கான்கிரீட் ஊற்றும் வேலை அதிகமாக இருக்கும்; அதனால் கம்பி அமைப்பின் நிலையை முன்கூட்டியே சரிபார்ப்போம்.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "korean": "결속선을 두는 곳은 아미나 씨가 알 텐데 한번 물어보세요.",
+          "romanization": "Gyeolsokseoneul duneun goseun Amina ssiga al tende hanbeon mureoboseyo.",
+          "tamilMeaning": "கட்டுக் கம்பி வைக்கும் இடம் அமினாவுக்குத் தெரிந்திருக்கும்; ஒருமுறை கேட்டுப் பாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 138
+        },
+        {
+          "korean": "날씨가 추울 텐데 옷을 따뜻하게 입고 가세요.",
+          "romanization": "Nalssiga chuul tende oseul ttatteuthage ipgo gaseyo.",
+          "tamilMeaning": "வானிலை குளிராக இருக்கும்; வெதுவெதுப்பான உடை அணிந்து செல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 138
+        }
+      ],
+      "tipTamil": "எடுத்துக்காட்டில் உள்ள 춥다 → 추울 텐데 என்பதைக் கவனியுங்கள்: ㅂ ஒழுங்கற்ற சொற்களில் ㅂ மறைந்து 우 வரும்.",
+      "sourcePages": [
+        138
+      ]
+    },
+    {
+      "id": "conversational-guess-eulgeolyo",
+      "koreanPattern": "-(으)ㄹ걸요",
+      "tamilTitle": "பேச்சில் ஊகத்தைச் சொல்லும் -(으)ㄹ걸요",
+      "beginnerSummaryTamil": "ஒரு செயல் அல்லது சூழலைப் பற்றி ‘அநேகமாக இப்படி இருக்கும்’ என்று பேசுபவர் ஊகிக்கும்போது -(으)ㄹ걸요 பயன்படுத்தப்படுகிறது. இது பெரும்பாலும் பேச்சு வழக்கில் வரும்; வாக்கியத்தின் முடிவில் குரலை உயர்த்திச் சொல்ல வேண்டும்.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள வேர்கள்",
+          "formula": "받침 O → -을걸요 · 닦다 → 닦을걸요",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேரில் இறுதி மெய் இருந்தால் -을걸요 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ-இல் முடியும் வேர்கள்",
+          "formula": "받침 X, ㄹ → -ㄹ걸요 · 쓰다 → 쓸걸요 · 힘들다 → 힘들걸요",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄹ걸요 சேர்க்கவும்; ㄹ-இல் முடிந்தால் அந்த ㄹ-உடனேயே 걸요 வரும்."
+        },
+        {
+          "titleTamil": "요 இல்லாத -(으)ㄹ걸",
+          "formula": "-(으)ㄹ걸 · 출근하다 → 출근할걸",
+          "explanationTamil": "요 இல்லாமல் தனக்குத் தானே சொல்லும்போது, ஊகத்தைத் தவிர ‘அப்படிச் செய்திருக்கலாமே’ என்ற லேசான வருத்தத்தையும் குறிக்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "오늘 작업한 상품은 내일 오전에 출고할걸요.",
+          "romanization": "Oneul jageophan sangpumeun naeil ojeone chulgohalgeollyo.",
+          "tamilMeaning": "இன்று வேலை செய்த பொருட்களை அநேகமாக நாளை முற்பகலில் அனுப்புவார்கள்.",
+          "source": "textbook",
+          "sourcePage": 141
+        },
+        {
+          "korean": "방금 염색 작업이 끝나서 작업장이 더러울걸요.",
+          "romanization": "Banggeum yeomsaek jageobi kkeunnaseo jageopjangi deoreoulgeollyo.",
+          "tamilMeaning": "சாயமிடும் வேலை இப்போதுதான் முடிந்ததால் வேலை இடம் அநேகமாக அழுக்காக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 141
+        },
+        {
+          "korean": "가: 플랫타이하고 웨지핀 재고가 있을까요? · 나: 아마 남은 게 있을걸요. 창고에 가서 확인해 볼게요.",
+          "romanization": "Ga: Peullaettaihago wejipin jaegoga isseulkkayo? · Na: Ama nameun ge isseulgeollyo. Changgoe gaseo hwaginhae bolgeyo.",
+          "tamilMeaning": "அ: ஃபிளாட் டையும் வெட்ஜ் பின்னும் இருப்பில் இருக்குமா? · ஆ: அநேகமாக மீதம் இருக்கும். கிடங்குக்குச் சென்று சரிபார்க்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 141
+        },
+        {
+          "korean": "조금 더 일찍 출근할걸.",
+          "romanization": "Jogeum deo iljjik chulgeunhalgeol.",
+          "tamilMeaning": "இன்னும் கொஞ்சம் சீக்கிரம் வேலைக்கு வந்திருக்கலாமே.",
+          "source": "textbook",
+          "sourcePage": 141
+        }
+      ],
+      "tipTamil": "எழுத்தில் 걸요 என்று இருந்தாலும் பேச்சில் ㄱ வலிய ஒலியாக [ㄲ] ஒலிக்கும். இது உறுதியான தகவல் அல்ல, ஊகம் மட்டுமே; அதனால் 아마 (அநேகமாக) என்ற சொல்லுடன் அடிக்கடி வரும்.",
+      "sourcePages": [
+        141
+      ]
+    }
+  ],
+  "source": {
+    "file": "43.pdf (user-provided source)",
+    "pages": "Printed pages 136–145",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 136–145. The source-book sidecar preserves the opener and objectives, the page 137 rebar vocabulary and unanswered picture-sentence task, the page 140 formwork vocabulary and unanswered word-bank task, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the heavy-machinery article with all thirteen labeled machines, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ],
+    "limitations": [
+      "Tracks 238, 239, 240, 241, and 242 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture-sentence completion, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Rebar Reinforcement",
+    "Rebar Reinforcement Related Words",
+    "Formwork Assembly",
+    "Formwork Assembly Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch43-v001",
+      "chapter": 43,
+      "korean": "철근",
+      "romanization": "cheolgeun",
+      "tamilMeaning": "கட்டுமான இரும்புக் கம்பி.",
+      "englishMeaning": "rebar",
+      "sourceEnglish": "rebar",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공사장에 철근이 도착했어요.",
+        "romanization": "Gongsajange cheolgeuni dochakhaesseoyo.",
+        "tamilMeaning": "கட்டுமானத் தளத்திற்கு இரும்புக் கம்பிகள் வந்து சேர்ந்தன.",
+        "englishMeaning": "The rebar arrived at the construction site.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v002",
+      "chapter": 43,
+      "korean": "배근하다",
+      "romanization": "baegeunhada",
+      "tamilMeaning": "இரும்புக் கம்பி அமைத்தல்.",
+      "englishMeaning": "to arrange rebar",
+      "sourceEnglish": "to arrange rebar",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건물 바닥에 철근을 배근해요.",
+        "romanization": "Geonmul badage cheolgeuneul baegeunhaeyo.",
+        "tamilMeaning": "கட்டிடத்தின் தளத்தில் இரும்புக் கம்பிகளை வரிசையாக அமைக்கிறேன்.",
+        "englishMeaning": "I arrange the rebar on the building floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v003",
+      "chapter": 43,
+      "korean": "물",
+      "romanization": "mul",
+      "tamilMeaning": "தண்ணீர்.",
+      "englishMeaning": "water",
+      "sourceEnglish": "water",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시멘트에 물을 넣고 섞어요.",
+        "romanization": "Simenteue mureul neoko seokkeoyo.",
+        "tamilMeaning": "சிமெண்டில் தண்ணீர் சேர்த்துக் கலக்கிறேன்.",
+        "englishMeaning": "I add water to the cement and mix it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v004",
+      "chapter": 43,
+      "korean": "모래",
+      "romanization": "morae",
+      "tamilMeaning": "மணல்.",
+      "englishMeaning": "sand",
+      "sourceEnglish": "sand",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모래와 시멘트를 섞어요.",
+        "romanization": "Moraewa simenteureul seokkeoyo.",
+        "tamilMeaning": "மணலையும் சிமெண்டையும் கலக்கிறேன்.",
+        "englishMeaning": "I mix sand and cement.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v005",
+      "chapter": 43,
+      "korean": "결속선",
+      "romanization": "gyeolsokseon",
+      "tamilMeaning": "கட்டுக் கம்பி.",
+      "englishMeaning": "binding wire",
+      "sourceEnglish": "binding wire",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결속선으로 철근을 묶어요.",
+        "romanization": "Gyeolsokseoneuro cheolgeuneul mukkeoyo.",
+        "tamilMeaning": "கட்டுக் கம்பியால் இரும்புக் கம்பிகளைக் கட்டுகிறேன்.",
+        "englishMeaning": "I tie the rebar with binding wire.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v006",
+      "chapter": 43,
+      "korean": "결속하다",
+      "romanization": "gyeolsokhada",
+      "tamilMeaning": "கட்டுதல்; பிணைத்தல்.",
+      "englishMeaning": "to bind/tie",
+      "sourceEnglish": "to bind/tie",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "철근이 만나는 곳을 결속해요.",
+        "romanization": "Cheolgeuni mannaneun goseul gyeolsokhaeyo.",
+        "tamilMeaning": "இரும்புக் கம்பிகள் சந்திக்கும் இடத்தைக் கட்டுகிறேன்.",
+        "englishMeaning": "I tie the rebar where the bars meet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v007",
+      "chapter": 43,
+      "korean": "시멘트",
+      "romanization": "simenteu",
+      "tamilMeaning": "சிமெண்ட்.",
+      "englishMeaning": "cement",
+      "sourceEnglish": "cement",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시멘트를 창고로 옮겼어요.",
+        "romanization": "Simenteureul changgoro omgyeosseoyo.",
+        "tamilMeaning": "சிமெண்டைக் கிடங்குக்கு எடுத்துச் சென்று வைத்தேன்.",
+        "englishMeaning": "I moved the cement to the storage room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v008",
+      "chapter": 43,
+      "korean": "자갈",
+      "romanization": "jagal",
+      "tamilMeaning": "சரளைக்கல்; ஜல்லி.",
+      "englishMeaning": "gravel",
+      "sourceEnglish": "gravel",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "트럭에 자갈을 실어요.",
+        "romanization": "Teureoge jagareul sireoyo.",
+        "tamilMeaning": "லாரியில் ஜல்லியை ஏற்றுகிறேன்.",
+        "englishMeaning": "I load gravel onto the truck.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v009",
+      "chapter": 43,
+      "korean": "결속 핸들",
+      "romanization": "gyeolsok haendeul",
+      "tamilMeaning": "கம்பி கட்டும் கைக்கருவி.",
+      "englishMeaning": "rebar tying handle",
+      "sourceEnglish": "rebar tying handle",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결속 핸들로 결속선을 꽉 묶어요.",
+        "romanization": "Gyeolsok haendeullo gyeolsokseoneul kkwak mukkeoyo.",
+        "tamilMeaning": "கம்பி கட்டும் கைக்கருவியால் கட்டுக் கம்பியை இறுக்கமாகக் கட்டுகிறேன்.",
+        "englishMeaning": "I tie the binding wire tightly with a rebar tying handle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v010",
+      "chapter": 43,
+      "korean": "콘크리트",
+      "romanization": "konkeuriteu",
+      "tamilMeaning": "கான்கிரீட்.",
+      "englishMeaning": "concrete",
+      "sourceEnglish": "concrete",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "콘크리트가 아직 굳지 않았어요.",
+        "romanization": "Konkeuriteuga ajik gutji anasseoyo.",
+        "tamilMeaning": "கான்கிரீட் இன்னும் இறுகவில்லை.",
+        "englishMeaning": "The concrete has not hardened yet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v011",
+      "chapter": 43,
+      "korean": "콘크리트 믹서 트럭",
+      "romanization": "konkeuriteu mikseo teureok",
+      "tamilMeaning": "கான்கிரீட் கலவை லாரி.",
+      "englishMeaning": "concrete mixer truck",
+      "sourceEnglish": "concrete mixer truck",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "콘크리트 믹서 트럭이 공사장으로 와요.",
+        "romanization": "Konkeuriteu mikseo teureogi gongsajangeuro wayo.",
+        "tamilMeaning": "கான்கிரீட் கலவை லாரி கட்டுமானத் தளத்திற்கு வருகிறது.",
+        "englishMeaning": "The concrete mixer truck is coming to the construction site.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v012",
+      "chapter": 43,
+      "korean": "타설하다",
+      "romanization": "taseolhada",
+      "tamilMeaning": "கான்கிரீட் ஊற்றுதல்.",
+      "englishMeaning": "to pour concrete",
+      "sourceEnglish": "to pour concrete",
+      "category": "Rebar Reinforcement",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 콘크리트를 타설해요.",
+        "romanization": "Naeil konkeuriteureul taseolhaeyo.",
+        "tamilMeaning": "நாளை கான்கிரீட் ஊற்றுகிறோம்.",
+        "englishMeaning": "We pour the concrete tomorrow.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v013",
+      "chapter": 43,
+      "korean": "필요하다",
+      "romanization": "piryohada",
+      "tamilMeaning": "தேவைப்படுதல்.",
+      "englishMeaning": "to be necessary",
+      "sourceEnglish": "to be necessary",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결속선이 더 필요해요.",
+        "romanization": "Gyeolsokseoni deo piryohaeyo.",
+        "tamilMeaning": "இன்னும் கட்டுக் கம்பி தேவை.",
+        "englishMeaning": "We need more binding wire.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v014",
+      "chapter": 43,
+      "korean": "완료하다",
+      "romanization": "wallyohada",
+      "tamilMeaning": "நிறைவு செய்தல்; முடித்தல்.",
+      "englishMeaning": "to complete",
+      "sourceEnglish": "to complete",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘 배근 작업을 완료했어요.",
+        "romanization": "Oneul baegeun jageobeul wallyohaesseoyo.",
+        "tamilMeaning": "இன்று கம்பி அமைக்கும் வேலையை முடித்தோம்.",
+        "englishMeaning": "We completed the rebar arrangement work today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v015",
+      "chapter": 43,
+      "korean": "가져가다",
+      "romanization": "gajyeogada",
+      "tamilMeaning": "எடுத்துச் செல்லுதல்.",
+      "englishMeaning": "to take",
+      "sourceEnglish": "to take",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에 갈 때 손전등을 가져가세요.",
+        "romanization": "Changgoe gal ttae sonjeondeungeul gajyeogaseyo.",
+        "tamilMeaning": "கிடங்குக்குச் செல்லும்போது டார்ச் விளக்கை எடுத்துச் செல்லுங்கள்.",
+        "englishMeaning": "Take a flashlight when you go to the storage room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v016",
+      "chapter": 43,
+      "korean": "손전등",
+      "romanization": "sonjeondeung",
+      "tamilMeaning": "கைவிளக்கு; டார்ச் விளக்கு.",
+      "englishMeaning": "flashlight",
+      "sourceEnglish": "flashlight",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고가 어두워서 손전등을 켰어요.",
+        "romanization": "Changgoga eoduwoseo sonjeondeungeul kyeosseoyo.",
+        "tamilMeaning": "கிடங்கு இருட்டாக இருந்ததால் டார்ச் விளக்கைப் போட்டேன்.",
+        "englishMeaning": "The storage room was dark, so I turned on a flashlight.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v017",
+      "chapter": 43,
+      "korean": "움직이다",
+      "romanization": "umjigida",
+      "tamilMeaning": "அசைதல்; நகர்தல்.",
+      "englishMeaning": "to move",
+      "sourceEnglish": "to move",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "꽉 묶으면 철근이 움직이지 않아요.",
+        "romanization": "Kkwak mukkeumyeon cheolgeuni umjigiji anayo.",
+        "tamilMeaning": "இறுக்கமாகக் கட்டினால் இரும்புக் கம்பி அசையாது.",
+        "englishMeaning": "If you tie it tightly, the rebar does not move.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v018",
+      "chapter": 43,
+      "korean": "교차점",
+      "romanization": "gyochajeom",
+      "tamilMeaning": "சந்திக்கும் இடம்.",
+      "englishMeaning": "intersection",
+      "sourceEnglish": "intersection",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "철근의 교차점을 확인해요.",
+        "romanization": "Cheolgeunui gyochajeomeul hwaginhaeyo.",
+        "tamilMeaning": "இரும்புக் கம்பிகள் சந்திக்கும் இடத்தைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the intersections of the rebar.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v019",
+      "chapter": 43,
+      "korean": "꽉",
+      "romanization": "kkwak",
+      "tamilMeaning": "இறுக்கமாக.",
+      "englishMeaning": "tightly",
+      "sourceEnglish": "tightly",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "결속선을 꽉 묶어 주세요.",
+        "romanization": "Gyeolsokseoneul kkwak mukkeo juseyo.",
+        "tamilMeaning": "கட்டுக் கம்பியை இறுக்கமாகக் கட்டுங்கள்.",
+        "englishMeaning": "Please tie the binding wire tightly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v020",
+      "chapter": 43,
+      "korean": "부탁하다",
+      "romanization": "butakhada",
+      "tamilMeaning": "கேட்டுக்கொள்ளுதல்.",
+      "englishMeaning": "to request",
+      "sourceEnglish": "to request",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료에게 도움을 부탁했어요.",
+        "romanization": "Dongnyoege doumeul butakhaesseoyo.",
+        "tamilMeaning": "சக ஊழியரிடம் உதவி கேட்டேன்.",
+        "englishMeaning": "I asked my coworker for help.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v021",
+      "chapter": 43,
+      "korean": "복잡하다",
+      "romanization": "bokjaphada",
+      "tamilMeaning": "நெரிசல்; சிக்கலாக இருத்தல்.",
+      "englishMeaning": "to be messy/complicated",
+      "sourceEnglish": "to be messy/complicated",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고가 복잡해서 정리해야 돼요.",
+        "romanization": "Changgoga bokjaphaeseo jeongnihaeya dwaeyo.",
+        "tamilMeaning": "கிடங்கு ஒழுங்கின்றி இருப்பதால் அதை ஒழுங்குபடுத்த வேண்டும்.",
+        "englishMeaning": "The storage room is cluttered, so we need to organize it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v022",
+      "chapter": 43,
+      "korean": "다녀오다",
+      "romanization": "danyeooda",
+      "tamilMeaning": "போய்விட்டு வருதல்.",
+      "englishMeaning": "to go and come back",
+      "sourceEnglish": "to go and come back",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잠깐 사무실에 다녀올게요.",
+        "romanization": "Jamkkan samusire danyeoolgeyo.",
+        "tamilMeaning": "சற்று நேரம் அலுவலகத்திற்குப் போய்விட்டு வருகிறேன்.",
+        "englishMeaning": "I'll go to the office for a moment and come back.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v023",
+      "chapter": 43,
+      "korean": "충분히",
+      "romanization": "chungbunhi",
+      "tamilMeaning": "போதுமான அளவு.",
+      "englishMeaning": "sufficiently",
+      "sourceEnglish": "sufficiently",
+      "category": "Rebar Reinforcement Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 전에 물을 충분히 마셔요.",
+        "romanization": "Jageop jeone mureul chungbunhi masyeoyo.",
+        "tamilMeaning": "வேலைக்கு முன் போதுமான அளவு தண்ணீர் குடிக்கிறேன்.",
+        "englishMeaning": "I drink enough water before work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "rebar-reinforcement-related-words"
+      ],
+      "sourcePage": 137
+    },
+    {
+      "id": "ch43-v024",
+      "chapter": 43,
+      "korean": "건물을 짓다",
+      "romanization": "geonmureul jitda",
+      "tamilMeaning": "கட்டிடம் கட்டுதல்.",
+      "englishMeaning": "to build a building",
+      "sourceEnglish": "to build a building",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사 옆에 새 건물을 지어요.",
+        "romanization": "Hoesa yeope sae geonmureul jieoyo.",
+        "tamilMeaning": "நிறுவனத்திற்கு அருகில் புதிய கட்டிடம் கட்டுகிறார்கள்.",
+        "englishMeaning": "They are building a new building next to the company.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v025",
+      "chapter": 43,
+      "korean": "공사장",
+      "romanization": "gongsajang",
+      "tamilMeaning": "கட்டுமானத் தளம்.",
+      "englishMeaning": "construction site",
+      "sourceEnglish": "construction site",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공사장에서는 안전모를 써야 돼요.",
+        "romanization": "Gongsajangeseoneun anjeonmoreul sseoya dwaeyo.",
+        "tamilMeaning": "கட்டுமானத் தளத்தில் பாதுகாப்புத் தலைக்கவசம் அணிய வேண்டும்.",
+        "englishMeaning": "You must wear a hard hat at a construction site.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v026",
+      "chapter": 43,
+      "korean": "거푸집",
+      "romanization": "geopujip",
+      "tamilMeaning": "அச்சுச் சட்டம்; ஷட்டரிங்.",
+      "englishMeaning": "formwork",
+      "sourceEnglish": "formwork",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "거푸집 상태를 확인해요.",
+        "romanization": "Geopujip sangtaereul hwaginhaeyo.",
+        "tamilMeaning": "அச்சுச் சட்டத்தின் நிலையைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the condition of the formwork.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v027",
+      "chapter": 43,
+      "korean": "거푸집을 설치하다",
+      "romanization": "geopujibeul seolchihada",
+      "tamilMeaning": "அச்சுச் சட்டம் பொருத்துதல்.",
+      "englishMeaning": "to assemble formwork",
+      "sourceEnglish": "to assemble formwork",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료와 같이 거푸집을 설치해요.",
+        "romanization": "Dongnyowa gachi geopujibeul seolchihaeyo.",
+        "tamilMeaning": "சக ஊழியருடன் சேர்ந்து அச்சுச் சட்டத்தைப் பொருத்துகிறேன்.",
+        "englishMeaning": "I assemble the formwork together with a coworker.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v028",
+      "chapter": 43,
+      "korean": "체결하다",
+      "romanization": "chegyeolhada",
+      "tamilMeaning": "இறுக்கிப் பொருத்துதல்.",
+      "englishMeaning": "to bind/fasten",
+      "sourceEnglish": "to bind/fasten",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "거푸집을 단단하게 체결해 주세요.",
+        "romanization": "Geopujibeul dandanhage chegyeolhae juseyo.",
+        "tamilMeaning": "அச்சுச் சட்டத்தை உறுதியாக இறுக்கிப் பொருத்துங்கள்.",
+        "englishMeaning": "Please fasten the formwork firmly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v029",
+      "chapter": 43,
+      "korean": "하중을 받다",
+      "romanization": "hajungeul batda",
+      "tamilMeaning": "பாரத்தைத் தாங்குதல்.",
+      "englishMeaning": "to bear a load",
+      "sourceEnglish": "to get under pressure",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 기둥은 하중을 많이 받아요.",
+        "romanization": "I gidungeun hajungeul mani badayo.",
+        "tamilMeaning": "இந்தத் தூண் அதிகப் பாரத்தைத் தாங்குகிறது.",
+        "englishMeaning": "This column bears a heavy load.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v030",
+      "chapter": 43,
+      "korean": "플랫 타이",
+      "romanization": "peullaet tai",
+      "tamilMeaning": "ஃபிளாட் டை (இணைப்பி).",
+      "englishMeaning": "flat tie",
+      "sourceEnglish": "flat tie",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "플랫 타이가 몇 개 필요해요?",
+        "romanization": "Peullaet taiga myeot gae piryohaeyo?",
+        "tamilMeaning": "எத்தனை ஃபிளாட் டை தேவை?",
+        "englishMeaning": "How many flat ties do we need?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v031",
+      "chapter": 43,
+      "korean": "웨지 핀",
+      "romanization": "weji pin",
+      "tamilMeaning": "வெட்ஜ் பின்; ஆப்புப் பின்.",
+      "englishMeaning": "wedge pin",
+      "sourceEnglish": "wedge pin",
+      "category": "Formwork Assembly",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에서 웨지 핀을 가져왔어요.",
+        "romanization": "Changgoeseo weji pineul gajyeowasseoyo.",
+        "tamilMeaning": "கிடங்கிலிருந்து வெட்ஜ் பின்களைக் கொண்டு வந்தேன்.",
+        "englishMeaning": "I brought the wedge pins from the storage room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v032",
+      "chapter": 43,
+      "korean": "기둥",
+      "romanization": "gidung",
+      "tamilMeaning": "தூண்.",
+      "englishMeaning": "column",
+      "sourceEnglish": "column",
+      "category": "Formwork Assembly Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여기에 기둥을 세울 거예요.",
+        "romanization": "Yeogie gidungeul seul geoyeyo.",
+        "tamilMeaning": "இங்கே தூண் எழுப்பப் போகிறோம்.",
+        "englishMeaning": "We are going to put up a column here.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly-related-words"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v033",
+      "chapter": 43,
+      "korean": "사라지다",
+      "romanization": "sarajida",
+      "tamilMeaning": "மறைதல்; காணாமல் போதல்.",
+      "englishMeaning": "to disappear",
+      "sourceEnglish": "to disappear",
+      "category": "Formwork Assembly Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에 있던 손전등이 사라졌어요.",
+        "romanization": "Changgoe itdeon sonjeondeungi sarajyeosseoyo.",
+        "tamilMeaning": "கிடங்கில் இருந்த டார்ச் விளக்கு காணாமல் போய்விட்டது.",
+        "englishMeaning": "The flashlight that was in the storage room has disappeared.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly-related-words"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v034",
+      "chapter": 43,
+      "korean": "철거하다",
+      "romanization": "cheolgeohada",
+      "tamilMeaning": "இடித்து அகற்றுதல்; நீக்குதல்.",
+      "englishMeaning": "to remove",
+      "sourceEnglish": "to remove",
+      "category": "Formwork Assembly Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오래된 건물을 철거해요.",
+        "romanization": "Oraedoen geonmureul cheolgeohaeyo.",
+        "tamilMeaning": "பழைய கட்டிடத்தை இடித்து அகற்றுகிறார்கள்.",
+        "englishMeaning": "They are removing the old building.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly-related-words"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v035",
+      "chapter": 43,
+      "korean": "마주",
+      "romanization": "maju",
+      "tamilMeaning": "எதிரெதிராக; நேருக்கு நேர்.",
+      "englishMeaning": "face to face",
+      "sourceEnglish": "face to face",
+      "category": "Formwork Assembly Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 사람이 마주 보고 있어요.",
+        "romanization": "Du sarami maju bogo isseoyo.",
+        "tamilMeaning": "இருவரும் நேருக்கு நேர் பார்த்துக்கொண்டிருக்கிறார்கள்.",
+        "englishMeaning": "Two people are facing each other.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly-related-words"
+      ],
+      "sourcePage": 140
+    },
+    {
+      "id": "ch43-v036",
+      "chapter": 43,
+      "korean": "양",
+      "romanization": "yang",
+      "tamilMeaning": "இரு (பக்கங்கள் போன்றவை).",
+      "englishMeaning": "both; bi- (two sides)",
+      "sourceEnglish": "bi-",
+      "category": "Formwork Assembly Related Words",
+      "image": "/images/chapter-43/vocabulary/items/ch43-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "거푸집의 양 옆을 잘 확인하세요.",
+        "romanization": "Geopujibui yang yeopeul jal hwaginhaseyo.",
+        "tamilMeaning": "அச்சுச் சட்டத்தின் இரு பக்கங்களையும் நன்றாகச் சரிபாருங்கள்.",
+        "englishMeaning": "Check both sides of the formwork carefully.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-43",
+        "formwork-assembly-related-words"
+      ],
+      "sourcePage": 140
+    }
+  ]
+}

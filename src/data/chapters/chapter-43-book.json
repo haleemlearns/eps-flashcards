@@ -1,0 +1,2217 @@
+{
+  "chapter": 43,
+  "sourceFile": "43.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-23",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 136–145. The sidecar preserves the opener and objectives, all 36 vocabulary entries from pages 137 and 140, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the heavy-machinery article with all thirteen labeled machines, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 238–242 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 238, 239, 240, 241, and 242 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. Picture-sentence completion, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 136,
+      "title": {
+        "korean": "건축 시공",
+        "sourceEnglish": "Building Construction",
+        "learnerTamil": "கட்டிடக் கட்டுமானம்"
+      },
+      "image": "/images/chapter-43/source-pages/page-136.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "건축 시공",
+            "sourceEnglish": "Building Construction",
+            "learnerTamil": "கட்டிடக் கட்டுமானம்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 136,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/hero-building-construction.webp",
+            "alt": "Printed page 136 Chapter 43 opener showing two workers in hard hats at a construction site with a tower crane and red column formwork, plus two speech bubbles about pouring concrete.",
+            "width": 1655,
+            "height": 1570
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -(으)ㄹ 텐데 · -(으)ㄹ걸요",
+              "learnerEnglish": "Grammar: -(으)ㄹ 텐데 · -(으)ㄹ걸요"
+            },
+            {
+              "korean": "철근 결속 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Rebar Reinforcement",
+              "learnerTamil": "இரும்புக் கம்பி கட்டுதல் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "거푸집 설치 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Formwork Assembly",
+              "learnerTamil": "அச்சுச் சட்டம் பொருத்துதல் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 건설 현장의 중장비",
+              "sourceEnglish": "Culture & Information: Heavy Machinery at Construction Sites",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: கட்டுமானத் தளத்தின் கனரக இயந்திரங்கள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "거푸집을 설치하고 나면 바로 콘크리트를 타설해요?",
+              "learnerEnglish": "Do we pour the concrete right after we assemble the formwork?",
+              "learnerTamil": "அச்சுச் சட்டத்தைப் பொருத்தியவுடன் உடனே கான்கிரீட் ஊற்றுகிறோமா?"
+            },
+            {
+              "korean": "체결 상태를 점검해야 되니까 하루 이틀 정도는 기다려야 할걸요.",
+              "learnerEnglish": "We have to check the fastening, so we will probably need to wait a day or two.",
+              "learnerTamil": "இணைப்பின் நிலையைச் சரிபார்க்க வேண்டும் என்பதால் அநேகமாக ஒன்று அல்லது இரண்டு நாட்கள் காத்திருக்க வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 136,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "철근을 결속하는 방법과 이유에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about the methods and reasons for binding rebar.",
+              "learnerTamil": "இரும்புக் கம்பிகளைக் கட்டும் முறையையும் காரணத்தையும் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "거푸집 설치 방법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about how to assemble formwork.",
+              "learnerTamil": "அச்சுச் சட்டத்தைப் பொருத்தும் முறையைப் பற்றி கேட்டு பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 137,
+      "title": {
+        "korean": "어휘 1 · 철근 결속",
+        "sourceEnglish": "VOCABULARY 1 · Rebar Reinforcement",
+        "learnerTamil": "சொற்கள் 1 · இரும்புக் கம்பி கட்டுதல்"
+      },
+      "image": "/images/chapter-43/source-pages/page-137.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "rebar-reinforcement-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "철근 결속 관련 어휘",
+            "sourceEnglish": "Rebar Reinforcement",
+            "learnerTamil": "இரும்புக் கம்பி கட்டுதல் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 137,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/vocabulary/rebar-reinforcement.webp",
+            "alt": "Printed page 137 twelve pictured terms for rebar, binding tools, concrete ingredients, and pouring concrete.",
+            "width": 1340,
+            "height": 1265
+          },
+          "vocabularyIds": [
+            "ch43-v001",
+            "ch43-v002",
+            "ch43-v003",
+            "ch43-v004",
+            "ch43-v005",
+            "ch43-v006",
+            "ch43-v007",
+            "ch43-v008",
+            "ch43-v009",
+            "ch43-v010",
+            "ch43-v011",
+            "ch43-v012"
+          ]
+        },
+        {
+          "id": "rebar-reinforcement-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 137,
+            "verification": "verified",
+            "note": "The blue strip below the page 137 vocabulary contains eleven related words."
+          },
+          "vocabularyIds": [
+            "ch43-v013",
+            "ch43-v014",
+            "ch43-v015",
+            "ch43-v016",
+            "ch43-v017",
+            "ch43-v018",
+            "ch43-v019",
+            "ch43-v020",
+            "ch43-v021",
+            "ch43-v022",
+            "ch43-v023"
+          ]
+        },
+        {
+          "id": "rebar-picture-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 문장을 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the sentences.",
+            "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 137,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/rebar-picture-sentences.webp",
+            "alt": "Printed page 137 four pictures beside four unanswered sentence-completion prompts about construction materials.",
+            "width": 1340,
+            "height": 805
+          },
+          "activities": [
+            {
+              "id": "rebar-picture-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 문장을 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the sentences.",
+                "learnerTamil": "படங்களைப் பார்த்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "rebar-picture-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 결속 작업을 하려면 ____________________을/를 충분히 준비해야 돼요.",
+                    "learnerEnglish": "(1) To do the tying work, you need to prepare enough ____________________.",
+                    "learnerTamil": "(1) கட்டும் வேலையைச் செய்ய ____________________ போதுமான அளவு தயாரிக்க வேண்டும்."
+                  }
+                },
+                {
+                  "id": "rebar-picture-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 건물 바닥에 ____________________을/를 모두 배근했어요.",
+                    "learnerEnglish": "(2) I arranged all the ____________________ on the building floor.",
+                    "learnerTamil": "(2) கட்டிடத்தின் தளத்தில் ____________________ முழுவதையும் வரிசையாக அமைத்தேன்."
+                  }
+                },
+                {
+                  "id": "rebar-picture-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 배근이 끝났는데 ____________________은/는 언제 타설해요?",
+                    "learnerEnglish": "(3) The rebar arrangement is finished; when do we pour the ____________________?",
+                    "learnerTamil": "(3) கம்பி அமைக்கும் வேலை முடிந்தது; ____________________ எப்போது ஊற்றுகிறோம்?"
+                  }
+                },
+                {
+                  "id": "rebar-picture-sentence-4",
+                  "prompt": {
+                    "korean": "(4) ____________________와/과 자갈, 물, 모래를 섞어서 콘크리트를 만들어요.",
+                    "learnerEnglish": "(4) We make concrete by mixing ____________________ with gravel, water, and sand.",
+                    "learnerTamil": "(4) ____________________ உடன் ஜல்லி, தண்ணீர், மணல் ஆகியவற்றைக் கலந்து கான்கிரீட் தயாரிக்கிறோம்."
+                  }
+                }
+              ],
+              "note": "The four picture-based blanks remain unanswered; no word is assigned to a prompt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 138,
+      "title": {
+        "korean": "문법 1 · -(으)ㄹ 텐데",
+        "sourceEnglish": "GRAMMAR 1 · -(으)ㄹ 텐데",
+        "learnerTamil": "இலக்கணம் 1 · -(으)ㄹ 텐데"
+      },
+      "image": "/images/chapter-43/source-pages/page-138.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eul-tende-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ 텐데",
+            "learnerEnglish": "Grammar: -(으)ㄹ 텐데",
+            "learnerTamil": "ஒரு நிலையை ஊகித்து, அதைப் பின்னணியாகச் சொல்லும் -(으)ㄹ 텐데"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 138,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/grammar/eul-tende-pattern.webp",
+            "alt": "Printed page 138 explanation and conjugation table for -(으)ㄹ 텐데, with three examples about concrete work, binding wire, and cold weather.",
+            "width": 1340,
+            "height": 725
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ 텐데’는 동사, 형용사에 붙어 앞 절에서 말하는 상황일 것으로 미루어 짐작하면서 그 짐작이 뒤 내용의 배경이 됨을 나타낸다.",
+              "sourceEnglish": "‘-(으)ㄹ 텐데’ is used to infer a situation in the first clause that then provides background for the following clause.",
+              "learnerTamil": "‘-(으)ㄹ 텐데’ வினைச்சொல் அல்லது பெயரடையுடன் சேர்ந்து, முதல் பகுதியில் சொல்லும் சூழல் அப்படித்தான் இருக்கும் என்று ஊகித்து, அந்த ஊகம் பின்வரும் பகுதிக்குப் பின்னணியாக அமைவதைக் காட்டுகிறது."
+            },
+            {
+              "korean": "받침이 있으면 -을 텐데, 받침이 없거나 ㄹ 받침이면 -ㄹ 텐데를 사용한다.",
+              "learnerEnglish": "Use -을 텐데 after a stem ending in a consonant; use -ㄹ 텐데 after a vowel or ㄹ-ending stem.",
+              "learnerTamil": "வேரில் இறுதி மெய் இருந்தால் -을 텐데, உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ 텐데 பயன்படுத்தவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "내일은 타설 작업이 많을 텐데 미리 배근 상태를 확인해 봅시다.",
+              "learnerEnglish": "There will probably be a lot of concrete pouring tomorrow, so let’s check the rebar arrangement in advance.",
+              "learnerTamil": "நாளை கான்கிரீட் ஊற்றும் வேலை அதிகமாக இருக்கும்; அதனால் கம்பி அமைப்பின் நிலையை முன்கூட்டியே சரிபார்ப்போம்."
+            },
+            {
+              "korean": "결속선을 두는 곳은 아미나 씨가 알 텐데 한번 물어보세요.",
+              "learnerEnglish": "Amina probably knows where the binding wire is kept, so try asking her.",
+              "learnerTamil": "கட்டுக் கம்பி வைக்கும் இடம் அமினாவுக்குத் தெரிந்திருக்கும்; ஒருமுறை கேட்டுப் பாருங்கள்."
+            },
+            {
+              "korean": "날씨가 추울 텐데 옷을 따뜻하게 입고 가세요.",
+              "learnerEnglish": "The weather will probably be cold, so dress warmly when you go.",
+              "learnerTamil": "வானிலை குளிராக இருக்கும்; வெதுவெதுப்பான உடை அணிந்து செல்லுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "eul-tende-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences as shown in the examples.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 138,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/eul-tende-sentences.webp",
+            "alt": "Printed page 138 completed example and four unanswered sentence-completion prompts using -(으)ㄹ 텐데.",
+            "width": 1340,
+            "height": 475
+          },
+          "examples": [
+            {
+              "korean": "배가 고프다, 식사하다 → 아침을 안 먹어서 배가 고플 텐데 식사하세요.",
+              "learnerEnglish": "be hungry, have a meal → You didn’t eat breakfast, so you must be hungry; please have a meal.",
+              "learnerTamil": "பசியாக இருத்தல், உணவு உண்ணுதல் → காலை உணவு சாப்பிடாததால் பசியாக இருக்கும்; உணவு உண்ணுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eul-tende-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the examples.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "eul-tende-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 냄새가 심하다, 꼭 작업장을 환기시키다\n→ 도장 작업 후에는 ____________________.",
+                    "learnerEnglish": "(1) the smell is strong, be sure to ventilate the workplace\n→ After painting work, ____________________.",
+                    "learnerTamil": "(1) வாசனை கடுமையாக இருத்தல், வேலை இடத்தைக் கட்டாயம் காற்றோட்டமாக்குதல்\n→ பூச்சு வேலைக்குப் பிறகு ____________________."
+                  }
+                },
+                {
+                  "id": "eul-tende-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 힘들다, 일찍 퇴근해서 쉬다\n→ 오늘 작업을 많이 해서 ____________________.",
+                    "learnerEnglish": "(2) be tired, leave work early and rest\n→ You worked a lot today, so ____________________.",
+                    "learnerTamil": "(2) களைப்பாக இருத்தல், சீக்கிரம் வேலை முடித்து ஓய்வெடுத்தல்\n→ இன்று அதிகம் வேலை செய்ததால் ____________________."
+                  }
+                },
+                {
+                  "id": "eul-tende-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 어둡다, 손전등을 가져가다\n→ 창고가 ____________________.",
+                    "learnerEnglish": "(3) be dark, take a flashlight\n→ The storage room ____________________.",
+                    "learnerTamil": "(3) இருட்டாக இருத்தல், டார்ச் விளக்கை எடுத்துச் செல்லுதல்\n→ கிடங்கு ____________________."
+                  }
+                },
+                {
+                  "id": "eul-tende-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 철근 결속 작업을 하다, 결속선을 충분히 가져가다\n→ 오후에 ____________________.",
+                    "learnerEnglish": "(4) do rebar tying work, take enough binding wire\n→ In the afternoon, ____________________.",
+                    "learnerTamil": "(4) இரும்புக் கம்பி கட்டும் வேலையைச் செய்தல், கட்டுக் கம்பியைப் போதுமான அளவு எடுத்துச் செல்லுதல்\n→ பிற்பகலில் ____________________."
+                  }
+                }
+              ],
+              "note": "The printed example is complete; all four sentence prompts remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "eul-tende-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 138,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/eul-tende-conversations.webp",
+            "alt": "Printed page 138 five-item word bank, one completed example, and four unanswered conversations using -(으)ㄹ 텐데.",
+            "width": 1340,
+            "height": 880
+          },
+          "examples": [
+            {
+              "korean": "가: 내일 콘크리트를 타설할 텐데 준비를 잘해 주세요.\n나: 네, 철근 결속 상태를 한 번 더 점검하겠습니다.",
+              "learnerEnglish": "A: We will be pouring concrete tomorrow, so please prepare well.\nB: Yes, I will check the rebar ties one more time.",
+              "learnerTamil": "அ: நாளை கான்கிரீட் ஊற்றுவோம்; அதனால் நன்றாகத் தயார் செய்யுங்கள்.\nஆ: சரி, கம்பிக் கட்டுகளின் நிலையை இன்னொரு முறை சரிபார்க்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eul-tende-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options as shown in the example.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "있다",
+                  "learnerEnglish": "to exist; to have",
+                  "learnerTamil": "இருத்தல்"
+                },
+                {
+                  "korean": "춥다",
+                  "learnerEnglish": "to be cold",
+                  "learnerTamil": "குளிராக இருத்தல்"
+                },
+                {
+                  "korean": "비가 오다",
+                  "learnerEnglish": "to rain",
+                  "learnerTamil": "மழை பெய்தல்"
+                },
+                {
+                  "korean": "실어야 하다",
+                  "learnerEnglish": "to have to load",
+                  "learnerTamil": "ஏற்ற வேண்டியிருத்தல்"
+                },
+                {
+                  "korean": "콘크리트를 타설하다",
+                  "learnerEnglish": "to pour concrete",
+                  "learnerTamil": "கான்கிரீட் ஊற்றுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "eul-tende-conversation-1",
+                  "prompt": {
+                    "korean": "(1) 가: 결속선이 더 필요할 것 같은데 재고가 있어요?\n나: 창고에 결속선이 ____________________ 제가 확인해 보겠습니다.",
+                    "learnerEnglish": "(1) A: I think we need more binding wire. Is there any in stock?\nB: ____________________ binding wire in the storage room; I will check.",
+                    "learnerTamil": "(1) அ: இன்னும் கட்டுக் கம்பி தேவைப்படும் போலிருக்கிறது; இருப்பில் இருக்கிறதா?\nஆ: கிடங்கில் கட்டுக் கம்பி ____________________; நான் சரிபார்க்கிறேன்."
+                  }
+                },
+                {
+                  "id": "eul-tende-conversation-2",
+                  "prompt": {
+                    "korean": "(2) 가: 마두 씨, 냉동 창고에 들어가면 ____________________ 옷을 따뜻하게 입으세요.\n나: 네, 그럼 옷을 갈아입고 올게요.",
+                    "learnerEnglish": "(2) A: Madhu, when you go into the freezer storage, ____________________, so dress warmly.\nB: Okay, then I’ll change my clothes and come back.",
+                    "learnerTamil": "(2) அ: மாது, குளிர்பதனக் கிடங்குக்குள் சென்றால் ____________________; வெதுவெதுப்பான உடை அணியுங்கள்.\nஆ: சரி, அப்படியானால் உடை மாற்றிக்கொண்டு வருகிறேன்."
+                  }
+                },
+                {
+                  "id": "eul-tende-conversation-3",
+                  "prompt": {
+                    "korean": "(3) 가: 저녁에 ____________________ 시멘트를 옮겨야 하지 않을까요?\n나: 그래요? 그럼 제가 시멘트를 창고로 옮기고 퇴근하겠습니다.",
+                    "learnerEnglish": "(3) A: ____________________ in the evening; shouldn’t we move the cement?\nB: Really? Then I’ll move the cement to the storage room before I leave work.",
+                    "learnerTamil": "(3) அ: மாலையில் ____________________; சிமெண்டை நகர்த்த வேண்டாமா?\nஆ: அப்படியா? அப்படியானால் சிமெண்டைக் கிடங்குக்கு நகர்த்திவிட்டு வேலை முடித்துச் செல்கிறேன்."
+                  }
+                },
+                {
+                  "id": "eul-tende-conversation-4",
+                  "prompt": {
+                    "korean": "(4) 가: 지금 차에 철근을 ____________________ 누가 좀 도와줄 수 있어요?\n나: 제가 방금 작업이 끝나 쉬고 있는데 도와드릴게요.",
+                    "learnerEnglish": "(4) A: ____________________ the rebar onto the truck now. Can someone help?\nB: I just finished my work and am resting, so I’ll help you.",
+                    "learnerTamil": "(4) அ: இப்போது வண்டியில் இரும்புக் கம்பிகளை ____________________; யாராவது உதவ முடியுமா?\nஆ: என் வேலை இப்போதுதான் முடிந்து ஓய்வெடுக்கிறேன்; நான் உதவுகிறேன்."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the word bank and four conversation blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 139,
+      "title": {
+        "korean": "대화 1 · 철근 결속",
+        "sourceEnglish": "CONVERSATION 1 · Rebar Reinforcement",
+        "learnerTamil": "உரையாடல் 1 · இரும்புக் கம்பி கட்டுதல்"
+      },
+      "image": "/images/chapter-43/source-pages/page-139.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "rebar-tying-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 139,
+            "verification": "verified",
+            "note": "Printed audio track 238; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/conversation/rebar-tying-dialogue.webp",
+            "alt": "Printed page 139 conversation between a foreman and Yusuf about tying rebar intersections tightly and fetching the tying tools.",
+            "width": 1345,
+            "height": 875
+          },
+          "audio": {
+            "track": 238,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "유수프 씨, 지금부터 철근을 결속해야 되는데 결속하는 방법은 알고 있죠?",
+                  "sourceEnglish": "Yusuf, we will need to tie the rebar now. You know how to do it, right?",
+                  "learnerTamil": "யூசுஃப், இப்போதிலிருந்து இரும்புக் கம்பிகளைக் கட்ட வேண்டும்; கட்டும் முறை தெரியும் அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "네, 지난번에 해 봤습니다. 가로 철근과 세로 철근이 만나는 교차점에 결속선을 묶으면 되죠?",
+                  "sourceEnglish": "Yes, I’ve done it before. I just need to tie the binding wire at the intersections of the horizontal and vertical rebar, right?",
+                  "learnerTamil": "ஆம், கடந்த முறை செய்திருக்கிறேன். கிடைக் கம்பியும் செங்குத்துக் கம்பியும் சந்திக்கும் இடத்தில் கட்டுக் கம்பியைக் கட்டினால் சரிதானே?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "맞아요. 철근이 움직이지 않게 결속선을 꽉 묶어야 돼요. 잘못 묶으면 콘크리트 무게 때문에 철근이 움직여요. 결속 핸들하고 결속선은 가져왔죠?",
+                  "sourceEnglish": "Exactly. You need to tie the wire tightly so the rebar doesn’t move. If you tie it wrong, the rebar will shift due to the weight of the concrete. You brought the rebar tying handle and binding wire, right?",
+                  "learnerTamil": "சரி. இரும்புக் கம்பி அசையாதபடி கட்டுக் கம்பியை இறுக்கமாகக் கட்ட வேண்டும். தவறாகக் கட்டினால் கான்கிரீட்டின் எடையால் கம்பி நகர்ந்துவிடும். கம்பி கட்டும் கைக்கருவியையும் கட்டுக் கம்பியையும் கொண்டு வந்தீர்கள் அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "아, 아직 안 들고 왔습니다. 지금 바로 가지러 가겠습니다.",
+                  "sourceEnglish": "Oh, I didn’t bring them yet. I’ll go get them right now.",
+                  "learnerTamil": "ஓ, இன்னும் கொண்டு வரவில்லை. இப்போதே எடுத்துவரச் செல்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "창고 안이 복잡해서 찾기 힘들 텐데 내가 다녀올게요.",
+                  "sourceEnglish": "The warehouse is so cluttered it might be hard to find them. I’ll go and look for it myself.",
+                  "learnerTamil": "கிடங்கு ஒழுங்கின்றி இருப்பதால் கண்டுபிடிக்கக் கடினமாக இருக்கும்; நான் போய்விட்டு வருகிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rebar-tying-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 139,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/rebar-tying-answer-me.webp",
+            "alt": "Printed page 139 two unanswered comprehension questions about where to tie the binding wire and what happens if it is tied wrong.",
+            "width": 1345,
+            "height": 245
+          },
+          "activities": [
+            {
+              "id": "rebar-tying-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "rebar-tying-question-1",
+                  "prompt": {
+                    "korean": "결속선은 어디에 묶어야 돼요?",
+                    "sourceEnglish": "Where should the binding wire be tied?",
+                    "learnerTamil": "கட்டுக் கம்பியை எங்கே கட்ட வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "rebar-tying-question-2",
+                  "prompt": {
+                    "korean": "결속선을 잘못 묶으면 어떻게 돼요?",
+                    "sourceEnglish": "What happens if the binding wire is not tied properly?",
+                    "learnerTamil": "கட்டுக் கம்பியைத் தவறாகக் கட்டினால் என்ன ஆகும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "rebar-tying-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 139,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/rebar-tying-speaking.webp",
+            "alt": "Printed page 139 completed sample dialogue and two speaking cue sets about rain and a shortage of binding wire, beside a photo of concrete being poured over rebar.",
+            "width": 1345,
+            "height": 455
+          },
+          "examples": [
+            {
+              "korean": "가: 내일 비가 올 텐데 콘크리트를 타설할 수 있을까요?\n나: 아마 못 할 거예요. 어떻게 할지 반장님께 물어볼게요.\n가: 물어보고 저한테도 어떻게 할지 말해 주세요.",
+              "learnerEnglish": "A: It will probably rain tomorrow. Will we be able to pour the concrete?\nB: We probably won’t. I’ll ask the foreman what to do.\nA: After you ask, please tell me what we’ll do too.",
+              "learnerTamil": "அ: நாளை மழை பெய்யும் போலிருக்கிறது; கான்கிரீட் ஊற்ற முடியுமா?\nஆ: அநேகமாக முடியாது. என்ன செய்வது என்று மேற்பார்வையாளரிடம் கேட்கிறேன்.\nஅ: கேட்டுவிட்டு என்ன செய்வது என்று எனக்கும் சொல்லுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "rebar-tying-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "내일 비가 오다 · 콘크리트를 타설하다",
+                  "learnerEnglish": "it rains tomorrow · pour concrete",
+                  "learnerTamil": "நாளை மழை பெய்தல் · கான்கிரீட் ஊற்றுதல்"
+                },
+                {
+                  "korean": "결속선이 더 없다 · 오늘 철근 결속 작업을 완료하다",
+                  "learnerEnglish": "there is no more binding wire · complete the rebar tying work today",
+                  "learnerTamil": "கட்டுக் கம்பி மேலும் இல்லாமல் இருத்தல் · இன்று கம்பி கட்டும் வேலையை முடித்தல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "sino-korean-rieul-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 139,
+            "verification": "verified",
+            "note": "Printed audio track 239; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/pronunciation/sino-korean-rieul-tensing.webp",
+            "alt": "Printed page 139 pronunciation rule for tense ㄷ, ㅅ, and ㅈ after final ㄹ in Sino-Korean words, with six examples.",
+            "width": 1345,
+            "height": 380
+          },
+          "audio": {
+            "track": 239,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "한자어에서 ‘ㄹ’ 받침 뒤에 결합되는 ‘ㄷ, ㅅ, ㅈ’는 된소리로 발음한다.",
+              "sourceEnglish": "When initial consonants ‘ㄷ, ㅅ, ㅈ’ are preceded by the final consonant ‘ㄹ’ in Sino-Korean words, these consonants are pronounced as tense sounds.",
+              "learnerTamil": "சீன-கொரியச் சொற்களில் இறுதி மெய் ‘ㄹ’-க்குப் பின் வரும் ‘ㄷ, ㅅ, ㅈ’ ஆகியவை வலிய ஒலிகளாக உச்சரிக்கப்படுகின்றன."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 갈등[갈뜽] · 발달[발딸] · 열심[열씸]",
+              "learnerEnglish": "conflict · development/growth · diligence",
+              "learnerTamil": "கருத்து மோதல் · வளர்ச்சி · முழு முனைப்பு"
+            },
+            {
+              "korean": "(2) 발전[발쩐] · 갈증[갈쯩] · 물질[물찔]",
+              "learnerEnglish": "development/progress · thirst · substance",
+              "learnerTamil": "முன்னேற்றம் · தாகம் · பொருள்"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 140,
+      "title": {
+        "korean": "어휘 2 · 거푸집 설치",
+        "sourceEnglish": "VOCABULARY 2 · Formwork Assembly",
+        "learnerTamil": "சொற்கள் 2 · அச்சுச் சட்டம் பொருத்துதல்"
+      },
+      "image": "/images/chapter-43/source-pages/page-140.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "formwork-assembly-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "거푸집 설치 관련 어휘",
+            "sourceEnglish": "Formwork Assembly",
+            "learnerTamil": "அச்சுச் சட்டம் பொருத்துதல் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 140,
+            "verification": "verified",
+            "note": "The flat tie and wedge pin are labeled inside the 체결하다 photo."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/vocabulary/formwork-assembly.webp",
+            "alt": "Printed page 140 pictured terms for a building under construction, a construction site, formwork, fastening, a flat tie, a wedge pin, and load pressure.",
+            "width": 1340,
+            "height": 1445
+          },
+          "vocabularyIds": [
+            "ch43-v024",
+            "ch43-v025",
+            "ch43-v026",
+            "ch43-v027",
+            "ch43-v028",
+            "ch43-v029",
+            "ch43-v030",
+            "ch43-v031"
+          ]
+        },
+        {
+          "id": "formwork-assembly-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 140,
+            "verification": "verified",
+            "note": "The blue strip below the page 140 vocabulary contains five related words."
+          },
+          "vocabularyIds": [
+            "ch43-v032",
+            "ch43-v033",
+            "ch43-v034",
+            "ch43-v035",
+            "ch43-v036"
+          ]
+        },
+        {
+          "id": "formwork-word-bank-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 140,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/formwork-word-bank.webp",
+            "alt": "Printed page 140 five-item word bank and five unanswered sentence-completion prompts about formwork.",
+            "width": 1340,
+            "height": 630
+          },
+          "activities": [
+            {
+              "id": "formwork-word-bank-sentences",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "거푸집",
+                  "learnerEnglish": "formwork",
+                  "learnerTamil": "அச்சுச் சட்டம்"
+                },
+                {
+                  "korean": "공사장",
+                  "learnerEnglish": "construction site",
+                  "learnerTamil": "கட்டுமானத் தளம்"
+                },
+                {
+                  "korean": "하중을 받다",
+                  "learnerEnglish": "to bear a load",
+                  "learnerTamil": "பாரத்தைத் தாங்குதல்"
+                },
+                {
+                  "korean": "체결하다",
+                  "learnerEnglish": "to fasten",
+                  "learnerTamil": "இறுக்கிப் பொருத்துதல்"
+                },
+                {
+                  "korean": "건물을 짓다",
+                  "learnerEnglish": "to build a building",
+                  "learnerTamil": "கட்டிடம் கட்டுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "formwork-word-bank-1",
+                  "prompt": {
+                    "korean": "(1) 이곳에 내년부터 새 ____________________(으)려고 준비 중이에요.",
+                    "learnerEnglish": "(1) We are preparing to ____________________ (new) here from next year.",
+                    "learnerTamil": "(1) அடுத்த ஆண்டிலிருந்து இங்கே புதிய ____________________ தயாராகி வருகிறோம்."
+                  }
+                },
+                {
+                  "id": "formwork-word-bank-2",
+                  "prompt": {
+                    "korean": "(2) 거푸집이 움직이지 않게 웨지핀과 플랫타이로 ____________________아/어 주세요",
+                    "learnerEnglish": "(2) Please ____________________ with wedge pins and flat ties so that the formwork does not move",
+                    "learnerTamil": "(2) அச்சுச் சட்டம் அசையாதபடி வெட்ஜ் பின், ஃபிளாட் டை ஆகியவற்றால் ____________________"
+                  }
+                },
+                {
+                  "id": "formwork-word-bank-3",
+                  "prompt": {
+                    "korean": "(3) 학교 근처에 아파트 ____________________이/가 있어서 소음이 심해요.",
+                    "learnerEnglish": "(3) There is an apartment ____________________ near the school, so it is very noisy.",
+                    "learnerTamil": "(3) பள்ளிக்கு அருகில் அடுக்குமாடிக் குடியிருப்பு ____________________ இருப்பதால் சத்தம் அதிகமாக உள்ளது."
+                  }
+                },
+                {
+                  "id": "formwork-word-bank-4",
+                  "prompt": {
+                    "korean": "(4) 철근 결속 작업을 마쳤으니까 이제 ____________________을/를 설치할 거예요.",
+                    "learnerEnglish": "(4) We have finished tying the rebar, so now we will install the ____________________.",
+                    "learnerTamil": "(4) இரும்புக் கம்பி கட்டும் வேலை முடிந்ததால் இப்போது ____________________ பொருத்தப் போகிறோம்."
+                  }
+                },
+                {
+                  "id": "formwork-word-bank-5",
+                  "prompt": {
+                    "korean": "(5) 타설을 하면 콘크리트가 무거워서 거푸집 아래쪽은 큰 ____________________아요/어요.",
+                    "learnerEnglish": "(5) When pouring, the concrete is heavy, so the lower part of the formwork ____________________ (great).",
+                    "learnerTamil": "(5) கான்கிரீட் ஊற்றும்போது அது கனமாக இருப்பதால் அச்சுச் சட்டத்தின் கீழ்ப்பகுதி அதிக ____________________."
+                  }
+                }
+              ],
+              "note": "The printed word bank and all five blanks remain unanswered; no option is assigned to a sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 141,
+      "title": {
+        "korean": "문법 2 · -(으)ㄹ걸요",
+        "sourceEnglish": "GRAMMAR 2 · -(으)ㄹ걸요",
+        "learnerTamil": "இலக்கணம் 2 · -(으)ㄹ걸요"
+      },
+      "image": "/images/chapter-43/source-pages/page-141.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eulgeolyo-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-(으)ㄹ걸요",
+            "learnerEnglish": "Grammar: -(으)ㄹ걸요",
+            "learnerTamil": "பேச்சில் ஊகத்தைச் சொல்லும் -(으)ㄹ걸요"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/grammar/eulgeolyo-pattern.webp",
+            "alt": "Printed page 141 explanation, conjugation table, and examples for -(으)ㄹ걸요, with a tip on using -(으)ㄹ걸 for light regret.",
+            "width": 1345,
+            "height": 795
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-(으)ㄹ걸요’는 동사, 형용사에 붙여 말하는 사람이 어떤 일이나 상황을 추측할 때 사용한다. 주로 말할 때 사용하며 문장의 끝부분을 올려 발음한다.",
+              "sourceEnglish": "‘-(으)ㄹ걸요’ is used to express a guess or assumption about a situation or event. It is mostly used in conversation with a rising intonation at the end of the sentence.",
+              "learnerTamil": "ஒரு செயல் அல்லது சூழலைப் பற்றிப் பேசுபவர் ஊகிக்கும்போது வினைச்சொல் அல்லது பெயரடையுடன் ‘-(으)ㄹ걸요’ சேர்க்கப்படுகிறது. இது பெரும்பாலும் பேச்சில் வரும்; வாக்கியத்தின் முடிவில் குரலை உயர்த்தி உச்சரிக்க வேண்டும்."
+            },
+            {
+              "korean": "받침이 있으면 -을걸요, 받침이 없거나 ㄹ 받침이면 -ㄹ걸요를 사용한다.",
+              "learnerEnglish": "Use -을걸요 after a stem ending in a consonant; use -ㄹ걸요 after a vowel or ㄹ-ending stem.",
+              "learnerTamil": "வேரில் இறுதி மெய் இருந்தால் -을걸요, உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ걸요 பயன்படுத்தவும்."
+            },
+            {
+              "korean": "‘요’가 없는 ‘-(으)ㄹ걸’은 추측의 의미 이외에 혼잣말에 쓰여 가벼운 후회의 의미를 나타낸다.",
+              "sourceEnglish": "Without ‘요’, ‘-(으)ㄹ걸’ can also imply light regret when spoken to oneself.",
+              "learnerTamil": "‘요’ இல்லாத ‘-(으)ㄹ걸’ ஊகப் பொருளைத் தவிர, தனக்குத் தானே பேசும்போது லேசான வருத்தத்தையும் குறிக்கும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "오늘 작업한 상품은 내일 오전에 출고할걸요.",
+              "learnerEnglish": "The products we worked on today will probably be shipped tomorrow morning.",
+              "learnerTamil": "இன்று வேலை செய்த பொருட்களை அநேகமாக நாளை முற்பகலில் அனுப்புவார்கள்."
+            },
+            {
+              "korean": "방금 염색 작업이 끝나서 작업장이 더러울걸요.",
+              "learnerEnglish": "The dyeing work just finished, so the workplace is probably dirty.",
+              "learnerTamil": "சாயமிடும் வேலை இப்போதுதான் முடிந்ததால் வேலை இடம் அநேகமாக அழுக்காக இருக்கும்."
+            },
+            {
+              "korean": "가: 플랫타이하고 웨지핀 재고가 있을까요?\n나: 아마 남은 게 있을걸요. 창고에 가서 확인해 볼게요.",
+              "learnerEnglish": "A: Do we have flat ties and wedge pins in stock?\nB: There are probably some left. I’ll go to the storage room and check.",
+              "learnerTamil": "அ: ஃபிளாட் டையும் வெட்ஜ் பின்னும் இருப்பில் இருக்குமா?\nஆ: அநேகமாக மீதம் இருக்கும். கிடங்குக்குச் சென்று சரிபார்க்கிறேன்."
+            },
+            {
+              "korean": "조금 더 일찍 출근할걸.",
+              "learnerEnglish": "I should have come to work a little earlier.",
+              "learnerTamil": "இன்னும் கொஞ்சம் சீக்கிரம் வேலைக்கு வந்திருக்கலாமே."
+            }
+          ]
+        },
+        {
+          "id": "eulgeolyo-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options as shown in the examples.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/eulgeolyo-conversations.webp",
+            "alt": "Printed page 141 five-item word bank, one completed example, and four unanswered conversations using -(으)ㄹ걸요.",
+            "width": 1345,
+            "height": 775
+          },
+          "examples": [
+            {
+              "korean": "가: 콘크리트 믹서는 언제 와요?\n나: 오전에 출발했으니까 곧 도착할걸요.",
+              "learnerEnglish": "A: When is the concrete mixer coming?\nB: It left in the morning, so it will probably arrive soon.",
+              "learnerTamil": "அ: கான்கிரீட் கலவை லாரி எப்போது வரும்?\nஆ: முற்பகலிலேயே புறப்பட்டதால் அநேகமாக விரைவில் வந்துவிடும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eulgeolyo-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 [보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options as shown in the examples.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "있다",
+                  "learnerEnglish": "to exist; to have",
+                  "learnerTamil": "இருத்தல்"
+                },
+                {
+                  "korean": "되다",
+                  "learnerEnglish": "to be fine; to work out",
+                  "learnerTamil": "சரியாக இருத்தல்; ஆகுதல்"
+                },
+                {
+                  "korean": "걸리다",
+                  "learnerEnglish": "to take (time)",
+                  "learnerTamil": "நேரம் எடுத்தல்"
+                },
+                {
+                  "korean": "식사하다",
+                  "learnerEnglish": "to have a meal",
+                  "learnerTamil": "உணவு உண்ணுதல்"
+                },
+                {
+                  "korean": "도착하다",
+                  "learnerEnglish": "to arrive",
+                  "learnerTamil": "வந்து சேருதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "eulgeolyo-conversation-1",
+                  "prompt": {
+                    "korean": "(1) 가: 웨지핀이 부족한데 더 있을까요?\n나: 웨지핀은 창고에 더 ____________________. 창고에서 가져오면 될 거예요.",
+                    "learnerEnglish": "(1) A: We don’t have enough wedge pins. Are there any more?\nB: ____________________ more wedge pins in the storage room. You can bring them from there.",
+                    "learnerTamil": "(1) அ: வெட்ஜ் பின் போதவில்லை; இன்னும் இருக்குமா?\nஆ: வெட்ஜ் பின் கிடங்கில் இன்னும் ____________________. கிடங்கிலிருந்து கொண்டு வந்தால் போதும்."
+                  }
+                },
+                {
+                  "id": "eulgeolyo-conversation-2",
+                  "prompt": {
+                    "korean": "(2) 가: 기둥 거푸집 설치는 혼자 하면 되나요?\n나: 혼자 하면 오래 ____________________. 유수프 씨하고 같이 하세요.",
+                    "learnerEnglish": "(2) A: Can I install the column formwork alone?\nB: If you do it alone, ____________________ a long time. Do it together with Yusuf.",
+                    "learnerTamil": "(2) அ: தூணின் அச்சுச் சட்டத்தைத் தனியாகப் பொருத்தலாமா?\nஆ: தனியாகச் செய்தால் அதிக நேரம் ____________________. யூசுஃப்புடன் சேர்ந்து செய்யுங்கள்."
+                  }
+                },
+                {
+                  "id": "eulgeolyo-conversation-3",
+                  "prompt": {
+                    "korean": "(3) 가: 유수프 씨가 안 보이는데 어디에서 뭘 하고 있어요?\n나: 아마 식당에서 ____________________. 너무 바빠서 점심시간에 밥을 못 먹었거든요.",
+                    "learnerEnglish": "(3) A: I don’t see Yusuf. Where is he and what is he doing?\nB: ____________________ in the cafeteria. He was so busy that he couldn’t eat at lunchtime.",
+                    "learnerTamil": "(3) அ: யூசுஃப்பைக் காணவில்லையே; எங்கே என்ன செய்துகொண்டிருக்கிறார்?\nஆ: அநேகமாக உணவகத்தில் ____________________. மிகவும் பிஸியாக இருந்ததால் மதிய உணவு நேரத்தில் சாப்பிட முடியவில்லை."
+                  }
+                },
+                {
+                  "id": "eulgeolyo-conversation-4",
+                  "prompt": {
+                    "korean": "(4) 가: 다음에 무슨 작업을 할지 누구한테 물어보면 될까요?\n나: 반장님이 알고 있을 테니까 반장님한테 물어보면 ____________________.",
+                    "learnerEnglish": "(4) A: Whom should I ask about what work to do next?\nB: The foreman will know, so if you ask him, ____________________.",
+                    "learnerTamil": "(4) அ: அடுத்து என்ன வேலை செய்வது என்று யாரிடம் கேட்கலாம்?\nஆ: மேற்பார்வையாளருக்குத் தெரிந்திருக்கும்; அவரிடம் கேட்டால் ____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the word bank and four conversation blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "eulgeolyo-picture-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 141,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/eulgeolyo-picture-speaking.webp",
+            "alt": "Printed page 141 completed example about assembling formwork and three unanswered picture-based speaking prompts.",
+            "width": 1345,
+            "height": 495
+          },
+          "examples": [
+            {
+              "korean": "가: 반장님, 유수프 씨는 지금 뭐 해요?\n나: 글쎄요, 아마 거푸집을 설치하고 있을걸요.",
+              "learnerEnglish": "A: Banjangnim, what is Yusuf doing now?\nB: Well, he is probably assembling the formwork.",
+              "learnerTamil": "அ: மேற்பார்வையாளரே, யூசுஃப் இப்போது என்ன செய்கிறார்?\nஆ: சரியாகத் தெரியவில்லை; அநேகமாக அச்சுச் சட்டத்தைப் பொருத்திக்கொண்டிருப்பார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eulgeolyo-picture-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 콘크리트를 타설하다",
+                  "learnerEnglish": "(1) to pour concrete",
+                  "learnerTamil": "(1) கான்கிரீட் ஊற்றுதல்"
+                },
+                {
+                  "korean": "(2) 배근 작업을 하다",
+                  "learnerEnglish": "(2) to do rebar arrangement work",
+                  "learnerTamil": "(2) கம்பி அமைக்கும் வேலையைச் செய்தல்"
+                },
+                {
+                  "korean": "(3) 철근을 결속하다",
+                  "learnerEnglish": "(3) to tie rebar",
+                  "learnerTamil": "(3) இரும்புக் கம்பிகளைக் கட்டுதல்"
+                }
+              ],
+              "note": "The first printed exchange is a completed example; all three pictured speaking prompts remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 142,
+      "title": {
+        "korean": "대화 2 · 거푸집 설치",
+        "sourceEnglish": "CONVERSATION 2 · Formwork Assembly",
+        "learnerTamil": "உரையாடல் 2 · அச்சுச் சட்டம் பொருத்துதல்"
+      },
+      "image": "/images/chapter-43/source-pages/page-142.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "formwork-assembly-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 142,
+            "verification": "verified",
+            "note": "Printed audio track 240; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/conversation/formwork-assembly-dialogue.webp",
+            "alt": "Printed page 142 conversation between a foreman and Yusuf about using wedge pins and flat ties on formwork and waiting before pouring concrete.",
+            "width": 1345,
+            "height": 920
+          },
+          "audio": {
+            "track": 240,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "오늘은 거푸집을 설치해야 할 텐데 웨지핀하고 플랫타이는 가져왔죠?",
+                  "sourceEnglish": "Today we need to assemble the formwork. Did you bring the wedge pins and flat ties?",
+                  "learnerTamil": "இன்று அச்சுச் சட்டத்தைப் பொருத்த வேண்டியிருக்கும்; வெட்ஜ் பின்னையும் ஃபிளாட் டையையும் கொண்டு வந்தீர்கள் அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "네, 가져왔습니다. 그런데 웨지핀하고 플랫타이를 어떻게 사용해야 돼요?",
+                  "sourceEnglish": "Yes, I brought them. But how do I use the wedge pins and flat ties?",
+                  "learnerTamil": "ஆம், கொண்டு வந்தேன். ஆனால் வெட்ஜ் பின்னையும் ஃபிளாட் டையையும் எப்படிப் பயன்படுத்த வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "양 옆의 거푸집은 웨지핀으로 고정하고 마주보는 거푸집은 플랫타이로 고정하면 돼요. 그리고 가장 아래에 있는 거푸집은 콘크리트를 타설할 때 하중을 많이 받으니까 플랫타이를 두 개씩 쓰고요.",
+                  "sourceEnglish": "Use the wedge pins to fasten the formwork on both sides and the flat ties for the facing formwork. And for the lowest formwork use two flat ties since it gets a lot of pressure when pouring concrete.",
+                  "learnerTamil": "இரு பக்கங்களிலும் உள்ள அச்சுச் சட்டங்களை வெட்ஜ் பின்னாலும், எதிரெதிராக உள்ளவற்றை ஃபிளாட் டையாலும் நிலைநிறுத்தினால் போதும். மிகக் கீழே உள்ள அச்சுச் சட்டம் கான்கிரீட் ஊற்றும்போது அதிகப் பாரத்தைத் தாங்குவதால், அங்கே ஒவ்வொரு இடத்திலும் இரண்டு ஃபிளாட் டை பயன்படுத்துங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "유수프",
+              "speakerEnglish": "Yusuf",
+              "lines": [
+                {
+                  "korean": "알겠습니다. 그런데 거푸집을 설치하고 나면 바로 콘크리트를 타설해요?",
+                  "sourceEnglish": "Got it. After fastening the formwork, do we pour the concrete right away?",
+                  "learnerTamil": "சரி. ஆனால் அச்சுச் சட்டத்தைப் பொருத்தியவுடன் உடனே கான்கிரீட் ஊற்றுகிறோமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "체결 상태도 확인하고 타설 준비도 해야 되니까 하루이틀 정도는 기다려야 할걸요.",
+                  "sourceEnglish": "We need to check the fastening and prepare to pour the concrete, so we’ll probably need to wait a day or two.",
+                  "learnerTamil": "இணைப்பின் நிலையைச் சரிபார்த்து, கான்கிரீட் ஊற்றுவதற்கும் தயார் செய்ய வேண்டும் என்பதால் அநேகமாக ஒன்று அல்லது இரண்டு நாட்கள் காத்திருக்க வேண்டும்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "formwork-assembly-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 142,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/formwork-assembly-answer-me.webp",
+            "alt": "Printed page 142 two unanswered comprehension questions about flat ties on the lowest formwork and the next step after assembly.",
+            "width": 1345,
+            "height": 325
+          },
+          "activities": [
+            {
+              "id": "formwork-assembly-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "formwork-assembly-question-1",
+                  "prompt": {
+                    "korean": "아래쪽 거푸집에는 플랫타이를 몇 개 사용해요? 이유는 뭐예요?",
+                    "sourceEnglish": "How many flat ties should be used for the lowest formwork? Why?",
+                    "learnerTamil": "கீழ்ப்பக்க அச்சுச் சட்டத்திற்கு எத்தனை ஃபிளாட் டை பயன்படுத்த வேண்டும்? காரணம் என்ன?"
+                  }
+                },
+                {
+                  "id": "formwork-assembly-question-2",
+                  "prompt": {
+                    "korean": "거푸집 설치가 끝나면 무엇을 해요?",
+                    "sourceEnglish": "What should be done after the formwork assembly is finished?",
+                    "learnerTamil": "அச்சுச் சட்டம் பொருத்தும் வேலை முடிந்ததும் என்ன செய்ய வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "formwork-assembly-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 142,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/formwork-assembly-speaking.webp",
+            "alt": "Printed page 142 completed sample dialogue and two speaking cue sets about finishing one construction step before the next.",
+            "width": 1345,
+            "height": 420
+          },
+          "examples": [
+            {
+              "korean": "가: 철근 결속 작업을 마쳤는데 오늘 거푸집 설치도 해요?\n나: 거푸집 설치는 내일 할걸요. 일이 끝났으면 좀 쉬세요.\n가: 그럼 쉬기 전에 철근 결속 상태를 한 번 더 점검해 보겠습니다.",
+              "learnerEnglish": "A: I finished tying the rebar. Are we also installing the formwork today?\nB: We’ll probably install the formwork tomorrow. If your work is done, get some rest.\nA: Then before I rest, I’ll check the rebar ties one more time.",
+              "learnerTamil": "அ: இரும்புக் கம்பி கட்டும் வேலையை முடித்துவிட்டேன்; இன்று அச்சுச் சட்டத்தையும் பொருத்துகிறோமா?\nஆ: அச்சுச் சட்டத்தை அநேகமாக நாளை பொருத்துவோம். வேலை முடிந்திருந்தால் கொஞ்சம் ஓய்வெடுங்கள்.\nஅ: அப்படியானால் ஓய்வெடுப்பதற்கு முன் கம்பிக் கட்டுகளின் நிலையை இன்னொரு முறை சரிபார்க்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "formwork-assembly-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "철근 결속 작업을 마치다 · 거푸집 설치 · 철근 결속",
+                  "learnerEnglish": "finish the rebar tying work · formwork installation · rebar tying",
+                  "learnerTamil": "இரும்புக் கம்பி கட்டும் வேலையை முடித்தல் · அச்சுச் சட்டம் பொருத்துதல் · இரும்புக் கம்பி கட்டுதல்"
+                },
+                {
+                  "korean": "거푸집 설치를 완료하다 · 콘크리트 타설 · 거푸집 설치",
+                  "learnerEnglish": "complete the formwork installation · concrete pouring · formwork installation",
+                  "learnerTamil": "அச்சுச் சட்டம் பொருத்தும் வேலையை நிறைவு செய்தல் · கான்கிரீட் ஊற்றுதல் · அச்சுச் சட்டம் பொருத்துதல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-watch-and-follow",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "잘 보고 따라 해 봐요.",
+            "sourceEnglish": "Watch closely and try to follow along.",
+            "learnerTamil": "நன்றாகப் பார்த்து அதேபோல் செய்து பாருங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 142,
+            "verification": "verified",
+            "note": "Printed audio track 241; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/useful-expression/watch-and-follow-along.webp",
+            "alt": "Printed page 142 useful expression 잘 보고 따라 해 봐요, meaning ‘Watch closely and try to follow along,’ with a short request-and-answer example.",
+            "width": 1345,
+            "height": 320
+          },
+          "audio": {
+            "track": 241,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 반장님, 어떻게 하는지 한 번만 더 보여 주세요.",
+              "sourceEnglish": "Banjangnim, could you show me one more time how to do it?",
+              "learnerTamil": "அ: மேற்பார்வையாளரே, எப்படிச் செய்வது என்று இன்னும் ஒரே ஒரு முறை காட்டுங்கள்."
+            },
+            {
+              "korean": "나: 알았어요. 다시 한번 잘 보고 따라 해 봐요.",
+              "sourceEnglish": "Okay. Watch closely again and try to follow along.",
+              "learnerTamil": "ஆ: சரி. மீண்டும் ஒருமுறை நன்றாகப் பார்த்து அதேபோல் செய்து பாருங்கள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 143,
+      "title": {
+        "korean": "문화와 정보 · 건설 현장의 중장비",
+        "sourceEnglish": "CULTURE & INFORMATION · Heavy Machinery at Construction Sites",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · கட்டுமானத் தளத்தின் கனரக இயந்திரங்கள்"
+      },
+      "image": "/images/chapter-43/source-pages/page-143.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "heavy-machinery-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "건설 현장의 중장비",
+            "sourceEnglish": "Heavy Machinery at Construction Sites",
+            "learnerTamil": "கட்டுமானத் தளத்தின் கனரக இயந்திரங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/culture/heavy-machinery-overview.webp",
+            "alt": "Printed page 143 introduction explaining that construction machinery is grouped by purpose and must be used safely.",
+            "width": 1345,
+            "height": 530
+          },
+          "paragraphs": [
+            {
+              "korean": "교량이나 도로, 큰 건물을 짓는 대규모의 공사 현장에서는 다양한 중장비가 사용됩니다. 건설 중장비는 사용 목적에 따라 아래와 같이 토목 장비, 운반 장비, 포장 장비 등으로 분류되는데 무엇보다 안전하게 사용하는 것이 중요합니다.",
+              "sourceEnglish": "In large-scale construction sites, such as those for bridges, roads, or large buildings, a variety of heavy equipment is used. Construction machinery is classified based on its purpose into categories such as civil engineering equipment, transportation equipment, and paving equipment. Ensuring safety with the use of these machines is of utmost importance.",
+              "learnerTamil": "பாலங்கள், சாலைகள், பெரிய கட்டிடங்கள் போன்றவற்றைக் கட்டும் பெரிய கட்டுமானத் தளங்களில் பல்வேறு கனரக இயந்திரங்கள் பயன்படுத்தப்படுகின்றன. அவை பயன்பாட்டு நோக்கத்தைப் பொறுத்து, கீழே உள்ளபடி சிவில் பொறியியல் இயந்திரங்கள், போக்குவரத்து இயந்திரங்கள், சாலை அமைக்கும் இயந்திரங்கள் எனப் பிரிக்கப்படுகின்றன. எல்லாவற்றையும் விட அவற்றைப் பாதுகாப்பாகப் பயன்படுத்துவதே முக்கியம்."
+            }
+          ]
+        },
+        {
+          "id": "civil-engineering-equipment-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "토목 장비",
+            "sourceEnglish": "civil engineering equipment",
+            "learnerTamil": "சிவில் பொறியியல் இயந்திரங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/culture/civil-engineering-equipment.webp",
+            "alt": "Printed page 143 photos and descriptions of a bulldozer, crane, excavator, scraper, and loader.",
+            "width": 1345,
+            "height": 378
+          },
+          "examples": [
+            {
+              "korean": "불도저 · 땅을 깎거나 평평하게 하는 장비",
+              "sourceEnglish": "bulldozer · machine used for grading or leveling land",
+              "learnerTamil": "புல்டோசர் · நிலத்தைச் செதுக்கவோ சமப்படுத்தவோ பயன்படும் இயந்திரம்"
+            },
+            {
+              "korean": "크레인 · 무거운 것을 옮기는 장비",
+              "sourceEnglish": "crane · machine used for lifting and moving heavy objects",
+              "learnerTamil": "கிரேன் · கனமான பொருட்களைத் தூக்கி நகர்த்தும் இயந்திரம்"
+            },
+            {
+              "korean": "굴착기 · 땅을 파거나 암석을 뚫는 장비",
+              "sourceEnglish": "excavator · machine used for digging soil or breaking rock",
+              "learnerTamil": "அகழ்வு இயந்திரம் (எக்ஸ்கவேட்டர்) · நிலத்தைத் தோண்டவோ பாறையைத் துளைக்கவோ பயன்படும் இயந்திரம்"
+            },
+            {
+              "korean": "스크레이퍼 · 도로의 표면을 긁어내거나 평평하게 하는 장비",
+              "sourceEnglish": "scraper · machine used for scraping or leveling road surfaces",
+              "learnerTamil": "ஸ்கிரேப்பர் · சாலையின் மேற்பரப்பைச் சுரண்டவோ சமப்படுத்தவோ பயன்படும் இயந்திரம்"
+            },
+            {
+              "korean": "로더 · 흙이나 모래를 트럭에 싣거나 운반하는 장비",
+              "sourceEnglish": "loader · machine used for scooping and transporting soil or sand into trucks",
+              "learnerTamil": "லோடர் · மண் அல்லது மணலை லாரியில் ஏற்றவோ எடுத்துச் செல்லவோ பயன்படும் இயந்திரம்"
+            }
+          ]
+        },
+        {
+          "id": "transportation-equipment-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "운반 장비",
+            "sourceEnglish": "transportation equipment",
+            "learnerTamil": "போக்குவரத்து இயந்திரங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/culture/transportation-equipment.webp",
+            "alt": "Printed page 143 photos and descriptions of a dump truck, concrete mixer truck, tractor, and forklift.",
+            "width": 1345,
+            "height": 391
+          },
+          "examples": [
+            {
+              "korean": "덤프트럭 · 흙이나 자갈 등을 실어 운반하는 차량",
+              "sourceEnglish": "dump truck · vehicle used for transporting and carrying soil, gravel, or other materials",
+              "learnerTamil": "டிப்பர் லாரி · மண், ஜல்லி போன்றவற்றை ஏற்றிச் செல்லும் வாகனம்"
+            },
+            {
+              "korean": "콘크리트 믹서 트럭 · 콘크리트를 섞으면서 운반하는 차량",
+              "sourceEnglish": "concrete mixer truck · vehicle used for transporting and mixing concrete while in transit",
+              "learnerTamil": "கான்கிரீட் கலவை லாரி · கான்கிரீட்டைக் கலந்துகொண்டே எடுத்துச் செல்லும் வாகனம்"
+            },
+            {
+              "korean": "트랙터 · 무거운 장비나 짐을 견인하는 차량",
+              "sourceEnglish": "tractor · vehicle used for towing heavy equipment or loads",
+              "learnerTamil": "டிராக்டர் · கனமான இயந்திரங்களையோ சுமைகளையோ இழுத்துச் செல்லும் வாகனம்"
+            },
+            {
+              "korean": "지게차 · 무거운 물건을 들어 올려 운반하는 차량",
+              "sourceEnglish": "forklift · vehicle used for lifting and transporting heavy objects",
+              "learnerTamil": "ஃபோர்க்லிஃப்ட் · கனமான பொருட்களைத் தூக்கி எடுத்துச் செல்லும் வாகனம்"
+            }
+          ]
+        },
+        {
+          "id": "paving-equipment-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "포장 장비",
+            "sourceEnglish": "paving equipment",
+            "learnerTamil": "சாலை அமைக்கும் இயந்திரங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 143,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/culture/paving-equipment.webp",
+            "alt": "Printed page 143 photos and descriptions of a grader, roller, concrete pump truck, and asphalt spreader.",
+            "width": 1345,
+            "height": 407
+          },
+          "examples": [
+            {
+              "korean": "그레이더 · 땅바닥을 고르거나 정리하는 데 사용하는 장비",
+              "sourceEnglish": "grader · machine used for leveling and smoothing surfaces such as roads or ground",
+              "learnerTamil": "கிரேடர் · தரையைச் சமப்படுத்தவோ ஒழுங்குபடுத்தவோ பயன்படும் இயந்திரம்"
+            },
+            {
+              "korean": "롤러 · 흙이나 아스팔트 등의 재료를 압축하고 지면을 다지는 데 사용하는 장비",
+              "sourceEnglish": "roller · machine used for compacting materials such as soil or asphalt and for flattening surfaces",
+              "learnerTamil": "ரோலர் · மண், அஸ்பால்ட் போன்றவற்றை அழுத்தி நிலத்தை இறுக்கப் பயன்படும் இயந்திரம்"
+            },
+            {
+              "korean": "콘크리트 펌프 트럭 · 콘크리트를 구조물의 표면에 뿌리는 장비",
+              "sourceEnglish": "concrete pump truck · machine used for spreading concrete on the surface of structures",
+              "learnerTamil": "கான்கிரீட் பம்ப் லாரி · கட்டமைப்பின் மேற்பரப்பில் கான்கிரீட்டை ஊற்றிப் பரப்பும் இயந்திரம்"
+            },
+            {
+              "korean": "아스팔트 살포기 · 아스팔트 혼합물을 도로 표면에 뿌리는 장비",
+              "sourceEnglish": "asphalt spreader · machine used for spreading asphalt mixture on the surface of roads",
+              "learnerTamil": "அஸ்பால்ட் பரப்பி · அஸ்பால்ட் கலவையைச் சாலையின் மேற்பரப்பில் பரப்பும் இயந்திரம்"
+            }
+          ]
+        },
+        {
+          "id": "building-construction-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 143,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/practice/self-assessment.webp",
+            "alt": "Printed page 143 three self-assessment statements with all checkboxes blank.",
+            "width": 1345,
+            "height": 375
+          },
+          "selfAssessmentIds": [
+            "rebar-tying-methods-and-reasons",
+            "formwork-assembly-methods",
+            "situation-inferences"
+          ],
+          "paragraphs": [
+            {
+              "korean": "철근을 결속하는 방법과 이유에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about the methods and reasons for binding rebar.",
+              "learnerTamil": "இரும்புக் கம்பிகளைக் கட்டும் முறையையும் காரணத்தையும் பற்றி என்னால் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "거푸집 설치 방법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about how to assemble formwork.",
+              "learnerTamil": "அச்சுச் சட்டத்தைப் பொருத்தும் முறையைப் பற்றி என்னால் கேட்டு பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "어떤 상황에 대한 추측을 말할 수 있다.",
+              "sourceEnglish": "I can make inferences about certain situations.",
+              "learnerTamil": "ஒரு சூழலைப் பற்றிய ஊகத்தை என்னால் சொல்ல முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 144,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-43/source-pages/page-144.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசித்தல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 144,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-43/reading/eps-topik-reading.webp",
+            "alt": "Printed page 144 EPS-TOPIK reading section with five unanswered questions, a photo of a yellow truck with a rotating drum, and a heavy-machinery passage.",
+            "width": 1345,
+            "height": 2095
+          },
+          "paragraphs": [
+            {
+              "korean": "[2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[2–3] Choose the most appropriate word for each blank.",
+              "learnerTamil": "[2–3] ஒவ்வொரு வெற்றிடத்திற்கும் மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 그림과 관계있는 내용은 무엇입니까?",
+                    "learnerEnglish": "What is related to the following picture?",
+                    "learnerTamil": "பின்வரும் படத்துடன் தொடர்புடைய தகவல் எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 굴착기 - 땅을 파요.",
+                        "learnerEnglish": "① Excavator – it digs the ground.",
+                        "learnerTamil": "① அகழ்வு இயந்திரம் – நிலத்தைத் தோண்டுகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 굴착기 - 흙을 깎아요.",
+                        "learnerEnglish": "② Excavator – it cuts away soil.",
+                        "learnerTamil": "② அகழ்வு இயந்திரம் – மண்ணைச் செதுக்குகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 콘크리트 믹서 - 콘크리트를 다져요.",
+                        "learnerEnglish": "③ Concrete mixer – it compacts concrete.",
+                        "learnerTamil": "③ கான்கிரீட் கலவை லாரி – கான்கிரீட்டை அழுத்தி இறுக்குகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 콘크리트 믹서 - 콘크리트를 운반해요.",
+                        "learnerEnglish": "④ Concrete mixer – it transports concrete.",
+                        "learnerTamil": "④ கான்கிரீட் கலவை லாரி – கான்கிரீட்டை எடுத்துச் செல்கிறது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 철근",
+                        "learnerEnglish": "① rebar",
+                        "learnerTamil": "① இரும்புக் கம்பி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 건물",
+                        "learnerEnglish": "② building",
+                        "learnerTamil": "② கட்டிடம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 시멘트",
+                        "learnerEnglish": "③ cement",
+                        "learnerTamil": "③ சிமெண்ட்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 거푸집",
+                        "learnerEnglish": "④ formwork",
+                        "learnerTamil": "④ அச்சுச் சட்டம்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "이제 ____________________을/를 설치해야 합니다. 이 작업에는 플랫타이와 웨지핀이 필요합니다.",
+                      "learnerEnglish": "Now we have to install the ____________________. This work requires flat ties and wedge pins.",
+                      "learnerTamil": "இப்போது ____________________ பொருத்த வேண்டும். இந்த வேலைக்கு ஃபிளாட் டையும் வெட்ஜ் பின்னும் தேவை."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most appropriate word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 타설하는",
+                        "learnerEnglish": "① pouring",
+                        "learnerTamil": "① ஊற்றும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 해체하는",
+                        "learnerEnglish": "② dismantling",
+                        "learnerTamil": "② கழற்றிப் பிரிக்கும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 검사하는",
+                        "learnerEnglish": "③ inspecting",
+                        "learnerTamil": "③ பரிசோதிக்கும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 체결하는",
+                        "learnerEnglish": "④ fastening",
+                        "learnerTamil": "④ இறுக்கிப் பொருத்தும்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "오늘은 콘크리트를 ____________________ 날입니다. 곧 공사장에 콘크리트 믹서 트럭이 도착할 겁니다.",
+                      "learnerEnglish": "Today is the day for ____________________ concrete. The concrete mixer truck will arrive at the construction site soon.",
+                      "learnerTamil": "இன்று கான்கிரீட்டை ____________________ நாள். விரைவில் கட்டுமானத் தளத்திற்குக் கான்கிரீட் கலவை லாரி வந்து சேரும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 알맞은 표현을 골라 문장을 완성하십시오.",
+                    "learnerEnglish": "Choose the correct expression for the blank and complete the sentence.",
+                    "learnerTamil": "வெற்றிடத்திற்குப் பொருத்தமான சொற்றொடரைத் தேர்ந்தெடுத்து வாக்கியத்தை நிறைவு செய்யவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 묶어야 고정할 수 있습니다",
+                        "learnerEnglish": "① it must be tied to be fixed",
+                        "learnerTamil": "① கட்டினால்தான் நிலைநிறுத்த முடியும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 갈아야 고정할 수 있습니다",
+                        "learnerEnglish": "② it must be ground to be fixed",
+                        "learnerTamil": "② அரைத்தால்தான் நிலைநிறுத்த முடியும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 구부려야 고정할 수 있습니다",
+                        "learnerEnglish": "③ it must be bent to be fixed",
+                        "learnerTamil": "③ வளைத்தால்தான் நிலைநிறுத்த முடியும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 도려내야 고정할 수 있습니다",
+                        "learnerEnglish": "④ it must be cut out to be fixed",
+                        "learnerTamil": "④ வெட்டி எடுத்தால்தான் நிலைநிறுத்த முடியும்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "철근을 튼튼하게 고정하면 콘크리트를 부어도 철근이 움직이지 않습니다. 철근을 고정할 때에는 결속선과 결속 핸들로 잘 ____________________.",
+                      "learnerEnglish": "If the rebar is fixed firmly, it does not move even when concrete is poured. When fixing rebar, ____________________ well with binding wire and a rebar tying handle.",
+                      "learnerTamil": "இரும்புக் கம்பியை உறுதியாக நிலைநிறுத்தினால் கான்கிரீட் ஊற்றினாலும் கம்பி அசையாது. கம்பியை நிலைநிறுத்தும்போது கட்டுக் கம்பியாலும் கம்பி கட்டும் கைக்கருவியாலும் நன்றாக ____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the text and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 큰 공사 현장에서는 다양한 중장비를 사용합니다.",
+                        "learnerEnglish": "① Large construction sites use a variety of heavy equipment.",
+                        "learnerTamil": "① பெரிய கட்டுமானத் தளங்களில் பல்வேறு கனரக இயந்திரங்கள் பயன்படுத்தப்படுகின்றன."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 건설 중장비는 크게 두 종류로 분류할 수 있습니다.",
+                        "learnerEnglish": "② Construction machinery can be broadly classified into two types.",
+                        "learnerTamil": "② கட்டுமான இயந்திரங்களைப் பெரிதாக இரண்டு வகைகளாகப் பிரிக்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 공사 규모에 따라 건설 중장비를 분류할 수 있습니다.",
+                        "learnerEnglish": "③ Construction machinery can be classified by the scale of the construction.",
+                        "learnerTamil": "③ கட்டுமானத்தின் அளவைப் பொறுத்துக் கட்டுமான இயந்திரங்களை வகைப்படுத்தலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 건설 중장비는 고장 없이 사용하는 것이 가장 중요합니다.",
+                        "learnerEnglish": "④ The most important thing is to use construction machinery without breakdowns.",
+                        "learnerTamil": "④ கட்டுமான இயந்திரங்களைப் பழுதின்றிப் பயன்படுத்துவதே மிக முக்கியம்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "교량이나 도로, 큰 건물을 짓는 대규모의 공사 현장에서는 다양한 중장비가 사용됩니다. 건설 중장비는 사용 목적에 따라 분류됩니다. 크게 토목 장비, 운반 장비, 포장 장비로 나누는데 무엇보다 안전하게 사용하는 것이 중요합니다.",
+                      "learnerEnglish": "A variety of heavy equipment is used at large-scale construction sites where bridges, roads, or large buildings are built. Construction machinery is classified by its purpose of use. It is broadly divided into civil engineering, transportation, and paving equipment, and above all it is important to use it safely.",
+                      "learnerTamil": "பாலங்கள், சாலைகள், பெரிய கட்டிடங்கள் கட்டும் பெரிய கட்டுமானத் தளங்களில் பல்வேறு கனரக இயந்திரங்கள் பயன்படுத்தப்படுகின்றன. அவை பயன்பாட்டு நோக்கத்தைப் பொறுத்து வகைப்படுத்தப்படுகின்றன. சிவில் பொறியியல் இயந்திரங்கள், போக்குவரத்து இயந்திரங்கள், சாலை அமைக்கும் இயந்திரங்கள் எனப் பெரிதாகப் பிரிக்கப்படுகின்றன; எல்லாவற்றையும் விட அவற்றைப் பாதுகாப்பாகப் பயன்படுத்துவதே முக்கியம்."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Question 1's photo is preserved in the page illustration; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 145,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-43/source-pages/page-145.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 145,
+            "verification": "verified",
+            "note": "Printed audio track 242; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/listening/eps-topik-listening.webp",
+            "alt": "Printed page 145 EPS-TOPIK listening section with four picture choices, four multiple-choice groups, and no marked answers.",
+            "width": 1345,
+            "height": 1300
+          },
+          "audio": {
+            "track": 242,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "[2–3] Listen and choose the answer that fits each question.",
+              "learnerTamil": "[2–3] கேட்டு ஒவ்வொரு வினாவுக்கும் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which of the following matches what you heard?",
+              "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "learnerEnglish": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① Two workers setting up a formwork panel.",
+                        "learnerTamil": "① இரண்டு பணியாளர்கள் அச்சுச் சட்டத்தைப் பொருத்துதல்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A worker laying out rebar on a floor.",
+                        "learnerTamil": "② ஒரு பணியாளர் தளத்தில் இரும்புக் கம்பிகளை அமைத்தல்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A gloved hand tying rebar with wire.",
+                        "learnerTamil": "③ கையுறை அணிந்த கை கம்பியால் இரும்புக் கம்பிகளைக் கட்டுதல்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ Concrete being poured over rebar.",
+                        "learnerTamil": "④ இரும்புக் கம்பிகளின் மேல் கான்கிரீட் ஊற்றுதல்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 설치해야 돼요.",
+                        "learnerEnglish": "① Yes, it has to be installed.",
+                        "learnerTamil": "① ஆம், பொருத்த வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 네, 설치할 줄 알아요.",
+                        "learnerEnglish": "② Yes, I know how to install it.",
+                        "learnerTamil": "② ஆம், பொருத்தத் தெரியும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 설치해 놓았어요.",
+                        "learnerEnglish": "③ No, I have already installed it.",
+                        "learnerTamil": "③ இல்லை, பொருத்தி வைத்துவிட்டேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 설치하는 중이에요.",
+                        "learnerEnglish": "④ No, I am installing it now.",
+                        "learnerTamil": "④ இல்லை, பொருத்திக்கொண்டிருக்கிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு வினாவுக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 철근을 강하게 결속해야 돼요.",
+                        "learnerEnglish": "① The rebar must be tied tightly.",
+                        "learnerTamil": "① இரும்புக் கம்பிகளை வலுவாகக் கட்ட வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 철근의 교차점을 결속해야 돼요.",
+                        "learnerEnglish": "② The rebar intersections must be tied.",
+                        "learnerTamil": "② இரும்புக் கம்பிகள் சந்திக்கும் இடத்தைக் கட்ட வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 결속선과 결속핸들이 있어야 돼요.",
+                        "learnerEnglish": "③ You need binding wire and a rebar tying handle.",
+                        "learnerTamil": "③ கட்டுக் கம்பியும் கம்பி கட்டும் கைக்கருவியும் வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 철근 배근 작업이 끝나면 결속해요.",
+                        "learnerEnglish": "④ We tie it once the rebar arrangement work is finished.",
+                        "learnerTamil": "④ கம்பி அமைக்கும் வேலை முடிந்ததும் கட்டுகிறோம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 그래요? 몇 개나 있어야 돼요?",
+                        "learnerEnglish": "① Really? How many do we need?",
+                        "learnerTamil": "① அப்படியா? எத்தனை வேண்டும்?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 그래요? 플랫타이를 쓰면 안 돼요?",
+                        "learnerEnglish": "② Really? Can’t we use flat ties?",
+                        "learnerTamil": "② அப்படியா? ஃபிளாட் டையைப் பயன்படுத்தக் கூடாதா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 그래요? 거푸집을 벌써 설치했어요?",
+                        "learnerEnglish": "③ Really? Did you already install the formwork?",
+                        "learnerTamil": "③ அப்படியா? அச்சுச் சட்டத்தை ஏற்கெனவே பொருத்திவிட்டீர்களா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 그래요? 체결 작업이 덜 끝났어요?",
+                        "learnerEnglish": "④ Really? Is the fastening work not finished yet?",
+                        "learnerTamil": "④ அப்படியா? இணைக்கும் வேலை இன்னும் முழுமையாக முடியவில்லையா?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which of the following matches what you heard?",
+                    "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 거푸집 설치를 완료했습니다.",
+                        "learnerEnglish": "① The formwork installation is complete.",
+                        "learnerTamil": "① அச்சுச் சட்டம் பொருத்தும் வேலை முடிந்துவிட்டது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 오늘 콘크리트를 타설합니다.",
+                        "learnerEnglish": "② The concrete is being poured today.",
+                        "learnerTamil": "② இன்று கான்கிரீட் ஊற்றுகிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 콘크리트 믹서가 공사장에 도착했습니다.",
+                        "learnerEnglish": "③ The concrete mixer has arrived at the construction site.",
+                        "learnerTamil": "③ கான்கிரீட் கலவை லாரி கட்டுமானத் தளத்திற்கு வந்துவிட்டது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 콘크리트 타설 후에 거푸집을 조립합니다.",
+                        "learnerEnglish": "④ The formwork is assembled after the concrete is poured.",
+                        "learnerTamil": "④ கான்கிரீட் ஊற்றிய பிறகு அச்சுச் சட்டத்தைப் பொருத்துகிறார்கள்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1's picture choices are preserved in the page illustration; no response or substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 145,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-43/listening/printed-listening-script.webp",
+            "alt": "Printed page 145 five-item listening script; the source script is not a playable recording.",
+            "width": 1345,
+            "height": 530
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 유수프 씨는 지금 무슨 일을 하고 있어요?\n여: 철근을 배근하고 있어요.",
+              "learnerEnglish": "1. Man: What work is Yusuf doing now?\nWoman: He is arranging the rebar.",
+              "learnerTamil": "1. ஆண்: யூசுஃப் இப்போது என்ன வேலை செய்துகொண்டிருக்கிறார்?\nபெண்: இரும்புக் கம்பிகளை வரிசையாக அமைத்துக்கொண்டிருக்கிறார்."
+            },
+            {
+              "korean": "2. 남: 거푸집 설치하는 방법을 알아요?",
+              "learnerEnglish": "2. Man: Do you know how to install formwork?",
+              "learnerTamil": "2. ஆண்: அச்சுச் சட்டத்தைப் பொருத்தும் முறை தெரியுமா?"
+            },
+            {
+              "korean": "3. 여: 철근을 묶을 때 뭐가 필요해요?",
+              "learnerEnglish": "3. Woman: What do you need when tying rebar?",
+              "learnerTamil": "3. பெண்: இரும்புக் கம்பிகளைக் கட்டும்போது என்ன தேவை?"
+            },
+            {
+              "korean": "4. 남: 가장 아래층 거푸집을 설치할 때에는 플랫타이가 여러 개 필요해요.",
+              "learnerEnglish": "4. Man: When installing the formwork on the lowest level, you need several flat ties.",
+              "learnerTamil": "4. ஆண்: மிகக் கீழ் அடுக்கின் அச்சுச் சட்டத்தைப் பொருத்தும்போது பல ஃபிளாட் டைகள் தேவை."
+            },
+            {
+              "korean": "5. 여: 거푸집 설치 작업도 끝났으니까 이제 콘크리트를 타설하겠네요.\n남: 네, 내일 오후에 콘크리트 믹서가 도착할걸요.\n여: 아, 그럼 오늘은 콘크리트 타설 작업이 없는 거네요.",
+              "learnerEnglish": "5. Woman: The formwork installation is finished too, so now we’ll be pouring the concrete.\nMan: Yes, the concrete mixer will probably arrive tomorrow afternoon.\nWoman: Ah, so there is no concrete pouring work today.",
+              "learnerTamil": "5. பெண்: அச்சுச் சட்டம் பொருத்தும் வேலையும் முடிந்துவிட்டதால் இனி கான்கிரீட் ஊற்றுவோம் போலிருக்கிறது.\nஆண்: ஆம், நாளை பிற்பகலில் அநேகமாகக் கான்கிரீட் கலவை லாரி வந்து சேரும்.\nபெண்: ஓ, அப்படியானால் இன்று கான்கிரீட் ஊற்றும் வேலை இல்லை."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

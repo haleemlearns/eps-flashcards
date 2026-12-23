@@ -1,0 +1,1236 @@
+{
+  "chapter": 41,
+  "slug": "chapter-41",
+  "title": "섬유 제조",
+  "englishTitle": "Textile Manufacturing",
+  "description": "Learn vocabulary for yarn storage and the dyeing process, use -거나 and -아야/어야, and explore Korea’s textile and fashion industry.",
+  "heroImage": "/images/chapter-41/hero-textile-manufacturing.webp",
+  "categoryDescriptions": {
+    "Yarn Storage and Management": "Twelve illustrated expressions about storing and managing yarn, printed on page 117.",
+    "Yarn Storage and Management Related Words": "Eight related words printed in the page 117 vocabulary panel.",
+    "Fiber Types": "Six natural and synthetic fiber names shown in the page 120 diagram.",
+    "Dyeing Process": "Eight illustrated actions from the dyeing process, printed on page 120.",
+    "Dyeing Process Related Words": "Nine related dyeing-process words printed in the page 120 vocabulary panel."
+  },
+  "practicePattern": {
+    "korean": "원사는 온도와 습도에 민감해서 변색되거나 오염되기 쉬워요.",
+    "romanization": "Wonsaneun ondo-wa seupdoye mingamhaeseo byeonsaekdoegeona oyeomdoegi swiweoyo.",
+    "tamilMeaning": "நூல் வெப்பநிலை மற்றும் ஈரப்பதத்திற்கு உணர்திறன் கொண்டதால், அதன் நிறம் மாறவோ மாசுபடவோ எளிது.",
+    "englishMeaning": "Yarn is sensitive to temperature and humidity, so it is easily discolored or contaminated.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "choice-or-alternative-geona",
+      "koreanPattern": "-거나",
+      "tamilTitle": "இரண்டு அல்லது அதற்கு மேற்பட்ட செயல்கள் அல்லது நிலைகளில் ஒன்றைக் குறிக்கும் -거나",
+      "beginnerSummaryTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட செயல்கள் அல்லது நிலைகளைச் சொல்லி, அவற்றில் ஒன்றைத் தேர்வு செய்யும்போது வினைச்சொல் அல்லது பெயரடையுடன் -거나 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அல்லது பெயரடையுடன் -거나",
+          "formula": "동사·형용사 어간 + -거나 · 덥다 → 덥거나 · 지르다 → 지르거나",
+          "explanationTamil": "இரண்டு அல்லது அதற்கு மேற்பட்ட செயல்கள் அல்லது நிலைகளில் ஒன்றைத் தேர்வு செய்வதைக் காட்ட, வினைச்சொல் அல்லது பெயரடை வேருடன் -거나 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업장에서 소리를 지르거나 짜증을 내면 안 돼요.",
+          "romanization": "Jageopjangeseo sorireul jireugeona jjajeungeul naemyeon an dwaeyo.",
+          "tamilMeaning": "வேலை இடத்தில் சத்தமிடவோ எரிச்சல் அடையவோ கூடாது.",
+          "source": "textbook",
+          "sourcePage": 118
+        },
+        {
+          "korean": "날씨가 너무 덥거나 추우면 밖에서 작업할 수 없어요.",
+          "romanization": "Nalssiga neomu deopgeona chuumyeon bakkeseo jageophal su eopseoyo.",
+          "tamilMeaning": "வானிலை மிகவும் சூடாகவோ குளிராகவோ இருந்தால் வெளியே வேலை செய்ய முடியாது.",
+          "source": "textbook",
+          "sourcePage": 118
+        },
+        {
+          "korean": "트럭에 물건을 실을 때 너무 높이 쌓거나 적재 중량을 지키지 않으면 안 돼요.",
+          "romanization": "Teureoge mulgeoneul sireul ttae neomu nopi ssageona jeokjae jungnyangeul jikiji aneumyeon an dwaeyo.",
+          "tamilMeaning": "லாரியில் பொருட்களை ஏற்றும்போது மிக உயரமாக அடுக்கவோ ஏற்றச் சுமை வரம்பை மீறவோ கூடாது.",
+          "source": "textbook",
+          "sourcePage": 118
+        },
+        {
+          "korean": "작업대가 정리되어 있지 않으면 공구에 손이나 발을 다칠 수 있어요.",
+          "romanization": "Jageopdaega jeongridoeeo itji aneumyeon gonggue sonina bareul dachil su isseoyo.",
+          "tamilMeaning": "வேலை மேசை ஒழுங்காக இல்லாவிட்டால் கருவியால் கை அல்லது காலில் காயம் ஏற்படலாம்.",
+          "source": "textbook",
+          "sourcePage": 118
+        },
+        {
+          "korean": "비가 오니까 실내에서 탁구나 치자.",
+          "romanization": "Biga onikka silnaeeseo takguna chija.",
+          "tamilMeaning": "மழை பெய்வதால் உள்ளே மேசைப் பந்தாட்டம் விளையாடலாம்.",
+          "source": "textbook",
+          "sourcePage": 118
+        }
+      ],
+      "tipTamil": "பெயர்ச்சொற்களுடன் -거나-க்கு இணையான தேர்வைக் காட்ட ‘(이)나’ பயன்படுத்தப்படுகிறது; சில நேரங்களில் அடுத்த சிறந்த தேர்வையும் குறிக்கும்.",
+      "sourcePages": [
+        118
+      ]
+    },
+    {
+      "id": "necessary-condition-aya-eoya",
+      "koreanPattern": "-아야/어야",
+      "tamilTitle": "ஒரு செயலை நிறைவேற்றத் தேவையான நிபந்தனையைக் குறிக்கும் -아야/어야",
+      "beginnerSummaryTamil": "பின்னர் சொல்லப்படும் செயல் அல்லது முடிவு நடைபெற, முன் கூறிய செயல் அவசியம் என்பதை -아야/어야 காட்டுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ அல்லது ㅗ உயிரொலி",
+          "formula": "ㅏ·ㅗ → -아야 · 담다 → 담아야",
+          "explanationTamil": "வினைச்சொல் அல்லது பெயரடை வேரின் கடைசி உயிரொலி ㅏ அல்லது ㅗ ஆக இருந்தால் -아야 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "மற்ற உயிரொலிகள்",
+          "formula": "மற்ற உயிரொலிகள் → -어야 · 만들다 → 만들어야",
+          "explanationTamil": "வேரின் கடைசி உயிரொலி ㅏ அல்லது ㅗ அல்லாவிட்டால் -어야 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்கள்",
+          "formula": "하다 → -해야 · 검사하다 → 검사해야",
+          "explanationTamil": "하다-இல் முடியும் வினைச்சொற்கள் -해야 என்ற வடிவத்தைப் பெறுகின்றன."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "동료들과 사이가 좋아야 회사 생활을 즐겁게 할 수 있어요.",
+          "romanization": "Dongnyodeulgwa saiga joaya hoesa saenghwareul jeulgeopge hal su isseoyo.",
+          "tamilMeaning": "சக ஊழியர்களுடன் நல்ல உறவு இருந்தால்தான் நிறுவன வாழ்க்கையை மகிழ்ச்சியாகக் கழிக்க முடியும்.",
+          "source": "textbook",
+          "sourcePage": 121
+        },
+        {
+          "korean": "작업을 서둘러야 출하 시간 전까지 끝낼 수 있어요.",
+          "romanization": "Jageobeul seodulleoya chulha sigan jeonkkaji kkeutnael su isseoyo.",
+          "tamilMeaning": "வேலையை விரைவுபடுத்தினால்தான் அனுப்பும் நேரத்திற்கு முன் முடிக்க முடியும்.",
+          "source": "textbook",
+          "sourcePage": 121
+        },
+        {
+          "korean": "지금 출발해야 회사에 늦지 않을 거예요.",
+          "romanization": "Jigeum chulbalhaeya hoesae neutji aneul geoyeyo.",
+          "tamilMeaning": "இப்போது புறப்பட்டால்தான் நிறுவனத்திற்கு தாமதமாகச் செல்லாமல் இருக்க முடியும்.",
+          "source": "textbook",
+          "sourcePage": 121
+        }
+      ],
+      "tipTamil": "முன் வரும் செயல் அவசியமான நிபந்தனை; அதன் பிறகான பகுதியில் கிடைக்கும் முடிவைக் கூறுங்கள்.",
+      "sourcePages": [
+        121
+      ]
+    }
+  ],
+  "source": {
+    "file": "41.pdf (user-provided source)",
+    "pages": "Printed pages 116–125",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 116–125. The source-book sidecar preserves the opener and objectives, all 43 vocabulary entries from pages 117 and 120, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the Korea textile and fashion article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "limitations": [
+      "Tracks 228, 229, 230, 231, and 232 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Grammar and vocabulary exercises, matching tasks, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Yarn Storage and Management",
+    "Yarn Storage and Management Related Words",
+    "Fiber Types",
+    "Dyeing Process",
+    "Dyeing Process Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch41-v001",
+      "chapter": 41,
+      "korean": "원사",
+      "romanization": "wonsa",
+      "tamilMeaning": "துணி நெய்யப் பயன்படும் நூல்.",
+      "englishMeaning": "yarn",
+      "sourceEnglish": "yarn",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원사는 온도와 습도에 민감해요.",
+        "romanization": "Wonsaneun ondo-wa seupdo-e mingamhaeyo.",
+        "tamilMeaning": "நூல் வெப்பநிலை மற்றும் ஈரப்பதத்திற்கு உணர்திறன் கொண்டது.",
+        "englishMeaning": "Yarn is sensitive to temperature and humidity.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v002",
+      "chapter": 41,
+      "korean": "습도",
+      "romanization": "seupdo",
+      "tamilMeaning": "ஈரப்பதம்.",
+      "englishMeaning": "humidity",
+      "sourceEnglish": "humidity",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고의 습도를 매일 확인해요.",
+        "romanization": "Changgo-ui seupdoreul maeil hwaginhaeyo.",
+        "tamilMeaning": "கிடங்கின் ஈரப்பதத்தை தினமும் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the warehouse humidity every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v003",
+      "chapter": 41,
+      "korean": "습하다",
+      "romanization": "seuphada",
+      "tamilMeaning": "ஈரமாக இருத்தல்.",
+      "englishMeaning": "to be humid",
+      "sourceEnglish": "to be humid",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장마철에는 창고가 습해요.",
+        "romanization": "Jangmacheoreneun changgoga seuphaeyo.",
+        "tamilMeaning": "மழைக்காலத்தில் கிடங்கு ஈரமாக இருக்கும்.",
+        "englishMeaning": "The warehouse is humid during the rainy season.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v004",
+      "chapter": 41,
+      "korean": "건조하다",
+      "romanization": "geonjohada",
+      "tamilMeaning": "உலர்ந்திருத்தல்.",
+      "englishMeaning": "to be dry",
+      "sourceEnglish": "to be dry",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이곳은 너무 건조해요.",
+        "romanization": "Igos-eun neomu geonjohaeyo.",
+        "tamilMeaning": "இந்த இடம் மிகவும் உலர்ந்துள்ளது.",
+        "englishMeaning": "This place is too dry.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v005",
+      "chapter": 41,
+      "korean": "조절하다",
+      "romanization": "jojeolhada",
+      "tamilMeaning": "சரிசெய்தல்.",
+      "englishMeaning": "to adjust",
+      "sourceEnglish": "to adjust",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도를 적절하게 조절하세요.",
+        "romanization": "Ondoreul jeokjeolhage jojeolhaseyo.",
+        "tamilMeaning": "வெப்பநிலையைப் பொருத்தமாகச் சரிசெய்யுங்கள்.",
+        "englishMeaning": "Adjust the temperature appropriately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v006",
+      "chapter": 41,
+      "korean": "측정하다",
+      "romanization": "cheukjeonghada",
+      "tamilMeaning": "அளவிடுதல்.",
+      "englishMeaning": "to measure",
+      "sourceEnglish": "to measure",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온습도계로 습도를 측정해요.",
+        "romanization": "Onseupdogyero seupdoreul cheukjeonghaeyo.",
+        "tamilMeaning": "வெப்பநிலை-ஈரப்பத அளவுகோலால் ஈரப்பதத்தை அளக்கிறோம்.",
+        "englishMeaning": "We measure humidity with a thermo-hygrometer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v007",
+      "chapter": 41,
+      "korean": "유지하다",
+      "romanization": "yujihada",
+      "tamilMeaning": "பராமரித்தல்; நிலையாக வைத்திருத்தல்.",
+      "englishMeaning": "to maintain",
+      "sourceEnglish": "to maintain",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "적정한 습도를 유지해야 해요.",
+        "romanization": "Jeokjeonghan seupdoreul yujihaya haeyo.",
+        "tamilMeaning": "சரியான ஈரப்பதத்தைப் பராமரிக்க வேண்டும்.",
+        "englishMeaning": "You need to maintain the appropriate humidity.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v008",
+      "chapter": 41,
+      "korean": "일정하다",
+      "romanization": "iljeonghada",
+      "tamilMeaning": "ஒரே சீராக இருத்தல்.",
+      "englishMeaning": "to be consistent",
+      "sourceEnglish": "to be consistent",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고 온도를 일정하게 유지하세요.",
+        "romanization": "Changgo ondoreul iljeonghage yujihaseyo.",
+        "tamilMeaning": "கிடங்கின் வெப்பநிலையை ஒரே சீராக வைத்திருங்கள்.",
+        "englishMeaning": "Keep the warehouse temperature consistent.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v009",
+      "chapter": 41,
+      "korean": "직사광선을 피하다",
+      "romanization": "jiksagwangseoneul pihada",
+      "tamilMeaning": "நேரடி சூரிய ஒளியைத் தவிர்த்தல்.",
+      "englishMeaning": "to avoid direct sunlight",
+      "sourceEnglish": "to avoid direct sunlight",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원사는 직사광선을 피해 보관하세요.",
+        "romanization": "Wonsaneun jiksagwangseoneul pihae bogwanhaseyo.",
+        "tamilMeaning": "நூலை நேரடி சூரிய ஒளி படாமல் சேமியுங்கள்.",
+        "englishMeaning": "Store the yarn away from direct sunlight.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v010",
+      "chapter": 41,
+      "korean": "통풍이 잘되다",
+      "romanization": "tongpungi jaldoeda",
+      "tamilMeaning": "நல்ல காற்றோட்டம் இருக்குதல்.",
+      "englishMeaning": "to be well-ventilated",
+      "sourceEnglish": "to be well-ventilated",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통풍이 잘되는 곳에 원사를 보관해요.",
+        "romanization": "Tongpungi jaldoeneun gose wonsareul bogwanhaeyo.",
+        "tamilMeaning": "நல்ல காற்றோட்டமுள்ள இடத்தில் நூலைச் சேமிக்கிறோம்.",
+        "englishMeaning": "We store the yarn in a well-ventilated place.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v011",
+      "chapter": 41,
+      "korean": "변색되다",
+      "romanization": "byeonsaekdoeda",
+      "tamilMeaning": "நிறம் மாறுதல்.",
+      "englishMeaning": "to discolor",
+      "sourceEnglish": "to discolor",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도가 너무 높으면 원사가 변색돼요.",
+        "romanization": "Ondoga neomu nopeumyeon wonsaga byeonsaekdwaeyo.",
+        "tamilMeaning": "வெப்பநிலை மிக அதிகமாக இருந்தால் நூலின் நிறம் மாறும்.",
+        "englishMeaning": "The yarn discolors if the temperature is too high.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v012",
+      "chapter": 41,
+      "korean": "오염되다",
+      "romanization": "oyeomdoeda",
+      "tamilMeaning": "மாசுபடுதல்.",
+      "englishMeaning": "to be contaminated",
+      "sourceEnglish": "to be contaminated",
+      "category": "Yarn Storage and Management",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원사가 오염되지 않도록 조심하세요.",
+        "romanization": "Wonsaga oyeomdoeji antorok josimhaseyo.",
+        "tamilMeaning": "நூல் மாசுபடாமல் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful not to contaminate the yarn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-management"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v013",
+      "chapter": 41,
+      "korean": "약해지다",
+      "romanization": "yakhajida",
+      "tamilMeaning": "பலவீனமடைதல்.",
+      "englishMeaning": "to weaken",
+      "sourceEnglish": "to weaken",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "열에 오래 노출되면 원사가 약해질 수 있어요.",
+        "romanization": "Yeore orae nochuldoemyeon wonsaga yakhaejil su isseoyo.",
+        "tamilMeaning": "வெப்பத்தில் நீண்ட நேரம் இருந்தால் நூல் பலவீனமடையலாம்.",
+        "englishMeaning": "Yarn can weaken if it is exposed to heat for a long time.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v014",
+      "chapter": 41,
+      "korean": "장마철",
+      "romanization": "jangmacheol",
+      "tamilMeaning": "மழைக்காலம்.",
+      "englishMeaning": "rainy season",
+      "sourceEnglish": "rainy season",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장마철에는 습도 관리가 중요해요.",
+        "romanization": "Jangmacheoreneun seupdo gwalliga jungyohaeyo.",
+        "tamilMeaning": "மழைக்காலத்தில் ஈரப்பதத்தைப் பராமரிப்பது முக்கியம்.",
+        "englishMeaning": "Humidity management is important during the rainy season.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v015",
+      "chapter": 41,
+      "korean": "민감하다",
+      "romanization": "mingamhada",
+      "tamilMeaning": "உணர்திறன் கொண்டிருத்தல்.",
+      "englishMeaning": "to be sensitive",
+      "sourceEnglish": "to be sensitive",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원사는 온도 변화에 민감해요.",
+        "romanization": "Wonsaneun ondo byeonhwa-e mingamhaeyo.",
+        "tamilMeaning": "நூல் வெப்பநிலை மாற்றத்திற்கு உணர்திறன் கொண்டது.",
+        "englishMeaning": "Yarn is sensitive to changes in temperature.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v016",
+      "chapter": 41,
+      "korean": "주기적",
+      "romanization": "jugijeok",
+      "tamilMeaning": "காலமுறை சார்ந்த.",
+      "englishMeaning": "periodic",
+      "sourceEnglish": "periodic",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도와 습도를 주기적으로 확인해요.",
+        "romanization": "Ondo-wa seupdoreul jugijeogeuro hwaginhaeyo.",
+        "tamilMeaning": "வெப்பநிலையையும் ஈரப்பதத்தையும் காலமுறைப்படி சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check the temperature and humidity periodically.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v017",
+      "chapter": 41,
+      "korean": "관리 대장",
+      "romanization": "gwalli daejang",
+      "tamilMeaning": "பராமரிப்புப் பதிவேடு.",
+      "englishMeaning": "control log",
+      "sourceEnglish": "control log",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "측정한 값을 관리 대장에 기록하세요.",
+        "romanization": "Cheukjeonghan gapseul gwalli daejang-e girokhaseyo.",
+        "tamilMeaning": "அளவிட்ட மதிப்புகளைப் பராமரிப்புப் பதிவேட்டில் பதிவு செய்யுங்கள்.",
+        "englishMeaning": "Record the measured values in the control log.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v018",
+      "chapter": 41,
+      "korean": "온습도계",
+      "romanization": "onseupdogye",
+      "tamilMeaning": "வெப்பநிலை-ஈரப்பத அளவுகோல்.",
+      "englishMeaning": "hygrothermograph",
+      "sourceEnglish": "hygrothermograph",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온습도계로 온도와 습도를 확인해요.",
+        "romanization": "Onseupdogyero ondo-wa seupdoreul hwaginhaeyo.",
+        "tamilMeaning": "வெப்பநிலை-ஈரப்பத அளவுகோலால் இரண்டையும் சரிபார்க்கிறோம்.",
+        "englishMeaning": "We check both temperature and humidity with a hygrothermograph.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v019",
+      "chapter": 41,
+      "korean": "적정",
+      "romanization": "jeokjeong",
+      "tamilMeaning": "பொருத்தமான; சரியான.",
+      "englishMeaning": "appropriate",
+      "sourceEnglish": "appropriate",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "적정 습도를 유지하는 게 중요해요.",
+        "romanization": "Jeokjeong seupdoreul yujihaneun ge jungyohaeyo.",
+        "tamilMeaning": "பொருத்தமான ஈரப்பதத்தைப் பராமரிப்பது முக்கியம்.",
+        "englishMeaning": "It is important to maintain appropriate humidity.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v020",
+      "chapter": 41,
+      "korean": "벌레",
+      "romanization": "beolle",
+      "tamilMeaning": "பூச்சி.",
+      "englishMeaning": "bug",
+      "sourceEnglish": "bug",
+      "category": "Yarn Storage and Management Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벌레가 생기지 않도록 창고를 청소해요.",
+        "romanization": "Beollega saenggiji antorok changgoreul cheongsohaeyo.",
+        "tamilMeaning": "பூச்சிகள் வராதபடி கிடங்கைச் சுத்தம் செய்கிறோம்.",
+        "englishMeaning": "We clean the warehouse so that bugs do not appear.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "yarn-storage-related-words"
+      ],
+      "sourcePage": 117
+    },
+    {
+      "id": "ch41-v021",
+      "chapter": 41,
+      "korean": "면",
+      "romanization": "myeon",
+      "tamilMeaning": "பருத்தி.",
+      "englishMeaning": "cotton",
+      "sourceEnglish": "cotton",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "면은 천연 섬유예요.",
+        "romanization": "Myeoneun cheonyeon seom-yuyeyo.",
+        "tamilMeaning": "பருத்தி ஒரு இயற்கை நார்.",
+        "englishMeaning": "Cotton is a natural fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v022",
+      "chapter": 41,
+      "korean": "모",
+      "romanization": "mo",
+      "tamilMeaning": "கம்பளி நார்.",
+      "englishMeaning": "wool",
+      "sourceEnglish": "wool",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모는 따뜻한 천연 섬유예요.",
+        "romanization": "Moneun ttatteuthan cheonyeon seom-yeyo.",
+        "tamilMeaning": "கம்பளி ஒரு வெப்பமான இயற்கை நார்.",
+        "englishMeaning": "Wool is a warm natural fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v023",
+      "chapter": 41,
+      "korean": "견",
+      "romanization": "gyeon",
+      "tamilMeaning": "பட்டு.",
+      "englishMeaning": "silk",
+      "sourceEnglish": "silk",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "견은 부드러운 천연 섬유예요.",
+        "romanization": "Gyeoneun budeureoun cheonyeon seom-yeyo.",
+        "tamilMeaning": "பட்டு ஒரு மென்மையான இயற்கை நார்.",
+        "englishMeaning": "Silk is a soft natural fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v024",
+      "chapter": 41,
+      "korean": "나일론",
+      "romanization": "naillon",
+      "tamilMeaning": "நைலான்.",
+      "englishMeaning": "nylon",
+      "sourceEnglish": "nylon",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나일론은 합성 섬유예요.",
+        "romanization": "Nailloneun hapseong seom-yuyeyo.",
+        "tamilMeaning": "நைலான் ஒரு செயற்கை நார்.",
+        "englishMeaning": "Nylon is a synthetic fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v025",
+      "chapter": 41,
+      "korean": "아크릴",
+      "romanization": "akeuril",
+      "tamilMeaning": "அக்ரிலிக்.",
+      "englishMeaning": "acrylic",
+      "sourceEnglish": "acrylic",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아크릴 섬유는 가벼워요.",
+        "romanization": "Akeuril seomyuneun gabyeowoyo.",
+        "tamilMeaning": "அக்ரிலிக் நார் எடை குறைவானது.",
+        "englishMeaning": "Acrylic fiber is lightweight.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v026",
+      "chapter": 41,
+      "korean": "폴리에스터",
+      "romanization": "pollieseuteo",
+      "tamilMeaning": "பாலியஸ்டர்.",
+      "englishMeaning": "polyester",
+      "sourceEnglish": "polyester",
+      "category": "Fiber Types",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "폴리에스터는 합성 섬유입니다.",
+        "romanization": "Pollieseuteoneun hapseong seomyu-imnida.",
+        "tamilMeaning": "பாலியஸ்டர் ஒரு செயற்கை நார்.",
+        "englishMeaning": "Polyester is a synthetic fiber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "fiber-types"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v027",
+      "chapter": 41,
+      "korean": "원단을 넣다",
+      "romanization": "wondaneul neohda",
+      "tamilMeaning": "துணியை உள்ளே இடுதல்.",
+      "englishMeaning": "to put in the fabric",
+      "sourceEnglish": "to put in the fabric",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "염색기에 원단을 넣어요.",
+        "romanization": "Yeomsaekgie wondaneul neoeoyo.",
+        "tamilMeaning": "துணியைச் சாயமிடும் இயந்திரத்தில் இடுகிறோம்.",
+        "englishMeaning": "We put the fabric into the dyeing machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v028",
+      "chapter": 41,
+      "korean": "약품을 넣다",
+      "romanization": "yakpumeul neohda",
+      "tamilMeaning": "இரசாயனப் பொருட்களைச் சேர்த்தல்.",
+      "englishMeaning": "to add chemicals",
+      "sourceEnglish": "to add chemicals",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "염색할 때 약품을 넣어요.",
+        "romanization": "Yeomsaekhal ttae yakpumeul neoeoyo.",
+        "tamilMeaning": "சாயமிடும்போது இரசாயனப் பொருட்களைச் சேர்க்கிறோம்.",
+        "englishMeaning": "We add chemicals during dyeing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v029",
+      "chapter": 41,
+      "korean": "표백하다",
+      "romanization": "pyobaekhada",
+      "tamilMeaning": "வெளுப்பாக்குதல்.",
+      "englishMeaning": "to bleach",
+      "sourceEnglish": "to bleach",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원단을 표백해서 하얗게 만들어요.",
+        "romanization": "Wondaneul pyobaekhaeseo hayake mandeureoyo.",
+        "tamilMeaning": "துணியை வெளுப்பாக்கி வெள்ளையாக மாற்றுகிறோம்.",
+        "englishMeaning": "We bleach the fabric to make it white.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v030",
+      "chapter": 41,
+      "korean": "원단을 펴다",
+      "romanization": "wondaneul pyeoda",
+      "tamilMeaning": "துணியை விரித்தல்.",
+      "englishMeaning": "to spread the fabric",
+      "sourceEnglish": "to spread the fabric",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "염색하기 전에 원단을 펴요.",
+        "romanization": "Yeomsaekhagi jeone wondaneul pyeoyo.",
+        "tamilMeaning": "சாயமிடுவதற்கு முன் துணியை விரிக்கிறோம்.",
+        "englishMeaning": "We spread the fabric before dyeing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v031",
+      "chapter": 41,
+      "korean": "염료를 섞다",
+      "romanization": "yeomnyoreul seokda",
+      "tamilMeaning": "சாயங்களை கலத்தல்.",
+      "englishMeaning": "to mix dyes",
+      "sourceEnglish": "to mix dyes",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원하는 색이 나오도록 염료를 섞어요.",
+        "romanization": "Wonhaneun saegi naodorok yeomnyoreul seogeoyo.",
+        "tamilMeaning": "விரும்பிய நிறம் கிடைக்க சாயங்களைக் கலக்கிறோம்.",
+        "englishMeaning": "We mix dyes to get the color we want.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v032",
+      "chapter": 41,
+      "korean": "염색하다",
+      "romanization": "yeomsaekhada",
+      "tamilMeaning": "சாயமிடுதல்.",
+      "englishMeaning": "to dye",
+      "sourceEnglish": "to dye",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원사를 파란색으로 염색해요.",
+        "romanization": "Wonsareul paransaekeuro yeomsaekhaeyo.",
+        "tamilMeaning": "நூலுக்கு நீல நிறத்தில் சாயமிடுகிறோம்.",
+        "englishMeaning": "We dye the yarn blue.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v033",
+      "chapter": 41,
+      "korean": "세척하다",
+      "romanization": "secheokhada",
+      "tamilMeaning": "கழுவுதல்.",
+      "englishMeaning": "to wash",
+      "sourceEnglish": "to wash",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "염색이 끝난 후 원단을 세척해요.",
+        "romanization": "Yeomsaegi kkeunnan hu wondaneul secheokhaeyo.",
+        "tamilMeaning": "சாயமிடுதல் முடிந்ததும் துணியைக் கழுவுகிறோம்.",
+        "englishMeaning": "We wash the fabric after dyeing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v034",
+      "chapter": 41,
+      "korean": "건조하다/말리다",
+      "romanization": "geonjohada/mallida",
+      "tamilMeaning": "உலர்த்துதல்.",
+      "englishMeaning": "to dry",
+      "sourceEnglish": "to dry",
+      "category": "Dyeing Process",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "세척한 원단을 건조해요.",
+        "romanization": "Secheokhan wondaneul geonjohaeyo.",
+        "tamilMeaning": "கழுவிய துணியை உலர்த்துகிறோம்.",
+        "englishMeaning": "We dry the washed fabric.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v035",
+      "chapter": 41,
+      "korean": "하얗다",
+      "romanization": "hayata",
+      "tamilMeaning": "வெள்ளையாக இருத்தல்.",
+      "englishMeaning": "to be white",
+      "sourceEnglish": "to be white",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 원단은 하얘요.",
+        "romanization": "I wondaneun hayaeyo.",
+        "tamilMeaning": "இந்தத் துணி வெள்ளையாக உள்ளது.",
+        "englishMeaning": "This fabric is white.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v036",
+      "chapter": 41,
+      "korean": "불순물",
+      "romanization": "bulsunmul",
+      "tamilMeaning": "அசுத்தங்கள்; மாசுக்கள்.",
+      "englishMeaning": "impurities",
+      "sourceEnglish": "impurities",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원단에 불순물이 있어요.",
+        "romanization": "Wondane bulsunmuri isseoyo.",
+        "tamilMeaning": "துணியில் அசுத்தங்கள் உள்ளன.",
+        "englishMeaning": "There are impurities in the fabric.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v037",
+      "chapter": 41,
+      "korean": "제거하다",
+      "romanization": "jegeohada",
+      "tamilMeaning": "நீக்குதல்.",
+      "englishMeaning": "to remove",
+      "sourceEnglish": "to remove",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "염색 전에 불순물을 제거해야 해요.",
+        "romanization": "Yeomsaek jeone bulsunmureul jegeohaeya haeyo.",
+        "tamilMeaning": "சாயமிடுவதற்கு முன் அசுத்தங்களை நீக்க வேண்டும்.",
+        "englishMeaning": "You need to remove impurities before dyeing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v038",
+      "chapter": 41,
+      "korean": "탈수",
+      "romanization": "talsu",
+      "tamilMeaning": "நீரை நீக்கும் செயல்முறை.",
+      "englishMeaning": "water removal",
+      "sourceEnglish": "water removal",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "탈수가 끝난 원단을 말려요.",
+        "romanization": "Talsuga kkeunnan wondaneul mallyeoyo.",
+        "tamilMeaning": "நீரை நீக்கும் செயல் முடிந்த துணியை உலர்த்துகிறோம்.",
+        "englishMeaning": "We dry the fabric after water removal.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v039",
+      "chapter": 41,
+      "korean": "서두르다",
+      "romanization": "seodureuda",
+      "tamilMeaning": "அவசரப்படுதல்.",
+      "englishMeaning": "to hurry",
+      "sourceEnglish": "to hurry",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 있으니 서두르지 마세요.",
+        "romanization": "Sigani isseuni seodureuji maseyo.",
+        "tamilMeaning": "நேரம் இருப்பதால் அவசரப்பட வேண்டாம்.",
+        "englishMeaning": "There is time, so do not hurry.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v040",
+      "chapter": 41,
+      "korean": "고르다",
+      "romanization": "goreuda",
+      "tamilMeaning": "சீராக; மென்மையாக இருத்தல்.",
+      "englishMeaning": "to be smooth",
+      "sourceEnglish": "to be smooth",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원단을 고르게 펴 주세요.",
+        "romanization": "Wondaneul goreuge pyeo juseyo.",
+        "tamilMeaning": "துணியைச் சீராக விரியுங்கள்.",
+        "englishMeaning": "Please spread the fabric evenly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v041",
+      "chapter": 41,
+      "korean": "엉키다",
+      "romanization": "eongkida",
+      "tamilMeaning": "சிக்கிக்கொள்ளுதல்.",
+      "englishMeaning": "to tangle",
+      "sourceEnglish": "to tangle",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원단이 자꾸 엉켜요.",
+        "romanization": "Wondani jakku eongkyeoyo.",
+        "tamilMeaning": "துணி அடிக்கடி சிக்கிக்கொள்கிறது.",
+        "englishMeaning": "The fabric keeps getting tangled.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v042",
+      "chapter": 41,
+      "korean": "막대기",
+      "romanization": "makdaegi",
+      "tamilMeaning": "குச்சி.",
+      "englishMeaning": "stick",
+      "sourceEnglish": "stick",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "막대기로 원단을 저어요.",
+        "romanization": "Makdaegiro wondaneul jeoeoyo.",
+        "tamilMeaning": "குச்சியால் துணியை கிளறுகிறோம்.",
+        "englishMeaning": "We stir the fabric with a stick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    },
+    {
+      "id": "ch41-v043",
+      "chapter": 41,
+      "korean": "젓다",
+      "romanization": "jeotda",
+      "tamilMeaning": "கிளறுதல்.",
+      "englishMeaning": "to stir",
+      "sourceEnglish": "to stir",
+      "category": "Dyeing Process Related Words",
+      "image": "/images/chapter-41/vocabulary/items/ch41-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "막대기로 염료를 저어요.",
+        "romanization": "Makdaegiro yeomnyoreul jeoeoyo.",
+        "tamilMeaning": "குச்சியால் சாயத்தைக் கிளறுகிறோம்.",
+        "englishMeaning": "We stir the dye with a stick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-41",
+        "dyeing-process-related-words"
+      ],
+      "sourcePage": 120
+    }
+  ]
+}

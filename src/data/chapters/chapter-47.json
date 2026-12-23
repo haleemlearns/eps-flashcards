@@ -1,0 +1,1123 @@
+{
+  "chapter": 47,
+  "slug": "chapter-47",
+  "title": "연안 어업과 양식",
+  "englishTitle": "Coastal Fishery and Aquaculture",
+  "description": "Learn vocabulary for fishing tools, net care, and aquaculture farms, say what happens while something else is going on with -는 동안에, talk about decisions and plans with -기로 하다, and read about Korea's aquaculture industry.",
+  "heroImage": "/images/chapter-47/hero-coastal-fishery-and-aquaculture.webp",
+  "categoryDescriptions": {
+    "Fishery Tools": "Twelve tools and pieces of equipment for fishing pictured on page 177.",
+    "Fishery Activities": "Four things people do with a fishing net, pictured on page 177.",
+    "Fishery Related Words": "Four useful words printed in the page 177 related-word strip.",
+    "Aquaculture Farm and Equipment": "An aquaculture farm, its tanks, fish, and equipment pictured on page 180.",
+    "Aquaculture Tasks": "Four jobs done at an aquaculture farm, pictured on page 180.",
+    "Aquaculture Related Words": "Eight useful words printed in the page 180 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "오늘 그물을 수선하기로 했지요?",
+    "romanization": "Oneul geumureul suseonhagiro haetjiyo?",
+    "tamilMeaning": "இன்று வலையைப் பழுதுபார்க்க முடிவு செய்தோம் அல்லவா?",
+    "englishMeaning": "We decided to mend the net today, right?",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "while-doing-neun-dongane",
+      "koreanPattern": "-는 동안에",
+      "tamilTitle": "ஒரு செயல் நடக்கும் நேரத்தில்: ‘…செய்துகொண்டிருக்கும்போது’",
+      "beginnerSummaryTamil": "ஒரு செயல் தொடர்ந்து நடக்கும் நேரத்தைச் சொல்ல வினைச்சொல்லுடன் -는 동안에 சேர்க்கப்படுகிறது. அந்த நேரத்தில் வேறொரு செயல் நடக்கிறது அல்லது நடக்க வேண்டும் என்று அடுத்த பகுதியில் சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் + -는 동안에",
+          "formula": "작동하다 → 작동하는 동안에 · 끌어올리다 → 끌어올리는 동안에",
+          "explanationTamil": "வினைச்சொல்லின் 다-வை நீக்கி -는 동안에 சேர்க்கவும். இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் -는 தான் வரும்."
+        },
+        {
+          "titleTamil": "வேர் ㄹ இல் முடிந்தால்",
+          "formula": "만들다 → 만드는 동안에",
+          "explanationTamil": "வேர் ㄹ இல் முடிந்தால் -는 க்கு முன் அந்த ㄹ நீங்கும்."
+        },
+        {
+          "titleTamil": "‘에’ இல்லாமலும் சொல்லலாம்",
+          "formula": "세척하는 동안에 = 세척하는 동안",
+          "explanationTamil": "பேச்சில் 에-வை விட்டுவிட்டு -는 동안 என்று மட்டும் சொல்லலாம்; பொருள் மாறாது."
+        },
+        {
+          "titleTamil": "கால அளவைக் குறிக்கும் பெயர்ச்சொல் + 동안에",
+          "formula": "일주일 + 동안(에) → 일주일 동안(에)",
+          "explanationTamil": "வாரம், மணி நேரம் போன்ற கால அளவைக் குறிக்கும் பெயர்ச்சொல்லுடன் -는 இல்லாமல் நேரடியாக 동안에 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "기계가 작동하는 동안(에) 소음이 발생할 수 있어요.",
+          "romanization": "Gigyega jakdonghaneun dongan(e) soeumi balsaenghal su isseoyo.",
+          "tamilMeaning": "இயந்திரம் இயங்கும்போது சத்தம் ஏற்படலாம்.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "korean": "내가 밧줄을 끌어올리는 동안(에) 다른 어구들을 정리해 주세요.",
+          "romanization": "Naega batjureul kkeureoollineun dongan(e) dareun eogudeureul jeongnihae juseyo.",
+          "tamilMeaning": "நான் கயிற்றை மேலே இழுக்கும்போது மற்ற மீன்பிடிக் கருவிகளை ஒழுங்குபடுத்துங்கள்.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "korean": "그물을 세척하는 동안(에) 푸캄 씨는 창고에 가서 밧줄 좀 가져오세요.",
+          "romanization": "Geumureul secheokhaneun dongan(e) Pukam ssineun changgoe gaseo batjul jom gajyeooseyo.",
+          "tamilMeaning": "வலையைக் கழுவும் நேரத்தில், புகாம், நீங்கள் கிடங்கிற்குச் சென்று கயிற்றைக் கொண்டு வாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 178
+        },
+        {
+          "korean": "일주일 동안 작업 교육을 받았어요.",
+          "romanization": "Iljuil dongan jageop gyoyugeul badasseoyo.",
+          "tamilMeaning": "ஒரு வாரம் வேலைப் பயிற்சி பெற்றேன்.",
+          "source": "textbook",
+          "sourcePage": 178
+        }
+      ],
+      "tipTamil": "-(으)면서 உடன் குழப்பிக்கொள்ளாதீர்கள்: -(으)면서 இல் ஒரே நபர் இரண்டு செயல்களையும் ஒன்றாகச் செய்கிறார்; -는 동안에 இல் ஒருவர் ஒன்றைச் செய்யும்போது வேறொருவர் வேறொன்றைச் செய்யலாம்.",
+      "sourcePages": [
+        178
+      ]
+    },
+    {
+      "id": "decide-or-promise-giro-hada",
+      "koreanPattern": "-기로 하다",
+      "tamilTitle": "‘…செய்ய முடிவு செய்தேன்’ என்று முடிவு, திட்டம், வாக்குறுதியைச் சொல்லுதல்",
+      "beginnerSummaryTamil": "எடுத்த முடிவு, மன உறுதி, திட்டம் அல்லது வாக்குறுதியைச் சொல்ல வினைச்சொல்லுடன் -기로 하다 சேர்க்கப்படுகிறது. முடிவு ஏற்கெனவே எடுக்கப்பட்டிருந்தால் -기로 했어요 அல்லது -기로 했습니다 என்று சொல்வார்கள்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் + -기로 하다",
+          "formula": "청소하다 → 청소하기로 하다 · 설치하다 → 설치하기로 하다",
+          "explanationTamil": "வினைச்சொல்லின் 다-வை நீக்கி -기로 하다 சேர்க்கவும். இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் வடிவம் மாறாது."
+        },
+        {
+          "titleTamil": "எடுத்த முடிவு: -기로 했어요",
+          "formula": "점검하다 → 점검하기로 했어요 / 점검하기로 했습니다",
+          "explanationTamil": "செய்ய முடிவு செய்துவிட்டோம் என்று சொல்ல 하다-வை இறந்த காலத்தில் பயன்படுத்தவும். செயல் இனிமேல்தான் நடக்கும் என்றாலும் முடிவு ஏற்கெனவே எடுக்கப்பட்டது."
+        },
+        {
+          "titleTamil": "சேர்ந்து செய்ய ஒப்புக்கொள்ளுதல்: -기로 해요",
+          "formula": "확인하다 → 같이 확인하기로 해요",
+          "explanationTamil": "‘இதைச் சேர்ந்து செய்வோம்’ என்று மற்றவரிடம் முன்மொழிய -기로 해요 என்று சொல்லலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "제가 수조를 청소하기로 했어요.",
+          "romanization": "Jega sujoreul cheongsohagiro haesseoyo.",
+          "tamilMeaning": "நான் நீர்த் தொட்டியைச் சுத்தம் செய்வதாக முடிவாகியுள்ளது.",
+          "source": "textbook",
+          "sourcePage": 181
+        },
+        {
+          "korean": "다음 주에 펌프를 설치하기로 했습니다.",
+          "romanization": "Daeum jue peompeureul seolchihagiro haetseumnida.",
+          "tamilMeaning": "அடுத்த வாரம் பம்பைப் பொருத்த முடிவு செய்துள்ளோம்.",
+          "source": "textbook",
+          "sourcePage": 181
+        },
+        {
+          "korean": "오늘 산소 공급기를 점검하기로 했습니다.",
+          "romanization": "Oneul sanso gonggeupgireul jeomgeomhagiro haetseumnida.",
+          "tamilMeaning": "இன்று ஆக்ஸிஜன் வழங்கும் கருவியை ஆய்வு செய்ய முடிவு செய்துள்ளோம்.",
+          "source": "textbook",
+          "sourcePage": 181
+        }
+      ],
+      "tipTamil": "-기로 했지요? என்று கேட்டால் ‘…செய்வதாக முடிவு செய்தோம் அல்லவா?’ என்று முன்பே பேசி முடிவு செய்ததை உறுதிப்படுத்துவதாகும்: 오늘 펌프를 설치하기로 했지요?",
+      "sourcePages": [
+        181
+      ]
+    }
+  ],
+  "source": {
+    "file": "47.pdf (user-provided source)",
+    "pages": "Printed pages 176–185",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 176–185. The source-book sidecar preserves the opener and objectives, the page 177 fishery vocabulary and unanswered matching exercise, the page 180 aquaculture vocabulary and unanswered picture conversations, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the aquaculture industry article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "limitations": [
+      "Tracks 258, 259, 260, 261, and 262 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Vocabulary matching, picture conversations, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The four related words on page 177 and the eight related words on page 180 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "The expiration date word is printed as one word (유통기한) in the page 180 vocabulary and as two (유통 기한) in the page 181 exercise. Both printed spellings are kept.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Fishery Tools",
+    "Fishery Activities",
+    "Fishery Related Words",
+    "Aquaculture Farm and Equipment",
+    "Aquaculture Tasks",
+    "Aquaculture Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch47-v001",
+      "chapter": 47,
+      "korean": "그물",
+      "romanization": "geumul",
+      "tamilMeaning": "மீன்பிடி வலை.",
+      "englishMeaning": "fishing net",
+      "sourceEnglish": "fishing net",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그물에 물고기가 많아요.",
+        "romanization": "Geumure mulgogiga manayo.",
+        "tamilMeaning": "வலையில் நிறைய மீன்கள் உள்ளன.",
+        "englishMeaning": "There are many fish in the net.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v002",
+      "chapter": 47,
+      "korean": "통발",
+      "romanization": "tongbal",
+      "tamilMeaning": "மீன் பொறி.",
+      "englishMeaning": "fish trap",
+      "sourceEnglish": "fish trap",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통발로 문어를 잡아요.",
+        "romanization": "Tongballo muneoreul jabayo.",
+        "tamilMeaning": "மீன் பொறியால் ஆக்டோபஸைப் பிடிக்கிறேன்.",
+        "englishMeaning": "I catch octopus with a fish trap.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v003",
+      "chapter": 47,
+      "korean": "양망기",
+      "romanization": "yangmanggi",
+      "tamilMeaning": "வலை இழுக்கும் இயந்திரம்.",
+      "englishMeaning": "net hauler",
+      "sourceEnglish": "net hauler",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양망기가 고장 났어요.",
+        "romanization": "Yangmanggiga gojang nasseoyo.",
+        "tamilMeaning": "வலை இழுக்கும் இயந்திரம் பழுதாகிவிட்டது.",
+        "englishMeaning": "The net hauler broke down.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v004",
+      "chapter": 47,
+      "korean": "밧줄",
+      "romanization": "batjul",
+      "tamilMeaning": "கயிறு.",
+      "englishMeaning": "rope",
+      "sourceEnglish": "rope",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밧줄을 단단히 묶으세요.",
+        "romanization": "Batjureul dandanhi mukkeuseyo.",
+        "tamilMeaning": "கயிற்றை இறுக்கமாகக் கட்டுங்கள்.",
+        "englishMeaning": "Tie the rope tightly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v005",
+      "chapter": 47,
+      "korean": "차광막",
+      "romanization": "chagwangmak",
+      "tamilMeaning": "நிழல் துணி.",
+      "englishMeaning": "shade cloth",
+      "sourceEnglish": "shade cloth",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "더워서 차광막을 쳤어요.",
+        "romanization": "Deowoseo chagwangmageul chyeosseoyo.",
+        "tamilMeaning": "வெப்பமாக இருந்ததால் நிழல் துணியைக் கட்டினோம்.",
+        "englishMeaning": "It was hot, so we put up a shade cloth.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v006",
+      "chapter": 47,
+      "korean": "닻",
+      "romanization": "dat",
+      "tamilMeaning": "நங்கூரம்.",
+      "englishMeaning": "anchor",
+      "sourceEnglish": "anchor",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배가 닻을 내렸어요.",
+        "romanization": "Baega dacheul naeryeosseoyo.",
+        "tamilMeaning": "கப்பல் நங்கூரமிட்டது.",
+        "englishMeaning": "The ship dropped anchor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v007",
+      "chapter": 47,
+      "korean": "부표",
+      "romanization": "bupyo",
+      "tamilMeaning": "மிதவை.",
+      "englishMeaning": "buoy",
+      "sourceEnglish": "buoy",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바다에 빨간 부표가 떠 있어요.",
+        "romanization": "Badae ppalgan bupyoga tteo isseoyo.",
+        "tamilMeaning": "கடலில் சிவப்பு மிதவை மிதந்துகொண்டிருக்கிறது.",
+        "englishMeaning": "A red buoy is floating on the sea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v008",
+      "chapter": 47,
+      "korean": "바늘대",
+      "romanization": "baneuldae",
+      "tamilMeaning": "வலை பின்னும் ஊசி.",
+      "englishMeaning": "netting needle",
+      "sourceEnglish": "netting needle",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바늘대로 그물을 고쳐요.",
+        "romanization": "Baneuldaero geumureul gochyeoyo.",
+        "tamilMeaning": "வலை பின்னும் ஊசியால் வலையைச் சரிசெய்கிறேன்.",
+        "englishMeaning": "I fix the net with a netting needle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v009",
+      "chapter": 47,
+      "korean": "뜰채",
+      "romanization": "tteulchae",
+      "tamilMeaning": "கைவலை.",
+      "englishMeaning": "hand net",
+      "sourceEnglish": "hand net",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜰채로 물고기를 건져요.",
+        "romanization": "Tteulchaero mulgogireul geonjyeoyo.",
+        "tamilMeaning": "கைவலையால் மீனை வெளியே எடுக்கிறேன்.",
+        "englishMeaning": "I scoop out fish with a hand net.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v010",
+      "chapter": 47,
+      "korean": "바구니",
+      "romanization": "baguni",
+      "tamilMeaning": "கூடை.",
+      "englishMeaning": "basket",
+      "sourceEnglish": "basket",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바구니에 생선을 담아요.",
+        "romanization": "Bagunie saengseoneul damayo.",
+        "tamilMeaning": "கூடையில் மீன்களைப் போடுகிறேன்.",
+        "englishMeaning": "I put the fish in a basket.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v011",
+      "chapter": 47,
+      "korean": "낚시 바늘",
+      "romanization": "naksi baneul",
+      "tamilMeaning": "தூண்டில் முள்.",
+      "englishMeaning": "fishing hook",
+      "sourceEnglish": "fishing hook",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "낚시 바늘에 손을 다쳤어요.",
+        "romanization": "Naksi baneure soneul dachyeosseoyo.",
+        "tamilMeaning": "தூண்டில் முள்ளால் கையில் காயம் ஏற்பட்டது.",
+        "englishMeaning": "I hurt my hand on a fishing hook.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v012",
+      "chapter": 47,
+      "korean": "고압 분사기",
+      "romanization": "goap bunsagi",
+      "tamilMeaning": "உயர் அழுத்த நீர்த் தெளிப்பான்.",
+      "englishMeaning": "pressure washer",
+      "sourceEnglish": "pressure washer",
+      "category": "Fishery Tools",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고압 분사기로 바닥을 씻어요.",
+        "romanization": "Goap bunsagiro badageul ssiseoyo.",
+        "tamilMeaning": "உயர் அழுத்த நீர்த் தெளிப்பானால் தரையைக் கழுவுகிறேன்.",
+        "englishMeaning": "I wash the floor with a pressure washer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-tools"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v013",
+      "chapter": 47,
+      "korean": "끌어올리다",
+      "romanization": "kkeureoollida",
+      "tamilMeaning": "மேலே இழுத்தல்.",
+      "englishMeaning": "to pull up",
+      "sourceEnglish": "to pull up",
+      "category": "Fishery Activities",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "둘이서 그물을 끌어올렸어요.",
+        "romanization": "Duriseo geumureul kkeureoollyeosseoyo.",
+        "tamilMeaning": "இரண்டு பேர் சேர்ந்து வலையை மேலே இழுத்தோம்.",
+        "englishMeaning": "The two of us pulled up the net.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-activities"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v014",
+      "chapter": 47,
+      "korean": "세척하다",
+      "romanization": "secheokhada",
+      "tamilMeaning": "கழுவுதல்.",
+      "englishMeaning": "to clean",
+      "sourceEnglish": "to clean",
+      "category": "Fishery Activities",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업이 끝나면 장비를 세척해요.",
+        "romanization": "Jageobi kkeunnamyeon jangbireul secheokhaeyo.",
+        "tamilMeaning": "வேலை முடிந்ததும் உபகரணங்களைக் கழுவுகிறோம்.",
+        "englishMeaning": "We clean the equipment when the work is done.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-activities"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v015",
+      "chapter": 47,
+      "korean": "건조하다/말리다",
+      "romanization": "geonjohada/mallida",
+      "tamilMeaning": "உலர்த்துதல்.",
+      "englishMeaning": "to dry",
+      "sourceEnglish": "to dry",
+      "category": "Fishery Activities",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업복을 밖에서 말려요.",
+        "romanization": "Jageopbogeul bakkeseo mallyeoyo.",
+        "tamilMeaning": "வேலை உடையை வெளியே உலர்த்துகிறேன்.",
+        "englishMeaning": "I dry my work clothes outside.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-activities"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v016",
+      "chapter": 47,
+      "korean": "(그물을) 수선하다",
+      "romanization": "(geumureul) suseonhada",
+      "tamilMeaning": "(வலையைப்) பழுதுபார்த்தல்.",
+      "englishMeaning": "to mend (a net)",
+      "sourceEnglish": "to mend (a net)",
+      "category": "Fishery Activities",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어부가 그물을 수선하고 있어요.",
+        "romanization": "Eobuga geumureul suseonhago isseoyo.",
+        "tamilMeaning": "மீனவர் வலையைப் பழுதுபார்த்துக்கொண்டிருக்கிறார்.",
+        "englishMeaning": "A fisherman is mending a net.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-activities"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v017",
+      "chapter": 47,
+      "korean": "갑판",
+      "romanization": "gappan",
+      "tamilMeaning": "கப்பல் தளம்.",
+      "englishMeaning": "deck",
+      "sourceEnglish": "deck",
+      "category": "Fishery Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "갑판이 미끄러우니까 조심하세요.",
+        "romanization": "Gappani mikkeureounikka josimhaseyo.",
+        "tamilMeaning": "கப்பல் தளம் வழுக்கும்; கவனமாக இருங்கள்.",
+        "englishMeaning": "The deck is slippery, so be careful.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "fishery-related-words"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v018",
+      "chapter": 47,
+      "korean": "흔들리다",
+      "romanization": "heundeullida",
+      "tamilMeaning": "ஆடுதல்; அசைதல்.",
+      "englishMeaning": "to be shaken",
+      "sourceEnglish": "to be shaken",
+      "category": "Fishery Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바람이 불어서 배가 흔들려요.",
+        "romanization": "Barami bureoseo baega heundeullyeoyo.",
+        "tamilMeaning": "காற்று வீசுவதால் படகு ஆடுகிறது.",
+        "englishMeaning": "The wind is blowing, so the boat is shaking.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-related-words"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v019",
+      "chapter": 47,
+      "korean": "찢어지다",
+      "romanization": "jjijeojida",
+      "tamilMeaning": "கிழிதல்.",
+      "englishMeaning": "to be torn",
+      "sourceEnglish": "to be torn",
+      "category": "Fishery Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장갑이 찢어졌어요.",
+        "romanization": "Janggabi jjijeojyeosseoyo.",
+        "tamilMeaning": "கையுறை கிழிந்துவிட்டது.",
+        "englishMeaning": "The glove got torn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-related-words"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v020",
+      "chapter": 47,
+      "korean": "물고기",
+      "romanization": "mulgogi",
+      "tamilMeaning": "மீன்.",
+      "englishMeaning": "fish",
+      "sourceEnglish": "fish",
+      "category": "Fishery Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바다에 물고기가 많이 살아요.",
+        "romanization": "Badae mulgogiga mani sarayo.",
+        "tamilMeaning": "கடலில் நிறைய மீன்கள் வாழ்கின்றன.",
+        "englishMeaning": "Many fish live in the sea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "fishery-related-words"
+      ],
+      "sourcePage": 177
+    },
+    {
+      "id": "ch47-v021",
+      "chapter": 47,
+      "korean": "양식장",
+      "romanization": "yangsikjang",
+      "tamilMeaning": "மீன் வளர்ப்புப் பண்ணை.",
+      "englishMeaning": "aquaculture farm",
+      "sourceEnglish": "aquaculture farm",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 새우 양식장에서 일해요.",
+        "romanization": "Jeoneun saeu yangsikjangeseo ilhaeyo.",
+        "tamilMeaning": "நான் இறால் வளர்ப்புப் பண்ணையில் வேலை செய்கிறேன்.",
+        "englishMeaning": "I work at a shrimp farm.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v022",
+      "chapter": 47,
+      "korean": "수조",
+      "romanization": "sujo",
+      "tamilMeaning": "நீர்த் தொட்டி.",
+      "englishMeaning": "tank",
+      "sourceEnglish": "tank",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수조에 물을 채워요.",
+        "romanization": "Sujoe mureul chaewoyo.",
+        "tamilMeaning": "தொட்டியில் தண்ணீர் நிரப்புகிறேன்.",
+        "englishMeaning": "I fill the tank with water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v023",
+      "chapter": 47,
+      "korean": "펌프",
+      "romanization": "peompeu",
+      "tamilMeaning": "பம்ப்; நீரேற்றி.",
+      "englishMeaning": "pump",
+      "sourceEnglish": "pump",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "펌프를 켜 주세요.",
+        "romanization": "Peompeureul kyeo juseyo.",
+        "tamilMeaning": "பம்பை இயக்குங்கள்.",
+        "englishMeaning": "Please turn on the pump.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v024",
+      "chapter": 47,
+      "korean": "물고기/어류",
+      "romanization": "mulgogi/eoryu",
+      "tamilMeaning": "மீன் / மீனினம்.",
+      "englishMeaning": "fish",
+      "sourceEnglish": "fish",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 호수에는 다양한 어류가 있어요.",
+        "romanization": "I hosueneun dayanghan eoryuga isseoyo.",
+        "tamilMeaning": "இந்த ஏரியில் பலவகை மீன்கள் உள்ளன.",
+        "englishMeaning": "There are various kinds of fish in this lake.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v025",
+      "chapter": 47,
+      "korean": "산소 공급기",
+      "romanization": "sanso gonggeupgi",
+      "tamilMeaning": "ஆக்ஸிஜன் வழங்கும் கருவி.",
+      "englishMeaning": "oxygen supply system",
+      "sourceEnglish": "oxygen supply system",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산소 공급기가 멈추면 물고기가 위험해요.",
+        "romanization": "Sanso gonggeupgiga meomchumyeon mulgogiga wiheomhaeyo.",
+        "tamilMeaning": "ஆக்ஸிஜன் வழங்கும் கருவி நின்றுவிட்டால் மீன்களுக்கு ஆபத்து.",
+        "englishMeaning": "If the oxygen supply system stops, the fish are in danger.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v026",
+      "chapter": 47,
+      "korean": "온도계",
+      "romanization": "ondogye",
+      "tamilMeaning": "வெப்பமானி.",
+      "englishMeaning": "thermometer",
+      "sourceEnglish": "thermometer",
+      "category": "Aquaculture Farm and Equipment",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "온도계가 25도를 가리켜요.",
+        "romanization": "Ondogyega isibodoreul garikyeoyo.",
+        "tamilMeaning": "வெப்பமானி 25 டிகிரியைக் காட்டுகிறது.",
+        "englishMeaning": "The thermometer shows 25 degrees.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-farm-and-equipment"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v027",
+      "chapter": 47,
+      "korean": "어류 상태를 확인하다",
+      "romanization": "eoryu sangtaereul hwaginhada",
+      "tamilMeaning": "மீன்களின் நிலையைச் சரிபார்த்தல்.",
+      "englishMeaning": "to check the condition of the fish",
+      "sourceEnglish": "to check the condition of the fish",
+      "category": "Aquaculture Tasks",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아침마다 어류 상태를 확인해요.",
+        "romanization": "Achimmada eoryu sangtaereul hwaginhaeyo.",
+        "tamilMeaning": "தினமும் காலையில் மீன்களின் நிலையைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the condition of the fish every morning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-tasks"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v028",
+      "chapter": 47,
+      "korean": "사료를 주다",
+      "romanization": "saryoreul juda",
+      "tamilMeaning": "தீவனம் கொடுத்தல்.",
+      "englishMeaning": "to feed the fish",
+      "sourceEnglish": "to feed the fish",
+      "category": "Aquaculture Tasks",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하루에 두 번 사료를 줘요.",
+        "romanization": "Harue du beon saryoreul jwoyo.",
+        "tamilMeaning": "ஒரு நாளைக்கு இரண்டு முறை தீவனம் கொடுக்கிறேன்.",
+        "englishMeaning": "I feed the fish twice a day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-tasks"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v029",
+      "chapter": 47,
+      "korean": "수질을 측정하다",
+      "romanization": "sujireul cheukjeonghada",
+      "tamilMeaning": "நீரின் தரத்தை அளவிடுதல்.",
+      "englishMeaning": "to check the water quality",
+      "sourceEnglish": "to check the water quality",
+      "category": "Aquaculture Tasks",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일주일에 한 번 수질을 측정해요.",
+        "romanization": "Iljuire han beon sujireul cheukjeonghaeyo.",
+        "tamilMeaning": "வாரத்திற்கு ஒருமுறை நீரின் தரத்தை அளவிடுகிறேன்.",
+        "englishMeaning": "I check the water quality once a week.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-tasks"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v030",
+      "chapter": 47,
+      "korean": "어류를 선별하다",
+      "romanization": "eoryureul seonbyeolhada",
+      "tamilMeaning": "மீன்களைத் தரம் பிரித்தல்.",
+      "englishMeaning": "to sort fish",
+      "sourceEnglish": "to sort fish",
+      "category": "Aquaculture Tasks",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 어류를 선별하는 날이에요.",
+        "romanization": "Oneureun eoryureul seonbyeolhaneun narieyo.",
+        "tamilMeaning": "இன்று மீன்களைத் தரம் பிரிக்கும் நாள்.",
+        "englishMeaning": "Today is the day we sort the fish.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-tasks"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v031",
+      "chapter": 47,
+      "korean": "추가하다",
+      "romanization": "chugahada",
+      "tamilMeaning": "கூடுதலாகச் சேர்த்தல்.",
+      "englishMeaning": "to add",
+      "sourceEnglish": "to add",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물을 조금 더 추가하세요.",
+        "romanization": "Mureul jogeum deo chugahaseyo.",
+        "tamilMeaning": "இன்னும் கொஞ்சம் தண்ணீர் சேருங்கள்.",
+        "englishMeaning": "Add a little more water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v032",
+      "chapter": 47,
+      "korean": "꼬이다",
+      "romanization": "kkoida",
+      "tamilMeaning": "சிக்கிக்கொள்ளுதல்.",
+      "englishMeaning": "to get tangled",
+      "sourceEnglish": "to get tangled",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "줄이 꼬여서 풀고 있어요.",
+        "romanization": "Juri kkoyeoseo pulgo isseoyo.",
+        "tamilMeaning": "கயிறு சிக்கிக்கொண்டதால் அவிழ்த்துக்கொண்டிருக்கிறேன்.",
+        "englishMeaning": "The line got tangled, so I am untangling it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v033",
+      "chapter": 47,
+      "korean": "접히다",
+      "romanization": "jeopida",
+      "tamilMeaning": "மடங்குதல்.",
+      "englishMeaning": "to be folded",
+      "sourceEnglish": "to be folded",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "종이가 반으로 접혀 있어요.",
+        "romanization": "Jongiga baneuro jeopyeo isseoyo.",
+        "tamilMeaning": "காகிதம் பாதியாக மடிந்துள்ளது.",
+        "englishMeaning": "The paper is folded in half.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v034",
+      "chapter": 47,
+      "korean": "대비하다",
+      "romanization": "daebihada",
+      "tamilMeaning": "முன்னேற்பாடு செய்தல்.",
+      "englishMeaning": "to prepare",
+      "sourceEnglish": "to prepare",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "태풍에 대비해서 배를 묶었어요.",
+        "romanization": "Taepunge daebihaeseo baereul mukkeosseoyo.",
+        "tamilMeaning": "சூறாவளிக்கு முன்னேற்பாடாகப் படகைக் கட்டி வைத்தோம்.",
+        "englishMeaning": "We tied up the boat to prepare for the typhoon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v035",
+      "chapter": 47,
+      "korean": "유통기한",
+      "romanization": "yutonggihan",
+      "tamilMeaning": "காலாவதித் தேதி.",
+      "englishMeaning": "expiration date",
+      "sourceEnglish": "expiration date",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유통기한을 꼭 확인하세요.",
+        "romanization": "Yutonggihaneul kkok hwaginhaseyo.",
+        "tamilMeaning": "காலாவதித் தேதியைக் கட்டாயம் சரிபாருங்கள்.",
+        "englishMeaning": "Be sure to check the expiration date.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v036",
+      "chapter": 47,
+      "korean": "예비용",
+      "romanization": "yebiyong",
+      "tamilMeaning": "உதிரியாக வைத்தது.",
+      "englishMeaning": "spare",
+      "sourceEnglish": "spare",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "예비용 밧줄도 챙기세요.",
+        "romanization": "Yebiyong batjuldo chaenggiseyo.",
+        "tamilMeaning": "உதிரிக் கயிற்றையும் எடுத்துக்கொள்ளுங்கள்.",
+        "englishMeaning": "Take a spare rope, too.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v037",
+      "chapter": 47,
+      "korean": "산소 농도",
+      "romanization": "sanso nongdo",
+      "tamilMeaning": "ஆக்ஸிஜன் செறிவு.",
+      "englishMeaning": "oxygen concentration",
+      "sourceEnglish": "oxygen concentration",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산소 농도가 낮으면 알려 주세요.",
+        "romanization": "Sanso nongdoga najeumyeon allyeo juseyo.",
+        "tamilMeaning": "ஆக்ஸிஜன் செறிவு குறைவாக இருந்தால் சொல்லுங்கள்.",
+        "englishMeaning": "Let me know if the oxygen concentration is low.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    },
+    {
+      "id": "ch47-v038",
+      "chapter": 47,
+      "korean": "보고하다",
+      "romanization": "bogohada",
+      "tamilMeaning": "அறிக்கை அளித்தல்.",
+      "englishMeaning": "to report",
+      "sourceEnglish": "to report",
+      "category": "Aquaculture Related Words",
+      "image": "/images/chapter-47/vocabulary/items/ch47-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문제가 생기면 바로 보고하세요.",
+        "romanization": "Munjega saenggimyeon baro bogohaseyo.",
+        "tamilMeaning": "பிரச்சினை ஏற்பட்டால் உடனே தெரிவியுங்கள்.",
+        "englishMeaning": "Report it right away if a problem comes up.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-47",
+        "aquaculture-related-words"
+      ],
+      "sourcePage": 180
+    }
+  ]
+}

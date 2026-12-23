@@ -1,0 +1,1213 @@
+{
+  "chapter": 44,
+  "slug": "chapter-44",
+  "title": "토목 시공",
+  "englishTitle": "Civil Engineering",
+  "description": "Learn vocabulary for dredging and for building water-supply and sewage systems, say what should be done with -아야겠/어야겠- and why with -도록, and read about Korea's large-scale civil engineering.",
+  "heroImage": "/images/chapter-44/hero-civil-engineering.webp",
+  "categoryDescriptions": {
+    "Dredging": "Eleven pictured materials and actions for dredging streams and waterways on page 147.",
+    "Dredging Related Words": "Fourteen useful words printed in the page 147 related-word strip.",
+    "Water Supply and Sewage Systems": "Ten pictured steps and problems in water-supply and sewage construction on page 150.",
+    "Water Supply and Sewage Related Words": "Seven useful words printed in the page 150 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "누수가 발생하지 않도록 관을 잘 연결해야 돼요.",
+    "romanization": "Nusuga balsaenghaji antorok gwaneul jal yeongyeolhaeya dwaeyo.",
+    "tamilMeaning": "நீர்க்கசிவு ஏற்படாதபடி குழாய்களை நன்றாக இணைக்க வேண்டும்.",
+    "englishMeaning": "You have to connect the pipes well so that no leaks occur.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "should-and-will-ayagess",
+      "koreanPattern": "-아야겠/어야겠-",
+      "tamilTitle": "‘செய்ய வேண்டும்’ என்ற முடிவைச் சொல்லும் -아야겠/어야겠-",
+      "beginnerSummaryTamil": "பேசுபவர் தன் எண்ணத்தை அடிப்படையாகக் கொண்டு, ஒரு சூழல் ‘இப்படி இருக்க வேண்டும்’ அல்லது ‘இதைச் செய்ய வேண்டும் போலிருக்கிறது’ என்று ஊகிக்கும்போது வினைச்சொல் அல்லது பெயரடையுடன் -아야겠/어야겠- சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "ㅏ, ㅗ உள்ள வேர்கள்",
+          "formula": "ㅏ, ㅗ → -아야겠- · 파다 → 파야겠어요",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ என்றால் -아야겠- சேர்க்கவும். 파다 போன்ற சொற்களில் இரண்டு ㅏ ஒன்றாகச் சுருங்கும்."
+        },
+        {
+          "titleTamil": "ㅓ, ㅜ, ㅣ போன்ற வேர்கள்",
+          "formula": "ㅓ, ㅜ, ㅣ… → -어야겠- · 섞다 → 섞어야겠어요",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ, ㅗ அல்லாமல் வேறு எழுத்து என்றால் -어야겠- சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "하다 வினைச்சொற்கள்",
+          "formula": "하다 → -해야겠- · 처리하다 → 처리해야겠어요",
+          "explanationTamil": "하다 என்று முடியும் சொற்களில் 하다 என்பது 해야겠- என மாறும்."
+        },
+        {
+          "titleTamil": "பேசுபவரின் உறுதியான முடிவு",
+          "formula": "가 보다 → 가 봐야겠어요",
+          "explanationTamil": "வினைச்சொல்லுடன் சேரும்போது ‘நான் இதைச் செய்தே ஆக வேண்டும்’ என்ற பேசுபவரின் வலுவான மன உறுதியையும் குறிக்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업장에 냄새가 좀 심해서 창문을 열어야겠어요.",
+          "romanization": "Jageopjange naemsaega jom simhaeseo changmuneul yeoreoyagesseoyo.",
+          "tamilMeaning": "வேலை இடத்தில் வாசனை சற்று கடுமையாக இருப்பதால் ஜன்னலைத் திறக்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 148
+        },
+        {
+          "korean": "유수프 씨, 콘크리트 타설 전에 철근을 결속해야겠어요.",
+          "romanization": "Yusupeu ssi, konkeuriteu taseol jeone cheolgeuneul gyeolsokhaeyagesseoyo.",
+          "tamilMeaning": "யூசுஃப், கான்கிரீட் ஊற்றுவதற்கு முன் இரும்புக் கம்பிகளைக் கட்ட வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 148
+        },
+        {
+          "korean": "가: 내일 새벽에 출근해야 돼요. · 나: 그래요? 오늘 일찍 자야겠네요.",
+          "romanization": "Ga: Naeil saebyeoge chulgeunhaeya dwaeyo. · Na: Geuraeyo? Oneul iljjik jayagenneyo.",
+          "tamilMeaning": "அ: நாளை விடியற்காலையில் வேலைக்குச் செல்ல வேண்டும். · ஆ: அப்படியா? இன்று சீக்கிரம் தூங்க வேண்டும் போலிருக்கிறதே.",
+          "source": "textbook",
+          "sourcePage": 148
+        },
+        {
+          "korean": "재고 정리할 사람이 부족하니까 제가 가 봐야겠어요.",
+          "romanization": "Jaego jeongnihal sarami bujokhanikka jega ga bwayagesseoyo.",
+          "tamilMeaning": "சரக்கு இருப்பை ஒழுங்குபடுத்த ஆட்கள் போதவில்லை; அதனால் நான் போய்ப் பார்க்கத்தான் வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 148
+        }
+      ],
+      "tipTamil": "-아야/어야 되다 பொதுவான கட்டாயத்தைச் சொல்லும்; -아야겠어요/어야겠어요 சூழலைப் பார்த்து பேசுபவர் எடுத்த முடிவு என்ற உணர்வைத் தரும்.",
+      "sourcePages": [
+        148
+      ]
+    },
+    {
+      "id": "purpose-extent-dorok",
+      "koreanPattern": "-도록",
+      "tamilTitle": "நோக்கம் அல்லது அளவைக் காட்டும் -도록",
+      "beginnerSummaryTamil": "பின்வரும் செயலை ‘எதற்காக’ அல்லது ‘எந்த அளவுக்கு’ செய்கிறோம் என்பதைக் காட்ட -도록 பயன்படுகிறது. இது பெரும்பாலும் வினைச்சொல்லுடன் சேரும்; தமிழில் ‘…படி’, ‘…வதற்காக’, ‘…வண்ணம்’ என்று சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் + -도록",
+          "formula": "보이다 → 보이도록 · 다니다 → 다니도록",
+          "explanationTamil": "வினைச்சொல்லின் 다-வை நீக்கி -도록 சேர்க்கவும். வேரில் இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் வடிவம் மாறாது."
+        },
+        {
+          "titleTamil": "ஒன்று நடக்காதபடி",
+          "formula": "생기지 않다 → 생기지 않도록",
+          "explanationTamil": "ஒன்று நடக்காமல் தடுப்பது நோக்கமாக இருந்தால் -지 않도록 பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "누수가 생기지 않도록 관을 잘 연결해야 돼요.",
+          "romanization": "Nusuga saenggiji antorok gwaneul jal yeongyeolhaeya dwaeyo.",
+          "tamilMeaning": "நீர்க்கசிவு ஏற்படாதபடி குழாய்களை நன்றாக இணைக்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 151
+        },
+        {
+          "korean": "앞이 잘 보이도록 지게차에 물건을 높이 쌓지 마세요.",
+          "romanization": "Api jal boidorok jigechae mulgeoneul nopi ssachi maseyo.",
+          "tamilMeaning": "முன்பக்கம் நன்றாகத் தெரியும்படி ஃபோர்க்லிஃப்டில் பொருட்களை உயரமாக அடுக்காதீர்கள்.",
+          "source": "textbook",
+          "sourcePage": 151
+        },
+        {
+          "korean": "사람들이 안전하게 다니도록 작업장 주위를 정리하겠습니다.",
+          "romanization": "Saramdeuri anjeonhage danidorok jageopjang juwireul jeongnihagesseumnida.",
+          "tamilMeaning": "மக்கள் பாதுகாப்பாக நடமாடும்படி வேலை இடத்தின் சுற்றுப்புறத்தை ஒழுங்குபடுத்துகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 151
+        }
+      ],
+      "tipTamil": "않도록 எழுத்தில் ㅎ + ㄷ; பேச்சில் [안토록] என்று ㅌ ஒலியாகக் கேட்கும்.",
+      "sourcePages": [
+        151
+      ]
+    }
+  ],
+  "source": {
+    "file": "44.pdf (user-provided source)",
+    "pages": "Printed pages 146–155",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 146–155. The source-book sidecar preserves the opener and objectives, the page 147 dredging vocabulary and unanswered conversation task, the page 150 water-supply and sewage vocabulary and unanswered picture conversations, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the large-scale civil engineering article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
+    ],
+    "limitations": [
+      "Tracks 243, 244, 245, 246, and 247 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Conversation completion, picture conversations, grammar exercises, matching, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The page 149 English translation prints “difficut” for “difficult”; the printed spelling is kept in the textbook English and noted beside the dialogue.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Dredging",
+    "Dredging Related Words",
+    "Water Supply and Sewage Systems",
+    "Water Supply and Sewage Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch44-v001",
+      "chapter": 44,
+      "korean": "흙/토사",
+      "romanization": "heuk/tosa",
+      "tamilMeaning": "மண்; வண்டல் மண்.",
+      "englishMeaning": "soil/sediment",
+      "sourceEnglish": "soil/sediment",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하천 바닥에 토사가 많아요.",
+        "romanization": "Hacheon badage tosaga manayo.",
+        "tamilMeaning": "ஓடையின் அடியில் வண்டல் மண் அதிகமாக உள்ளது.",
+        "englishMeaning": "There is a lot of sediment on the streambed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v002",
+      "chapter": 44,
+      "korean": "침전물",
+      "romanization": "chimjeonmul",
+      "tamilMeaning": "அடிப்படிவு; சேறு.",
+      "englishMeaning": "silt",
+      "sourceEnglish": "silt",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물속에 침전물이 있어요.",
+        "romanization": "Mulsoge chimjeonmuri isseoyo.",
+        "tamilMeaning": "தண்ணீருக்குள் அடிப்படிவு உள்ளது.",
+        "englishMeaning": "There is silt in the water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v003",
+      "chapter": 44,
+      "korean": "수로",
+      "romanization": "suro",
+      "tamilMeaning": "கால்வாய்; நீர்வழி.",
+      "englishMeaning": "waterway",
+      "sourceEnglish": "waterway",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수로를 깨끗하게 청소해요.",
+        "romanization": "Suroreul kkaekkeuthage cheongsohaeyo.",
+        "tamilMeaning": "கால்வாயைச் சுத்தமாகத் துப்புரவு செய்கிறேன்.",
+        "englishMeaning": "I clean the waterway thoroughly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v004",
+      "chapter": 44,
+      "korean": "준설하다",
+      "romanization": "junseolhada",
+      "tamilMeaning": "தூர்வாருதல்.",
+      "englishMeaning": "to dredge",
+      "sourceEnglish": "to dredge",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 주에 하천을 준설해요.",
+        "romanization": "Daeum jue hacheoneul junseolhaeyo.",
+        "tamilMeaning": "அடுத்த வாரம் ஓடையைத் தூர்வாருகிறோம்.",
+        "englishMeaning": "We dredge the stream next week.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v005",
+      "chapter": 44,
+      "korean": "쌓이다",
+      "romanization": "ssaida",
+      "tamilMeaning": "குவிதல்; படிதல்.",
+      "englishMeaning": "to pile up",
+      "sourceEnglish": "to pile up",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수로에 흙이 쌓였어요.",
+        "romanization": "Suroe heulgi ssayeosseoyo.",
+        "tamilMeaning": "கால்வாயில் மண் குவிந்துள்ளது.",
+        "englishMeaning": "Soil has piled up in the waterway.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v006",
+      "chapter": 44,
+      "korean": "퍼내다",
+      "romanization": "peonaeda",
+      "tamilMeaning": "அள்ளி வெளியேற்றுதல்.",
+      "englishMeaning": "to excavate",
+      "sourceEnglish": "to excavate",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "굴착기로 흙을 퍼내요.",
+        "romanization": "Gulchakgiro heulgeul peonaeyo.",
+        "tamilMeaning": "அகழ்வு இயந்திரத்தால் மண்ணை அள்ளி வெளியேற்றுகிறேன்.",
+        "englishMeaning": "I scoop out the soil with an excavator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v007",
+      "chapter": 44,
+      "korean": "제거하다/긁어내다",
+      "romanization": "jegeohada/geulgeonaeda",
+      "tamilMeaning": "அகற்றுதல்; சுரண்டுதல்.",
+      "englishMeaning": "to remove/scrape off",
+      "sourceEnglish": "to remove/scrape off",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 전에 돌을 제거해요.",
+        "romanization": "Jageop jeone doreul jegeohaeyo.",
+        "tamilMeaning": "வேலைக்கு முன் கற்களை அகற்றுகிறேன்.",
+        "englishMeaning": "I remove the stones before work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v008",
+      "chapter": 44,
+      "korean": "토사를 처리하다",
+      "romanization": "tosareul cheorihada",
+      "tamilMeaning": "மண்ணைக் கையாளுதல்.",
+      "englishMeaning": "to handle sediment",
+      "sourceEnglish": "to handle sediment",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "트럭으로 토사를 처리해요.",
+        "romanization": "Teureogeuro tosareul cheorihaeyo.",
+        "tamilMeaning": "லாரி மூலம் வண்டல் மண்ணைக் கையாளுகிறோம்.",
+        "englishMeaning": "We handle the sediment with a truck.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v009",
+      "chapter": 44,
+      "korean": "빨아들이다/흡입하다",
+      "romanization": "pparadeurida/heubiphada",
+      "tamilMeaning": "உறிஞ்சுதல்.",
+      "englishMeaning": "to suck up",
+      "sourceEnglish": "to suck up",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "호스로 물을 빨아들여요.",
+        "romanization": "Hoseuro mureul pparadeuryeoyo.",
+        "tamilMeaning": "ஹோஸ் குழாயால் தண்ணீரை உறிஞ்சுகிறேன்.",
+        "englishMeaning": "I suck up the water with a hose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v010",
+      "chapter": 44,
+      "korean": "물을 뿌리다",
+      "romanization": "mureul ppurida",
+      "tamilMeaning": "தண்ணீர் தெளித்தல்.",
+      "englishMeaning": "to spray water",
+      "sourceEnglish": "to spray water",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼지가 많아서 물을 뿌려요.",
+        "romanization": "Meonjiga manaseo mureul ppuryeoyo.",
+        "tamilMeaning": "தூசி அதிகமாக இருப்பதால் தண்ணீர் தெளிக்கிறேன்.",
+        "englishMeaning": "It is dusty, so I spray water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v011",
+      "chapter": 44,
+      "korean": "물을 빼다",
+      "romanization": "mureul ppaeda",
+      "tamilMeaning": "நீரை வெளியேற்றுதல்.",
+      "englishMeaning": "to drain water",
+      "sourceEnglish": "to drain water",
+      "category": "Dredging",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 수로의 물을 빼요.",
+        "romanization": "Meonjeo suroui mureul ppaeyo.",
+        "tamilMeaning": "முதலில் கால்வாயின் தண்ணீரை வெளியேற்றுகிறோம்.",
+        "englishMeaning": "First, we drain the water from the waterway.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v012",
+      "chapter": 44,
+      "korean": "하천",
+      "romanization": "hacheon",
+      "tamilMeaning": "ஓடை; சிற்றாறு.",
+      "englishMeaning": "stream",
+      "sourceEnglish": "stream",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 와서 하천에 물이 많아요.",
+        "romanization": "Biga waseo hacheone muri manayo.",
+        "tamilMeaning": "மழை பெய்ததால் ஓடையில் தண்ணீர் அதிகமாக உள்ளது.",
+        "englishMeaning": "It rained, so there is a lot of water in the stream.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v013",
+      "chapter": 44,
+      "korean": "고압",
+      "romanization": "goap",
+      "tamilMeaning": "உயர் அழுத்தம்.",
+      "englishMeaning": "high pressure",
+      "sourceEnglish": "high pressure",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고압 호스를 조심하세요.",
+        "romanization": "Goap hoseureul josimhaseyo.",
+        "tamilMeaning": "உயர் அழுத்த ஹோஸ் குழாயில் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful with the high-pressure hose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v014",
+      "chapter": 44,
+      "korean": "호스",
+      "romanization": "hoseu",
+      "tamilMeaning": "ஹோஸ்; நெகிழ் குழாய்.",
+      "englishMeaning": "hose",
+      "sourceEnglish": "hose",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "호스를 펌프에 연결해요.",
+        "romanization": "Hoseureul peompeue yeongyeolhaeyo.",
+        "tamilMeaning": "ஹோஸ் குழாயைப் பம்புடன் இணைக்கிறேன்.",
+        "englishMeaning": "I connect the hose to the pump.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v015",
+      "chapter": 44,
+      "korean": "딱딱하다",
+      "romanization": "ttakttakhada",
+      "tamilMeaning": "கடினமாக இருத்தல்.",
+      "englishMeaning": "to be hard",
+      "sourceEnglish": "to be hard",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "땅이 딱딱해서 파기 힘들어요.",
+        "romanization": "Ttangi ttakttakhaeseo pagi himdeureoyo.",
+        "tamilMeaning": "நிலம் கடினமாக இருப்பதால் தோண்டுவது சிரமம்.",
+        "englishMeaning": "The ground is hard, so it is difficult to dig.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v016",
+      "chapter": 44,
+      "korean": "미루다",
+      "romanization": "miruda",
+      "tamilMeaning": "ஒத்திவைத்தல்.",
+      "englishMeaning": "to postpone",
+      "sourceEnglish": "to postpone",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비 때문에 작업을 미뤘어요.",
+        "romanization": "Bi ttaemune jageobeul mirwosseoyo.",
+        "tamilMeaning": "மழை காரணமாக வேலையை ஒத்திவைத்தோம்.",
+        "englishMeaning": "We postponed the work because of the rain.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v017",
+      "chapter": 44,
+      "korean": "구역",
+      "romanization": "guyeok",
+      "tamilMeaning": "பகுதி; மண்டலம்.",
+      "englishMeaning": "district",
+      "sourceEnglish": "district",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 구역은 위험해요.",
+        "romanization": "I guyeogeun wiheomhaeyo.",
+        "tamilMeaning": "இந்தப் பகுதி ஆபத்தானது.",
+        "englishMeaning": "This area is dangerous.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v018",
+      "chapter": 44,
+      "korean": "나누다",
+      "romanization": "nanuda",
+      "tamilMeaning": "பிரித்தல்; பகுத்தல்.",
+      "englishMeaning": "to divide",
+      "sourceEnglish": "to divide",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업자를 두 팀으로 나눠요.",
+        "romanization": "Jageopjareul du timeuro nanwoyo.",
+        "tamilMeaning": "பணியாளர்களை இரண்டு குழுக்களாகப் பிரிக்கிறேன்.",
+        "englishMeaning": "I divide the workers into two teams.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v019",
+      "chapter": 44,
+      "korean": "주문량",
+      "romanization": "jumunnyang",
+      "tamilMeaning": "ஆர்டர் அளவு.",
+      "englishMeaning": "order quantity",
+      "sourceEnglish": "order quantity",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 달은 주문량이 많아요.",
+        "romanization": "Ibeon dareun jumunnyangi manayo.",
+        "tamilMeaning": "இந்த மாதம் ஆர்டர் அளவு அதிகமாக உள்ளது.",
+        "englishMeaning": "The order quantity is high this month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v020",
+      "chapter": 44,
+      "korean": "흐르다",
+      "romanization": "heureuda",
+      "tamilMeaning": "பாய்தல்; ஓடுதல்.",
+      "englishMeaning": "to flow",
+      "sourceEnglish": "to flow",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물이 천천히 흘러요.",
+        "romanization": "Muri cheoncheonhi heulleoyo.",
+        "tamilMeaning": "தண்ணீர் மெதுவாக ஓடுகிறது.",
+        "englishMeaning": "The water flows slowly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v021",
+      "chapter": 44,
+      "korean": "어서",
+      "romanization": "eoseo",
+      "tamilMeaning": "விரைவாக; சீக்கிரம்.",
+      "englishMeaning": "quickly",
+      "sourceEnglish": "quickly",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "시간이 없으니까 어서 시작합시다.",
+        "romanization": "Sigani eopseunikka eoseo sijakhapsida.",
+        "tamilMeaning": "நேரம் இல்லாததால் விரைவாகத் தொடங்குவோம்.",
+        "englishMeaning": "We have no time, so let's start quickly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v022",
+      "chapter": 44,
+      "korean": "그동안",
+      "romanization": "geudongan",
+      "tamilMeaning": "இதற்கிடையில்; இதுவரை.",
+      "englishMeaning": "in the meantime",
+      "sourceEnglish": "in the meantime",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그동안 비가 안 왔어요.",
+        "romanization": "Geudongan biga an wasseoyo.",
+        "tamilMeaning": "இதுவரை மழை பெய்யவில்லை.",
+        "englishMeaning": "It has not rained in the meantime.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v023",
+      "chapter": 44,
+      "korean": "부드럽다",
+      "romanization": "budeureopda",
+      "tamilMeaning": "மென்மையாக இருத்தல்.",
+      "englishMeaning": "to be soft",
+      "sourceEnglish": "to be soft",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물을 뿌리면 흙이 부드러워져요.",
+        "romanization": "Mureul ppurimyeon heulgi budeureowojyeoyo.",
+        "tamilMeaning": "தண்ணீர் தெளித்தால் மண் மென்மையாகும்.",
+        "englishMeaning": "The soil becomes soft if you spray water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v024",
+      "chapter": 44,
+      "korean": "펌프",
+      "romanization": "peompeu",
+      "tamilMeaning": "பம்ப்; நீரேற்றி.",
+      "englishMeaning": "pump",
+      "sourceEnglish": "pump",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "펌프로 물을 빼요.",
+        "romanization": "Peompeuro mureul ppaeyo.",
+        "tamilMeaning": "பம்ப் மூலம் தண்ணீரை வெளியேற்றுகிறேன்.",
+        "englishMeaning": "I drain the water with a pump.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v025",
+      "chapter": 44,
+      "korean": "굳다",
+      "romanization": "gutda",
+      "tamilMeaning": "இறுகுதல்; கெட்டியாதல்.",
+      "englishMeaning": "to harden",
+      "sourceEnglish": "to harden",
+      "category": "Dredging Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "콘크리트가 단단하게 굳었어요.",
+        "romanization": "Konkeuriteuga dandanhage gudeosseoyo.",
+        "tamilMeaning": "கான்கிரீட் உறுதியாக இறுகிவிட்டது.",
+        "englishMeaning": "The concrete has hardened firmly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "dredging-related-words"
+      ],
+      "sourcePage": 147
+    },
+    {
+      "id": "ch44-v026",
+      "chapter": 44,
+      "korean": "땅을 파다(터파기)",
+      "romanization": "ttangeul pada (teopagi)",
+      "tamilMeaning": "நிலத்தைத் தோண்டுதல்.",
+      "englishMeaning": "to excavate the ground",
+      "sourceEnglish": "to excavate the ground",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "관을 설치하려고 땅을 파요.",
+        "romanization": "Gwaneul seolchiharyeogo ttangeul payo.",
+        "tamilMeaning": "குழாயைப் பொருத்துவதற்காக நிலத்தைத் தோண்டுகிறோம்.",
+        "englishMeaning": "We dig the ground to install the pipes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v027",
+      "chapter": 44,
+      "korean": "관을 배치하다",
+      "romanization": "gwaneul baechihada",
+      "tamilMeaning": "குழாய்களை அமைத்தல்.",
+      "englishMeaning": "to place the pipes",
+      "sourceEnglish": "to place the pipes",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "땅속에 관을 배치해요.",
+        "romanization": "Ttangsoge gwaneul baechihaeyo.",
+        "tamilMeaning": "நிலத்தடியில் குழாய்களை அமைக்கிறோம்.",
+        "englishMeaning": "We place the pipes underground.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v028",
+      "chapter": 44,
+      "korean": "관을 연결하다",
+      "romanization": "gwaneul yeongyeolhada",
+      "tamilMeaning": "குழாய்களை இணைத்தல்.",
+      "englishMeaning": "to connect the pipes",
+      "sourceEnglish": "to connect the pipes",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 사람이 관을 연결해요.",
+        "romanization": "Du sarami gwaneul yeongyeolhaeyo.",
+        "tamilMeaning": "இருவர் சேர்ந்து குழாய்களை இணைக்கிறார்கள்.",
+        "englishMeaning": "Two people connect the pipes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v029",
+      "chapter": 44,
+      "korean": "채우다",
+      "romanization": "chaeuda",
+      "tamilMeaning": "நிரப்புதல்.",
+      "englishMeaning": "to fill up",
+      "sourceEnglish": "to fill up",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통에 물을 가득 채워요.",
+        "romanization": "Tonge mureul gadeuk chaewoyo.",
+        "tamilMeaning": "கொள்கலனில் தண்ணீரை முழுமையாக நிரப்புகிறேன்.",
+        "englishMeaning": "I fill the container up with water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v030",
+      "chapter": 44,
+      "korean": "메우다",
+      "romanization": "meuda",
+      "tamilMeaning": "குழியை மூடி நிரப்புதல்.",
+      "englishMeaning": "to fill in",
+      "sourceEnglish": "to fill in",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "흙으로 구덩이를 메워요.",
+        "romanization": "Heulgeuro gudeongireul mewoyo.",
+        "tamilMeaning": "மண்ணால் குழியை மூடி நிரப்புகிறேன்.",
+        "englishMeaning": "I fill in the pit with soil.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v031",
+      "chapter": 44,
+      "korean": "다지다",
+      "romanization": "dajida",
+      "tamilMeaning": "அழுத்தி இறுக்குதல்.",
+      "englishMeaning": "to compact",
+      "sourceEnglish": "to compact",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "롤러로 길을 다져요.",
+        "romanization": "Rolleoro gireul dajyeoyo.",
+        "tamilMeaning": "ரோலரால் பாதையை அழுத்தி இறுக்குகிறோம்.",
+        "englishMeaning": "We compact the road with a roller.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v032",
+      "chapter": 44,
+      "korean": "흙을 깎다(절토)",
+      "romanization": "heulgeul kkakda (jeolto)",
+      "tamilMeaning": "மண்ணை வெட்டி எடுத்தல்.",
+      "englishMeaning": "to cut the soil",
+      "sourceEnglish": "to cut the soil",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "굴착기로 언덕의 흙을 깎아요.",
+        "romanization": "Gulchakgiro eondeogui heulgeul kkakkayo.",
+        "tamilMeaning": "அகழ்வு இயந்திரத்தால் மேட்டின் மண்ணை வெட்டி எடுக்கிறோம்.",
+        "englishMeaning": "We cut the soil of the hill with an excavator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v033",
+      "chapter": 44,
+      "korean": "흙을 쌓다(성토)",
+      "romanization": "heulgeul ssata (seongto)",
+      "tamilMeaning": "மண்ணைக் குவித்தல்.",
+      "englishMeaning": "to pile the soil",
+      "sourceEnglish": "to pile the soil",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "낮은 곳에 흙을 쌓아요.",
+        "romanization": "Najeun gose heulgeul ssaayo.",
+        "tamilMeaning": "தாழ்வான இடத்தில் மண்ணைக் குவிக்கிறோம்.",
+        "englishMeaning": "We pile soil in the low area.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v034",
+      "chapter": 44,
+      "korean": "균열이 생기다",
+      "romanization": "gyunyeori saenggida",
+      "tamilMeaning": "விரிசல் ஏற்படுதல்.",
+      "englishMeaning": "to have cracks",
+      "sourceEnglish": "to have cracks",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오래된 관에 균열이 생겼어요.",
+        "romanization": "Oraedoen gwane gyunyeori saenggyeosseoyo.",
+        "tamilMeaning": "பழைய குழாயில் விரிசல் ஏற்பட்டுள்ளது.",
+        "englishMeaning": "The old pipe has cracks.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v035",
+      "chapter": 44,
+      "korean": "누수가 발생하다",
+      "romanization": "nusuga balsaenghada",
+      "tamilMeaning": "நீர்க்கசிவு ஏற்படுதல்.",
+      "englishMeaning": "to have leaks",
+      "sourceEnglish": "to have leaks",
+      "category": "Water Supply and Sewage Systems",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "관이 깨져서 누수가 발생했어요.",
+        "romanization": "Gwani kkaejyeoseo nusuga balsaenghaesseoyo.",
+        "tamilMeaning": "குழாய் உடைந்ததால் நீர்க்கசிவு ஏற்பட்டது.",
+        "englishMeaning": "The pipe broke, so there was a leak.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v036",
+      "chapter": 44,
+      "korean": "주위",
+      "romanization": "juwi",
+      "tamilMeaning": "சுற்றுப்புறம்.",
+      "englishMeaning": "surroundings",
+      "sourceEnglish": "surroundings",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장 주위를 정리하세요.",
+        "romanization": "Jageopjang juwireul jeongnihaseyo.",
+        "tamilMeaning": "வேலை இடத்தின் சுற்றுப்புறத்தை ஒழுங்குபடுத்துங்கள்.",
+        "englishMeaning": "Tidy up the surroundings of the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v037",
+      "chapter": 44,
+      "korean": "가까이",
+      "romanization": "gakkai",
+      "tamilMeaning": "அருகில்.",
+      "englishMeaning": "nearby",
+      "sourceEnglish": "nearby",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위험하니까 가까이 오지 마세요.",
+        "romanization": "Wiheomhanikka gakkai oji maseyo.",
+        "tamilMeaning": "ஆபத்தானது; அருகில் வராதீர்கள்.",
+        "englishMeaning": "It is dangerous, so do not come near.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v038",
+      "chapter": 44,
+      "korean": "제자리",
+      "romanization": "jejari",
+      "tamilMeaning": "உரிய இடம்.",
+      "englishMeaning": "in place",
+      "sourceEnglish": "in place",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공구를 제자리에 놓으세요.",
+        "romanization": "Gonggureul jejarie noeuseyo.",
+        "tamilMeaning": "கருவிகளை உரிய இடத்தில் வையுங்கள்.",
+        "englishMeaning": "Put the tools back in place.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v039",
+      "chapter": 44,
+      "korean": "너비",
+      "romanization": "neobi",
+      "tamilMeaning": "அகலம்.",
+      "englishMeaning": "width",
+      "sourceEnglish": "width",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "관의 너비를 재 보세요.",
+        "romanization": "Gwanui neobireul jae boseyo.",
+        "tamilMeaning": "குழாயின் அகலத்தை அளந்து பாருங்கள்.",
+        "englishMeaning": "Measure the width of the pipe.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v040",
+      "chapter": 44,
+      "korean": "되메우기",
+      "romanization": "doemeugi",
+      "tamilMeaning": "குழியை மீண்டும் நிரப்புதல்.",
+      "englishMeaning": "backfilling",
+      "sourceEnglish": "backfilling",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "되메우기 전에 관을 확인해요.",
+        "romanization": "Doemeugi jeone gwaneul hwaginhaeyo.",
+        "tamilMeaning": "குழியை மீண்டும் நிரப்புவதற்கு முன் குழாயைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the pipe before backfilling.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v041",
+      "chapter": 44,
+      "korean": "진행되다",
+      "romanization": "jinhaengdoeda",
+      "tamilMeaning": "முன்னேறுதல்; நடத்தல்.",
+      "englishMeaning": "to have progressed",
+      "sourceEnglish": "to have progressed",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공사가 잘 진행되고 있어요.",
+        "romanization": "Gongsaga jal jinhaengdoego isseoyo.",
+        "tamilMeaning": "கட்டுமானப் பணி நன்றாக நடைபெறுகிறது.",
+        "englishMeaning": "The construction is progressing well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    },
+    {
+      "id": "ch44-v042",
+      "chapter": 44,
+      "korean": "핸드 램머",
+      "romanization": "haendeu raemmeo",
+      "tamilMeaning": "மண் இறுக்கும் கைக்கருவி.",
+      "englishMeaning": "hand rammer",
+      "sourceEnglish": "hand rammer",
+      "category": "Water Supply and Sewage Related Words",
+      "image": "/images/chapter-44/vocabulary/items/ch44-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "좁은 곳은 핸드 램머로 다져요.",
+        "romanization": "Jobeun goseun haendeu raemmeoro dajyeoyo.",
+        "tamilMeaning": "குறுகிய இடத்தை மண் இறுக்கும் கைக்கருவியால் அழுத்தி இறுக்குகிறேன்.",
+        "englishMeaning": "I compact narrow places with a hand rammer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-44",
+        "water-supply-sewage-related-words"
+      ],
+      "sourcePage": 150
+    }
+  ]
+}

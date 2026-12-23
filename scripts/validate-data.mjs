@@ -3227,6 +3227,152 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 60) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 306 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 60 Book section must preserve printed pages 306–315 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) {
+      errors.push(`${file}: Chapter 60 PDF pages must map in order to the supplied ten-page file.`);
+    }
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 60 page must remain explicitly source-verified.`);
+    }
+    if (book.sourceFile !== "60.pdf (user-provided source)") {
+      errors.push(`${file}: Chapter 60 must identify the supplied 60.pdf source file.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-60/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 60 source scans must use the verified page-306–315 WebP sequence.`);
+    }
+    const chapter60BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter60BlockKinds.has(kind)) errors.push(`${file}: Chapter 60 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([323, 324, 325, 326, 327])) {
+      errors.push(`${file}: Chapter 60 must record unavailable source tracks 323–327 exactly once each.`);
+    }
+    const audioBlocks = book.pages.flatMap((page) => page.blocks.filter((block) => block.audio));
+    if (audioBlocks.some((block) => block.audio.status !== "unavailable" || !/no playable recording/i.test(block.audio.note ?? "") || !/no generated speech/i.test(block.audio.note ?? ""))) {
+      errors.push(`${file}: Chapter 60 audio tracks must be marked unavailable without substituting generated speech.`);
+    }
+    const chapter60Activities = book.pages.flatMap((page) => page.blocks.flatMap((block) => block.activities ?? []));
+    const expectedChapter60ActivityIds = [
+      "insurance-benefits-word-bank",
+      "cause-neun-baramye-picture-sentences",
+      "cause-neun-baramye-conversations",
+      "industrial-accident-comprehension",
+      "industrial-accident-speaking-cues",
+      "foreign-worker-insurance-word-bank",
+      "purpose-or-condition-sentences",
+      "purpose-or-condition-speaking-cues",
+      "return-cost-insurance-comprehension",
+      "return-cost-insurance-speaking-cues",
+      "eps-topik-reading-questions",
+      "eps-topik-listening-questions",
+    ];
+    for (const activityId of expectedChapter60ActivityIds) {
+      const count = chapter60Activities.filter((activity) => activity.id === activityId).length;
+      if (count !== 1) errors.push(`${file}: Chapter 60 must preserve source activity ${activityId} exactly once (found ${count}).`);
+    }
+    if (chapter60Activities.some((activity) => activity.answerKeyStatus !== "not-provided")) {
+      errors.push(`${file}: Chapter 60 textbook activities must remain unanswered because the source supplies no answer key.`);
+    }
+    const expectedBlankExercises = new Map([
+      ["insurance-benefits-word-bank", 1],
+      ["cause-neun-baramye-picture-sentences", 4],
+      ["cause-neun-baramye-conversations", 3],
+      ["purpose-or-condition-sentences", 4],
+      ["purpose-or-condition-speaking-cues", 3],
+      ["foreign-worker-insurance-word-bank", 3],
+    ]);
+    for (const activity of chapter60Activities) {
+      if (!expectedBlankExercises.has(activity.id)) continue;
+      const expectedQuestions = expectedBlankExercises.get(activity.id);
+      if (activity.questions?.length !== expectedQuestions || activity.questions.some((question) => !/_{2,}/.test(question.prompt?.korean ?? ""))) {
+        errors.push(`${file}: Chapter 60 exercise ${activity.id} must preserve its ${expectedQuestions} unanswered prompts.`);
+      }
+    }
+    const page313 = book.pages.find((page) => page.printedPage === 313);
+    const selfAssessment = page313?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 60 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page314 = book.pages.find((page) => page.printedPage === 314);
+    const readingActivity = page314?.blocks.find((block) => block.id === "eps-topik-reading")?.activities?.find((activity) => activity.id === "eps-topik-reading-questions");
+    if (readingActivity?.questions?.length !== 5 || readingActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 60 must preserve all five unanswered reading questions.`);
+    }
+    const page315 = book.pages.find((page) => page.printedPage === 315);
+    const listeningBlock = page315?.blocks.find((block) => block.id === "eps-topik-listening");
+    const listeningActivity = listeningBlock?.activities?.find((activity) => activity.id === "eps-topik-listening-questions");
+    if (listeningActivity?.questions?.length !== 5 || listeningActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 60 must preserve all five unanswered listening questions.`);
+    }
+    const listeningScript = page315?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 60 must preserve all five printed listening-script items separately from the unavailable recording.`);
+    }
+    if (chapter) {
+      if (chapter.source?.file !== book.sourceFile) errors.push(`${file}: Chapter 60 learner data and source-book sidecar must identify the same supplied PDF.`);
+      if (chapter.source?.verificationStatus !== "verified") errors.push(`${file}: Chapter 60 learner data must remain explicitly source-verified.`);
+      if (chapter.source?.pages !== "Printed pages 306–315") errors.push(`${file}: Chapter 60 learner data must identify printed pages 306–315.`);
+      if (chapter.vocabulary.length !== 38) errors.push(`${file}: Chapter 60 must include all 38 vocabulary entries from pages 307 and 310.`);
+      const expectedCategoryCounts = {
+        "Insurance and Insurance Benefits": 7,
+        "Four Major Social Insurances": 4,
+        "Insurance-Related Words": 8,
+        "Illness, Injury, and Employment-Related Events": 8,
+        "Insurance Exclusive to Foreign Workers": 4,
+        "Foreign Worker Insurance-Related Words": 7,
+      };
+      for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+        const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+        if (actualCount !== count) errors.push(`${file}: Chapter 60 category ${category} must contain ${count} source items, not ${actualCount}.`);
+      }
+      const expectedSourceEntries = [
+        ["보험에 가입하다", "to sign up for insurance", 307], ["보험료를 내다/납입하다", "to pay insurance premiums", 307],
+        ["보험금을 청구하다", "to claim insurance benefits", 307], ["지급 심사를 받다", "to go through review", 307],
+        ["보험금을 받다/타다", "to receive/collect insurance benefits", 307], ["휴업 급여", "temporary layoff benefits", 307],
+        ["장애 보상금", "disability compensation", 307], ["국민연금", "National Pension", 307], ["건강보험", "Health Insurance", 307],
+        ["고용보험", "Employment Insurance", 307], ["산재보험", "Industrial Accident Compensation Insurance", 307],
+        ["입증", "proof", 307], ["의료비", "medical expenses", 307], ["누구나", "anyone", 307], ["혜택", "benefit", 307],
+        ["병원비", "medical bills", 307], ["사업주", "employer", 307], ["체하다", "to feel indigestion", 307], ["입원하다", "to be hospitalized", 307],
+        ["질병", "illness", 310], ["상해", "injury", 310], ["장애", "disability", 310], ["사망", "death", 310], ["재해", "disaster", 310],
+        ["체불 임금", "unpaid wages", 310], ["퇴직금", "severance pay", 310], ["벌금", "fine", 310],
+        ["출국만기보험", "Departure Guarantee Insurance", 310], ["귀국비용보험", "Return Cost Insurance", 310],
+        ["임금체불보증보험", "Pay Guarantee Insurance", 310], ["상해보험", "Personal Injury Insurance", 310],
+        ["일시금", "lump sum", 310], ["진단서", "medical certificate", 310], ["보험 약정", "insurance contract", 310],
+        ["부담없다", "to be burden-free", 310], ["체결하다", "to conclude", 310], ["사고 입증 서류", "accident proof document", 310],
+        ["출국예정사실 확인서", "certificate of expected departure", 310],
+      ];
+      const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+      if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+        errors.push(`${file}: vocabulary must match the printed terms, English glosses, and page sequence from pp. 307 and 310.`);
+      }
+      const chapter60ImagePaths = new Set();
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![307, 310].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 60 vocabulary ${item.id} needs its printed English gloss and source page 307 or 310.`);
+        }
+        if (item.audio !== null) errors.push(`${file}: Chapter 60 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+        const expectedImage = `/images/chapter-60/vocabulary/items/${item.id}.webp`;
+        if (item.image !== expectedImage) errors.push(`${file}: Chapter 60 vocabulary ${item.id} must use its own source crop (${expectedImage}).`);
+        if (chapter60ImagePaths.has(item.image)) errors.push(`${file}: Chapter 60 vocabulary ${item.id} reuses another item's image crop.`);
+        chapter60ImagePaths.add(item.image);
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-는 바람에", "-(으)려면"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 60 must include the source grammar pattern ${pattern}.`);
+      }
+      const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 306 + index);
+      if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+        errors.push(`${file}: Chapter 60 source review must list printed pages 306–315 in order.`);
+      }
+    }
+  }
   if (expectedNumber === 17) {
     const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 210 + index);
     const actualPrintedPages = book.pages.map((page) => page.printedPage);

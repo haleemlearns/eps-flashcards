@@ -79,8 +79,9 @@ function VocabSet({ block, vocabulary, page }: { block: BookBlock; vocabulary: V
               <div className="book-word-copy">
                 <KoreanText text={item.korean} id={`book:p${page}:vocab:${item.id}`} label={`Vocabulary, ${item.korean}`} className="book-vocabulary-korean" showAudioButton={false} />
                 <small lang="ko-Latn">{item.romanization}</small>
-                <span className="book-word-gloss" lang="en"><b>English</b><span>{item.englishMeaning}</span></span>
-                <span className="book-word-gloss book-word-tamil-gloss" lang="ta"><b lang="en">Tamil</b><span>{item.tamilMeaning}</span></span>
+                <span className="book-word-gloss" lang="en"><b>{item.sourceEnglish ? "Textbook English" : "English"}</b><span>{item.sourceEnglish ?? item.englishMeaning}</span></span>
+                {item.sourceEnglish && item.englishMeaning.trim().toLocaleLowerCase() !== item.sourceEnglish.trim().toLocaleLowerCase() && <span className="book-word-gloss" lang="en"><b>Supplementary English note</b><span>{item.englishMeaning}</span></span>}
+                <span className="book-word-gloss book-word-tamil-gloss" lang="ta"><b lang="en">Tamil learner support</b><span>{item.tamilMeaning}</span></span>
               </div>
               <div className="book-word-actions">
                 <button type="button" className={cn("tiny-action", learned && "is-learned")} onClick={() => progress.toggleLearned(item.id)} aria-label={learned ? `Mark ${item.korean} not learned` : `Mark ${item.korean} learned`} title={learned ? "Mark not learned" : "Mark learned"}>{learned ? <Check size={15} /> : <BookOpen size={15} />}</button>
@@ -212,8 +213,8 @@ export function ChapterBookView({ book, chapter }: { book: ChapterBook; chapter:
             <Image
               src={page.image}
               alt={`Original textbook PDF page ${page.pdfPage}, printed page ${page.printedPage}`}
-              width={1530}
-              height={1980}
+              width={page.imageWidth ?? 1530}
+              height={page.imageHeight ?? 1980}
               sizes="(max-width: 760px) 100vw, 900px"
               priority={index === 0}
             />

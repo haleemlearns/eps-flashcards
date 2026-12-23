@@ -2978,6 +2978,127 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 38) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 86 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 38 Book section must preserve printed pages 86–95 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) {
+      errors.push(`${file}: Chapter 38 PDF pages must map in order to the supplied ten-page file.`);
+    }
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 38 page must remain explicitly source-verified.`);
+    }
+    if (book.sourceFile !== "38.pdf (user-provided source)") {
+      errors.push(`${file}: Chapter 38 must identify the supplied 38.pdf source file.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-38/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 38 source scans must use the verified page-86–95 WebP sequence.`);
+    }
+    const chapter38BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter38BlockKinds.has(kind)) errors.push(`${file}: Chapter 38 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([213, 214, 215, 216, 217])) {
+      errors.push(`${file}: Chapter 38 must record unavailable source tracks 213–217 exactly once each.`);
+    }
+    const audioBlocks = book.pages.flatMap((page) => page.blocks.filter((block) => block.audio));
+    if (audioBlocks.some((block) => block.audio.status !== "unavailable" || !/no playable recording/i.test(block.audio.note ?? ""))) {
+      errors.push(`${file}: Chapter 38 audio tracks must be marked unavailable only after checking for playable recordings.`);
+    }
+    const chapter38Activities = book.pages.flatMap((page) => page.blocks.flatMap((block) => block.activities ?? []));
+    if (chapter38Activities.some((activity) => activity.answerKeyStatus !== "not-provided")) {
+      errors.push(`${file}: Chapter 38 activities must remain unanswered because the source supplies no answer key.`);
+    }
+    const expectedBlankExercises = new Map([
+      ["assembly-tools-picture-dialogues", 4],
+      ["while-connecting-word-bank-sentences", 4],
+      ["while-connecting-matching-sentences", 3],
+      ["assembly-disassembly-picture-sentences", 4],
+      ["in-progress-word-bank-sentences", 4],
+      ["in-progress-conversation-blanks", 4],
+    ]);
+    for (const activity of chapter38Activities) {
+      if (!expectedBlankExercises.has(activity.id)) continue;
+      const expectedQuestions = expectedBlankExercises.get(activity.id);
+      if (activity.questions?.length !== expectedQuestions || activity.questions.some((question) => !/_{2,}/.test(question.prompt?.korean ?? ""))) {
+        errors.push(`${file}: Chapter 38 exercise ${activity.id} must preserve all ${expectedQuestions} unanswered blanks.`);
+      }
+    }
+    const page93 = book.pages.find((page) => page.printedPage === 93);
+    const selfAssessment = page93?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 38 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page94 = book.pages.find((page) => page.printedPage === 94);
+    const readingActivity = page94?.blocks.find((block) => block.id === "eps-topik-reading")?.activities?.find((activity) => activity.id === "eps-topik-reading-questions");
+    if (readingActivity?.questions?.length !== 5 || readingActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 38 must preserve all five unanswered reading questions.`);
+    }
+    const page95 = book.pages.find((page) => page.printedPage === 95);
+    const listeningBlock = page95?.blocks.find((block) => block.id === "eps-topik-listening");
+    const listeningActivity = listeningBlock?.activities?.find((activity) => activity.id === "eps-topik-listening-questions");
+    if (listeningActivity?.questions?.length !== 5 || listeningActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 38 must preserve all five unanswered listening questions.`);
+    }
+    if (!/picture/i.test(listeningActivity?.note ?? "")) {
+      errors.push(`${file}: Chapter 38 must note that listening question 1 uses printed picture choices preserved in the source illustration.`);
+    }
+    const listeningScript = page95?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 38 must preserve all five printed listening-script items separately from the unavailable recording.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 46) errors.push(`${file}: Chapter 38 Book section must reference all 46 vocabulary items.`);
+      const expectedCategoryCounts = {
+        "Assembly Tools and Parts": 14,
+        "Assembly Tools and Parts Related Words": 11,
+        "Assembly and Disassembly Process": 11,
+        "Assembly and Disassembly Process Related Words": 10,
+      };
+      for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+        const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+        if (actualCount !== count) errors.push(`${file}: Chapter 38 category ${category} must contain ${count} source items, not ${actualCount}.`);
+      }
+      const expectedSourceEntries = [
+        ["플라이어", "pliers", 87], ["롱 노즈 플라이어", "long-nosed pliers", 87], ["펜치", "pincers", 87], ["니퍼", "nippers", 87],
+        ["스패너", "wrench", 87], ["몽키 스패너", "adjustable wrench", 87], ["토크 렌치", "torque wrench", 87], ["육각 렌치", "hex key", 87],
+        ["파이프 렌치", "pipe wrench", 87], ["볼트", "bolt", 87], ["너트", "nut", 87], ["나사못", "screw", 87], ["조이다", "to tighten", 87], ["풀다", "to loosen", 87],
+        ["상태", "condition", 87], ["확인하다", "to confirm", 87], ["조립하다", "to assemble", 87], ["단단하다", "to be solid", 87], ["파손되다", "to be damaged", 87],
+        ["느슨하다", "to be loose", 87], ["고정하다", "to make something fixed", 87], ["조절하다", "to control", 87], ["철사", "wire", 87], ["힘", "strength", 87], ["분해하다", "to disassemble", 87],
+        ["일자 드라이버", "flat-head screwdriver", 90], ["십자드라이버", "phillips screwdriver", 90], ["베어링", "bearings", 90], ["기어", "gear", 90], ["코일 스프링", "coil spring", 90],
+        ["풀러", "puller", 90], ["수준기", "level instrument", 90], ["육각형", "hexagon", 90], ["사각형", "quadrilateral", 90], ["원형", "circle", 90], ["마모되다", "to be worn down", 90],
+        ["교체하다", "to substitute", 90], ["생기다", "to be formed", 90], ["없어지다", "to disappear", 90], ["경사", "slope", 90], ["해결", "solution", 90], ["자석", "magnet", 90],
+        ["가져오다", "to bring", 90], ["평평하다", "to be flat", 90], ["축", "shaft", 90], ["돌아가다", "to rotate", 90],
+      ];
+      const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+      if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+        errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 87 and 90.`);
+      }
+      const chapter38ImagePaths = new Set();
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![87, 90].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 38 vocabulary ${item.id} needs its printed English gloss and source page 87 or 90.`);
+        }
+        if (item.audio !== null) errors.push(`${file}: Chapter 38 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+        const expectedImage = `/images/chapter-38/vocabulary/items/${item.id}.webp`;
+        if (item.image !== expectedImage) errors.push(`${file}: Chapter 38 vocabulary ${item.id} must use its own source crop (${expectedImage}).`);
+        if (chapter38ImagePaths.has(item.image)) errors.push(`${file}: Chapter 38 vocabulary ${item.id} reuses another item's image crop.`);
+        chapter38ImagePaths.add(item.image);
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-(으)면서", "-는 중이다"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 38 Book section needs the source grammar pattern ${pattern}.`);
+      }
+      const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 86 + index);
+      if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+        errors.push(`${file}: Chapter 38 source review must list printed pages 86–95 in order.`);
+      }
+    }
+  }
   if (expectedNumber === 17) {
     const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 210 + index);
     const actualPrintedPages = book.pages.map((page) => page.printedPage);

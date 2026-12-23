@@ -1,0 +1,1302 @@
+{
+  "chapter": 38,
+  "slug": "chapter-38",
+  "title": "기계 조립",
+  "englishTitle": "Machine Assembly",
+  "description": "Talk about assembly tools and parts, ask and answer questions about how tools are used, and describe actions in progress with -(으)면서 and -는 중이다.",
+  "heroImage": "/images/chapter-38/hero-machine-assembly.webp",
+  "categoryDescriptions": {
+    "Assembly Tools and Parts": "Fourteen illustrated tools, fasteners, and operations printed on page 87.",
+    "Assembly Tools and Parts Related Words": "Eleven related terms printed in the page 87 blue word strip.",
+    "Assembly and Disassembly Process": "Eleven illustrated terms printed on page 90.",
+    "Assembly and Disassembly Process Related Words": "Ten related terms printed in the page 90 blue word strip."
+  },
+  "practicePattern": {
+    "korean": "도면을 보면서 필요한 부품하고 공구도 챙겨 놓고 작업 순서도 확인했어요.",
+    "romanization": "Domyeoneul bomyeonseo piryohan bupumhago gonggudo chaenggyeonoko jageop sunseodo hwaginhaesseoyo.",
+    "tamilMeaning": "வரைபடத்தைப் பார்த்தபடி தேவையான பாகங்களையும் கருவிகளையும் எடுத்துவைத்து வேலை வரிசையையும் சரிபார்த்தேன்.",
+    "englishMeaning": "I checked the blueprint, gathered the necessary parts and tools, and reviewed the work sequence.",
+    "note": "A printed opening-page dialogue line. Romanization, Tamil, and English are supplementary learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "simultaneous-actions-eumyeonseo",
+      "koreanPattern": "-(으)면서",
+      "tamilTitle": "ஒரே நேரத்தில் நடைபெறும் செயல்களைக் குறிக்கும் -(으)면서",
+      "beginnerSummaryTamil": "ஒரு வினைச்சொல்லுடன் -(으)면서 சேர்த்து, இரண்டு செயல்கள் ஒரே நேரத்தில் நடப்பதையோ அல்லது இரு நிலைகளும் தொடர்ந்து இருப்பதையோ சொல்லலாம்.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வேர்கள்",
+          "formula": "받침 O → -으면서 · 앉다 → 앉으면서",
+          "explanationTamil": "வேர்ச்சொல் மெய்யெழுத்தில் முடிந்தால் -으면서 சேர்க்கப்படுகிறது."
+        },
+        {
+          "titleTamil": "உயிரெழுத்து அல்லது ㄹ-இல் முடியும் வேர்கள்",
+          "formula": "받침 X, ㄹ → -면서 · 일하다 → 일하면서 · 만들다 → 만들면서",
+          "explanationTamil": "வேர்ச்சொல் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -면서 சேர்க்கப்படுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "마두 씨는 항상 웃으면서 이야기를 해요.",
+          "romanization": "Madu ssineun hangsang useumyeonseo iyagireul haeyo.",
+          "tamilMeaning": "மா டு எப்போதும் சிரித்தபடி பேசுகிறார்.",
+          "source": "textbook",
+          "sourcePage": 88
+        },
+        {
+          "korean": "위험하니까 작업하면서 이야기하지 마세요.",
+          "romanization": "Wiheomhanikka jageophamyeonseo iyagihaji maseyo.",
+          "tamilMeaning": "ஆபத்தானதால் வேலை செய்யும்போது பேச வேண்டாம்.",
+          "source": "textbook",
+          "sourcePage": 88
+        },
+        {
+          "korean": "공구함을 정리하면서 공구 상태를 꼭 확인하세요.",
+          "romanization": "Gongguhameul jeongrihamyeonseo gonggu sangtaereul kkok hwaginhaseyo.",
+          "tamilMeaning": "கருவிப் பெட்டியை ஒழுங்குபடுத்தும்போது கருவிகளின் நிலையை நிச்சயமாகச் சரிபாருங்கள்.",
+          "source": "textbook",
+          "sourcePage": 88
+        }
+      ],
+      "tipTamil": "-(으)면서 பொதுவாக ஒரே நபர் செய்யும் இரண்டு செயல்களை இணைக்கிறது; சூழலைப் பொறுத்து ஒரே நேரத் தொடர்பை உணர்த்துகிறது.",
+      "sourcePages": [
+        88
+      ]
+    },
+    {
+      "id": "action-in-progress-neun-jung-ida",
+      "koreanPattern": "-는 중이다",
+      "tamilTitle": "நடந்து கொண்டிருக்கும் செயலைக் குறிக்கும் -는 중이다",
+      "beginnerSummaryTamil": "ஒரு செயல் தற்போது நடைபெற்று கொண்டிருக்கிறது என்பதைச் சொல்ல வினைச்சொல்லுடன் -는 중이다 சேர்க்கப்படுகிறது. பெயர்ச்சொல்லுக்குப் பின் 중이다 என்று பயன்படுத்தலாம்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -는 중이다",
+          "formula": "동사 어간 + -는 중이다 · 싣다 → 싣는 중이다",
+          "explanationTamil": "செயல் இப்போது நடைபெறுகிறது என்பதை வினைச்சொல்லுடன் -는 중이다 சேர்த்துச் சொல்லுங்கள்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன் 중이다",
+          "formula": "명사 + 중이다 · 작동 + 중이다 → 작동 중이다",
+          "explanationTamil": "பெயர்ச்சொல்லுக்குப் பின் 중이다 சேர்த்து அந்தச் செயல் அல்லது நிலை தற்போது நடைபெறுகிறது எனக் கூறலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "지금 트럭에 제품을 싣는 중입니다.",
+          "romanization": "Jigeum teureoge jepumeul sinneun jungimnida.",
+          "tamilMeaning": "இப்போது லாரியில் பொருட்களை ஏற்றிக்கொண்டிருக்கிறோம்.",
+          "source": "textbook",
+          "sourcePage": 91
+        },
+        {
+          "korean": "반장님은 지금 사장님과 이야기를 나누는 중이에요.",
+          "romanization": "Banjangnimeun jigeum sajangnim-gwa iyagireul nanuneun jungieyo.",
+          "tamilMeaning": "மேற்பார்வையாளர் இப்போது நிறுவனத் தலைவருடன் பேசிக்கொண்டிருக்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 91
+        },
+        {
+          "korean": "도면을 보면서 작업 순서를 확인하는 중이니까 잠시만 기다려 주세요.",
+          "romanization": "Domyeoneul bomyeonseo jageop sunseoreul hwaginhaneun junginikka jamsiman gidaryeo juseyo.",
+          "tamilMeaning": "வரைபடத்தைப் பார்த்தபடி வேலை வரிசையைச் சரிபார்த்துக்கொண்டிருக்கிறேன்; சிறிது நேரம் காத்திருக்கவும்.",
+          "source": "textbook",
+          "sourcePage": 91
+        },
+        {
+          "korean": "기계가 작동 중일 때는 전원을 끄지 마세요.",
+          "romanization": "Gigega jakdong jungil ttaeneun jeonwoneul kkeuji maseyo.",
+          "tamilMeaning": "இயந்திரம் இயங்கிக்கொண்டிருக்கும்போது மின்சாரத்தை அணைக்க வேண்டாம்.",
+          "source": "textbook",
+          "sourcePage": 91
+        }
+      ],
+      "tipTamil": "-는 중이다 செயல் நடைபெறும் நேரத்தை வலியுறுத்துகிறது; பெயர்ச்சொற்களுடன் ‘பெயர்ச்சொல் + 중이다’ அமைப்பைப் பயன்படுத்தலாம்.",
+      "sourcePages": [
+        91
+      ]
+    }
+  ],
+  "source": {
+    "file": "38.pdf (user-provided source)",
+    "pages": "Printed pages 86–95",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 86–95. The opener and objectives, both vocabulary spreads and related-word strips, all printed vocabulary exercises, both grammar lessons and their unanswered exercises, both conversations and speaking prompts, the pronunciation rule and five examples, useful expression, Korea's Automobile Industry article, unmarked self-assessment, five reading questions, five listening questions, and all five printed listening-script items are represented in the source-book sidecar.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "limitations": [
+      "Tracks 213, 214, 215, 216, and 217 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. All workbook blanks, matching tasks, reading and listening questions, and the three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil meanings and translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Assembly Tools and Parts",
+    "Assembly Tools and Parts Related Words",
+    "Assembly and Disassembly Process",
+    "Assembly and Disassembly Process Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch38-v001",
+      "chapter": 38,
+      "korean": "플라이어",
+      "romanization": "peullaieo",
+      "tamilMeaning": "பிளையர்ஸ்; பிடித்துப் பிடிக்கும் கருவி.",
+      "englishMeaning": "pliers",
+      "sourceEnglish": "pliers",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "플라이어로 작은 부품을 잡아요.",
+        "romanization": "Peullaieoro jageun bupumeul jabayo.",
+        "tamilMeaning": "பிளையர்ஸால் சிறிய பாகத்தைப் பிடிக்கிறோம்.",
+        "englishMeaning": "Hold a small part with pliers.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v002",
+      "chapter": 38,
+      "korean": "롱 노즈 플라이어",
+      "romanization": "rong nojeu peullaieo",
+      "tamilMeaning": "நீள்முனை பிளையர்ஸ்.",
+      "englishMeaning": "long-nosed pliers",
+      "sourceEnglish": "long-nosed pliers",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "롱 노즈 플라이어로 좁은 곳의 철사를 잡아요.",
+        "romanization": "Rong nojeu peullaieoro jobeun gosui cheolsareul jabayo.",
+        "tamilMeaning": "நீள்முனை பிளையர்ஸால் குறுகிய இடத்தில் உள்ள கம்பியைப் பிடிக்கிறோம்.",
+        "englishMeaning": "Grip a wire in a narrow space with long-nosed pliers.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v003",
+      "chapter": 38,
+      "korean": "펜치",
+      "romanization": "penchi",
+      "tamilMeaning": "பிளையர்ஸ்; பிடிப்புக் கருவி.",
+      "englishMeaning": "pincers",
+      "sourceEnglish": "pincers",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "펜치로 두꺼운 철사를 잡아요.",
+        "romanization": "Penchiro dukkeoun cheolsareul jabayo.",
+        "tamilMeaning": "பென்சியால் தடிமனான கம்பியைப் பிடிக்கிறோம்.",
+        "englishMeaning": "Grip a thick wire with pincers.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v004",
+      "chapter": 38,
+      "korean": "니퍼",
+      "romanization": "nipeo",
+      "tamilMeaning": "கம்பி வெட்டும் கருவி.",
+      "englishMeaning": "nippers",
+      "sourceEnglish": "nippers",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "니퍼는 가는 철사를 자를 때 편리해요.",
+        "romanization": "Nipeoneun ganeun cheolsareul jareul ttae pyeollihaeyo.",
+        "tamilMeaning": "மெல்லிய கம்பியை வெட்ட நிப்பர் வசதியானது.",
+        "englishMeaning": "Nippers are useful for cutting thin wire.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v005",
+      "chapter": 38,
+      "korean": "스패너",
+      "romanization": "seupaeneo",
+      "tamilMeaning": "ஸ்பேனர்.",
+      "englishMeaning": "wrench",
+      "sourceEnglish": "wrench",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스패너로 볼트와 너트를 조여요.",
+        "romanization": "Seupaeneoro bolteuwa neoteureul joyeoyo.",
+        "tamilMeaning": "ஸ்பேனரால் போல்ட்டையும் நட்டையும் இறுக்குகிறோம்.",
+        "englishMeaning": "Tighten bolts and nuts with a wrench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v006",
+      "chapter": 38,
+      "korean": "몽키 스패너",
+      "romanization": "mongki seupaeneo",
+      "tamilMeaning": "அனுசரிக்கக்கூடிய ஸ்பேனர்.",
+      "englishMeaning": "adjustable wrench",
+      "sourceEnglish": "adjustable wrench",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "몽키 스패너는 부품 크기에 맞게 조절할 수 있어요.",
+        "romanization": "Mongki seupaeneoneun bupum keugie matge jojeolhal su isseoyo.",
+        "tamilMeaning": "பாகத்தின் அளவுக்கு ஏற்ப மங்கி ஸ்பேனரைச் சரிசெய்யலாம்.",
+        "englishMeaning": "An adjustable wrench can be adjusted to fit the part.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v007",
+      "chapter": 38,
+      "korean": "토크 렌치",
+      "romanization": "tokeu renchi",
+      "tamilMeaning": "முறுக்குவிசை ஸ்பேனர்.",
+      "englishMeaning": "torque wrench",
+      "sourceEnglish": "torque wrench",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "토크 렌치로 볼트를 알맞은 힘으로 조여요.",
+        "romanization": "Tokeu renchiro bolteureul almajeun himeuro joyeoyo.",
+        "tamilMeaning": "டார்க் ரெஞ்சால் போல்ட்டைச் சரியான விசையுடன் இறுக்குகிறோம்.",
+        "englishMeaning": "Tighten a bolt with the correct force using a torque wrench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v008",
+      "chapter": 38,
+      "korean": "육각 렌치",
+      "romanization": "yukgak renchi",
+      "tamilMeaning": "அறுகோணத் திறவுகோல்.",
+      "englishMeaning": "hex key",
+      "sourceEnglish": "hex key",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "육각 렌치로 작은 볼트를 조여요.",
+        "romanization": "Yukgak renchiro jageun bolteureul joyeoyo.",
+        "tamilMeaning": "அறுகோணத் திறவுகோலால் சிறிய போல்ட்டை இறுக்குகிறோம்.",
+        "englishMeaning": "Tighten a small bolt with a hex key.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v009",
+      "chapter": 38,
+      "korean": "파이프 렌치",
+      "romanization": "paipeu renchi",
+      "tamilMeaning": "குழாய் ஸ்பேனர்.",
+      "englishMeaning": "pipe wrench",
+      "sourceEnglish": "pipe wrench",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파이프 렌치로 파이프를 단단히 고정해요.",
+        "romanization": "Paipeu renchiro paipeureul dandanh-i gojeonghaeyo.",
+        "tamilMeaning": "குழாய் ஸ்பேனரால் குழாயை உறுதியாகப் பிடிக்கிறோம்.",
+        "englishMeaning": "Secure a pipe firmly with a pipe wrench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v010",
+      "chapter": 38,
+      "korean": "볼트",
+      "romanization": "bolteu",
+      "tamilMeaning": "போல்ட்.",
+      "englishMeaning": "bolt",
+      "sourceEnglish": "bolt",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "볼트와 너트로 부품을 연결해요.",
+        "romanization": "Bolteuwa neoteuro bupumeul yeongyeolhaeyo.",
+        "tamilMeaning": "போல்ட்டாலும் நட்டாலும் பாகங்களை இணைக்கிறோம்.",
+        "englishMeaning": "Connect parts with a bolt and nut.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v011",
+      "chapter": 38,
+      "korean": "너트",
+      "romanization": "neoteu",
+      "tamilMeaning": "நட்.",
+      "englishMeaning": "nut",
+      "sourceEnglish": "nut",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "너트를 돌려 볼트를 고정해요.",
+        "romanization": "Neoteureul dollyeo bolteureul gojeonghaeyo.",
+        "tamilMeaning": "நட்டைத் திருப்பிப் போல்ட்டை நிலையாகப் பொருத்துகிறோம்.",
+        "englishMeaning": "Turn the nut to secure the bolt.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v012",
+      "chapter": 38,
+      "korean": "나사못",
+      "romanization": "nasamot",
+      "tamilMeaning": "திருகாணி.",
+      "englishMeaning": "screw",
+      "sourceEnglish": "screw",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나사못을 드라이버로 고정해요.",
+        "romanization": "Nasamoseul deuraibeoro gojeonghaeyo.",
+        "tamilMeaning": "திருகாணியை ஸ்க்ரூடிரைவரால் பொருத்துகிறோம்.",
+        "englishMeaning": "Secure the screw with a screwdriver.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v013",
+      "chapter": 38,
+      "korean": "조이다",
+      "romanization": "joida",
+      "tamilMeaning": "இறுக்குதல்.",
+      "englishMeaning": "to tighten",
+      "sourceEnglish": "to tighten",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "볼트를 너무 세게 조이지 마세요.",
+        "romanization": "Bolteureul neomu sege joiji maseyo.",
+        "tamilMeaning": "போல்ட்டை அளவுக்கு அதிகமாக இறுக்க வேண்டாம்.",
+        "englishMeaning": "Do not tighten the bolt too much.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v014",
+      "chapter": 38,
+      "korean": "풀다",
+      "romanization": "pulda",
+      "tamilMeaning": "தளர்த்துதல்; கழற்றுதல்.",
+      "englishMeaning": "to loosen",
+      "sourceEnglish": "to loosen",
+      "category": "Assembly Tools and Parts",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수리하기 전에 너트를 풀어요.",
+        "romanization": "Surihagi jeone neoteureul pureoyo.",
+        "tamilMeaning": "பழுதுபார்ப்பதற்கு முன் நட்டைத் தளர்த்துகிறோம்.",
+        "englishMeaning": "Loosen the nut before repairing it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-and-parts"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v015",
+      "chapter": 38,
+      "korean": "상태",
+      "romanization": "sangtae",
+      "tamilMeaning": "நிலை.",
+      "englishMeaning": "condition",
+      "sourceEnglish": "condition",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조립 전에 부품의 상태를 확인해요.",
+        "romanization": "Jorip jeone bupumui sangtaereul hwaginhaeyo.",
+        "tamilMeaning": "பொருத்துவதற்கு முன் பாகத்தின் நிலையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the condition of the parts before assembly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v016",
+      "chapter": 38,
+      "korean": "확인하다",
+      "romanization": "hwaginhada",
+      "tamilMeaning": "உறுதிப்படுத்துதல்; சரிபார்த்தல்.",
+      "englishMeaning": "to confirm",
+      "sourceEnglish": "to confirm",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도면을 보고 작업 순서를 확인해요.",
+        "romanization": "Domyeoneul bogo jageop sunseoreul hwaginhaeyo.",
+        "tamilMeaning": "வரைபடத்தைப் பார்த்து வேலை வரிசையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check the work sequence using the blueprint.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v017",
+      "chapter": 38,
+      "korean": "조립하다",
+      "romanization": "joriphada",
+      "tamilMeaning": "பொருத்துதல்; ஒன்றிணைத்தல்.",
+      "englishMeaning": "to assemble",
+      "sourceEnglish": "to assemble",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설명서를 보면서 기계를 조립해요.",
+        "romanization": "Seolmyeongseoreul bomyeonseo gigyereul joriphaeyo.",
+        "tamilMeaning": "வழிமுறைகளைப் பார்த்தபடி இயந்திரத்தைப் பொருத்துகிறோம்.",
+        "englishMeaning": "Assemble the machine while following the instructions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v018",
+      "chapter": 38,
+      "korean": "단단하다",
+      "romanization": "dandanhada",
+      "tamilMeaning": "உறுதியானதாக இருத்தல்.",
+      "englishMeaning": "to be solid",
+      "sourceEnglish": "to be solid",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "볼트가 단단하게 조여졌어요.",
+        "romanization": "Bolteuga dandanhage joyeojyeosseoyo.",
+        "tamilMeaning": "போல்ட் உறுதியாக இறுக்கப்பட்டுள்ளது.",
+        "englishMeaning": "The bolt has been tightened firmly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v019",
+      "chapter": 38,
+      "korean": "파손되다",
+      "romanization": "pasondoeda",
+      "tamilMeaning": "சேதமடைதல்; உடைதல்.",
+      "englishMeaning": "to be damaged",
+      "sourceEnglish": "to be damaged",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "볼트가 파손되지 않도록 토크 값을 확인하세요.",
+        "romanization": "Bolteuga pasondoeeji antorok tokeu gapseul hwaginhaseyo.",
+        "tamilMeaning": "போல்ட் சேதமடையாமல் இருக்க முறுக்குவிசை அளவைச் சரிபாருங்கள்.",
+        "englishMeaning": "Check the torque value so the bolt is not damaged.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v020",
+      "chapter": 38,
+      "korean": "느슨하다",
+      "romanization": "neuseunhada",
+      "tamilMeaning": "தளர்வானதாக இருத்தல்.",
+      "englishMeaning": "to be loose",
+      "sourceEnglish": "to be loose",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "너트가 느슨해졌어요.",
+        "romanization": "Neoteuga neuseonhaejyeosseoyo.",
+        "tamilMeaning": "நட் தளர்ந்துவிட்டது.",
+        "englishMeaning": "The nut has become loose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v021",
+      "chapter": 38,
+      "korean": "고정하다",
+      "romanization": "gojeonghada",
+      "tamilMeaning": "நிலையாகப் பொருத்துதல்.",
+      "englishMeaning": "to make something fixed",
+      "sourceEnglish": "to make something fixed",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부품을 작업대에 단단히 고정해요.",
+        "romanization": "Bupumeul jageopdae-e dandanh-i gojeonghaeyo.",
+        "tamilMeaning": "பாகத்தை வேலை மேசையில் உறுதியாகப் பொருத்துகிறோம்.",
+        "englishMeaning": "Secure the part firmly to the workbench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v022",
+      "chapter": 38,
+      "korean": "조절하다",
+      "romanization": "jojeolhada",
+      "tamilMeaning": "சரிசெய்தல்; கட்டுப்படுத்துதல்.",
+      "englishMeaning": "to control",
+      "sourceEnglish": "to control",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공구의 크기를 부품에 맞게 조절해요.",
+        "romanization": "Gongguui keugireul bupume matge jojeolhaeyo.",
+        "tamilMeaning": "கருவியின் அளவைப் பாகத்துக்கு ஏற்றபடி சரிசெய்கிறோம்.",
+        "englishMeaning": "Adjust the tool to fit the part.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v023",
+      "chapter": 38,
+      "korean": "철사",
+      "romanization": "cheolsa",
+      "tamilMeaning": "கம்பி.",
+      "englishMeaning": "wire",
+      "sourceEnglish": "wire",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "철사를 작업대 위에 놓아요.",
+        "romanization": "Cheolsareul jageopdae wie noayo.",
+        "tamilMeaning": "கம்பியை வேலை மேசையின் மீது வைக்கிறோம்.",
+        "englishMeaning": "Place the wire on the workbench.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v024",
+      "chapter": 38,
+      "korean": "힘",
+      "romanization": "him",
+      "tamilMeaning": "விசை; வலிமை.",
+      "englishMeaning": "strength",
+      "sourceEnglish": "strength",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부품을 조립할 때 알맞은 힘을 사용해요.",
+        "romanization": "Bupumeul joriphal ttae almajeun himeul sayonghaeyo.",
+        "tamilMeaning": "பாகங்களைப் பொருத்தும்போது சரியான விசையைப் பயன்படுத்துகிறோம்.",
+        "englishMeaning": "Use the right amount of force when assembling parts.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v025",
+      "chapter": 38,
+      "korean": "분해하다",
+      "romanization": "bunhaehada",
+      "tamilMeaning": "பிரித்தல்; கழற்றுதல்.",
+      "englishMeaning": "to disassemble",
+      "sourceEnglish": "to disassemble",
+      "category": "Assembly Tools and Parts Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계를 분해하고 부품을 살펴봐요.",
+        "romanization": "Gigyereul bunhaehago bupumeul salpyeobwayo.",
+        "tamilMeaning": "இயந்திரத்தைப் பிரித்து பாகங்களைப் பார்வையிடுகிறோம்.",
+        "englishMeaning": "Disassemble the machine and inspect its parts.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-tools-related"
+      ],
+      "sourcePage": 87
+    },
+    {
+      "id": "ch38-v026",
+      "chapter": 38,
+      "korean": "일자 드라이버",
+      "romanization": "ilja deuraibeo",
+      "tamilMeaning": "தட்டைத்தலை ஸ்க்ரூடிரைவர்.",
+      "englishMeaning": "flat-head screwdriver",
+      "sourceEnglish": "flat-head screwdriver",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일자 드라이버로 일자 나사를 풀어요.",
+        "romanization": "Ilja deuraibeoro ilja nasareul pureoyo.",
+        "tamilMeaning": "தட்டைத்தலை ஸ்க்ரூடிரைவரால் தட்டையான திருகைத் தளர்த்துகிறோம்.",
+        "englishMeaning": "Loosen a flat-head screw with a flat-head screwdriver.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v027",
+      "chapter": 38,
+      "korean": "십자드라이버",
+      "romanization": "sipja deuraibeo",
+      "tamilMeaning": "குறுக்குத் தலை ஸ்க்ரூடிரைவர்.",
+      "englishMeaning": "phillips screwdriver",
+      "sourceEnglish": "phillips screwdriver",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "십자드라이버로 십자 나사를 조여요.",
+        "romanization": "Sipja deuraibeoro sipja nasareul joyeoyo.",
+        "tamilMeaning": "குறுக்குத் தலை ஸ்க்ரூடிரைவரால் குறுக்குத் திருகை இறுக்குகிறோம்.",
+        "englishMeaning": "Tighten a Phillips screw with a Phillips screwdriver.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v028",
+      "chapter": 38,
+      "korean": "베어링",
+      "romanization": "beeoring",
+      "tamilMeaning": "தாங்கி.",
+      "englishMeaning": "bearings",
+      "sourceEnglish": "bearings",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "베어링을 교체하면 축이 부드럽게 돌아가요.",
+        "romanization": "Beeoringeul gyochehamyeon chugi budeureopge doragayo.",
+        "tamilMeaning": "தாங்கியை மாற்றினால் அச்சு மென்மையாகச் சுழலும்.",
+        "englishMeaning": "When the bearing is replaced, the shaft turns smoothly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v029",
+      "chapter": 38,
+      "korean": "기어",
+      "romanization": "gieo",
+      "tamilMeaning": "பற்சக்கரம்; கியர்.",
+      "englishMeaning": "gear",
+      "sourceEnglish": "gear",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "두 기어가 서로 맞물려 돌아가요.",
+        "romanization": "Du gieoga seoro manneullyeo doragayo.",
+        "tamilMeaning": "இரு கியர்களும் ஒன்றோடொன்று இணைந்து சுழல்கின்றன.",
+        "englishMeaning": "The two gears mesh and turn together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v030",
+      "chapter": 38,
+      "korean": "코일 스프링",
+      "romanization": "koil seupeuring",
+      "tamilMeaning": "சுருள் வில்.",
+      "englishMeaning": "coil spring",
+      "sourceEnglish": "coil spring",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "코일 스프링이 부품을 받쳐 줘요.",
+        "romanization": "Koil seupeuringi bupumeul batchyeo jwoyo.",
+        "tamilMeaning": "சுருள் வில் பாகத்தைத் தாங்குகிறது.",
+        "englishMeaning": "The coil spring supports the part.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v031",
+      "chapter": 38,
+      "korean": "풀러",
+      "romanization": "pulleo",
+      "tamilMeaning": "பிரித்தெடுக்கும் கருவி.",
+      "englishMeaning": "puller",
+      "sourceEnglish": "puller",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "풀러를 사용해서 기어를 분리해요.",
+        "romanization": "Pulleoreul sayonghaeseo gieoreul bunrihaeyo.",
+        "tamilMeaning": "புல்லரைப் பயன்படுத்தி கியரைப் பிரிக்கிறோம்.",
+        "englishMeaning": "Use a puller to remove a gear.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v032",
+      "chapter": 38,
+      "korean": "수준기",
+      "romanization": "sujungi",
+      "tamilMeaning": "நிலையளவி; நீர்மட்டக் கருவி.",
+      "englishMeaning": "level instrument",
+      "sourceEnglish": "level instrument",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수준기로 기계의 수평을 확인해요.",
+        "romanization": "Sujungiro gigyeui supyeongeul hwaginhaeyo.",
+        "tamilMeaning": "நிலையளவியால் இயந்திரத்தின் சமநிலையைச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check that the machine is level with a level instrument.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v033",
+      "chapter": 38,
+      "korean": "육각형",
+      "romanization": "yukgakhyeong",
+      "tamilMeaning": "அறுகோணம்.",
+      "englishMeaning": "hexagon",
+      "sourceEnglish": "hexagon",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "볼트 머리의 모양이 육각형이에요.",
+        "romanization": "Bolteu meoriui moyangi yukgakhyeongieyo.",
+        "tamilMeaning": "போல்ட்டின் தலை அறுகோண வடிவில் உள்ளது.",
+        "englishMeaning": "The bolt head is hexagonal.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v034",
+      "chapter": 38,
+      "korean": "사각형",
+      "romanization": "sagakhyeong",
+      "tamilMeaning": "நாற்கரம்.",
+      "englishMeaning": "quadrilateral",
+      "sourceEnglish": "quadrilateral",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 부품의 단면은 사각형이에요.",
+        "romanization": "I bupumui danmyeoneun sagakhyeongieyo.",
+        "tamilMeaning": "இந்தப் பாகத்தின் குறுக்குவெட்டு நாற்கரமாக உள்ளது.",
+        "englishMeaning": "The cross-section of this part is quadrilateral.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v035",
+      "chapter": 38,
+      "korean": "원형",
+      "romanization": "wonhyeong",
+      "tamilMeaning": "வட்ட வடிவம்.",
+      "englishMeaning": "circle",
+      "sourceEnglish": "circle",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "축의 단면이 원형이에요.",
+        "romanization": "Chugui danmyeoni wonhyeongieyo.",
+        "tamilMeaning": "அச்சின் குறுக்குவெட்டு வட்ட வடிவில் உள்ளது.",
+        "englishMeaning": "The cross-section of the shaft is circular.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v036",
+      "chapter": 38,
+      "korean": "마모되다",
+      "romanization": "mamodoeda",
+      "tamilMeaning": "தேய்தல்; தேய்ந்து போதல்.",
+      "englishMeaning": "to be worn down",
+      "sourceEnglish": "to be worn down",
+      "category": "Assembly and Disassembly Process",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오래 사용한 드라이버가 마모됐어요.",
+        "romanization": "Orae sayonghan deuraibeoga mamodwaesseoyo.",
+        "tamilMeaning": "நீண்டகாலம் பயன்படுத்திய ஸ்க்ரூடிரைவர் தேய்ந்துவிட்டது.",
+        "englishMeaning": "The screwdriver has worn down after long use.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-process"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v037",
+      "chapter": 38,
+      "korean": "교체하다",
+      "romanization": "gyochehada",
+      "tamilMeaning": "மாற்றுதல்; பதிலிடுதல்.",
+      "englishMeaning": "to substitute",
+      "sourceEnglish": "to substitute",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마모된 공구를 새것으로 교체해요.",
+        "romanization": "Mamodoen gonggureul saegeoseuro gyochehaeyo.",
+        "tamilMeaning": "தேய்ந்த கருவியைப் புதியதுடன் மாற்றுகிறோம்.",
+        "englishMeaning": "Replace the worn tool with a new one.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v038",
+      "chapter": 38,
+      "korean": "생기다",
+      "romanization": "saenggida",
+      "tamilMeaning": "ஏற்படுதல்; உருவாகுதல்.",
+      "englishMeaning": "to be formed",
+      "sourceEnglish": "to be formed",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계에 문제가 생겼어요.",
+        "romanization": "Gigyee munjega saenggyeosseoyo.",
+        "tamilMeaning": "இயந்திரத்தில் பிரச்சினை ஏற்பட்டது.",
+        "englishMeaning": "A problem has occurred with the machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v039",
+      "chapter": 38,
+      "korean": "없어지다",
+      "romanization": "eopseojida",
+      "tamilMeaning": "மறைதல்; இல்லாமல் போதல்.",
+      "englishMeaning": "to disappear",
+      "sourceEnglish": "to disappear",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수리한 후에 소음이 없어졌어요.",
+        "romanization": "Surihan hue soeumi eopseojyeosseoyo.",
+        "tamilMeaning": "பழுதுபார்த்த பிறகு சத்தம் மறைந்துவிட்டது.",
+        "englishMeaning": "The noise disappeared after the repair.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v040",
+      "chapter": 38,
+      "korean": "경사",
+      "romanization": "gyeongsa",
+      "tamilMeaning": "சாய்வு; சரிவு.",
+      "englishMeaning": "slope",
+      "sourceEnglish": "slope",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경사가 있는 곳에는 기계를 설치하지 마세요.",
+        "romanization": "Gyeongsaga inneun goseneun gigyereul seolchihaji maseyo.",
+        "tamilMeaning": "சாய்வான இடத்தில் இயந்திரத்தை நிறுவ வேண்டாம்.",
+        "englishMeaning": "Do not install the machine on a slope.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v041",
+      "chapter": 38,
+      "korean": "해결",
+      "romanization": "haegyeol",
+      "tamilMeaning": "தீர்வு.",
+      "englishMeaning": "solution",
+      "sourceEnglish": "solution",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문제의 해결 방법을 함께 찾아요.",
+        "romanization": "Munjaui haegyeol bangbeobeul hamkke chajayo.",
+        "tamilMeaning": "பிரச்சினைக்கான தீர்வை ஒன்றாகத் தேடுகிறோம்.",
+        "englishMeaning": "Let’s find a solution to the problem together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v042",
+      "chapter": 38,
+      "korean": "자석",
+      "romanization": "jaseok",
+      "tamilMeaning": "காந்தம்.",
+      "englishMeaning": "magnet",
+      "sourceEnglish": "magnet",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자석으로 작은 나사를 집어요.",
+        "romanization": "Jaseogeuro jageun nasareul jib-eoyo.",
+        "tamilMeaning": "காந்தத்தால் சிறிய திருகைப் பிடிக்கிறோம்.",
+        "englishMeaning": "Pick up a small screw with a magnet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v043",
+      "chapter": 38,
+      "korean": "가져오다",
+      "romanization": "gajyeooda",
+      "tamilMeaning": "கொண்டு வருதல்.",
+      "englishMeaning": "to bring",
+      "sourceEnglish": "to bring",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에서 필요한 부품을 가져와요.",
+        "romanization": "Changgoeseo piryohan bupumeul gajyeowayo.",
+        "tamilMeaning": "கிடங்கிலிருந்து தேவையான பாகங்களைக் கொண்டு வருகிறோம்.",
+        "englishMeaning": "Bring the necessary parts from the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v044",
+      "chapter": 38,
+      "korean": "평평하다",
+      "romanization": "pyeongpyeonghada",
+      "tamilMeaning": "சமமானதாக இருத்தல்.",
+      "englishMeaning": "to be flat",
+      "sourceEnglish": "to be flat",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업대가 평평한지 확인해요.",
+        "romanization": "Jageopdaega pyeongpyeonghanji hwaginhaeyo.",
+        "tamilMeaning": "வேலை மேசை சமமாக உள்ளதா எனச் சரிபார்க்கிறோம்.",
+        "englishMeaning": "Check whether the workbench is flat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v045",
+      "chapter": 38,
+      "korean": "축",
+      "romanization": "chuk",
+      "tamilMeaning": "அச்சு; தண்டு.",
+      "englishMeaning": "shaft",
+      "sourceEnglish": "shaft",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "축이 부드럽게 돌아가요.",
+        "romanization": "Chugi budeureopge doragayo.",
+        "tamilMeaning": "அச்சு மென்மையாகச் சுழல்கிறது.",
+        "englishMeaning": "The shaft turns smoothly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    },
+    {
+      "id": "ch38-v046",
+      "chapter": 38,
+      "korean": "돌아가다",
+      "romanization": "doragada",
+      "tamilMeaning": "சுழலுதல்; இயங்குதல்.",
+      "englishMeaning": "to rotate",
+      "sourceEnglish": "to rotate",
+      "category": "Assembly and Disassembly Process Related Words",
+      "image": "/images/chapter-38/vocabulary/items/ch38-v046.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기어가 천천히 돌아가요.",
+        "romanization": "Gieoga cheoncheonhi doragayo.",
+        "tamilMeaning": "கியர் மெதுவாகச் சுழல்கிறது.",
+        "englishMeaning": "The gear rotates slowly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-38",
+        "assembly-disassembly-related"
+      ],
+      "sourcePage": 90
+    }
+  ]
+}

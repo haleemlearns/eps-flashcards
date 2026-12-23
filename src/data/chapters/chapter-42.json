@@ -1,0 +1,1059 @@
+{
+  "chapter": 42,
+  "slug": "chapter-42",
+  "title": "가구 제작",
+  "englishTitle": "Furniture Making",
+  "description": "Learn vocabulary for preparing wood and finishing furniture, use -(으)ㄹ까 봐 and reported-question forms, and explore built-in furniture.",
+  "heroImage": "/images/chapter-42/hero-furniture-making.webp",
+  "categoryDescriptions": {
+    "Furniture Making Preparations": "Wood, dimensions, measuring units, and five tools pictured on page 127.",
+    "Furniture Preparation Related Words": "The suffix -짜리 and 메모하다, printed in the page 127 related-word strip.",
+    "Furniture Sanding and Painting": "Nine pictured actions for sanding, priming, painting, finishing, spraying, and drying furniture on page 130.",
+    "Furniture Finishing Tools and Materials": "Twelve tools and materials labeled in the page 130 furniture-finishing illustrations.",
+    "Furniture Sanding and Painting Related Words": "The related word 도색, printed on page 130."
+  },
+  "practicePattern": {
+    "korean": "오늘까지 도장 작업을 끝낼 수 있느냐고 하셨어요.",
+    "romanization": "Oneulkkaji dojang jageobeul kkeutnael su inneunyago hasyeosseoyo.",
+    "tamilMeaning": "இன்றைக்குள் பூச்சு வேலையை முடிக்க முடியுமா என்று அவர் கேட்டார்.",
+    "englishMeaning": "He asked whether we could finish the painting work by today.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "concern-and-preparation-eulkka-bwa",
+      "koreanPattern": "-(으)ㄹ까 봐",
+      "tamilTitle": "ஏதாவது நடந்துவிடுமோ என்ற கவலையைக் குறிக்கும் -(으)ㄹ까 봐",
+      "beginnerSummaryTamil": "முன் கூறிய நிலை நடந்துவிடுமோ என்று கவலைப்படுவதையும், அதற்குத் தயாராக இருப்பதையும் அல்லது அது நடக்காமல் இருக்க வேண்டும் என்று விரும்புவதையும் -(으)ㄹ까 봐 காட்டுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "받침 உள்ள வினைச்சொற்கள்",
+          "formula": "받침 O → -을까 봐 · 먹다 → 먹을까 봐",
+          "explanationTamil": "வினைச்சொல் வேரில் இறுதி மெய் இருந்தால் -을까 봐 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ-இல் முடியும் வேர்கள்",
+          "formula": "받침 X, ㄹ → -ㄹ까 봐 · 가다 → 갈까 봐 · 돌다 → 돌까 봐",
+          "explanationTamil": "வினைச்சொல் வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄹ까 봐 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "손을 다칠까 봐 장갑을 끼고 사포질을 했어요.",
+          "romanization": "Soneul dachilkka bwa janggabeul kkigo sapojireul haesseoyo.",
+          "tamilMeaning": "கையில் காயம் ஏற்படுமோ என்று கவலைப்பட்டு கையுறைகளை அணிந்து மணல் காகிதத்தால் தேய்த்தேன்.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "korean": "원목이 비에 젖을까 봐 덮개를 덮었어요.",
+          "romanization": "Wonmogi bie jeojeulkka bwa deopgaereul deopeosseoyo.",
+          "tamilMeaning": "மரக்கட்டை மழையில் நனைந்துவிடுமோ என்று கவலைப்பட்டு மூடியால் மூடினேன்.",
+          "source": "textbook",
+          "sourcePage": 128
+        },
+        {
+          "korean": "작업 중에 실수를 할까 봐 걱정돼요.",
+          "romanization": "Jageop junge silsureul halkka bwa geokjeongdwaeyo.",
+          "tamilMeaning": "வேலையின்போது தவறு செய்துவிடுவேனோ என்று கவலைப்படுகிறேன்.",
+          "source": "textbook",
+          "sourcePage": 128
+        }
+      ],
+      "tipTamil": "இந்த வடிவம் ‘அப்படிச் செய்துவிடுவேனோ என்று பயந்து/கவலைப்பட்டு’ என்ற பொருளில் வரும்; பின்வரும் செயல் அந்த நிலைக்கான எதிர்வினையாக அமையும்.",
+      "sourcePages": [
+        128
+      ]
+    },
+    {
+      "id": "reported-questions-neunyao-(eu)nyago",
+      "koreanPattern": "-느냐고/(으)냐고 하다",
+      "tamilTitle": "மற்றொருவர் கேட்ட கேள்வியை எடுத்துரைக்கும் -느냐고/(으)냐고 하다",
+      "beginnerSummaryTamil": "வேறொருவர் கேட்ட கேள்வியை மறைமுகமாகத் தெரிவிக்க வினைச்சொல் அல்லது பெயரடையுடன் -느냐고/(으)냐고 하다 பயன்படுத்தப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொற்கள் மற்றும் 있다/없다",
+          "formula": "동사, 있다/없다 → -느냐고 하다 · 먹다 → 먹느냐고 하다",
+          "explanationTamil": "வினைச்சொற்கள் மற்றும் 있다/없다-க்கு -느냐고 하다 சேர்த்து கேள்வியை எடுத்துரைக்கவும்."
+        },
+        {
+          "titleTamil": "받침 உள்ள பெயரடைகள்",
+          "formula": "받침 O → -으냐고 하다 · 작다 → 작으냐고 하다",
+          "explanationTamil": "பெயரடை வேர் மெய்யெழுத்தில் முடிந்தால் -으냐고 하다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 இல்லாத அல்லது ㄹ-இல் முடியும் பெயரடைகள்",
+          "formula": "받침 X, ㄹ → -냐고 하다 · 예쁘다 → 예쁘냐고 하다 · 멀다 → 머냐고 하다",
+          "explanationTamil": "பெயரடை வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -냐고 하다 பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "프엉 씨가 지금 어디에 있느냐고 했어요.",
+          "romanization": "Peuong ssiga jigeum eodie inneunyago haesseoyo.",
+          "tamilMeaning": "ஃபுவோங் இப்போது எங்கே இருக்கிறார் என்று கேட்டார்.",
+          "source": "textbook",
+          "sourcePage": 131
+        },
+        {
+          "korean": "아궁 씨가 바니시를 언제 주문하느냐고 물었어요.",
+          "romanization": "Agung ssiga banisireul eonje jumunhaneunyago mureosseoyo.",
+          "tamilMeaning": "அகுங் வார்னிஷை எப்போது ஆர்டர் செய்கிறார் என்று கேட்டார்.",
+          "source": "textbook",
+          "sourcePage": 131
+        },
+        {
+          "korean": "반장님께서 목재의 먼지를 다 털었느냐고 하셨어요.",
+          "romanization": "Banjangnimkkeseo mokjae-ui meonjireul da teoreonneunyago hasyeosseoyo.",
+          "tamilMeaning": "மரப்பொருளிலிருந்த தூசியை முழுவதும் தட்டிவிட்டீர்களா என்று மேற்பார்வையாளர் கேட்டார்.",
+          "source": "textbook",
+          "sourcePage": 131
+        },
+        {
+          "korean": "아궁 씨가 나한테 언제 고향에 가냐고 물었어요.",
+          "romanization": "Agung ssiga nahante eonje gohyange ganyago mureosseoyo.",
+          "tamilMeaning": "அகுங் நான் எப்போது சொந்த ஊருக்குச் செல்கிறேன் என்று என்னிடம் கேட்டார்.",
+          "source": "textbook",
+          "sourcePage": 131
+        }
+      ],
+      "tipTamil": "பேச்சு வழக்கில் -느냐고 அல்லது -(으)냐고 என்பதற்குப் பதிலாக -냐고 என்பதும் பயன்படும்.",
+      "sourcePages": [
+        131
+      ]
+    }
+  ],
+  "source": {
+    "file": "42.pdf (user-provided source)",
+    "pages": "Printed pages 126–135",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 126–135. The source-book sidecar preserves the opener and objectives, the page 127 wood/dimensions/units/tools vocabulary and unanswered matching task, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the built-in-furniture article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-21",
+    "reviewedPages": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "limitations": [
+      "Tracks 233, 234, 235, 236, and 237 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Vocabulary matching, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Furniture Making Preparations",
+    "Furniture Preparation Related Words",
+    "Furniture Sanding and Painting",
+    "Furniture Finishing Tools and Materials",
+    "Furniture Sanding and Painting Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch42-v001",
+      "chapter": 42,
+      "korean": "원목/목재",
+      "romanization": "wonmok/mokjae",
+      "tamilMeaning": "மரக்கட்டை; மரப்பொருள்.",
+      "englishMeaning": "hardwood",
+      "sourceEnglish": "hardwood",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원목의 길이와 폭을 확인해요.",
+        "romanization": "Wonmok-ui giriwa pokeul hwaginhaeyo.",
+        "tamilMeaning": "கடின மரத்தின் நீளத்தையும் அகலத்தையும் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the length and width of the hardwood.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v002",
+      "chapter": 42,
+      "korean": "길이",
+      "romanization": "giri",
+      "tamilMeaning": "நீளம்.",
+      "englishMeaning": "length",
+      "sourceEnglish": "length",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원목의 길이를 재요.",
+        "romanization": "Wonmok-ui gireul jaeyo.",
+        "tamilMeaning": "கடின மரத்தின் நீளத்தை அளக்கிறேன்.",
+        "englishMeaning": "I measure the length of the hardwood.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v003",
+      "chapter": 42,
+      "korean": "폭",
+      "romanization": "pok",
+      "tamilMeaning": "அகலம்.",
+      "englishMeaning": "width",
+      "sourceEnglish": "width",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목재의 폭을 확인해요.",
+        "romanization": "Mokjae-ui pokeul hwaginhaeyo.",
+        "tamilMeaning": "மரப்பொருளின் அகலத்தைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the width of the lumber.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v004",
+      "chapter": 42,
+      "korean": "두께",
+      "romanization": "dukke",
+      "tamilMeaning": "தடிமன்.",
+      "englishMeaning": "thickness",
+      "sourceEnglish": "thickness",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 목재의 두께는 25밀리미터예요.",
+        "romanization": "I mokjae-ui dukkaeneun isip-o millimiteoyeyo.",
+        "tamilMeaning": "இந்த மரப்பொருளின் தடிமன் 25 மில்லிமீட்டர்.",
+        "englishMeaning": "This lumber is 25 millimeters thick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v005",
+      "chapter": 42,
+      "korean": "센티미터",
+      "romanization": "sentimiteo",
+      "tamilMeaning": "சென்டிமீட்டர்.",
+      "englishMeaning": "centimeter",
+      "sourceEnglish": "centimeters",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 자는 센티미터로 표시돼요.",
+        "romanization": "I janeun sentimiteoro pyosidwaeyo.",
+        "tamilMeaning": "இந்த அளவுகோல் சென்டிமீட்டரில் குறிக்கப்பட்டுள்ளது.",
+        "englishMeaning": "This ruler is marked in centimeters.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v006",
+      "chapter": 42,
+      "korean": "밀리미터",
+      "romanization": "millimiteo",
+      "tamilMeaning": "மில்லிமீட்டர்.",
+      "englishMeaning": "millimeter",
+      "sourceEnglish": "millimeters",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목재의 두께를 밀리미터로 재요.",
+        "romanization": "Mokjae-ui dukkaereul millimiteoro jaeyo.",
+        "tamilMeaning": "மரப்பொருளின் தடிமனை மில்லிமீட்டரில் அளக்கிறேன்.",
+        "englishMeaning": "I measure the lumber thickness in millimeters.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v007",
+      "chapter": 42,
+      "korean": "인치",
+      "romanization": "inchi",
+      "tamilMeaning": "அங்குலம்.",
+      "englishMeaning": "inch",
+      "sourceEnglish": "inch",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 치수는 인치로도 표시돼요.",
+        "romanization": "I chisuneun inchirodo pyosidwaeyo.",
+        "tamilMeaning": "இந்த அளவும் அங்குலத்தில் குறிக்கப்பட்டுள்ளது.",
+        "englishMeaning": "This measurement is also shown in inches.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v008",
+      "chapter": 42,
+      "korean": "테이블톱과 날물",
+      "romanization": "teibeultopgwa nalmul",
+      "tamilMeaning": "மேசை வட்டரம்பமும் அதன் வெட்டுக் கத்தியும்.",
+      "englishMeaning": "table saw and saw blade",
+      "sourceEnglish": "table saw and saw blade",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "테이블톱과 날물로 목재를 자를 수 있어요.",
+        "romanization": "Teibeultopgwa nalmullo mokjaereul jareul su isseoyo.",
+        "tamilMeaning": "மேசை வட்டரம்பமும் அதன் கத்தியையும் கொண்டு மரத்தை வெட்டலாம்.",
+        "englishMeaning": "You can cut lumber with a table saw and saw blade.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v009",
+      "chapter": 42,
+      "korean": "그라인더",
+      "romanization": "geuraindeo",
+      "tamilMeaning": "அரைக்கும் மின்கருவி.",
+      "englishMeaning": "grinder",
+      "sourceEnglish": "grinder",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그라인더로 목재 표면을 다듬어요.",
+        "romanization": "Geuraindeoro mokjae pyomyeoneul dadeumeoyo.",
+        "tamilMeaning": "அரைக்கும் கருவியால் மரத்தின் மேற்பரப்பைச் செம்மைப்படுத்துகிறேன்.",
+        "englishMeaning": "I smooth the lumber surface with a grinder.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v010",
+      "chapter": 42,
+      "korean": "대패",
+      "romanization": "daepae",
+      "tamilMeaning": "மரச்சீவுளி.",
+      "englishMeaning": "plane",
+      "sourceEnglish": "plane",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "대패로 목재 표면을 매끄럽게 해요.",
+        "romanization": "Daepaero mokjae pyomyeoneul maekkeureopge haeyo.",
+        "tamilMeaning": "மரச்சீவுளியால் மரத்தின் மேற்பரப்பை மென்மையாக்குகிறேன்.",
+        "englishMeaning": "I smooth the lumber surface with a plane.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v011",
+      "chapter": 42,
+      "korean": "끌",
+      "romanization": "kkeul",
+      "tamilMeaning": "உளி.",
+      "englishMeaning": "chisel",
+      "sourceEnglish": "chisel",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "끌로 목재에 홈을 파요.",
+        "romanization": "Kkeullo mokjae-e homeul payo.",
+        "tamilMeaning": "உளியால் மரத்தில் பள்ளம் வெட்டுகிறேன்.",
+        "englishMeaning": "I carve a groove in the wood with a chisel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v012",
+      "chapter": 42,
+      "korean": "클램프",
+      "romanization": "keullaempeu",
+      "tamilMeaning": "பிடிப்புக் கருவி; கிளாம்பு.",
+      "englishMeaning": "clamp",
+      "sourceEnglish": "clamp",
+      "category": "Furniture Making Preparations",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "클램프로 원목을 고정해요.",
+        "romanization": "Keullaempeuro wonmogeul gojeonghaeyo.",
+        "tamilMeaning": "கிளாம்பால் மரக்கட்டையை உறுதியாகப் பிடிக்கிறேன்.",
+        "englishMeaning": "I secure the hardwood with a clamp.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-making-preparations"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v013",
+      "chapter": 42,
+      "korean": "-짜리",
+      "romanization": "-jjari",
+      "tamilMeaning": "ஒரு குறிப்பிட்ட மதிப்பு, அளவு அல்லது தொகையைக் குறிக்கும் இணைப்பு.",
+      "englishMeaning": "of a stated value or size",
+      "sourceEnglish": "worth (money, time, etc)",
+      "category": "Furniture Preparation Related Words",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "25밀리미터짜리 목재가 필요해요.",
+        "romanization": "Isip-o millimiteo-jjari mokjaega piryohaeyo.",
+        "tamilMeaning": "25 மில்லிமீட்டர் தடிமனுள்ள மரப்பொருள் தேவை.",
+        "englishMeaning": "I need lumber that is 25 millimeters thick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-preparation-related-words"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v014",
+      "chapter": 42,
+      "korean": "메모하다",
+      "romanization": "memohada",
+      "tamilMeaning": "குறிப்பெடுத்தல்.",
+      "englishMeaning": "to take notes",
+      "sourceEnglish": "to take notes",
+      "category": "Furniture Preparation Related Words",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업 내용을 메모해요.",
+        "romanization": "Jageop naeyongeul memohaeyo.",
+        "tamilMeaning": "வேலை விவரங்களைக் குறிப்பெடுக்கிறேன்.",
+        "englishMeaning": "I take notes on the work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-preparation-related-words"
+      ],
+      "sourcePage": 127
+    },
+    {
+      "id": "ch42-v015",
+      "chapter": 42,
+      "korean": "물을 뿌리다",
+      "romanization": "mureul ppurida",
+      "tamilMeaning": "நீரைத் தெளித்தல்.",
+      "englishMeaning": "to sprinkle water",
+      "sourceEnglish": "to sprinkle water",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업하기 전에 목재에 물을 뿌려요.",
+        "romanization": "Jageophagi jeone mokjae-e mureul ppuryeoyo.",
+        "tamilMeaning": "வேலை செய்வதற்கு முன் மரத்தில் நீரைத் தெளிக்கிறேன்.",
+        "englishMeaning": "I sprinkle water on the wood before working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v016",
+      "chapter": 42,
+      "korean": "샌딩을 하다/사포질을 하다",
+      "romanization": "saendingeul hada/sapojireul hada",
+      "tamilMeaning": "மணல் காகிதத்தால் தேய்த்தல்.",
+      "englishMeaning": "to sand",
+      "sourceEnglish": "to sand",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "페인트를 칠하기 전에 목재를 사포질해요.",
+        "romanization": "Peinteureul chilhagi jeone mokjaereul sapojilhaeyo.",
+        "tamilMeaning": "பெயிண்ட் பூசுவதற்கு முன் மரத்தை மணல் காகிதத்தால் தேய்க்கிறேன்.",
+        "englishMeaning": "I sand the wood before painting it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v017",
+      "chapter": 42,
+      "korean": "홈을 메우다",
+      "romanization": "homeul meuda",
+      "tamilMeaning": "பள்ளங்களை நிரப்புதல்.",
+      "englishMeaning": "to fill up grooves",
+      "sourceEnglish": "to fill up grooves",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퍼티로 목재의 홈을 메워요.",
+        "romanization": "Putiro mokjae-ui homeul mewoyo.",
+        "tamilMeaning": "புட்டியால் மரத்தின் பள்ளங்களை நிரப்புகிறேன்.",
+        "englishMeaning": "I fill the grooves in the wood with putty.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v018",
+      "chapter": 42,
+      "korean": "초벌재를 칠하다/바르다",
+      "romanization": "chobeoljaereul chilhada/baruda",
+      "tamilMeaning": "முதற்கட்டப் பூச்சைப் பூசுதல்.",
+      "englishMeaning": "to apply a base coat",
+      "sourceEnglish": "to apply a base coat",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가구에 초벌재를 발라요.",
+        "romanization": "Gagu-e chobeoljaereul ballayo.",
+        "tamilMeaning": "தளபாடத்தில் முதற்கட்டப் பூச்சைப் பூசுகிறேன்.",
+        "englishMeaning": "I apply a base coat to the furniture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v019",
+      "chapter": 42,
+      "korean": "페인트를 칠하다",
+      "romanization": "peinteureul chilhada",
+      "tamilMeaning": "பெயிண்ட் பூசுதல்.",
+      "englishMeaning": "to paint",
+      "sourceEnglish": "to paint",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "붓으로 가구에 페인트를 칠해요.",
+        "romanization": "Buseuro gagu-e peinteureul chilhaeyo.",
+        "tamilMeaning": "தூரிகையால் தளபாடத்தில் பெயிண்ட் பூசுகிறேன்.",
+        "englishMeaning": "I paint the furniture with a brush.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v020",
+      "chapter": 42,
+      "korean": "마감재를 칠하다/바르다",
+      "romanization": "magamjaereul chilhada/baruda",
+      "tamilMeaning": "இறுதிப் பூச்சைப் பூசுதல்.",
+      "englishMeaning": "to apply a finish (coating)",
+      "sourceEnglish": "to apply a finish (coating)",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마지막으로 가구에 마감재를 발라요.",
+        "romanization": "Majimageuro gagu-e magamjaereul ballayo.",
+        "tamilMeaning": "இறுதியாகத் தளபாடத்தில் இறுதிப் பூச்சைப் பூசுகிறேன்.",
+        "englishMeaning": "I apply a finish coat to the furniture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v021",
+      "chapter": 42,
+      "korean": "페인트를 섞다/혼합하다",
+      "romanization": "peinteureul seokda/honhaphada",
+      "tamilMeaning": "பெயிண்டைக் கலத்தல்.",
+      "englishMeaning": "to mix paint",
+      "sourceEnglish": "to mix paint",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원하는 색이 나오도록 페인트를 섞어요.",
+        "romanization": "Wonhaneun saegi naodorok peinteureul seogeoyo.",
+        "tamilMeaning": "விரும்பிய நிறம் கிடைக்கப் பெயிண்டைக் கலக்கிறேன்.",
+        "englishMeaning": "I mix the paint to get the color I want.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v022",
+      "chapter": 42,
+      "korean": "스프레이를 뿌리다",
+      "romanization": "seupeureireul ppurida",
+      "tamilMeaning": "தெளிப்பானால் தெளித்தல்.",
+      "englishMeaning": "to spray",
+      "sourceEnglish": "to spray",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스프레이 건으로 페인트를 뿌려요.",
+        "romanization": "Seupeurei geoneuro peinteureul ppuryeoyo.",
+        "tamilMeaning": "ஸ்ப்ரே துப்பாக்கியால் பெயிண்டைத் தெளிக்கிறேன்.",
+        "englishMeaning": "I spray the paint with a spray gun.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v023",
+      "chapter": 42,
+      "korean": "말리다/건조시키다",
+      "romanization": "mallida/geonjoshikida",
+      "tamilMeaning": "உலர்த்துதல்.",
+      "englishMeaning": "to dry",
+      "sourceEnglish": "to dry",
+      "category": "Furniture Sanding and Painting",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도장한 가구를 열풍기로 말려요.",
+        "romanization": "Dojanghan gagureul yeolpungiro mallyeoyo.",
+        "tamilMeaning": "பூச்சிடப்பட்ட தளபாடத்தை வெப்பக் காற்று விசிறியால் உலர்த்துகிறேன்.",
+        "englishMeaning": "I dry the painted furniture with a hot air fan.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v024",
+      "chapter": 42,
+      "korean": "분무기",
+      "romanization": "bunmugi",
+      "tamilMeaning": "நீர்த் தெளிப்பான்.",
+      "englishMeaning": "sprayer",
+      "sourceEnglish": "sprayer",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "분무기로 목재에 물을 뿌려요.",
+        "romanization": "Bunmugiro mokjae-e mureul ppuryeoyo.",
+        "tamilMeaning": "நீர்த் தெளிப்பானால் மரத்தில் நீரைத் தெளிக்கிறேன்.",
+        "englishMeaning": "I spray water on the wood with a sprayer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v025",
+      "chapter": 42,
+      "korean": "사포",
+      "romanization": "sapo",
+      "tamilMeaning": "மணல் காகிதம்.",
+      "englishMeaning": "sandpaper",
+      "sourceEnglish": "sandpaper",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사포로 목재 표면을 매끄럽게 해요.",
+        "romanization": "Sapo-ro mokjae pyomyeoneul maekkeureopge haeyo.",
+        "tamilMeaning": "மணல் காகிதத்தால் மரத்தின் மேற்பரப்பை மென்மையாக்குகிறேன்.",
+        "englishMeaning": "I smooth the wood surface with sandpaper.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v026",
+      "chapter": 42,
+      "korean": "퍼티헤라",
+      "romanization": "peotihera",
+      "tamilMeaning": "புட்டி தடவும் கத்தி.",
+      "englishMeaning": "putty knife",
+      "sourceEnglish": "puttyhera",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퍼티헤라로 홈에 퍼티를 발라요.",
+        "romanization": "Peotiheraro home putireul ballayo.",
+        "tamilMeaning": "புட்டி கத்தியால் பள்ளத்தில் புட்டியைப் பூசுகிறேன்.",
+        "englishMeaning": "I apply putty in the groove with a putty knife.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v027",
+      "chapter": 42,
+      "korean": "홈",
+      "romanization": "hom",
+      "tamilMeaning": "பள்ளம்; நீளமான குழிவு.",
+      "englishMeaning": "groove",
+      "sourceEnglish": "groove",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목재에 홈이 있어서 퍼티로 메워요.",
+        "romanization": "Mokjae-e homi isseoseo putiro mewoyo.",
+        "tamilMeaning": "மரத்தில் பள்ளம் இருப்பதால் புட்டியால் நிரப்புகிறேன்.",
+        "englishMeaning": "There is a groove in the wood, so I fill it with putty.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v028",
+      "chapter": 42,
+      "korean": "퍼티",
+      "romanization": "peoti",
+      "tamilMeaning": "மரப்பரப்பில் உள்ள பள்ளங்களை நிரப்பும் புட்டி.",
+      "englishMeaning": "putty",
+      "sourceEnglish": "putty",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "퍼티로 목재의 홈을 메워요.",
+        "romanization": "Peotiro mokjae-ui homeul mewoyo.",
+        "tamilMeaning": "புட்டியால் மரத்தின் பள்ளங்களை நிரப்புகிறேன்.",
+        "englishMeaning": "I fill the grooves in the wood with putty.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v029",
+      "chapter": 42,
+      "korean": "젯소",
+      "romanization": "jetso",
+      "tamilMeaning": "அடிப்பூச்சுக்குப் பயன்படும் ஜெஸ்ஸோ.",
+      "englishMeaning": "gesso",
+      "sourceEnglish": "gesso",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "페인트를 칠하기 전에 젯소를 발라요.",
+        "romanization": "Peinteureul chilhagi jeone jetsoreul ballayo.",
+        "tamilMeaning": "பெயிண்ட் பூசுவதற்கு முன் ஜெஸ்ஸோவைப் பூசுகிறேன்.",
+        "englishMeaning": "I apply gesso before painting.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v030",
+      "chapter": 42,
+      "korean": "롤러",
+      "romanization": "rolle",
+      "tamilMeaning": "உருளைத் தூரிகை.",
+      "englishMeaning": "roller",
+      "sourceEnglish": "roller",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "롤러로 넓은 면에 페인트를 칠해요.",
+        "romanization": "Rollero neolbeun myeone peinteureul chilhaeyo.",
+        "tamilMeaning": "உருளைத் தூரிகையால் அகலமான பரப்பில் பெயிண்ட் பூசுகிறேன்.",
+        "englishMeaning": "I paint a wide surface with a roller.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v031",
+      "chapter": 42,
+      "korean": "페인트",
+      "romanization": "peinteu",
+      "tamilMeaning": "பெயிண்ட்; வண்ணப் பூச்சு.",
+      "englishMeaning": "paint",
+      "sourceEnglish": "paint",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "페인트를 잘 섞은 다음 가구에 칠해요.",
+        "romanization": "Peinteureul jal seogeun daeum gagu-e chilhaeyo.",
+        "tamilMeaning": "பெயிண்டை நன்றாகக் கலந்த பிறகு தளபாடத்தில் பூசுகிறேன்.",
+        "englishMeaning": "I mix the paint well and then apply it to the furniture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v032",
+      "chapter": 42,
+      "korean": "붓",
+      "romanization": "but",
+      "tamilMeaning": "தூரிகை.",
+      "englishMeaning": "brush",
+      "sourceEnglish": "brush",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "붓으로 모서리에 페인트를 칠해요.",
+        "romanization": "Buseuro moseorie peinteureul chilhaeyo.",
+        "tamilMeaning": "தூரிகையால் ஓரங்களில் பெயிண்ட் பூசுகிறேன்.",
+        "englishMeaning": "I paint the edges with a brush.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v033",
+      "chapter": 42,
+      "korean": "바니시",
+      "romanization": "banisi",
+      "tamilMeaning": "மரத்துக்கு இறுதிப் பூச்சாகப் பயன்படும் வார்னிஷ்.",
+      "englishMeaning": "varnish",
+      "sourceEnglish": "varnish",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마지막으로 가구에 바니시를 발라요.",
+        "romanization": "Majimageuro gagu-e banisireul ballayo.",
+        "tamilMeaning": "இறுதியாகத் தளபாடத்தில் வார்னிஷ் பூசுகிறேன்.",
+        "englishMeaning": "I apply varnish to the furniture as the final coat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v034",
+      "chapter": 42,
+      "korean": "스프레이 건",
+      "romanization": "seupeurei geon",
+      "tamilMeaning": "வண்ணத் தெளிப்புத் துப்பாக்கி.",
+      "englishMeaning": "spray gun",
+      "sourceEnglish": "spray gun",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스프레이 건으로 가구에 페인트를 뿌려요.",
+        "romanization": "Seupeurei geoneuro gagu-e peinteureul ppuryeoyo.",
+        "tamilMeaning": "ஸ்ப்ரே துப்பாக்கியால் தளபாடத்தில் பெயிண்டைத் தெளிக்கிறேன்.",
+        "englishMeaning": "I spray paint onto the furniture with a spray gun.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v035",
+      "chapter": 42,
+      "korean": "열풍기",
+      "romanization": "yeolpunggi",
+      "tamilMeaning": "வெப்பக் காற்று விசிறி.",
+      "englishMeaning": "hot air fan",
+      "sourceEnglish": "hot air fan",
+      "category": "Furniture Finishing Tools and Materials",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "열풍기로 도장한 가구를 말려요.",
+        "romanization": "Yeolpungiro dojanghan gagureul mallyeoyo.",
+        "tamilMeaning": "வெப்பக் காற்று விசிறியால் பூச்சிடப்பட்ட தளபாடத்தை உலர்த்துகிறேன்.",
+        "englishMeaning": "I dry the painted furniture with a hot air fan.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-finishing-tools-materials"
+      ],
+      "sourcePage": 130
+    },
+    {
+      "id": "ch42-v036",
+      "chapter": 42,
+      "korean": "도색",
+      "romanization": "dosaek",
+      "tamilMeaning": "வண்ணம் பூசுதல்; பெயிண்டிங்.",
+      "englishMeaning": "painting",
+      "sourceEnglish": "painting",
+      "category": "Furniture Sanding and Painting Related Words",
+      "image": "/images/chapter-42/vocabulary/items/ch42-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 가구 도색 작업을 해요.",
+        "romanization": "Oneureun gagu dosaek jageobeul haeyo.",
+        "tamilMeaning": "இன்று தளபாடங்களுக்கு வண்ணம் பூசும் வேலையைச் செய்கிறேன்.",
+        "englishMeaning": "Today I am painting furniture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-42",
+        "furniture-sanding-painting-related-words"
+      ],
+      "sourcePage": 130
+    }
+  ]
+}

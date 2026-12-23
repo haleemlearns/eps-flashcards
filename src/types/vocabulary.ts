@@ -164,6 +164,8 @@ export interface BookPage {
   printedPage: number;
   title: BookText;
   image: string;
+  imageWidth?: number;
+  imageHeight?: number;
   verification: SourceVerificationStatus;
   verificationNote?: string;
   blocks: BookBlock[];

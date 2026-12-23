@@ -3099,6 +3099,134 @@ for (const file of bookFiles) {
       }
     }
   }
+  if (expectedNumber === 39) {
+    const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 96 + index);
+    const actualPrintedPages = book.pages.map((page) => page.printedPage);
+    if (JSON.stringify(actualPrintedPages) !== JSON.stringify(expectedPrintedPages)) {
+      errors.push(`${file}: Chapter 39 Book section must preserve printed pages 96–105 in order.`);
+    }
+    if (book.pages.some((page, index) => page.pdfPage !== index + 1)) {
+      errors.push(`${file}: Chapter 39 PDF pages must map in order to the supplied ten-page file.`);
+    }
+    if (book.verificationStatus !== "verified" || book.pages.some((page) => page.verification !== "verified")) {
+      errors.push(`${file}: every supplied Chapter 39 page must remain explicitly source-verified.`);
+    }
+    if (book.sourceFile !== "39.pdf (user-provided source)") {
+      errors.push(`${file}: Chapter 39 must identify the supplied 39.pdf source file.`);
+    }
+    if (book.pages.some((page) => page.image !== `/images/chapter-39/source-pages/page-${page.printedPage}.webp`)) {
+      errors.push(`${file}: Chapter 39 source scans must use the verified page-96–105 WebP sequence.`);
+    }
+    const chapter39BlockKinds = new Set(book.pages.flatMap((page) => page.blocks.map((block) => block.kind)));
+    for (const kind of ["chapter-intro", "learning-objectives", "vocabulary", "related-words", "grammar", "conversation", "pronunciation", "activity", "culture", "self-assessment", "reading", "listening", "useful-expression"]) {
+      if (!chapter39BlockKinds.has(kind)) errors.push(`${file}: Chapter 39 is missing its required ${kind} source material.`);
+    }
+    const audioTracks = book.pages.flatMap((page) => page.blocks.map((block) => block.audio?.track).filter(Number.isInteger)).sort((a, b) => a - b);
+    if (JSON.stringify(audioTracks) !== JSON.stringify([218, 219, 220, 221, 222])) {
+      errors.push(`${file}: Chapter 39 must record unavailable source tracks 218–222 exactly once each.`);
+    }
+    const audioBlocks = book.pages.flatMap((page) => page.blocks.filter((block) => block.audio));
+    if (audioBlocks.some((block) => block.audio.status !== "unavailable" || !/no playable recording/i.test(block.audio.note ?? "") || !/no generated speech/i.test(block.audio.note ?? ""))) {
+      errors.push(`${file}: Chapter 39 audio tracks must be marked unavailable without substituting generated speech.`);
+    }
+    const chapter39Activities = book.pages.flatMap((page) => page.blocks.flatMap((block) => block.activities ?? []));
+    if (chapter39Activities.some((activity) => activity.answerKeyStatus !== "not-provided")) {
+      errors.push(`${file}: Chapter 39 activities must remain unanswered because the source supplies no answer key.`);
+    }
+    const expectedBlankExercises = new Map([
+      ["workplace-tools-matching", 4],
+      ["reported-command-picture-dialogues", 4],
+      ["reported-command-picture-sentences", 3],
+      ["cutting-welding-picture-sentences", 3],
+      ["before-action-picture-sentences", 3],
+      ["before-action-matching-practice", 3],
+    ]);
+    for (const activity of chapter39Activities) {
+      if (!expectedBlankExercises.has(activity.id)) continue;
+      const expectedQuestions = expectedBlankExercises.get(activity.id);
+      if (activity.questions?.length !== expectedQuestions || activity.questions.some((question) => !/_{2,}/.test(question.prompt?.korean ?? ""))) {
+        errors.push(`${file}: Chapter 39 exercise ${activity.id} must preserve all ${expectedQuestions} unanswered blanks.`);
+      }
+    }
+    const cuttingWeldingExercise = chapter39Activities.find((activity) => activity.id === "cutting-welding-picture-sentences");
+    const cuttingWeldingBlankCount = (cuttingWeldingExercise?.questions ?? []).reduce((count, question) => count + ((question.prompt?.korean ?? "").match(/_{2,}/g)?.length ?? 0), 0);
+    if (cuttingWeldingBlankCount !== 5) {
+      errors.push(`${file}: Chapter 39 page 100 cutting/welding exercise must preserve all five unanswered word-bank blanks.`);
+    }
+    const page103 = book.pages.find((page) => page.printedPage === 103);
+    const selfAssessment = page103?.blocks.find((block) => block.kind === "self-assessment");
+    if ((selfAssessment?.paragraphs?.length ?? 0) !== 3 || !/unmarked/i.test(selfAssessment?.source?.note ?? "")) {
+      errors.push(`${file}: Chapter 39 must preserve all three self-assessment statements and note that their boxes are unmarked.`);
+    }
+    const page104 = book.pages.find((page) => page.printedPage === 104);
+    const readingActivity = page104?.blocks.find((block) => block.id === "eps-topik-reading")?.activities?.find((activity) => activity.id === "eps-topik-reading-questions");
+    if (readingActivity?.questions?.length !== 5 || readingActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 39 must preserve all five unanswered reading questions.`);
+    }
+    const page105 = book.pages.find((page) => page.printedPage === 105);
+    const listeningBlock = page105?.blocks.find((block) => block.id === "eps-topik-listening");
+    const listeningActivity = listeningBlock?.activities?.find((activity) => activity.id === "eps-topik-listening-questions");
+    if (listeningActivity?.questions?.length !== 5 || listeningActivity.answerKeyStatus !== "not-provided") {
+      errors.push(`${file}: Chapter 39 must preserve all five unanswered listening questions.`);
+    }
+    if (!/picture/i.test(listeningActivity?.note ?? "")) {
+      errors.push(`${file}: Chapter 39 must note that listening question 1 uses printed picture choices preserved in the source illustration.`);
+    }
+    const listeningScript = page105?.blocks.find((block) => block.id === "printed-listening-script");
+    if (listeningScript?.kind !== "listening" || (listeningScript.paragraphs?.length ?? 0) !== 5) {
+      errors.push(`${file}: Chapter 39 must preserve all five printed listening-script items separately from the unavailable recording.`);
+    }
+    if (chapter) {
+      if (chapter.vocabulary.length !== 39) errors.push(`${file}: Chapter 39 Book section must reference all 39 vocabulary items.`);
+      const expectedCategoryCounts = {
+        "Workplace Tools": 8,
+        "Tool Usage": 8,
+        "Cutting": 8,
+        "Welding": 7,
+        "Cutting and Welding Related Words": 8,
+      };
+      for (const [category, count] of Object.entries(expectedCategoryCounts)) {
+        const actualCount = chapter.vocabulary.filter((item) => item.category === category).length;
+        if (actualCount !== count) errors.push(`${file}: Chapter 39 category ${category} must contain ${count} source items, not ${actualCount}.`);
+      }
+      const expectedSourceEntries = [
+        ["망치", "hammer", 97], ["전기 드릴", "electric drill", 97], ["쇠톱", "hacksaw", 97], ["줄", "file", 97],
+        ["정", "chisel", 97], ["리머", "reamer", 97], ["금 긋기 바늘", "scriber", 97], ["바이스", "vise", 97],
+        ["못을 박다", "to hammer a nail", 97], ["구멍을 뚫다", "to drill a hole", 97], ["파이프를 자르다", "to cut a pipe", 97], ["금속을 깎다", "to shave metal", 97],
+        ["돌을 쪼다", "to chisel stone", 97], ["구멍을 다듬다", "to smooth a hole", 97], ["금을 긋다", "to draw a line", 97], ["물체를 고정하다", "to fix/fasten an object", 97],
+        ["절단하다", "to cut", 100], ["판금 가위", "sheet metal shears", 100], ["절단기", "cutter", 100], ["전기 절단기", "chop saw", 100],
+        ["굵다", "to be thick (in diameter)", 100], ["가늘다", "to be thin (in diameter)", 100], ["두껍다", "to be thick", 100], ["얇다", "to be thin", 100],
+        ["용접하다", "to weld", 100], ["토치", "torch", 100], ["용접봉", "welding rod", 100], ["가스 용접기", "gas welder", 100],
+        ["전기 용접기", "electric welder", 100], ["불꽃을 조절하다", "to adjust the flame", 100], ["불꽃이 튀다", "to have sparks fly", 100],
+        ["두께", "thickness", 100], ["속도가 빠르다/느리다", "to have fast/slow speed", 100], ["소화기", "fire extinguisher", 100], ["불꽃이 세다/약하다", "to have a strong/weak flame", 100],
+        ["준비하다", "to prepare", 100], ["조절기", "regulator", 100], ["밀리미터", "millimeter (mm)", 100], ["가스가 새다", "to leak gas", 100],
+      ];
+      const actualSourceEntries = chapter.vocabulary.map((item) => [item.korean, item.sourceEnglish, item.sourcePage]);
+      if (JSON.stringify(actualSourceEntries) !== JSON.stringify(expectedSourceEntries)) {
+        errors.push(`${file}: vocabulary must match the complete printed term, English-gloss, and page sequence from pp. 97 and 100.`);
+      }
+      const chapter39ImagePaths = new Set();
+      for (const item of chapter.vocabulary) {
+        if (referencedVocabulary.get(item.id) !== 1) errors.push(`${file}: source sequence must reference ${item.id} exactly once.`);
+        if (!item.sourceEnglish || ![97, 100].includes(item.sourcePage)) {
+          errors.push(`${file}: Chapter 39 vocabulary ${item.id} needs its printed English gloss and source page 97 or 100.`);
+        }
+        if (item.audio !== null) errors.push(`${file}: Chapter 39 vocabulary ${item.id} must not reference unsupplied textbook audio.`);
+        const expectedImage = `/images/chapter-39/vocabulary/items/${item.id}.webp`;
+        if (item.image !== expectedImage) errors.push(`${file}: Chapter 39 vocabulary ${item.id} must use its own source crop (${expectedImage}).`);
+        if (chapter39ImagePaths.has(item.image)) errors.push(`${file}: Chapter 39 vocabulary ${item.id} reuses another item's image crop.`);
+        chapter39ImagePaths.add(item.image);
+      }
+      const grammarPatterns = new Set(Array.isArray(chapter.grammarLessons) ? chapter.grammarLessons.map((lesson) => lesson.koreanPattern) : []);
+      for (const pattern of ["-(으)라고 하다", "-기 전에"]) {
+        if (!grammarPatterns.has(pattern)) errors.push(`${file}: Chapter 39 Book section needs the source grammar pattern ${pattern}.`);
+      }
+      const expectedReviewedPages = Array.from({ length: 10 }, (_, index) => 96 + index);
+      if (JSON.stringify(chapter.source?.reviewedPages) !== JSON.stringify(expectedReviewedPages)) {
+        errors.push(`${file}: Chapter 39 source review must list printed pages 96–105 in order.`);
+      }
+    }
+  }
   if (expectedNumber === 17) {
     const expectedPrintedPages = Array.from({ length: 10 }, (_, index) => 210 + index);
     const actualPrintedPages = book.pages.map((page) => page.printedPage);

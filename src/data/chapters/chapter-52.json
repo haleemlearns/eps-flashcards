@@ -1,0 +1,1428 @@
+{
+  "chapter": 52,
+  "slug": "chapter-52",
+  "title": "음식 조리",
+  "englishTitle": "Food Preparation",
+  "description": "Learn vocabulary for storing ingredients, kitchen supplies, kitchen utensils, and food safety, express regret with -았어야/었어야 했는데, say how much time has passed with -(으)ㄴ 지, and read about the K-food industry.",
+  "heroImage": "/images/chapter-52/hero-food-preparation.webp",
+  "categoryDescriptions": {
+    "Handling Stock": "Checking, inspecting, opening, and dividing food, from the page 227 drawing.",
+    "Food Storage": "Eight labels for storing food from the page 227 storeroom drawing.",
+    "Kitchen Supplies": "The kitchen supplies heading and six items pictured on page 227.",
+    "Freshness Words": "Five useful words printed in the page 227 related-word strip.",
+    "Food Types": "Four types of food pictured on page 230.",
+    "Food Safety": "Room temperature and seven food problems pictured on page 230.",
+    "Kitchen Utensils": "The kitchen utensils heading and seven tools pictured on page 230.",
+    "Food Prep Words": "Six useful words printed in the page 230 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "고기를 해동한 지 얼마나 되었어요?",
+    "romanization": "Gogireul haedonghan ji eolmana doeeosseoyo?",
+    "tamilMeaning": "இறைச்சியை இளக வைத்து எவ்வளவு நேரம் ஆகிறது?",
+    "englishMeaning": "How long has it been since you defrosted the meat?",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "regret-ateoya-haenneunde",
+      "koreanPattern": "-았어야/었어야 했는데",
+      "tamilTitle": "செய்யாததற்கு வருந்துதல்: ‘…செய்திருக்க வேண்டும்; ஆனால்…’",
+      "beginnerSummaryTamil": "செய்திருக்க வேண்டிய ஒன்றைச் செய்யாமல் விட்டதற்கான வருத்தத்தையோ, எதிர்பார்த்தபடி அமையாததற்கான ஏமாற்றத்தையோ சொல்ல, வினைச்சொல் அல்லது பண்புச்சொல்லுடன் -았어야/었어야 했는데 சேர்க்கப்படுகிறது. உண்மையில் அந்தச் செயல் நடக்கவில்லை என்பதே இதன் பொருள்.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ",
+          "formula": "ㅏ, ㅗ → -았어야 했는데 · 가다 → 갔어야 했는데",
+          "explanationTamil": "இறந்தகால வடிவமான 갔- உடன் 어야 했는데 சேர்ந்தது என்று நினைவில் கொள்ளலாம்."
+        },
+        {
+          "titleTamil": "மற்ற உயிரெழுத்துகள்",
+          "formula": "ㅓ, ㅜ, ㅣ… → -었어야 했는데 · 마시다 → 마셨어야 했는데",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ, ㅗ அல்லாமல் வேறு எழுத்து என்றால் -었어야 했는데 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைகள்",
+          "formula": "-하다 → -했어야 했는데 · 청소하다 → 청소했어야 했는데",
+          "explanationTamil": "하다 எப்போதும் 했어야 했는데 என்று மாறும்."
+        },
+        {
+          "titleTamil": "வாக்கியத்தை முடிக்காமல் விடலாம்",
+          "formula": "미리 예약했어야 했는데…….",
+          "explanationTamil": "பின்னால் நடந்ததையோ காரணத்தையோ சொல்லலாம்; அல்லது 했는데……. என்று நிறுத்தி, வருத்தத்தை மட்டும் காட்டலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "모임에 갔어야 했는데 몸이 안 좋아서 못 갔어요.",
+          "romanization": "Moime gasseoya haenneunde momi an joaseo mot gasseoyo.",
+          "tamilMeaning": "கூட்டத்திற்குப் போயிருக்க வேண்டும்; ஆனால் உடல்நிலை சரியில்லாததால் போக முடியவில்லை.",
+          "source": "textbook",
+          "sourcePage": 228
+        },
+        {
+          "korean": "한국에 오기 전에 부모님과 같이 시간을 많이 가졌어야 했는데 그러지 못해서 아쉬워요.",
+          "romanization": "Hanguge ogi jeone bumonimgwa gachi siganeul mani gajyeosseoya haenneunde geureoji mothaeseo aswiwoyo.",
+          "tamilMeaning": "கொரியாவுக்கு வருவதற்கு முன் பெற்றோருடன் அதிக நேரம் செலவிட்டிருக்க வேண்டும்; அப்படிச் செய்யாதது வருத்தமாக இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 228
+        },
+        {
+          "korean": "미안해요. 미리 예약했어야 했는데…….",
+          "romanization": "Mianhaeyo. Miri yeyakhaesseoya haenneunde…….",
+          "tamilMeaning": "மன்னிக்கவும். முன்கூட்டியே முன்பதிவு செய்திருக்க வேண்டும்……",
+          "source": "textbook",
+          "sourcePage": 228
+        }
+      ],
+      "tipTamil": "11-ஆம் பாடத்தின் -아야/어야 되다 ‘செய்ய வேண்டும்’ என்று இனிமேல் செய்ய வேண்டியதைச் சொல்கிறது. -았어야/었어야 했는데 ‘செய்திருக்க வேண்டும்’ என்று செய்யாமல் விட்டதைச் சொல்கிறது.",
+      "sourcePages": [
+        228
+      ]
+    },
+    {
+      "id": "time-since-eun-ji",
+      "koreanPattern": "-(으)ㄴ 지",
+      "tamilTitle": "ஒரு செயல் நடந்து எவ்வளவு காலம் ஆகிறது: ‘…செய்து … ஆகிறது’",
+      "beginnerSummaryTamil": "ஒரு செயலைச் செய்த பிறகு எவ்வளவு நேரம் கடந்துவிட்டது என்று சொல்ல வினைச்சொல்லுடன் -(으)ㄴ 지 சேர்க்கப்படுகிறது. அந்தச் செயல் நடந்த நேரத்திலிருந்து காலம் கணக்கிடப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வேர் மெய்யெழுத்தில் முடிந்தால்",
+          "formula": "받침 ○ → -은 지 · 먹다 → 먹은 지",
+          "explanationTamil": "வேரின் கடைசியில் மெய்யெழுத்து இருந்தால் -은 지 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "வேர் உயிரெழுத்தில் முடிந்தால்",
+          "formula": "받침 × → -ㄴ 지 · 일하다 → 일한 지",
+          "explanationTamil": "வேரின் கடைசி எழுத்துக்குக் கீழே ㄴ சேர்த்து, பிறகு 지 எழுதவும்."
+        },
+        {
+          "titleTamil": "வேர் ㄹ-இல் முடிந்தால்",
+          "formula": "받침 ‘ㄹ’ → -ㄴ 지 · 만들다 → 만든 지",
+          "explanationTamil": "வேரின் கடைசி ㄹ மறைந்து, அதன் இடத்தில் ㄴ வரும்."
+        },
+        {
+          "titleTamil": "பின்னால் வரும் காலச் சொல்",
+          "formula": "-(으)ㄴ 지 + 세 시간이 지나다 / 두 달이 되다 / 이 년이 넘다",
+          "explanationTamil": "지-க்குப் பின் கால அளவும், 지나다 (கடத்தல்), 되다 (ஆதல்), 넘다 (தாண்டுதல்) போன்ற வினைகளும் வரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "점심을 먹은 지 세 시간이 지났습니다.",
+          "romanization": "Jeomsimeul meogeun ji se sigani jinatseumnida.",
+          "tamilMeaning": "மதிய உணவு சாப்பிட்டு மூன்று மணி நேரம் ஆகிவிட்டது.",
+          "source": "textbook",
+          "sourcePage": 231
+        },
+        {
+          "korean": "한국에 온 지 두 달이 됐습니다.",
+          "romanization": "Hanguge on ji du dari dwaetseumnida.",
+          "tamilMeaning": "கொரியாவுக்கு வந்து இரண்டு மாதங்கள் ஆகின்றன.",
+          "source": "textbook",
+          "sourcePage": 231
+        },
+        {
+          "korean": "부산에 산 지 이 년이 넘었습니다.",
+          "romanization": "Busane san ji i nyeoni neomeotseumnida.",
+          "tamilMeaning": "பூசானில் வசிக்கத் தொடங்கி இரண்டு ஆண்டுகளுக்கு மேல் ஆகிவிட்டது.",
+          "source": "textbook",
+          "sourcePage": 231
+        }
+      ],
+      "tipTamil": "-(으)ㄴ 지 என்பதில் 지-க்கு முன் இடைவெளி விட வேண்டும். 22-ஆம் பாடத்தின் -(으)ㄴ 후에 ‘செய்த பிறகு என்ன செய்கிறோம்’ என்று சொல்கிறது; -(으)ㄴ 지 ‘செய்து எவ்வளவு காலம் ஆகிறது’ என்று மட்டும் சொல்கிறது.",
+      "sourcePages": [
+        231
+      ]
+    }
+  ],
+  "source": {
+    "file": "52.pdf (user-provided source)",
+    "pages": "Printed pages 226–235",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 226–235. The source-book sidecar preserves the opener and objectives, the page 227 storeroom and kitchen supplies vocabulary with its unanswered fill-in exercise, the page 230 food types, food safety, and kitchen utensils vocabulary with its unanswered matching exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the K-food industry article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-24",
+    "reviewedPages": [
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235
+    ],
+    "limitations": [
+      "Tracks 283, 284, 285, 286, and 287 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Fill-in, conversation-completion, sentence-completion, and matching exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The five related words on page 227 and the six related words on page 230 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "Some flashcard pictures cut from the crowded page 227 storeroom drawing also show the edge of a neighboring label.",
+      "‘Sanitary bag’ (위생백), ‘to bleed’ (핏물이 생기다), ‘to produce bacteria’ (세균이 번식하다), and ‘to trim’ (손질하다) are kept as Textbook English, with clearer meanings added as learner support.",
+      "In Conversation 2 on page 232, the Korean asks how many hours have passed since defrosting started, while the printed English says ‘since the meat was defrosted’. Both are kept as printed.",
+      "The page 233 English prints ‘the ‘buldak’ flavor varieties has solidified its presence’; it is kept as printed.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Handling Stock",
+    "Food Storage",
+    "Kitchen Supplies",
+    "Freshness Words",
+    "Food Types",
+    "Food Safety",
+    "Kitchen Utensils",
+    "Food Prep Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch52-v001",
+      "chapter": 52,
+      "korean": "주문서를 확인하다",
+      "romanization": "jumunseoreul hwaginhada",
+      "tamilMeaning": "ஆர்டர் படிவத்தைச் சரிபார்த்தல்.",
+      "englishMeaning": "to check the order form",
+      "sourceEnglish": "to check the order form",
+      "category": "Handling Stock",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배달이 오면 주문서를 확인해요.",
+        "romanization": "Baedari omyeon jumunseoreul hwaginhaeyo.",
+        "tamilMeaning": "பொருட்கள் வந்ததும் ஆர்டர் படிவத்தைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the order form when the delivery comes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "handling-stock"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v002",
+      "chapter": 52,
+      "korean": "검수하다",
+      "romanization": "geomsuhada",
+      "tamilMeaning": "வந்த பொருட்களைப் பரிசோதித்தல்; சரிபார்த்தல்.",
+      "englishMeaning": "to inspect",
+      "sourceEnglish": "to inspect",
+      "category": "Handling Stock",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배달된 채소를 꼼꼼히 검수했어요.",
+        "romanization": "Baedaldoen chaesoreul kkomkkomhi geomsuhaesseoyo.",
+        "tamilMeaning": "வந்து சேர்ந்த காய்கறிகளைக் கவனமாகப் பரிசோதித்தேன்.",
+        "englishMeaning": "I inspected the delivered vegetables carefully.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "handling-stock"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v003",
+      "chapter": 52,
+      "korean": "개봉하다",
+      "romanization": "gaebonghada",
+      "tamilMeaning": "பொட்டலத்தைத் திறத்தல்; பிரித்தல்.",
+      "englishMeaning": "to open",
+      "sourceEnglish": "to open",
+      "category": "Handling Stock",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소스를 개봉한 날짜를 써 주세요.",
+        "romanization": "Soseureul gaebonghan naljjareul sseo juseyo.",
+        "tamilMeaning": "சாஸைத் திறந்த தேதியை எழுதுங்கள்.",
+        "englishMeaning": "Please write the date you opened the sauce.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "handling-stock"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v004",
+      "chapter": 52,
+      "korean": "소분하다/나누다",
+      "romanization": "sobunhada/nanuda",
+      "tamilMeaning": "சிறு பகுதிகளாகப் பிரித்தல்.",
+      "englishMeaning": "to divide up/separate",
+      "sourceEnglish": "to divide up/separate",
+      "category": "Handling Stock",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고기를 조금씩 나누어서 보관해요.",
+        "romanization": "Gogireul jogeumssik nanueoseo bogwanhaeyo.",
+        "tamilMeaning": "இறைச்சியைச் சிறு சிறு பகுதிகளாகப் பிரித்துச் சேமிக்கிறேன்.",
+        "englishMeaning": "I divide the meat into small portions and store it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "handling-stock"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v005",
+      "chapter": 52,
+      "korean": "냉장 보관",
+      "romanization": "naengjang bogwan",
+      "tamilMeaning": "குளிர்சாதனப் பெட்டியில் வைத்துப் பாதுகாத்தல்.",
+      "englishMeaning": "refrigeration",
+      "sourceEnglish": "refrigeration",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우유는 냉장 보관을 해야 돼요.",
+        "romanization": "Uyuneun naengjang bogwaneul haeya dwaeyo.",
+        "tamilMeaning": "பாலைக் குளிர்சாதனப் பெட்டியில் வைக்க வேண்டும்.",
+        "englishMeaning": "Milk must be kept refrigerated.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v006",
+      "chapter": 52,
+      "korean": "냉동 보관",
+      "romanization": "naengdong bogwan",
+      "tamilMeaning": "உறைய வைத்துப் பாதுகாத்தல்.",
+      "englishMeaning": "freezing",
+      "sourceEnglish": "freezing",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "남은 고기는 냉동 보관을 하세요.",
+        "romanization": "Nameun gogineun naengdong bogwaneul haseyo.",
+        "tamilMeaning": "மீதமுள்ள இறைச்சியை உறைய வைத்துப் பாதுகாத்திடுங்கள்.",
+        "englishMeaning": "Please freeze the leftover meat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v007",
+      "chapter": 52,
+      "korean": "밀폐용기",
+      "romanization": "milpyeyonggi",
+      "tamilMeaning": "காற்று புகாத டப்பா.",
+      "englishMeaning": "airtight container",
+      "sourceEnglish": "airtight container",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "김치를 밀폐용기에 담았어요.",
+        "romanization": "Kimchireul milpyeyonggie damasseoyo.",
+        "tamilMeaning": "கிம்ச்சியைக் காற்று புகாத டப்பாவில் போட்டேன்.",
+        "englishMeaning": "I put the kimchi in an airtight container.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v008",
+      "chapter": 52,
+      "korean": "소비 기한",
+      "romanization": "sobi gihan",
+      "tamilMeaning": "காலாவதித் தேதி; உணவைப் பாதுகாப்பாக உண்ணக்கூடிய கடைசி நாள்.",
+      "englishMeaning": "expiration date",
+      "sourceEnglish": "expiration date",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소비 기한이 지난 우유는 버리세요.",
+        "romanization": "Sobi gihani jinan uyuneun beoriseyo.",
+        "tamilMeaning": "காலாவதித் தேதி கடந்த பாலை எறிந்துவிடுங்கள்.",
+        "englishMeaning": "Please throw away milk that is past its expiration date.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v009",
+      "chapter": 52,
+      "korean": "대용량",
+      "romanization": "daeyongnyang",
+      "tamilMeaning": "அதிக அளவு; பெரிய அளவுப் பொட்டலம்.",
+      "englishMeaning": "bulk",
+      "sourceEnglish": "bulk",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "대용량 제품은 나누어서 보관하세요.",
+        "romanization": "Daeyongnyang jepumeun nanueoseo bogwanhaseyo.",
+        "tamilMeaning": "பெரிய அளவுப் பொருட்களைப் பிரித்துச் சேமியுங்கள்.",
+        "englishMeaning": "Please divide bulk products and store them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v010",
+      "chapter": 52,
+      "korean": "소스",
+      "romanization": "soseu",
+      "tamilMeaning": "சாஸ்.",
+      "englishMeaning": "sauce",
+      "sourceEnglish": "sauce",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 소스는 조금 매워요.",
+        "romanization": "I soseuneun jogeum maewoyo.",
+        "tamilMeaning": "இந்த சாஸ் கொஞ்சம் காரமாக இருக்கிறது.",
+        "englishMeaning": "This sauce is a little spicy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v011",
+      "chapter": 52,
+      "korean": "통조림",
+      "romanization": "tongjorim",
+      "tamilMeaning": "டின்னில் அடைத்த உணவு.",
+      "englishMeaning": "canned food",
+      "sourceEnglish": "canned food",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선반에 통조림이 많이 있어요.",
+        "romanization": "Seonbane tongjorimi mani isseoyo.",
+        "tamilMeaning": "அலமாரித் தட்டில் டின் உணவுகள் நிறைய இருக்கின்றன.",
+        "englishMeaning": "There is a lot of canned food on the shelf.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v012",
+      "chapter": 52,
+      "korean": "식자재",
+      "romanization": "sikjajae",
+      "tamilMeaning": "சமையல் மூலப்பொருட்கள்.",
+      "englishMeaning": "food ingredients",
+      "sourceEnglish": "food ingredients",
+      "category": "Food Storage",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식자재를 선반에 정리했어요.",
+        "romanization": "Sikjajaereul seonbane jeongnihaesseoyo.",
+        "tamilMeaning": "சமையல் மூலப்பொருட்களை அலமாரித் தட்டில் ஒழுங்காக வைத்தேன்.",
+        "englishMeaning": "I organized the food ingredients on the shelf.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-storage"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v013",
+      "chapter": 52,
+      "korean": "주방용품",
+      "romanization": "jubangyongpum",
+      "tamilMeaning": "சமையலறைப் பொருட்கள்.",
+      "englishMeaning": "kitchen supplies",
+      "sourceEnglish": "kitchen supplies",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주방용품을 새로 샀어요.",
+        "romanization": "Jubangyongpumeul saero sasseoyo.",
+        "tamilMeaning": "சமையலறைப் பொருட்களைப் புதிதாக வாங்கினேன்.",
+        "englishMeaning": "I bought new kitchen supplies.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v014",
+      "chapter": 52,
+      "korean": "키친타월",
+      "romanization": "kichintawol",
+      "tamilMeaning": "சமையலறைக் காகிதத் துண்டு; கிச்சன் டவல்.",
+      "englishMeaning": "paper towel",
+      "sourceEnglish": "paper towel",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "키친타월로 물기를 닦아요.",
+        "romanization": "Kichintawollo mulgireul dakkayo.",
+        "tamilMeaning": "காகிதத் துண்டால் ஈரத்தைத் துடைக்கிறேன்.",
+        "englishMeaning": "I wipe off the moisture with a paper towel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v015",
+      "chapter": 52,
+      "korean": "지퍼백",
+      "romanization": "jipeobaek",
+      "tamilMeaning": "ஜிப் பை.",
+      "englishMeaning": "zipper bag",
+      "sourceEnglish": "zipper bag",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "채소를 지퍼백에 넣으세요.",
+        "romanization": "Chaesoreul jipeobaege neoeuseyo.",
+        "tamilMeaning": "காய்கறிகளை ஜிப் பையில் போடுங்கள்.",
+        "englishMeaning": "Please put the vegetables in a zipper bag.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v016",
+      "chapter": 52,
+      "korean": "비닐랩",
+      "romanization": "binillaep",
+      "tamilMeaning": "உணவைச் சுற்றும் மெல்லிய பிளாஸ்டிக் தாள்.",
+      "englishMeaning": "plastic wrap",
+      "sourceEnglish": "plastic wrap",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그릇을 비닐랩으로 싸 주세요.",
+        "romanization": "Geureuseul binillaebeuro ssa juseyo.",
+        "tamilMeaning": "பாத்திரத்தைப் பிளாஸ்டிக் தாளால் சுற்றுங்கள்.",
+        "englishMeaning": "Please cover the bowl with plastic wrap.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v017",
+      "chapter": 52,
+      "korean": "위생백",
+      "romanization": "wisaengbaek",
+      "tamilMeaning": "உணவு வைக்கும் சுத்தமான பிளாஸ்டிக் பை.",
+      "englishMeaning": "food-safe plastic bag",
+      "sourceEnglish": "sanitary bag",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빵을 위생백에 담았어요.",
+        "romanization": "Ppangeul wisaengbaege damasseoyo.",
+        "tamilMeaning": "ரொட்டியைச் சுத்தமான பிளாஸ்டிக் பையில் போட்டேன்.",
+        "englishMeaning": "I put the bread in a food-safe plastic bag.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v018",
+      "chapter": 52,
+      "korean": "망",
+      "romanization": "mang",
+      "tamilMeaning": "வலைப் பை; வலை.",
+      "englishMeaning": "net",
+      "sourceEnglish": "net",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "양파가 망에 들어 있어요.",
+        "romanization": "Yangpaga mange deureo isseoyo.",
+        "tamilMeaning": "வெங்காயம் வலைப் பையில் இருக்கிறது.",
+        "englishMeaning": "The onions are in a net bag.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v019",
+      "chapter": 52,
+      "korean": "쿠킹호일",
+      "romanization": "kukinghoil",
+      "tamilMeaning": "அலுமினியத் தாள்; ஃபாயில்.",
+      "englishMeaning": "aluminum foil",
+      "sourceEnglish": "aluminum foil",
+      "category": "Kitchen Supplies",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고구마를 쿠킹호일로 쌌어요.",
+        "romanization": "Gogumareul kukinghoillo ssasseoyo.",
+        "tamilMeaning": "சர்க்கரைவள்ளிக் கிழங்கை அலுமினியத் தாளால் சுற்றினேன்.",
+        "englishMeaning": "I wrapped the sweet potato in aluminum foil.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-supplies"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v020",
+      "chapter": 52,
+      "korean": "썩다",
+      "romanization": "sseokda",
+      "tamilMeaning": "அழுகுதல்.",
+      "englishMeaning": "to rot",
+      "sourceEnglish": "to rot",
+      "category": "Freshness Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마늘이 썩어서 버렸어요.",
+        "romanization": "Maneuri sseogeoseo beoryeosseoyo.",
+        "tamilMeaning": "பூண்டு அழுகியதால் எறிந்துவிட்டேன்.",
+        "englishMeaning": "The garlic rotted, so I threw it away.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "freshness-related-words"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v021",
+      "chapter": 52,
+      "korean": "시들다",
+      "romanization": "sideulda",
+      "tamilMeaning": "வாடுதல்.",
+      "englishMeaning": "to wilt",
+      "sourceEnglish": "to wilt",
+      "category": "Freshness Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상추가 시들었어요.",
+        "romanization": "Sangchuga sideureosseoyo.",
+        "tamilMeaning": "லெட்டூஸ் கீரை வாடிவிட்டது.",
+        "englishMeaning": "The lettuce wilted.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "freshness-related-words"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v022",
+      "chapter": 52,
+      "korean": "녹다",
+      "romanization": "nokda",
+      "tamilMeaning": "உருகுதல்; உறைந்த உணவு இளகுதல்.",
+      "englishMeaning": "to melt",
+      "sourceEnglish": "to melt",
+      "category": "Freshness Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이스크림이 다 녹았어요.",
+        "romanization": "Aiseukeurimi da nogasseoyo.",
+        "tamilMeaning": "ஐஸ்கிரீம் முழுவதும் உருகிவிட்டது.",
+        "englishMeaning": "The ice cream melted completely.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "freshness-related-words"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v023",
+      "chapter": 52,
+      "korean": "싹이 나다",
+      "romanization": "ssagi nada",
+      "tamilMeaning": "முளை விடுதல்.",
+      "englishMeaning": "to sprout",
+      "sourceEnglish": "to sprout",
+      "category": "Freshness Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감자에 싹이 났어요.",
+        "romanization": "Gamjae ssagi nasseoyo.",
+        "tamilMeaning": "உருளைக்கிழங்கில் முளை விட்டிருக்கிறது.",
+        "englishMeaning": "The potatoes sprouted.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "freshness-related-words"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v024",
+      "chapter": 52,
+      "korean": "신문지",
+      "romanization": "sinmunji",
+      "tamilMeaning": "செய்தித்தாள் காகிதம்.",
+      "englishMeaning": "newspaper",
+      "sourceEnglish": "newspaper",
+      "category": "Freshness Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "당근을 신문지에 싸서 두세요.",
+        "romanization": "Danggeuneul sinmunjie ssaseo duseyo.",
+        "tamilMeaning": "கேரட்டைச் செய்தித்தாளில் சுற்றி வையுங்கள்.",
+        "englishMeaning": "Please wrap the carrots in newspaper and keep them.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "freshness-related-words"
+      ],
+      "sourcePage": 227
+    },
+    {
+      "id": "ch52-v025",
+      "chapter": 52,
+      "korean": "곡류",
+      "romanization": "gongnyu",
+      "tamilMeaning": "தானியங்கள்.",
+      "englishMeaning": "grains",
+      "sourceEnglish": "grains",
+      "category": "Food Types",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쌀은 곡류예요.",
+        "romanization": "Ssareun gongnyuyeyo.",
+        "tamilMeaning": "அரிசி ஒரு தானியம்.",
+        "englishMeaning": "Rice is a grain.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-types"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v026",
+      "chapter": 52,
+      "korean": "해산물",
+      "romanization": "haesanmul",
+      "tamilMeaning": "கடல் உணவு.",
+      "englishMeaning": "seafood",
+      "sourceEnglish": "seafood",
+      "category": "Food Types",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 해산물을 좋아해요.",
+        "romanization": "Jeoneun haesanmureul joahaeyo.",
+        "tamilMeaning": "எனக்குக் கடல் உணவு பிடிக்கும்.",
+        "englishMeaning": "I like seafood.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-types"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v027",
+      "chapter": 52,
+      "korean": "육류",
+      "romanization": "yungnyu",
+      "tamilMeaning": "இறைச்சி வகைகள்.",
+      "englishMeaning": "meats",
+      "sourceEnglish": "meats",
+      "category": "Food Types",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "육류는 냉장고에 넣으세요.",
+        "romanization": "Yungnyuneun naengjanggoe neoeuseyo.",
+        "tamilMeaning": "இறைச்சி வகைகளைக் குளிர்சாதனப் பெட்டியில் வையுங்கள்.",
+        "englishMeaning": "Please put the meats in the refrigerator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-types"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v028",
+      "chapter": 52,
+      "korean": "유제품",
+      "romanization": "yujepum",
+      "tamilMeaning": "பால் பொருட்கள்.",
+      "englishMeaning": "dairy products",
+      "sourceEnglish": "dairy products",
+      "category": "Food Types",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "치즈는 유제품이에요.",
+        "romanization": "Chijeuneun yujepumieyo.",
+        "tamilMeaning": "சீஸ் ஒரு பால் பொருள்.",
+        "englishMeaning": "Cheese is a dairy product.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-types"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v029",
+      "chapter": 52,
+      "korean": "실온",
+      "romanization": "siron",
+      "tamilMeaning": "அறை வெப்பநிலை.",
+      "englishMeaning": "room temperature",
+      "sourceEnglish": "room temperature",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고기를 실온에 오래 두지 마세요.",
+        "romanization": "Gogireul sirone orae duji maseyo.",
+        "tamilMeaning": "இறைச்சியை அறை வெப்பநிலையில் நீண்ட நேரம் வைக்காதீர்கள்.",
+        "englishMeaning": "Do not leave meat at room temperature for a long time.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v030",
+      "chapter": 52,
+      "korean": "부패하다/상하다",
+      "romanization": "bupaehada/sanghada",
+      "tamilMeaning": "அழுகுதல்/கெட்டுப்போதல்.",
+      "englishMeaning": "to rot/spoil",
+      "sourceEnglish": "to rot/spoil",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여름에는 음식이 빨리 상해요.",
+        "romanization": "Yeoreumeneun eumsigi ppalli sanghaeyo.",
+        "tamilMeaning": "கோடைக்காலத்தில் உணவு சீக்கிரம் கெட்டுப்போகும்.",
+        "englishMeaning": "Food spoils quickly in summer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v031",
+      "chapter": 52,
+      "korean": "핏물이 생기다",
+      "romanization": "pinmuri saenggida",
+      "tamilMeaning": "இறைச்சியிலிருந்து இரத்த நீர் வருதல்.",
+      "englishMeaning": "bloody liquid comes out of meat",
+      "sourceEnglish": "to bleed",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고기에 핏물이 생겼어요.",
+        "romanization": "Gogie pinmuri saenggyeosseoyo.",
+        "tamilMeaning": "இறைச்சியிலிருந்து இரத்த நீர் வந்திருக்கிறது.",
+        "englishMeaning": "Bloody liquid came out of the meat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v032",
+      "chapter": 52,
+      "korean": "냄새가 나다",
+      "romanization": "naemsaega nada",
+      "tamilMeaning": "வாசனை வருதல்; துர்நாற்றம் வருதல்.",
+      "englishMeaning": "to smell",
+      "sourceEnglish": "to smell",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생선에서 이상한 냄새가 나요.",
+        "romanization": "Saengseoneseo isanghan naemsaega nayo.",
+        "tamilMeaning": "மீனிலிருந்து வித்தியாசமான வாசனை வருகிறது.",
+        "englishMeaning": "The fish smells strange.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v033",
+      "chapter": 52,
+      "korean": "벌레가 생기다",
+      "romanization": "beollega saenggida",
+      "tamilMeaning": "பூச்சி பிடித்தல்.",
+      "englishMeaning": "to have bugs",
+      "sourceEnglish": "to have bugs",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쌀에 벌레가 생겼어요.",
+        "romanization": "Ssare beollega saenggyeosseoyo.",
+        "tamilMeaning": "அரிசியில் பூச்சி பிடித்துவிட்டது.",
+        "englishMeaning": "There are bugs in the rice.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v034",
+      "chapter": 52,
+      "korean": "곰팡이가 피다",
+      "romanization": "gompangiga pida",
+      "tamilMeaning": "பூஞ்சை பிடித்தல்; பூசணம் பூத்தல்.",
+      "englishMeaning": "to grow mold",
+      "sourceEnglish": "to grow mold",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빵에 곰팡이가 피었어요.",
+        "romanization": "Ppange gompangiga pieosseoyo.",
+        "tamilMeaning": "ரொட்டியில் பூஞ்சை பிடித்துவிட்டது.",
+        "englishMeaning": "Mold grew on the bread.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v035",
+      "chapter": 52,
+      "korean": "세균이 번식하다",
+      "romanization": "segyuni beonsikhada",
+      "tamilMeaning": "பாக்டீரியா பெருகுதல்.",
+      "englishMeaning": "bacteria multiply",
+      "sourceEnglish": "to produce bacteria",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "더운 곳에서는 세균이 빨리 번식해요.",
+        "romanization": "Deoun goseseoneun segyuni ppalli beonsikhaeyo.",
+        "tamilMeaning": "வெப்பமான இடத்தில் பாக்டீரியா வேகமாகப் பெருகும்.",
+        "englishMeaning": "Bacteria multiply quickly in hot places.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v036",
+      "chapter": 52,
+      "korean": "식중독에 걸리다",
+      "romanization": "sikjungdoge geollida",
+      "tamilMeaning": "கெட்ட உணவால் நோய் வருதல்; உணவு நச்சுப் பாதிப்பு ஏற்படுதல்.",
+      "englishMeaning": "to get food poisoning",
+      "sourceEnglish": "to get food poisoning",
+      "category": "Food Safety",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상한 음식을 먹고 식중독에 걸렸어요.",
+        "romanization": "Sanghan eumsigeul meokgo sikjungdoge geollyeosseoyo.",
+        "tamilMeaning": "கெட்டுப்போன உணவைச் சாப்பிட்டு உணவு நச்சுப் பாதிப்பு ஏற்பட்டது.",
+        "englishMeaning": "I ate spoiled food and got food poisoning.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-safety"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v037",
+      "chapter": 52,
+      "korean": "주방 도구",
+      "romanization": "jubang dogu",
+      "tamilMeaning": "சமையல் கருவிகள்.",
+      "englishMeaning": "kitchen utensils",
+      "sourceEnglish": "kitchen utensils",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주방 도구를 깨끗하게 씻으세요.",
+        "romanization": "Jubang dogureul kkaekkeuthage ssiseuseyo.",
+        "tamilMeaning": "சமையல் கருவிகளைச் சுத்தமாகக் கழுவுங்கள்.",
+        "englishMeaning": "Please wash the kitchen utensils clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v038",
+      "chapter": 52,
+      "korean": "식칼",
+      "romanization": "sikkal",
+      "tamilMeaning": "சமையலறைக் கத்தி.",
+      "englishMeaning": "knife",
+      "sourceEnglish": "knife",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식칼을 쓸 때는 조심하세요.",
+        "romanization": "Sikkareul sseul ttaeneun josimhaseyo.",
+        "tamilMeaning": "சமையலறைக் கத்தியைப் பயன்படுத்தும்போது கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful when you use a kitchen knife.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v039",
+      "chapter": 52,
+      "korean": "도마",
+      "romanization": "doma",
+      "tamilMeaning": "காய்கறி, இறைச்சி வெட்டும் பலகை.",
+      "englishMeaning": "cutting board",
+      "sourceEnglish": "cutting board",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "도마 위에서 양파를 썰어요.",
+        "romanization": "Doma wieseo yangpareul sseoreoyo.",
+        "tamilMeaning": "வெட்டும் பலகையின் மேல் வெங்காயத்தை வெட்டுகிறேன்.",
+        "englishMeaning": "I cut an onion on the cutting board.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v040",
+      "chapter": 52,
+      "korean": "국자",
+      "romanization": "gukja",
+      "tamilMeaning": "குழிக் கரண்டி; அகப்பை.",
+      "englishMeaning": "ladle",
+      "sourceEnglish": "ladle",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국자로 국을 떠 주세요.",
+        "romanization": "Gukjaro gugeul tteo juseyo.",
+        "tamilMeaning": "குழிக் கரண்டியால் சூப்பை எடுத்து ஊற்றுங்கள்.",
+        "englishMeaning": "Please scoop the soup with a ladle.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v041",
+      "chapter": 52,
+      "korean": "강판",
+      "romanization": "gangpan",
+      "tamilMeaning": "துருவி.",
+      "englishMeaning": "grater",
+      "sourceEnglish": "grater",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "강판에 감자를 갈았어요.",
+        "romanization": "Gangpane gamjareul garasseoyo.",
+        "tamilMeaning": "துருவியில் உருளைக்கிழங்கைத் துருவினேன்.",
+        "englishMeaning": "I grated potatoes on a grater.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v042",
+      "chapter": 52,
+      "korean": "깎기(필러)",
+      "romanization": "kkakgi (pilleo)",
+      "tamilMeaning": "தோல் சீவி.",
+      "englishMeaning": "peeler",
+      "sourceEnglish": "peeler",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필러로 당근 껍질을 벗겨요.",
+        "romanization": "Pilleoro danggeun kkeopjireul beotgyeoyo.",
+        "tamilMeaning": "தோல் சீவியால் கேரட்டின் தோலை நீக்குகிறேன்.",
+        "englishMeaning": "I peel the carrot with a peeler.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v043",
+      "chapter": 52,
+      "korean": "뒤집개",
+      "romanization": "dwijipgae",
+      "tamilMeaning": "உணவைத் திருப்பிப் போடும் தட்டைக் கரண்டி.",
+      "englishMeaning": "spatula",
+      "sourceEnglish": "spatula",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뒤집개로 생선을 뒤집으세요.",
+        "romanization": "Dwijipgaero saengseoneul dwijibeuseyo.",
+        "tamilMeaning": "தட்டைக் கரண்டியால் மீனைத் திருப்பிப் போடுங்கள்.",
+        "englishMeaning": "Please turn the fish over with a spatula.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v044",
+      "chapter": 52,
+      "korean": "주걱",
+      "romanization": "jugeok",
+      "tamilMeaning": "சோற்றுக் கரண்டி.",
+      "englishMeaning": "rice scoop",
+      "sourceEnglish": "rice scoop",
+      "category": "Kitchen Utensils",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주걱으로 밥을 담아요.",
+        "romanization": "Jugeogeuro babeul damayo.",
+        "tamilMeaning": "சோற்றுக் கரண்டியால் சோற்றை எடுத்துப் போடுகிறேன்.",
+        "englishMeaning": "I serve the rice with a rice scoop.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "kitchen-utensils"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v045",
+      "chapter": 52,
+      "korean": "개월",
+      "romanization": "gaewol",
+      "tamilMeaning": "மாதம் (மாதங்களை எண்ணும்போது).",
+      "englishMeaning": "month",
+      "sourceEnglish": "month",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에 온 지 6개월이 됐어요.",
+        "romanization": "Hanguge on ji yuk gaewori dwaesseoyo.",
+        "tamilMeaning": "கொரியாவுக்கு வந்து ஆறு மாதங்கள் ஆகின்றன.",
+        "englishMeaning": "It has been six months since I came to Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v046",
+      "chapter": 52,
+      "korean": "쌀",
+      "romanization": "ssal",
+      "tamilMeaning": "அரிசி.",
+      "englishMeaning": "rice",
+      "sourceEnglish": "rice",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v046.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "쌀을 씻어서 밥을 했어요.",
+        "romanization": "Ssareul ssiseoseo babeul haesseoyo.",
+        "tamilMeaning": "அரிசியைக் கழுவிச் சோறு சமைத்தேன்.",
+        "englishMeaning": "I washed the rice and cooked it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v047",
+      "chapter": 52,
+      "korean": "조개",
+      "romanization": "jogae",
+      "tamilMeaning": "மட்டி.",
+      "englishMeaning": "clam",
+      "sourceEnglish": "clam",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v047.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조개를 소금물에 씻어요.",
+        "romanization": "Jogaereul sogeummure ssiseoyo.",
+        "tamilMeaning": "மட்டியை உப்பு நீரில் கழுவுகிறேன்.",
+        "englishMeaning": "I wash the clams in salt water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v048",
+      "chapter": 52,
+      "korean": "치즈",
+      "romanization": "chijeu",
+      "tamilMeaning": "சீஸ்; பாலாடைக்கட்டி.",
+      "englishMeaning": "cheese",
+      "sourceEnglish": "cheese",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v048.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "빵에 치즈를 넣어 먹어요.",
+        "romanization": "Ppange chijeureul neoeo meogeoyo.",
+        "tamilMeaning": "ரொட்டியில் சீஸ் வைத்துச் சாப்பிடுகிறேன்.",
+        "englishMeaning": "I eat bread with cheese in it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v049",
+      "chapter": 52,
+      "korean": "손질하다",
+      "romanization": "sonjilhada",
+      "tamilMeaning": "சமைக்கும் முன் சுத்தம் செய்து, வெட்டித் தயார்படுத்துதல்.",
+      "englishMeaning": "to clean and trim before cooking",
+      "sourceEnglish": "to trim",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v049.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생선을 손질해서 냉장고에 넣었어요.",
+        "romanization": "Saengseoneul sonjilhaeseo naengjanggoe neoeosseoyo.",
+        "tamilMeaning": "மீனைச் சுத்தம் செய்து வெட்டிக் குளிர்சாதனப் பெட்டியில் வைத்தேன்.",
+        "englishMeaning": "I cleaned and trimmed the fish and put it in the refrigerator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    },
+    {
+      "id": "ch52-v050",
+      "chapter": 52,
+      "korean": "해동하다/녹이다",
+      "romanization": "haedonghada/nogida",
+      "tamilMeaning": "உறைந்த உணவை இளக வைத்தல்/உருக வைத்தல்.",
+      "englishMeaning": "to defrost/melt",
+      "sourceEnglish": "to defrost/melt",
+      "category": "Food Prep Words",
+      "image": "/images/chapter-52/vocabulary/items/ch52-v050.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고기를 냉장고에서 천천히 해동하세요.",
+        "romanization": "Gogireul naengjanggoeseo cheoncheonhi haedonghaseyo.",
+        "tamilMeaning": "இறைச்சியைக் குளிர்சாதனப் பெட்டியில் மெதுவாக இளக வையுங்கள்.",
+        "englishMeaning": "Defrost the meat slowly in the refrigerator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-52",
+        "food-prep-related-words"
+      ],
+      "sourcePage": 230
+    }
+  ]
+}

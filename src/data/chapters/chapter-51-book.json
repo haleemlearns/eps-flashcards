@@ -1,0 +1,2124 @@
+{
+  "chapter": 51,
+  "sourceFile": "51.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-24",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 216–225. The sidecar preserves the opener and objectives, all 45 vocabulary entries from pages 217 and 220, the unanswered fill-in and matching exercises, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the tourist attractions article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 278–282 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 278, 279, 280, 281, and 282 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. Fill-in, conversation-completion, sentence-writing, sentence-changing, and matching exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "The printed chapter title and page footers spell ‘Accomodation’ with one m. The app title uses the standard spelling ‘Accommodation’; the page 216 source text keeps the printed spelling.",
+    "객실 (guest room) is printed twice: in the page 217 related-word strip and as the page 220 heading. It has one flashcard, placed with the page 220 drawing.",
+    "The remaining three related words on page 217 and the five related words on page 220 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+    "시트 and 침대보 are both glossed ‘bed sheet’ in the source, so both keep that Textbook English.",
+    "‘Makeup card’ is kept as Textbook English for 메이크업 카드, with ‘a card asking for the room to be cleaned’ added as learner support.",
+    "The culture topic is printed as ‘Tourist Spots in Korea’ on page 216 and ‘Korea’s Tourist Attractions’ on page 223. The page 223 English prints ‘is another a great mountain’. Both are kept as printed.",
+    "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 216,
+      "title": {
+        "korean": "숙박 서비스",
+        "sourceEnglish": "Accomodation Services",
+        "learnerTamil": "தங்குமிட சேவைகள்"
+      },
+      "image": "/images/chapter-51/source-pages/page-216.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "숙박 서비스",
+            "sourceEnglish": "Accomodation Services",
+            "learnerTamil": "தங்குமிட சேவைகள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 216,
+            "verification": "verified",
+            "note": "The English title is printed with one m, ‘Accomodation’; it is kept here as printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/hero-accommodation-services.webp",
+            "alt": "Printed page 216 Chapter 51 opener showing a hotel worker in a white apron beside a housekeeping cart in a hallway, plus two speech bubbles about a cart that does not move.",
+            "width": 1655,
+            "height": 1560
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -았다가/었다가 · 반말",
+              "learnerEnglish": "Grammar: -았다가/었다가 · non-honorific speech",
+              "learnerTamil": "இலக்கணம்: -았다가/었다가 · சாதாரணப் பேச்சு"
+            },
+            {
+              "korean": "호텔 비품실 물품 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Hotel Supplies Room Items",
+              "learnerTamil": "ஹோட்டலின் பொருட்கள் சேமிப்பு அறையில் உள்ள பொருட்கள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "객실 정비 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Room Cleaning",
+              "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்து தயார்படுத்துதல் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 한국의 관광지",
+              "sourceEnglish": "Culture & Information: Tourist Spots in Korea",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: கொரியாவின் சுற்றுலா இடங்கள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "하우스키핑 카트가 안 움직여.",
+              "learnerEnglish": "The housekeeping cart isn't moving.",
+              "learnerTamil": "ஹவுஸ்கீப்பிங் தள்ளுவண்டி நகரவில்லை."
+            },
+            {
+              "korean": "살짝 당겼다가 앞으로 밀어 봐.",
+              "learnerEnglish": "Pull it slightly and then push it forward.",
+              "learnerTamil": "லேசாக இழுத்துவிட்டு, பிறகு முன்னால் தள்ளிப் பார்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 216,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "객실 정비 업무와 관련한 대화를 할 수 있다.",
+              "sourceEnglish": "Can engage in conversations related to room cleaning tasks.",
+              "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்யும் வேலை தொடர்பாக உரையாட முடியும்."
+            },
+            {
+              "korean": "객실 정비 중 발생한 문제점에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about problems encountered during room cleaning.",
+              "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்யும்போது ஏற்பட்ட பிரச்சினைகளைப் பற்றிக் கேட்டுப் பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 217,
+      "title": {
+        "korean": "어휘 1 · 호텔 비품실 물품 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Hotel Supplies Room Items",
+        "learnerTamil": "சொற்கள் 1 · ஹோட்டலின் பொருட்கள் சேமிப்பு அறையில் உள்ள பொருட்கள்"
+      },
+      "image": "/images/chapter-51/source-pages/page-217.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "supply-room-and-tools-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "비품실/린넨실(리넨실) · 청소도구함",
+            "sourceEnglish": "supply room/linen room · cleaning tool box",
+            "learnerTamil": "பொருட்கள் சேமிப்பு அறை · சுத்தம் செய்யும் கருவிகள் வைக்கும் அலமாரி"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 217,
+            "verification": "verified",
+            "note": "The first card of each group shows the whole headed drawing."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/vocabulary/supply-room-and-cleaning-tools.webp",
+            "alt": "Printed page 217 two labeled drawings: a supply room with towels, bed sheets, and bathrobes, and a cleaning tool box with an air freshener, dry cloths, a mop, and a vacuum cleaner beside a socket.",
+            "width": 1321,
+            "height": 645
+          },
+          "vocabularyIds": [
+            "ch51-v001",
+            "ch51-v002",
+            "ch51-v003",
+            "ch51-v004",
+            "ch51-v005",
+            "ch51-v006",
+            "ch51-v007",
+            "ch51-v008",
+            "ch51-v009"
+          ]
+        },
+        {
+          "id": "housekeeping-cart-and-amenities-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "하우스키핑 카트 · 소모품/어메니티",
+            "sourceEnglish": "housekeeping cart · consumable/amenity",
+            "learnerTamil": "ஹவுஸ்கீப்பிங் தள்ளுவண்டி · விருந்தினருக்கு வழங்கும் குளியலறைப் பொருட்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/vocabulary/housekeeping-cart-and-amenities.webp",
+            "alt": "Printed page 217 labeled drawing of a worker with a housekeeping cart tapping a master key at door 401, beside six labeled amenities, with a strip of four related words below.",
+            "width": 1321,
+            "height": 748
+          },
+          "vocabularyIds": [
+            "ch51-v010",
+            "ch51-v011",
+            "ch51-v012",
+            "ch51-v013",
+            "ch51-v014",
+            "ch51-v015",
+            "ch51-v016",
+            "ch51-v017",
+            "ch51-v018",
+            "ch51-v019",
+            "ch51-v020",
+            "ch51-v021"
+          ]
+        },
+        {
+          "id": "hotel-supplies-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 217,
+            "verification": "verified",
+            "note": "The blue strip prints four related words: 전화선, 객실, 전동식, and 커튼을 치다. 객실 is also the page 220 heading, so its card is shown with page 220."
+          },
+          "vocabularyIds": [
+            "ch51-v022",
+            "ch51-v023",
+            "ch51-v024"
+          ]
+        },
+        {
+          "id": "hotel-supplies-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 217,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/hotel-supplies-sentences.webp",
+            "alt": "Printed page 217 four-item word bank and four sentences, each with one unanswered blank.",
+            "width": 1321,
+            "height": 471
+          },
+          "paragraphs": [
+            {
+              "korean": "비품실 · 방향제 · 마른걸레 · 하우스키핑 카트",
+              "learnerEnglish": "Word bank: supply room · air freshener · dry cloth · housekeeping cart",
+              "learnerTamil": "சொற்கள்: பொருட்கள் சேமிப்பு அறை · வாசனைத் தெளிப்பான் · உலர்ந்த துடைப்புத் துணி · ஹவுஸ்கீப்பிங் தள்ளுவண்டி"
+            }
+          ],
+          "activities": [
+            {
+              "id": "hotel-supplies-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "hotel-supplies-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 방에 냄새가 나니까 청소한 후에 ____________________을/를 꼭 뿌려 주세요.",
+                    "learnerEnglish": "(1) The room smells, so be sure to spray ____________________ after cleaning.",
+                    "learnerTamil": "(1) அறையில் துர்நாற்றம் வருவதால், சுத்தம் செய்த பிறகு ____________________ கட்டாயம் தெளியுங்கள்."
+                  }
+                },
+                {
+                  "id": "hotel-supplies-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 객실 청소에 필요한 물품은 ____________________에 있어요.",
+                    "learnerEnglish": "(2) The items needed for cleaning the guest rooms are in the ____________________.",
+                    "learnerTamil": "(2) விருந்தினர் அறையைச் சுத்தம் செய்யத் தேவையான பொருட்கள் ____________________ இல் இருக்கின்றன."
+                  }
+                },
+                {
+                  "id": "hotel-supplies-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 욕실 물청소 후에는 바닥이 미끄러우니까 꼭 ____________________(으)로 닦아 주세요.",
+                    "learnerEnglish": "(3) The floor is slippery after washing the bathroom with water, so be sure to wipe it with a ____________________.",
+                    "learnerTamil": "(3) குளியலறையைத் தண்ணீரால் கழுவிய பிறகு தரை வழுக்கும் என்பதால், கட்டாயம் ____________________ ஆல் துடையுங்கள்."
+                  }
+                },
+                {
+                  "id": "hotel-supplies-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 청소용품, 수건, 생수, 휴지를 싣고 객실에 갈 때 ____________________을/를 사용하세요.",
+                    "learnerEnglish": "(4) Use the ____________________ when you load cleaning supplies, towels, bottled water, and tissue and go to the guest rooms.",
+                    "learnerTamil": "(4) சுத்தம் செய்யும் பொருட்கள், துண்டுகள், பாட்டில் குடிநீர், டிஷ்யூ ஆகியவற்றை ஏற்றிக்கொண்டு விருந்தினர் அறைக்குச் செல்லும்போது ____________________ பயன்படுத்துங்கள்."
+                  }
+                }
+              ],
+              "note": "All four blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 218,
+      "title": {
+        "korean": "문법 1 · -았다가/었다가",
+        "sourceEnglish": "GRAMMAR 1 · -았다가/었다가",
+        "learnerTamil": "இலக்கணம் 1 · -았다가/었다가"
+      },
+      "image": "/images/chapter-51/source-pages/page-218.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "atdaga-eotdaga-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-았다가/었다가",
+            "learnerEnglish": "Grammar: -았다가/었다가",
+            "learnerTamil": "ஒரு செயல் முடிந்த பிறகு வேறொரு செயல் நடந்ததைக் காட்டும் -았다가/었다가"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 218,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/grammar/atdaga-pattern.webp",
+            "alt": "Printed page 218 explanation of -았다가/었다가 in Korean and English, with a three-row table and three example sentences.",
+            "width": 1321,
+            "height": 550
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-았다가/었다가’는 동사에 붙어 어떤 행위가 끝난 후에 다른 행위가 이루어졌음을 나타낸다.",
+              "sourceEnglish": "‘-았다가/었다가’ is attached to a verb to indicate that after one action is completed, another action occurs.",
+              "learnerTamil": "‘-았다가/었다가’ வினைச்சொல்லுடன் சேர்ந்து, ஒரு செயல் முடிந்த பிறகு வேறொரு செயல் நடந்ததைக் காட்டுகிறது."
+            },
+            {
+              "korean": "ㅏ, ㅗ: -았다가 (오다 → 왔다가)\nㅓ, ㅜ, ㅣ…: -었다가 (마시다 → 마셨다가)\n-하다: -했다가 (약속하다 → 약속했다가)",
+              "learnerEnglish": "Use -았다가 after ㅏ or ㅗ, -었다가 after ㅓ, ㅜ, ㅣ and other vowels, and -했다가 for -하다 verbs.",
+              "learnerTamil": "ㅏ, ㅗ-க்குப் பின் -았다가; ㅓ, ㅜ, ㅣ போன்றவற்றுக்குப் பின் -었다가; -하다 இல் முடியும் வினைகளுக்கு -했다가."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "아시아마트에 갔다가 우연히 고향 사람을 만났어요.",
+              "learnerEnglish": "I went to Asia Mart and happened to meet someone from my hometown.",
+              "learnerTamil": "ஆசியா மார்ட்டுக்குச் சென்றபோது அங்கே எதிர்பாராமல் சொந்த ஊர்க்காரரைச் சந்தித்தேன்."
+            },
+            {
+              "korean": "추워서 점퍼를 입었다가 더워서 다시 벗었어요.",
+              "learnerEnglish": "I was cold, so I put on a jacket, but then I got hot and took it off again.",
+              "learnerTamil": "குளிராக இருந்ததால் ஜாக்கெட்டைப் போட்டேன்; பிறகு வெப்பமாக இருந்ததால் மீண்டும் கழற்றிவிட்டேன்."
+            },
+            {
+              "korean": "다라 씨와 만날 약속을 했다가 급한 일이 있어서 취소했어요.",
+              "learnerEnglish": "I made plans to meet Dara, but then something urgent came up, so I canceled.",
+              "learnerTamil": "தாராவைச் சந்திப்பதாக ஏற்பாடு செய்திருந்தேன்; பிறகு அவசர வேலை வந்ததால் ரத்து செய்துவிட்டேன்."
+            }
+          ]
+        },
+        {
+          "id": "atdaga-conversation-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 218,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/atdaga-conversations.webp",
+            "alt": "Printed page 218 one completed example and three short conversations, each with one unanswered blank and a verb in brackets.",
+            "width": 1321,
+            "height": 629
+          },
+          "examples": [
+            {
+              "korean": "가: 고향에 갔다고 들었는데 안 갔어요?\n나: 고향에 갔다가 지난주에 돌아왔어요. (가다)",
+              "learnerEnglish": "A: I heard you went to your hometown. Didn't you go?\nB: I went to my hometown and came back last week. (go)",
+              "learnerTamil": "அ: சொந்த ஊருக்குப் போனீர்கள் என்று கேள்விப்பட்டேன்; போகவில்லையா?\nஆ: சொந்த ஊருக்குப் போய்விட்டுக் கடந்த வாரம் திரும்பி வந்தேன். (போதல்)"
+            }
+          ],
+          "activities": [
+            {
+              "id": "atdaga-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "atdaga-conversation-1",
+                  "prompt": {
+                    "korean": "(1) 가: 객실 텔레비전 전원이 안 켜져요.\n나: 플러그를 ____________________ 다시 꽂아 보세요. (빼다)",
+                    "learnerEnglish": "(1) A: The guest room TV won't turn on.\nB: Try ____________________ the plug and plugging it in again. (unplug)",
+                    "learnerTamil": "(1) அ: விருந்தினர் அறைத் தொலைக்காட்சி இயங்கவில்லை.\nஆ: மின்செருகியை ____________________ மீண்டும் செருகிப் பாருங்கள். (பிடுங்குதல்)"
+                  }
+                },
+                {
+                  "id": "atdaga-conversation-2",
+                  "prompt": {
+                    "korean": "(2) 가: 이 마스터키는 어떻게 사용해요?\n나: 손잡이 위쪽에 ____________________ 떼면 돼요. (대다)",
+                    "learnerEnglish": "(2) A: How do I use this master key?\nB: You ____________________ above the handle and then take it off. (tap)",
+                    "learnerTamil": "(2) அ: இந்த மாஸ்டர் சாவியை எப்படிப் பயன்படுத்துவது?\nஆ: கைப்பிடியின் மேல்பக்கத்தில் ____________________ எடுத்தால் போதும். (தொடும்படி வைத்தல்)"
+                  }
+                },
+                {
+                  "id": "atdaga-conversation-3",
+                  "prompt": {
+                    "korean": "(3) 가: 하우스키핑 카트가 안 움직여요.\n나: ____________________ 밀면 움직일 거예요. (당기다)",
+                    "learnerEnglish": "(3) A: The housekeeping cart isn't moving.\nB: It will move if you ____________________ and then push. (pull)",
+                    "learnerTamil": "(3) அ: ஹவுஸ்கீப்பிங் தள்ளுவண்டி நகரவில்லை.\nஆ: ____________________ தள்ளினால் நகரும். (இழுத்தல்)"
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other three blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "atdaga-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 218,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/atdaga-sentences.webp",
+            "alt": "Printed page 218 one completed example and three phrase boxes, each beside a short conversation with an unanswered line.",
+            "width": 1321,
+            "height": 670
+          },
+          "examples": [
+            {
+              "korean": "객실에 올라가다 / 내려오다\n가: 왜 객실에 안 올라갔어요?\n나: 열쇠를 두고 가서 객실에 올라갔다가 내려왔어요.",
+              "learnerEnglish": "go up to the guest room / come down\nA: Why didn't you go up to the guest room?\nB: I left the key behind, so I went up to the room and came back down.",
+              "learnerTamil": "விருந்தினர் அறைக்கு மேலே போதல் / கீழே வருதல்\nஅ: ஏன் விருந்தினர் அறைக்கு மேலே போகவில்லை?\nஆ: சாவியை எடுக்காமல் போனதால், அறைக்கு மேலே போய்விட்டுக் கீழே வந்தேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "atdaga-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "atdaga-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 에어컨을 켜다 / 끄다\n가: 청소하기 전에 에어컨을 켜 봤어요?\n나: 네, 잘 작동하는지 확인하려고 ____________________.",
+                    "learnerEnglish": "(1) turn on the air conditioner / turn it off\nA: Did you try turning on the air conditioner before cleaning?\nB: Yes, to check whether it works well, ____________________.",
+                    "learnerTamil": "(1) குளிரூட்டியை இயக்குதல் / அணைத்தல்\nஅ: சுத்தம் செய்யும் முன் குளிரூட்டியை இயக்கிப் பார்த்தீர்களா?\nஆ: ஆம், நன்றாக இயங்குகிறதா என்று சரிபார்க்க ____________________."
+                  }
+                },
+                {
+                  "id": "atdaga-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 커튼을 열다 / 다시 치다\n가: 청소 마치고 객실 커튼을 쳤어요?\n나: 네, 청소할 때 ____________________.",
+                    "learnerEnglish": "(2) open the curtains / draw them again\nA: Did you draw the curtains in the guest room after cleaning?\nB: Yes, when I was cleaning, ____________________.",
+                    "learnerTamil": "(2) திரைச்சீலையைத் திறத்தல் / மீண்டும் மூடுதல்\nஅ: சுத்தம் செய்து முடித்ததும் விருந்தினர் அறையின் திரைச்சீலையை மூடினீர்களா?\nஆ: ஆம், சுத்தம் செய்யும்போது ____________________."
+                  }
+                },
+                {
+                  "id": "atdaga-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 시트를 수거함에 넣다 / 다시 꺼내다\n가: 왜 수거함에서 시트를 다시 꺼냈어요?\n나: 손님이 잃어버린 물건이 있는지 확인하려고 ____________________.",
+                    "learnerEnglish": "(3) put the sheets in the collection bin / take them out again\nA: Why did you take the sheets out of the collection bin again?\nB: To check whether there was anything the guest had lost, ____________________.",
+                    "learnerTamil": "(3) படுக்கை விரிப்பைச் சேகரிப்புத் தொட்டியில் போடுதல் / மீண்டும் வெளியே எடுத்தல்\nஅ: ஏன் சேகரிப்புத் தொட்டியிலிருந்து படுக்கை விரிப்பை மீண்டும் எடுத்தீர்கள்?\nஆ: விருந்தினர் தொலைத்த பொருள் இருக்கிறதா என்று சரிபார்க்க ____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other three answer lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 219,
+      "title": {
+        "korean": "대화 1",
+        "sourceEnglish": "CONVERSATION 1",
+        "learnerEnglish": "Using the new housekeeping cart",
+        "learnerTamil": "உரையாடல் 1 · புதிய ஹவுஸ்கீப்பிங் தள்ளுவண்டியைப் பயன்படுத்துதல்"
+      },
+      "image": "/images/chapter-51/source-pages/page-219.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "motor-operated-cart-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 219,
+            "verification": "verified",
+            "note": "Printed audio track 278; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/conversation/motor-operated-cart-dialogue.webp",
+            "alt": "Printed page 219 conversation between a manager and Jaya about a housekeeping cart that does not move, with a photo of a hotel worker beside a cart.",
+            "width": 1330,
+            "height": 882
+          },
+          "audio": {
+            "track": 278,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "실장님",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "오늘부터 연휴 시작이라서 예약한 손님이 많아요. 객실 청소에 신경 써 주세요. 그럼 청소 시작하세요.",
+                  "sourceEnglish": "Starting today we have a lot of guests checking in for the holidays, so please pay extra attention when cleaning the rooms. Now, let's begin cleaning.",
+                  "learnerTamil": "இன்று முதல் நீண்ட விடுமுறை தொடங்குவதால் முன்பதிவு செய்த விருந்தினர்கள் நிறையப் பேர் இருக்கிறார்கள். விருந்தினர் அறைகளைச் சுத்தம் செய்வதில் கூடுதல் கவனம் செலுத்துங்கள். சரி, சுத்தம் செய்யத் தொடங்குங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다.",
+                  "sourceEnglish": "Yes, understood.",
+                  "learnerTamil": "சரி, புரிந்தது."
+                }
+              ]
+            },
+            {
+              "speaker": "실장님",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "자야 씨, 무슨 문제가 있어요? 왜 청소하러 안 가요?",
+                  "sourceEnglish": "Jaya, is there a problem? Why aren't you going to clean?",
+                  "learnerTamil": "ஜயா, ஏதாவது பிரச்சினையா? ஏன் சுத்தம் செய்யப் போகவில்லை?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "하우스키핑 카트가 안 움직여서요.",
+                  "sourceEnglish": "The housekeeping cart isn't moving.",
+                  "learnerTamil": "ஹவுஸ்கீப்பிங் தள்ளுவண்டி நகரவில்லை, அதனால்தான்."
+                }
+              ]
+            },
+            {
+              "speaker": "실장님",
+              "speakerEnglish": "Manager",
+              "lines": [
+                {
+                  "korean": "아, 이번에 바뀐 하우스키핑 카트는 전동식이에요. 그래서 이 버튼을 눌렀다가 떼어야 작동해요. 한번 해 보세요.",
+                  "sourceEnglish": "Oh, the new housekeeping carts are motor operated. So you need to press this button and then release it for it to work. Try it.",
+                  "learnerTamil": "ஓ, இந்த முறை மாற்றிய ஹவுஸ்கீப்பிங் தள்ளுவண்டி மின்மோட்டாரால் இயங்குவது. அதனால் இந்தப் பொத்தானை அழுத்திவிட்டுக் கையை எடுத்தால்தான் இயங்கும். ஒருமுறை செய்து பாருங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 그렇게 하니까 되네요. 감사합니다. 그럼 청소하러 가겠습니다.",
+                  "sourceEnglish": "Yes, it works now. Thank you. I'll start cleaning now.",
+                  "learnerTamil": "ஆம், அப்படிச் செய்தால் இயங்குகிறது. நன்றி. சரி, சுத்தம் செய்யப் போகிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motor-operated-cart-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 219,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/motor-operated-cart-answer-me.webp",
+            "alt": "Printed page 219 two unanswered comprehension questions about why Jaya did not go to clean and how the new cart is used.",
+            "width": 1321,
+            "height": 265
+          },
+          "activities": [
+            {
+              "id": "motor-operated-cart-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "motor-operated-cart-question-1",
+                  "prompt": {
+                    "korean": "자야 씨는 왜 청소하러 안 갔어요?",
+                    "sourceEnglish": "Why didn't Jaya go to clean?",
+                    "learnerTamil": "ஜயா ஏன் சுத்தம் செய்யப் போகவில்லை?"
+                  }
+                },
+                {
+                  "id": "motor-operated-cart-question-2",
+                  "prompt": {
+                    "korean": "이번에 바뀐 하우스키핑 카트는 어떻게 사용해요?",
+                    "sourceEnglish": "How do they use the new housekeeping cart?",
+                    "learnerTamil": "இந்த முறை மாற்றிய ஹவுஸ்கீப்பிங் தள்ளுவண்டியை எப்படிப் பயன்படுத்த வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "room-problem-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 219,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/room-problem-speaking.webp",
+            "alt": "Printed page 219 completed sample dialogue and two speaking cue sets, beside a drawing of a worker on the phone reporting an air conditioner problem.",
+            "width": 1321,
+            "height": 449
+          },
+          "examples": [
+            {
+              "korean": "가: 301호 에어컨이 고장난 것 같아요. 찬바람이 안 나와요.\n나: 전원을 껐다가 다시 켜 보세요.\n가: 네. 해 보고 안 되면 다시 전화드릴게요.",
+              "learnerEnglish": "A: I think the air conditioner in room 301 is broken. No cold air is coming out.\nB: Try turning the power off and then on again.\nA: Okay. I'll try it, and if it doesn't work, I'll call again.",
+              "learnerTamil": "அ: 301-ஆம் எண் அறையின் குளிரூட்டி பழுதாகிவிட்டது போலிருக்கிறது. குளிர்ந்த காற்று வரவில்லை.\nஆ: மின்சாரத்தை அணைத்துவிட்டு மீண்டும் இயக்கிப் பாருங்கள்.\nஅ: சரி. செய்து பார்க்கிறேன்; இயங்கவில்லை என்றால் மீண்டும் அழைக்கிறேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "room-problem-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "에어컨, 찬바람이 안 나오다, 전원을 끄다, 다시 켜다",
+                  "learnerEnglish": "air conditioner, no cold air comes out, turn off the power, turn it on again",
+                  "learnerTamil": "குளிரூட்டி, குளிர்ந்த காற்று வராமல் இருத்தல், மின்சாரத்தை அணைத்தல், மீண்டும் இயக்குதல்"
+                },
+                {
+                  "korean": "전화기, 이상한 소리가 나다, 전화선을 빼다, 다시 꽂다",
+                  "learnerEnglish": "telephone, it makes a strange sound, unplug the phone cord, plug it in again",
+                  "learnerTamil": "தொலைபேசி, வித்தியாசமான சத்தம் வருதல், தொலைபேசி வயரைப் பிடுங்குதல், மீண்டும் செருகுதல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "sino-korean-rieul-as-nieun-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 219,
+            "verification": "verified",
+            "note": "Printed audio track 279; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/pronunciation/sino-korean-rieul-as-nieun.webp",
+            "alt": "Printed page 219 pronunciation rule for ㄹ said as ㄴ in three-syllable Sino-Korean words, with six example words and their pronunciation in brackets.",
+            "width": 1321,
+            "height": 360
+          },
+          "audio": {
+            "track": 279,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "3음절 한자어에서 앞의 두 음절이 단독으로 쓰이는 낱말들은 세 번째 음절의 ‘ㄹ’를 [ㄴ]로 발음한다.",
+              "sourceEnglish": "In three-syllable Sino-Korean words, if the first two syllables can stand alone together, the ‘ㄹ’ in the third syllable is pronounced as [ㄴ].",
+              "learnerTamil": "மூன்று அசைகள் கொண்ட சீன-கொரியச் சொற்களில், முதல் இரண்டு அசைகளும் தனிச் சொல்லாகப் பயன்படுமானால், மூன்றாவது அசையின் ‘ㄹ’ [ㄴ] என்று உச்சரிக்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 생산량[생산냥], 의견란[의견난], 결단력[결딴녁]",
+              "learnerEnglish": "production volume, comment section, decisiveness",
+              "learnerTamil": "உற்பத்தி அளவு, கருத்து எழுதும் பகுதி, முடிவெடுக்கும் திறன்"
+            },
+            {
+              "korean": "(2) 입원료[이붠뇨], 공권력[공꿘녁], 상견례[상견네]",
+              "learnerEnglish": "hospitalization fee, governmental authority, formal meeting between the families before a wedding",
+              "learnerTamil": "மருத்துவமனையில் தங்கும் கட்டணம், அரசு அதிகாரம், திருமணத்திற்கு முன் இரு குடும்பங்களும் முறையாகச் சந்தித்தல்"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 220,
+      "title": {
+        "korean": "어휘 2 · 객실 정비 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Room Cleaning",
+        "learnerTamil": "சொற்கள் 2 · விருந்தினர் அறையைச் சுத்தம் செய்து தயார்படுத்துதல்"
+      },
+      "image": "/images/chapter-51/source-pages/page-220.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "guest-room-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "객실 · 객실 용품",
+            "sourceEnglish": "guest room · room amenities",
+            "learnerTamil": "விருந்தினர் அறை · விருந்தினர் அறைப் பொருட்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 220,
+            "verification": "verified",
+            "note": "The first card shows the whole guest room drawing; the 객실 용품 card shows the whole room amenities box."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/vocabulary/guest-room-and-amenities.webp",
+            "alt": "Printed page 220 labeled drawing of two workers cleaning a guest room, above photos of a remote control, a hair dryer, slippers, and hangers, with a box of five related words.",
+            "width": 1321,
+            "height": 1233
+          },
+          "vocabularyIds": [
+            "ch51-v025",
+            "ch51-v026",
+            "ch51-v027",
+            "ch51-v028",
+            "ch51-v029",
+            "ch51-v030",
+            "ch51-v031",
+            "ch51-v032",
+            "ch51-v033",
+            "ch51-v034",
+            "ch51-v035",
+            "ch51-v036",
+            "ch51-v037",
+            "ch51-v038",
+            "ch51-v039",
+            "ch51-v040"
+          ]
+        },
+        {
+          "id": "room-cleaning-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 220,
+            "verification": "verified",
+            "note": "The blue box beside the room amenities contains five related words."
+          },
+          "vocabularyIds": [
+            "ch51-v041",
+            "ch51-v042",
+            "ch51-v043",
+            "ch51-v044",
+            "ch51-v045"
+          ]
+        },
+        {
+          "id": "room-cleaning-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 220,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/room-cleaning-matching.webp",
+            "alt": "Printed page 220 four room cleaning words to match with four descriptions; none is connected.",
+            "width": 1321,
+            "height": 616
+          },
+          "activities": [
+            {
+              "id": "room-cleaning-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) DND 카드",
+                  "learnerEnglish": "(1) do not disturb card",
+                  "learnerTamil": "(1) ‘தொந்தரவு செய்ய வேண்டாம்’ அட்டை"
+                },
+                {
+                  "korean": "(2) 메이드 보고서",
+                  "learnerEnglish": "(2) maid report",
+                  "learnerTamil": "(2) அறைப் பணியாளர் அறிக்கை"
+                },
+                {
+                  "korean": "(3) 객실 미니바",
+                  "learnerEnglish": "(3) guest room mini bar",
+                  "learnerTamil": "(3) விருந்தினர் அறை மினிபார்"
+                },
+                {
+                  "korean": "(4) 메이크업 카드",
+                  "learnerEnglish": "(4) makeup card",
+                  "learnerTamil": "(4) மேக்கப் கார்டு"
+                },
+                {
+                  "korean": "객실 청소나 서비스를 요청할 때 사용해요.",
+                  "learnerEnglish": "You use it to ask for room cleaning or service.",
+                  "learnerTamil": "அறையைச் சுத்தம் செய்யவோ சேவையோ கேட்கும்போது பயன்படுத்துகிறார்கள்."
+                },
+                {
+                  "korean": "객실 청소나 서비스를 거절할 때 사용해요.",
+                  "learnerEnglish": "You use it to refuse room cleaning or service.",
+                  "learnerTamil": "அறையைச் சுத்தம் செய்வதையோ சேவையையோ வேண்டாம் என்று சொல்லும்போது பயன்படுத்துகிறார்கள்."
+                },
+                {
+                  "korean": "객실에 필요한 물품의 이름과 수량이 적힌 종이예요.",
+                  "learnerEnglish": "It is a sheet of paper with the names and quantities of the items needed in the guest room.",
+                  "learnerTamil": "விருந்தினர் அறைக்குத் தேவையான பொருட்களின் பெயரும் எண்ணிக்கையும் எழுதப்பட்ட தாள்."
+                },
+                {
+                  "korean": "주류, 스낵 등 판매용 물품이 보관된 객실의 작은 냉장고 또는 그것들이 진열된 선반이에요.",
+                  "learnerEnglish": "It is a small refrigerator in the guest room that holds items for sale such as alcohol and snacks, or a shelf where they are displayed.",
+                  "learnerTamil": "மதுபானம், சிற்றுண்டி போன்ற விற்பனைப் பொருட்கள் வைக்கப்பட்டுள்ள, விருந்தினர் அறையில் உள்ள சிறிய குளிர்சாதனப் பெட்டி அல்லது அவை அடுக்கப்பட்ட அலமாரித் தட்டு."
+                }
+              ],
+              "note": "The four terms and four descriptions are printed in source order; no matching lines are drawn and no matches are assigned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 221,
+      "title": {
+        "korean": "문법 2 · 반말",
+        "sourceEnglish": "GRAMMAR 2 · 반말",
+        "learnerEnglish": "Non-honorific speech",
+        "learnerTamil": "இலக்கணம் 2 · சாதாரணப் பேச்சு"
+      },
+      "image": "/images/chapter-51/source-pages/page-221.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "banmal-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "반말",
+            "learnerEnglish": "Grammar: non-honorific speech (banmal)",
+            "learnerTamil": "நெருங்கியவர்களிடம் பேசும் சாதாரணப் பேச்சு"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 221,
+            "verification": "verified",
+            "note": "The English explanation begins with a lowercase ‘non-honorific’; it is kept as printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/grammar/banmal.webp",
+            "alt": "Printed page 221 explanation of non-honorific speech in Korean and English, with a table of endings for four sentence types, five examples, a note on nouns, and a tip on 응 and 아니.",
+            "width": 1321,
+            "height": 797
+          },
+          "paragraphs": [
+            {
+              "korean": "반말은 비격식적 상황에서 아랫사람이나 친근한 관계의 사람에게 높이려는 의도가 없이 쓰는 말로, 일반적으로 종결어미에 의해 구별된다. ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라)’ 등이 반말 종결어미이다.",
+              "sourceEnglish": "non-honorific speech (banmal) is used in informal situations, usually between close acquaintances or when addressing someone younger or of lower status without the intention of elevating them. It is generally distinguished by sentence endings, such as ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라).’",
+              "learnerTamil": "சாதாரணப் பேச்சு (பன்மல்) என்பது முறைசாராத சூழலில், இளையவர்களிடமோ நெருங்கியவர்களிடமோ, உயர்த்திப் பேசும் எண்ணம் இல்லாமல் பயன்படுத்தும் பேச்சு. பொதுவாக இதை வாக்கியத்தின் கடைசி விகுதியால் அடையாளம் காணலாம். ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라)’ போன்றவை அந்த விகுதிகள்."
+            },
+            {
+              "korean": "평서문: -아/어\n의문문: -아/어, -느냐/(으)냐, -니/(으)니\n청유문: -아/어, -자\n명령문: -아/어(라)",
+              "learnerEnglish": "Statement: -아/어\nQuestion: -아/어, -느냐/(으)냐, -니/(으)니\nSuggestion: -아/어, -자\nCommand: -아/어(라)",
+              "learnerTamil": "தகவல் சொல்லும் வாக்கியம்: -아/어\nகேள்வி: -아/어, -느냐/(으)냐, -니/(으)니\nசேர்ந்து செய்ய அழைத்தல்: -아/어, -자\nகட்டளை: -아/어(라)"
+            },
+            {
+              "korean": "※ 명사와 함께 사용될 때는 ‘(이)야’의 형태가 된다.",
+              "sourceEnglish": "When used with a noun, formal ‘이에요/예요’ takes the form ‘(이)야’.",
+              "learnerTamil": "※ பெயர்ச்சொல்லுடன் வரும்போது, ‘이에요/예요’ என்பது ‘(이)야’ என்ற வடிவமாக மாறும்."
+            },
+            {
+              "korean": "Tip: 응, 아니\n격식체에서 사용하는 ‘예/아니요’에 대응한다. 상대방이 묻는 말에 긍정적으로 대답할 때는 ‘응’, 부정적으로 대답할 때는 ‘아니’를 사용한다.",
+              "sourceEnglish": "‘응/아니’ correspond to the formal expressions ‘예/아니요’. When responding affirmatively, use ‘응’, and when responding negatively, use ‘아니’.",
+              "learnerTamil": "குறிப்பு: ‘응/아니’ என்பவை மரியாதைப் பேச்சில் வரும் ‘예/아니요’ என்பவற்றுக்கு இணையானவை. கேட்டதற்கு ஆம் என்று பதில் சொல்ல ‘응’, இல்லை என்று சொல்ல ‘아니’ பயன்படுத்துகிறார்கள்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "시트를 새것으로 교체해.",
+              "learnerEnglish": "Change the sheet to a new one.",
+              "learnerTamil": "படுக்கை விரிப்பைப் புதியதாக மாற்று."
+            },
+            {
+              "korean": "매일 자전거를 타고 회사에 가니?",
+              "learnerEnglish": "Do you go to work by bicycle every day?",
+              "learnerTamil": "தினமும் சைக்கிளில் நிறுவனத்திற்குப் போகிறாயா?"
+            },
+            {
+              "korean": "명절에는 우리집에 모여서 같이 음식을 만들자.",
+              "learnerEnglish": "Let's get together at our house on the holiday and make food together.",
+              "learnerTamil": "பண்டிகை நாளில் எங்கள் வீட்டில் கூடிச் சேர்ந்து உணவு செய்யலாம்."
+            },
+            {
+              "korean": "여기는 비품실이야.",
+              "learnerEnglish": "Noun example: This is the supply room.",
+              "learnerTamil": "பெயர்ச்சொல் எடுத்துக்காட்டு: இது பொருட்கள் சேமிப்பு அறை."
+            },
+            {
+              "korean": "이건 대걸레야.",
+              "learnerEnglish": "Noun example: This is a mop.",
+              "learnerTamil": "பெயர்ச்சொல் எடுத்துக்காட்டு: இது தரை துடைப்பான்."
+            },
+            {
+              "korean": "가: 내일은 늦지 마.\n나: 응, 일찍 올게.",
+              "learnerEnglish": "Tip example: A: Don't be late tomorrow.\nB: Okay, I'll come early.",
+              "learnerTamil": "குறிப்பின் எடுத்துக்காட்டு: அ: நாளைக்குத் தாமதமாக வராதே.\nஆ: சரி, சீக்கிரம் வருகிறேன்."
+            },
+            {
+              "korean": "가: 전원을 켰어?\n나: 아니, 안 켰어.",
+              "learnerEnglish": "Tip example: A: Did you turn on the power?\nB: No, I didn't.",
+              "learnerTamil": "குறிப்பின் எடுத்துக்காட்டு: அ: மின்சாரத்தை இயக்கினாயா?\nஆ: இல்லை, இயக்கவில்லை."
+            }
+          ]
+        },
+        {
+          "id": "banmal-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 바꾸세요.",
+            "sourceEnglish": "Change the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/banmal-sentences.webp",
+            "alt": "Printed page 221 one completed example and four polite sentences, each followed by a blank answer line.",
+            "width": 1321,
+            "height": 450
+          },
+          "examples": [
+            {
+              "korean": "자야 씨는 객실에서 청소해요. ➡ 자야는 객실에서 청소해.",
+              "learnerEnglish": "Jaya is cleaning in the guest room. (polite) ➡ Jaya is cleaning in the guest room. (non-honorific)",
+              "learnerTamil": "ஜயா விருந்தினர் அறையில் சுத்தம் செய்கிறார். ➡ ஜயா விருந்தினர் அறையில் சுத்தம் செய்கிறாள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "banmal-sentence-changes",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 바꾸세요.",
+                "sourceEnglish": "Change the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "banmal-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 슬리퍼와 목욕 가운은 어디에 둡니까?\n➡ ____________________?",
+                    "learnerEnglish": "(1) Where do you put the slippers and bathrobes?\n➡ ____________________?",
+                    "learnerTamil": "(1) ஸ்லிப்பர்களையும் குளியல் அங்கிகளையும் எங்கே வைக்கிறீர்கள்?\n➡ ____________________?"
+                  }
+                },
+                {
+                  "id": "banmal-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 청소하기 전에 객실 스위치를 전부 켜세요.\n➡ ____________________.",
+                    "learnerEnglish": "(2) Turn on all the switches in the guest room before cleaning.\n➡ ____________________.",
+                    "learnerTamil": "(2) சுத்தம் செய்யும் முன் விருந்தினர் அறையின் சுவிட்சுகள் அனைத்தையும் இயக்குங்கள்.\n➡ ____________________."
+                  }
+                },
+                {
+                  "id": "banmal-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 침대 밑을 청소해야 하니까 침대를 같이 듭시다.\n➡ ____________________.",
+                    "learnerEnglish": "(3) We have to clean under the bed, so let's lift the bed together.\n➡ ____________________.",
+                    "learnerTamil": "(3) கட்டிலுக்கு அடியில் சுத்தம் செய்ய வேண்டும் என்பதால், கட்டிலைச் சேர்ந்து தூக்குவோம்.\n➡ ____________________."
+                  }
+                },
+                {
+                  "id": "banmal-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 청소도구함에 대걸레와 세제를 넣었어요.\n➡ ____________________.",
+                    "learnerEnglish": "(4) I put the mop and detergent in the cleaning tool box.\n➡ ____________________.",
+                    "learnerTamil": "(4) சுத்தம் செய்யும் கருவிகள் வைக்கும் அலமாரியில் தரை துடைப்பானையும் சுத்தம் செய்யும் திரவத்தையும் வைத்தேன்.\n➡ ____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other four answer lines remain blank."
+            }
+          ]
+        },
+        {
+          "id": "banmal-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 말해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 221,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/banmal-speaking.webp",
+            "alt": "Printed page 221 one completed example and four drawings of hotel workers (at a window, beside an open mini bar, with a vacuum cleaner, and at a bed), each beside a polite sentence.",
+            "width": 1321,
+            "height": 622
+          },
+          "examples": [
+            {
+              "korean": "청소가 끝나면 커튼을 치세요. ➡ 청소가 끝나면 커튼을 쳐.",
+              "learnerEnglish": "Please draw the curtains when the cleaning is finished. (polite) ➡ Draw the curtains when the cleaning is finished. (non-honorific)",
+              "learnerTamil": "சுத்தம் செய்து முடித்ததும் திரைச்சீலையை மூடுங்கள். ➡ சுத்தம் செய்து முடித்ததும் திரைச்சீலையை மூடு."
+            }
+          ],
+          "activities": [
+            {
+              "id": "banmal-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 말해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 미니바에 생수를 몇 병 넣습니까?",
+                  "learnerEnglish": "(1) How many bottles of water do you put in the mini bar?",
+                  "learnerTamil": "(1) மினிபாரில் எத்தனை பாட்டில் குடிநீர் வைக்கிறீர்கள்?"
+                },
+                {
+                  "korean": "(2) 바닥에 먼지가 많으니까 청소기부터 돌리세요.",
+                  "learnerEnglish": "(2) There is a lot of dust on the floor, so run the vacuum cleaner first.",
+                  "learnerTamil": "(2) தரையில் தூசி அதிகமாக இருப்பதால் முதலில் தூசி உறிஞ்சியை இயக்குங்கள்."
+                },
+                {
+                  "korean": "(3) 시트 교체하기가 힘드니까 같이 해요.",
+                  "learnerEnglish": "(3) Changing the sheets is hard, so let's do it together.",
+                  "learnerTamil": "(3) படுக்கை விரிப்பை மாற்றுவது கடினமாக இருப்பதால் சேர்ந்து செய்வோம்."
+                }
+              ],
+              "note": "Only the printed example is complete; the other three sentences remain speaking cues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 222,
+      "title": {
+        "korean": "대화 2",
+        "sourceEnglish": "CONVERSATION 2",
+        "learnerEnglish": "Handling a guest's belongings",
+        "learnerTamil": "உரையாடல் 2 · விருந்தினரின் பொருட்களைக் கையாளுதல்"
+      },
+      "image": "/images/chapter-51/source-pages/page-222.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "guest-belongings-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 222,
+            "verification": "verified",
+            "note": "Printed audio track 280; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/conversation/guest-belongings-dialogue.webp",
+            "alt": "Printed page 222 conversation between a senior coworker and Jaya about a guest's belongings, with a photo of two hotel workers, one of them wiping a table.",
+            "width": 1330,
+            "height": 975
+          },
+          "audio": {
+            "track": 280,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "선배",
+              "speakerEnglish": "Senior coworker",
+              "lines": [
+                {
+                  "korean": "자야, 지금 손님 물건을 옮기고 있어?",
+                  "sourceEnglish": "Jaya, are you moving the guest's belongings?",
+                  "learnerTamil": "ஜயா, இப்போது விருந்தினரின் பொருட்களை நகர்த்துகிறாயா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 테이블 위가 더러워서 청소하려고요. 청소하는 동안 잠시 옮겨 놓으면 안 될까요?",
+                  "sourceEnglish": "Yes, I was going to clean the table because it's dirty. Can't I just move them temporarily while I clean?",
+                  "learnerTamil": "ஆம், மேசையின் மேல்பகுதி அழுக்காக இருப்பதால் சுத்தம் செய்யப் போகிறேன். சுத்தம் செய்யும்போது சிறிது நேரம் நகர்த்தி வைக்கக் கூடாதா?"
+                }
+              ]
+            },
+            {
+              "speaker": "선배",
+              "speakerEnglish": "Senior coworker",
+              "lines": [
+                {
+                  "korean": "손님들 물건은 함부로 만지거나 옮기면 안 돼. 손님들이 방에 들어왔을 때 물건이 제자리에 없으면 오해하실 수 있거든.",
+                  "sourceEnglish": "You must never move or touch a guest's belongings without permission. If guests find their belongings out of place when they return, there might be a misunderstanding.",
+                  "learnerTamil": "விருந்தினர்களின் பொருட்களை அனுமதியின்றித் தொடவோ நகர்த்தவோ கூடாது. விருந்தினர்கள் அறைக்குள் வரும்போது பொருட்கள் உரிய இடத்தில் இல்லையென்றால் தவறாகப் புரிந்துகொள்ளலாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 알겠습니다. 그럼 테이블 위는 어떻게 청소할까요?",
+                  "sourceEnglish": "I understand. Then how should I clean the table top?",
+                  "learnerTamil": "சரி, புரிந்தது. அப்படியானால் மேசையின் மேல்பகுதியை எப்படிச் சுத்தம் செய்யட்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "선배",
+              "speakerEnglish": "Senior coworker",
+              "lines": [
+                {
+                  "korean": "테이블 위에 있는 휴지를 버리고 바닥은 손걸레로 깨끗이 닦으면 돼. 안내 책자하고 잡지는 제자리에 놓고.",
+                  "sourceEnglish": "Throw away the tissues on the table, and wipe the surface clean with a cloth. Make sure the guidebook and magazines are placed where they belong.",
+                  "learnerTamil": "மேசையின் மேல் இருக்கும் டிஷ்யூக்களை எறிந்துவிட்டு, மேற்பரப்பைக் கைத்துணியால் சுத்தமாகத் துடைத்தால் போதும். வழிகாட்டிப் புத்தகத்தையும் இதழ்களையும் உரிய இடத்தில் வை."
+                }
+              ]
+            },
+            {
+              "speaker": "자야",
+              "speakerEnglish": "Jaya",
+              "lines": [
+                {
+                  "korean": "네, 그렇게 할게요. 다음부터는 조심하겠습니다.",
+                  "sourceEnglish": "Alright, I'll do that. I'll be more careful from now on.",
+                  "learnerTamil": "சரி, அப்படியே செய்கிறேன். இனிமேல் கவனமாக இருப்பேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guest-belongings-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 222,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/guest-belongings-answer-me.webp",
+            "alt": "Printed page 222 two unanswered comprehension questions about Jaya's mistake and cleaning the guest room table.",
+            "width": 1321,
+            "height": 226
+          },
+          "activities": [
+            {
+              "id": "guest-belongings-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "guest-belongings-question-1",
+                  "prompt": {
+                    "korean": "자야 씨는 청소하면서 무슨 실수를 했어요?",
+                    "sourceEnglish": "What mistake did Jaya make while cleaning?",
+                    "learnerTamil": "ஜயா சுத்தம் செய்யும்போது என்ன தவறு செய்தார்?"
+                  }
+                },
+                {
+                  "id": "guest-belongings-question-2",
+                  "prompt": {
+                    "korean": "객실 테이블 위는 어떻게 청소해야 돼요?",
+                    "sourceEnglish": "How should the guest room table be cleaned?",
+                    "learnerTamil": "விருந்தினர் அறை மேசையின் மேல்பகுதியை எப்படிச் சுத்தம் செய்ய வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "room-check-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 222,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/room-check-speaking.webp",
+            "alt": "Printed page 222 completed sample dialogue and two speaking cue sets, beside a drawing of a lit lamp and a hand pressing a wall switch.",
+            "width": 1321,
+            "height": 442
+          },
+          "examples": [
+            {
+              "korean": "가: 객실 점검 시간까지 이제 5분 남았어. 다 마무리되었지?\n나: 응. 그런데 쓰레기통을 비워야 돼.\n가: 그건 내가 할게. 빨리 전등을 끄고 객실 문을 닫자.\n나: 알았어. 고마워.",
+              "learnerEnglish": "A: There are five minutes left until the room inspection. Is everything finished?\nB: Yes. But we have to empty the trash can.\nA: I'll do that. Let's hurry and turn off the light and close the guest room door.\nB: Okay. Thanks.",
+              "learnerTamil": "அ: அறையை ஆய்வு செய்யும் நேரத்திற்கு இன்னும் ஐந்து நிமிடம்தான் இருக்கிறது. எல்லாம் முடிந்ததுதானே?\nஆ: ஆமாம். ஆனால் குப்பைத் தொட்டியைக் காலி செய்ய வேண்டும்.\nஅ: அதை நான் செய்கிறேன். சீக்கிரம் மின்விளக்கை அணைத்துவிட்டு அறைக் கதவை மூடுவோம்.\nஆ: சரி. நன்றி."
+            }
+          ],
+          "activities": [
+            {
+              "id": "room-check-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "쓰레기통을 비우다, 전등을 끄고 객실 문을 닫다",
+                  "learnerEnglish": "empty the trash can, turn off the light and close the guest room door",
+                  "learnerTamil": "குப்பைத் தொட்டியைக் காலி செய்தல், மின்விளக்கை அணைத்துவிட்டு அறைக் கதவை மூடுதல்"
+                },
+                {
+                  "korean": "욕실에 소모품을 가져다 놓다, 커튼을 치고 나가다",
+                  "learnerEnglish": "take the consumables to the bathroom and put them there, draw the curtains and leave",
+                  "learnerTamil": "குளியலறையில் பயன்படுத்தித் தீரும் பொருட்களைக் கொண்டு போய் வைத்தல், திரைச்சீலையை மூடிவிட்டு வெளியே போதல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-i-will-be-more-careful-next-time",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "다음부터 주의하겠습니다.",
+            "sourceEnglish": "I’ll be more careful next time.",
+            "learnerTamil": "இனிமேல் கவனமாக இருப்பேன்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 222,
+            "verification": "verified",
+            "note": "Printed audio track 281; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/useful-expression/i-will-be-more-careful-next-time.webp",
+            "alt": "Printed page 222 useful expression 다음부터 주의하겠습니다., meaning ‘I’ll be more careful next time.’, with a short exchange about turning off a machine.",
+            "width": 1321,
+            "height": 337
+          },
+          "audio": {
+            "track": 281,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 기계를 사용한 다음에는 전원을 꺼야 돼요.",
+              "sourceEnglish": "You need to turn off the power after using the machine.",
+              "learnerTamil": "அ: இயந்திரத்தைப் பயன்படுத்திய பிறகு மின்சாரத்தை அணைக்க வேண்டும்."
+            },
+            {
+              "korean": "나: 네, 다음부터 주의하겠습니다.",
+              "sourceEnglish": "Ok, I’ll be more careful next time.",
+              "learnerTamil": "ஆ: சரி, இனிமேல் கவனமாக இருப்பேன்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 223,
+      "title": {
+        "korean": "문화와 정보 · 한국의 관광지",
+        "sourceEnglish": "CULTURE & INFORMATION · Korea’s Tourist Attractions",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · கொரியாவின் சுற்றுலா இடங்கள்"
+      },
+      "image": "/images/chapter-51/source-pages/page-223.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korea-tourist-attractions-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 관광지",
+            "sourceEnglish": "Korea’s Tourist Attractions",
+            "learnerTamil": "கொரியாவின் சுற்றுலா இடங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 223,
+            "verification": "verified",
+            "note": "The third English paragraph is printed with ‘is another a great mountain’; it is kept. The map labels provinces and cities in Korean only."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/culture/korea-tourist-attractions.webp",
+            "alt": "Printed page 223 article on Korea's tourist attractions in Korean and English, with a map of Korea that marks provinces, major cities, Andong, Jeonju, Gyeongju, and Jeju Island.",
+            "width": 1321,
+            "height": 1720
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 풍부한 문화유산과 다양한 관광 명소를 지닌 매력적인 나라입니다. 역사적인 유적지, 아름다운 자연 경관, 맛있는 음식을 즐길 수 있어 많은 외국인 관광객들이 한국을 찾고 있습니다. 코로나19가 유행하기 이전인 2019년에는 1,750만 명이 넘는 외국인 관광객이 한국을 찾았습니다.",
+              "sourceEnglish": "Korea is a beautiful country with a rich cultural heritage and a variety of tourist destinations. Visitors can enjoy historical sites, beautiful natural scenery, and delicious food, making Korea a popular destination for many foreign tourists. In 2019 more than 17.5 million foreign tourists visited Korea before the COVID-19 pandemic.",
+              "learnerTamil": "கொரியா வளமான பண்பாட்டுப் பாரம்பரியமும் பல்வேறு சுற்றுலா இடங்களும் கொண்ட கவர்ச்சியான நாடு. வரலாற்றுச் சின்னங்கள், அழகான இயற்கைக் காட்சிகள், சுவையான உணவு ஆகியவற்றை அனுபவிக்க முடிவதால், பல வெளிநாட்டுச் சுற்றுலாப் பயணிகள் கொரியாவுக்கு வருகிறார்கள். கோவிட்-19 பரவுவதற்கு முந்தைய 2019-ஆம் ஆண்டில், 1 கோடியே 75 இலட்சத்துக்கும் மேற்பட்ட வெளிநாட்டுச் சுற்றுலாப் பயணிகள் கொரியாவுக்கு வந்தார்கள்."
+            },
+            {
+              "korean": "한국의 역사와 전통문화를 즐길 수 있는 도시로는 경주, 안동, 전주가 있습니다. 경주는 신라의 역사와 문화를 한눈에 볼 수 있을 만큼 다양한 유산이 산재해 있는 곳입니다. 불국사와 석굴암은 한국의 불교문화를 대표하는 사찰입니다. 안동은 한국의 전통적인 건축물과 유교문화를 체험할 수 있는 하회마을, 도산서원 등이 있는 곳입니다. 전주는 한국의 전통 가옥인 한옥이 모여 있는 한옥마을이 있어 한국의 전통 문화와 역사를 체험할 수 있습니다.",
+              "sourceEnglish": "Cities where visitors can enjoy Korea’s history and traditional culture include Gyeongju, Andong, and Jeonju. Gyeongju is filled with various heritage sites that showcase the history and culture of the Silla Dynasty. The Bulguksa Temple and Seokguram Grotto are iconic examples of Korean Buddhist culture. Andong offers experiences of traditional Korean architecture and Confucian culture, with sites like Hahoe Village and Dosan Seowon. And Jeonju has its Hanok Village, a collection of traditional Korean houses where visitors can experience Korea's traditional culture and history.",
+              "learnerTamil": "கொரியாவின் வரலாற்றையும் பாரம்பரியப் பண்பாட்டையும் அனுபவிக்கக்கூடிய நகரங்களாகக் க்யோங்ஜு, ஆன்டோங், ஜொன்ஜு ஆகியவை உள்ளன. க்யோங்ஜுவில் சில்லா அரசின் வரலாற்றையும் பண்பாட்டையும் ஒரே பார்வையில் காணும் அளவுக்குப் பல்வேறு பாரம்பரியச் சின்னங்கள் பரவியுள்ளன. புல்குக்சா, சொக்குராம் ஆகியவை கொரியாவின் பௌத்தப் பண்பாட்டைப் பிரதிநிதித்துவப்படுத்தும் கோயில்கள். ஆன்டோங்கில் கொரியாவின் பாரம்பரியக் கட்டிடங்களையும் கன்பூசியப் பண்பாட்டையும் அனுபவிக்கக்கூடிய ஹாஹோ கிராமம், தோசான் சோவொன் போன்றவை உள்ளன. ஜொன்ஜுவில் கொரியாவின் பாரம்பரிய வீடுகளான ஹனோக்குகள் கூடியிருக்கும் ஹனோக் கிராமம் இருப்பதால், கொரியாவின் பாரம்பரியப் பண்பாட்டையும் வரலாற்றையும் அனுபவிக்கலாம்."
+            },
+            {
+              "korean": "아름다운 자연 경관을 즐기기에 좋은 곳으로는 제주도와 설악산이 있습니다. 제주도는 한국에서 가장 큰 섬으로 멋진 해변과 한국에서 가장 높은 한라산의 위엄이 한데 어우러져 독특한 아름다움을 선사합니다. 설악산은 계절에 따라 다양한 모습을 보여 주는 웅장한 산으로 다양한 등산로가 있어 등산객들에게 인기가 있습니다.",
+              "sourceEnglish": "Jejudo Island and Seoraksan Mountain are great places to enjoy beautiful natural scenery. Jeju Island, the largest island in Korea, offers unique beauty with its stunning beaches and the majestic Hallasan, the highest mountain in Korea. Seoraksan Mountain is another a great mountain that displays diverse scenery that changes each season. It is popular among hikers for its various trails.",
+              "learnerTamil": "அழகான இயற்கைக் காட்சிகளை அனுபவிக்க ஏற்ற இடங்களாக ஜெஜு தீவும் சொராக்சான் மலையும் உள்ளன. ஜெஜு கொரியாவின் மிகப் பெரிய தீவு; அழகிய கடற்கரைகளும் கொரியாவின் மிக உயரமான ஹல்லாசான் மலையின் கம்பீரமும் ஒன்றாக இணைந்து தனித்துவமான அழகைத் தருகின்றன. சொராக்சான் பருவத்துக்கேற்ப வெவ்வேறு தோற்றத்தைக் காட்டும் கம்பீரமான மலை; பல்வேறு மலையேற்றப் பாதைகள் இருப்பதால் மலையேறுபவர்களிடையே பிரபலமாக உள்ளது."
+            },
+            {
+              "korean": "서울, 부산, 대구 등의 대도시에서는 쇼핑, 음식, 한류 문화를 즐길 수 있습니다. 특히 한국의 수도인 서울은 과거와 현대가 공존하는 곳으로, 경복궁, 명동, 남산타워 등이 유명합니다. 바다에 인접한 부산은 맛집 여행으로 인기가 많고, 근대사의 흔적이 남아 있는 대구는 골목을 따라 걷는 근대골목투어가 관광객들로부터 사랑을 받습니다.",
+              "sourceEnglish": "In major cities like Seoul, Busan, and Daegu, visitors can enjoy shopping, food, and Korean Wave culture (Hallyu). Seoul, the capital of Korea, is a place where the past and present coexist, with famous sites such as Gyeongbokgung Palace, Myeongdong, and Namsan Tower. Located by the sea, Busan is popular for food tours, while Daegu, with its remnants of modern history, is loved for its Daegu Alleyway History Tour, where tourists can stroll through historic neighborhoods.",
+              "learnerTamil": "சியோல், பூசான், டேகு போன்ற பெரிய நகரங்களில் பொருட்கள் வாங்குதல், உணவு, கொரிய அலைப் பண்பாடு (ஹல்யு) ஆகியவற்றை அனுபவிக்கலாம். குறிப்பாக, கொரியாவின் தலைநகரான சியோலில் பழமையும் நவீனமும் இணைந்திருக்கின்றன; க்யோங்போகுங் அரண்மனை, மியோங்டோங், நம்சான் கோபுரம் போன்றவை அங்கே புகழ்பெற்றவை. கடலை ஒட்டிய பூசான் உணவுச் சுற்றுலாவுக்குப் பிரபலமானது. நவீன கால வரலாற்றின் சுவடுகள் எஞ்சியுள்ள டேகுவில், சந்துகளின் வழியே நடந்து செல்லும் நவீன வரலாற்றுச் சந்துச் சுற்றுலாவைச் சுற்றுலாப் பயணிகள் விரும்புகிறார்கள்."
+            }
+          ]
+        },
+        {
+          "id": "accommodation-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 223,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/practice/self-assessment.webp",
+            "alt": "Printed page 223 three self-assessment statements with all checkboxes blank.",
+            "width": 1321,
+            "height": 328
+          },
+          "selfAssessmentIds": [
+            "room-cleaning-conversations",
+            "room-cleaning-problems",
+            "non-honorific-speech-with-coworkers"
+          ],
+          "paragraphs": [
+            {
+              "korean": "객실 정비 업무와 관련한 대화를 할 수 있다.",
+              "sourceEnglish": "I can engage in conversations related to room cleaning tasks.",
+              "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்யும் வேலை தொடர்பாக என்னால் உரையாட முடியும்."
+            },
+            {
+              "korean": "객실 정비 중 발생한 문제점에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about problems encountered during room cleaning.",
+              "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்யும்போது ஏற்பட்ட பிரச்சினைகளைப் பற்றி என்னால் கேட்டுப் பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "일하는 동료들과 반말을 사용할 수 있다.",
+              "sourceEnglish": "I can use non-honorific speech with coworkers.",
+              "learnerTamil": "சக ஊழியர்களுடன் என்னால் சாதாரணப் பேச்சைப் பயன்படுத்த முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 224,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-51/source-pages/page-224.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 224,
+            "verification": "verified",
+            "note": "The passage in question 5 prints 근대골목 투어 with a space, while its option ② prints 근대골목투어 without one; both are kept."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/reading/eps-topik-reading.webp",
+            "alt": "Printed page 224 EPS-TOPIK reading section with five questions about guest room cleaning and Korea's big cities, and no marked answers.",
+            "width": 1321,
+            "height": 2077
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following statement.",
+              "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "[2~3] 빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "[2–3] Choose the most suitable word for each blank.",
+              "learnerTamil": "[2–3] ஒவ்வொரு வெற்றிடத்திற்கும் மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음은 무엇에 대한 설명입니까?",
+              "learnerEnglish": "What does the following describe?",
+              "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following statement.",
+                    "learnerTamil": "பின்வரும் கூற்றுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A person pointing a small device at a wall panel that shows 24.",
+                        "learnerTamil": "① ஒருவர் சிறிய சாதனம் ஒன்றை, 24 என்று காட்டும் சுவர்ப் பலகையை நோக்கிப் பிடித்திருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A finger pressing a dark wall switch beside a lit lamp.",
+                        "learnerTamil": "② எரியும் விளக்கின் அருகே, சுவரில் உள்ள கருமையான சுவிட்சை ஒரு விரல் அழுத்துகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A person leaning over a bed with blue marks on the white cloth.",
+                        "learnerTamil": "③ ஒருவர் நீல நிற அடையாளங்கள் உள்ள வெள்ளைத் துணி விரித்த படுக்கையின் மேல் குனிந்திருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A person with a loaded cart holding a card at door 401.",
+                        "learnerTamil": "④ பொருட்கள் ஏற்றிய தள்ளுவண்டியுடன் ஒருவர் 401-ஆம் எண் கதவின் அருகே அட்டையைப் பிடித்திருக்கிறார்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "시트를 교체하고 있습니다.",
+                      "learnerEnglish": "She is changing the sheets.",
+                      "learnerTamil": "படுக்கை விரிப்பை மாற்றிக்கொண்டிருக்கிறார்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 냄새",
+                        "learnerEnglish": "① smell",
+                        "learnerTamil": "① வாசனை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 얼룩",
+                        "learnerEnglish": "② stain",
+                        "learnerTamil": "② கறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 물건",
+                        "learnerEnglish": "③ object",
+                        "learnerTamil": "③ பொருள்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 칫솔",
+                        "learnerEnglish": "④ toothbrush",
+                        "learnerTamil": "④ பல் துலக்கி"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "욕조나 세면대에 있는 ____________________이/가 지워지지 않을 때는 세제를 뿌립니다. 그리고 조금 후에 마른걸레로 닦으면 깨끗하게 지울 수 있습니다.",
+                      "learnerEnglish": "When ____________________ on the bathtub or washbasin does not come off, spray detergent on it. Then, if you wipe it with a dry cloth a little later, you can remove it cleanly.",
+                      "learnerTamil": "குளியல் தொட்டியிலோ கை கழுவும் தொட்டியிலோ உள்ள ____________________ போகாதபோது, சுத்தம் செய்யும் திரவத்தைத் தெளிக்கவும். சிறிது நேரத்திற்குப் பிறகு உலர்ந்த துணியால் துடைத்தால் சுத்தமாக நீக்கலாம்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 세워야 합니다",
+                        "learnerEnglish": "① must stop (or: stand up)",
+                        "learnerTamil": "① நிறுத்த வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 눌러야 합니다",
+                        "learnerEnglish": "② must press",
+                        "learnerTamil": "② அழுத்த வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 요청해야 합니다",
+                        "learnerEnglish": "③ must request",
+                        "learnerTamil": "③ கோர வேண்டும்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 확인해야 합니다",
+                        "learnerEnglish": "④ must check",
+                        "learnerTamil": "④ சரிபார்க்க வேண்டும்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "청소를 하기 전에 먼저 객실에 손님이 있는지 확인해야 합니다. 객실 문이 닫혀 있거나 DND 카드가 없으면 먼저 벨을 ____________________.",
+                      "learnerEnglish": "Before cleaning, you must first check whether there is a guest in the room. If the door is closed or there is no do not disturb card, first you ____________________ the bell.",
+                      "learnerTamil": "சுத்தம் செய்யும் முன், அறையில் விருந்தினர் இருக்கிறாரா என்று முதலில் சரிபார்க்க வேண்டும். அறைக் கதவு மூடியிருந்தாலோ ‘தொந்தரவு செய்ய வேண்டாம்’ அட்டை இல்லாவிட்டாலோ, முதலில் அழைப்பு மணியை ____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What does the following describe?",
+                    "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 수레",
+                        "learnerEnglish": "① handcart",
+                        "learnerTamil": "① தள்ளுவண்டி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 경운기",
+                        "learnerEnglish": "② rotary tiller",
+                        "learnerTamil": "② கை உழவு இயந்திரம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 컨베이어 벨트",
+                        "learnerEnglish": "③ conveyor belt",
+                        "learnerTamil": "③ கன்வேயர் பட்டை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 하우스키핑 카트",
+                        "learnerEnglish": "④ housekeeping cart",
+                        "learnerTamil": "④ ஹவுஸ்கீப்பிங் தள்ளுவண்டி"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "객실 청소에 필요한 청소용품과 리넨류 등을 싣고 이동할 수 있는 작업 도구입니다.",
+                      "learnerEnglish": "It is a work tool that can carry and move the cleaning supplies, linens, and other things needed for cleaning guest rooms.",
+                      "learnerTamil": "விருந்தினர் அறையைச் சுத்தம் செய்யத் தேவையான பொருட்கள், துணி வகைகள் போன்றவற்றை ஏற்றிக்கொண்டு நகர்த்தக்கூடிய வேலைக் கருவி இது."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 한국의 대도시는 보통 분위기가 비슷합니다.",
+                        "learnerEnglish": "① Korea's big cities usually have a similar atmosphere.",
+                        "learnerTamil": "① கொரியாவின் பெரிய நகரங்களின் சூழல் பொதுவாக ஒரே மாதிரி இருக்கும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 서울에서는 근대골목투어를 즐길 수 있습니다.",
+                        "learnerEnglish": "② In Seoul, you can enjoy the modern history alley tour.",
+                        "learnerTamil": "② சியோலில் நவீன வரலாற்றுச் சந்துச் சுற்றுலாவை அனுபவிக்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 부산은 바다가 아름다워 여행객이 좋아합니다.",
+                        "learnerEnglish": "③ Travelers like Busan because its sea is beautiful.",
+                        "learnerTamil": "③ பூசானின் கடல் அழகாக இருப்பதால் பயணிகளுக்குப் பிடிக்கும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 맛집 여행을 하고 싶을 때는 대구에 가면 됩니다.",
+                        "learnerEnglish": "④ When you want to go on a food tour, you can go to Daegu.",
+                        "learnerTamil": "④ உணவுச் சுற்றுலா செல்ல விரும்பினால் டேகுவுக்குப் போகலாம்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국의 대도시는 도시마다 다른 특색을 지니고 있습니다. 서울은 한국의 과거와 현대가 공존하는 곳이며 밤늦게까지 쇼핑을 즐길 수 있어 여행객이 가장 많이 찾는 도시입니다. 부산은 바다가 아름답고 맛집들이 많아 인기가 많습니다. 그리고 근대사의 흔적이 남아 있는 대구는 골목길을 따라 걷는 근대골목 투어가 관광객들의 발길을 끌고 있습니다.",
+                      "learnerEnglish": "Each of Korea's big cities has its own character. Seoul is a place where Korea's past and present coexist, and because you can enjoy shopping until late at night, it is the city that travelers visit most. Busan is popular because its sea is beautiful and it has many good restaurants. And in Daegu, where traces of modern history remain, the modern history alley tour, a walk along the alleys, is attracting tourists.",
+                      "learnerTamil": "கொரியாவின் பெரிய நகரங்கள் ஒவ்வொன்றும் வெவ்வேறு சிறப்பைக் கொண்டுள்ளன. சியோல் கொரியாவின் பழமையும் நவீனமும் இணைந்திருக்கும் இடம்; இரவு வெகுநேரம் வரை பொருட்கள் வாங்கி மகிழ முடிவதால், பயணிகள் அதிகமாகச் செல்லும் நகரம் அது. பூசான் அழகான கடலும் நல்ல உணவகங்கள் பலவும் இருப்பதால் பிரபலமாக உள்ளது. நவீன கால வரலாற்றின் சுவடுகள் எஞ்சியுள்ள டேகுவில், சந்துகளின் வழியே நடந்து செல்லும் நவீன வரலாற்றுச் சந்துச் சுற்றுலா பயணிகளை ஈர்க்கிறது."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Question 1's picture choices are described for accessibility; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 225,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-51/source-pages/page-225.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 225,
+            "verification": "verified",
+            "note": "Printed audio track 282; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/listening/eps-topik-listening.webp",
+            "alt": "Printed page 225 EPS-TOPIK listening section with four picture choices, four multiple-choice groups, and no marked answers.",
+            "width": 1321,
+            "height": 1337
+          },
+          "audio": {
+            "track": 282,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen and choose the answer that fits the question.",
+              "learnerTamil": "கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+              "learnerEnglish": "What are the two people talking about?",
+              "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which of the following matches what you heard?",
+              "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① Two plastic water bottles.",
+                        "learnerTamil": "① இரண்டு பிளாஸ்டிக் தண்ணீர்ப் பாட்டில்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② Three plastic water bottles.",
+                        "learnerTamil": "② மூன்று பிளாஸ்டிக் தண்ணீர்ப் பாட்டில்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ Two folded white towels.",
+                        "learnerTamil": "③ மடித்த இரண்டு வெள்ளைத் துண்டுகள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ Three folded white towels.",
+                        "learnerTamil": "④ மடித்த மூன்று வெள்ளைத் துண்டுகள்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 네, 뺐어요.",
+                        "learnerEnglish": "① Yes, I unplugged it.",
+                        "learnerTamil": "① ஆம், பிடுங்கினேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 네, 꽂았어요.",
+                        "learnerEnglish": "② Yes, I plugged it in.",
+                        "learnerTamil": "② ஆம், செருகினேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 없어요.",
+                        "learnerEnglish": "③ No, there isn't one.",
+                        "learnerTamil": "③ இல்லை, அது இல்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 길었어요.",
+                        "learnerEnglish": "④ No, it was long.",
+                        "learnerTamil": "④ இல்லை, அது நீளமாக இருந்தது."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 청소 도구",
+                        "learnerEnglish": "① cleaning tools",
+                        "learnerTamil": "① சுத்தம் செய்யும் கருவிகள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 청소 시간",
+                        "learnerEnglish": "② cleaning time",
+                        "learnerTamil": "② சுத்தம் செய்யும் நேரம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 청소 태도",
+                        "learnerEnglish": "③ cleaning attitude",
+                        "learnerTamil": "③ சுத்தம் செய்யும் மனப்பான்மை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 청소 순서",
+                        "learnerEnglish": "④ cleaning order",
+                        "learnerTamil": "④ சுத்தம் செய்யும் வரிசை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 제가 도와줄게요.",
+                        "learnerEnglish": "① I'll help you.",
+                        "learnerTamil": "① நான் உதவுகிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 앞으로는 조심할게요.",
+                        "learnerEnglish": "② I'll be careful from now on.",
+                        "learnerTamil": "② இனிமேல் கவனமாக இருப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 쓰레기통을 찾으세요.",
+                        "learnerEnglish": "③ Please look for the trash can.",
+                        "learnerTamil": "③ குப்பைத் தொட்டியைத் தேடுங்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 힘드니까 내일 하세요.",
+                        "learnerEnglish": "④ It's hard, so do it tomorrow.",
+                        "learnerTamil": "④ கடினமாக இருப்பதால் நாளைக்குச் செய்யுங்கள்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which of the following matches what you heard?",
+                    "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 여자는 카트 정리를 마쳤습니다.",
+                        "learnerEnglish": "① The woman finished organizing the cart.",
+                        "learnerTamil": "① பெண் தள்ளுவண்டியை ஒழுங்குபடுத்தி முடித்துவிட்டார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 여자는 5층 객실을 청소해야 됩니다.",
+                        "learnerEnglish": "② The woman has to clean the guest rooms on the fifth floor.",
+                        "learnerTamil": "② பெண் ஐந்தாம் தளத்தின் விருந்தினர் அறைகளைச் சுத்தம் செய்ய வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 여자는 남자에게 열쇠를 받았습니다.",
+                        "learnerEnglish": "③ The woman received the key from the man.",
+                        "learnerTamil": "③ பெண் ஆணிடமிருந்து சாவியைப் பெற்றார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 여자는 유니폼으로 갈아입으려고 합니다.",
+                        "learnerEnglish": "④ The woman is going to change into her uniform.",
+                        "learnerTamil": "④ பெண் சீருடைக்கு மாறப் போகிறார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1's picture choices are described for accessibility; no option is selected and no substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 225,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-51/listening/printed-listening-script.webp",
+            "alt": "Printed page 225 five-item listening script; the source script is not a playable recording.",
+            "width": 1321,
+            "height": 548
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 여: 객실에 생수를 몇 병씩 두면 돼요?\n남: 삼 층 객실은 두 병씩이에요.",
+              "learnerEnglish": "1. Woman: How many bottles of water should I put in each guest room?\nMan: Two bottles each for the third-floor rooms.",
+              "learnerTamil": "1. பெண்: ஒவ்வொரு விருந்தினர் அறையிலும் எத்தனை பாட்டில் குடிநீர் வைக்க வேண்டும்?\nஆண்: மூன்றாம் தளத்தின் அறைகளுக்கு இரண்டு பாட்டில்கள் வீதம்."
+            },
+            {
+              "korean": "2. 남: 청소기 플러그를 꽂았어요?",
+              "learnerEnglish": "2. Man: Did you plug in the vacuum cleaner?",
+              "learnerTamil": "2. ஆண்: தூசி உறிஞ்சியின் மின்செருகியைச் செருகினீர்களா?"
+            },
+            {
+              "korean": "3. 여: 객실에 올라가면 욕실부터 청소하면 되지요?\n남: 아니요, 창문을 열어 환기를 시키고 객실 청소부터 하세요. 욕실 청소는 마지막에 하세요.",
+              "learnerEnglish": "3. Woman: When I go up to the guest room, I should clean the bathroom first, right?\nMan: No, open the window to air it out and clean the guest room first. Clean the bathroom last.",
+              "learnerTamil": "3. பெண்: விருந்தினர் அறைக்கு மேலே போனதும் முதலில் குளியலறையைச் சுத்தம் செய்தால் போதுமல்லவா?\nஆண்: இல்லை, ஜன்னலைத் திறந்து காற்றோட்டம் செய்துவிட்டு, முதலில் அறையைச் சுத்தம் செய்யுங்கள். குளியலறையைக் கடைசியில் சுத்தம் செய்யுங்கள்."
+            },
+            {
+              "korean": "4. 남: 곧 객실 점검인데 쓰레기통을 못 비웠어요.",
+              "learnerEnglish": "4. Man: The room inspection is soon, but I haven't been able to empty the trash can.",
+              "learnerTamil": "4. ஆண்: விரைவில் அறை ஆய்வு நடக்கும்; ஆனால் குப்பைத் தொட்டியைக் காலி செய்ய முடியவில்லை."
+            },
+            {
+              "korean": "5. 남: 유니폼이 잘 어울리네요. 오늘이 청소하는 첫날이지요?\n여: 네. 그런데 제가 청소할 오 층 객실 출입 열쇠는 누구에게서 받아요?\n남: 이따가 실장님이 주실 거예요. 그전에 하우스키핑 카트 정리부터 하세요.",
+              "learnerEnglish": "5. Man: The uniform suits you. Today is your first day of cleaning, isn't it?\nWoman: Yes. By the way, who gives me the key to the fifth-floor guest rooms I am going to clean?\nMan: The manager will give it to you later. Before that, organize the housekeeping cart first.",
+              "learnerTamil": "5. ஆண்: சீருடை உங்களுக்கு நன்றாகப் பொருந்துகிறது. இன்று சுத்தம் செய்யும் வேலையின் முதல் நாள்தானே?\nபெண்: ஆம். ஆனால் நான் சுத்தம் செய்யப் போகும் ஐந்தாம் தள விருந்தினர் அறைகளின் சாவியை யாரிடமிருந்து பெற வேண்டும்?\nஆண்: சிறிது நேரம் கழித்து மேலாளர் கொடுப்பார். அதற்கு முன் ஹவுஸ்கீப்பிங் தள்ளுவண்டியை முதலில் ஒழுங்குபடுத்துங்கள்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

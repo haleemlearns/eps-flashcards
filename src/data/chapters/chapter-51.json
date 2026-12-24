@@ -1,0 +1,1328 @@
+{
+  "chapter": 51,
+  "slug": "chapter-51",
+  "title": "숙박 서비스",
+  "englishTitle": "Accommodation Services",
+  "description": "Learn vocabulary for hotel supplies, bathroom amenities, and guest room cleaning, say that one action was finished before another with -았다가/었다가, use non-honorific speech (반말) with close coworkers, and read about Korea's tourist attractions.",
+  "heroImage": "/images/chapter-51/hero-accommodation-services.webp",
+  "categoryDescriptions": {
+    "Supply Room Items": "The supply room and three things kept in it, pictured on page 217.",
+    "Cleaning Tools": "The cleaning tool box, three cleaning items, and using a plug, pictured on page 217.",
+    "Housekeeping Cart": "The housekeeping cart and four labels around it from the page 217 drawing.",
+    "Bathroom Amenities": "The amenities heading and six bathroom items pictured on page 217.",
+    "Hotel Supply Words": "Three useful words printed in the page 217 related-word strip.",
+    "In the Guest Room": "The guest room and ten labels from the page 220 drawing.",
+    "Guest Room Items": "The room amenities heading and four items pictured on page 220.",
+    "Room Care Words": "Five useful words printed in the page 220 related-word box."
+  },
+  "practicePattern": {
+    "korean": "살짝 당겼다가 앞으로 밀어 봐.",
+    "romanization": "Saljjak danggyeotdaga apeuro mireo bwa.",
+    "tamilMeaning": "லேசாக இழுத்துவிட்டு, பிறகு முன்னால் தள்ளிப் பார்.",
+    "englishMeaning": "Pull it slightly and then push it forward.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "completed-action-atdaga-eotdaga",
+      "koreanPattern": "-았다가/었다가",
+      "tamilTitle": "ஒரு செயல் முடிந்த பிறகு வேறொரு செயல் நடத்தல்: ‘…செய்துவிட்டு, பிறகு…’",
+      "beginnerSummaryTamil": "ஒரு செயலை முழுமையாகச் செய்து முடித்த பிறகு வேறொரு செயல் நடப்பதைச் சொல்ல வினைச்சொல்லுடன் -았다가/었다가 சேர்க்கப்படுகிறது. இரண்டாவது செயல் பெரும்பாலும் முதல் செயலுக்கு எதிரானதாக இருக்கும்: போட்டுவிட்டுக் கழற்றுதல், அணைத்துவிட்டு இயக்குதல்.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ",
+          "formula": "ㅏ, ㅗ → -았다가 · 오다 → 왔다가",
+          "explanationTamil": "இறந்தகால வடிவமான 왔- உடன் 다가 சேர்ந்தது என்று நினைவில் கொள்ளலாம்."
+        },
+        {
+          "titleTamil": "மற்ற உயிரெழுத்துகள்",
+          "formula": "ㅓ, ㅜ, ㅣ… → -었다가 · 마시다 → 마셨다가",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ, ㅗ அல்லாமல் வேறு எழுத்து என்றால் -었다가 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைகள்",
+          "formula": "-하다 → -했다가 · 약속하다 → 약속했다가",
+          "explanationTamil": "하다 எப்போதும் 했다가 என்று மாறும்."
+        },
+        {
+          "titleTamil": "முதல் செயலுக்கு எதிரான செயல்",
+          "formula": "입다 → 벗다 · 입었다가 벗었어요",
+          "explanationTamil": "முதல் செயல் முடிந்து, அதன் நிலை சிறிது நேரம் இருந்த பிறகு அதை மாற்றும் செயல் நடக்கிறது. காலத்தை வாக்கியத்தின் கடைசி வினை காட்டும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "아시아마트에 갔다가 우연히 고향 사람을 만났어요.",
+          "romanization": "Asiamateue gatdaga uyeonhi gohyang sarameul mannasseoyo.",
+          "tamilMeaning": "ஆசியா மார்ட்டுக்குச் சென்றபோது அங்கே எதிர்பாராமல் சொந்த ஊர்க்காரரைச் சந்தித்தேன்.",
+          "source": "textbook",
+          "sourcePage": 218
+        },
+        {
+          "korean": "추워서 점퍼를 입었다가 더워서 다시 벗었어요.",
+          "romanization": "Chuwoseo jeompeoreul ibeotdaga deowoseo dasi beoseosseoyo.",
+          "tamilMeaning": "குளிராக இருந்ததால் ஜாக்கெட்டைப் போட்டேன்; பிறகு வெப்பமாக இருந்ததால் மீண்டும் கழற்றிவிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 218
+        },
+        {
+          "korean": "다라 씨와 만날 약속을 했다가 급한 일이 있어서 취소했어요.",
+          "romanization": "Dara ssiwa mannal yaksogeul haetdaga geuphan iri isseoseo chwisohaesseoyo.",
+          "tamilMeaning": "தாராவைச் சந்திப்பதாக ஏற்பாடு செய்திருந்தேன்; பிறகு அவசர வேலை வந்ததால் ரத்து செய்துவிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 218
+        }
+      ],
+      "tipTamil": "50-ஆம் பாடத்தின் -다가 உடன் குழப்பிக்கொள்ளாதீர்கள்: 가다가 만났어요 என்றால் போகும் வழியில் (செயல் முடிவதற்கு முன்) சந்தித்தேன்; 갔다가 만났어요 என்றால் அங்கே போய்ச் சேர்ந்த பிறகு சந்தித்தேன்.",
+      "sourcePages": [
+        218
+      ]
+    },
+    {
+      "id": "banmal-non-honorific-speech",
+      "koreanPattern": "반말",
+      "tamilTitle": "நெருங்கியவர்களிடம் பேசும் சாதாரணப் பேச்சு (பன்மல்)",
+      "beginnerSummaryTamil": "நெருங்கிய நண்பர்களிடமும் நம்மைவிட இளையவர்களிடமும், முறைசாராத சூழலில், மரியாதை வடிவம் இல்லாமல் பேசும் பேச்சு 반말. இதை வாக்கியத்தின் கடைசி விகுதியை வைத்து அடையாளம் காணலாம்.",
+      "rules": [
+        {
+          "titleTamil": "தகவல் சொல்லும் வாக்கியம் (평서문)",
+          "formula": "-아/어 · 청소해요 → 청소해",
+          "explanationTamil": "-아요/어요 வடிவத்திலிருந்து 요-வை நீக்கினால் சாதாரணப் பேச்சு கிடைக்கும்."
+        },
+        {
+          "titleTamil": "கேள்வி (의문문)",
+          "formula": "-아/어, -느냐/(으)냐, -니/(으)니 · 가다 → 가? / 가니?",
+          "explanationTamil": "-아/어 உடன் குரலை உயர்த்திக் கேட்கலாம்; அல்லது -니, -냐 போன்ற விகுதிகளைச் சேர்க்கலாம்."
+        },
+        {
+          "titleTamil": "சேர்ந்து செய்ய அழைத்தல் (청유문)",
+          "formula": "-아/어, -자 · 만들다 → 만들자",
+          "explanationTamil": "‘செய்யலாம், வா’ என்று அழைக்க -자 சேர்க்கவும். இது -(으)ㅂ시다 வடிவத்தின் சாதாரணப் பேச்சு."
+        },
+        {
+          "titleTamil": "கட்டளை (명령문)",
+          "formula": "-아/어(라) · 교체하세요 → 교체해",
+          "explanationTamil": "-아/어 மட்டும் போதும். -아라/어라 சேர்த்தால் கட்டளை இன்னும் நேரடியாக ஒலிக்கும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன்",
+          "formula": "받침 ○ → 이야: 비품실이야 · 받침 × → 야: 대걸레야",
+          "explanationTamil": "பெயர்ச்சொல்லுடன் 이에요/예요 என்பதற்குப் பதிலாக (이)야 வரும்."
+        },
+        {
+          "titleTamil": "ஆம், இல்லை",
+          "formula": "예 → 응 · 아니요 → 아니",
+          "explanationTamil": "ஆம் என்று பதில் சொல்ல 응, இல்லை என்று சொல்ல 아니 பயன்படுத்தவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "시트를 새것으로 교체해.",
+          "romanization": "Siteureul saegeoseuro gyochehae.",
+          "tamilMeaning": "படுக்கை விரிப்பைப் புதியதாக மாற்று.",
+          "source": "textbook",
+          "sourcePage": 221
+        },
+        {
+          "korean": "매일 자전거를 타고 회사에 가니?",
+          "romanization": "Maeil jajeongeoreul tago hoesae gani?",
+          "tamilMeaning": "தினமும் சைக்கிளில் நிறுவனத்திற்குப் போகிறாயா?",
+          "source": "textbook",
+          "sourcePage": 221
+        },
+        {
+          "korean": "명절에는 우리집에 모여서 같이 음식을 만들자.",
+          "romanization": "Myeongjeoreneun urijibe moyeoseo gachi eumsigeul mandeulja.",
+          "tamilMeaning": "பண்டிகை நாளில் எங்கள் வீட்டில் கூடிச் சேர்ந்து உணவு செய்யலாம்.",
+          "source": "textbook",
+          "sourcePage": 221
+        },
+        {
+          "korean": "여기는 비품실이야.",
+          "romanization": "Yeogineun bipumsiriya.",
+          "tamilMeaning": "இது பொருட்கள் சேமிப்பு அறை.",
+          "source": "textbook",
+          "sourcePage": 221
+        },
+        {
+          "korean": "이건 대걸레야.",
+          "romanization": "Igeon daegeolleya.",
+          "tamilMeaning": "இது தரை துடைப்பான்.",
+          "source": "textbook",
+          "sourcePage": 221
+        }
+      ],
+      "tipTamil": "மேலதிகாரி, வயதில் மூத்தவர், முதல்முறை சந்திப்பவர் ஆகியோரிடம் 반말 பேசக் கூடாது (29, 31-ஆம் பாடங்கள்). 222-ஆம் பக்க உரையாடலில் மூத்த சக ஊழியர் ஜயாவிடம் 반말 பேசுகிறார்; ஆனால் ஜயா அவருக்கு மரியாதை வடிவத்திலேயே பதில் சொல்கிறார்.",
+      "sourcePages": [
+        221
+      ]
+    }
+  ],
+  "source": {
+    "file": "51.pdf (user-provided source)",
+    "pages": "Printed pages 216–225",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 216–225. The source-book sidecar preserves the opener and objectives, the page 217 supply room, cleaning tool, housekeeping cart, and amenity vocabulary with its unanswered fill-in exercise, the page 220 guest room vocabulary with its unanswered matching exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the tourist attractions article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-24",
+    "reviewedPages": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "limitations": [
+      "Tracks 278, 279, 280, 281, and 282 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Fill-in, conversation-completion, sentence-writing, sentence-changing, and matching exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The printed chapter title and page footers spell ‘Accomodation’ with one m. The app title uses the standard spelling ‘Accommodation’; the page 216 source text keeps the printed spelling.",
+      "객실 (guest room) is printed twice: in the page 217 related-word strip and as the page 220 heading. It has one flashcard, placed with the page 220 drawing.",
+      "The remaining three related words on page 217 and the five related words on page 220 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "시트 and 침대보 are both glossed ‘bed sheet’ in the source, so both keep that Textbook English.",
+      "‘Makeup card’ is kept as Textbook English for 메이크업 카드, with ‘a card asking for the room to be cleaned’ added as learner support.",
+      "The culture topic is printed as ‘Tourist Spots in Korea’ on page 216 and ‘Korea’s Tourist Attractions’ on page 223. The page 223 English prints ‘is another a great mountain’. Both are kept as printed.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Supply Room Items",
+    "Cleaning Tools",
+    "Housekeeping Cart",
+    "Bathroom Amenities",
+    "Hotel Supply Words",
+    "In the Guest Room",
+    "Guest Room Items",
+    "Room Care Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch51-v001",
+      "chapter": 51,
+      "korean": "비품실/린넨실(리넨실)",
+      "romanization": "bipumsil/rinnensil (rinensil)",
+      "tamilMeaning": "பொருட்கள் சேமிப்பு அறை; துணிகள் வைக்கும் அறை.",
+      "englishMeaning": "supply room/linen room",
+      "sourceEnglish": "supply room/linen room",
+      "category": "Supply Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비품실에서 수건을 가져왔어요.",
+        "romanization": "Bipumsireseo sugeoneul gajyeowasseoyo.",
+        "tamilMeaning": "பொருட்கள் சேமிப்பு அறையிலிருந்து துண்டுகளைக் கொண்டு வந்தேன்.",
+        "englishMeaning": "I brought towels from the supply room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "supply-room-items"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v002",
+      "chapter": 51,
+      "korean": "수건",
+      "romanization": "sugeon",
+      "tamilMeaning": "துண்டு; துவாலை.",
+      "englishMeaning": "towel",
+      "sourceEnglish": "towel",
+      "category": "Supply Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "욕실에 수건을 두 장 놓으세요.",
+        "romanization": "Yoksire sugeoneul du jang noeuseyo.",
+        "tamilMeaning": "குளியலறையில் இரண்டு துண்டுகளை வையுங்கள்.",
+        "englishMeaning": "Please put two towels in the bathroom.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "supply-room-items"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v003",
+      "chapter": 51,
+      "korean": "시트",
+      "romanization": "siteu",
+      "tamilMeaning": "படுக்கை விரிப்பு; பெட்ஷீட்.",
+      "englishMeaning": "bed sheet",
+      "sourceEnglish": "bed sheet",
+      "category": "Supply Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새 시트는 선반 위에 있어요.",
+        "romanization": "Sae siteuneun seonban wie isseoyo.",
+        "tamilMeaning": "புதிய படுக்கை விரிப்புகள் அலமாரித் தட்டின் மேல் இருக்கின்றன.",
+        "englishMeaning": "The new bed sheets are on the shelf.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "supply-room-items"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v004",
+      "chapter": 51,
+      "korean": "목욕 가운",
+      "romanization": "mogyok gaun",
+      "tamilMeaning": "குளியல் அங்கி.",
+      "englishMeaning": "bathrobe",
+      "sourceEnglish": "bathrobe",
+      "category": "Supply Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "목욕 가운을 옷장에 걸어요.",
+        "romanization": "Mogyok gauneul otjange georeoyo.",
+        "tamilMeaning": "குளியல் அங்கியை அலமாரியில் தொங்கவிடுகிறேன்.",
+        "englishMeaning": "I hang the bathrobe in the closet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "supply-room-items"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v005",
+      "chapter": 51,
+      "korean": "청소도구함",
+      "romanization": "cheongsodoguham",
+      "tamilMeaning": "சுத்தம் செய்யும் கருவிகள் வைக்கும் பெட்டி அல்லது அலமாரி.",
+      "englishMeaning": "cleaning tool box",
+      "sourceEnglish": "cleaning tool box",
+      "category": "Cleaning Tools",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소가 끝나면 도구를 청소도구함에 넣으세요.",
+        "romanization": "Cheongsoga kkeunnamyeon dogureul cheongsodoguhame neoeuseyo.",
+        "tamilMeaning": "சுத்தம் செய்து முடித்ததும் கருவிகளை அதற்கான அலமாரியில் வையுங்கள்.",
+        "englishMeaning": "When you finish cleaning, put the tools in the cleaning tool box.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "cleaning-tools"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v006",
+      "chapter": 51,
+      "korean": "방향제",
+      "romanization": "banghyangje",
+      "tamilMeaning": "வாசனைத் தெளிப்பான்; நறுமணப் பொருள்.",
+      "englishMeaning": "air freshener",
+      "sourceEnglish": "air freshener",
+      "category": "Cleaning Tools",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 방향제는 향기가 좋아요.",
+        "romanization": "I banghyangjeneun hyanggiga joayo.",
+        "tamilMeaning": "இந்த வாசனைத் தெளிப்பானின் மணம் நன்றாக இருக்கிறது.",
+        "englishMeaning": "This air freshener has a nice scent.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "cleaning-tools"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v007",
+      "chapter": 51,
+      "korean": "마른걸레",
+      "romanization": "mareungeolle",
+      "tamilMeaning": "உலர்ந்த துடைப்புத் துணி.",
+      "englishMeaning": "dry cloth",
+      "sourceEnglish": "dry cloth",
+      "category": "Cleaning Tools",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마른걸레를 두 장 가져오세요.",
+        "romanization": "Mareungeollereul du jang gajyeooseyo.",
+        "tamilMeaning": "உலர்ந்த துடைப்புத் துணிகள் இரண்டு கொண்டு வாருங்கள்.",
+        "englishMeaning": "Please bring two dry cloths.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "cleaning-tools"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v008",
+      "chapter": 51,
+      "korean": "대걸레",
+      "romanization": "daegeolle",
+      "tamilMeaning": "தரை துடைப்பான்; மாப்.",
+      "englishMeaning": "mop",
+      "sourceEnglish": "mop",
+      "category": "Cleaning Tools",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "대걸레로 복도를 닦았어요.",
+        "romanization": "Daegeollero bokdoreul dakkasseoyo.",
+        "tamilMeaning": "தரை துடைப்பானால் நடைபாதையைத் துடைத்தேன்.",
+        "englishMeaning": "I cleaned the hallway with a mop.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "cleaning-tools"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v009",
+      "chapter": 51,
+      "korean": "플러그를 꽂다/빼다",
+      "romanization": "peulleogeureul kkotda/ppaeda",
+      "tamilMeaning": "மின்செருகியைச் செருகுதல்/பிடுங்குதல்.",
+      "englishMeaning": "to plug in/unplug a plug",
+      "sourceEnglish": "to plug in/unplug a plug",
+      "category": "Cleaning Tools",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소기를 쓰기 전에 플러그를 꽂아요.",
+        "romanization": "Cheongsogireul sseugi jeone peulleogeureul kkojayo.",
+        "tamilMeaning": "தூசி உறிஞ்சியைப் பயன்படுத்தும் முன் மின்செருகியைச் செருகுகிறேன்.",
+        "englishMeaning": "I plug it in before I use the vacuum cleaner.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "cleaning-tools"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v010",
+      "chapter": 51,
+      "korean": "하우스키핑 카트",
+      "romanization": "hauseukiping kateu",
+      "tamilMeaning": "ஹவுஸ்கீப்பிங் தள்ளுவண்டி; அறைகளைச் சுத்தம் செய்யும் பொருட்களை எடுத்துச் செல்லும் வண்டி.",
+      "englishMeaning": "housekeeping cart",
+      "sourceEnglish": "housekeeping cart",
+      "category": "Housekeeping Cart",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하우스키핑 카트에 수건을 실었어요.",
+        "romanization": "Hauseukiping kateue sugeoneul sireosseoyo.",
+        "tamilMeaning": "ஹவுஸ்கீப்பிங் தள்ளுவண்டியில் துண்டுகளை ஏற்றினேன்.",
+        "englishMeaning": "I loaded towels onto the housekeeping cart.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "housekeeping-cart"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v011",
+      "chapter": 51,
+      "korean": "마스터키를 대다/떼다",
+      "romanization": "maseuteokireul daeda/tteda",
+      "tamilMeaning": "மாஸ்டர் சாவியைப் பூட்டின் மேல் வைத்தல்/எடுத்தல்.",
+      "englishMeaning": "to tap/remove a master key",
+      "sourceEnglish": "to tap/remove a master key",
+      "category": "Housekeeping Cart",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마스터키를 대면 문이 열려요.",
+        "romanization": "Maseuteokireul daemyeon muni yeollyeoyo.",
+        "tamilMeaning": "மாஸ்டர் சாவியைப் பூட்டின் மேல் வைத்தால் கதவு திறக்கும்.",
+        "englishMeaning": "The door opens when you tap the master key.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "housekeeping-cart"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v012",
+      "chapter": 51,
+      "korean": "손잡이",
+      "romanization": "sonjabi",
+      "tamilMeaning": "கைப்பிடி.",
+      "englishMeaning": "handle",
+      "sourceEnglish": "handle",
+      "category": "Housekeeping Cart",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손잡이를 잡고 문을 여세요.",
+        "romanization": "Sonjabireul japgo muneul yeoseyo.",
+        "tamilMeaning": "கைப்பிடியைப் பிடித்துக் கதவைத் திறங்கள்.",
+        "englishMeaning": "Hold the handle and open the door.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "housekeeping-cart"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v013",
+      "chapter": 51,
+      "korean": "생수",
+      "romanization": "saengsu",
+      "tamilMeaning": "பாட்டில் குடிநீர்.",
+      "englishMeaning": "bottled water",
+      "sourceEnglish": "bottled water",
+      "category": "Housekeeping Cart",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냉장고에 생수가 세 병 있어요.",
+        "romanization": "Naengjanggoe saengsuga se byeong isseoyo.",
+        "tamilMeaning": "குளிர்சாதனப் பெட்டியில் மூன்று பாட்டில் குடிநீர் இருக்கிறது.",
+        "englishMeaning": "There are three bottles of water in the refrigerator.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "housekeeping-cart"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v014",
+      "chapter": 51,
+      "korean": "수거함",
+      "romanization": "sugeoham",
+      "tamilMeaning": "சேகரிப்புத் தொட்டி.",
+      "englishMeaning": "collection bin",
+      "sourceEnglish": "collection bin",
+      "category": "Housekeeping Cart",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사용한 수건은 수거함에 넣어요.",
+        "romanization": "Sayonghan sugeoneun sugeohame neoeoyo.",
+        "tamilMeaning": "பயன்படுத்திய துண்டுகளைச் சேகரிப்புத் தொட்டியில் போடுகிறேன்.",
+        "englishMeaning": "I put the used towels in the collection bin.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "housekeeping-cart"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v015",
+      "chapter": 51,
+      "korean": "소모품/어메니티",
+      "romanization": "somopum/eomeniti",
+      "tamilMeaning": "பயன்படுத்தித் தீரும் பொருட்கள்; விருந்தினருக்கு வழங்கும் குளியலறைப் பொருட்கள்.",
+      "englishMeaning": "consumable/amenity",
+      "sourceEnglish": "consumable/amenity",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소모품이 부족하면 더 가져오세요.",
+        "romanization": "Somopumi bujokhamyeon deo gajyeooseyo.",
+        "tamilMeaning": "பயன்படுத்தித் தீரும் பொருட்கள் போதவில்லை என்றால் இன்னும் கொண்டு வாருங்கள்.",
+        "englishMeaning": "If there are not enough consumables, please bring more.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v016",
+      "chapter": 51,
+      "korean": "샴푸",
+      "romanization": "syampu",
+      "tamilMeaning": "ஷாம்பு.",
+      "englishMeaning": "shampoo",
+      "sourceEnglish": "shampoo",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "샴푸로 머리를 감아요.",
+        "romanization": "Syampuro meorireul gamayo.",
+        "tamilMeaning": "ஷாம்புவால் தலைமுடியைக் கழுவுகிறேன்.",
+        "englishMeaning": "I wash my hair with shampoo.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v017",
+      "chapter": 51,
+      "korean": "린스",
+      "romanization": "rinseu",
+      "tamilMeaning": "கண்டிஷனர்; தலைமுடியை மென்மையாக்கும் திரவம்.",
+      "englishMeaning": "(hair) conditioner",
+      "sourceEnglish": "(hair) conditioner",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "샴푸를 한 다음에 린스를 해요.",
+        "romanization": "Syampureul han daeume rinseureul haeyo.",
+        "tamilMeaning": "ஷாம்பு போட்ட பிறகு கண்டிஷனர் போடுகிறேன்.",
+        "englishMeaning": "I use conditioner after shampoo.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v018",
+      "chapter": 51,
+      "korean": "바디워시",
+      "romanization": "badiwosi",
+      "tamilMeaning": "உடல் கழுவும் திரவம்.",
+      "englishMeaning": "body wash",
+      "sourceEnglish": "body wash",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바디워시가 다 떨어졌어요.",
+        "romanization": "Badiwosiga da tteoreojyeosseoyo.",
+        "tamilMeaning": "உடல் கழுவும் திரவம் தீர்ந்துவிட்டது.",
+        "englishMeaning": "The body wash has run out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v019",
+      "chapter": 51,
+      "korean": "비누",
+      "romanization": "binu",
+      "tamilMeaning": "சோப்பு.",
+      "englishMeaning": "soap",
+      "sourceEnglish": "soap",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비누로 손을 씻으세요.",
+        "romanization": "Binuro soneul ssiseuseyo.",
+        "tamilMeaning": "சோப்பால் கைகளைக் கழுவுங்கள்.",
+        "englishMeaning": "Please wash your hands with soap.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v020",
+      "chapter": 51,
+      "korean": "치약",
+      "romanization": "chiyak",
+      "tamilMeaning": "பற்பசை.",
+      "englishMeaning": "toothpaste",
+      "sourceEnglish": "toothpaste",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "치약을 새것으로 바꿨어요.",
+        "romanization": "Chiyageul saegeoseuro bakkwosseoyo.",
+        "tamilMeaning": "பற்பசையைப் புதியதாக மாற்றினேன்.",
+        "englishMeaning": "I replaced the toothpaste with a new one.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v021",
+      "chapter": 51,
+      "korean": "칫솔",
+      "romanization": "chitsol",
+      "tamilMeaning": "பல் துலக்கி.",
+      "englishMeaning": "toothbrush",
+      "sourceEnglish": "toothbrush",
+      "category": "Bathroom Amenities",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손님이 칫솔을 하나 더 달라고 했어요.",
+        "romanization": "Sonnimi chitsoreul hana deo dallago haesseoyo.",
+        "tamilMeaning": "விருந்தினர் இன்னொரு பல் துலக்கி கேட்டார்.",
+        "englishMeaning": "The guest asked for one more toothbrush.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "bathroom-amenities"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v022",
+      "chapter": 51,
+      "korean": "전화선",
+      "romanization": "jeonhwaseon",
+      "tamilMeaning": "தொலைபேசி வயர்.",
+      "englishMeaning": "phone cord",
+      "sourceEnglish": "phone cord",
+      "category": "Hotel Supply Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전화선이 빠져 있어요.",
+        "romanization": "Jeonhwaseoni ppajyeo isseoyo.",
+        "tamilMeaning": "தொலைபேசி வயர் கழன்றிருக்கிறது.",
+        "englishMeaning": "The phone cord is unplugged.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "hotel-supply-related-words"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v023",
+      "chapter": 51,
+      "korean": "전동식",
+      "romanization": "jeondongsik",
+      "tamilMeaning": "மின்மோட்டாரால் இயங்கும் வகை.",
+      "englishMeaning": "motor operated",
+      "sourceEnglish": "motor operated",
+      "category": "Hotel Supply Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 문은 전동식이에요.",
+        "romanization": "I muneun jeondongsigieyo.",
+        "tamilMeaning": "இந்தக் கதவு மின்மோட்டாரால் இயங்குகிறது.",
+        "englishMeaning": "This door is motor operated.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "hotel-supply-related-words"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v024",
+      "chapter": 51,
+      "korean": "커튼을 치다",
+      "romanization": "keoteuneul chida",
+      "tamilMeaning": "திரைச்சீலையை இழுத்து மூடுதல்.",
+      "englishMeaning": "to draw (close) the curtains",
+      "sourceEnglish": "to draw the curtains",
+      "category": "Hotel Supply Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밤에는 커튼을 쳐요.",
+        "romanization": "Bameneun keoteuneul chyeoyo.",
+        "tamilMeaning": "இரவில் திரைச்சீலையை இழுத்து மூடுகிறேன்.",
+        "englishMeaning": "I draw the curtains at night.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "hotel-supply-related-words"
+      ],
+      "sourcePage": 217
+    },
+    {
+      "id": "ch51-v025",
+      "chapter": 51,
+      "korean": "객실",
+      "romanization": "gaeksil",
+      "tamilMeaning": "விருந்தினர் அறை.",
+      "englishMeaning": "guest room",
+      "sourceEnglish": "guest room",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 호텔에는 객실이 백 개 있어요.",
+        "romanization": "I hoteleneun gaeksiri baek gae isseoyo.",
+        "tamilMeaning": "இந்த ஹோட்டலில் நூறு விருந்தினர் அறைகள் இருக்கின்றன.",
+        "englishMeaning": "This hotel has one hundred guest rooms.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v026",
+      "chapter": 51,
+      "korean": "전등",
+      "romanization": "jeondeung",
+      "tamilMeaning": "மின்விளக்கு.",
+      "englishMeaning": "light",
+      "sourceEnglish": "light",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전등이 너무 어두워요.",
+        "romanization": "Jeondeungi neomu eoduwoyo.",
+        "tamilMeaning": "மின்விளக்கின் வெளிச்சம் மிகவும் குறைவாக இருக்கிறது.",
+        "englishMeaning": "The light is too dim.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v027",
+      "chapter": 51,
+      "korean": "스위치를 켜다/끄다",
+      "romanization": "seuwichireul kyeoda/kkeuda",
+      "tamilMeaning": "சுவிட்சை இயக்குதல்/அணைத்தல்.",
+      "englishMeaning": "to turn on/off the switch",
+      "sourceEnglish": "to turn on/off the switch",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방에서 나갈 때 스위치를 꺼요.",
+        "romanization": "Bangeseo nagal ttae seuwichireul kkeoyo.",
+        "tamilMeaning": "அறையிலிருந்து வெளியே போகும்போது சுவிட்சை அணைக்கிறேன்.",
+        "englishMeaning": "I turn off the switch when I leave the room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v028",
+      "chapter": 51,
+      "korean": "시트를 교체하다",
+      "romanization": "siteureul gyochehada",
+      "tamilMeaning": "படுக்கை விரிப்பை மாற்றுதல்.",
+      "englishMeaning": "to change the sheets",
+      "sourceEnglish": "to change the sheets",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "매일 시트를 교체해요.",
+        "romanization": "Maeil siteureul gyochehaeyo.",
+        "tamilMeaning": "தினமும் படுக்கை விரிப்பை மாற்றுகிறேன்.",
+        "englishMeaning": "I change the sheets every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v029",
+      "chapter": 51,
+      "korean": "이불보",
+      "romanization": "ibulbo",
+      "tamilMeaning": "போர்வை உறை.",
+      "englishMeaning": "duvet cover",
+      "sourceEnglish": "duvet cover",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이불보를 세탁했어요.",
+        "romanization": "Ibulboreul setakhaesseoyo.",
+        "tamilMeaning": "போர்வை உறையைத் துவைத்தேன்.",
+        "englishMeaning": "I washed the duvet cover.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v030",
+      "chapter": 51,
+      "korean": "얼룩",
+      "romanization": "eolluk",
+      "tamilMeaning": "கறை.",
+      "englishMeaning": "stain",
+      "sourceEnglish": "stain",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수건에 얼룩이 있어요.",
+        "romanization": "Sugeone eollugi isseoyo.",
+        "tamilMeaning": "துண்டில் கறை இருக்கிறது.",
+        "englishMeaning": "There is a stain on the towel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v031",
+      "chapter": 51,
+      "korean": "침대보",
+      "romanization": "chimdaebo",
+      "tamilMeaning": "கட்டில் விரிப்பு; மெத்தையின் மேல் விரிக்கும் துணி.",
+      "englishMeaning": "bed sheet",
+      "sourceEnglish": "bed sheet",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "침대보를 깔았어요.",
+        "romanization": "Chimdaeboreul kkarasseoyo.",
+        "tamilMeaning": "கட்டில் விரிப்பை விரித்தேன்.",
+        "englishMeaning": "I spread the bed sheet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v032",
+      "chapter": 51,
+      "korean": "쓰레기를 줍다",
+      "romanization": "sseuregireul jupda",
+      "tamilMeaning": "குப்பையைப் பொறுக்குதல்.",
+      "englishMeaning": "to pick up trash",
+      "sourceEnglish": "to pick up trash",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥에 있는 쓰레기를 주워요.",
+        "romanization": "Badage inneun sseuregireul juwoyo.",
+        "tamilMeaning": "தரையில் இருக்கும் குப்பையைப் பொறுக்குகிறேன்.",
+        "englishMeaning": "I pick up the trash on the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v033",
+      "chapter": 51,
+      "korean": "객실 전화기",
+      "romanization": "gaeksil jeonhwagi",
+      "tamilMeaning": "விருந்தினர் அறைத் தொலைபேசி.",
+      "englishMeaning": "room phone",
+      "sourceEnglish": "room phone",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "객실 전화기로 프런트에 전화했어요.",
+        "romanization": "Gaeksil jeonhwagiro peureonteue jeonhwahaesseoyo.",
+        "tamilMeaning": "விருந்தினர் அறைத் தொலைபேசியில் வரவேற்பு மேசைக்கு அழைத்தேன்.",
+        "englishMeaning": "I called the front desk on the room phone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v034",
+      "chapter": 51,
+      "korean": "화장대",
+      "romanization": "hwajangdae",
+      "tamilMeaning": "ஒப்பனை மேசை.",
+      "englishMeaning": "dressing table",
+      "sourceEnglish": "dressing table",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화장대 위를 닦았어요.",
+        "romanization": "Hwajangdae wireul dakkasseoyo.",
+        "tamilMeaning": "ஒப்பனை மேசையின் மேல்பகுதியைத் துடைத்தேன்.",
+        "englishMeaning": "I wiped the top of the dressing table.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v035",
+      "chapter": 51,
+      "korean": "미니바",
+      "romanization": "miniba",
+      "tamilMeaning": "மினிபார்; அறையில் உள்ள சிறிய குளிர்சாதனப் பெட்டி.",
+      "englishMeaning": "mini bar",
+      "sourceEnglish": "mini bar",
+      "category": "In the Guest Room",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "미니바에 음료수가 있어요.",
+        "romanization": "Minibae eumnyosuga isseoyo.",
+        "tamilMeaning": "மினிபாரில் குளிர்பானங்கள் இருக்கின்றன.",
+        "englishMeaning": "There are drinks in the mini bar.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "in-the-guest-room"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v036",
+      "chapter": 51,
+      "korean": "객실 용품",
+      "romanization": "gaeksil yongpum",
+      "tamilMeaning": "விருந்தினர் அறைப் பொருட்கள்.",
+      "englishMeaning": "room amenities",
+      "sourceEnglish": "room amenities",
+      "category": "Guest Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "부족한 객실 용품을 채워요.",
+        "romanization": "Bujokhan gaeksil yongpumeul chaewoyo.",
+        "tamilMeaning": "குறைவாக உள்ள விருந்தினர் அறைப் பொருட்களை நிரப்புகிறேன்.",
+        "englishMeaning": "I refill the room amenities that are running low.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "guest-room-items"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v037",
+      "chapter": 51,
+      "korean": "리모컨",
+      "romanization": "rimokeon",
+      "tamilMeaning": "ரிமோட்.",
+      "englishMeaning": "remote control",
+      "sourceEnglish": "remote control",
+      "category": "Guest Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "리모컨으로 텔레비전을 켜요.",
+        "romanization": "Rimokeoneuro tellebijeoneul kyeoyo.",
+        "tamilMeaning": "ரிமோட்டால் தொலைக்காட்சியை இயக்குகிறேன்.",
+        "englishMeaning": "I turn on the TV with the remote control.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "guest-room-items"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v038",
+      "chapter": 51,
+      "korean": "헤어드라이어",
+      "romanization": "heeodeuraieo",
+      "tamilMeaning": "தலைமுடி உலர்த்தி.",
+      "englishMeaning": "hair dryer",
+      "sourceEnglish": "hair dryer",
+      "category": "Guest Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "헤어드라이어로 머리를 말려요.",
+        "romanization": "Heeodeuraieoro meorireul mallyeoyo.",
+        "tamilMeaning": "தலைமுடி உலர்த்தியால் முடியை உலர்த்துகிறேன்.",
+        "englishMeaning": "I dry my hair with a hair dryer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "guest-room-items"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v039",
+      "chapter": 51,
+      "korean": "슬리퍼",
+      "romanization": "seullipeo",
+      "tamilMeaning": "ஸ்லிப்பர்கள்; வீட்டுக்குள் அணியும் செருப்பு.",
+      "englishMeaning": "slippers",
+      "sourceEnglish": "slippers",
+      "category": "Guest Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "객실에서는 슬리퍼를 신어요.",
+        "romanization": "Gaeksireseoneun seullipeoreul sineoyo.",
+        "tamilMeaning": "விருந்தினர் அறையில் ஸ்லிப்பர்களை அணிகிறேன்.",
+        "englishMeaning": "I wear slippers in the guest room.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "guest-room-items"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v040",
+      "chapter": 51,
+      "korean": "옷걸이",
+      "romanization": "otgeori",
+      "tamilMeaning": "துணி மாட்டும் ஹேங்கர்.",
+      "englishMeaning": "hanger",
+      "sourceEnglish": "hanger",
+      "category": "Guest Room Items",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "옷걸이에 재킷을 걸었어요.",
+        "romanization": "Otgeorie jaekiseul georeosseoyo.",
+        "tamilMeaning": "ஹேங்கரில் ஜாக்கெட்டை மாட்டினேன்.",
+        "englishMeaning": "I hung the jacket on the hanger.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "guest-room-items"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v041",
+      "chapter": 51,
+      "korean": "스낵",
+      "romanization": "seunaek",
+      "tamilMeaning": "சிற்றுண்டி; நொறுக்குத் தீனி.",
+      "englishMeaning": "snacks",
+      "sourceEnglish": "snacks",
+      "category": "Room Care Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스낵은 테이블 위에 있어요.",
+        "romanization": "Seunaegeun teibeul wie isseoyo.",
+        "tamilMeaning": "சிற்றுண்டி மேசையின் மேல் இருக்கிறது.",
+        "englishMeaning": "The snacks are on the table.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "room-care-related-words"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v042",
+      "chapter": 51,
+      "korean": "DND 카드",
+      "romanization": "diendi kadeu",
+      "tamilMeaning": "‘தொந்தரவு செய்ய வேண்டாம்’ அட்டை.",
+      "englishMeaning": "do not disturb card",
+      "sourceEnglish": "do not disturb card",
+      "category": "Room Care Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "문에 DND 카드가 걸려 있어요.",
+        "romanization": "Mune diendi kadeuga geollyeo isseoyo.",
+        "tamilMeaning": "கதவில் ‘தொந்தரவு செய்ய வேண்டாம்’ அட்டை தொங்குகிறது.",
+        "englishMeaning": "There is a do not disturb card hanging on the door.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "room-care-related-words"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v043",
+      "chapter": 51,
+      "korean": "메이드 보고서",
+      "romanization": "meideu bogoseo",
+      "tamilMeaning": "அறைப் பணியாளர் அறிக்கை.",
+      "englishMeaning": "maid report",
+      "sourceEnglish": "maid report",
+      "category": "Room Care Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "청소하기 전에 메이드 보고서를 확인해요.",
+        "romanization": "Cheongsohagi jeone meideu bogoseoreul hwaginhaeyo.",
+        "tamilMeaning": "சுத்தம் செய்யும் முன் அறைப் பணியாளர் அறிக்கையைச் சரிபார்க்கிறேன்.",
+        "englishMeaning": "I check the maid report before I clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "room-care-related-words"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v044",
+      "chapter": 51,
+      "korean": "메이크업 카드",
+      "romanization": "meikeueop kadeu",
+      "tamilMeaning": "‘அறையைச் சுத்தம் செய்யவும்’ அட்டை.",
+      "englishMeaning": "a card asking for the room to be cleaned",
+      "sourceEnglish": "makeup card",
+      "category": "Room Care Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손님이 문에 메이크업 카드를 걸었어요.",
+        "romanization": "Sonnimi mune meikeueop kadeureul georeosseoyo.",
+        "tamilMeaning": "விருந்தினர் கதவில் ‘அறையைச் சுத்தம் செய்யவும்’ அட்டையைத் தொங்கவிட்டார்.",
+        "englishMeaning": "The guest hung the makeup card on the door.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-51",
+        "room-care-related-words"
+      ],
+      "sourcePage": 220
+    },
+    {
+      "id": "ch51-v045",
+      "chapter": 51,
+      "korean": "가져다 놓다",
+      "romanization": "gajyeoda nota",
+      "tamilMeaning": "எடுத்துச் சென்று வைத்தல்.",
+      "englishMeaning": "to place/put down",
+      "sourceEnglish": "to place/put down",
+      "category": "Room Care Words",
+      "image": "/images/chapter-51/vocabulary/items/ch51-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "객실에 새 수건을 가져다 놓았어요.",
+        "romanization": "Gaeksire sae sugeoneul gajyeoda noasseoyo.",
+        "tamilMeaning": "விருந்தினர் அறையில் புதிய துண்டுகளைக் கொண்டு போய் வைத்தேன்.",
+        "englishMeaning": "I took new towels to the guest room and put them there.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-51",
+        "room-care-related-words"
+      ],
+      "sourcePage": 220
+    }
+  ]
+}

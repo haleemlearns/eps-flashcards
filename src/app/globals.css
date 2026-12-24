@@ -1682,3 +1682,17 @@ html.dark .speech-fallback-message { color: #f0d09e; }
 @media (min-width: 761px) and (max-width: 1024px) {
   .book-word-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Keep chapter titles clear of the opener picture on tablets and phones. */
+@media (max-width: 1024px) and (min-width: 761px) {
+  .chapter-hero-flag { right: 3%; width: min(163px, 92%); }
+}
+@media (max-width: 480px) {
+  .chapter-detail-hero { grid-template-columns: minmax(0, 1fr); }
+  .chapter-hero-art { order: -1; min-height: 142px; margin-bottom: 12px; }
+  .chapter-hero-halo { right: auto; left: calc(50% - 74px); }
+  .chapter-hero-flag { top: 9px; right: auto; left: calc(50% - 56px); }
+  .chapter-hero-sticker { top: 0; right: auto; left: calc(50% + 4px); max-width: 48%; }
+  .chapter-hero-mini { right: auto; bottom: 4px; left: calc(50% - 118px); }
+  .chapter-hero-description { max-width: 320px; }
+}

@@ -1,0 +1,2168 @@
+{
+  "chapter": 49,
+  "sourceFile": "49.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-23",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 196–205. The sidecar preserves the opener and objectives, all 31 vocabulary entries from pages 197 and 200, the unanswered matching, blank-filling, and picture-dialogue exercises, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the wire-connection article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 268–272 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 268, 269, 270, 271, and 272 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. Matching, blank-filling, word-bank and grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "The four related words on page 197 and the three related words on page 200 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+    "Page 197 glosses 사갱 as shaft, 수갱 as drainage shaft, and 탄광 as coal mining. These glosses are kept as Textbook English. The page 197 drawing shows 사갱 as a sloping passage and 수갱 as an upright shaft with the winch, so the cards add inclined shaft and vertical shaft as learner support; the 탄광 card adds coal mine.",
+    "Page 197 glosses 막장 as mine/mining site, while the conversations on pages 199 and 202 translate it as section. Page 200 translates 버력 as impurities, and the page 199 conversation uses the same English word for 불순물. All printed translations are kept.",
+    "Three small print oddities are kept as printed: the page 198 example says 권양기 타고 without 를 in the question but 권양기를 타고 in the answer, page 200 dialogue 1 ends with an extra period, and the page 202 English says gottan instead of gotten.",
+    "The page 203 wire-connection steps are kept as printed and are for reading practice only. They are not a safety guide for electrical work.",
+    "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 196,
+      "title": {
+        "korean": "광물 자원 개발 생산",
+        "sourceEnglish": "Mineral Resource Development and Production",
+        "learnerTamil": "கனிம வள மேம்பாடும் உற்பத்தியும்"
+      },
+      "image": "/images/chapter-49/source-pages/page-196.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "광물 자원 개발 생산",
+            "sourceEnglish": "Mineral Resource Development and Production",
+            "learnerTamil": "கனிம வள மேம்பாடும் உற்பத்தியும்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/hero-mineral-resource-development.webp",
+            "alt": "Printed page 196 Chapter 49 opener showing two hands holding lumps of black coal, plus two speech bubbles about bringing the foreman, who is busy with explosives.",
+            "width": 1655,
+            "height": 1570
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -던 · -느라고",
+              "learnerEnglish": "Grammar: -던 · -느라고"
+            },
+            {
+              "korean": "갱도 시설 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Tunnel Facilities",
+              "learnerTamil": "சுரங்கப் பாதை வசதிகள் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "채광 및 광석 운반 작업 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Mining and Ore Transport Operations",
+              "learnerTamil": "கனிமம் வெட்டியெடுத்தல், கனிமத்தை எடுத்துச் செல்லுதல் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 전선 접속 방법",
+              "sourceEnglish": "Culture & Information: Method of Connecting Electric Wires",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: மின்கம்பிகளை இணைக்கும் முறை"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "반장님을 모셔 올까요?",
+              "learnerEnglish": "Shall I bring the foreman here?",
+              "learnerTamil": "மேற்பார்வையாளரை அழைத்து வரட்டுமா?"
+            },
+            {
+              "korean": "반장님은 폭약 작업을 하느라고 바쁘실 거예요.",
+              "learnerEnglish": "The foreman is probably busy working with the explosives.",
+              "learnerTamil": "மேற்பார்வையாளர் வெடிமருந்து வேலை செய்துகொண்டிருப்பதால் மும்முரமாக இருப்பார்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 196,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "갱도 시설에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about tunnel facilities.",
+              "learnerTamil": "சுரங்கப் பாதை வசதிகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "채광 및 광석 운반 작업에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about mining and ore transport operations.",
+              "learnerTamil": "கனிமம் வெட்டியெடுக்கும் வேலையையும் கனிமத்தை எடுத்துச் செல்லும் வேலையையும் பற்றிக் கேட்டுப் பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 197,
+      "title": {
+        "korean": "어휘 1 · 갱도 시설 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Tunnel Facilities",
+        "learnerTamil": "சொற்கள் 1 · சுரங்கப் பாதை வசதிகள்"
+      },
+      "image": "/images/chapter-49/source-pages/page-197.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "tunnel-facilities-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "갱도 시설 관련 어휘",
+            "sourceEnglish": "Tunnel Facilities",
+            "learnerTamil": "சுரங்கப் பாதை வசதிகள் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 197,
+            "verification": "verified",
+            "note": "사갱 is glossed there as shaft and 수갱 as drainage shaft. The drawing shows a sloping passage and an upright shaft."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/vocabulary/tunnel-facilities.webp",
+            "alt": "Printed page 197 cutaway drawing of a coal mine with twelve labels: a tunnel entrance and coal washery above ground, and shafts, work areas, a mantrip, mine carts, a winch, and a miner below ground.",
+            "width": 1340,
+            "height": 691
+          },
+          "vocabularyIds": [
+            "ch49-v001",
+            "ch49-v002",
+            "ch49-v003",
+            "ch49-v004",
+            "ch49-v005",
+            "ch49-v006",
+            "ch49-v007",
+            "ch49-v008",
+            "ch49-v009",
+            "ch49-v010",
+            "ch49-v011",
+            "ch49-v012"
+          ]
+        },
+        {
+          "id": "tunnel-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 197,
+            "verification": "verified",
+            "note": "The blue strip below the page 197 drawing contains four related words. 탄광 is glossed there as coal mining."
+          },
+          "vocabularyIds": [
+            "ch49-v013",
+            "ch49-v014",
+            "ch49-v015",
+            "ch49-v016"
+          ]
+        },
+        {
+          "id": "tunnel-facilities-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 197,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/tunnel-facilities-matching.webp",
+            "alt": "Printed page 197 four mine words to match with four descriptions; none is connected.",
+            "width": 1340,
+            "height": 494
+          },
+          "activities": [
+            {
+              "id": "tunnel-facilities-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 권양기",
+                  "learnerEnglish": "(1) winch",
+                  "learnerTamil": "(1) வின்ச்"
+                },
+                {
+                  "korean": "(2) 갱구",
+                  "learnerEnglish": "(2) tunnel entrance",
+                  "learnerTamil": "(2) சுரங்க நுழைவாயில்"
+                },
+                {
+                  "korean": "(3) 막장",
+                  "learnerEnglish": "(3) mine/mining site",
+                  "learnerTamil": "(3) சுரங்கத்தின் உள்முனை"
+                },
+                {
+                  "korean": "(4) 광차",
+                  "learnerEnglish": "(4) mine cart",
+                  "learnerTamil": "(4) கனிம வண்டி"
+                },
+                {
+                  "korean": "갱의 입구",
+                  "learnerEnglish": "the entrance to a mine",
+                  "learnerTamil": "சுரங்கத்தின் நுழைவுப் பகுதி"
+                },
+                {
+                  "korean": "수갱을 이동할 때 타는 기구",
+                  "learnerEnglish": "a device you ride when moving through the vertical shaft",
+                  "learnerTamil": "செங்குத்தான சுரங்கக் குழியில் நகரும்போது ஏறிச் செல்லும் சாதனம்"
+                },
+                {
+                  "korean": "갱도의 가장 마지막 장소",
+                  "learnerEnglish": "the very last place in a tunnel",
+                  "learnerTamil": "சுரங்கப் பாதையின் கடைசி இடம்"
+                },
+                {
+                  "korean": "광석을 운반할 때 사용하는 기구",
+                  "learnerEnglish": "a device used for carrying ore",
+                  "learnerTamil": "கனிமக் கல்லை எடுத்துச் செல்லப் பயன்படும் சாதனம்"
+                }
+              ],
+              "note": "The four terms and four descriptions are printed in source order; no matching lines are drawn and no matches are assigned."
+            }
+          ]
+        },
+        {
+          "id": "tunnel-facilities-blank-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "빈칸에 알맞은 말을 쓰세요.",
+            "sourceEnglish": "Write the correct words in the blanks.",
+            "learnerTamil": "வெற்றிடங்களில் பொருத்தமான சொற்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 197,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/tunnel-facilities-blanks.webp",
+            "alt": "Printed page 197 four short dialogues, each with one unanswered blank.",
+            "width": 1340,
+            "height": 581
+          },
+          "activities": [
+            {
+              "id": "tunnel-facilities-blanks",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "빈칸에 알맞은 말을 쓰세요.",
+                "sourceEnglish": "Write the correct words in the blanks.",
+                "learnerTamil": "வெற்றிடங்களில் பொருத்தமான சொற்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "tunnel-facilities-blank-1",
+                  "prompt": {
+                    "korean": "(1) 가: 직업이 뭐예요?\n나: 저는 ____________________이에요/예요. 석회석을 캐는 일을 해요.",
+                    "learnerEnglish": "(1) A: What is your job?\nB: I am ____________________. My work is digging limestone.",
+                    "learnerTamil": "(1) அ: உங்கள் தொழில் என்ன?\nஆ: நான் ____________________. சுண்ணாம்புக்கல் வெட்டியெடுக்கும் வேலை செய்கிறேன்."
+                  }
+                },
+                {
+                  "id": "tunnel-facilities-blank-2",
+                  "prompt": {
+                    "korean": "(2) 가: 캐낸 석탄은 어디에 모아요?\n나: 갱 안에 있는 ____________________에 모았다가 선탄장으로 보내요.",
+                    "learnerEnglish": "(2) A: Where do you gather the coal you have dug out?\nB: We gather it in ____________________ inside the mine and then send it to the coal washery.",
+                    "learnerTamil": "(2) அ: வெட்டியெடுத்த நிலக்கரியை எங்கே சேர்ப்பீர்கள்?\nஆ: சுரங்கத்தின் உள்ளே இருக்கும் ____________________ இல் சேர்த்து, பிறகு நிலக்கரி கழுவும் இடத்திற்கு அனுப்புவோம்."
+                  }
+                },
+                {
+                  "id": "tunnel-facilities-blank-3",
+                  "prompt": {
+                    "korean": "(3) 가: ____________________에서는 무슨 일을 해요?\n나: 못 쓰는 돌을 골라내고 출하 준비를 해요.",
+                    "learnerEnglish": "(3) A: What work do you do in ____________________?\nB: We pick out the useless stones and prepare for shipping.",
+                    "learnerTamil": "(3) அ: ____________________ இல் என்ன வேலை செய்வீர்கள்?\nஆ: பயன்படாத கற்களைப் பொறுக்கி அகற்றி, வெளியே அனுப்பத் தயார் செய்வோம்."
+                  }
+                },
+                {
+                  "id": "tunnel-facilities-blank-4",
+                  "prompt": {
+                    "korean": "(4) 가: 지금 뭐 하고 있어요?\n나: ____________________에 석탄을 싣고 있어요.",
+                    "learnerEnglish": "(4) A: What are you doing now?\nB: I am loading coal into ____________________.",
+                    "learnerTamil": "(4) அ: இப்போது என்ன செய்துகொண்டிருக்கிறீர்கள்?\nஆ: ____________________ இல் நிலக்கரியை ஏற்றிக்கொண்டிருக்கிறேன்."
+                  }
+                }
+              ],
+              "note": "All four blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 198,
+      "title": {
+        "korean": "문법 1 · -던",
+        "sourceEnglish": "GRAMMAR 1 · -던",
+        "learnerTamil": "இலக்கணம் 1 · -던"
+      },
+      "image": "/images/chapter-49/source-pages/page-198.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "deon-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-던",
+            "learnerEnglish": "Grammar: -던",
+            "learnerTamil": "கடந்தகாலத்தை நினைவுகூரும் -던"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 198,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/grammar/deon-pattern.webp",
+            "alt": "Printed page 198 explanation of -던 in Korean and English, with three example sentences.",
+            "width": 1340,
+            "height": 649
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-던’은 동사, 형용사에 붙어 뒤에 오는 명사를 꾸며 주면서 과거의 어떤 일이나 상태를 다시 떠올림을 나타낸다. 동사에 붙으면 과거의 어떤 일이 완료되지 않았음을 나타내고, 형용사에 붙으면 과거의 어떤 상태를 나타낸다.",
+              "sourceEnglish": "‘-던’ is attached to verbs and adjectives to modify the following noun that indicates recollection about a past event or state. When attached to a verb, it indicates that a past event was not completed, and when attached to an adjective, it indicates a past state.",
+              "learnerTamil": "‘-던’ வினைச்சொல்லுடனும் பெயரடையுடனும் சேர்ந்து, அடுத்து வரும் பெயர்ச்சொல்லை விவரித்து, கடந்தகால நிகழ்வையோ நிலையையோ மீண்டும் நினைவுகூர்வதைக் காட்டுகிறது. வினைச்சொல்லுடன் சேர்ந்தால் கடந்தகால நிகழ்வு முடிவடையவில்லை என்பதையும், பெயரடையுடன் சேர்ந்தால் கடந்தகால நிலையையும் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업대 위에 있던 플라이어가 안 보여요.",
+              "learnerEnglish": "I cannot see the pliers that were on the workbench.",
+              "learnerTamil": "வேலை மேசையின் மேல் இருந்த பிளையர்ஸைக் காணவில்லை."
+            },
+            {
+              "korean": "새 기계는 전에 쓰던 것보다 작동이 잘 돼요.",
+              "learnerEnglish": "The new machine works better than the one we used before.",
+              "learnerTamil": "புதிய இயந்திரம் முன்பு பயன்படுத்தியதைவிட நன்றாக இயங்குகிறது."
+            },
+            {
+              "korean": "사장님이 부르셔서 하던 일을 멈추고 사무실로 갔어요.",
+              "learnerEnglish": "The boss called me, so I stopped what I was doing and went to the office.",
+              "learnerTamil": "முதலாளி அழைத்ததால் செய்துகொண்டிருந்த வேலையை நிறுத்திவிட்டு அலுவலகத்திற்குச் சென்றேன்."
+            }
+          ]
+        },
+        {
+          "id": "deon-word-bank-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 198,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/deon-word-bank.webp",
+            "alt": "Printed page 198 four-item word bank above four sentences with unanswered blanks.",
+            "width": 1340,
+            "height": 495
+          },
+          "activities": [
+            {
+              "id": "deon-word-bank-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "일하다",
+                  "learnerEnglish": "to work",
+                  "learnerTamil": "வேலை செய்தல்"
+                },
+                {
+                  "korean": "있다",
+                  "learnerEnglish": "to be, to exist",
+                  "learnerTamil": "இருத்தல்"
+                },
+                {
+                  "korean": "사용하다",
+                  "learnerEnglish": "to use",
+                  "learnerTamil": "பயன்படுத்துதல்"
+                },
+                {
+                  "korean": "싣다",
+                  "learnerEnglish": "to load",
+                  "learnerTamil": "ஏற்றுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "deon-word-bank-1",
+                  "prompt": {
+                    "korean": "(1) 막장에서 광차에 석탄을 ____________________ 분이 반장님이에요.",
+                    "learnerEnglish": "(1) The person who ____________________ coal into the mine cart at the mining site is the foreman.",
+                    "learnerTamil": "(1) தோண்டும் இடத்தில் கனிம வண்டியில் நிலக்கரியை ____________________ நபர்தான் மேற்பார்வையாளர்."
+                  }
+                },
+                {
+                  "id": "deon-word-bank-2",
+                  "prompt": {
+                    "korean": "(2) 저기가 제가 ____________________ 탄광이에요.",
+                    "learnerEnglish": "(2) Over there is the coal mine where I ____________________.",
+                    "learnerTamil": "(2) அங்கே இருப்பதுதான் நான் ____________________ நிலக்கரிச் சுரங்கம்."
+                  }
+                },
+                {
+                  "id": "deon-word-bank-3",
+                  "prompt": {
+                    "korean": "(3) 휴게실에 ____________________ 선풍기는 어디로 가져갔어요?",
+                    "learnerEnglish": "(3) Where did you take the fan that ____________________ in the break room?",
+                    "learnerTamil": "(3) ஓய்வறையில் ____________________ மின்விசிறியை எங்கே கொண்டு சென்றீர்கள்?"
+                  }
+                },
+                {
+                  "id": "deon-word-bank-4",
+                  "prompt": {
+                    "korean": "(4) 이 컴퓨터는 아궁 씨가 ____________________ 거예요.",
+                    "learnerEnglish": "(4) This computer is the one that Agung ____________________.",
+                    "learnerTamil": "(4) இந்தக் கணினி அகுங் ____________________ கணினி."
+                  }
+                }
+              ],
+              "note": "No example is completed in this exercise; the word bank and all four blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "deon-picture-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+            "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+            "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 198,
+            "verification": "verified",
+            "note": "In the example, the question prints 권양기 타고 without 를, while the answer prints 권양기를 타고. Both are kept as printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/deon-picture-conversations.webp",
+            "alt": "Printed page 198 one completed example with a person on a winch, and four picture prompts: carts in the tippling room, a man putting up a net fence, a welder, and concrete being poured.",
+            "width": 1340,
+            "height": 787
+          },
+          "examples": [
+            {
+              "korean": "권양기를 타고 내려가다 / 반장님\n가: 권양기 타고 내려가던 사람이 누구예요?\n나: 권양기를 타고 내려가던 사람은 반장님이에요.",
+              "learnerEnglish": "go down on the winch / the foreman\nA: Who was the person going down on the winch?\nB: The person going down on the winch was the foreman.",
+              "learnerTamil": "வின்ச்சில் ஏறிக் கீழே இறங்குதல் / மேற்பார்வையாளர்\nஅ: வின்ச்சில் கீழே இறங்கிக்கொண்டிருந்தவர் யார்?\nஆ: வின்ச்சில் கீழே இறங்கிக்கொண்டிருந்தவர் மேற்பார்வையாளர்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "deon-picture-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+                "sourceEnglish": "Look at the pictures and practice speaking as shown in the example.",
+                "learnerTamil": "படங்களைப் பார்த்து, எடுத்துக்காட்டைப் போல உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 티플링실에서 일하다 / 왕민",
+                  "learnerEnglish": "(1) work in the tippling room / Wangmin",
+                  "learnerTamil": "(1) டிப்ளிங் அறையில் வேலை செய்தல் / வாங்மின்"
+                },
+                {
+                  "korean": "(2) 울타리망을 치다 / 다린두",
+                  "learnerEnglish": "(2) put up a net fence / Thalindu",
+                  "learnerTamil": "(2) வலை வேலி அமைத்தல் / தரிந்து"
+                },
+                {
+                  "korean": "(3) 아까 용접을 하다 / 아궁",
+                  "learnerEnglish": "(3) weld a while ago / Agung",
+                  "learnerTamil": "(3) சற்று முன் வெல்டிங் செய்தல் / அகுங்"
+                },
+                {
+                  "korean": "(4) 콘크리트를 타설하다 / 유수프",
+                  "learnerEnglish": "(4) pour concrete / Yusuf",
+                  "learnerTamil": "(4) கான்கிரீட் ஊற்றுதல் / யூசுஃப்"
+                }
+              ],
+              "note": "Only the printed example is complete; the four picture prompts remain speaking cues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 199,
+      "title": {
+        "korean": "대화 1",
+        "sourceEnglish": "CONVERSATION 1",
+        "learnerEnglish": "Working at the coal washery",
+        "learnerTamil": "உரையாடல் 1 · நிலக்கரி கழுவும் இடத்தில் வேலை"
+      },
+      "image": "/images/chapter-49/source-pages/page-199.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "coal-washery-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 199,
+            "verification": "verified",
+            "note": "Printed audio track 268; no playable recording was supplied or found. This page translates 막장 as section."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/conversation/coal-washery-dialogue.webp",
+            "alt": "Printed page 199 conversation between Wangmin and the foreman about moving to the coal washery, with a photo of two miners in helmets drilling into a rock wall.",
+            "width": 1352,
+            "height": 891
+          },
+          "audio": {
+            "track": 268,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "반장님, 오늘도 4번 막장에서 작업하면 돼요?",
+                  "sourceEnglish": "Banjangnim, can we work in section 4 today again?",
+                  "learnerTamil": "மேற்பார்வையாளரே, இன்றும் 4-ஆம் எண் தோண்டும் இடத்தில் வேலை செய்யலாமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "아니요, 왕민 씨하고 장웨이 씨는 선탄장으로 가세요. 내일 석탄 출하를 해야 돼서 일손이 더 필요하대요.",
+                  "sourceEnglish": "No, could you and Zhangwei please go to the coal washery? They said they need more workers because they have to ship the coal tomorrow.",
+                  "learnerTamil": "இல்லை, வாங்மின், நீங்களும் ஜாங்வெய்யும் நிலக்கரி கழுவும் இடத்திற்குச் செல்லுங்கள். நாளை நிலக்கரியை வெளியே அனுப்ப வேண்டியிருப்பதால் வேலைக்கு இன்னும் ஆட்கள் தேவை என்று சொன்னார்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "선탄장요? 거기서는 뭘 하면 돼요?",
+                  "sourceEnglish": "The coal washery? What shall we do there?",
+                  "learnerTamil": "நிலக்கரி கழுவும் இடமா? அங்கே என்ன செய்ய வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "선탄장에서는 큰 석탄을 부수고 불순물을 골라내야 돼요. 세척도 하고요. 내일까지 거기서 일하고 모레부터는 다시 4번 막장으로 오세요.",
+                  "sourceEnglish": "In the coal washery we need to break up the large coal and pick out the impurities. We'll also need to clean it. Work there until tomorrow and come back to section 4 the day after.",
+                  "learnerTamil": "அங்கே பெரிய நிலக்கரியை உடைத்து, அசுத்தங்களைப் பொறுக்கி அகற்ற வேண்டும். கழுவும் வேலையும் செய்ய வேண்டும். நாளை வரை அங்கே வேலை செய்துவிட்டு, நாளை மறுநாள் முதல் மீண்டும் 4-ஆம் எண் தோண்டும் இடத்திற்கு வாருங்கள்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "알겠습니다. 그런데 선탄장은 어디 있어요?",
+                  "sourceEnglish": "Got it. But where is the coal washery?",
+                  "learnerTamil": "சரி. ஆனால் நிலக்கரி கழுவும் இடம் எங்கே இருக்கிறது?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "갱구 오른쪽에 있어요.",
+                  "sourceEnglish": "It's on the right side of the tunnel entrance.",
+                  "learnerTamil": "சுரங்க நுழைவாயிலின் வலது பக்கத்தில் இருக்கிறது."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "coal-washery-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 199,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/coal-washery-answer-me.webp",
+            "alt": "Printed page 199 two unanswered comprehension questions about where Wangmin will work and what is done in the coal washery.",
+            "width": 1344,
+            "height": 242
+          },
+          "activities": [
+            {
+              "id": "coal-washery-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "coal-washery-question-1",
+                  "prompt": {
+                    "korean": "왕민 씨는 오늘 어디에서 작업할 거예요?",
+                    "sourceEnglish": "Where will Wangmin work today?",
+                    "learnerTamil": "வாங்மின் இன்று எங்கே வேலை செய்யப் போகிறார்?"
+                  }
+                },
+                {
+                  "id": "coal-washery-question-2",
+                  "prompt": {
+                    "korean": "선탄장에서는 무슨 일을 해요?",
+                    "sourceEnglish": "What do they do in the coal washery?",
+                    "learnerTamil": "நிலக்கரி கழுவும் இடத்தில் என்ன வேலை செய்வார்கள்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "tippling-room-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 199,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/tippling-room-speaking.webp",
+            "alt": "Printed page 199 completed sample dialogue and two speaking cue sets about places in the mine, beside a drawing of two mine carts loaded with coal.",
+            "width": 1344,
+            "height": 456
+          },
+          "examples": [
+            {
+              "korean": "가: 티플링실이 어디예요?\n나: 우리가 어제 일하던 곳이 티플링실이에요. 그런데 왜요?\n가: 반장님이 거기로 오라고 하셔서요.",
+              "learnerEnglish": "A: Where is the tippling room?\nB: The place where we were working yesterday is the tippling room. But why?\nA: Because the foreman told us to come there.",
+              "learnerTamil": "அ: டிப்ளிங் அறை எங்கே இருக்கிறது?\nஆ: நாம் நேற்று வேலை செய்துகொண்டிருந்த இடம்தான் டிப்ளிங் அறை. ஆனால் ஏன் கேட்கிறீர்கள்?\nஅ: மேற்பார்வையாளர் அங்கே வரச் சொன்னார், அதனால்தான்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "tippling-room-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "티플링실, 우리가 어제 일하다",
+                  "learnerEnglish": "the tippling room, we worked yesterday",
+                  "learnerTamil": "டிப்ளிங் அறை, நாம் நேற்று வேலை செய்தல்"
+                },
+                {
+                  "korean": "4번 막장, 아까 우리가 컨베이어를 설치하다",
+                  "learnerEnglish": "mining site 4, we installed the conveyor belt a while ago",
+                  "learnerTamil": "4-ஆம் எண் தோண்டும் இடம், சற்று முன் நாம் கன்வேயரைப் பொருத்துதல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "hieut-after-final-consonants-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 199,
+            "verification": "verified",
+            "note": "Printed audio track 269; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/pronunciation/hieut-after-final-consonants.webp",
+            "alt": "Printed page 199 pronunciation rule for the final consonants ㄱ, ㄷ, ㅂ, and ㅈ followed by ㅎ, with seven example words and their pronunciation in brackets.",
+            "width": 1344,
+            "height": 367
+          },
+          "audio": {
+            "track": 269,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "받침 ‘ㄱ, ㄷ, ㅂ, ㅈ’이 뒤 음절 첫소리 ‘ㅎ’와 결합되는 경우, 두 음을 합쳐서 [ㅋ, ㅌ, ㅍ, ㅊ]로 발음한다.",
+              "sourceEnglish": "When final consonants ‘ㄱ, ㄷ, ㅂ, ㅈ’ combine with the initial consonant ‘ㅎ’ in the following syllable, the two sounds combine and are pronounced as [ㅋ, ㅌ, ㅍ, ㅊ] respectively.",
+              "learnerTamil": "இறுதி மெய் ‘ㄱ, ㄷ, ㅂ, ㅈ’ அடுத்த அசையின் முதல் ஒலியான ‘ㅎ’-உடன் சேரும்போது, இரண்டு ஒலிகளும் இணைந்து முறையே [ㅋ, ㅌ, ㅍ, ㅊ] என்று உச்சரிக்கப்படுகின்றன."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 특히[트키], 역할[여칼], 맏형[마텽], 입학[이팍]",
+              "learnerEnglish": "especially, role, eldest brother, entering a school",
+              "learnerTamil": "குறிப்பாக, பங்கு (கடமை), மூத்த அண்ணன், பள்ளியில் சேர்தல்"
+            },
+            {
+              "korean": "(2) 먹히다[머키다], 좁히다[조피다], 꽂히다[꼬치다]",
+              "learnerEnglish": "to be eaten, to make narrower, to be stuck in",
+              "learnerTamil": "உண்ணப்படுதல், இடைவெளியைக் குறைத்தல், குத்தி நிற்குமாறு செருகப்படுதல்"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 200,
+      "title": {
+        "korean": "어휘 2 · 채광 및 광석 운반 작업 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Mining and Ore Transport Operations",
+        "learnerTamil": "சொற்கள் 2 · கனிமம் வெட்டியெடுத்தல், எடுத்துச் செல்லுதல்"
+      },
+      "image": "/images/chapter-49/source-pages/page-200.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "mining-and-ore-transport-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "채광 및 광석 운반 작업 관련 어휘",
+            "sourceEnglish": "Mining and Ore Transport Operations",
+            "learnerTamil": "கனிமம் வெட்டியெடுத்தல், கனிமத்தை எடுத்துச் செல்லுதல் தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 200,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/vocabulary/mining-and-ore-transport.webp",
+            "alt": "Printed page 200 grid of twelve labeled pictures: eight mining tasks from drilling and blasting to scooping up coal, then a rock drill, a sledgehammer, a conveyor belt, and a scraper.",
+            "width": 1345,
+            "height": 931
+          },
+          "vocabularyIds": [
+            "ch49-v017",
+            "ch49-v018",
+            "ch49-v019",
+            "ch49-v020",
+            "ch49-v021",
+            "ch49-v022",
+            "ch49-v023",
+            "ch49-v024",
+            "ch49-v025",
+            "ch49-v026",
+            "ch49-v027",
+            "ch49-v028"
+          ]
+        },
+        {
+          "id": "mining-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 200,
+            "verification": "verified",
+            "note": "The blue strip below the page 200 pictures contains three related words. 채탄 is glossed there as coal mining, the same English that page 197 prints for 탄광."
+          },
+          "vocabularyIds": [
+            "ch49-v029",
+            "ch49-v030",
+            "ch49-v031"
+          ]
+        },
+        {
+          "id": "mining-picture-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 200,
+            "verification": "verified",
+            "note": "Dialogue 1 is printed with an extra period at the end; it is kept."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/mining-picture-conversations.webp",
+            "alt": "Printed page 200 four picture prompts (a long-handled tool with a heavy metal head, a worker sorting a tray of black lumps, an orange power tool, and two metal bars fixed on wooden ties), each beside a short dialogue with unanswered blanks.",
+            "width": 1345,
+            "height": 856
+          },
+          "activities": [
+            {
+              "id": "mining-picture-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "mining-picture-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 뭘 가지고 올까요?\n나: ____________________을/를 가지고 오세요. .",
+                    "learnerEnglish": "(1) A: What should I bring?\nB: Please bring ____________________.",
+                    "learnerTamil": "(1) அ: என்ன கொண்டு வரட்டும்?\nஆ: ____________________ கொண்டு வாருங்கள்."
+                  }
+                },
+                {
+                  "id": "mining-picture-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: ____________________이/가 뭐예요?\n나: 못 쓰는 돌을 ____________________(이)라고 해요.",
+                    "learnerEnglish": "(2) A: What is ____________________?\nB: Useless stones are called ____________________.",
+                    "learnerTamil": "(2) அ: ____________________ என்றால் என்ன?\nஆ: பயன்படாத கற்களை ____________________ என்று சொல்வார்கள்."
+                  }
+                },
+                {
+                  "id": "mining-picture-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 이제 뭐 할까요?\n나: ____________________(으)로 바위에 구멍을 뚫으세요.",
+                    "learnerEnglish": "(3) A: What should I do now?\nB: Drill a hole in the rock with ____________________.",
+                    "learnerTamil": "(3) அ: இப்போது என்ன செய்யட்டும்?\nஆ: ____________________ ஆல் பாறையில் துளையிடுங்கள்."
+                  }
+                },
+                {
+                  "id": "mining-picture-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 뭘 해야 돼요?\n나: ____________________을/를 깔아야 돼요.",
+                    "learnerEnglish": "(4) A: What do we have to do?\nB: We have to lay ____________________.",
+                    "learnerTamil": "(4) அ: என்ன செய்ய வேண்டும்?\nஆ: ____________________ அமைக்க வேண்டும்."
+                  }
+                }
+              ],
+              "note": "All blanks in the four picture dialogues remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 201,
+      "title": {
+        "korean": "문법 2 · -느라고",
+        "sourceEnglish": "GRAMMAR 2 · -느라고",
+        "learnerTamil": "இலக்கணம் 2 · -느라고"
+      },
+      "image": "/images/chapter-49/source-pages/page-201.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "neurago-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-느라고",
+            "learnerEnglish": "Grammar: -느라고",
+            "learnerTamil": "எதிர்மறையான விளைவுக்கான காரணத்தைச் சொல்லும் -느라고"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/grammar/neurago-pattern.webp",
+            "alt": "Printed page 201 explanation of -느라고 in Korean and English, with three example sentences.",
+            "width": 1340,
+            "height": 541
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-느라고’는 동사에 붙어 앞의 내용이 부정적인 결과에 대한 이유나 원인임을 나타낸다.",
+              "sourceEnglish": "‘-느라고’ is attached to a verb to indicate that the preceding content is the reason or cause for a negative result.",
+              "learnerTamil": "‘-느라고’ வினைச்சொல்லுடன் சேர்ந்து, முன்னால் சொன்னது ஓர் எதிர்மறையான விளைவுக்கான காரணம் என்பதைக் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업장을 정리하느라고 조금 늦게 퇴근했어요.",
+              "learnerEnglish": "I left work a little late because I was tidying up the workplace.",
+              "learnerTamil": "பணியிடத்தை ஒழுங்குபடுத்தியதால் சிறிது தாமதமாக வேலை முடித்துச் சென்றேன்."
+            },
+            {
+              "korean": "오전에는 장비를 고치느라고 다른 일을 못 했어요.",
+              "learnerEnglish": "In the morning I could not do other work because I was repairing the equipment.",
+              "learnerTamil": "முற்பகலில் உபகரணத்தைப் பழுதுபார்த்துக்கொண்டிருந்ததால் வேறு வேலை செய்ய முடியவில்லை."
+            },
+            {
+              "korean": "아지자 씨는 밭에서 잡초를 뽑느라고 바쁜 것 같아요.",
+              "learnerEnglish": "Aziza seems to be busy pulling weeds in the field.",
+              "learnerTamil": "அசிசா வயலில் களை பிடுங்குவதில் மும்முரமாக இருப்பதாகத் தெரிகிறது."
+            }
+          ]
+        },
+        {
+          "id": "neurago-word-bank-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences with the correct options.",
+            "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/neurago-word-bank.webp",
+            "alt": "Printed page 201 four-item word bank above four sentences with unanswered blanks.",
+            "width": 1340,
+            "height": 534
+          },
+          "activities": [
+            {
+              "id": "neurago-word-bank-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences with the correct options.",
+                "learnerTamil": "சரியானவற்றைத் தேர்ந்தெடுத்து வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "도와주다",
+                  "learnerEnglish": "to help",
+                  "learnerTamil": "உதவி செய்தல்"
+                },
+                {
+                  "korean": "받다",
+                  "learnerEnglish": "to receive",
+                  "learnerTamil": "பெறுதல்"
+                },
+                {
+                  "korean": "깔다",
+                  "learnerEnglish": "to lay",
+                  "learnerTamil": "விரித்தல்; அமைத்தல்"
+                },
+                {
+                  "korean": "깨다",
+                  "learnerEnglish": "to break",
+                  "learnerTamil": "உடைத்தல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "neurago-word-bank-1",
+                  "prompt": {
+                    "korean": "(1) 어제는 프엉 씨를 ____________________ 늦게 퇴근했어요.",
+                    "learnerEnglish": "(1) Yesterday I left work late because I ____________________ Phuong.",
+                    "learnerTamil": "(1) நேற்று ஃபுவோங்கிற்கு ____________________ தாமதமாக வேலை முடித்துச் சென்றேன்."
+                  }
+                },
+                {
+                  "id": "neurago-word-bank-2",
+                  "prompt": {
+                    "korean": "(2) 큰 석탄을 ____________________ 왕민 씨가 부르는 걸 못 들었어요.",
+                    "learnerEnglish": "(2) I did not hear Wangmin calling because I ____________________ the large coal.",
+                    "learnerTamil": "(2) பெரிய நிலக்கரியை ____________________ வாங்மின் அழைத்தது எனக்குக் கேட்கவில்லை."
+                  }
+                },
+                {
+                  "id": "neurago-word-bank-3",
+                  "prompt": {
+                    "korean": "(3) 오전에는 안전 교육을 ____________________ 일을 못 했어요.",
+                    "learnerEnglish": "(3) In the morning I could not work because I ____________________ safety training.",
+                    "learnerTamil": "(3) முற்பகலில் பாதுகாப்புப் பயிற்சி ____________________ வேலை செய்ய முடியவில்லை."
+                  }
+                },
+                {
+                  "id": "neurago-word-bank-4",
+                  "prompt": {
+                    "korean": "(4) 왕민 씨는 지금 레일을 ____________________ 바쁜 것 같아요.",
+                    "learnerEnglish": "(4) Wangmin seems to be busy now because he ____________________ the rails.",
+                    "learnerTamil": "(4) வாங்மின் இப்போது தண்டவாளம் ____________________ மும்முரமாக இருப்பதாகத் தெரிகிறது."
+                  }
+                }
+              ],
+              "note": "No example is completed in this exercise; the word bank and all four blanks remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "neurago-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 201,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/neurago-conversations.webp",
+            "alt": "Printed page 201 one completed example and four short dialogues with blank answer lines, each followed by a cue in parentheses.",
+            "width": 1340,
+            "height": 830
+          },
+          "examples": [
+            {
+              "korean": "가: 왜 아직 점심을 못 먹었어요?\n나: 채탄 준비를 하느라고 점심을 못 먹었어요. (채탄 준비를 하다)",
+              "learnerEnglish": "A: Why haven't you had lunch yet?\nB: I couldn't have lunch because I was preparing for coal mining. (prepare for coal mining)",
+              "learnerTamil": "அ: ஏன் இன்னும் மதிய உணவு சாப்பிடவில்லை?\nஆ: நிலக்கரி வெட்டியெடுக்கத் தயார் செய்துகொண்டிருந்ததால் மதிய உணவு சாப்பிட முடியவில்லை. (நிலக்கரி வெட்டியெடுக்கத் தயார் செய்தல்)"
+            }
+          ],
+          "activities": [
+            {
+              "id": "neurago-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "neurago-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 왜 아직 퇴근을 못 했어요?\n나: ____________________. (푸캄 씨를 기다리다)",
+                    "learnerEnglish": "(1) A: Why haven't you left work yet?\nB: ____________________. (wait for Phukham)",
+                    "learnerTamil": "(1) அ: ஏன் இன்னும் வேலை முடித்துச் செல்லவில்லை?\nஆ: ____________________. (புகாமுக்காகக் காத்திருத்தல்)"
+                  }
+                },
+                {
+                  "id": "neurago-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 왜 내가 부르는 소리를 못 들었어요?\n나: ____________________. (다른 생각을 하다)",
+                    "learnerEnglish": "(2) A: Why didn't you hear me calling?\nB: ____________________. (think about something else)",
+                    "learnerTamil": "(2) அ: நான் அழைத்த சத்தம் ஏன் உங்களுக்குக் கேட்கவில்லை?\nஆ: ____________________. (வேறு எதையோ யோசித்தல்)"
+                  }
+                },
+                {
+                  "id": "neurago-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 왜 옷이 젖었어요?\n나: ____________________. (선탄장에서 세척 작업을 하다)",
+                    "learnerEnglish": "(3) A: Why are your clothes wet?\nB: ____________________. (do cleaning work at the coal washery)",
+                    "learnerTamil": "(3) அ: ஏன் உடை நனைந்திருக்கிறது?\nஆ: ____________________. (நிலக்கரி கழுவும் இடத்தில் கழுவும் வேலை செய்தல்)"
+                  }
+                },
+                {
+                  "id": "neurago-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 왜 아직 작업을 시작 못 했어요?\n나: ____________________. (오늘 할 일을 점검하다)",
+                    "learnerEnglish": "(4) A: Why haven't you started the work yet?\nB: ____________________. (check today's tasks)",
+                    "learnerTamil": "(4) அ: ஏன் இன்னும் வேலையைத் தொடங்கவில்லை?\nஆ: ____________________. (இன்று செய்ய வேண்டிய வேலைகளைச் சரிபார்த்தல்)"
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other four answer lines remain blank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 202,
+      "title": {
+        "korean": "대화 2",
+        "sourceEnglish": "CONVERSATION 2",
+        "learnerEnglish": "Installing explosives",
+        "learnerTamil": "உரையாடல் 2 · வெடிமருந்தைப் பொருத்துதல்"
+      },
+      "image": "/images/chapter-49/source-pages/page-202.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "explosives-installation-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 202,
+            "verification": "verified",
+            "note": "Printed audio track 270; no playable recording was supplied or found. The English prints ‘gottan’ for ‘gotten’ and translates 막장 as section; both are kept."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/conversation/explosives-installation-dialogue.webp",
+            "alt": "Printed page 202 conversation between Jihun and Wangmin about installing explosives, with a photo of a miner walking on rails through a timbered tunnel.",
+            "width": 1345,
+            "height": 958
+          },
+          "audio": {
+            "track": 270,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "지훈",
+              "speakerEnglish": "Jihun",
+              "lines": [
+                {
+                  "korean": "왕민 씨, 이제 폭약을 설치해도 되겠지요?",
+                  "sourceEnglish": "Wangmin, is it okay to install the explosives now?",
+                  "learnerTamil": "வாங்மின், இப்போது வெடிமருந்தைப் பொருத்தலாம் அல்லவா?"
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "네, 석탄이 거의 다 나온 것 같아요. 오늘은 석탄 덩어리가 크네요. 버력도 많고요.",
+                  "sourceEnglish": "Yes, it looks like we've gottan almost all of the coal out. The coal lumps are quite large today, and there are many impurities too.",
+                  "learnerTamil": "ஆம், நிலக்கரி கிட்டத்தட்ட முழுவதும் வெளியே வந்துவிட்டது போலிருக்கிறது. இன்று நிலக்கரிக் கட்டிகள் பெரியதாக இருக்கின்றன. கழிவுக் கற்களும் நிறைய இருக்கின்றன."
+                }
+              ]
+            },
+            {
+              "speaker": "지훈",
+              "speakerEnglish": "Jihun",
+              "lines": [
+                {
+                  "korean": "그렇죠? 그러면 이번에는 폭약 설치 간격을 좀 좁게 해야 될 것 같네요.",
+                  "sourceEnglish": "Yeah, right? Then this time I think we need to shorten the space between each explosive when we install them.",
+                  "learnerTamil": "ஆமாம் அல்லவா? அப்படியானால் இந்த முறை வெடிமருந்து பொருத்தும் இடைவெளியைச் சற்றுக் குறைக்க வேண்டும் என்று நினைக்கிறேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "과장님이 폭약을 설치하시죠? 과장님 모시고 올까요?",
+                  "sourceEnglish": "Shouldn't the gwajangnim install the explosives? Should I bring him here?",
+                  "learnerTamil": "மேலாளர்தானே வெடிமருந்தைப் பொருத்துவார்? மேலாளரை அழைத்து வரட்டுமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "지훈",
+              "speakerEnglish": "Jihun",
+              "lines": [
+                {
+                  "korean": "과장님은 지금 식사 중이세요. 다른 막장의 지주가 흔들려서 다시 설치하느라고 점심을 못 드셨대요. 식사 끝나면 이쪽으로 오실 거예요.",
+                  "sourceEnglish": "The gwajangnim is currently having lunch. He said he couldn’t eat because he had to reinstall the supports in another section since it was shaking. He will come here once he finishes eating.",
+                  "learnerTamil": "மேலாளர் இப்போது சாப்பிட்டுக்கொண்டிருக்கிறார். வேறொரு தோண்டும் இடத்தில் தாங்கு தூண்கள் ஆடியதால், அவற்றை மீண்டும் பொருத்திக்கொண்டிருந்ததில் மதிய உணவு சாப்பிட முடியவில்லையாம். சாப்பிட்டு முடித்ததும் இங்கே வருவார்."
+                }
+              ]
+            },
+            {
+              "speaker": "왕민",
+              "speakerEnglish": "Wangmin",
+              "lines": [
+                {
+                  "korean": "그럼 기다리는 동안 버력을 좀 골라내고 있을게요.",
+                  "sourceEnglish": "Then I’ll pick out some impurities while we wait.",
+                  "learnerTamil": "அப்படியானால் காத்திருக்கும் நேரத்தில் கழிவுக் கற்களைப் பொறுக்கிக்கொண்டிருக்கிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "explosives-installation-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 202,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/explosives-installation-answer-me.webp",
+            "alt": "Printed page 202 two unanswered comprehension questions about the space between explosives and the manager's lunch.",
+            "width": 1345,
+            "height": 278
+          },
+          "activities": [
+            {
+              "id": "explosives-installation-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "explosives-installation-question-1",
+                  "prompt": {
+                    "korean": "왜 오늘은 폭약 설치 간격을 좁게 해야 돼요?",
+                    "sourceEnglish": "Why do they need to shorten the space between each explosive today?",
+                    "learnerTamil": "இன்று ஏன் வெடிமருந்து பொருத்தும் இடைவெளியைக் குறைக்க வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "explosives-installation-question-2",
+                  "prompt": {
+                    "korean": "과장님은 왜 지금 점심을 드세요?",
+                    "sourceEnglish": "Why is the gwajangnim having lunch now?",
+                    "learnerTamil": "மேலாளர் ஏன் இப்போது மதிய உணவு சாப்பிடுகிறார்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "rail-repair-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 202,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/rail-repair-speaking.webp",
+            "alt": "Printed page 202 completed sample dialogue and two speaking cue sets about a coworker who is busy, beside a drawing of rails on wooden ties.",
+            "width": 1345,
+            "height": 457
+          },
+          "examples": [
+            {
+              "korean": "가: 왕민 씨는 어디 있어요? 같이 막장으로 이동하죠.\n나: 왕민 씨는 지금 레일을 손보느라고 바쁠 거예요.\n가: 그럼 레일을 다 손보고 같이 가자고 해 주세요.",
+              "learnerEnglish": "A: Where is Wangmin? Let's move to the mining site together.\nB: Wangmin is probably busy fixing the rails now.\nA: Then please tell him that we should go together after he has fixed all the rails.",
+              "learnerTamil": "அ: வாங்மின் எங்கே இருக்கிறார்? சேர்ந்து தோண்டும் இடத்திற்குச் செல்வோம்.\nஆ: வாங்மின் இப்போது தண்டவாளத்தைச் சரிசெய்வதில் மும்முரமாக இருப்பார்.\nஅ: அப்படியானால் தண்டவாளத்தை முழுவதும் சரிசெய்த பிறகு சேர்ந்து போகலாம் என்று அவரிடம் சொல்லுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "rail-repair-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "막장으로 이동하다, 레일을 손보다, 레일을 다 손보고 같이 가다",
+                  "learnerEnglish": "move to the mining site, fix the rails, go together after fixing all the rails",
+                  "learnerTamil": "தோண்டும் இடத்திற்குச் செல்லுதல், தண்டவாளத்தைச் சரிசெய்தல், தண்டவாளத்தை முழுவதும் சரிசெய்த பிறகு சேர்ந்து செல்லுதல்"
+                },
+                {
+                  "korean": "버력을 골라내다, 지주를 점검하다, 지주를 다 점검하고 같이 작업하다",
+                  "learnerEnglish": "pick out the impurities, inspect the supports, work together after inspecting all the supports",
+                  "learnerTamil": "கழிவுக் கற்களைப் பொறுக்கி அகற்றுதல், தாங்கு தூண்களை ஆய்வு செய்தல், தாங்கு தூண்கள் அனைத்தையும் ஆய்வு செய்த பிறகு சேர்ந்து வேலை செய்தல்"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-we-work-well-together",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "손발이 잘 맞아요.",
+            "sourceEnglish": "We work well together.",
+            "learnerTamil": "நாங்கள் ஒற்றுமையாக, நன்றாக இணைந்து வேலை செய்கிறோம்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 202,
+            "verification": "verified",
+            "note": "Printed audio track 271; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/useful-expression/we-work-well-together.webp",
+            "alt": "Printed page 202 useful expression 손발이 잘 맞아요., meaning ‘We work well together.’, with a short exchange about Tuan's team.",
+            "width": 1345,
+            "height": 311
+          },
+          "audio": {
+            "track": 271,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 투안 씨 팀은 항상 분위기가 좋은 것 같아요.",
+              "sourceEnglish": "I feel like Tuan’s team always has a good atmosphere.",
+              "learnerTamil": "அ: துவானின் குழுவில் எப்போதும் நல்ல சூழல் இருப்பதாகத் தோன்றுகிறது."
+            },
+            {
+              "korean": "나: 네, 팀원들끼리 손발이 잘 맞아요.",
+              "sourceEnglish": "Yes, the team members work well together.",
+              "learnerTamil": "ஆ: ஆம், குழு உறுப்பினர்கள் ஒருவருக்கொருவர் நன்றாக இணைந்து வேலை செய்கிறார்கள்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 203,
+      "title": {
+        "korean": "문화와 정보 · 전선 접속 방법",
+        "sourceEnglish": "CULTURE & INFORMATION · Method of Connecting Electric Wires",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · மின்கம்பிகளை இணைக்கும் முறை"
+      },
+      "image": "/images/chapter-49/source-pages/page-203.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "connecting-electric-wires-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "전선 접속 방법",
+            "sourceEnglish": "Method of Connecting Electric Wires",
+            "learnerTamil": "மின்கம்பிகளை இணைக்கும் முறை"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 203,
+            "verification": "verified",
+            "note": "The four labeled photos print ‘long-nosed pliers’, while the English paragraphs print ‘long-nose pliers’. The last two of the eight step photos are marked ○ and ✕. The steps are for reading practice only and are not a safety guide for electrical work."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/culture/connecting-electric-wires.webp",
+            "alt": "Printed page 203 article on connecting electric wires, with four labeled photos of materials and tools, and eight step photos ending with three neat joints marked with a circle and one loose joint marked with a cross.",
+            "width": 1344,
+            "height": 1695
+          },
+          "paragraphs": [
+            {
+              "korean": "전선",
+              "sourceEnglish": "electrical wires",
+              "learnerTamil": "மின்கம்பிகள்"
+            },
+            {
+              "korean": "안전장갑",
+              "sourceEnglish": "safety gloves",
+              "learnerTamil": "பாதுகாப்புக் கையுறை"
+            },
+            {
+              "korean": "롱 노즈 플라이어",
+              "sourceEnglish": "long-nosed pliers",
+              "learnerTamil": "நீள்முனை பிளையர்ஸ்"
+            },
+            {
+              "korean": "자",
+              "sourceEnglish": "ruler",
+              "learnerTamil": "அளவுகோல்"
+            },
+            {
+              "korean": "전선을 접속할 때는 먼저 안전장갑, 롱 노즈 플라이어, 자를 준비합니다.",
+              "sourceEnglish": "When connecting electrical wires, first prepare safety gloves, long-nose pliers, and a ruler.",
+              "learnerTamil": "மின்கம்பிகளை இணைக்கும்போது முதலில் பாதுகாப்புக் கையுறை, நீள்முனை பிளையர்ஸ், அளவுகோல் ஆகியவற்றைத் தயார் செய்ய வேண்டும்."
+            },
+            {
+              "korean": "전선을 접속하기 전에 안전을 위하여 안전장갑을 착용하고 전원에서 전선을 분리합니다. 전선이 전원에 연결된 상태에서 작업을 하거나 젖은 손으로 작업을 하면 감전 사고가 발생할 수 있기 때문에 위험합니다.",
+              "sourceEnglish": "Before connecting the electrical wires, put on safety gloves and disconnect the wires from the power source for safety. It can be dangerous to work with wires still connected to the power source or with wet hands, as this may cause electrical shock.",
+              "learnerTamil": "மின்கம்பிகளை இணைக்கும் முன், பாதுகாப்புக்காகப் பாதுகாப்புக் கையுறை அணிந்து, மின்கம்பியை மின்மூலத்திலிருந்து துண்டிக்க வேண்டும். மின்கம்பி மின்மூலத்துடன் இணைந்திருக்கும் நிலையிலோ ஈரமான கைகளுடனோ வேலை செய்தால் மின்சாரம் தாக்கும் விபத்து ஏற்படலாம் என்பதால் அது ஆபத்தானது."
+            },
+            {
+              "korean": "그 다음 자를 이용하여 한쪽 전선의 끝부분에서 6cm 정도 되는 위치를 재고, 롱 노즈 플라이어를 사용하여 전선 피복을 벗깁니다. 그리고 다른 전선도 동일한 방법으로 피복을 벗깁니다.",
+              "sourceEnglish": "Next, use a ruler to measure approximately 6 cm from the end of one wire and strip the insulation using the long-nose pliers. Repeat the same process for the other wire.",
+              "learnerTamil": "அடுத்து, அளவுகோலைப் பயன்படுத்தி ஒரு கம்பியின் முனையிலிருந்து சுமார் 6 செ.மீ. தூரத்தை அளந்து, நீள்முனை பிளையர்ஸால் கம்பியின் மேலுறையை உரிக்க வேண்டும். மற்றொரு கம்பியின் மேலுறையையும் அதே முறையில் உரிக்க வேண்டும்."
+            },
+            {
+              "korean": "다음으로 롱 노즈 플라이어를 사용하여 피복을 벗겨낸 두 개의 구리선을 트위스트 방식으로 묶습니다. 두 구리선은 간격이 생기지 않도록 촘촘하게 묶어야 하고, 다 묶은 뒤에 구리선의 끝부분은 롱 노즈 플라이어를 사용하여 깔끔하게 고정시켜야 합니다.",
+              "sourceEnglish": "Next, use long-nose pliers to twist the two stripped copper wires together. The wires should be twisted tightly to avoid any gaps, and once twisted, the ends of the copper wires should be neatly secured with the long-nose pliers.",
+              "learnerTamil": "அதன் பிறகு, நீள்முனை பிளையர்ஸைப் பயன்படுத்தி, மேலுறை உரிக்கப்பட்ட இரண்டு செப்புக் கம்பிகளையும் முறுக்கி இணைக்க வேண்டும். இரண்டு செப்புக் கம்பிகளுக்கும் இடையில் இடைவெளி ஏற்படாதவாறு நெருக்கமாக முறுக்க வேண்டும்; முறுக்கி முடித்த பிறகு, செப்புக் கம்பிகளின் முனைகளை நீள்முனை பிளையர்ஸால் நேர்த்தியாகப் பொருத்த வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "mineral-resource-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 203,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/practice/self-assessment.webp",
+            "alt": "Printed page 203 three self-assessment statements with all checkboxes blank.",
+            "width": 1344,
+            "height": 369
+          },
+          "selfAssessmentIds": [
+            "tunnel-facilities",
+            "mining-and-ore-transport-operations",
+            "reasons-for-negative-outcomes"
+          ],
+          "paragraphs": [
+            {
+              "korean": "갱도 시설에 대해 말할 수 있다.",
+              "sourceEnglish": "I can talk about tunnel facilities.",
+              "learnerTamil": "சுரங்கப் பாதை வசதிகளைப் பற்றி என்னால் பேச முடியும்."
+            },
+            {
+              "korean": "채광 및 광석 운반 작업에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about mining and ore transport operations.",
+              "learnerTamil": "கனிமம் வெட்டியெடுக்கும் வேலையையும் கனிமத்தை எடுத்துச் செல்லும் வேலையையும் பற்றி என்னால் கேட்டுப் பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "부정적인 결과의 이유나 원인을 설명할 수 있다.",
+              "sourceEnglish": "I can explain the reasons or causes for negative outcomes.",
+              "learnerTamil": "எதிர்மறையான விளைவுகளுக்கான காரணங்களை என்னால் விளக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 204,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-49/source-pages/page-204.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 204,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-49/reading/eps-topik-reading.webp",
+            "alt": "Printed page 204 EPS-TOPIK reading section with five questions about mining tools, coal work, and electric wires, and no marked answers.",
+            "width": 1345,
+            "height": 2026
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Choose the picture related to the following.",
+              "learnerTamil": "பின்வருவதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 그림과 관계있는 내용은 무엇입니까?",
+              "learnerEnglish": "What is related to the following picture?",
+              "learnerTamil": "பின்வரும் படத்துடன் தொடர்புடையது எது?"
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most suitable word for the blank.",
+              "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음은 무엇에 대한 설명입니까?",
+              "learnerEnglish": "What does the following describe?",
+              "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Choose the picture related to the following.",
+                    "learnerTamil": "பின்வருவதுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A long wooden handle with a heavy dark metal head.",
+                        "learnerTamil": "① நீண்ட மரக் கைப்பிடியும் கனமான கருநிற உலோகத் தலையும் கொண்ட கருவி."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② A hand tool with red handles and short black jaws.",
+                        "learnerTamil": "② சிவப்புக் கைப்பிடிகளும் குட்டையான கருநிறத் தாடைகளும் கொண்ட கைக்கருவி."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A dark gray metal bucket with teeth along the bottom edge and two arms that meet at the top.",
+                        "learnerTamil": "③ கீழ் விளிம்பில் பற்களும், மேலே சேரும் இரண்டு கைகளும் கொண்ட கருஞ்சாம்பல் நிற உலோக வாளி."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A clear straight strip with measuring marks.",
+                        "learnerTamil": "④ அளவுக் குறிகள் உள்ள, ஒளி ஊடுருவும் நேரான பட்டை."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "스크레이퍼",
+                      "learnerEnglish": "scraper",
+                      "learnerTamil": "ஸ்கிரேப்பர்"
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "다음 그림과 관계있는 내용은 무엇입니까?",
+                    "learnerEnglish": "What is related to the following picture?",
+                    "learnerTamil": "பின்வரும் படத்துடன் தொடர்புடையது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 착암기 - 바위를 뚫어요.",
+                        "learnerEnglish": "① rock drill - It drills through rock.",
+                        "learnerTamil": "① பாறை துளையிடும் இயந்திரம் - பாறையைத் துளையிடும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 착암기 - 광석을 운반해요.",
+                        "learnerEnglish": "② rock drill - It carries ore.",
+                        "learnerTamil": "② பாறை துளையிடும் இயந்திரம் - கனிமக் கல்லை எடுத்துச் செல்லும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 컨베이어 - 바위를 뚫어요.",
+                        "learnerEnglish": "③ conveyor belt - It drills through rock.",
+                        "learnerTamil": "③ கன்வேயர் - பாறையைத் துளையிடும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 컨베이어 - 광석을 운반해요.",
+                        "learnerEnglish": "④ conveyor belt - It carries ore.",
+                        "learnerTamil": "④ கன்வேயர் - கனிமக் கல்லை எடுத்துச் செல்லும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture: an orange power tool with a long black steel rod at one end and a handle at the other.",
+                      "learnerTamil": "படம்: ஒரு முனையில் நீண்ட கருநிற எஃகுத் தண்டும் மறு முனையில் கைப்பிடியும் கொண்ட ஆரஞ்சு நிற இயந்திரக் கருவி."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 버력",
+                        "learnerEnglish": "① waste rock, impurities",
+                        "learnerTamil": "① கழிவுக் கற்கள்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 폭약",
+                        "learnerEnglish": "② explosives",
+                        "learnerTamil": "② வெடிமருந்து"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 전선",
+                        "learnerEnglish": "③ electrical wires",
+                        "learnerTamil": "③ மின்கம்பி"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 레일",
+                        "learnerEnglish": "④ rails",
+                        "learnerTamil": "④ தண்டவாளம்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "발파 작업 후에는 먼저 석탄으로 사용할 수 없는 ____________________을 골라내야 합니다.",
+                      "learnerEnglish": "After blasting work, you must first pick out ____________________ that cannot be used as coal.",
+                      "learnerTamil": "வெடி வைத்துத் தகர்க்கும் வேலைக்குப் பிறகு, நிலக்கரியாகப் பயன்படுத்த முடியாத ____________________ ஐ முதலில் பொறுக்கி அகற்ற வேண்டும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 붙이면",
+                        "learnerEnglish": "① if you attach it",
+                        "learnerTamil": "① ஒட்டினால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 부수면",
+                        "learnerEnglish": "② if you break it up",
+                        "learnerTamil": "② உடைத்தால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 고르면",
+                        "learnerEnglish": "③ if you choose it",
+                        "learnerTamil": "③ தேர்ந்தெடுத்தால்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 박으면",
+                        "learnerEnglish": "④ if you drive it in",
+                        "learnerTamil": "④ அடித்து இறக்கினால்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "컨베이어에 퍼 올릴 수 없을 정도로 큰 석탄은 함마를 이용해서 ____________________ 됩니다.",
+                      "learnerEnglish": "Coal that is too large to scoop up onto the conveyor belt can be dealt with by ____________________ it with a sledgehammer.",
+                      "learnerTamil": "கன்வேயரில் அள்ளிப் போட முடியாத அளவுக்குப் பெரிய நிலக்கரியைச் சம்மட்டியால் ____________________ போதும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What does the following describe?",
+                    "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 전선 접속 방법",
+                        "learnerEnglish": "① how to connect electric wires",
+                        "learnerTamil": "① மின்கம்பிகளை இணைக்கும் முறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 전선 절단 방법",
+                        "learnerEnglish": "② how to cut electric wires",
+                        "learnerTamil": "② மின்கம்பிகளை வெட்டும் முறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 전선 교체 방법",
+                        "learnerEnglish": "③ how to replace electric wires",
+                        "learnerTamil": "③ மின்கம்பிகளை மாற்றும் முறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 전선 운반 방법",
+                        "learnerEnglish": "④ how to carry electric wires",
+                        "learnerTamil": "④ மின்கம்பிகளை எடுத்துச் செல்லும் முறை"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "롱 노즈 플라이어를 사용하여 피복을 벗겨낸 두 개의 구리선을 트위스트 방식으로 묶습니다. 두 구리선은 간격이 생기지 않도록 촘촘하게 묶어야 하고, 다 묶은 뒤에 구리선의 끝부분은 롱 노즈 플라이어를 사용하여 깔끔하게 고정시켜야 합니다.",
+                      "learnerEnglish": "Use long-nose pliers to twist the two stripped copper wires together. The two copper wires should be twisted tightly so that there is no gap, and after twisting, the ends of the copper wires should be neatly secured with the long-nose pliers.",
+                      "learnerTamil": "நீள்முனை பிளையர்ஸைப் பயன்படுத்தி, மேலுறை உரிக்கப்பட்ட இரண்டு செப்புக் கம்பிகளையும் முறுக்கி இணைக்க வேண்டும். இரண்டு செப்புக் கம்பிகளுக்கும் இடையில் இடைவெளி ஏற்படாதவாறு நெருக்கமாக முறுக்க வேண்டும்; முறுக்கி முடித்த பிறகு, செப்புக் கம்பிகளின் முனைகளை நீள்முனை பிளையர்ஸால் நேர்த்தியாகப் பொருத்த வேண்டும்."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. Questions 3 and 4 share one printed instruction. The picture choices in question 1 and the picture in question 2 are described for accessibility; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 205,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-49/source-pages/page-205.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 205,
+            "verification": "verified",
+            "note": "Printed audio track 272; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/listening/eps-topik-listening.webp",
+            "alt": "Printed page 205 EPS-TOPIK listening section with four picture choices, four multiple-choice groups, and no marked answers.",
+            "width": 1344,
+            "height": 1375
+          },
+          "audio": {
+            "track": 272,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+              "learnerEnglish": "What are the two people talking about?",
+              "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which of the following matches what you heard?",
+              "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① Four people in yellow helmets sitting in two small yellow cars pulled along a rail.",
+                        "learnerTamil": "① தண்டவாளத்தில் இழுத்துச் செல்லப்படும் இரண்டு சிறிய மஞ்சள் நிறப் பெட்டிகளில் மஞ்சள் தலைக்கவசம் அணிந்த நான்கு பேர் அமர்ந்திருக்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② One person in a yellow helmet standing on a blue platform inside an upright shaft.",
+                        "learnerTamil": "② செங்குத்தான குழியின் உள்ளே நீல நிற மேடையில் மஞ்சள் தலைக்கவசம் அணிந்த ஒருவர் நிற்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A kneeling person holding the handle of a red box joined by a wire to a rock.",
+                        "learnerTamil": "③ பாறையுடன் கம்பியால் இணைக்கப்பட்ட சிவப்புப் பெட்டியின் கைப்பிடியைப் பிடித்தபடி ஒருவர் மண்டியிட்டிருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A person breaking up a large dark lump with a red power tool.",
+                        "learnerTamil": "④ சிவப்பு நிற இயந்திரக் கருவியால் ஒருவர் பெரிய கருநிறக் கட்டியை உடைக்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 사람들을 부를 거예요.",
+                        "learnerEnglish": "① I will call people.",
+                        "learnerTamil": "① ஆட்களை அழைப்பேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 아무 소리도 안 들려요.",
+                        "learnerEnglish": "② I can't hear any sound.",
+                        "learnerTamil": "② எந்தச் சத்தமும் கேட்கவில்லை."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 이쪽으로 가까이 오세요.",
+                        "learnerEnglish": "③ Please come closer this way.",
+                        "learnerTamil": "③ இந்தப் பக்கம் அருகில் வாருங்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 좀 더 이따가 할 거예요.",
+                        "learnerEnglish": "④ We will do it a little later.",
+                        "learnerTamil": "④ இன்னும் சற்று நேரம் கழித்துச் செய்வோம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 한번 알아볼게요.",
+                        "learnerEnglish": "① I will look into it.",
+                        "learnerTamil": "① நான் விசாரித்துப் பார்க்கிறேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 이제 시작할 거예요.",
+                        "learnerEnglish": "② We will start now.",
+                        "learnerTamil": "② இப்போது தொடங்குவோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 이 정도는 괜찮지요?",
+                        "learnerEnglish": "③ This much is okay, right?",
+                        "learnerTamil": "③ இந்த அளவு பரவாயில்லை அல்லவா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 석탄을 실어야 되지요?",
+                        "learnerEnglish": "④ We have to load the coal, right?",
+                        "learnerTamil": "④ நிலக்கரியை ஏற்ற வேண்டும் அல்லவா?"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 작업 순서",
+                        "learnerEnglish": "① work order (sequence)",
+                        "learnerTamil": "① வேலை வரிசை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 작업 장소",
+                        "learnerEnglish": "② work place",
+                        "learnerTamil": "② வேலை இடம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 작업 시간",
+                        "learnerEnglish": "③ working hours",
+                        "learnerTamil": "③ வேலை நேரம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 작업 복장",
+                        "learnerEnglish": "④ work clothes",
+                        "learnerTamil": "④ வேலை உடை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which of the following matches what you heard?",
+                    "learnerTamil": "பின்வருவனவற்றில் கேட்ட தகவலுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 반장님은 발파 계획에 대해 모르고 있습니다.",
+                        "learnerEnglish": "① The foreman does not know about the blasting plan.",
+                        "learnerTamil": "① வெடி வைத்துத் தகர்க்கும் திட்டத்தைப் பற்றி மேற்பார்வையாளருக்குத் தெரியாது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 왕민 씨는 지금 기계 사용법을 배우고 있습니다.",
+                        "learnerEnglish": "② Wangmin is now learning how to use a machine.",
+                        "learnerTamil": "② வாங்மின் இப்போது இயந்திரத்தைப் பயன்படுத்தும் முறையைக் கற்றுக்கொண்டிருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 반장님은 왕민 씨와 발파 작업을 하고 있습니다.",
+                        "learnerEnglish": "③ The foreman is doing blasting work with Wangmin.",
+                        "learnerTamil": "③ மேற்பார்வையாளர் வாங்மினுடன் வெடி வைத்துத் தகர்க்கும் வேலையைச் செய்துகொண்டிருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 왕민 씨는 작업을 멈추고 작업장에서 나가야 합니다.",
+                        "learnerEnglish": "④ Wangmin has to stop working and leave the workplace.",
+                        "learnerTamil": "④ வாங்மின் வேலையை நிறுத்திவிட்டுப் பணியிடத்திலிருந்து வெளியேற வேண்டும்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Questions 2 and 3 share one printed instruction. Question 1's picture choices are described for accessibility; no option is selected and no substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 205,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-49/listening/printed-listening-script.webp",
+            "alt": "Printed page 205 five-item listening script; the source script is not a playable recording.",
+            "width": 1344,
+            "height": 554
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 작업장까지 어떻게 가요?\n여: 인차를 타고 갈 거예요.",
+              "learnerEnglish": "1. Man: How do we get to the workplace?\nWoman: We will ride the mantrip.",
+              "learnerTamil": "1. ஆண்: பணியிடத்திற்கு எப்படிச் செல்வது?\nபெண்: ஆட்களை ஏற்றும் சுரங்க வண்டியில் செல்வோம்."
+            },
+            {
+              "korean": "2. 남: 지금 발파할 거예요?",
+              "learnerEnglish": "2. Man: Are you going to blast now?",
+              "learnerTamil": "2. ஆண்: இப்போது வெடி வைத்துத் தகர்க்கப் போகிறீர்களா?"
+            },
+            {
+              "korean": "3. 남: 석탄을 너무 많이 실으면 안 돼요.",
+              "learnerEnglish": "3. Man: You must not load too much coal.",
+              "learnerTamil": "3. ஆண்: நிலக்கரியை அளவுக்கு அதிகமாக ஏற்றக் கூடாது."
+            },
+            {
+              "korean": "4. 여: 반장님, 레일을 깔기 시작할까요?\n남: 지주부터 세우고 레일을 깔아야 해요.",
+              "learnerEnglish": "4. Woman: Foreman, shall we start laying the rails?\nMan: We have to set up the supports first and then lay the rails.",
+              "learnerTamil": "4. பெண்: மேற்பார்வையாளரே, தண்டவாளம் அமைக்கத் தொடங்கலாமா?\nஆண்: முதலில் தாங்கு தூண்களை நிறுத்திவிட்டு, பிறகு தண்டவாளம் அமைக்க வேண்டும்."
+            },
+            {
+              "korean": "5. 여: 왕민 씨, 발파한다는 소리 못 들었어요?\n남: 죄송합니다, 반장님. 기계 소리 때문에 못 들었어요.\n여: 5분 후에 발파할 거니까 하던 일 멈추고 얼른 나가세요.",
+              "learnerEnglish": "5. Woman: Wangmin, didn't you hear that we are going to blast?\nMan: I'm sorry, Foreman. I couldn't hear it because of the machine noise.\nWoman: We are going to blast in five minutes, so stop what you were doing and leave quickly.",
+              "learnerTamil": "5. பெண்: வாங்மின், வெடி வைத்துத் தகர்க்கப் போகிறோம் என்று சொன்னது உங்களுக்குக் கேட்கவில்லையா?\nஆண்: மன்னிக்கவும், மேற்பார்வையாளரே. இயந்திரத்தின் சத்தத்தால் கேட்கவில்லை.\nபெண்: 5 நிமிடங்களில் வெடி வைத்துத் தகர்க்கப் போகிறோம்; அதனால் செய்துகொண்டிருந்த வேலையை நிறுத்திவிட்டு உடனே வெளியே செல்லுங்கள்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2107 @@
+{
+  "chapter": 50,
+  "sourceFile": "50.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-23",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 206–215. The sidecar preserves the opener and objectives, all 40 vocabulary entries from pages 207 and 210 including the six root ball wrapping steps, the unanswered picture-dialogue and matching exercises, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the forest resources article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 273–277 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 273, 274, 275, 276, and 277 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. Picture-dialogue, sentence-writing, sentence-changing, and matching exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "The ten related words on page 207 and the five related words on page 210 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+    "굴취 and 분 감기 are printed in the page 207 headings (Trenching and Root Ball Wrapping), not in the word strip. They are added as two flashcards because the page 207 dialogues and the page 214 reading questions use them; the cards show the printed heading words. ‘Trenching’ is kept as Textbook English for 굴취, with ‘digging up a tree with its roots’ added as learner support.",
+    "The page 211 English explanation prints the first short form as -(느)ㄴ대/대요, while the Korean explanation prints -(느)ㄴ대요/대요. Both are kept as printed; the grammar lesson uses the Korean one.",
+    "The second English paragraph on page 213 is printed with ‘activites’ and without a final period; both are kept.",
+    "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 206,
+      "title": {
+        "korean": "산림 자원 조성",
+        "sourceEnglish": "Forest Resource Management",
+        "learnerTamil": "வன வளங்களை உருவாக்குதல்"
+      },
+      "image": "/images/chapter-50/source-pages/page-206.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "산림 자원 조성",
+            "sourceEnglish": "Forest Resource Management",
+            "learnerTamil": "வன வளங்களை உருவாக்குதல்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/hero-forest-resource-management.webp",
+            "alt": "Printed page 206 Chapter 50 opener showing a worker in a helmet and face shield cutting a log with a chainsaw in an autumn forest, plus two speech bubbles about where to move the wood.",
+            "width": 1655,
+            "height": 1560
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -다가 · 간접 인용의 축약형",
+              "learnerEnglish": "Grammar: -다가 · short forms of indirect quotation",
+              "learnerTamil": "இலக்கணம்: -다가 · மற்றவர் சொன்னதைச் சொல்லும் வடிவங்களின் சுருக்கம்"
+            },
+            {
+              "korean": "굴취 및 분 감기 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Trenching and Root Ball Wrapping",
+              "learnerTamil": "மரத்தை வேருடன் தோண்டி எடுத்தல், வேர்மண் கட்டியைச் சுற்றிக் கட்டுதல் தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "벌목 작업 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Logging Work",
+              "learnerTamil": "மரம் வெட்டும் வேலை தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 한국의 산림 자원",
+              "sourceEnglish": "Culture & Information: Korea's Forest Resources",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: கொரியாவின் வன வளங்கள்"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "나무를 어디로 옮길까요?",
+              "learnerEnglish": "Where shall I move the wood?",
+              "learnerTamil": "மரத்தை எங்கே மாற்றட்டும்?"
+            },
+            {
+              "korean": "영호 씨가 집재장으로 옮기래요.",
+              "learnerEnglish": "Yeongho says to move it to the log yard.",
+              "learnerTamil": "மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்திற்கு மாற்றும்படி யோங்ஹோ சொல்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 206,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "분 감기 작업의 절차에 대해 말할 수 있다.",
+              "sourceEnglish": "Can talk about the procedures for root-ball wrapping.",
+              "learnerTamil": "வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையின் படிமுறைகளைப் பற்றிப் பேச முடியும்."
+            },
+            {
+              "korean": "조재 작업에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about bucking tasks.",
+              "learnerTamil": "சாய்த்த மரத்தைக் கிளை நீக்கி அறுக்கும் வேலையைப் பற்றிக் கேட்டுப் பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 207,
+      "title": {
+        "korean": "어휘 1 · 굴취 및 분 감기 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Trenching and Root Ball Wrapping",
+        "learnerTamil": "சொற்கள் 1 · மரத்தை வேருடன் தோண்டி எடுத்தல், வேர்மண் கட்டியைச் சுற்றிக் கட்டுதல்"
+      },
+      "image": "/images/chapter-50/source-pages/page-207.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "tree-and-tools-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "나무",
+            "sourceEnglish": "tree",
+            "learnerEnglish": "Parts of a tree and work tools",
+            "learnerTamil": "மரத்தின் பகுதிகளும் வேலைக் கருவிகளும்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/vocabulary/tree-and-tools.webp",
+            "alt": "Printed page 207 drawing of a tree with its leaf, branch, trunk, and root labeled, beside four labeled pictures: a saw, root shears, a burlap bag, and a small excavator.",
+            "width": 1324,
+            "height": 509
+          },
+          "vocabularyIds": [
+            "ch50-v001",
+            "ch50-v002",
+            "ch50-v003",
+            "ch50-v004",
+            "ch50-v005",
+            "ch50-v006",
+            "ch50-v007",
+            "ch50-v008",
+            "ch50-v009"
+          ]
+        },
+        {
+          "id": "root-ball-wrapping-steps",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "굴취 작업과 분 감기 작업의 순서",
+            "sourceEnglish": "steps for trenching and root ball wrapping",
+            "learnerTamil": "மரத்தை வேருடன் தோண்டி எடுத்து, வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையின் வரிசை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 207,
+            "verification": "verified",
+            "note": "The six steps are numbered ① to ⑥ in the source and linked by red arrows. The first two cards show the words printed in the page heading."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/vocabulary/root-ball-wrapping-steps.webp",
+            "alt": "Printed page 207 six numbered drawings joined by arrows: drawing a circle around a tree, digging along it, trimming the fine roots, shaping the root ball, wrapping it with burlap, and tying it with a band.",
+            "width": 1324,
+            "height": 788
+          },
+          "vocabularyIds": [
+            "ch50-v010",
+            "ch50-v011",
+            "ch50-v012",
+            "ch50-v013",
+            "ch50-v014",
+            "ch50-v015",
+            "ch50-v016",
+            "ch50-v017"
+          ]
+        },
+        {
+          "id": "root-ball-wrapping-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 207,
+            "verification": "verified",
+            "note": "The blue strip below the six steps contains ten related words."
+          },
+          "vocabularyIds": [
+            "ch50-v018",
+            "ch50-v019",
+            "ch50-v020",
+            "ch50-v021",
+            "ch50-v022",
+            "ch50-v023",
+            "ch50-v024",
+            "ch50-v025",
+            "ch50-v026",
+            "ch50-v027"
+          ]
+        },
+        {
+          "id": "root-ball-picture-dialogue-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "그림을 보고 대화를 완성하세요.",
+            "sourceEnglish": "Look at the pictures and complete the conversations.",
+            "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 207,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/root-ball-picture-conversations.webp",
+            "alt": "Printed page 207 four picture prompts (a small yellow machine on tracks, a spade beside a hole around a thin tree, a brown cloth sack tied at the top, and a long-handled cutting tool with orange grips), each beside a short dialogue with one unanswered blank.",
+            "width": 1324,
+            "height": 446
+          },
+          "activities": [
+            {
+              "id": "root-ball-picture-dialogue-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "그림을 보고 대화를 완성하세요.",
+                "sourceEnglish": "Look at the pictures and complete the conversations.",
+                "learnerTamil": "படங்களைப் பார்த்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "root-ball-picture-dialogue-1",
+                  "prompt": {
+                    "korean": "(1) 가: 삽으로 땅을 파면 돼요?\n나: 아니요, ____________________(으)로 팔 거예요.",
+                    "learnerEnglish": "(1) A: Should I dig the ground with a shovel?\nB: No, we will dig with ____________________.",
+                    "learnerTamil": "(1) அ: மண்வாரியால் நிலத்தைத் தோண்டினால் போதுமா?\nஆ: இல்லை, ____________________ ஆல் தோண்டுவோம்."
+                  }
+                },
+                {
+                  "id": "root-ball-picture-dialogue-2",
+                  "prompt": {
+                    "korean": "(2) 가: 이제 뭐 해야 해요?\n나: 땅을 파고 나무를 뽑는 ____________________ 작업을 할 거예요.",
+                    "learnerEnglish": "(2) A: What do we have to do now?\nB: We will do the ____________________ work, digging the ground and pulling out the tree.",
+                    "learnerTamil": "(2) அ: இப்போது என்ன செய்ய வேண்டும்?\nஆ: நிலத்தைத் தோண்டி மரத்தைப் பிடுங்கும் ____________________ வேலையைச் செய்வோம்."
+                  }
+                },
+                {
+                  "id": "root-ball-picture-dialogue-3",
+                  "prompt": {
+                    "korean": "(3) 가: 밴드로 분을 감을까요?\n나: 아니요. 먼저 ____________________(으)로 감은 후에 밴드로 감아요.",
+                    "learnerEnglish": "(3) A: Shall I wrap the root ball with a band?\nB: No. First wrap it with ____________________, and then wrap it with a band.",
+                    "learnerTamil": "(3) அ: வேர்மண் கட்டியைப் பட்டையால் சுற்றட்டுமா?\nஆ: இல்லை. முதலில் ____________________ ஆல் சுற்றிய பிறகு பட்டையால் சுற்றுங்கள்."
+                  }
+                },
+                {
+                  "id": "root-ball-picture-dialogue-4",
+                  "prompt": {
+                    "korean": "(4) 가: 영호 씨는 지금 뭐 하고 있어요?\n나: ____________________(으)로 잔뿌리를 정리하고 있어요.",
+                    "learnerEnglish": "(4) A: What is Yeongho doing now?\nB: He is trimming the fine roots with ____________________.",
+                    "learnerTamil": "(4) அ: யோங்ஹோ இப்போது என்ன செய்துகொண்டிருக்கிறார்?\nஆ: ____________________ ஆல் சிறு வேர்களை வெட்டிச் சீர்செய்துகொண்டிருக்கிறார்."
+                  }
+                }
+              ],
+              "note": "All four blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 208,
+      "title": {
+        "korean": "문법 1 · -다가",
+        "sourceEnglish": "GRAMMAR 1 · -다가",
+        "learnerTamil": "இலக்கணம் 1 · -다가"
+      },
+      "image": "/images/chapter-50/source-pages/page-208.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "daga-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-다가",
+            "learnerEnglish": "Grammar: -다가",
+            "learnerTamil": "ஒரு செயல் இடையில் நின்று மாறுவதைக் காட்டும் -다가"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 208,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/grammar/daga-pattern.webp",
+            "alt": "Printed page 208 explanation of -다가 in Korean and English, with three example sentences.",
+            "width": 1326,
+            "height": 461
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-다가’는 동사, 형용사에 붙어 어떤 행위나 상태가 도중에 중단되고 다른 행위나 상태로 바뀌거나 어떤 상황이 이루어지는 동안 다른 상황이 나타남을 나타낸다.",
+              "sourceEnglish": "‘-다가’ is attached to verbs and adjectives to indicate that one action or state is interrupted and changed to another action or state, or that one situation occurs during another.",
+              "learnerTamil": "‘-다가’ வினைச்சொல்லுடனும் பெயரடையுடனும் சேர்ந்து, ஒரு செயலோ நிலையோ இடையில் நின்று வேறொரு செயலாகவோ நிலையாகவோ மாறுவதை, அல்லது ஒரு சூழல் நடந்துகொண்டிருக்கும்போது வேறொரு சூழல் ஏற்படுவதைக் காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "삽으로 땅을 파다가 잠시 쉬고 있어요.",
+              "learnerEnglish": "I was digging the ground with a shovel, and now I am taking a short break.",
+              "learnerTamil": "மண்வாரியால் நிலத்தைத் தோண்டிக்கொண்டிருந்து, இப்போது சற்று ஓய்வெடுத்துக்கொண்டிருக்கிறேன்."
+            },
+            {
+              "korean": "점심을 먹다가 다라 씨 전화를 받았어요.",
+              "learnerEnglish": "I got a call from Dara while I was having lunch.",
+              "learnerTamil": "மதிய உணவு சாப்பிட்டுக்கொண்டிருக்கும்போது தாராவிடமிருந்து தொலைபேசி அழைப்பு வந்தது."
+            },
+            {
+              "korean": "야근을 하다가 저녁을 먹었어요.",
+              "learnerEnglish": "I was working overtime and stopped to have dinner.",
+              "learnerTamil": "இரவு கூடுதல் நேர வேலை செய்துகொண்டிருந்து, இடையில் இரவு உணவு சாப்பிட்டேன்."
+            }
+          ]
+        },
+        {
+          "id": "daga-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 쓰세요.",
+            "sourceEnglish": "Write the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 208,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/daga-sentences.webp",
+            "alt": "Printed page 208 one completed example and four pairs of phrases, each followed by a blank answer line.",
+            "width": 1326,
+            "height": 717
+          },
+          "examples": [
+            {
+              "korean": "상자에 포도를 담다, 잠시 쉬다\n상자에 포도를 담다가 잠시 쉬었어요.",
+              "learnerEnglish": "put grapes in a box, rest for a while\nI was putting grapes in a box and then rested for a while.",
+              "learnerTamil": "பெட்டியில் திராட்சையை இடுதல், சற்று ஓய்வெடுத்தல்\nபெட்டியில் திராட்சையை இட்டுக்கொண்டிருந்து, இடையில் சற்று ஓய்வெடுத்தேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "daga-sentence-writing",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 쓰세요.",
+                "sourceEnglish": "Write the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை எழுதுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "daga-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 회사에 가다, 자하라 씨를 만나다\n____________________.",
+                    "learnerEnglish": "(1) go to the company, meet Zahara\n____________________.",
+                    "learnerTamil": "(1) நிறுவனத்திற்குச் செல்லுதல், ஜஹாராவைச் சந்தித்தல்\n____________________."
+                  }
+                },
+                {
+                  "id": "daga-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 페인트를 칠하다, 바닥에 쏟다\n____________________.",
+                    "learnerEnglish": "(2) apply paint, spill it on the floor\n____________________.",
+                    "learnerTamil": "(2) பெயிண்ட் பூசுதல், தரையில் சிந்துதல்\n____________________."
+                  }
+                },
+                {
+                  "id": "daga-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 기계로 염색을 하다, 원단이 엉키다\n____________________.",
+                    "learnerEnglish": "(3) dye with a machine, the fabric gets tangled\n____________________.",
+                    "learnerTamil": "(3) இயந்திரத்தால் சாயமிடுதல், துணி சிக்கிக்கொள்ளுதல்\n____________________."
+                  }
+                },
+                {
+                  "id": "daga-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 기계가 잘 작동하다, 갑자기 멈추다\n____________________.",
+                    "learnerEnglish": "(4) the machine works well, it suddenly stops\n____________________.",
+                    "learnerTamil": "(4) இயந்திரம் நன்றாக இயங்குதல், திடீரென்று நிற்றல்\n____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other four answer lines remain blank."
+            }
+          ]
+        },
+        {
+          "id": "daga-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 말해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 208,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/daga-speaking.webp",
+            "alt": "Printed page 208 one example pair and three more pairs of phrase boxes joined by arrows, with the completed example sentence in a speech bubble below.",
+            "width": 1326,
+            "height": 646
+          },
+          "examples": [
+            {
+              "korean": "분 감기 작업을 하다 ➡ 점심을 먹으러 가다\n분 감기 작업을 하다가 점심을 먹으러 갔어요.",
+              "learnerEnglish": "do the root ball wrapping ➡ go to eat lunch\nI was doing the root ball wrapping and then went to eat lunch.",
+              "learnerTamil": "வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலை செய்தல் ➡ மதிய உணவு சாப்பிடச் செல்லுதல்\nவேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையைச் செய்துகொண்டிருந்து, இடையில் மதிய உணவு சாப்பிடச் சென்றேன்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "daga-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 말해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 분을 감다 ➡ 밴드가 풀리다",
+                  "learnerEnglish": "(1) wrap the root ball ➡ the band comes loose",
+                  "learnerTamil": "(1) வேர்மண் கட்டியைச் சுற்றுதல் ➡ பட்டை தளர்தல்"
+                },
+                {
+                  "korean": "(2) 잔뿌리를 정리하다 ➡ 뿌리 가위를 부러뜨리다",
+                  "learnerEnglish": "(2) trim the fine roots ➡ break the root shears",
+                  "learnerTamil": "(2) சிறு வேர்களை வெட்டிச் சீர்செய்தல் ➡ வேர் வெட்டும் கத்தரியை உடைத்தல்"
+                },
+                {
+                  "korean": "(3) 일을 마치고 나오다 ➡ 영호 씨를 보다",
+                  "learnerEnglish": "(3) come out after finishing work ➡ see Yeongho",
+                  "learnerTamil": "(3) வேலையை முடித்து வெளியே வருதல் ➡ யோங்ஹோவைப் பார்த்தல்"
+                }
+              ],
+              "note": "Only the printed example is complete; the other three pairs remain speaking cues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 209,
+      "title": {
+        "korean": "대화 1",
+        "sourceEnglish": "CONVERSATION 1",
+        "learnerEnglish": "Wrapping the root ball",
+        "learnerTamil": "உரையாடல் 1 · வேர்மண் கட்டியைச் சுற்றிக் கட்டுதல்"
+      },
+      "image": "/images/chapter-50/source-pages/page-209.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "root-ball-wrapping-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 209,
+            "verification": "verified",
+            "note": "Printed audio track 273; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/conversation/root-ball-wrapping-dialogue.webp",
+            "alt": "Printed page 209 conversation between the foreman and Min Min Aung about wrapping a root ball, with a photo of a wrapped root ball and a tool with an orange handle beside a hole.",
+            "width": 1328,
+            "height": 996
+          },
+          "audio": {
+            "track": 273,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "오늘은 분 감기 작업을 합시다. 해 본 적 있어요?",
+                  "sourceEnglish": "Let's do the root ball wrapping work today. Have you done it before?",
+                  "learnerTamil": "இன்று வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையைச் செய்வோம். இதற்கு முன் செய்திருக்கிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "아니요, 분 감기는 해 본 적이 없습니다.",
+                  "sourceEnglish": "No, I've never done root ball wrapping before.",
+                  "learnerTamil": "இல்லை, வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையை இதுவரை செய்ததில்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.",
+                  "sourceEnglish": "Then I'll show you, so watch closely. First, raise the branches at the lower part of the tree like this and tie them up with a band.",
+                  "learnerTamil": "அப்படியானால் நான் செய்து காட்டுகிறேன், நன்றாகப் பாருங்கள். முதலில் மரத்தின் கீழ்ப்பகுதியில் இருக்கும் கிளைகளை இப்படி மேலே தூக்கிப் பட்டையால் கட்ட வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "아, 네. 그다음에는 뭘 해야 돼요?",
+                  "sourceEnglish": "Oh, okay. What should I do next?",
+                  "learnerTamil": "ஓ, சரி. அதற்குப் பிறகு என்ன செய்ய வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "반장님",
+              "speakerEnglish": "Foreman",
+              "lines": [
+                {
+                  "korean": "밴드로 묶었으면 삽으로 나무 주변을 둥글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?",
+                  "sourceEnglish": "After tying with the band, dig around the tree in a circular shape with a shovel. When you encounter fine roots, cut them with root shears. Then wrap the root ball once with a burlap bag and then again with a band. I'll pull the band, so will you try wrapping it?",
+                  "learnerTamil": "பட்டையால் கட்டிய பிறகு, மண்வாரியால் மரத்தைச் சுற்றி வட்டமாகத் தோண்டிக்கொண்டிருக்கும்போது சிறு வேர்கள் தெரிந்தால், அவற்றை வேர் வெட்டும் கத்தரியால் வெட்டுங்கள். பிறகு சணல் துணியால் ஒருமுறை சுற்றிவிட்டு, மீண்டும் பட்டையால் சுற்ற வேண்டும். நான் பட்டையை இழுக்கிறேன்; மின் மின் ஆங், நீங்கள் ஒருமுறை சுற்றிப் பார்க்கிறீர்களா?"
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "네, 반장님. 알겠습니다.",
+                  "sourceEnglish": "Yes, Banjangnim. Understood.",
+                  "learnerTamil": "சரி, மேற்பார்வையாளரே. புரிந்தது."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "root-ball-wrapping-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 209,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/root-ball-wrapping-answer-me.webp",
+            "alt": "Printed page 209 two unanswered comprehension questions about the fine roots and the root ball wrapping.",
+            "width": 1324,
+            "height": 227
+          },
+          "activities": [
+            {
+              "id": "root-ball-wrapping-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "root-ball-wrapping-question-1",
+                  "prompt": {
+                    "korean": "잔뿌리는 어떻게 처리해야 돼요?",
+                    "sourceEnglish": "How should the fine roots be handled?",
+                    "learnerTamil": "சிறு வேர்களை என்ன செய்ய வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "root-ball-wrapping-question-2",
+                  "prompt": {
+                    "korean": "분 감기 작업은 어떻게 해요?",
+                    "sourceEnglish": "How do they wrap the root ball?",
+                    "learnerTamil": "வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையை எப்படிச் செய்வார்கள்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "trenching-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 209,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/trenching-speaking.webp",
+            "alt": "Printed page 209 completed sample dialogue and two speaking cue sets, beside a photo of a tree being dug up and a picture of root shears.",
+            "width": 1324,
+            "height": 481
+          },
+          "examples": [
+            {
+              "korean": "가: 지금 뭐 하고 있어요?\n나: 굴취 작업을 하고 있어요.\n가: 그런데 영호 씨가 안 보이네요.\n나: 방금 전까지 굴취 작업을 하다가 뿌리 가위를 가지러 창고에 갔어요.",
+              "learnerEnglish": "A: What are you doing now?\nB: We are digging up a tree.\nA: But I don't see Yeongho.\nB: He was digging until just now, and then went to the warehouse to get the root shears.",
+              "learnerTamil": "அ: இப்போது என்ன செய்துகொண்டிருக்கிறீர்கள்?\nஆ: மரத்தை வேருடன் தோண்டி எடுக்கும் வேலையைச் செய்துகொண்டிருக்கிறோம்.\nஅ: ஆனால் யோங்ஹோவைக் காணவில்லையே.\nஆ: சற்று முன்பு வரை தோண்டிக்கொண்டிருந்தார்; இடையில் வேர் வெட்டும் கத்தரியை எடுக்கக் கிடங்கிற்குச் சென்றார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "trenching-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "굴취 작업을 하다, 뿌리 가위",
+                  "learnerEnglish": "dig up a tree, root shears",
+                  "learnerTamil": "மரத்தை வேருடன் தோண்டி எடுத்தல், வேர் வெட்டும் கத்தரி"
+                },
+                {
+                  "korean": "분 감기 작업을 하다, 마대",
+                  "learnerEnglish": "do the root ball wrapping, burlap bag",
+                  "learnerTamil": "வேர்மண் கட்டியைச் சுற்றிக் கட்டுதல், சாக்குப் பை"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "nieun-next-to-rieul-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 209,
+            "verification": "verified",
+            "note": "Printed audio track 274; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/pronunciation/nieun-next-to-rieul.webp",
+            "alt": "Printed page 209 pronunciation rule for ㄴ next to ㄹ, with seven example words and their pronunciation in brackets.",
+            "width": 1324,
+            "height": 331
+          },
+          "audio": {
+            "track": 274,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "‘ㄴ’은 ‘ㄹ’의 앞이나 뒤에서 [ㄹ]로 발음한다.",
+              "sourceEnglish": "‘ㄴ’ is pronounced as [ㄹ] when it comes before or after ‘ㄹ’.",
+              "learnerTamil": "‘ㄴ’, ‘ㄹ’-க்கு முன்னாலோ பின்னாலோ வரும்போது [ㄹ] என்று உச்சரிக்கப்படுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 관리[괄리], 신랑[실랑], 연락[열락], 편리[펼리]",
+              "learnerEnglish": "management, bridegroom, contact, convenience",
+              "learnerTamil": "நிர்வாகம், மணமகன், தொடர்பு, வசதி"
+            },
+            {
+              "korean": "(2) 설날[설랄], 오늘날[오늘랄], 줄넘기[줄럼끼]",
+              "learnerEnglish": "Lunar New Year's Day, nowadays, jump rope",
+              "learnerTamil": "கொரியப் புத்தாண்டு நாள், இன்றைய காலம், கயிறு தாண்டுதல்"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 210,
+      "title": {
+        "korean": "어휘 2 · 벌목 작업 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Logging Work",
+        "learnerTamil": "சொற்கள் 2 · மரம் வெட்டும் வேலை"
+      },
+      "image": "/images/chapter-50/source-pages/page-210.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "logging-work-vocabulary",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "벌목 작업 관련 어휘",
+            "sourceEnglish": "Logging Work",
+            "learnerTamil": "மரம் வெட்டும் வேலை தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 210,
+            "verification": "verified",
+            "note": "Red arrows link the first four pictures in the order 벌목, 조재, 집재, 운재."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/vocabulary/logging-work.webp",
+            "alt": "Printed page 210 four photos joined by arrows (felling a tree, cutting up the fallen tree, gathering logs with a crane, and a truck loaded with logs), then four labeled photos: a chainsaw, a harvester, trimming branches, and cutting a log into pieces.",
+            "width": 1326,
+            "height": 1132
+          },
+          "vocabularyIds": [
+            "ch50-v028",
+            "ch50-v029",
+            "ch50-v030",
+            "ch50-v031",
+            "ch50-v032",
+            "ch50-v033",
+            "ch50-v034",
+            "ch50-v035"
+          ]
+        },
+        {
+          "id": "logging-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 210,
+            "verification": "verified",
+            "note": "The blue strip below the page 210 pictures contains five related words."
+          },
+          "vocabularyIds": [
+            "ch50-v036",
+            "ch50-v037",
+            "ch50-v038",
+            "ch50-v039",
+            "ch50-v040"
+          ]
+        },
+        {
+          "id": "logging-work-matching-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "관계있는 것끼리 연결하세요.",
+            "sourceEnglish": "Connect the related items.",
+            "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 210,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/logging-work-matching.webp",
+            "alt": "Printed page 210 four logging words to match with four descriptions; none is connected.",
+            "width": 1326,
+            "height": 643
+          },
+          "activities": [
+            {
+              "id": "logging-work-matching",
+              "kind": "matching",
+              "instructions": {
+                "korean": "관계있는 것끼리 연결하세요.",
+                "sourceEnglish": "Connect the related items.",
+                "learnerTamil": "தொடர்புடையவற்றை இணைக்கவும்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "(1) 벌목",
+                  "learnerEnglish": "(1) felling",
+                  "learnerTamil": "(1) மரம் வெட்டிச் சாய்த்தல்"
+                },
+                {
+                  "korean": "(2) 조재",
+                  "learnerEnglish": "(2) bucking",
+                  "learnerTamil": "(2) சாய்த்த மரத்தைக் கிளை நீக்கி அறுத்தல்"
+                },
+                {
+                  "korean": "(3) 집재",
+                  "learnerEnglish": "(3) log gathering",
+                  "learnerTamil": "(3) மரக்கட்டைகளைச் சேர்த்தல்"
+                },
+                {
+                  "korean": "(4) 운재",
+                  "learnerEnglish": "(4) log transporting",
+                  "learnerTamil": "(4) மரக்கட்டைகளை எடுத்துச் செல்லுதல்"
+                },
+                {
+                  "korean": "나무를 다듬고 잘라요.",
+                  "learnerEnglish": "You trim the tree and cut it.",
+                  "learnerTamil": "மரத்தைச் சீர்செய்து வெட்டுகிறார்கள்."
+                },
+                {
+                  "korean": "원목을 한곳에 모아요.",
+                  "learnerEnglish": "You collect the logs in one place.",
+                  "learnerTamil": "மரக்கட்டைகளை ஒரே இடத்தில் சேர்க்கிறார்கள்."
+                },
+                {
+                  "korean": "원목을 다른 곳으로 옮겨요.",
+                  "learnerEnglish": "You move the logs to another place.",
+                  "learnerTamil": "மரக்கட்டைகளை வேறு இடத்திற்கு மாற்றுகிறார்கள்."
+                },
+                {
+                  "korean": "숲의 나무를 베요.",
+                  "learnerEnglish": "You cut down trees in the forest.",
+                  "learnerTamil": "காட்டில் உள்ள மரங்களை வெட்டுகிறார்கள்."
+                }
+              ],
+              "note": "The four terms and four descriptions are printed in source order; no matching lines are drawn and no matches are assigned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 211,
+      "title": {
+        "korean": "문법 2 · 간접 인용의 축약형",
+        "sourceEnglish": "GRAMMAR 2 · 간접 인용의 축약형",
+        "learnerEnglish": "Short forms of indirect quotation",
+        "learnerTamil": "இலக்கணம் 2 · மற்றவர் சொன்னதைச் சொல்லும் வடிவங்களின் சுருக்கம்"
+      },
+      "image": "/images/chapter-50/source-pages/page-211.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "indirect-quotation-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "간접 인용의 축약형",
+            "learnerEnglish": "Grammar: short forms of indirect quotation",
+            "learnerTamil": "மற்றவர் சொன்னதைச் சொல்லும் வடிவங்களின் சுருக்கம்"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 211,
+            "verification": "verified",
+            "note": "The English explanation prints -(느)ㄴ대/대요 where the Korean explanation prints -(느)ㄴ대요/대요. Both are kept as printed."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/grammar/indirect-quotation-short-forms.webp",
+            "alt": "Printed page 211 explanation of the short forms of indirect quotation in Korean and English, with four example sentences.",
+            "width": 1324,
+            "height": 496
+          },
+          "paragraphs": [
+            {
+              "korean": "간접 인용에 쓰이는 ‘-(느)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’는 구어에서 각각 ‘-(느)ㄴ대요/대요’, ‘-느냬요/(으)냬요’, ‘-(으)래요’, ‘-재요’로 줄여 사용할 수 있다.",
+              "sourceEnglish": "The forms used for indirect quotation, ‘-(느)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’, can be shortened in spoken language to ‘-(느)ㄴ대/대요’, ‘-느냬요/(으)냬요’, ‘-(으)래요’, ‘-재요’.",
+              "learnerTamil": "மற்றவர் சொன்னதைச் சொல்லப் பயன்படும் ‘-(느)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’ ஆகியவற்றைப் பேச்சு வழக்கில் முறையே ‘-(느)ㄴ대요/대요’, ‘-느냬요/(으)냬요’, ‘-(으)래요’, ‘-재요’ என்று சுருக்கிப் பயன்படுத்தலாம்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "유수프 씨는 구내식당에서 점심을 먹는대요.",
+              "learnerEnglish": "They say Yusuf eats lunch in the cafeteria.",
+              "learnerTamil": "யூசுஃப் நிறுவன உணவகத்தில் மதிய உணவு சாப்பிடுகிறார் என்று சொல்கிறார்கள்."
+            },
+            {
+              "korean": "다라 씨가 주말에 바쁘냬요.",
+              "learnerEnglish": "Dara is asking if you are busy on the weekend.",
+              "learnerTamil": "வார இறுதியில் வேலை அதிகமா என்று தாரா கேட்கிறார்."
+            },
+            {
+              "korean": "아궁 씨가 작업장을 청소하래요.",
+              "learnerEnglish": "Agung says to clean the workplace.",
+              "learnerTamil": "அகுங் பணியிடத்தைச் சுத்தம் செய்யச் சொல்கிறார்."
+            },
+            {
+              "korean": "프엉 씨가 창고에 같이 가재요.",
+              "learnerEnglish": "Phuong suggests going to the warehouse together.",
+              "learnerTamil": "ஃபுவோங் கிடங்கிற்குச் சேர்ந்து போகலாம் என்கிறார்."
+            }
+          ]
+        },
+        {
+          "id": "indirect-quotation-sentence-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 바꾸세요.",
+            "sourceEnglish": "Change the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 211,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/indirect-quotation-sentences.webp",
+            "alt": "Printed page 211 one completed example and four quotations beside drawings of the speakers' faces, each followed by a blank answer line.",
+            "width": 1324,
+            "height": 750
+          },
+          "examples": [
+            {
+              "korean": "샤흐조드: “저는 오후에 벌채지에 가요.”\n➡ 샤흐조드 씨가 오후에 벌채지에 간대요.",
+              "learnerEnglish": "Shahzod: “I am going to the logging site in the afternoon.”\n➡ Shahzod says he is going to the logging site in the afternoon.",
+              "learnerTamil": "ஷஹ்ஜோத்: “நான் பிற்பகலில் மரம் வெட்டும் இடத்திற்குச் செல்கிறேன்.”\n➡ ஷஹ்ஜோத் பிற்பகலில் மரம் வெட்டும் இடத்திற்குச் செல்வதாகச் சொல்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "indirect-quotation-sentence-changes",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 바꾸세요.",
+                "sourceEnglish": "Change the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை மாற்றுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "indirect-quotation-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 영호: “저는 집재장에 있어요.”\n➡ ____________________.",
+                    "learnerEnglish": "(1) Yeongho: “I am at the log yard.”\n➡ ____________________.",
+                    "learnerTamil": "(1) யோங்ஹோ: “நான் மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்தில் இருக்கிறேன்.”\n➡ ____________________."
+                  }
+                },
+                {
+                  "id": "indirect-quotation-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 마두: “상자를 크기별로 분류하세요.”\n➡ ____________________.",
+                    "learnerEnglish": "(2) Madhu: “Sort the boxes by size.”\n➡ ____________________.",
+                    "learnerTamil": "(2) மாது: “பெட்டிகளை அளவு வாரியாக வகைப்படுத்துங்கள்.”\n➡ ____________________."
+                  }
+                },
+                {
+                  "id": "indirect-quotation-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 민민아웅: “체인톱으로 가지를 칩시다.”\n➡ ____________________.",
+                    "learnerEnglish": "(3) Min Min Aung: “Let's trim the branches with a chainsaw.”\n➡ ____________________.",
+                    "learnerTamil": "(3) மின் மின் ஆங்: “சங்கிலி ரம்பத்தால் கிளைகளை வெட்டி நீக்குவோம்.”\n➡ ____________________."
+                  }
+                },
+                {
+                  "id": "indirect-quotation-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 유수프: “비계 기둥을 다 세웠어요?”\n➡ ____________________.",
+                    "learnerEnglish": "(4) Yusuf: “Have you set up all the scaffold poles?”\n➡ ____________________.",
+                    "learnerTamil": "(4) யூசுஃப்: “சாரத் தூண்கள் அனைத்தையும் நிறுத்திவிட்டீர்களா?”\n➡ ____________________."
+                  }
+                }
+              ],
+              "note": "Only the printed example is complete; the other four answer lines remain blank."
+            }
+          ]
+        },
+        {
+          "id": "phone-message-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "글을 읽고 문장을 바꾸세요.",
+            "sourceEnglish": "Read the text and change the sentences.",
+            "learnerTamil": "உரையைப் படித்து வாக்கியங்களை மாற்றுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 211,
+            "verification": "verified",
+            "note": "The left box prints what Yeongho said on the phone, with three underlined sentences. The right box prints the message to Shahzod with three blanks."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/phone-message.webp",
+            "alt": "Printed page 211 phone message from Yeongho with three underlined sentences, beside a box with three blank lines for passing the message on to Shahzod.",
+            "width": 1324,
+            "height": 588
+          },
+          "paragraphs": [
+            {
+              "korean": "영호 씨가 민민아웅 씨한테 전화했어요.",
+              "learnerEnglish": "Yeongho called Min Min Aung.",
+              "learnerTamil": "யோங்ஹோ மின் மின் ஆங்கிற்குத் தொலைபேசியில் அழைத்தார்."
+            },
+            {
+              "korean": "“민민아웅 씨, 샤흐조드 씨에게 전해 주세요.\n(1) 벌목 작업이 끝났어요.\n(2) 같이 조재 작업을 하러 갑시다.\n(3) 올 때 체인톱을 가져오세요.”",
+              "learnerEnglish": "“Min Min Aung, please tell Shahzod.\n(1) The felling work is finished.\n(2) Let's go to do the bucking work together.\n(3) Bring the chainsaw when you come.”",
+              "learnerTamil": "“மின் மின் ஆங், ஷஹ்ஜோத்திடம் சொல்லுங்கள்.\n(1) மரம் வெட்டிச் சாய்க்கும் வேலை முடிந்துவிட்டது.\n(2) சாய்த்த மரத்தை அறுக்கும் வேலையைச் செய்யச் சேர்ந்து போவோம்.\n(3) வரும்போது சங்கிலி ரம்பத்தைக் கொண்டு வாருங்கள்.”"
+            },
+            {
+              "korean": "민민아웅 씨가 샤흐조드 씨한테 전해 줘요.",
+              "learnerEnglish": "Min Min Aung passes the message on to Shahzod.",
+              "learnerTamil": "மின் மின் ஆங் அந்தச் செய்தியை ஷஹ்ஜோத்திடம் சொல்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "phone-message-changes",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "글을 읽고 문장을 바꾸세요.",
+                "sourceEnglish": "Read the text and change the sentences.",
+                "learnerTamil": "உரையைப் படித்து வாக்கியங்களை மாற்றுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "phone-message-1",
+                  "prompt": {
+                    "korean": "“샤흐조드 씨, 영호 씨한테서 연락이 왔어요.\n(1) ____________________.",
+                    "learnerEnglish": "“Shahzod, I heard from Yeongho.\n(1) ____________________.",
+                    "learnerTamil": "“ஷஹ்ஜோத், யோங்ஹோவிடமிருந்து செய்தி வந்தது.\n(1) ____________________."
+                  }
+                },
+                {
+                  "id": "phone-message-2",
+                  "prompt": {
+                    "korean": "(2) ____________________.",
+                    "learnerEnglish": "(2) ____________________.",
+                    "learnerTamil": "(2) ____________________."
+                  }
+                },
+                {
+                  "id": "phone-message-3",
+                  "prompt": {
+                    "korean": "그리고 (3) ____________________.”",
+                    "learnerEnglish": "And (3) ____________________.”",
+                    "learnerTamil": "மேலும் (3) ____________________.”"
+                  }
+                }
+              ],
+              "note": "All three blanks remain unanswered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 212,
+      "title": {
+        "korean": "대화 2",
+        "sourceEnglish": "CONVERSATION 2",
+        "learnerEnglish": "Getting ready for bucking work",
+        "learnerTamil": "உரையாடல் 2 · மரம் அறுக்கும் வேலைக்குத் தயாராகுதல்"
+      },
+      "image": "/images/chapter-50/source-pages/page-212.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "bucking-work-dialogue",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 212,
+            "verification": "verified",
+            "note": "Printed audio track 275; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/conversation/bucking-work-dialogue.webp",
+            "alt": "Printed page 212 conversation between Yeongho and Min Min Aung about bucking work, with a photo of a worker in a red helmet cutting a fallen tree with a chainsaw.",
+            "width": 1334,
+            "height": 931
+          },
+          "audio": {
+            "track": 275,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "영호",
+              "speakerEnglish": "Yeongho",
+              "lines": [
+                {
+                  "korean": "벌채지에서 연락이 왔어요. 벌목이 끝났대요.",
+                  "sourceEnglish": "We got a call from the logging site. They said the felling is finished.",
+                  "learnerTamil": "மரம் வெட்டும் இடத்திலிருந்து செய்தி வந்தது. மரங்களை வெட்டிச் சாய்க்கும் வேலை முடிந்துவிட்டதாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "그럼 조재 작업을 하러 가야겠네요.",
+                  "sourceEnglish": "Then we should go to do the bucking work.",
+                  "learnerTamil": "அப்படியானால் சாய்த்த மரங்களை அறுக்கும் வேலையைச் செய்யப் போக வேண்டும்."
+                }
+              ]
+            },
+            {
+              "speaker": "영호",
+              "speakerEnglish": "Yeongho",
+              "lines": [
+                {
+                  "korean": "네. 체인톱을 챙겼지요? 참, 말뚝도 가져가야 돼요. 톱질을 하다 보면 나무가 움직일 수 있으니까요.",
+                  "sourceEnglish": "Yes. Did you pack the chainsaw? Oh, and you need to bring stakes too. The trees could sway while sawing.",
+                  "learnerTamil": "ஆம். சங்கிலி ரம்பத்தை எடுத்துக்கொண்டீர்கள் அல்லவா? அட, முளைகளையும் கொண்டு போக வேண்டும். அறுத்துக்கொண்டிருக்கும்போது மரம் அசையலாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "네, 체인톱이랑 말뚝을 챙기겠습니다. 토막 내기도 벌채지에서 해요?",
+                  "sourceEnglish": "Yes, I'll pack the chainsaw and stakes. Do we also cut them into pieces at the logging site?",
+                  "learnerTamil": "சரி, சங்கிலி ரம்பத்தையும் முளைகளையும் எடுத்துக்கொள்கிறேன். துண்டுகளாக வெட்டும் வேலையையும் மரம் வெட்டும் இடத்திலேயே செய்வோமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "영호",
+              "speakerEnglish": "Yeongho",
+              "lines": [
+                {
+                  "korean": "아니요, 반장님이 벌채지에서는 가지치기만 하고 집재장에서 나머지 작업을 하랬어요. 그렇게 해야 빨리 끝낼 수 있대요.",
+                  "sourceEnglish": "No, the banjangnim said to only do the branch trimming at the logging site and do the rest at the log yard. He said we can finish quickly if we do it that way.",
+                  "learnerTamil": "இல்லை, மரம் வெட்டும் இடத்தில் கிளைகளை வெட்டும் வேலையை மட்டும் செய்துவிட்டு, மீதி வேலையை மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்தில் செய்யும்படி மேற்பார்வையாளர் சொன்னார். அப்படிச் செய்தால்தான் விரைவாக முடிக்க முடியுமாம்."
+                }
+              ]
+            },
+            {
+              "speaker": "민민아웅",
+              "speakerEnglish": "Min Min Aung",
+              "lines": [
+                {
+                  "korean": "아, 네. 알겠습니다. 얼른 가서 체인톱이랑 말뚝 챙겨 오겠습니다.",
+                  "sourceEnglish": "Oh, okay. I'll go grab the chainsaw and stakes right away.",
+                  "learnerTamil": "ஓ, சரி. புரிந்தது. உடனே போய் சங்கிலி ரம்பத்தையும் முளைகளையும் எடுத்து வருகிறேன்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bucking-work-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 212,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/bucking-work-answer-me.webp",
+            "alt": "Printed page 212 two unanswered comprehension questions about the stakes and the work at the log yard.",
+            "width": 1326,
+            "height": 231
+          },
+          "activities": [
+            {
+              "id": "bucking-work-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "bucking-work-question-1",
+                  "prompt": {
+                    "korean": "말뚝을 왜 가져가야 해요?",
+                    "sourceEnglish": "Why do they need to bring stakes?",
+                    "learnerTamil": "முளைகளை ஏன் கொண்டு போக வேண்டும்?"
+                  }
+                },
+                {
+                  "id": "bucking-work-question-2",
+                  "prompt": {
+                    "korean": "집재장에서 무슨 작업을 할 거예요?",
+                    "sourceEnglish": "What work will they do at the log yard?",
+                    "learnerTamil": "மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்தில் என்ன வேலை செய்யப் போகிறார்கள்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "text-message-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 212,
+            "verification": "verified",
+            "note": "The phone drawing shows the time 19:30, the name 영호 씨, and the date 10월 10일(목)."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/text-message-speaking.webp",
+            "alt": "Printed page 212 phone screen with three text messages between Yeongho and Min Min Aung, beside a completed sample dialogue and two speaking cue sets.",
+            "width": 1326,
+            "height": 536
+          },
+          "paragraphs": [
+            {
+              "korean": "영호 씨: 민민아웅 씨, 조재 작업을 하러 가세요.",
+              "learnerEnglish": "Yeongho: Min Min Aung, please go to do the bucking work.",
+              "learnerTamil": "யோங்ஹோ: மின் மின் ஆங், சாய்த்த மரத்தை அறுக்கும் வேலையைச் செய்யப் போங்கள்."
+            },
+            {
+              "korean": "네, 알겠습니다. 무엇을 가져갈까요?",
+              "learnerEnglish": "Yes, understood. What shall I bring?",
+              "learnerTamil": "சரி, புரிந்தது. என்ன கொண்டு போகட்டும்?"
+            },
+            {
+              "korean": "영호 씨: 체인톱하고 말뚝을 가져가야 돼요.",
+              "learnerEnglish": "Yeongho: You need to bring the chainsaw and stakes.",
+              "learnerTamil": "யோங்ஹோ: சங்கிலி ரம்பத்தையும் முளைகளையும் கொண்டு போக வேண்டும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "가: 영호 씨가 뭐라고 했어요?\n나: 조재 작업을 하러 가래요.\n가: 뭘 가져가야 돼요?\n나: 체인톱하고 말뚝을 가져가야 된대요.",
+              "learnerEnglish": "A: What did Yeongho say?\nB: He says to go and do the bucking work.\nA: What do we need to bring?\nB: He says we need to bring the chainsaw and stakes.",
+              "learnerTamil": "அ: யோங்ஹோ என்ன சொன்னார்?\nஆ: சாய்த்த மரத்தை அறுக்கும் வேலையைச் செய்யப் போகச் சொல்கிறார்.\nஅ: என்ன கொண்டு போக வேண்டும்?\nஆ: சங்கிலி ரம்பத்தையும் முளைகளையும் கொண்டு போக வேண்டும் என்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "text-message-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "“조재 작업을 하러 가세요.”\n“체인톱하고 말뚝을 가져가야 돼요.”",
+                  "learnerEnglish": "“Go and do the bucking work.”\n“You need to bring the chainsaw and stakes.”",
+                  "learnerTamil": "“சாய்த்த மரத்தை அறுக்கும் வேலையைச் செய்யப் போங்கள்.”\n“சங்கிலி ரம்பத்தையும் முளைகளையும் கொண்டு போக வேண்டும்.”"
+                },
+                {
+                  "korean": "“분 감기 작업을 하러 갑시다.”\n“마대하고 밴드를 가져가야 돼요.”",
+                  "learnerEnglish": "“Let's go and do the root ball wrapping.”\n“We need to bring the burlap bag and the band.”",
+                  "learnerTamil": "“வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையைச் செய்யப் போவோம்.”\n“சாக்குப் பையையும் பட்டையையும் கொண்டு போக வேண்டும்.”"
+                }
+              ],
+              "note": "The first printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-i-feel-motivated-to-work",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "일할 맛이 나요.",
+            "sourceEnglish": "I feel motivated to work.",
+            "learnerTamil": "வேலை செய்ய உற்சாகமாக இருக்கிறது."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 212,
+            "verification": "verified",
+            "note": "Printed audio track 276; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/useful-expression/i-feel-motivated-to-work.webp",
+            "alt": "Printed page 212 useful expression 일할 맛이 나요., meaning ‘I feel motivated to work.’, with a short exchange about getting a bonus.",
+            "width": 1326,
+            "height": 301
+          },
+          "audio": {
+            "track": 276,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 상여금을 받아서 기분이 좋네요.",
+              "sourceEnglish": "I’m in a good mood because I got my bonus.",
+              "learnerTamil": "அ: போனஸ் கிடைத்ததால் மனதுக்கு மகிழ்ச்சியாக இருக்கிறது."
+            },
+            {
+              "korean": "나: 맞아요. 일할 맛이 나요.",
+              "sourceEnglish": "That's right. I feel motivated to work.",
+              "learnerTamil": "ஆ: ஆமாம். வேலை செய்ய உற்சாகமாக இருக்கிறது."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 213,
+      "title": {
+        "korean": "문화와 정보 · 한국의 산림 자원",
+        "sourceEnglish": "CULTURE & INFORMATION · Korea's Forest Resources",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · கொரியாவின் வன வளங்கள்"
+      },
+      "image": "/images/chapter-50/source-pages/page-213.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "korea-forest-resources-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "한국의 산림 자원",
+            "sourceEnglish": "Korea's Forest Resources",
+            "learnerTamil": "கொரியாவின் வன வளங்கள்"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 213,
+            "verification": "verified",
+            "note": "The second English paragraph is printed with ‘activites’ and without a final period; both are kept."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/culture/korea-forest-resources.webp",
+            "alt": "Printed page 213 article on Korea's forest resources in Korean and English, with a photo of a path between tall trees.",
+            "width": 1324,
+            "height": 1685
+          },
+          "paragraphs": [
+            {
+              "korean": "한국은 국토의 60% 이상이 산이지만 과거에는 산림 자원이 풍부하지 못했습니다. 한국 정부에서는 식목일(4월 5일)을 제정하여 나무 심기를 장려하는 한편 그린벨트와 산림보호구역을 지정하고 산림청을 설립하는 등 산림 자원의 보호와 육성을 위해 다양한 정책을 추진하였습니다. 그 결과 현재는 울창한 숲을 자랑하고 있습니다.",
+              "sourceEnglish": "Korea is more than 60% covered by mountains, but in the past, it did not have abundant forest resources. The Korean government has implemented various policies in order to protect and cultivate forest resources, such as establishing Arbor Day (April 5th) to encourage tree planting, designating green belts and forest protection areas, and establishing the Korea Forest Service. As a result, Korea now boasts lush forests.",
+              "learnerTamil": "கொரியாவின் நிலப்பரப்பில் 60%-க்கும் மேல் மலைகளாக இருந்தாலும், கடந்த காலத்தில் வன வளம் அதிகமாக இருக்கவில்லை. கொரிய அரசு மரம் நடும் நாளை (ஏப்ரல் 5) அறிவித்து மரம் நடுவதை ஊக்குவித்தது; அதோடு பசுமைப் பகுதிகளையும் வனப் பாதுகாப்புப் பகுதிகளையும் வரையறுத்து, கொரிய வனத்துறையையும் நிறுவியது. இவ்வாறு வன வளங்களைப் பாதுகாக்கவும் வளர்க்கவும் பல்வேறு கொள்கைகளை நடைமுறைப்படுத்தியது. அதன் விளைவாக, இன்று கொரியா அடர்ந்த காடுகளைப் பெருமையுடன் கொண்டுள்ளது."
+            },
+            {
+              "korean": "새롭게 조성된 울창한 산림은 목재와 임산물을 제공해 줄 뿐만 아니라 다양한 동식물의 서식지가 되어 생물 다양성을 풍부하게 하고 있습니다. 또한 이산화탄소를 흡수하여 대기의 질을 개선하는 역할을 하기 때문에 기후 변화에 대처하는 데도 도움을 줍니다. 최근에는 휴양, 관광, 스포츠, 레크리에이션 등의 공간으로도 활용되고 있습니다.",
+              "sourceEnglish": "The newly established lush forests not only provide timber and forest products but also enrich biodiversity by serving as habitats for a variety of plants and animals. Additionally, by absorbing carbon dioxide, they play a role in improving air quality and help mitigate climate change. Recently, these forests are also being utilized for leisure, tourism, sports, and recreation activites",
+              "learnerTamil": "புதிதாக உருவாக்கப்பட்ட அடர்ந்த காடுகள் மரப்பொருட்களையும் வன விளைபொருட்களையும் தருவதோடு, பல்வேறு விலங்குகளுக்கும் தாவரங்களுக்கும் வாழிடமாக இருந்து உயிரினப் பன்மையையும் வளப்படுத்துகின்றன. மேலும், கரியமில வாயுவை உறிஞ்சிக் காற்றின் தரத்தை மேம்படுத்துவதால், காலநிலை மாற்றத்தை எதிர்கொள்ளவும் உதவுகின்றன. அண்மைக் காலத்தில் ஓய்வு, சுற்றுலா, விளையாட்டு, பொழுதுபோக்கு போன்றவற்றுக்கான இடங்களாகவும் பயன்படுத்தப்படுகின்றன."
+            },
+            {
+              "korean": "인간에게 다양한 혜택을 주는 산림을 보호하기 위해서는 불법 벌목을 방지하고, 산불 안전 수칙을 준수하여 산불을 예방하는 것이 중요합니다. 그런데도 산불이 나면 피해를 최소화할 수 있도록 신속하게 대응하는 것도 잊어서는 안 됩니다. 이러한 노력이 있어야만 산림의 다양한 가치와 기능을 유지할 수 있고 미래 세대에게 건강한 산림을 남길 수 있습니다.",
+              "sourceEnglish": "Forests provide a wide variety of benefits to humans, and in order to protect them it is crucial to prevent illegal logging and avoid forest fires by adhering to fire safety rules. Along with this, it is also important to respond quickly to minimize damage in the event of a fire. Only through these efforts can the diverse value and functions of forests be maintained, ensuring that healthy forests are preserved for future generations.",
+              "learnerTamil": "மனிதர்களுக்குப் பல்வேறு நன்மைகளைத் தரும் காடுகளைப் பாதுகாக்க, சட்டவிரோதமாக மரம் வெட்டுவதைத் தடுப்பதும், காட்டுத்தீ பாதுகாப்பு விதிகளைப் பின்பற்றிக் காட்டுத்தீ ஏற்படாமல் தடுப்பதும் முக்கியம். அப்படியிருந்தும் காட்டுத்தீ ஏற்பட்டால், சேதத்தைக் குறைக்க விரைவாகச் செயல்படுவதையும் மறக்கக் கூடாது. இத்தகைய முயற்சிகள் இருந்தால்தான் காடுகளின் பல்வேறு மதிப்புகளையும் செயல்பாடுகளையும் பேணவும், வருங்காலத் தலைமுறைக்கு ஆரோக்கியமான காடுகளை விட்டுச் செல்லவும் முடியும்."
+            }
+          ]
+        },
+        {
+          "id": "forest-resource-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 213,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/practice/self-assessment.webp",
+            "alt": "Printed page 213 three self-assessment statements with all checkboxes blank.",
+            "width": 1324,
+            "height": 367
+          },
+          "selfAssessmentIds": [
+            "trenching-and-root-ball-wrapping",
+            "logging-work",
+            "interrupted-actions"
+          ],
+          "paragraphs": [
+            {
+              "korean": "굴취 및 분 감기 작업의 과정에 대해 묻고 답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about the processes of trenching and root ball wrapping.",
+              "learnerTamil": "மரத்தை வேருடன் தோண்டி எடுக்கும் வேலையையும் வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையையும் பற்றி என்னால் கேட்டுப் பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "벌목 작업에 대해 이야기할 수 있다.",
+              "sourceEnglish": "I can talk about logging work.",
+              "learnerTamil": "மரம் வெட்டும் வேலையைப் பற்றி என்னால் பேச முடியும்."
+            },
+            {
+              "korean": "어떤 행동이 중단되고 다른 행동으로 전환됨을 표현할 수 있다.",
+              "sourceEnglish": "I can express when one action is interrupted and transitions into another action.",
+              "learnerTamil": "ஒரு செயல் இடையில் நின்று வேறொரு செயலாக மாறுவதை என்னால் சொல்ல முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 214,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-50/source-pages/page-214.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 214,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-50/reading/eps-topik-reading.webp",
+            "alt": "Printed page 214 EPS-TOPIK reading section with five questions about a tool, tree and logging work, and Korea's forests, and no marked answers.",
+            "width": 1326,
+            "height": 2065
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 그림과 관계있는 내용은 무엇입니까?",
+              "learnerEnglish": "What is related to the following picture?",
+              "learnerTamil": "பின்வரும் படத்துடன் தொடர்புடையது எது?"
+            },
+            {
+              "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+              "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+              "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most suitable word for the blank.",
+              "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음은 무엇에 대한 설명입니까?",
+              "learnerEnglish": "What does the following describe?",
+              "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the passage and choose the statement that matches it.",
+              "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 그림과 관계있는 내용은 무엇입니까?",
+                    "learnerEnglish": "What is related to the following picture?",
+                    "learnerTamil": "பின்வரும் படத்துடன் தொடர்புடையது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 톱 - 나무를 잘라요.",
+                        "learnerEnglish": "① saw - It cuts wood.",
+                        "learnerTamil": "① ரம்பம் - மரத்தை அறுக்கும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 톱 - 구멍을 뚫어요.",
+                        "learnerEnglish": "② saw - It makes holes.",
+                        "learnerTamil": "② ரம்பம் - துளையிடும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 망치 - 나무를 잘라요.",
+                        "learnerEnglish": "③ hammer - It cuts wood.",
+                        "learnerTamil": "③ சுத்தியல் - மரத்தை அறுக்கும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 망치 - 구멍을 뚫어요.",
+                        "learnerEnglish": "④ hammer - It makes holes.",
+                        "learnerTamil": "④ சுத்தியல் - துளையிடும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "learnerEnglish": "Picture: a hand tool with a long gray blade with teeth along one edge and a red and black handle.",
+                      "learnerTamil": "படம்: ஒரு விளிம்பில் பற்கள் உள்ள நீண்ட சாம்பல் நிறத் தகடும் சிவப்பு-கருப்புக் கைப்பிடியும் கொண்ட கைக்கருவி."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence in which the underlined part is correct.",
+                    "learnerTamil": "அடிக்கோடிட்ட பகுதி சரியாக உள்ள வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 마대로 분을 뿌렸어요.",
+                        "learnerEnglish": "① I sprinkled the root ball with a burlap bag.",
+                        "learnerTamil": "① சாக்குப் பையால் வேர்மண் கட்டியைத் தெளித்தேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 굴착기로 땅을 팠어요.",
+                        "learnerEnglish": "② I dug the ground with an excavator.",
+                        "learnerTamil": "② அகழ்வு இயந்திரத்தால் நிலத்தைத் தோண்டினேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 가지를 밴드로 잘랐어요.",
+                        "learnerEnglish": "③ I cut the branch with a band.",
+                        "learnerTamil": "③ கிளையைப் பட்டையால் வெட்டினேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 벌목한 나무의 가지를 켰어요.",
+                        "learnerEnglish": "④ I turned on (or: sawed lengthwise) the branches of the felled tree.",
+                        "learnerTamil": "④ வெட்டிச் சாய்த்த மரத்தின் கிளைகளை இயக்கினேன் (அல்லது: நீளவாக்கில் அறுத்தேன்)."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable word for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 도색",
+                        "learnerEnglish": "① painting",
+                        "learnerTamil": "① வண்ணம் பூசுதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 용접",
+                        "learnerEnglish": "② welding",
+                        "learnerTamil": "② வெல்டிங்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 재단",
+                        "learnerEnglish": "③ cutting (materials to size)",
+                        "learnerTamil": "③ அளவாக வெட்டுதல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 굴취",
+                        "learnerEnglish": "④ trenching",
+                        "learnerTamil": "④ வேருடன் தோண்டி எடுத்தல்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "오늘 처음으로 ____________________ 작업을 했습니다. 삽으로 땅을 파고 나무를 뽑았습니다.",
+                      "learnerEnglish": "Today I did ____________________ work for the first time. I dug the ground with a shovel and pulled out a tree.",
+                      "learnerTamil": "இன்று முதன்முறையாக ____________________ வேலை செய்தேன். மண்வாரியால் நிலத்தைத் தோண்டி மரத்தைப் பிடுங்கினேன்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What does the following describe?",
+                    "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 벌목",
+                        "learnerEnglish": "① felling",
+                        "learnerTamil": "① மரம் வெட்டிச் சாய்த்தல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 조재",
+                        "learnerEnglish": "② bucking",
+                        "learnerTamil": "② சாய்த்த மரத்தைக் கிளை நீக்கி அறுத்தல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 집재",
+                        "learnerEnglish": "③ log gathering",
+                        "learnerTamil": "③ மரக்கட்டைகளைச் சேர்த்தல்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 운재",
+                        "learnerEnglish": "④ log transporting",
+                        "learnerTamil": "④ மரக்கட்டைகளை எடுத்துச் செல்லுதல்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "산림 내에서 얻은 나무를 운반하기 쉽도록 적당한 크기로 자르는 작업입니다.",
+                      "learnerEnglish": "This is the work of cutting wood obtained in the forest to a suitable size so that it is easy to carry.",
+                      "learnerTamil": "காட்டில் கிடைத்த மரத்தை எளிதாக எடுத்துச் செல்லும்படி பொருத்தமான அளவில் வெட்டும் வேலை இது."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the passage and choose the statement that matches it.",
+                    "learnerTamil": "பின்வரும் உரையைப் படித்து, அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 한국은 과거부터 산림 자원이 풍부했습니다.",
+                        "learnerEnglish": "① Korea has been rich in forest resources since the past.",
+                        "learnerTamil": "① கொரியாவில் கடந்த காலம் முதலே வன வளம் நிறைய இருந்தது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 숲은 오래전부터 스포츠 공간으로 활용되어 왔습니다.",
+                        "learnerEnglish": "② Forests have been used as places for sports for a long time.",
+                        "learnerTamil": "② காடுகள் நீண்ட காலமாக விளையாட்டுக்கான இடங்களாகப் பயன்படுத்தப்பட்டு வருகின்றன."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 정부는 산림 보호를 위해 특별한 정책을 시행했습니다.",
+                        "learnerEnglish": "③ The government carried out special policies to protect the forests.",
+                        "learnerTamil": "③ காடுகளைப் பாதுகாக்க அரசு சிறப்புக் கொள்கைகளை நடைமுறைப்படுத்தியது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 숲은 이산화탄소를 흡수하여 생물 다양성을 감소시킵니다.",
+                        "learnerEnglish": "④ Forests absorb carbon dioxide and reduce biodiversity.",
+                        "learnerTamil": "④ காடுகள் கரியமில வாயுவை உறிஞ்சி உயிரினப் பன்மையைக் குறைக்கின்றன."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "한국은 과거에 산림 자원이 부족했으나, 정부의 산림 보호 정책 덕분에 지금은 울창한 숲을 갖추게 되었습니다. 숲은 목재와 임산물을 제공하고 다양한 동식물의 서식지가 되어 생물 다양성을 증가시킵니다. 또한, 이산화탄소를 흡수해 기후 변화에 대응하게 해 줍니다. 최근에는 휴양과 관광, 스포츠 공간으로도 활용되고 있습니다.",
+                      "learnerEnglish": "Korea lacked forest resources in the past, but thanks to the government's forest protection policies, it now has dense forests. Forests provide timber and forest products, and they increase biodiversity by serving as habitats for various animals and plants. They also absorb carbon dioxide and help us respond to climate change. Recently, they are also being used as places for rest, tourism, and sports.",
+                      "learnerTamil": "கொரியாவில் கடந்த காலத்தில் வன வளம் குறைவாக இருந்தது; ஆனால் அரசின் வனப் பாதுகாப்புக் கொள்கைகளால் இப்போது அடர்ந்த காடுகள் உருவாகியுள்ளன. காடுகள் மரப்பொருட்களையும் வன விளைபொருட்களையும் தருகின்றன; பல்வேறு விலங்குகளுக்கும் தாவரங்களுக்கும் வாழிடமாக இருந்து உயிரினப் பன்மையை அதிகரிக்கின்றன. மேலும், கரியமில வாயுவை உறிஞ்சிக் காலநிலை மாற்றத்தை எதிர்கொள்ள உதவுகின்றன. அண்மைக் காலத்தில் ஓய்வு, சுற்றுலா, விளையாட்டு ஆகியவற்றுக்கான இடங்களாகவும் பயன்படுத்தப்படுகின்றன."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. The picture in question 1 is described for accessibility. In question 2 the underlined parts are 뿌렸어요, 팠어요, 잘랐어요, and 켰어요; no option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 215,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-50/source-pages/page-215.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 215,
+            "verification": "verified",
+            "note": "Printed audio track 277; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/listening/eps-topik-listening.webp",
+            "alt": "Printed page 215 EPS-TOPIK listening section with four picture choices, four multiple-choice groups, and no marked answers.",
+            "width": 1324,
+            "height": 1400
+          },
+          "audio": {
+            "track": 277,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+              "learnerEnglish": "Listen and choose the picture related to what you hear.",
+              "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen and choose the answer that fits the question.",
+              "learnerTamil": "கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+              "learnerEnglish": "What are the two people talking about?",
+              "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+            },
+            {
+              "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Listen and choose the most appropriate continuation.",
+              "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "남자가 이어서 할 행동은 무엇입니까?",
+              "learnerEnglish": "What will the man do next?",
+              "learnerTamil": "ஆண் அடுத்து என்ன செய்வார்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தெரிவுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "다음을 듣고 들은 내용과 관계있는 그림을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the picture related to what you hear.",
+                    "learnerTamil": "கேட்ட தகவலுடன் தொடர்புடைய படத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "learnerEnglish": "① A person in a white helmet reaching up to the top of a tall pile of logs.",
+                        "learnerTamil": "① வெள்ளைத் தலைக்கவசம் அணிந்த ஒருவர் உயரமான மரக்கட்டைக் குவியலின் மேல்பகுதியைத் தொடுகிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "learnerEnglish": "② Two people in white helmets holding one log between them.",
+                        "learnerTamil": "② வெள்ளைத் தலைக்கவசம் அணிந்த இருவர் ஒரு மரக்கட்டையை இருபுறமும் பிடித்திருக்கிறார்கள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "learnerEnglish": "③ A kneeling person holding a green strip along a small stack of logs.",
+                        "learnerTamil": "③ மண்டியிட்டிருக்கும் ஒருவர் சிறிய மரக்கட்டை அடுக்கின் மேல் பச்சை நிறப் பட்டை ஒன்றைப் பிடித்திருக்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "learnerEnglish": "④ A person in a helmet and mask holding a yellow machine against a large log.",
+                        "learnerTamil": "④ தலைக்கவசமும் முகக்கவசமும் அணிந்த ஒருவர் பெரிய மரக்கட்டையின் மேல் மஞ்சள் நிற இயந்திரம் ஒன்றைப் பிடித்திருக்கிறார்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the answer that fits the question.",
+                    "learnerTamil": "கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 오후에 작업해요.",
+                        "learnerEnglish": "① We work in the afternoon.",
+                        "learnerTamil": "① பிற்பகலில் வேலை செய்கிறோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 집재장에서 작업해요.",
+                        "learnerEnglish": "② We work at the log yard.",
+                        "learnerTamil": "② மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்தில் வேலை செய்கிறோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 체인톱으로 작업해요.",
+                        "learnerEnglish": "③ We work with a chainsaw.",
+                        "learnerTamil": "③ சங்கிலி ரம்பத்தால் வேலை செய்கிறோம்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 영호 씨하고 작업해요.",
+                        "learnerEnglish": "④ I work with Yeongho.",
+                        "learnerTamil": "④ யோங்ஹோவுடன் வேலை செய்கிறேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 작업 방법",
+                        "learnerEnglish": "① how to do the work",
+                        "learnerTamil": "① வேலை செய்யும் முறை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 작업 복장",
+                        "learnerEnglish": "② work clothes",
+                        "learnerTamil": "② வேலை உடை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 작업 환경",
+                        "learnerEnglish": "③ work environment",
+                        "learnerTamil": "③ வேலைச் சூழல்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 작업 일정",
+                        "learnerEnglish": "④ work schedule",
+                        "learnerTamil": "④ வேலை அட்டவணை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음을 듣고 이어지는 말로 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Listen and choose the most appropriate continuation.",
+                    "learnerTamil": "கேட்டு, தொடர்ந்து வரும் மிகவும் பொருத்தமான கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 삽을 더 가져올까요?",
+                        "learnerEnglish": "① Shall I bring more shovels?",
+                        "learnerTamil": "① இன்னும் மண்வாரிகள் கொண்டு வரட்டுமா?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 땅을 더 깊게 파야겠어요.",
+                        "learnerEnglish": "② I think we have to dig the ground deeper.",
+                        "learnerTamil": "② நிலத்தை இன்னும் ஆழமாகத் தோண்ட வேண்டும் போலிருக்கிறது."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 굴착기로 하는 게 어때요?",
+                        "learnerEnglish": "③ How about doing it with an excavator?",
+                        "learnerTamil": "③ அகழ்வு இயந்திரத்தால் செய்தால் என்ன?"
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 시간이 없어서 아직 못했어요.",
+                        "learnerEnglish": "④ I haven't done it yet because I had no time.",
+                        "learnerTamil": "④ நேரம் இல்லாததால் இன்னும் செய்யவில்லை."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "남자가 이어서 할 행동은 무엇입니까?",
+                    "learnerEnglish": "What will the man do next?",
+                    "learnerTamil": "ஆண் அடுத்து என்ன செய்வார்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 벌채지에 갑니다.",
+                        "learnerEnglish": "① He goes to the logging site.",
+                        "learnerTamil": "① மரம் வெட்டும் இடத்திற்குச் செல்வார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 체인톱을 고칩니다.",
+                        "learnerEnglish": "② He repairs the chainsaw.",
+                        "learnerTamil": "② சங்கிலி ரம்பத்தைப் பழுதுபார்ப்பார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 체인톱을 찾습니다.",
+                        "learnerEnglish": "③ He looks for a chainsaw.",
+                        "learnerTamil": "③ சங்கிலி ரம்பத்தைத் தேடுவார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 벌목 작업을 합니다.",
+                        "learnerEnglish": "④ He does the felling work.",
+                        "learnerTamil": "④ மரம் வெட்டிச் சாய்க்கும் வேலையைச் செய்வார்."
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered. Question 1's picture choices are described for accessibility; no option is selected and no substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 215,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-50/listening/printed-listening-script.webp",
+            "alt": "Printed page 215 five-item listening script; the source script is not a playable recording.",
+            "width": 1324,
+            "height": 582
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 영호 씨는 지금 뭐 하고 있어요?\n여: 나무를 자르고 있어요.",
+              "learnerEnglish": "1. Man: What is Yeongho doing now?\nWoman: He is cutting wood.",
+              "learnerTamil": "1. ஆண்: யோங்ஹோ இப்போது என்ன செய்துகொண்டிருக்கிறார்?\nபெண்: மரத்தை வெட்டிக்கொண்டிருக்கிறார்."
+            },
+            {
+              "korean": "2. 남: 어디에서 토막 내기 작업을 해요?",
+              "learnerEnglish": "2. Man: Where do you do the work of cutting logs into pieces?",
+              "learnerTamil": "2. ஆண்: துண்டுகளாக வெட்டும் வேலையை எங்கே செய்கிறீர்கள்?"
+            },
+            {
+              "korean": "3. 남: 분 감기는 어떻게 해야 돼요?\n여: 먼저 마대로 분을 감은 후에 밴드로 다시 감아야 해요.",
+              "learnerEnglish": "3. Man: How should I do the root ball wrapping?\nWoman: You have to wrap the root ball with burlap first and then wrap it again with a band.",
+              "learnerTamil": "3. ஆண்: வேர்மண் கட்டியை எப்படிச் சுற்றிக் கட்ட வேண்டும்?\nபெண்: முதலில் சணல் துணியால் வேர்மண் கட்டியைச் சுற்றிய பிறகு, மீண்டும் பட்டையால் சுற்ற வேண்டும்."
+            },
+            {
+              "korean": "4. 여: 삽으로 땅을 파면 시간이 오래 걸릴 것 같아요.",
+              "learnerEnglish": "4. Woman: I think it will take a long time if we dig the ground with a shovel.",
+              "learnerTamil": "4. பெண்: மண்வாரியால் நிலத்தைத் தோண்டினால் நீண்ட நேரம் ஆகும் என்று நினைக்கிறேன்."
+            },
+            {
+              "korean": "5. 여: 민민아웅 씨, 안 바쁘면 영호 씨한테 체인톱 좀 가져다줄 수 있어요?\n남: 네. 어디로 가면 돼요?\n여: 벌채지로 가면 돼요. 지금 벌목 작업을 하고 있는데 체인톱이 고장났대요.\n남: 네. 체인톱을 찾아서 얼른 가 볼게요.",
+              "learnerEnglish": "5. Woman: Min Min Aung, if you are not busy, could you take a chainsaw to Yeongho?\nMan: Yes. Where should I go?\nWoman: You can go to the logging site. He is felling trees now, and he says his chainsaw broke down.\nMan: Okay. I will find a chainsaw and go right away.",
+              "learnerTamil": "5. பெண்: மின் மின் ஆங், வேலை அதிகம் இல்லையென்றால் யோங்ஹோவிடம் சங்கிலி ரம்பத்தைக் கொண்டு கொடுக்க முடியுமா?\nஆண்: சரி. எங்கே போக வேண்டும்?\nபெண்: மரம் வெட்டும் இடத்திற்குப் போனால் போதும். இப்போது மரம் வெட்டிச் சாய்க்கும் வேலை நடக்கிறது; சங்கிலி ரம்பம் பழுதாகிவிட்டதாம்.\nஆண்: சரி. சங்கிலி ரம்பத்தைத் தேடி எடுத்து உடனே போகிறேன்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

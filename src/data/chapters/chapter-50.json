@@ -1,0 +1,1182 @@
+{
+  "chapter": 50,
+  "slug": "chapter-50",
+  "title": "산림 자원 조성",
+  "englishTitle": "Forest Resource Management",
+  "description": "Learn vocabulary for digging up trees, wrapping root balls, and logging work, say that one action was interrupted by another with -다가, pass on what someone said with the short forms -대요, -냬요, -래요, and -재요, and read about Korea's forests.",
+  "heroImage": "/images/chapter-50/hero-forest-resource-management.webp",
+  "categoryDescriptions": {
+    "Parts of a Tree": "A tree and its four labeled parts from the page 207 drawing.",
+    "Digging and Wrapping Tools": "Four tools and machines for digging and wrapping, pictured on page 207.",
+    "Trenching and Root Ball Wrapping": "The two heading terms and the six pictured steps on page 207, in printed order.",
+    "Root Ball Wrapping Related Words": "Ten useful words printed in the page 207 related-word strip.",
+    "Logging Steps": "The four steps of logging work pictured on page 210, in printed order.",
+    "Logging Machines and Tasks": "Two machines and two tasks for logging work, pictured on page 210.",
+    "Logging Site Words": "Five useful words printed in the page 210 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "영호 씨가 집재장으로 옮기래요.",
+    "romanization": "Yeongho ssiga jipjaejangeuro omgiraeyo.",
+    "tamilMeaning": "மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்திற்கு மாற்றும்படி யோங்ஹோ சொல்கிறார்.",
+    "englishMeaning": "Yeongho says to move it to the log yard.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "interruption-daga",
+      "koreanPattern": "-다가",
+      "tamilTitle": "ஒரு செயல் இடையில் நின்று மாறுதல்: ‘…செய்துகொண்டிருந்து, இடையில்…’",
+      "beginnerSummaryTamil": "செய்துகொண்டிருந்த ஒரு செயலோ இருந்த ஒரு நிலையோ இடையில் நின்று வேறொன்றாக மாறும்போது -다가 சேர்க்கப்படுகிறது. ஒன்று நடந்துகொண்டிருக்கும்போதே வேறொன்று நடப்பதையும் இது காட்டும்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல் அல்லது பெயரடை + -다가",
+          "formula": "파다 → 파다가 · 하다 → 하다가",
+          "explanationTamil": "அகராதி வடிவத்தின் 다-வை நீக்கி -다가 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறுதி மெய் இருந்தாலும் இல்லாவிட்டாலும் ஒரே வடிவம்",
+          "formula": "받침 ×: 가다가 · 받침 ○: 먹다가",
+          "explanationTamil": "வேரில் இறுதி மெய் (받침) இருந்தாலும் இல்லாவிட்டாலும் -다가 மாறாது; வேரும் மாறாது."
+        },
+        {
+          "titleTamil": "முதல் செயலை நிறுத்தி வேறொன்றைச் செய்தல்",
+          "formula": "땅을 파다가 → 쉬고 있어요",
+          "explanationTamil": "முதல் செயல் முடிவதற்கு முன்பே நின்று, அடுத்த செயல் தொடங்குகிறது."
+        },
+        {
+          "titleTamil": "ஒன்று நடக்கும்போதே வேறொன்று நடத்தல்",
+          "formula": "점심을 먹다가 → 전화를 받았어요",
+          "explanationTamil": "முதல் செயல் நடந்துகொண்டிருக்கும் நேரத்தில் எதிர்பாராமல் வேறொன்று நடக்கிறது. காலத்தை வாக்கியத்தின் கடைசி வினை காட்டும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "삽으로 땅을 파다가 잠시 쉬고 있어요.",
+          "romanization": "Sabeuro ttangeul padaga jamsi swigo isseoyo.",
+          "tamilMeaning": "மண்வாரியால் நிலத்தைத் தோண்டிக்கொண்டிருந்து, இப்போது சற்று ஓய்வெடுத்துக்கொண்டிருக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 208
+        },
+        {
+          "korean": "점심을 먹다가 다라 씨 전화를 받았어요.",
+          "romanization": "Jeomsimeul meokdaga Dara ssi jeonhwareul badasseoyo.",
+          "tamilMeaning": "மதிய உணவு சாப்பிட்டுக்கொண்டிருக்கும்போது தாராவிடமிருந்து தொலைபேசி அழைப்பு வந்தது.",
+          "source": "textbook",
+          "sourcePage": 208
+        },
+        {
+          "korean": "야근을 하다가 저녁을 먹었어요.",
+          "romanization": "Yageuneul hadaga jeonyeogeul meogeosseoyo.",
+          "tamilMeaning": "இரவு கூடுதல் நேர வேலை செய்துகொண்டிருந்து, இடையில் இரவு உணவு சாப்பிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 208
+        }
+      ],
+      "tipTamil": "38-ஆம் பாடத்தில் படித்த -(으)면서 உடன் குழப்பிக்கொள்ளாதீர்கள்: 먹으면서 전화해요 என்றால் சாப்பிடுவதும் பேசுவதும் ஒரே நேரத்தில் தொடர்கின்றன; 먹다가 전화해요 என்றால் சாப்பிடுவதை இடையில் நிறுத்திவிட்டுப் பேசுகிறோம்.",
+      "sourcePages": [
+        208
+      ]
+    },
+    {
+      "id": "indirect-quotation-short-forms",
+      "koreanPattern": "간접 인용의 축약형",
+      "tamilTitle": "மற்றவர் சொன்னதைச் சொல்லும் வடிவங்களின் சுருக்கம்: -대요, -냬요, -래요, -재요",
+      "beginnerSummaryTamil": "மற்றவர் சொன்னது, கேட்டது, செய்யச் சொன்னது, சேர்ந்து செய்யலாம் என்றது ஆகியவற்றைப் பேச்சு வழக்கில் சுருக்கமாகச் சொல்ல -대요, -냬요, -래요, -재요 பயன்படுகின்றன. பொருள் -다고/냐고/라고/자고 해요 உடன் ஒன்றேதான்.",
+      "rules": [
+        {
+          "titleTamil": "சொன்ன தகவல்: ‘…என்று சொல்கிறார்’",
+          "formula": "-(느)ㄴ다고/다고 해요 → -(느)ㄴ대요/대요 · 먹는다고 해요 → 먹는대요",
+          "explanationTamil": "34-ஆம் பாடத்தின் -(ㄴ)다고/다고 하다 வடிவத்தின் சுருக்கம்."
+        },
+        {
+          "titleTamil": "கேட்ட கேள்வி: ‘…என்று கேட்கிறார்’",
+          "formula": "-느냐고/(으)냐고 해요 → -느냬요/(으)냬요 · 바쁘냐고 해요 → 바쁘냬요",
+          "explanationTamil": "42-ஆம் பாடத்தின் -느냐고/(으)냐고 하다 வடிவத்தின் சுருக்கம்."
+        },
+        {
+          "titleTamil": "கட்டளை அல்லது வேண்டுகோள்: ‘…செய்யச் சொல்கிறார்’",
+          "formula": "-(으)라고 해요 → -(으)래요 · 청소하라고 해요 → 청소하래요",
+          "explanationTamil": "39-ஆம் பாடத்தின் -(으)라고 하다 வடிவத்தின் சுருக்கம்."
+        },
+        {
+          "titleTamil": "அழைப்பு: ‘…செய்யலாம் என்கிறார்’",
+          "formula": "-자고 해요 → -재요 · 가자고 해요 → 가재요",
+          "explanationTamil": "37-ஆம் பாடத்தின் -자고 하다 வடிவத்தின் சுருக்கம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "유수프 씨는 구내식당에서 점심을 먹는대요.",
+          "romanization": "Yusupeu ssineun gunaesikdangeseo jeomsimeul meongneundaeyo.",
+          "tamilMeaning": "யூசுஃப் நிறுவன உணவகத்தில் மதிய உணவு சாப்பிடுகிறார் என்று சொல்கிறார்கள்.",
+          "source": "textbook",
+          "sourcePage": 211
+        },
+        {
+          "korean": "다라 씨가 주말에 바쁘냬요.",
+          "romanization": "Dara ssiga jumare bappeunyaeyo.",
+          "tamilMeaning": "வார இறுதியில் வேலை அதிகமா என்று தாரா கேட்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 211
+        },
+        {
+          "korean": "아궁 씨가 작업장을 청소하래요.",
+          "romanization": "Agung ssiga jageopjangeul cheongsoharaeyo.",
+          "tamilMeaning": "அகுங் பணியிடத்தைச் சுத்தம் செய்யச் சொல்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 211
+        },
+        {
+          "korean": "프엉 씨가 창고에 같이 가재요.",
+          "romanization": "Peu-eong ssiga changgoe gachi gajaeyo.",
+          "tamilMeaning": "ஃபுவோங் கிடங்கிற்குச் சேர்ந்து போகலாம் என்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 211
+        }
+      ],
+      "tipTamil": "20-ஆம் பாடத்தின் -(으)ㄹ래요 உடன் குழப்பிக்கொள்ளாதீர்கள்: 할래요 என்றால் ‘நான் செய்ய விரும்புகிறேன்’; 하래요 என்றால் ‘என்னைச் செய்யச் சொல்கிறார்’. 212-ஆம் பக்க உரையாடலில் வரும் 하랬어요 என்பது 하라고 했어요 (‘செய்யச் சொன்னார்’) என்பதன் சுருக்கம்.",
+      "sourcePages": [
+        211
+      ]
+    }
+  ],
+  "source": {
+    "file": "50.pdf (user-provided source)",
+    "pages": "Printed pages 206–215",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 206–215. The source-book sidecar preserves the opener and objectives, the page 207 tree, tool, and root ball wrapping vocabulary with its unanswered picture dialogues, the page 210 logging vocabulary with its unanswered matching exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the forest resources article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ],
+    "limitations": [
+      "Tracks 273, 274, 275, 276, and 277 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Picture-dialogue, sentence-writing, sentence-changing, and matching exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The ten related words on page 207 and the five related words on page 210 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "굴취 and 분 감기 are printed in the page 207 headings (Trenching and Root Ball Wrapping), not in the word strip. They are added as two flashcards because the page 207 dialogues and the page 214 reading questions use them; the cards show the printed heading words. ‘Trenching’ is kept as Textbook English for 굴취, with ‘digging up a tree with its roots’ added as learner support.",
+      "The page 211 English explanation prints the first short form as -(느)ㄴ대/대요, while the Korean explanation prints -(느)ㄴ대요/대요. Both are kept as printed; the grammar lesson uses the Korean one.",
+      "The second English paragraph on page 213 is printed with ‘activites’ and without a final period; both are kept.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Parts of a Tree",
+    "Digging and Wrapping Tools",
+    "Trenching and Root Ball Wrapping",
+    "Root Ball Wrapping Related Words",
+    "Logging Steps",
+    "Logging Machines and Tasks",
+    "Logging Site Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch50-v001",
+      "chapter": 50,
+      "korean": "나무",
+      "romanization": "namu",
+      "tamilMeaning": "மரம்.",
+      "englishMeaning": "tree",
+      "sourceEnglish": "tree",
+      "category": "Parts of a Tree",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산에 나무가 많아요.",
+        "romanization": "Sane namuga manayo.",
+        "tamilMeaning": "மலையில் நிறைய மரங்கள் இருக்கின்றன.",
+        "englishMeaning": "There are many trees on the mountain.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "parts-of-a-tree"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v002",
+      "chapter": 50,
+      "korean": "잎",
+      "romanization": "ip",
+      "tamilMeaning": "இலை.",
+      "englishMeaning": "leaf",
+      "sourceEnglish": "leaf",
+      "category": "Parts of a Tree",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가을에는 잎이 노란색으로 변해요.",
+        "romanization": "Gaeureneun ipi noransaegeuro byeonhaeyo.",
+        "tamilMeaning": "இலையுதிர் காலத்தில் இலைகள் மஞ்சள் நிறமாக மாறும்.",
+        "englishMeaning": "The leaves turn yellow in the fall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "parts-of-a-tree"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v003",
+      "chapter": 50,
+      "korean": "가지",
+      "romanization": "gaji",
+      "tamilMeaning": "கிளை.",
+      "englishMeaning": "branch",
+      "sourceEnglish": "branch",
+      "category": "Parts of a Tree",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바람 때문에 가지가 부러졌어요.",
+        "romanization": "Baram ttaemune gajiga bureojyeosseoyo.",
+        "tamilMeaning": "காற்றால் கிளை முறிந்துவிட்டது.",
+        "englishMeaning": "The branch broke because of the wind.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "parts-of-a-tree"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v004",
+      "chapter": 50,
+      "korean": "줄기",
+      "romanization": "julgi",
+      "tamilMeaning": "அடிமரம்; தண்டு.",
+      "englishMeaning": "trunk",
+      "sourceEnglish": "trunk",
+      "category": "Parts of a Tree",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 나무는 줄기가 아주 굵어요.",
+        "romanization": "I namuneun julgiga aju gulgeoyo.",
+        "tamilMeaning": "இந்த மரத்தின் அடிமரம் மிகவும் தடிமனாக இருக்கிறது.",
+        "englishMeaning": "This tree has a very thick trunk.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "parts-of-a-tree"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v005",
+      "chapter": 50,
+      "korean": "뿌리",
+      "romanization": "ppuri",
+      "tamilMeaning": "வேர்.",
+      "englishMeaning": "root",
+      "sourceEnglish": "root",
+      "category": "Parts of a Tree",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뿌리가 땅속에 깊이 있어요.",
+        "romanization": "Ppuriga ttangsoge gipi isseoyo.",
+        "tamilMeaning": "வேர்கள் நிலத்தின் அடியில் ஆழமாக இருக்கின்றன.",
+        "englishMeaning": "The roots are deep in the ground.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "parts-of-a-tree"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v006",
+      "chapter": 50,
+      "korean": "톱",
+      "romanization": "top",
+      "tamilMeaning": "ரம்பம்; மரம் அறுக்கும் கருவி.",
+      "englishMeaning": "saw",
+      "sourceEnglish": "saw",
+      "category": "Digging and Wrapping Tools",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "톱으로 나무를 잘라요.",
+        "romanization": "Tobeuro namureul jallayo.",
+        "tamilMeaning": "ரம்பத்தால் மரத்தை அறுக்கிறேன்.",
+        "englishMeaning": "I cut the wood with a saw.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "digging-and-wrapping-tools"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v007",
+      "chapter": 50,
+      "korean": "뿌리 가위",
+      "romanization": "ppuri gawi",
+      "tamilMeaning": "வேர் வெட்டும் கத்தரி.",
+      "englishMeaning": "root shears",
+      "sourceEnglish": "root shears",
+      "category": "Digging and Wrapping Tools",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "창고에서 뿌리 가위를 가져오세요.",
+        "romanization": "Changgoeseo ppuri gawireul gajyeooseyo.",
+        "tamilMeaning": "கிடங்கிலிருந்து வேர் வெட்டும் கத்தரியைக் கொண்டு வாருங்கள்.",
+        "englishMeaning": "Please bring the root shears from the warehouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "digging-and-wrapping-tools"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v008",
+      "chapter": 50,
+      "korean": "마대",
+      "romanization": "madae",
+      "tamilMeaning": "சாக்குப் பை; சணல் துணி.",
+      "englishMeaning": "burlap bag",
+      "sourceEnglish": "burlap bag",
+      "category": "Digging and Wrapping Tools",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마대에 흙을 담아요.",
+        "romanization": "Madaee heulgeul damayo.",
+        "tamilMeaning": "சாக்குப் பையில் மண்ணை நிரப்புகிறேன்.",
+        "englishMeaning": "I put soil in the burlap bag.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "digging-and-wrapping-tools"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v009",
+      "chapter": 50,
+      "korean": "소형 굴착기",
+      "romanization": "sohyeong gulchakgi",
+      "tamilMeaning": "சிறிய அகழ்வு இயந்திரம்.",
+      "englishMeaning": "small excavator",
+      "sourceEnglish": "small excavator",
+      "category": "Digging and Wrapping Tools",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소형 굴착기는 좁은 곳에서도 쓸 수 있어요.",
+        "romanization": "Sohyeong gulchakgineun jobeun goseseodo sseul su isseoyo.",
+        "tamilMeaning": "சிறிய அகழ்வு இயந்திரத்தைக் குறுகலான இடத்திலும் பயன்படுத்தலாம்.",
+        "englishMeaning": "A small excavator can be used even in narrow places.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "digging-and-wrapping-tools"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v010",
+      "chapter": 50,
+      "korean": "굴취",
+      "romanization": "gulchwi",
+      "tamilMeaning": "மரத்தை வேருடன் தோண்டி எடுத்தல்.",
+      "englishMeaning": "digging up a tree with its roots",
+      "sourceEnglish": "trenching",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나무를 옮겨 심으려면 굴취 작업을 해야 해요.",
+        "romanization": "Namureul omgyeo simeuryeomyeon gulchwi jageobeul haeya haeyo.",
+        "tamilMeaning": "மரத்தை வேறு இடத்தில் நட வேண்டுமென்றால் அதை வேருடன் தோண்டி எடுக்க வேண்டும்.",
+        "englishMeaning": "To move a tree and plant it elsewhere, you have to dig it up with its roots.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v011",
+      "chapter": 50,
+      "korean": "분 감기",
+      "romanization": "bun gamgi",
+      "tamilMeaning": "வேர்மண் கட்டியைச் சுற்றிக் கட்டுதல்.",
+      "englishMeaning": "root ball wrapping",
+      "sourceEnglish": "root ball wrapping",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오후에는 분 감기 작업을 할 거예요.",
+        "romanization": "Ohueneun bun gamgi jageobeul hal geoyeyo.",
+        "tamilMeaning": "பிற்பகலில் வேர்மண் கட்டியைச் சுற்றிக் கட்டும் வேலையைச் செய்வோம்.",
+        "englishMeaning": "We will do the root ball wrapping in the afternoon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v012",
+      "chapter": 50,
+      "korean": "나무 밑동 지름의 2~3배 정도 거리에 원을 그려요.",
+      "romanization": "namu mitdong jireumui duse bae jeongdo georie woneul geuryeoyo",
+      "tamilMeaning": "அடிமரத்தின் விட்டத்தைப்போல் 2–3 மடங்கு தூரத்தில் வட்டம் வரைதல்.",
+      "englishMeaning": "Draw a circle about 2-3 times the diameter of the tree base.",
+      "sourceEnglish": "Draw a circle about 2-3 times the diameter of the tree base.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 나무 주위에 원을 그려요.",
+        "romanization": "Meonjeo namu juwie woneul geuryeoyo.",
+        "tamilMeaning": "முதலில் மரத்தைச் சுற்றி வட்டம் வரைகிறோம்.",
+        "englishMeaning": "First, we draw a circle around the tree.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v013",
+      "chapter": 50,
+      "korean": "삽으로 원을 따라 땅을 파요.",
+      "romanization": "sabeuro woneul ttara ttangeul payo",
+      "tamilMeaning": "மண்வாரியால் வட்டத்தின் வழியே நிலத்தைத் தோண்டுதல்.",
+      "englishMeaning": "Dig around the circle with a shovel.",
+      "sourceEnglish": "Dig around the circle with a shovel.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "원을 다 그리면 삽으로 땅을 파요.",
+        "romanization": "Woneul da geurimyeon sabeuro ttangeul payo.",
+        "tamilMeaning": "வட்டத்தை வரைந்து முடித்ததும் மண்வாரியால் நிலத்தைத் தோண்டுகிறோம்.",
+        "englishMeaning": "When the circle is drawn, we dig the ground with a shovel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v014",
+      "chapter": 50,
+      "korean": "뿌리 가위로 잔뿌리를 정리해요.",
+      "romanization": "ppuri gawiro janppurireul jeongnihaeyo",
+      "tamilMeaning": "வேர் வெட்டும் கத்தரியால் சிறு வேர்களை வெட்டிச் சீர்செய்தல்.",
+      "englishMeaning": "Trim the fine roots with root shears.",
+      "sourceEnglish": "Trim the fine roots with root shears.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잔뿌리가 많으면 뿌리 가위로 정리해요.",
+        "romanization": "Janppuriga maneumyeon ppuri gawiro jeongnihaeyo.",
+        "tamilMeaning": "சிறு வேர்கள் நிறைய இருந்தால் வேர் வெட்டும் கத்தரியால் வெட்டிச் சீர்செய்கிறோம்.",
+        "englishMeaning": "If there are many fine roots, we trim them with root shears.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v015",
+      "chapter": 50,
+      "korean": "분(뿌리의 덩어리)을 둥글게 만들어요.",
+      "romanization": "bun(ppuriui deongeori)eul dunggeulge mandeureoyo",
+      "tamilMeaning": "வேர்மண் கட்டியை உருண்டையாக்குதல்.",
+      "englishMeaning": "Shape the root ball into a round form.",
+      "sourceEnglish": "Shape the root ball into a round form.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "삽으로 분을 둥글게 만들어요.",
+        "romanization": "Sabeuro buneul dunggeulge mandeureoyo.",
+        "tamilMeaning": "மண்வாரியால் வேர்மண் கட்டியை உருண்டையாக்குகிறோம்.",
+        "englishMeaning": "We shape the root ball into a round form with a shovel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v016",
+      "chapter": 50,
+      "korean": "분을 마대로 한 번 감아요.",
+      "romanization": "buneul madaero han beon gamayo",
+      "tamilMeaning": "வேர்மண் கட்டியைச் சணல் துணியால் ஒருமுறை சுற்றுதல்.",
+      "englishMeaning": "Wrap the ball once with burlap.",
+      "sourceEnglish": "Wrap the ball once with burlap.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "흙이 떨어지지 않게 분을 마대로 감아요.",
+        "romanization": "Heulgi tteoreojiji anke buneul madaero gamayo.",
+        "tamilMeaning": "மண் உதிராமல் இருக்க வேர்மண் கட்டியைச் சணல் துணியால் சுற்றுகிறோம்.",
+        "englishMeaning": "We wrap the root ball with burlap so that the soil does not fall off.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v017",
+      "chapter": 50,
+      "korean": "밴드로 분(뿌리의 덩어리)을 여러 번 감아요.",
+      "romanization": "baendeuro bun(ppuriui deongeori)eul yeoreo beon gamayo",
+      "tamilMeaning": "வேர்மண் கட்டியைப் பட்டையால் பலமுறை சுற்றுதல்.",
+      "englishMeaning": "Wrap the ball several times with a band.",
+      "sourceEnglish": "Wrap the ball several times with a band.",
+      "category": "Trenching and Root Ball Wrapping",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "마지막으로 밴드로 분을 여러 번 감아요.",
+        "romanization": "Majimageuro baendeuro buneul yeoreo beon gamayo.",
+        "tamilMeaning": "கடைசியாக வேர்மண் கட்டியைப் பட்டையால் பலமுறை சுற்றுகிறோம்.",
+        "englishMeaning": "Finally, we wrap the root ball several times with a band.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "trenching-and-root-ball-wrapping"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v018",
+      "chapter": 50,
+      "korean": "아랫부분",
+      "romanization": "araetbubun",
+      "tamilMeaning": "கீழ்ப்பகுதி.",
+      "englishMeaning": "lower part",
+      "sourceEnglish": "lower part",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나무 아랫부분을 잡아 주세요.",
+        "romanization": "Namu araetbubuneul jaba juseyo.",
+        "tamilMeaning": "மரத்தின் கீழ்ப்பகுதியைப் பிடித்துக்கொள்ளுங்கள்.",
+        "englishMeaning": "Please hold the lower part of the tree.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v019",
+      "chapter": 50,
+      "korean": "표시하다",
+      "romanization": "pyosihada",
+      "tamilMeaning": "குறியிடுதல்; அடையாளம் இடுதல்.",
+      "englishMeaning": "to mark",
+      "sourceEnglish": "to mark",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "자를 곳을 펜으로 표시하세요.",
+        "romanization": "Jareul goseul peneuro pyosihaseyo.",
+        "tamilMeaning": "வெட்ட வேண்டிய இடத்தைப் பேனாவால் குறியிடுங்கள்.",
+        "englishMeaning": "Mark the place to cut with a pen.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v020",
+      "chapter": 50,
+      "korean": "잔뿌리",
+      "romanization": "janppuri",
+      "tamilMeaning": "சிறு வேர்கள்; நுண்வேர்.",
+      "englishMeaning": "fine roots",
+      "sourceEnglish": "fine roots",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 나무는 잔뿌리가 많아요.",
+        "romanization": "I namuneun janppuriga manayo.",
+        "tamilMeaning": "இந்த மரத்திற்குச் சிறு வேர்கள் நிறைய இருக்கின்றன.",
+        "englishMeaning": "This tree has many fine roots.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v021",
+      "chapter": 50,
+      "korean": "분",
+      "romanization": "bun",
+      "tamilMeaning": "வேர்மண் கட்டி; வேர்களும் மண்ணும் சேர்ந்த உருண்டை.",
+      "englishMeaning": "root ball",
+      "sourceEnglish": "root ball",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "분이 깨지지 않게 조심하세요.",
+        "romanization": "Buni kkaejiji anke josimhaseyo.",
+        "tamilMeaning": "வேர்மண் கட்டி உடையாமல் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful not to break the root ball.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v022",
+      "chapter": 50,
+      "korean": "둥글다",
+      "romanization": "dunggeulda",
+      "tamilMeaning": "வட்டமாக அல்லது உருண்டையாக இருத்தல்.",
+      "englishMeaning": "to be round",
+      "sourceEnglish": "to be round",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지구는 둥글어요.",
+        "romanization": "Jiguneun dunggeureoyo.",
+        "tamilMeaning": "பூமி உருண்டையானது.",
+        "englishMeaning": "The earth is round.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v023",
+      "chapter": 50,
+      "korean": "감다",
+      "romanization": "gamda",
+      "tamilMeaning": "சுற்றுதல்; சுற்றிக் கட்டுதல்.",
+      "englishMeaning": "to wrap",
+      "sourceEnglish": "to wrap",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "손에 붕대를 감았어요.",
+        "romanization": "Sone bungdaereul gamasseoyo.",
+        "tamilMeaning": "கையில் கட்டுத்துணியைச் சுற்றினேன்.",
+        "englishMeaning": "I wrapped a bandage around my hand.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v024",
+      "chapter": 50,
+      "korean": "밴드",
+      "romanization": "baendeu",
+      "tamilMeaning": "கட்டும் பட்டை.",
+      "englishMeaning": "band",
+      "sourceEnglish": "band",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "상자를 밴드로 묶었어요.",
+        "romanization": "Sangjareul baendeuro mukkeosseoyo.",
+        "tamilMeaning": "பெட்டியைப் பட்டையால் கட்டினேன்.",
+        "englishMeaning": "I tied the box with a band.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v025",
+      "chapter": 50,
+      "korean": "쏟다",
+      "romanization": "ssotda",
+      "tamilMeaning": "சிந்துதல்; கொட்டுதல்.",
+      "englishMeaning": "to spill",
+      "sourceEnglish": "to spill",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥에 물을 쏟았어요.",
+        "romanization": "Badage mureul ssodasseoyo.",
+        "tamilMeaning": "தரையில் தண்ணீரைச் சிந்திவிட்டேன்.",
+        "englishMeaning": "I spilled water on the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v026",
+      "chapter": 50,
+      "korean": "풀리다",
+      "romanization": "pullida",
+      "tamilMeaning": "தளர்தல்; அவிழ்தல்.",
+      "englishMeaning": "to loosen",
+      "sourceEnglish": "to loosen",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신발 끈이 풀렸어요.",
+        "romanization": "Sinbal kkeuni pullyeosseoyo.",
+        "tamilMeaning": "காலணிக் கயிறு அவிழ்ந்துவிட்டது.",
+        "englishMeaning": "My shoelace came loose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v027",
+      "chapter": 50,
+      "korean": "부러뜨리다",
+      "romanization": "bureotteurida",
+      "tamilMeaning": "முறித்தல்; உடைத்தல்.",
+      "englishMeaning": "to break",
+      "sourceEnglish": "to break",
+      "category": "Root Ball Wrapping Related Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "실수로 연필을 부러뜨렸어요.",
+        "romanization": "Silsuro yeonpireul bureotteuryeosseoyo.",
+        "tamilMeaning": "தவறுதலாகப் பென்சிலை முறித்துவிட்டேன்.",
+        "englishMeaning": "I broke the pencil by mistake.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "root-ball-wrapping-related-words"
+      ],
+      "sourcePage": 207
+    },
+    {
+      "id": "ch50-v028",
+      "chapter": 50,
+      "korean": "벌목",
+      "romanization": "beolmok",
+      "tamilMeaning": "மரம் வெட்டிச் சாய்த்தல்.",
+      "englishMeaning": "felling",
+      "sourceEnglish": "felling",
+      "category": "Logging Steps",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벌목을 할 때는 안전모를 써야 해요.",
+        "romanization": "Beolmogeul hal ttaeneun anjeonmoreul sseoya haeyo.",
+        "tamilMeaning": "மரம் வெட்டிச் சாய்க்கும்போது பாதுகாப்புத் தலைக்கவசம் அணிய வேண்டும்.",
+        "englishMeaning": "You must wear a safety helmet when felling trees.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-steps"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v029",
+      "chapter": 50,
+      "korean": "조재",
+      "romanization": "jojae",
+      "tamilMeaning": "சாய்த்த மரத்தைக் கிளை நீக்கி, அளவாக அறுத்தல்.",
+      "englishMeaning": "bucking",
+      "sourceEnglish": "bucking",
+      "category": "Logging Steps",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벌목이 끝나면 조재 작업을 해요.",
+        "romanization": "Beolmogi kkeunnamyeon jojae jageobeul haeyo.",
+        "tamilMeaning": "மரம் வெட்டிச் சாய்த்த பிறகு, அதைக் கிளை நீக்கி அளவாக அறுக்கும் வேலையைச் செய்கிறோம்.",
+        "englishMeaning": "When the felling is finished, we do the bucking work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-steps"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v030",
+      "chapter": 50,
+      "korean": "집재",
+      "romanization": "jipjae",
+      "tamilMeaning": "மரக்கட்டைகளை ஓரிடத்தில் சேர்த்தல்.",
+      "englishMeaning": "log gathering",
+      "sourceEnglish": "log gathering",
+      "category": "Logging Steps",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 와서 집재 작업을 못 했어요.",
+        "romanization": "Biga waseo jipjae jageobeul mot haesseoyo.",
+        "tamilMeaning": "மழை பெய்ததால் மரக்கட்டைகளைச் சேர்க்கும் வேலையைச் செய்ய முடியவில்லை.",
+        "englishMeaning": "We could not do the log gathering because it rained.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-steps"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v031",
+      "chapter": 50,
+      "korean": "운재",
+      "romanization": "unjae",
+      "tamilMeaning": "மரக்கட்டைகளை வேறு இடத்திற்கு எடுத்துச் செல்லுதல்.",
+      "englishMeaning": "log transporting",
+      "sourceEnglish": "log transporting",
+      "category": "Logging Steps",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "운재 작업에는 큰 트럭이 필요해요.",
+        "romanization": "Unjae jageobeneun keun teureogi piryohaeyo.",
+        "tamilMeaning": "மரக்கட்டைகளை எடுத்துச் செல்லும் வேலைக்குப் பெரிய லாரி தேவை.",
+        "englishMeaning": "You need a big truck for transporting logs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-steps"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v032",
+      "chapter": 50,
+      "korean": "체인톱",
+      "romanization": "cheintop",
+      "tamilMeaning": "சங்கிலி ரம்பம்; செயின்சா.",
+      "englishMeaning": "chainsaw",
+      "sourceEnglish": "chainsaw",
+      "category": "Logging Machines and Tasks",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체인톱은 소리가 아주 커요.",
+        "romanization": "Cheintobeun soriga aju keoyo.",
+        "tamilMeaning": "சங்கிலி ரம்பத்தின் சத்தம் மிகவும் அதிகம்.",
+        "englishMeaning": "A chainsaw is very loud.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "logging-machines-and-tasks"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v033",
+      "chapter": 50,
+      "korean": "하베스터",
+      "romanization": "habeseuteo",
+      "tamilMeaning": "ஹார்வெஸ்டர்; மரம் வெட்டும் வேலைக்கான பெரிய இயந்திரம்.",
+      "englishMeaning": "harvester",
+      "sourceEnglish": "harvester",
+      "category": "Logging Machines and Tasks",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하베스터를 운전할 수 있어요?",
+        "romanization": "Habeseuteoreul unjeonhal su isseoyo?",
+        "tamilMeaning": "உங்களால் ஹார்வெஸ்டரை ஓட்ட முடியுமா?",
+        "englishMeaning": "Can you drive a harvester?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-machines-and-tasks"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v034",
+      "chapter": 50,
+      "korean": "가지를 치다",
+      "romanization": "gajireul chida",
+      "tamilMeaning": "கிளைகளை வெட்டி நீக்குதல்.",
+      "englishMeaning": "to trim branches",
+      "sourceEnglish": "to trim branches",
+      "category": "Logging Machines and Tasks",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "봄에 나무의 가지를 쳐요.",
+        "romanization": "Bome namuui gajireul chyeoyo.",
+        "tamilMeaning": "வசந்த காலத்தில் மரத்தின் கிளைகளை வெட்டி நீக்குகிறோம்.",
+        "englishMeaning": "We trim the branches of the trees in spring.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-machines-and-tasks"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v035",
+      "chapter": 50,
+      "korean": "토막을 내다",
+      "romanization": "tomageul naeda",
+      "tamilMeaning": "துண்டுகளாக வெட்டுதல்.",
+      "englishMeaning": "to cut into pieces",
+      "sourceEnglish": "to cut into pieces",
+      "category": "Logging Machines and Tasks",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "긴 나무를 토막을 내요.",
+        "romanization": "Gin namureul tomageul naeyo.",
+        "tamilMeaning": "நீளமான மரத்தைத் துண்டுகளாக வெட்டுகிறேன்.",
+        "englishMeaning": "I cut the long wood into pieces.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-machines-and-tasks"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v036",
+      "chapter": 50,
+      "korean": "챙기다",
+      "romanization": "chaenggida",
+      "tamilMeaning": "தேவையானவற்றை எடுத்துவைத்தல்.",
+      "englishMeaning": "to pack",
+      "sourceEnglish": "to pack",
+      "category": "Logging Site Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우산을 챙기세요.",
+        "romanization": "Usaneul chaenggiseyo.",
+        "tamilMeaning": "குடையை எடுத்துக்கொள்ளுங்கள்.",
+        "englishMeaning": "Take your umbrella.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "logging-related-words"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v037",
+      "chapter": 50,
+      "korean": "말뚝",
+      "romanization": "malttuk",
+      "tamilMeaning": "முளை; தரையில் அடித்து நிறுத்தும் கட்டை.",
+      "englishMeaning": "stake",
+      "sourceEnglish": "stake",
+      "category": "Logging Site Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "망치로 땅에 말뚝을 박아요.",
+        "romanization": "Mangchiro ttange malttugeul bagayo.",
+        "tamilMeaning": "சுத்தியலால் தரையில் முளையை அடிக்கிறேன்.",
+        "englishMeaning": "I drive a stake into the ground with a hammer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-related-words"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v038",
+      "chapter": 50,
+      "korean": "톱질하다",
+      "romanization": "topjilhada",
+      "tamilMeaning": "ரம்பத்தால் அறுத்தல்.",
+      "englishMeaning": "to saw",
+      "sourceEnglish": "to saw",
+      "category": "Logging Site Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "톱질할 때는 장갑을 끼세요.",
+        "romanization": "Topjilhal ttaeneun janggabeul kkiseyo.",
+        "tamilMeaning": "ரம்பத்தால் அறுக்கும்போது கையுறை அணியுங்கள்.",
+        "englishMeaning": "Wear gloves when you saw.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-50",
+        "logging-related-words"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v039",
+      "chapter": 50,
+      "korean": "벌채지",
+      "romanization": "beolchaeji",
+      "tamilMeaning": "மரம் வெட்டும் இடம்.",
+      "englishMeaning": "logging site",
+      "sourceEnglish": "logging site",
+      "category": "Logging Site Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벌채지는 산 위에 있어요.",
+        "romanization": "Beolchaejineun san wie isseoyo.",
+        "tamilMeaning": "மரம் வெட்டும் இடம் மலையின் மேல் இருக்கிறது.",
+        "englishMeaning": "The logging site is up on the mountain.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-related-words"
+      ],
+      "sourcePage": 210
+    },
+    {
+      "id": "ch50-v040",
+      "chapter": 50,
+      "korean": "집재장",
+      "romanization": "jipjaejang",
+      "tamilMeaning": "மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடம்.",
+      "englishMeaning": "log yard",
+      "sourceEnglish": "log yard",
+      "category": "Logging Site Words",
+      "image": "/images/chapter-50/vocabulary/items/ch50-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "트럭이 집재장에 도착했어요.",
+        "romanization": "Teureogi jipjaejange dochakhaesseoyo.",
+        "tamilMeaning": "லாரி மரக்கட்டைகளைச் சேர்த்துவைக்கும் இடத்திற்கு வந்துவிட்டது.",
+        "englishMeaning": "The truck arrived at the log yard.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-50",
+        "logging-related-words"
+      ],
+      "sourcePage": 210
+    }
+  ]
+}

@@ -519,11 +519,12 @@ html.dark .grammar-lesson-tip { color: #f3d49b; background: #453b2d; }
 .study-progress-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #9180f1, #e8a6cf); transition: width .3s ease; }
 .study-counter { flex: none; color: var(--muted); font-size: 9px; }
 .study-counter strong { color: var(--primary-strong); font-size: 13px; }
-.flashcard-stage { position: relative; display: flex; justify-content: center; align-items: center; perspective: 1600px; min-height: 482px; padding: 0 42px; }
+.flashcard-stage { position: relative; display: flex; justify-content: center; align-items: center; perspective: 1600px; min-height: 482px; padding: 19px 42px; }
 .flashcard-rotator { position: relative; width: min(100%, 530px); min-height: 444px; -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
 /* Keep this 3D wrapper unclipped: overflow:hidden flattens its faces and can reveal the mirrored front instead of the back. Each face clips its own contents. */
-.flashcard-surface { position: relative; width: 100%; min-height: 444px; border-radius: 28px; background: var(--surface); -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
-.flashcard-face { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 20px 22px 15px; border-radius: inherit; overflow: hidden; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.flashcard-surface { position: relative; display: grid; width: 100%; min-height: 444px; border-radius: 28px; background: var(--surface); -webkit-transform-style: preserve-3d; transform-style: preserve-3d; }
+/* Both faces share one grid cell, so the card grows when a long meaning needs more room than the minimum height. */
+.flashcard-face { position: relative; grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; padding: 20px 22px 15px; border-radius: inherit; overflow: hidden; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
 .flashcard-front { background: radial-gradient(ellipse at 82% 29%, rgba(231,224,255,.55), transparent 40%), var(--surface); }
 .flashcard-back { transform: rotateY(180deg); background: radial-gradient(ellipse at 15% 4%, rgba(255,229,241,.44), transparent 38%), var(--surface); }
 .card-tap-layer { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; border: 0; border-radius: inherit; opacity: 0; background: transparent; cursor: pointer; }
@@ -894,7 +895,7 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
   .study-heading-row { align-items: flex-start; flex-direction: column; }
   .study-heading-copy h2 { font-size: 21px; }
   .study-tools { align-self: flex-end; max-width: 100%; margin-top: -7px; }
-  .flashcard-stage { min-height: 438px; padding: 0; }
+  .flashcard-stage { min-height: 438px; padding: 10px 0; }
   .flashcard-rotator, .flashcard-surface { min-height: 417px; }
   .flashcard-face { padding: 16px 16px 13px; }
   .flashcard-image-wrap { width: 142px; height: 135px; }

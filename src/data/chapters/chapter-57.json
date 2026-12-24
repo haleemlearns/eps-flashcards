@@ -1,0 +1,765 @@
+{
+  "chapter": 57,
+  "slug": "chapter-57",
+  "title": "고용허가제",
+  "englishTitle": "Employment Permit System",
+  "description": "Learn the industries and job procedures of Korea's Employment Permit System (EPS), how to say you realised something was different from what you thought with -는/(으)ㄴ 줄 알았다/몰랐다, how to say you came to do something with -게 되다, and how the EPS system works.",
+  "heroImage": "/images/chapter-57/hero-employment-permit-system.webp",
+  "categoryDescriptions": {
+    "EPS Industries": "Eleven Employment Permit System industries pictured on page 277.",
+    "EPS Industry Words": "Two related words from the strip on page 277.",
+    "EPS Job Procedures": "Seven steps to gain employment through the Employment Permit System on page 280.",
+    "EPS Procedure Words": "Four related words from the strip on page 280."
+  },
+  "practicePattern": {
+    "korean": "한국에 일하러 가게 되었어요.",
+    "romanization": "Hanguge ilhareo gage doeeosseoyo.",
+    "tamilMeaning": "கொரியாவில் வேலை செய்யப் போகும்படி ஆனேன்.",
+    "englishMeaning": "I came to go to Korea to work.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "jul-alatda-mollatda",
+      "koreanPattern": "-는/(으)ㄴ 줄 알았다, 몰랐다",
+      "tamilTitle": "நினைத்ததற்கு மாறாக உணர்ந்தது: ‘-는 줄 알았다/몰랐다’",
+      "beginnerSummaryTamil": "எதிர்பார்த்ததற்கு மாறாக உண்மை வேறாக இருந்ததைப் பிறகு உணர்ந்தபோது, வினைச்சொல் அல்லது பண்புச்சொல்லுடன் -는/(으)ㄴ 줄 알았다(என்று நினைத்தேன்) அல்லது -는/(으)ㄴ 줄 몰랐다(என்று தெரியாது) என்று சொல்லுங்கள். நிகழ்காலத்திற்கு -는 줄, கடந்த காலத்திற்கும் பண்புச்சொல்லுக்கும் 받침 இருந்தால் -은 줄, 받침 இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 줄 சேர்க்கவும்.",
+      "rules": [
+        {
+          "titleTamil": "நிகழ்காலம்: -는 줄",
+          "formula": "현재 · 동사 → -는 줄 알았다/몰랐다 · 오다 → 오는 줄 알았다",
+          "explanationTamil": "நிகழ்காலச் செயலைச் சொல்லும்போது வினைச்சொல்லுடன் -는 줄 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "கடந்த காலம், 받침 ○: -은 줄",
+          "formula": "과거 · 받침 ○ → -은 줄 알았다/몰랐다 · 먹다 → 먹은 줄 알았다",
+          "explanationTamil": "கடந்த காலத்தில் வேர் மெய்யெழுத்தில் (받침) முடிந்தால் -은 줄 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "கடந்த காலம், 받침 × அல்லது ㄹ: -ㄴ 줄",
+          "formula": "과거 · 받침 ×, 받침 ‘ㄹ’ → -ㄴ 줄 알았다/몰랐다 · 보다 → 본 줄 알았다 · 팔다 → 판 줄 알았다",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄴ 줄, ㄹ-இல் முடிந்தால் ㄹ ஒருமுறை மட்டும்: -ㄴ 줄 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பண்புச்சொல், 받침 ○: -은 줄",
+          "formula": "형용사 · 받침 ○ → -은 줄 알았다/몰랐다 · 작다 → 작은 줄 알았다",
+          "explanationTamil": "பண்புச்சொல் மெய்யெழுத்தில் முடிந்தால் -은 줄 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பண்புச்சொல், 받침 × அல்லது ㄹ: -ㄴ 줄",
+          "formula": "형용사 · 받침 ×, 받침 ‘ㄹ’ → -ㄴ 줄 알았다/몰랐다 · 크다 → 큰 줄 알았다 · 멀다 → 먼 줄 알았다",
+          "explanationTamil": "பண்புச்சொல் உயிரெழுத்தில் அல்லது ㄹ-இல் முடிந்தால் -ㄴ 줄 சேர்க்கவும்: 멀다 → 먼 줄."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "택배 일이 서비스업에 포함되는 줄 몰랐어요.",
+          "romanization": "Taekbae iri seobiseueoe pohandoeneun jul mollasseoyo.",
+          "tamilMeaning": "டெலிவரி வேலை சேவைத் தொழிலில் அடங்கும் என்று தெரியாது.",
+          "source": "textbook",
+          "sourcePage": 278
+        },
+        {
+          "korean": "칼로 씨가 조선업을 신청한 줄 알았어요.",
+          "romanization": "Kallo ssiga joseoneobeul sincheonghan jul arasseoyo.",
+          "tamilMeaning": "கார்லோ அவர்கள் கப்பல் தொழிலுக்கு விண்ணப்பித்தார் என்று நினைத்தேன்.",
+          "source": "textbook",
+          "sourcePage": 278
+        },
+        {
+          "korean": "한국의 여름이 이렇게 더운 줄 몰랐어요.",
+          "romanization": "Hangugui yeoreumi ireoke deoun jul mollasseoyo.",
+          "tamilMeaning": "கொரியக் கோடை இவ்வளவு வெப்பமாக இருக்கும் என்று தெரியாது.",
+          "source": "textbook",
+          "sourcePage": 278
+        }
+      ],
+      "tipTamil": "‘-는 줄 알았다’는 தான் நினைத்தது தவறு என்று பிறகு உணர்ந்தபோது, ‘-는 줄 몰랐다’는 அந்த நிலைமை இருந்ததே தெரியாமல் இருந்ததைப் பிறகு உணர்ந்தபோது பயன்படுத்தப்படுகிறது. ㄹ-இல் முடியும் வேர்களில் ㄹ-ஐ மீண்டும் சேர்க்காதீர்கள்: 보다 → 본 줄, 팔다 → 판 줄.",
+      "sourcePages": [
+        278
+      ]
+    },
+    {
+      "id": "ge-doeda",
+      "koreanPattern": "-게 되다",
+      "tamilTitle": "வெளிக் காரணத்தால் மாறியது: ‘…하게 되었어요’",
+      "beginnerSummaryTamil": "வெளி நிகழ்வுகளால் நிலைமை மாறி ஒரு முடிவு ஏற்பட்டதைச் சொல்ல, பொதுவாக வினைச்சொல்லுடன் -게 되다 சேர்க்கப்படுகிறது. ‘…하게 되었어요’ என்று சொன்னால், தானாகவே அல்லாமல், வெளிக் காரணத்தால் அப்படி ஆனது என்று பொருள்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் -게 되다",
+          "formula": "동사 → -게 되다 · 살다 → 살게 되다 · 일하다 → 일하게 되다 · 알다 → 알게 되다",
+          "explanationTamil": "-게 되다 பொதுவாக வினைச்சொல்லுடன் சேரும்: 뒤에 오는 வடிவம் மாறாது, -게 என்று மட்டும் சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "வெளிக் காரணத்தால் ஏற்பட்ட மாற்றம்",
+          "formula": "포스터를 보고 신청하게 되었어요 = 포스터 때문에 신청하게 되었어요",
+          "explanationTamil": "வெளிப்புற நிகழ்வு அல்லது சூழ்நிலை காரணமாக நிலை மாறியதைச் சொல்லவே இது பயன்படுகிறது; திட்டமிட்டுச் செய்வதைச் சொல்ல -려고 하다, -기로 하다 பயன்படுத்தப்படும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "디안 씨 옆 방에서 살게 되었어요.",
+          "romanization": "Dian ssi yeop bangeseo salge doeeosseoyo.",
+          "tamilMeaning": "டியான் அவர்களின் அருகிலுள்ள அறையில் வாழும்படி ஆயிற்று.",
+          "source": "textbook",
+          "sourcePage": 281
+        },
+        {
+          "korean": "프엉 씨하고 같은 회사에서 일하게 되었어요.",
+          "romanization": "Peuong ssihago gateun hoesaeseo ilhage doeeosseoyo.",
+          "tamilMeaning": "புவோங் அவர்களுடன் ஒரே நிறுவனத்தில் வேலை செய்யும்படி ஆயிற்று.",
+          "source": "textbook",
+          "sourcePage": 281
+        },
+        {
+          "korean": "한국에 온 후 한국에 대해 더 많이 알게 되었습니다.",
+          "romanization": "Hanguge on hu hanguge daehae deo mani alge doeeotseumnida.",
+          "tamilMeaning": "கொரியாவுக்கு வந்த பிறகு கொரியாவைப் பற்றி மேலும் நிறையத் தெரிந்துகொள்ளும்படி ஆனது.",
+          "source": "textbook",
+          "sourcePage": 281
+        }
+      ],
+      "tipTamil": "பாடத்தின் தொடக்க வாக்கியம் ‘한국에 일하러 가게 되었어요’ போல, தன் விருப்பம் மட்டுமல்லாமல் நிலைமை காரணமாக ஆன செயலைச் சொல்லும்போது இது அடிக்கடிப் பயன்படும். சாதாரண நிகழ்காலச் செயலுக்கு -게 되다-ஐச் சேர்க்காதீர்கள்.",
+      "sourcePages": [
+        281
+      ]
+    }
+  ],
+  "source": {
+    "file": "57.pdf (user-provided source)",
+    "pages": "Printed pages 276–285",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 276–285. The source-book sidecar preserves the opener and objectives, the eleven industry pictures and related-word strip with their unanswered picture-conversation exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the seven employment procedures with their printed explanations and unanswered matching exercise, the useful expression, the Employment Permit System culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285
+    ],
+    "limitations": [
+      "Tracks 308, 309, 310, 311, and 312 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. The picture conversations, sentence and conversation completions, the procedure matching exercise, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Related words in the blue strips on pages 277 and 280 are printed without pictures, so their flashcards show the printed lines.",
+      "The printed English on page 280 reads ‘request and forwarding of job seekers roster’ for 구직자 명부 작성 및 송부 and ‘Roaster of job seekers who passed is requested and sent to Korea.’ for its explanation. Both printed forms are kept exactly as printed.",
+      "In Conversation 1's Answer Me box, the printed English for question 2 reads ‘Where has Yusuf worked before?’ although the Korean asks 무슨 일을 해 본 적이 있어요. The printed English is kept as printed.",
+      "The names 유수프, 직원, 칼로, and 선생님 are printed in Korean only. The English forms ‘Yusuf’, ‘official’, ‘Carlo’, and ‘Teacher’ used for the dialogue speakers are learner support, although Yusuf and Carlo also appear in the printed Answer Me English.",
+      "In Reading question 1, the underlined parts differ by option. The sentences are transcribed as printed; the underlining is visible in the source scan.",
+      "Tamil translations, romanization, grammar explanations, and all flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "EPS Industries",
+    "EPS Industry Words",
+    "EPS Job Procedures",
+    "EPS Procedure Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch57-v001",
+      "chapter": 57,
+      "korean": "제조업",
+      "romanization": "jejoyeop",
+      "tamilMeaning": "உற்பத்தித் தொழில்.",
+      "englishMeaning": "manufacturing",
+      "sourceEnglish": "manufacturing",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 제조업을 신청하려고 해요.",
+        "romanization": "Jeoneun jejoyeobeul sincheongharyeogo haeyo.",
+        "tamilMeaning": "நான் உற்பத்தித் தொழிலுக்கு விண்ணப்பிக்கப் போகிறேன்.",
+        "englishMeaning": "I'm going to apply for manufacturing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v002",
+      "chapter": 57,
+      "korean": "건설업",
+      "romanization": "geonseoreop",
+      "tamilMeaning": "கட்டுமானத் தொழில்.",
+      "englishMeaning": "construction",
+      "sourceEnglish": "construction",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 건설업을 신청하고 싶어요.",
+        "romanization": "Jeoneun geonseoreobeul sincheonghago sipeoyo.",
+        "tamilMeaning": "நான் கட்டுமானத் தொழிலுக்கு விண்ணப்பிக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to apply for construction.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v003",
+      "chapter": 57,
+      "korean": "농업",
+      "romanization": "nongeop",
+      "tamilMeaning": "விவசாயம்.",
+      "englishMeaning": "agriculture",
+      "sourceEnglish": "agriculture",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 농업을 신청했어요.",
+        "romanization": "Jeoneun nongeobeul sincheonghaesseoyo.",
+        "tamilMeaning": "நான் விவசாயத்திற்கு விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for agriculture.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v004",
+      "chapter": 57,
+      "korean": "축산업",
+      "romanization": "chuksaneop",
+      "tamilMeaning": "கால்நடை வளர்ப்பு.",
+      "englishMeaning": "livestock",
+      "sourceEnglish": "livestock",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 축산업을 신청했어요.",
+        "romanization": "Jeoneun chuksaneobeul sincheonghaesseoyo.",
+        "tamilMeaning": "நான் கால்நடை வளர்ப்பிற்கு விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for livestock.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v005",
+      "chapter": 57,
+      "korean": "어업",
+      "romanization": "eoreop",
+      "tamilMeaning": "மீன்பிடித் தொழில்.",
+      "englishMeaning": "fishery",
+      "sourceEnglish": "fishery",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 어업을 신청할 거예요.",
+        "romanization": "Jeoneun eoreobeul sincheonghal geoyeyo.",
+        "tamilMeaning": "நான் மீன்பிடித் தொழிலுக்கு விண்ணப்பிக்கப் போகிறேன்.",
+        "englishMeaning": "I'm going to apply for fishery.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v006",
+      "chapter": 57,
+      "korean": "조선업",
+      "romanization": "joseoneop",
+      "tamilMeaning": "கப்பல் கட்டும் தொழில்.",
+      "englishMeaning": "shipbuilding",
+      "sourceEnglish": "shipbuilding",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 조선업을 신청하려고 해요.",
+        "romanization": "Jeoneun joseoneobeul sincheongharyeogo haeyo.",
+        "tamilMeaning": "நான் கப்பல் கட்டும் தொழிலுக்கு விண்ணப்பிக்கப் போகிறேன்.",
+        "englishMeaning": "I'm going to apply for shipbuilding.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v007",
+      "chapter": 57,
+      "korean": "임업",
+      "romanization": "imeop",
+      "tamilMeaning": "மரம் வளர்ப்புத் தொழில் (வனத்துறை).",
+      "englishMeaning": "forestry",
+      "sourceEnglish": "forestry",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구는 임업을 신청했어요.",
+        "romanization": "Chinguneun imeobeul sincheonghaesseoyo.",
+        "tamilMeaning": "நண்பர் மரம் வளர்ப்புத் தொழிலுக்கு விண்ணப்பித்தார்.",
+        "englishMeaning": "My friend applied for forestry.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v008",
+      "chapter": 57,
+      "korean": "광업",
+      "romanization": "gwangeop",
+      "tamilMeaning": "சுரங்கத் தொழில்.",
+      "englishMeaning": "mining",
+      "sourceEnglish": "mining",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 광업을 신청할 거예요.",
+        "romanization": "Jeoneun gwangeobeul sincheonghal geoyeyo.",
+        "tamilMeaning": "நான் சுரங்கத் தொழிலுக்கு விண்ணப்பிக்கப் போகிறேன்.",
+        "englishMeaning": "I'm going to apply for mining.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v009",
+      "chapter": 57,
+      "korean": "서비스업",
+      "romanization": "seobiseueop",
+      "tamilMeaning": "சேவைத் தொழில்.",
+      "englishMeaning": "service",
+      "sourceEnglish": "service",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 서비스업을 신청했어요.",
+        "romanization": "Jeoneun seobiseueobeul sincheonghaesseoyo.",
+        "tamilMeaning": "நான் சேவைத் தொழிலுக்கு விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for service.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v010",
+      "chapter": 57,
+      "korean": "호텔·콘도업",
+      "romanization": "hotel·kondo-eop",
+      "tamilMeaning": "ஹோட்டல்·கான்டோ தொழில்.",
+      "englishMeaning": "hotel and condo business",
+      "sourceEnglish": "hotel and condo business",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 호텔·콘도업을 신청했어요.",
+        "romanization": "Jeoneun hotel·kondo-eobeul sincheonghaesseoyo.",
+        "tamilMeaning": "நான் ஹோட்டல்·கான்டோ தொழிலுக்கு விண்ணப்பித்தேன்.",
+        "englishMeaning": "I applied for the hotel and condo business.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v011",
+      "chapter": 57,
+      "korean": "음식서비스업",
+      "romanization": "eumsik seobiseueop",
+      "tamilMeaning": "உணவுச் சேவைத் தொழில்.",
+      "englishMeaning": "food service",
+      "sourceEnglish": "food service",
+      "category": "EPS Industries",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 음식서비스업을 신청하고 싶어요.",
+        "romanization": "Jeoneun eumsik seobiseueobeul sincheonghago sipeoyo.",
+        "tamilMeaning": "நான் உணவுச் சேவைத் தொழிலுக்கு விண்ணப்பிக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to apply for food service.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industries"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v012",
+      "chapter": 57,
+      "korean": "업종",
+      "romanization": "eopjong",
+      "tamilMeaning": "தொழில் வகை.",
+      "englishMeaning": "industry type",
+      "sourceEnglish": "industry type",
+      "category": "EPS Industry Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무슨 업종을 신청했어요?",
+        "romanization": "Museun eopjongeul sincheonghaesseoyo?",
+        "tamilMeaning": "எந்தத் தொழில் வகைக்கு விண்ணப்பித்தீர்கள்?",
+        "englishMeaning": "What industry did you apply for?",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industry-words"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v013",
+      "chapter": 57,
+      "korean": "가산점",
+      "romanization": "gasanjeom",
+      "tamilMeaning": "கூடுதல் மதிப்பெண் (போனஸ் புள்ளி).",
+      "englishMeaning": "extra point",
+      "sourceEnglish": "extra point",
+      "category": "EPS Industry Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "경험이 있으면 가산점을 받을 수 있어요.",
+        "romanization": "Gyeongheomi isseumyeon gasanjeomeul badeul su isseoyo.",
+        "tamilMeaning": "அனுபவம் இருந்தால் கூடுதல் மதிப்பெண் பெறலாம்.",
+        "englishMeaning": "If you have experience, you can get extra points.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-industry-words"
+      ],
+      "sourcePage": 277
+    },
+    {
+      "id": "ch57-v014",
+      "chapter": 57,
+      "korean": "한국어능력시험(EPS-TOPIK)",
+      "romanization": "hangugeo neungnyeok siheom (EPS-TOPIK)",
+      "tamilMeaning": "கொரிய மொழித் திறன் தேர்வு (EPS-TOPIK).",
+      "englishMeaning": "Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)",
+      "sourceEnglish": "Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "구직자는 한국어능력시험(EPS-TOPIK)을 봅니다.",
+        "romanization": "Gujikjaneun hangugeo neungnyeok siheom(EPS-TOPIK)eul bomnida.",
+        "tamilMeaning": "வேலை தேடுபவர் கொரிய மொழித் திறன் தேர்வை (EPS-TOPIK) எழுதுகிறார்.",
+        "englishMeaning": "Job seekers take the Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK).",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v015",
+      "chapter": 57,
+      "korean": "기능 시험",
+      "romanization": "gineung siheom",
+      "tamilMeaning": "திறன் தேர்வு.",
+      "englishMeaning": "skills test",
+      "sourceEnglish": "skills test",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 기능 시험을 통과했어요.",
+        "romanization": "Jeoneun gineung siheomeul tonggwahaesseoyo.",
+        "tamilMeaning": "நான் திறன் தேர்வில் தேறினேன்.",
+        "englishMeaning": "I passed the skills test.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v016",
+      "chapter": 57,
+      "korean": "구직자 명부 작성 및 송부",
+      "romanization": "gujikja myeongbu jakseong mit songbu",
+      "tamilMeaning": "வேலை தேடுவோர் பட்டியல் தயாரித்தல் மற்றும் அனுப்புதல்.",
+      "englishMeaning": "request and forwarding of job seekers roster",
+      "sourceEnglish": "request and forwarding of job seekers roster",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "합격한 사람들의 명부를 한국에 보내요.",
+        "romanization": "Hapgyeokhan saramdeuri myeongbureul hanguge bonaeyo.",
+        "tamilMeaning": "தேறியவர்களின் பட்டியலை கொரியாவுக்கு அனுப்புகிறார்கள்.",
+        "englishMeaning": "They send the roster of people who passed to Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v017",
+      "chapter": 57,
+      "korean": "표준근로계약 체결",
+      "romanization": "pyojun geunro gyeyak chegyeol",
+      "tamilMeaning": "நிலையான தொழிலாளர் ஒப்பந்தம் செய்தல்.",
+      "englishMeaning": "signing of a standard labor contract",
+      "sourceEnglish": "signing of a standard labor contract",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국 회사와 근로 계약을 했어요.",
+        "romanization": "Hanguk hoesawa geunro gyeyageul haesseoyo.",
+        "tamilMeaning": "கொரிய நிறுவனத்துடன் தொழிலாளர் ஒப்பந்தம் செய்தேன்.",
+        "englishMeaning": "I signed a labor contract with a company in Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v018",
+      "chapter": 57,
+      "korean": "사전 취업 교육",
+      "romanization": "sajeon chwieop gyoyuk",
+      "tamilMeaning": "வேலைக்கு முந்தைய பயிற்சி.",
+      "englishMeaning": "pre-employment training",
+      "sourceEnglish": "pre-employment training",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에 가기 전에 교육을 받아요.",
+        "romanization": "Hanguge gagi jeone gyoyugeul badayo.",
+        "tamilMeaning": "கொரியாவுக்குப் போவதற்கு முன் பயிற்சி பெறுகிறேன்.",
+        "englishMeaning": "I receive training before going to Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v019",
+      "chapter": 57,
+      "korean": "입국 및 취업 교육",
+      "romanization": "ipguk mit chwieop gyoyuk",
+      "tamilMeaning": "நாட்டிற்குள் நுழைந்த பிறகான வேலை பயிற்சி.",
+      "englishMeaning": "arrival and employment training",
+      "sourceEnglish": "arrival and employment training",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "입국한 다음 교육을 받아요.",
+        "romanization": "Ipgukhan daeum gyoyugeul badayo.",
+        "tamilMeaning": "நாட்டிற்குள் நுழைந்த பிறகு பயிற்சி பெறுகிறேன்.",
+        "englishMeaning": "After arriving, I receive training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v020",
+      "chapter": 57,
+      "korean": "사업장 배치",
+      "romanization": "saeopjang baechi",
+      "tamilMeaning": "பணியிட நியமனம்.",
+      "englishMeaning": "job placement",
+      "sourceEnglish": "job placement",
+      "category": "EPS Job Procedures",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계약한 회사에 배치되어 일을 시작해요.",
+        "romanization": "Gyeyakhan hoesae baechidoeeo ireul sijakaeyo.",
+        "tamilMeaning": "ஒப்பந்தம் செய்த நிறுவனத்தில் நியமிக்கப்பட்டு வேலையைத் தொடங்குகிறேன்.",
+        "englishMeaning": "I am assigned to the contracted company and start working.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-job-procedures"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v021",
+      "chapter": 57,
+      "korean": "비자",
+      "romanization": "bija",
+      "tamilMeaning": "விசா.",
+      "englishMeaning": "visa",
+      "sourceEnglish": "visa",
+      "category": "EPS Procedure Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비자를 신청해야 해요.",
+        "romanization": "Bijareul sincheonghaeya haeyo.",
+        "tamilMeaning": "விசாவிற்கு விண்ணப்பிக்க வேண்டும்.",
+        "englishMeaning": "I have to apply for a visa.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-procedure-words"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v022",
+      "chapter": 57,
+      "korean": "신입 사원",
+      "romanization": "sinip sawon",
+      "tamilMeaning": "புதிய ஊழியர்.",
+      "englishMeaning": "new employee",
+      "sourceEnglish": "new employee",
+      "category": "EPS Procedure Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "신입 사원은 교육을 받아야 해요.",
+        "romanization": "Sinip sawoneun gyoyugeul badaya haeyo.",
+        "tamilMeaning": "புதிய ஊழியர் பயிற்சி பெற வேண்டும்.",
+        "englishMeaning": "New employees have to receive training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-procedure-words"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v023",
+      "chapter": 57,
+      "korean": "공지",
+      "romanization": "gongji",
+      "tamilMeaning": "அறிவிப்பு.",
+      "englishMeaning": "notice",
+      "sourceEnglish": "notice",
+      "category": "EPS Procedure Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "홈페이지 공지를 봤어요.",
+        "romanization": "Homepage gongjireul bwasseoyo.",
+        "tamilMeaning": "இணையதள அறிவிப்பைப் பார்த்தேன்.",
+        "englishMeaning": "I saw the notice on the homepage.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-procedure-words"
+      ],
+      "sourcePage": 280
+    },
+    {
+      "id": "ch57-v024",
+      "chapter": 57,
+      "korean": "훨씬",
+      "romanization": "hwolssin",
+      "tamilMeaning": "மிகவும் அதிகம்.",
+      "englishMeaning": "much (more)",
+      "sourceEnglish": "much (more)",
+      "category": "EPS Procedure Words",
+      "image": "/images/chapter-57/vocabulary/items/ch57-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지금보다 훨씬 잘하게 될 거예요.",
+        "romanization": "Jigeumboda hwolssin jalhage doel geoyeyo.",
+        "tamilMeaning": "இப்போதைவிட மிகவும் நன்றாகச் செய்வீர்கள்.",
+        "englishMeaning": "You will do much better than now.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-57",
+        "eps-procedure-words"
+      ],
+      "sourcePage": 280
+    }
+  ]
+}

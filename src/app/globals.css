@@ -162,7 +162,7 @@ html.dark .badge-mint { color: #a1dec5; background: #2e493f; }
 html.dark .badge-peach { color: #f1cd9b; background: #4a3d2e; }
 html.dark .badge-pink { color: #f3b4cd; background: #4a3242; }
 html.dark .badge-blue { color: #bad5ff; background: #2d4158; }
-.vocab-image-frame { display: grid; overflow: hidden; place-items: center; width: 100%; aspect-ratio: 1 / 1; border-radius: 20px; background: linear-gradient(145deg, #f9f7ff, #efebfa); }
+.vocab-image-frame { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden; place-items: center; width: 100%; aspect-ratio: 1 / 1; border-radius: 20px; background: linear-gradient(145deg, #f9f7ff, #efebfa); }
 html.dark .vocab-image-frame { background: linear-gradient(145deg, #302d47, #27253b); }
 .vocab-image { width: 100%; height: 100%; object-fit: contain; }
 .clay-search-field { display: flex; align-items: center; gap: 10px; min-width: 220px; height: 46px; padding: 0 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-inset); }

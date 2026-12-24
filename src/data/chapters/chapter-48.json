@@ -1,0 +1,1345 @@
+{
+  "chapter": 48,
+  "slug": "chapter-48",
+  "title": "선체 건조",
+  "englishTitle": "Ship Hull Construction",
+  "description": "Learn vocabulary for ship parts, hull painting, and steel pipe scaffolding, describe gradual changes with -아지다/어지다, give the reason for a good result with -는/(으)ㄴ 덕분에, and read about Korea's shipbuilding industry.",
+  "heroImage": "/images/chapter-48/hero-ship-hull-construction.webp",
+  "categoryDescriptions": {
+    "Parts of a Ship": "Seven rooms, parts, and sections labeled on the page 187 ship drawing.",
+    "Hull Surface and Spraying": "The hull, spraying, and three surface problems pictured on page 187.",
+    "Ship Painting Equipment": "Four pieces of equipment for painting a ship, pictured on page 187.",
+    "Ship Painting Related Words": "Seven useful words printed in the page 187 related-word strip.",
+    "Steel Pipe Scaffold Parts": "Nine parts labeled on the page 190 steel pipe scaffold drawing.",
+    "Safety Rope and Directions": "A safety rope and three words for direction, pictured on page 190.",
+    "Scaffold Related Words": "Ten useful words printed in the page 190 related-word strip."
+  },
+  "practicePattern": {
+    "korean": "모두 열심히 해 준 덕분에 예상보다 빨리 마쳤네요.",
+    "romanization": "Modu yeolsimhi hae jun deokbune yesangboda ppalli macheonneyo.",
+    "tamilMeaning": "எல்லோரும் கடினமாக உழைத்ததால் எதிர்பார்த்ததைவிடச் சீக்கிரம் முடித்துவிட்டோம்.",
+    "englishMeaning": "Thanks to everyone working hard, we finished earlier than expected.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "gradual-change-ajida-eojida",
+      "koreanPattern": "-아지다/어지다",
+      "tamilTitle": "ஒரு நிலை படிப்படியாக மாறுவதைச் சொல்லுதல்: ‘…ஆகிறது; …ஆகிவிட்டது’",
+      "beginnerSummaryTamil": "ஒரு நிலை கொஞ்சம் கொஞ்சமாக மாறுகிறது என்று சொல்ல பெயரடையுடன் -아지다/어지다 சேர்க்கப்படுகிறது. மாற்றம் ஏற்கெனவே நடந்துவிட்டிருந்தால் -아졌어요/어졌어요 என்று சொல்வார்கள்.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ",
+          "formula": "ㅏ, ㅗ → -아지다 · 많다 → 많아지다",
+          "explanationTamil": "பெயரடையின் 다-வை நீக்கிய பின், வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ ஆக இருந்தால் -아지다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅓ, ㅜ, ㅣ போன்றவை",
+          "formula": "ㅓ, ㅜ, ㅣ… → -어지다 · 길다 → 길어지다",
+          "explanationTamil": "ㅏ, ㅗ தவிர மற்ற உயிரெழுத்துகளுக்குப் பின் -어지다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "하다 இல் முடியும் பெயரடைகள்",
+          "formula": "-하다 → -해지다 · 깨끗하다 → 깨끗해지다",
+          "explanationTamil": "하다 இல் முடியும் பெயரடைகளில் 하다 என்பது 해지다 ஆக மாறும்."
+        },
+        {
+          "titleTamil": "வேர் மாறும் சொற்கள்",
+          "formula": "크다 → 커지다 · 어렵다 → 어려워지다 · 다르다 → 달라지다",
+          "explanationTamil": "-아요/어요 சேர்க்கும்போது வேர் எப்படி மாறுகிறதோ அப்படியே இங்கும் மாறும்: ㅡ நீங்கும், ㅂ என்பது 우 ஆகும், 르 என்பது ㄹ라/ㄹ러 ஆகும்."
+        },
+        {
+          "titleTamil": "வினைச்சொல்லுடன் சேரும்போது",
+          "formula": "지우다 → 지워지다",
+          "explanationTamil": "வினைச்சொல்லுடன் சேர்ந்தால், ஒரு செயல் தானாகவோ வெளிக் காரணத்தாலோ நடக்கிறது என்று பொருள்: 지우다 (அழித்தல்) → 지워지다 (அழிந்துபோதல்)."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "선반 주문이 늘어서 야간작업이 많아졌어요.",
+          "romanization": "Seonban jumuni neureoseo yaganjageobi manajyeosseoyo.",
+          "tamilMeaning": "அலமாரித் தட்டுகளுக்கான ஆர்டர்கள் கூடியதால் இரவு வேலை அதிகமாகிவிட்டது.",
+          "source": "textbook",
+          "sourcePage": 188
+        },
+        {
+          "korean": "제품 출고 시기가 되면 더 바빠질 거예요.",
+          "romanization": "Jepum chulgo sigiga doemyeon deo bappajil geoyeyo.",
+          "tamilMeaning": "பொருட்களை அனுப்பும் காலம் வந்தால் வேலை இன்னும் அதிகமாகும்.",
+          "source": "textbook",
+          "sourcePage": 188
+        },
+        {
+          "korean": "이제 한국 생활에 익숙해졌어요.",
+          "romanization": "Ije hanguk saenghware iksukhaejyeosseoyo.",
+          "tamilMeaning": "இப்போது கொரிய வாழ்க்கைக்குப் பழகிவிட்டேன்.",
+          "source": "textbook",
+          "sourcePage": 188
+        },
+        {
+          "korean": "기름 얼룩은 잘 지워지지 않습니다.",
+          "romanization": "Gireum eollugeun jal jiwojiji anseumnida.",
+          "tamilMeaning": "எண்ணெய்க் கறை எளிதில் போகாது.",
+          "source": "textbook",
+          "sourcePage": 188
+        }
+      ],
+      "tipTamil": "நிலையையும் மாற்றத்தையும் வேறுபடுத்திப் பாருங்கள்: 깨끗해요 என்றால் ‘சுத்தமாக இருக்கிறது’; 깨끗해졌어요 என்றால் ‘முன்பு அப்படி இல்லை, இப்போது சுத்தமாகிவிட்டது’.",
+      "sourcePages": [
+        188
+      ]
+    },
+    {
+      "id": "thanks-to-neun-eun-deokbune",
+      "koreanPattern": "-는/(으)ㄴ 덕분에",
+      "tamilTitle": "நல்ல விளைவுக்கான காரணத்தைச் சொல்லுதல்: ‘…செய்ததால்; …இன் உதவியால்’",
+      "beginnerSummaryTamil": "முன்னால் சொல்லும் விஷயத்தால் ஒரு நல்ல விளைவு கிடைத்தது என்று சொல்ல வினைச்சொல்லுடன் -는/(으)ㄴ 덕분에 சேர்க்கப்படுகிறது. நன்றி உணர்வுடன் காரணத்தைச் சொல்லும்போது இது அடிக்கடி பயன்படும்.",
+      "rules": [
+        {
+          "titleTamil": "நிகழ்காலம்: வினைச்சொல் + -는 덕분에",
+          "formula": "잘하다 → 잘하는 덕분에",
+          "explanationTamil": "இப்போதும் தொடரும் செயலாக இருந்தால் 다-வை நீக்கி -는 덕분에 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறந்தகாலம், இறுதி மெய் இருந்தால்",
+          "formula": "받침 ○ + -은 덕분에 · 잡다 → 잡은 덕분에",
+          "explanationTamil": "முடிந்த செயலாக இருந்து, வேரில் இறுதி மெய் (받침) இருந்தால் -은 덕분에 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "இறந்தகாலம், இறுதி மெய் இல்லாவிட்டால் அல்லது ㄹ இருந்தால்",
+          "formula": "받침 ×, 받침 ‘ㄹ’ → -ㄴ 덕분에 · 배우다 → 배운 덕분에 · 만들다 → 만든 덕분에",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄴ 덕분에 சேர்க்கவும். வேர் ㄹ இல் முடிந்தால் அந்த ㄹ நீங்கி -ㄴ 덕분에 வரும்."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல் + 덕분에",
+          "formula": "작업자들 + 덕분에 → 작업자들 덕분에",
+          "explanationTamil": "பெயர்ச்சொல்லுடன் எந்த ஈறும் இல்லாமல் நேரடியாக 덕분에 சேர்க்கவும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "한국어를 잘하는 덕분에 한국 생활이 편해요.",
+          "romanization": "Hangugeoreul jalhaneun deokbune hanguk saenghwari pyeonhaeyo.",
+          "tamilMeaning": "கொரிய மொழி நன்றாகத் தெரிவதால் கொரிய வாழ்க்கை வசதியாக இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 191
+        },
+        {
+          "korean": "비계를 튼튼하게 설치한 덕분에 안전하게 작업할 수 있습니다.",
+          "romanization": "Bigyereul teunteunhage seolchihan deokbune anjeonhage jageophal su itseumnida.",
+          "tamilMeaning": "சாரத்தை உறுதியாக அமைத்ததால் பாதுகாப்பாக வேலை செய்ய முடிகிறது.",
+          "source": "textbook",
+          "sourcePage": 191
+        },
+        {
+          "korean": "수평을 잘 맞춘 덕분에 발판이 튼튼하게 설치되었습니다.",
+          "romanization": "Supyeongeul jal matchun deokbune balpani teunteunhage seolchidoeeotseumnida.",
+          "tamilMeaning": "கிடைமட்டத்தைச் சரியாக அமைத்ததால் மேடை உறுதியாகப் பொருத்தப்பட்டது.",
+          "source": "textbook",
+          "sourcePage": 191
+        },
+        {
+          "korean": "경험이 많은 작업자들 덕분에 일이 빨리 끝났습니다.",
+          "romanization": "Gyeongheomi maneun jageopjadeul deokbune iri ppalli kkeunnatseumnida.",
+          "tamilMeaning": "அனுபவம் மிக்க தொழிலாளர்களின் உதவியால் வேலை சீக்கிரம் முடிந்தது.",
+          "source": "textbook",
+          "sourcePage": 191
+        }
+      ],
+      "tipTamil": "நல்ல விளைவுக்கு மட்டுமே 덕분에 பயன்படுத்தவும்; கெட்ட விளைவுக்கு 때문에 என்று சொல்லவும். வாக்கியத்தை முடிக்க 덕분이에요 என்று சொல்லலாம்: 잘 가르쳐 주신 덕분이에요.",
+      "sourcePages": [
+        191
+      ]
+    }
+  ],
+  "source": {
+    "file": "48.pdf (user-provided source)",
+    "pages": "Printed pages 186–195",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 186–195. The source-book sidecar preserves the opener and objectives, the page 187 ship painting vocabulary and unanswered word-bank exercise, the page 190 scaffold vocabulary and unanswered matching exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the shipbuilding industry article, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "limitations": [
+      "Tracks 263, 264, 265, 266, and 267 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Word-bank exercises, vocabulary matching, grammar exercises, speaking prompts, EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The seven related words on page 187 and the ten related words on page 190 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "On flashcards cropped from the shared ship and scaffold drawings, the labels of neighboring parts are blanked out so that only the card's own label shows. The Book tab keeps both drawings complete.",
+      "The first grammar example on page 188 prints 선반 (shelf). It is kept and translated as printed, although 선박 (ship) would also fit this chapter.",
+      "Page 190 labels 비계기둥 as one word meaning scaffold pole and 밑동잡이 as base stabilizer. The page 190 matching exercise and the page 192 conversation print 비계 기둥 as two words, and the conversation translates the parts as scaffold columns and base supports. All printed forms are kept.",
+      "Page 190 glosses 구조물 as temporary structure. The Korean word itself means any structure, so the Tamil meaning uses the general word.",
+      "Tamil translations, romanization, grammar explanations, and flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Parts of a Ship",
+    "Hull Surface and Spraying",
+    "Ship Painting Equipment",
+    "Ship Painting Related Words",
+    "Steel Pipe Scaffold Parts",
+    "Safety Rope and Directions",
+    "Scaffold Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch48-v001",
+      "chapter": 48,
+      "korean": "조타실",
+      "romanization": "jotasil",
+      "tamilMeaning": "சுக்கான் அறை; கப்பலை இயக்கும் அறை.",
+      "englishMeaning": "wheelhouse",
+      "sourceEnglish": "wheelhouse",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선장님은 조타실에 계세요.",
+        "romanization": "Seonjangnimeun jotasire gyeseyo.",
+        "tamilMeaning": "கேப்டன் சுக்கான் அறையில் இருக்கிறார்.",
+        "englishMeaning": "The captain is in the wheelhouse.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v002",
+      "chapter": 48,
+      "korean": "선원실",
+      "romanization": "seonwonsil",
+      "tamilMeaning": "மாலுமிகள் தங்கும் அறை.",
+      "englishMeaning": "crew's quarters",
+      "sourceEnglish": "crew's quarters",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선원실에서 잠깐 쉬었어요.",
+        "romanization": "Seonwonsireseo jamkkan swieosseoyo.",
+        "tamilMeaning": "மாலுமிகள் தங்கும் அறையில் சிறிது நேரம் ஓய்வெடுத்தேன்.",
+        "englishMeaning": "I rested in the crew's quarters for a moment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v003",
+      "chapter": 48,
+      "korean": "갑판",
+      "romanization": "gappan",
+      "tamilMeaning": "கப்பல் தளம்.",
+      "englishMeaning": "deck",
+      "sourceEnglish": "deck",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선원들이 갑판을 닦고 있어요.",
+        "romanization": "Seonwondeuri gappaneul dakgo isseoyo.",
+        "tamilMeaning": "மாலுமிகள் கப்பல் தளத்தைத் துடைத்துக்கொண்டிருக்கிறார்கள்.",
+        "englishMeaning": "The crew members are wiping the deck.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v004",
+      "chapter": 48,
+      "korean": "프로펠러",
+      "romanization": "peuropelleo",
+      "tamilMeaning": "புரொப்பெல்லர்; கப்பலை நகர்த்தும் சுழல்விசிறி.",
+      "englishMeaning": "propeller",
+      "sourceEnglish": "propeller",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "프로펠러가 돌기 시작했어요.",
+        "romanization": "Peuropelleoga dolgi sijakhaesseoyo.",
+        "tamilMeaning": "புரொப்பெல்லர் சுழலத் தொடங்கியது.",
+        "englishMeaning": "The propeller started to turn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v005",
+      "chapter": 48,
+      "korean": "선수부",
+      "romanization": "seonsubu",
+      "tamilMeaning": "கப்பலின் முன்பகுதி.",
+      "englishMeaning": "bow section",
+      "sourceEnglish": "bow section",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선수부부터 검사합시다.",
+        "romanization": "Seonsububuteo geomsahapsida.",
+        "tamilMeaning": "கப்பலின் முன்பகுதியிலிருந்து ஆய்வைத் தொடங்குவோம்.",
+        "englishMeaning": "Let's start the inspection from the bow section.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v006",
+      "chapter": 48,
+      "korean": "중앙부",
+      "romanization": "jungangbu",
+      "tamilMeaning": "கப்பலின் நடுப்பகுதி.",
+      "englishMeaning": "midsection",
+      "sourceEnglish": "midsection",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 배는 중앙부가 넓어요.",
+        "romanization": "I baeneun jungangbuga neolbeoyo.",
+        "tamilMeaning": "இந்தக் கப்பலின் நடுப்பகுதி அகலமானது.",
+        "englishMeaning": "The midsection of this ship is wide.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v007",
+      "chapter": 48,
+      "korean": "선미부",
+      "romanization": "seonmibu",
+      "tamilMeaning": "கப்பலின் பின்பகுதி.",
+      "englishMeaning": "stern section",
+      "sourceEnglish": "stern section",
+      "category": "Parts of a Ship",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선미부에 깃발이 있어요.",
+        "romanization": "Seonmibue gitbari isseoyo.",
+        "tamilMeaning": "கப்பலின் பின்பகுதியில் கொடி உள்ளது.",
+        "englishMeaning": "There is a flag on the stern section.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "parts-of-a-ship"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v008",
+      "chapter": 48,
+      "korean": "선체",
+      "romanization": "seonche",
+      "tamilMeaning": "கப்பலின் உடற்பகுதி.",
+      "englishMeaning": "hull",
+      "sourceEnglish": "hull",
+      "category": "Hull Surface and Spraying",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선체를 빨간색으로 칠했어요.",
+        "romanization": "Seonchereul ppalgansaegeuro chilhaesseoyo.",
+        "tamilMeaning": "கப்பலின் உடற்பகுதிக்குச் சிவப்பு வண்ணம் பூசினோம்.",
+        "englishMeaning": "We painted the hull red.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "hull-surface-and-spraying"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v009",
+      "chapter": 48,
+      "korean": "변색",
+      "romanization": "byeonsaek",
+      "tamilMeaning": "நிற மாற்றம்.",
+      "englishMeaning": "discoloration",
+      "sourceEnglish": "discoloration",
+      "category": "Hull Surface and Spraying",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "햇빛 때문에 변색이 생겼어요.",
+        "romanization": "Haetbit ttaemune byeonsaegi saenggyeosseoyo.",
+        "tamilMeaning": "சூரிய ஒளியால் நிற மாற்றம் ஏற்பட்டுள்ளது.",
+        "englishMeaning": "Sunlight caused discoloration.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "hull-surface-and-spraying"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v010",
+      "chapter": 48,
+      "korean": "분사하다",
+      "romanization": "bunsahada",
+      "tamilMeaning": "தெளித்தல்.",
+      "englishMeaning": "to spray",
+      "sourceEnglish": "to spray",
+      "category": "Hull Surface and Spraying",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벽에 물을 분사해요.",
+        "romanization": "Byeoge mureul bunsahaeyo.",
+        "tamilMeaning": "சுவரில் தண்ணீரைத் தெளிக்கிறேன்.",
+        "englishMeaning": "I spray water on the wall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "hull-surface-and-spraying"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v011",
+      "chapter": 48,
+      "korean": "균열",
+      "romanization": "gyunyeol",
+      "tamilMeaning": "விரிசல்.",
+      "englishMeaning": "crack",
+      "sourceEnglish": "crack",
+      "category": "Hull Surface and Spraying",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "벽에 균열이 있어요.",
+        "romanization": "Byeoge gyunyeori isseoyo.",
+        "tamilMeaning": "சுவரில் விரிசல் உள்ளது.",
+        "englishMeaning": "There is a crack in the wall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "hull-surface-and-spraying"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v012",
+      "chapter": 48,
+      "korean": "녹",
+      "romanization": "nok",
+      "tamilMeaning": "துரு.",
+      "englishMeaning": "rust",
+      "sourceEnglish": "rust",
+      "category": "Hull Surface and Spraying",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "파이프에 녹이 많아요.",
+        "romanization": "Paipeue nogi manayo.",
+        "tamilMeaning": "குழாயில் நிறைய துரு உள்ளது.",
+        "englishMeaning": "There is a lot of rust on the pipe.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "hull-surface-and-spraying"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v013",
+      "chapter": 48,
+      "korean": "에어 스프레이 건",
+      "romanization": "eeo seupeurei geon",
+      "tamilMeaning": "காற்றழுத்த வண்ணத் தெளிப்புத் துப்பாக்கி.",
+      "englishMeaning": "air spray gun",
+      "sourceEnglish": "air spray gun",
+      "category": "Ship Painting Equipment",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "에어 스프레이 건을 깨끗하게 씻으세요.",
+        "romanization": "Eeo seupeurei geoneul kkaekkeuthage ssiseuseyo.",
+        "tamilMeaning": "காற்றழுத்த வண்ணத் தெளிப்புத் துப்பாக்கியைச் சுத்தமாகக் கழுவுங்கள்.",
+        "englishMeaning": "Wash the air spray gun clean.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-equipment"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v014",
+      "chapter": 48,
+      "korean": "에어리스 스프레이 건",
+      "romanization": "eeoriseu seupeurei geon",
+      "tamilMeaning": "காற்றில்லா வண்ணத் தெளிப்புத் துப்பாக்கி.",
+      "englishMeaning": "airless spray gun",
+      "sourceEnglish": "airless spray gun",
+      "category": "Ship Painting Equipment",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "에어리스 스프레이 건은 어디에 있어요?",
+        "romanization": "Eeoriseu seupeurei geoneun eodie isseoyo?",
+        "tamilMeaning": "காற்றில்லா வண்ணத் தெளிப்புத் துப்பாக்கி எங்கே இருக்கிறது?",
+        "englishMeaning": "Where is the airless spray gun?",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-equipment"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v015",
+      "chapter": 48,
+      "korean": "페인트/도료 호스",
+      "romanization": "peinteu/doryo hoseu",
+      "tamilMeaning": "பெயிண்ட் செல்லும் ஹோஸ் குழாய்.",
+      "englishMeaning": "paint hose",
+      "sourceEnglish": "paint hose",
+      "category": "Ship Painting Equipment",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "페인트 호스가 너무 짧아요.",
+        "romanization": "Peinteu hoseuga neomu jjalbayo.",
+        "tamilMeaning": "பெயிண்ட் ஹோஸ் குழாய் மிகவும் குட்டையாக இருக்கிறது.",
+        "englishMeaning": "The paint hose is too short.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-equipment"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v016",
+      "chapter": 48,
+      "korean": "에어리스 스프레이 펌프",
+      "romanization": "eeoriseu seupeurei peompeu",
+      "tamilMeaning": "காற்றில்லா வண்ணத் தெளிப்புப் பம்ப்.",
+      "englishMeaning": "airless spray pump",
+      "sourceEnglish": "airless spray pump",
+      "category": "Ship Painting Equipment",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "에어리스 스프레이 펌프를 꺼 주세요.",
+        "romanization": "Eeoriseu seupeurei peompeureul kkeo juseyo.",
+        "tamilMeaning": "காற்றில்லா வண்ணத் தெளிப்புப் பம்பை நிறுத்துங்கள்.",
+        "englishMeaning": "Please turn off the airless spray pump.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-equipment"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v017",
+      "chapter": 48,
+      "korean": "물기",
+      "romanization": "mulgi",
+      "tamilMeaning": "ஈரம்.",
+      "englishMeaning": "moisture",
+      "sourceEnglish": "moisture",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수건으로 물기를 닦아요.",
+        "romanization": "Sugeoneuro mulgireul dakkayo.",
+        "tamilMeaning": "துண்டால் ஈரத்தைத் துடைக்கிறேன்.",
+        "englishMeaning": "I wipe off the moisture with a towel.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v018",
+      "chapter": 48,
+      "korean": "부식",
+      "romanization": "busik",
+      "tamilMeaning": "உலோக அரிப்பு.",
+      "englishMeaning": "corrosion",
+      "sourceEnglish": "corrosion",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "페인트는 부식을 막아 줘요.",
+        "romanization": "Peinteuneun busigeul maga jwoyo.",
+        "tamilMeaning": "பெயிண்ட் உலோக அரிப்பைத் தடுக்கிறது.",
+        "englishMeaning": "Paint prevents corrosion.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v019",
+      "chapter": 48,
+      "korean": "면적",
+      "romanization": "myeonjeok",
+      "tamilMeaning": "பரப்பளவு.",
+      "englishMeaning": "area",
+      "sourceEnglish": "area",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 방의 면적은 얼마예요?",
+        "romanization": "I bangui myeonjeogeun eolmayeyo?",
+        "tamilMeaning": "இந்த அறையின் பரப்பளவு எவ்வளவு?",
+        "englishMeaning": "What is the area of this room?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v020",
+      "chapter": 48,
+      "korean": "매끄럽다",
+      "romanization": "maekkeureopda",
+      "tamilMeaning": "வழவழப்பாக இருத்தல்.",
+      "englishMeaning": "to be smooth",
+      "sourceEnglish": "to be smooth",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 돌은 유리처럼 매끄럽습니다.",
+        "romanization": "I doreun yuricheoreom maekkeureopseumnida.",
+        "tamilMeaning": "இந்தக் கல் கண்ணாடி போல வழவழப்பாக இருக்கிறது.",
+        "englishMeaning": "This stone is as smooth as glass.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v021",
+      "chapter": 48,
+      "korean": "마무리하다",
+      "romanization": "mamurihada",
+      "tamilMeaning": "நிறைவு செய்தல்; முடித்தல்.",
+      "englishMeaning": "to finish",
+      "sourceEnglish": "to finish",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다섯 시까지 일을 마무리하세요.",
+        "romanization": "Daseot sikkaji ireul mamurihaseyo.",
+        "tamilMeaning": "ஐந்து மணிக்குள் வேலையை முடியுங்கள்.",
+        "englishMeaning": "Finish the work by five o'clock.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v022",
+      "chapter": 48,
+      "korean": "골고루",
+      "romanization": "golgoru",
+      "tamilMeaning": "எல்லா இடத்திலும் சீராக.",
+      "englishMeaning": "evenly",
+      "sourceEnglish": "evenly",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소금을 골고루 뿌리세요.",
+        "romanization": "Sogeumeul golgoru ppuriseyo.",
+        "tamilMeaning": "உப்பை எல்லா இடத்திலும் சீராகத் தூவுங்கள்.",
+        "englishMeaning": "Sprinkle the salt evenly.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v023",
+      "chapter": 48,
+      "korean": "금이 가다",
+      "romanization": "geumi gada",
+      "tamilMeaning": "விரிசல் விடுதல்.",
+      "englishMeaning": "to get cracked",
+      "sourceEnglish": "to get cracked",
+      "category": "Ship Painting Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유리컵에 금이 갔어요.",
+        "romanization": "Yurikeobe geumi gasseoyo.",
+        "tamilMeaning": "கண்ணாடிக் கோப்பையில் விரிசல் விட்டுள்ளது.",
+        "englishMeaning": "The glass got cracked.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "ship-painting-related-words"
+      ],
+      "sourcePage": 187
+    },
+    {
+      "id": "ch48-v024",
+      "chapter": 48,
+      "korean": "안전난간",
+      "romanization": "anjeonnangan",
+      "tamilMeaning": "பாதுகாப்புத் தடுப்புக் கம்பி.",
+      "englishMeaning": "safety railing",
+      "sourceEnglish": "safety railing",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전난간에 기대지 마세요.",
+        "romanization": "Anjeonnangane gidaeji maseyo.",
+        "tamilMeaning": "பாதுகாப்புத் தடுப்புக் கம்பியில் சாயாதீர்கள்.",
+        "englishMeaning": "Do not lean on the safety railing.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v025",
+      "chapter": 48,
+      "korean": "장선",
+      "romanization": "jangseon",
+      "tamilMeaning": "குறுக்குத் தாங்கு குழாய்.",
+      "englishMeaning": "joist",
+      "sourceEnglish": "joist",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장선의 길이를 재요.",
+        "romanization": "Jangseonui girireul jaeyo.",
+        "tamilMeaning": "குறுக்குத் தாங்கு குழாயின் நீளத்தை அளக்கிறேன்.",
+        "englishMeaning": "I measure the length of the joist.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v026",
+      "chapter": 48,
+      "korean": "띳장",
+      "romanization": "ttitjang",
+      "tamilMeaning": "நீளவாட்டுக் கிடைக் குழாய்.",
+      "englishMeaning": "wale",
+      "sourceEnglish": "wale",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "띳장이 하나 부족해요.",
+        "romanization": "Ttitjangi hana bujokhaeyo.",
+        "tamilMeaning": "நீளவாட்டுக் கிடைக் குழாய் ஒன்று குறைவாக உள்ளது.",
+        "englishMeaning": "We are one wale short.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v027",
+      "chapter": 48,
+      "korean": "작업발판",
+      "romanization": "jageopbalpan",
+      "tamilMeaning": "வேலை மேடை.",
+      "englishMeaning": "work platform",
+      "sourceEnglish": "work platform",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업발판 위에 공구를 두지 마세요.",
+        "romanization": "Jageopbalpan wie gonggureul duji maseyo.",
+        "tamilMeaning": "வேலை மேடையின் மேல் கருவிகளை வைக்காதீர்கள்.",
+        "englishMeaning": "Do not leave tools on the work platform.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v028",
+      "chapter": 48,
+      "korean": "가새",
+      "romanization": "gasae",
+      "tamilMeaning": "குறுக்குச்சாய்வுத் தாங்கு குழாய்.",
+      "englishMeaning": "brace",
+      "sourceEnglish": "brace",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "가새를 두 개 더 가져오세요.",
+        "romanization": "Gasaereul du gae deo gajyeooseyo.",
+        "tamilMeaning": "இன்னும் இரண்டு குறுக்குச்சாய்வுத் தாங்கு குழாய்களைக் கொண்டு வாருங்கள்.",
+        "englishMeaning": "Bring two more braces.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v029",
+      "chapter": 48,
+      "korean": "밑받침 철물",
+      "romanization": "mitbatchim cheolmul",
+      "tamilMeaning": "அடிப்பகுதி உலோகத் தாங்கி.",
+      "englishMeaning": "base metal fitting",
+      "sourceEnglish": "base metal fitting",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밑받침 철물은 모두 몇 개예요?",
+        "romanization": "Mitbatchim cheolmureun modu myeot gaeyeyo?",
+        "tamilMeaning": "அடிப்பகுதி உலோகத் தாங்கிகள் மொத்தம் எத்தனை?",
+        "englishMeaning": "How many base metal fittings are there in all?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v030",
+      "chapter": 48,
+      "korean": "밑동잡이",
+      "romanization": "mitdongjabi",
+      "tamilMeaning": "அடிப்பகுதி நிலைப்படுத்தும் குழாய்.",
+      "englishMeaning": "base stabilizer",
+      "sourceEnglish": "base stabilizer",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밑동잡이가 단단히 고정됐어요.",
+        "romanization": "Mitdongjabiga dandanhi gojeongdwaesseoyo.",
+        "tamilMeaning": "அடிப்பகுதி நிலைப்படுத்தும் குழாய் உறுதியாகப் பொருத்தப்பட்டுள்ளது.",
+        "englishMeaning": "The base stabilizer is firmly fixed.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v031",
+      "chapter": 48,
+      "korean": "비계기둥",
+      "romanization": "bigyegidung",
+      "tamilMeaning": "சாரத் தூண்.",
+      "englishMeaning": "scaffold pole",
+      "sourceEnglish": "scaffold pole",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비계기둥이 똑바로 서 있어요.",
+        "romanization": "Bigyegidungi ttokbaro seo isseoyo.",
+        "tamilMeaning": "சாரத் தூண் நேராக நிற்கிறது.",
+        "englishMeaning": "The scaffold pole is standing straight.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v032",
+      "chapter": 48,
+      "korean": "깔판",
+      "romanization": "kkalpan",
+      "tamilMeaning": "அடிப்பலகை.",
+      "englishMeaning": "floorboard",
+      "sourceEnglish": "floorboard",
+      "category": "Steel Pipe Scaffold Parts",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "깔판을 바닥에 놓으세요.",
+        "romanization": "Kkalpaneul badage noeuseyo.",
+        "tamilMeaning": "அடிப்பலகையைத் தரையில் வையுங்கள்.",
+        "englishMeaning": "Put the floorboard on the ground.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "steel-pipe-scaffold-parts"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v033",
+      "chapter": 48,
+      "korean": "안전 로프",
+      "romanization": "anjeon ropeu",
+      "tamilMeaning": "பாதுகாப்புக் கயிறு.",
+      "englishMeaning": "safety rope",
+      "sourceEnglish": "safety rope",
+      "category": "Safety Rope and Directions",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "높은 곳에서는 안전 로프를 사용해요.",
+        "romanization": "Nopeun goseseoneun anjeon ropeureul sayonghaeyo.",
+        "tamilMeaning": "உயரமான இடங்களில் பாதுகாப்புக் கயிற்றைப் பயன்படுத்துகிறோம்.",
+        "englishMeaning": "We use a safety rope in high places.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "safety-rope-and-directions"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v034",
+      "chapter": 48,
+      "korean": "수평",
+      "romanization": "supyeong",
+      "tamilMeaning": "கிடைமட்டம்.",
+      "englishMeaning": "horizontal",
+      "sourceEnglish": "horizontal",
+      "category": "Safety Rope and Directions",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "책상이 수평이 아니에요.",
+        "romanization": "Chaeksangi supyeongi anieyo.",
+        "tamilMeaning": "மேசை கிடைமட்டமாக இல்லை.",
+        "englishMeaning": "The desk is not level.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "safety-rope-and-directions"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v035",
+      "chapter": 48,
+      "korean": "수직",
+      "romanization": "sujik",
+      "tamilMeaning": "செங்குத்து.",
+      "englishMeaning": "vertical",
+      "sourceEnglish": "vertical",
+      "category": "Safety Rope and Directions",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "선을 수직으로 그리세요.",
+        "romanization": "Seoneul sujigeuro geuriseyo.",
+        "tamilMeaning": "கோட்டைச் செங்குத்தாக வரையுங்கள்.",
+        "englishMeaning": "Draw the line vertically.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "safety-rope-and-directions"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v036",
+      "chapter": 48,
+      "korean": "대각선",
+      "romanization": "daegakseon",
+      "tamilMeaning": "மூலைவிட்டம்; குறுக்குச்சாய்வுக் கோடு.",
+      "englishMeaning": "diagonal",
+      "sourceEnglish": "diagonal",
+      "category": "Safety Rope and Directions",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "종이를 대각선으로 접어요.",
+        "romanization": "Jongireul daegakseoneuro jeobeoyo.",
+        "tamilMeaning": "காகிதத்தை மூலைவிட்டமாக மடிக்கிறேன்.",
+        "englishMeaning": "I fold the paper diagonally.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "safety-rope-and-directions"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v037",
+      "chapter": 48,
+      "korean": "안정성",
+      "romanization": "anjeongseong",
+      "tamilMeaning": "நிலைத்தன்மை.",
+      "englishMeaning": "stability",
+      "sourceEnglish": "stability",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 의자는 안정성이 좋아요.",
+        "romanization": "I uijaneun anjeongseongi joayo.",
+        "tamilMeaning": "இந்த நாற்காலிக்கு நல்ல நிலைத்தன்மை உள்ளது.",
+        "englishMeaning": "This chair has good stability.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v038",
+      "chapter": 48,
+      "korean": "지지대",
+      "romanization": "jijidae",
+      "tamilMeaning": "தாங்கி.",
+      "englishMeaning": "support",
+      "sourceEnglish": "support",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나무 옆에 지지대가 있어요.",
+        "romanization": "Namu yeope jijidaega isseoyo.",
+        "tamilMeaning": "மரத்தின் பக்கத்தில் தாங்கி உள்ளது.",
+        "englishMeaning": "There is a support beside the tree.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v039",
+      "chapter": 48,
+      "korean": "세우다",
+      "romanization": "seuda",
+      "tamilMeaning": "நிறுத்தி வைத்தல்; எழுப்புதல்.",
+      "englishMeaning": "to set up",
+      "sourceEnglish": "to set up",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리 같이 텐트를 세워요.",
+        "romanization": "Uri gachi tenteureul sewoyo.",
+        "tamilMeaning": "நாம் சேர்ந்து கூடாரத்தை அமைப்போம்.",
+        "englishMeaning": "Let's set up the tent together.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v040",
+      "chapter": 48,
+      "korean": "임시로",
+      "romanization": "imsiro",
+      "tamilMeaning": "தற்காலிகமாக.",
+      "englishMeaning": "temporarily",
+      "sourceEnglish": "temporarily",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 주에는 임시로 창고에서 일해요.",
+        "romanization": "Ibeon jueneun imsiro changgoeseo ilhaeyo.",
+        "tamilMeaning": "இந்த வாரம் தற்காலிகமாகக் கிடங்கில் வேலை செய்கிறேன்.",
+        "englishMeaning": "This week I am working in the warehouse temporarily.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v041",
+      "chapter": 48,
+      "korean": "구조물",
+      "romanization": "gujomul",
+      "tamilMeaning": "கட்டமைப்பு.",
+      "englishMeaning": "temporary structure",
+      "sourceEnglish": "temporary structure",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 구조물은 내일 철거해요.",
+        "romanization": "I gujomureun naeil cheolgeohaeyo.",
+        "tamilMeaning": "இந்தக் கட்டமைப்பை நாளை அகற்றுகிறோம்.",
+        "englishMeaning": "We take down this structure tomorrow.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v042",
+      "chapter": 48,
+      "korean": "능률",
+      "romanization": "neungnyul",
+      "tamilMeaning": "வேலைத் திறன்.",
+      "englishMeaning": "efficiency",
+      "sourceEnglish": "efficiency",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잠을 잘 자면 작업 능률이 좋아요.",
+        "romanization": "Jameul jal jamyeon jageop neungnyuri joayo.",
+        "tamilMeaning": "நன்றாகத் தூங்கினால் வேலைத் திறன் நன்றாக இருக்கும்.",
+        "englishMeaning": "Work efficiency is good when you sleep well.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v043",
+      "chapter": 48,
+      "korean": "고객",
+      "romanization": "gogaek",
+      "tamilMeaning": "வாடிக்கையாளர்.",
+      "englishMeaning": "customer",
+      "sourceEnglish": "customer",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고객이 사무실에서 기다려요.",
+        "romanization": "Gogaegi samusireseo gidaryeoyo.",
+        "tamilMeaning": "வாடிக்கையாளர் அலுவலகத்தில் காத்திருக்கிறார்.",
+        "englishMeaning": "A customer is waiting in the office.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v044",
+      "chapter": 48,
+      "korean": "품질",
+      "romanization": "pumjil",
+      "tamilMeaning": "தரம்.",
+      "englishMeaning": "quality",
+      "sourceEnglish": "quality",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v044.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 제품은 품질이 좋아요.",
+        "romanization": "I jepumeun pumjiri joayo.",
+        "tamilMeaning": "இந்தப் பொருளின் தரம் நன்றாக இருக்கிறது.",
+        "englishMeaning": "The quality of this product is good.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v045",
+      "chapter": 48,
+      "korean": "정기적",
+      "romanization": "jeonggijeok",
+      "tamilMeaning": "குறித்த கால இடைவெளியில் நடப்பது.",
+      "englishMeaning": "regular",
+      "sourceEnglish": "regular",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v045.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "정기적으로 건강 검진을 받아요.",
+        "romanization": "Jeonggijeogeuro geongang geomjineul badayo.",
+        "tamilMeaning": "குறித்த கால இடைவெளியில் உடல்நலப் பரிசோதனை செய்துகொள்கிறேன்.",
+        "englishMeaning": "I get regular health checkups.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    },
+    {
+      "id": "ch48-v046",
+      "chapter": 48,
+      "korean": "고장",
+      "romanization": "gojang",
+      "tamilMeaning": "பழுது.",
+      "englishMeaning": "malfunction",
+      "sourceEnglish": "malfunction",
+      "category": "Scaffold Related Words",
+      "image": "/images/chapter-48/vocabulary/items/ch48-v046.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "엘리베이터가 고장이에요.",
+        "romanization": "Ellibeiteoga gojangieyo.",
+        "tamilMeaning": "மின்தூக்கி பழுதாக உள்ளது.",
+        "englishMeaning": "The elevator is out of order.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-48",
+        "scaffold-related-words"
+      ],
+      "sourcePage": 190
+    }
+  ]
+}

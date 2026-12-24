@@ -1,0 +1,781 @@
+{
+  "chapter": 56,
+  "slug": "chapter-56",
+  "title": "산업 재해 및 응급 처치",
+  "englishTitle": "Industrial Accidents and First Aid",
+  "description": "Learn fire safety equipment signs and the first responses for accidents, how to say something almost happened with -(으)ㄹ 뻔하다, how to say ‘as soon as …’ with -자마자, and what ten emergency situation signs mean.",
+  "heroImage": "/images/chapter-56/hero-industrial-accidents-and-first-aid.webp",
+  "categoryDescriptions": {
+    "Fire Signs": "Seven fire safety equipment signs from page 267.",
+    "Accident Types": "Seven accident types from page 267 with printed first responses.",
+    "Injury Words": "Two useful words from the strip on page 267.",
+    "Emergency Steps": "Nine steps from page 270 for responding to accidents and fires."
+  },
+  "practicePattern": {
+    "korean": "불이 나자마자 소화기로 꼈어요.",
+    "romanization": "Buri najamaja sohwagiro kkyeosseoyo.",
+    "tamilMeaning": "தீ பிடித்தவுடனே தீயணைப்பானால் அணைத்தேன்.",
+    "englishMeaning": "As soon as the fire broke out, I put it out with a fire extinguisher.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble (printed as 꼈어요). English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "almost-happened-ppeonhada",
+      "koreanPattern": "-(으)ㄹ 뻔하다",
+      "tamilTitle": "நடக்க இருந்து தப்பியது: ‘…할 뻔했어요’",
+      "beginnerSummaryTamil": "உண்மையில் நடக்கவில்லை என்றாலும், நடக்க வாய்ப்பு மிகவும் அதிகமாக இருந்ததைச் சொல்ல வினைச்சொல்லுடன் -(으)ㄹ 뻔하다 சேர்க்கப்படுகிறது. பெரும்பாலும் ‘…할 뻔했어요’ என்று கடந்தகாலத்தில் சொல்வார்கள்.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வேர்",
+          "formula": "받침 ○ → -을 뻔하다 · 늦다 → 늦을 뻔하다",
+          "explanationTamil": "வேர் மெய்யெழுத்தில் முடிந்தால் -을 뻔하다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்தில் அல்லது ㄹ-இல் முடியும் வேர்",
+          "formula": "받침 ×, 받침 ㄹ → -ㄹ 뻔하다 · 다치다 → 다칠 뻔하다",
+          "explanationTamil": "உயிரெழுத்தில் முடிந்தால் -ㄹ 뻔하다. வேர் ㄹ-இல் முடிந்தால் ㄹ ஒருமுறை மட்டுமே வரும்: 넘어지다 → 넘어질 뻔하다."
+        },
+        {
+          "titleTamil": "உண்மையில் நடக்கவில்லை",
+          "formula": "…-(으)ㄹ 뻔했어요 = …할 뻔했다",
+          "explanationTamil": "‘…할 뻔했어요’ என்றால் அந்தச் செயல் உண்மையில் நடக்கவில்லை என்று பொருள். ‘다행히’ என்ற நிம்மதியும் சேர்ந்து தெரிவிக்கும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "길이 막혀서 늦을 뻔했어요.",
+          "romanization": "Giri makhyeoseo neujeul ppeonhaesseoyo.",
+          "tamilMeaning": "போக்குவரத்து நெரிசலால் தாமதமாகியிருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 268
+        },
+        {
+          "korean": "바닥이 미끄러워서 넘어질 뻔했어요.",
+          "romanization": "Badagi mikkeureowoseo neomeojil ppeonhaesseoyo.",
+          "tamilMeaning": "தரை வழுக்கியதால் விழுந்திருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 268
+        },
+        {
+          "korean": "보안경을 쓰지 않았으면 크게 다칠 뻔했어요.",
+          "romanization": "Boangyeongeul sseuji anatmeon keuge dachil ppeonhaesseoyo.",
+          "tamilMeaning": "பாதுகாப்புக் கண்ணாடி அணியாமல் இருந்திருந்தால் பெரிதாகக் காயமடைந்திருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 268
+        }
+      ],
+      "tipTamil": "பாடத்தின் தொடக்க வாக்கியம் ‘정말 큰일 날 뻔했네요’ போல, வியப்பையும் நிம்மதியையும் சேர்த்துச் சொல்லும்போது அடிக்கடி பயன்படுகிறது. உண்மையில் நடந்துவிட்ட செயலுக்கு இதைப் பயன்படுத்தாதீர்கள்.",
+      "sourcePages": [
+        268
+      ]
+    },
+    {
+      "id": "immediately-after-jamaja",
+      "koreanPattern": "-자마자",
+      "tamilTitle": "…செய்தவுடனே 바로: ‘…하자마자’",
+      "beginnerSummaryTamil": "முதல் செயல் முடிந்தவுடனே, அடுத்த செயல் உடனே தொடர்ந்து நடந்ததைச் சொல்ல வினைச்சொல்லுடன் -자마자 சேர்க்கப்படுகிறது. வேர் எப்படி முடிந்தாலும் -자마자 என்றே சேர்க்கவும்; வடிவம் மாறாது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன் 그대로",
+          "formula": "도착하다 → 도착하자마자 · 발생하다 → 발생하자마자 · 나다 → 나자마자",
+          "explanationTamil": "மெய்யெழுத்து இருந்தாலும் இல்லாவிட்டாலும் வினைச்சொல்லுக்கு நேராக -자마자 சேர்க்கவும்: ‘…하자마자 바로…’ என்று சொல்லும்போது பயன்படுகிறது."
+        },
+        {
+          "titleTamil": "தற்செயலான தொடருக்கும் -자마자",
+          "formula": "집에 도착하자마자 전화가 왔어요 (○) · 집에 도착하는 대로 전화가 왔어요 (×)",
+          "explanationTamil": "‘-는 대로’는 தற்செயலாகத் தொடர்ந்து நடந்ததற்குப் பயன்படாது; அப்போது -자마자 மட்டுமே பயன்படும். முந்தைய பாடத்தின் -는/(으)ㄴ 대로와 헷갈리지 마세요."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "회사에 도착하자마자 전화할게요.",
+          "romanization": "Hoesae dochakhajamaja jeonhwahalgeyo.",
+          "tamilMeaning": "நிறுவனத்திற்கு வந்து சேர்ந்தவுடனே தொடர்புகொள்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 271
+        },
+        {
+          "korean": "불이 나자마자 119에 신고했어요.",
+          "romanization": "Buri najamaja 119e singohaesseoyo.",
+          "tamilMeaning": "தீ பிடித்தவுடனே 119-க்கு அறிவித்தேன்.",
+          "source": "textbook",
+          "sourcePage": 271
+        },
+        {
+          "korean": "사고가 발생하자마자 작업을 중지했어요.",
+          "romanization": "Sagoga balsaenghajamaja jageobeul jungjihaesseoyo.",
+          "tamilMeaning": "விபத்து ஏற்பட்டவுடனே வேலையை நிறுத்தினேன்.",
+          "source": "textbook",
+          "sourcePage": 271
+        }
+      ],
+      "tipTamil": "55-ஆம் பாடத்தின் -는/(으)ㄴ 대로와 비교하세요: -자마자는 முடிந்தவுடனே உடனடியாக என்ற நேரத்தைச் சொல்கிறது; -는 대로는 அப்படியே பின்பற்றுகிறேன் என்ற முறையைச் சொல்கிறது. தற்செயலான தொடரில் -는 대로를 쓰면 틀립니다.",
+      "sourcePages": [
+        271
+      ]
+    }
+  ],
+  "source": {
+    "file": "56.pdf (user-provided source)",
+    "pages": "Printed pages 266–275",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 266–275. The source-book sidecar preserves the opener and objectives, the page 267 fire safety equipment signs and accident initial-response table with its unanswered sign-connection exercise and related-word strip, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the page 270 accident and emergency response guidelines with their unanswered picture-text exercise, the useful expression, the ten emergency situation signs on the page 273 culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-25",
+    "reviewedPages": [
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275
+    ],
+    "limitations": [
+      "Tracks 303, 304, 305, 306, and 307 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. The sign-connection, sentence-completion, picture-story, picture-text, and matching exercises, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "On page 267 each accident type is printed with its first response (for example 감전 with 전원 차단). The flashcards are the accident names; the printed responses are transcribed in the source-book sidecar and are used in the accident cards' example sentences.",
+      "Related words in the blue strip on page 267 are printed without pictures, so their flashcards show the printed lines. The strip prints 삐다 as ‘to sprain’ and 베이다 as ‘to get cut’.",
+      "The book spaces 소방 호스릴 two ways: 소방 호스릴 (소화전) on page 267 and 소방 호스 릴 in reading question 5 on page 274. Each line keeps the spacing printed on its own page.",
+      "The opener bubble on page 266 prints 소화기로 꼈어요 and conversation 1 on page 269 prints 불은 바로 꼈대요; the standard forms would be 껐어요 and 껐대요. The printed forms are kept exactly as printed.",
+      "The ten emergency situation signs on page 273 belong to the Culture & Information page. They appear in the source book and are not added to the flashcards. The printed English explanation for 산소 호흡기 reads ‘device that supplies air so one can breath’ and is kept as printed.",
+      "The names 진수 and 강연자 are printed without an English form, so ‘Jin-su’ and ‘Lecturer’ are learner support. 마두 is printed with the English ‘Madhu’ under the conversation.",
+      "Tamil translations, romanization, grammar explanations, and all flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Fire Signs",
+    "Accident Types",
+    "Injury Words",
+    "Emergency Steps"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch56-v001",
+      "chapter": 56,
+      "korean": "소화기",
+      "romanization": "sohwagi",
+      "tamilMeaning": "தீயை அணைக்கும் கருவி (தீ அணைப்பான்).",
+      "englishMeaning": "fire extinguisher",
+      "sourceEnglish": "fire extinguisher",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불이 나면 소화기로 끄세요.",
+        "romanization": "Burina myeon sohwagiro kkeuseyo.",
+        "tamilMeaning": "தீ பிடித்தால் தீயணைப்பானால் அணையுங்கள்.",
+        "englishMeaning": "If there is a fire, put it out with a fire extinguisher.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v002",
+      "chapter": 56,
+      "korean": "소방 호스릴 (소화전)",
+      "romanization": "sobang hoseuril (sohwajeon)",
+      "tamilMeaning": "நீர் வரும் தீயணைப்புக் குழாய் நிலையம்.",
+      "englishMeaning": "fire hose station (fire hydrant)",
+      "sourceEnglish": "fire hose station (fire hydrant)",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소방 호스릴에서 물이 나와요.",
+        "romanization": "Sobang hoseurireseo muri nawayo.",
+        "tamilMeaning": "தீயணைப்புக் குழாய் நிலையத்திலிருந்து நீர் வருகிறது.",
+        "englishMeaning": "Water comes out from the fire hose station.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v003",
+      "chapter": 56,
+      "korean": "소방 사다리",
+      "romanization": "sobang sadari",
+      "tamilMeaning": "தீயணைப்புக்கான ஏணி.",
+      "englishMeaning": "fire ladder",
+      "sourceEnglish": "fire ladder",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소방 사다리로 내려갔어요.",
+        "romanization": "Sobang sadariro naeryeogasseoyo.",
+        "tamilMeaning": "தீயணைப்பு ஏணி வழியாக இறங்கினேன்.",
+        "englishMeaning": "I went down by the fire ladder.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v004",
+      "chapter": 56,
+      "korean": "소방장비",
+      "romanization": "sobangjangbi",
+      "tamilMeaning": "தீயணைப்பு உபகரணங்கள்.",
+      "englishMeaning": "firefighting equipment",
+      "sourceEnglish": "firefighting equipment",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화재가 나면 소방장비를 사용하세요.",
+        "romanization": "Hwajaega namyeon sobangjangbireul sayonghaseyo.",
+        "tamilMeaning": "தீ பிடித்தால் தீயணைப்பு உபகரணங்களைப் பயன்படுத்துங்கள்.",
+        "englishMeaning": "If there is a fire, use the firefighting equipment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v005",
+      "chapter": 56,
+      "korean": "화재 경보기",
+      "romanization": "hwajae gyeongbogi",
+      "tamilMeaning": "தீ எச்சரிக்கை மணி (அலாரம்).",
+      "englishMeaning": "fire alarm",
+      "sourceEnglish": "fire alarm",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화재 경보기가 울렸어요.",
+        "romanization": "Hwajae gyeongbogiga ullyeosseoyo.",
+        "tamilMeaning": "தீ எச்சரிக்கை மணி ஒலித்தது.",
+        "englishMeaning": "The fire alarm rang.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v006",
+      "chapter": 56,
+      "korean": "화재 비상 전화",
+      "romanization": "hwajae bisang jeonhwa",
+      "tamilMeaning": "தீ அவசரத் தொலைபேசி.",
+      "englishMeaning": "fire emergency phone",
+      "sourceEnglish": "fire emergency phone",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화재 비상 전화로 신고했어요.",
+        "romanization": "Hwajae bisang jeonhwaro singohaesseoyo.",
+        "tamilMeaning": "தீ அவசரத் தொலைபேசியால் புகார் செய்தேன்.",
+        "englishMeaning": "I reported it with the fire emergency phone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v007",
+      "chapter": 56,
+      "korean": "방화문",
+      "romanization": "banghwamun",
+      "tamilMeaning": "தீ பரவாமல் தடுக்கும் கதவு.",
+      "englishMeaning": "fire door",
+      "sourceEnglish": "fire door",
+      "category": "Fire Signs",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방화문을 꼭 닫으세요.",
+        "romanization": "Banghwamuneul kkok dadeuseyo.",
+        "tamilMeaning": "தீ தடுப்புக் கதவைக் கண்டிப்பாக மூடுங்கள்.",
+        "englishMeaning": "Be sure to close the fire door.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "fire-safety-equipment-signs"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v008",
+      "chapter": 56,
+      "korean": "감전",
+      "romanization": "gamjeon",
+      "tamilMeaning": "மின்சாரம் தாக்குதல்.",
+      "englishMeaning": "electric shock",
+      "sourceEnglish": "electric shock",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감전이 되면 전원을 차단하세요.",
+        "romanization": "Gamjeoni doemyeon jeonwoneul chadanhaseyo.",
+        "tamilMeaning": "மின்சாரம் தாக்கினால் மின்சாரத்தைத் துண்டியுங்கள்.",
+        "englishMeaning": "If there is an electric shock, cut off the power.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v009",
+      "chapter": 56,
+      "korean": "질식",
+      "romanization": "jilsik",
+      "tamilMeaning": "மூச்சுத் திணறல்.",
+      "englishMeaning": "suffocation",
+      "sourceEnglish": "suffocation",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "질식이 되면 작업을 중지하고 대피하세요.",
+        "romanization": "Jilsigi doemyeon jageobeul jungjihago daepihaseyo.",
+        "tamilMeaning": "மூச்சுத் திணறல் ஏற்பட்டால் வேலையை நிறுத்தி வெளியேறுங்கள்.",
+        "englishMeaning": "If there is suffocation, stop work and evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v010",
+      "chapter": 56,
+      "korean": "화재",
+      "romanization": "hwajae",
+      "tamilMeaning": "தீ பிடித்தல்.",
+      "englishMeaning": "fire",
+      "sourceEnglish": "fire",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화재가 나면 소화기로 불을 끄고 대피하세요.",
+        "romanization": "Hwajaega namyeon sohwagiro bureul kkeugo daepihaseyo.",
+        "tamilMeaning": "தீ பிடித்தால் தீயணைப்பானால் அணைத்து வெளியேறுங்கள்.",
+        "englishMeaning": "If there is a fire, put out the fire with an extinguisher and evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v011",
+      "chapter": 56,
+      "korean": "무너짐",
+      "romanization": "muneojim",
+      "tamilMeaning": "சரிந்து விழுதல்.",
+      "englishMeaning": "collapse",
+      "sourceEnglish": "collapse",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "무너짐이 생기면 작업을 중지하고 대피하세요.",
+        "romanization": "Muneojimi saenggimyeon jageobeul jungjihago daepihaseyo.",
+        "tamilMeaning": "சரிவு ஏற்பட்டால் வேலையை நிறுத்தி வெளியேறுங்கள்.",
+        "englishMeaning": "If there is a collapse, stop work and evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v012",
+      "chapter": 56,
+      "korean": "기계 재해",
+      "romanization": "gigye jaehae",
+      "tamilMeaning": "இயந்திரத்தால் ஏற்படும் விபத்து.",
+      "englishMeaning": "machinery accident",
+      "sourceEnglish": "machinery accident",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계 재해가 나면 기계를 정지하세요.",
+        "romanization": "Gigye jaehaega namyeon gigyereul jeongjihaseyo.",
+        "tamilMeaning": "இயந்திர விபத்து ஏற்பட்டால் இயந்திரத்தை நிறுத்துங்கள்.",
+        "englishMeaning": "If there is a machinery accident, stop the machinery.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v013",
+      "chapter": 56,
+      "korean": "유해 물질 유출",
+      "romanization": "yuhae muljil yuchul",
+      "tamilMeaning": "தீங்கான பொருள் கசிவு.",
+      "englishMeaning": "hazardous material spill",
+      "sourceEnglish": "hazardous material spill",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유해 물질이 유출되면 밸브를 차단하고 대피하세요.",
+        "romanization": "Yuhae muljiri yuchuldoemyeon baelbeureul chadanhago daepihaseyo.",
+        "tamilMeaning": "தீங்கான பொருள் கசிந்தால் அடைப்பானை மூடி வெளியேறுங்கள்.",
+        "englishMeaning": "If hazardous material spills, cut off the valve and evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v014",
+      "chapter": 56,
+      "korean": "인화성·산화성 물질 유출",
+      "romanization": "inhwasong·sanhwasong muljil yuchul",
+      "tamilMeaning": "எளிதில் தீப்பிடிக்கும் பொருள் கசிவு.",
+      "englishMeaning": "flammable and oxidizing material spill",
+      "sourceEnglish": "flammable and oxidizing material spill",
+      "category": "Accident Types",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "인화성 물질이 유출되면 점화원을 제거하세요.",
+        "romanization": "Inhwasong muljiri yuchuldoemyeon jeomhwawoneul jeogeohaseyo.",
+        "tamilMeaning": "எளிதில் தீப்பிடிக்கும் பொருள் கசிந்தால் தீப்பற்றும் மூலங்களை அகற்றுங்கள்.",
+        "englishMeaning": "If flammable material spills, remove ignition sources.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "accident-types"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v015",
+      "chapter": 56,
+      "korean": "삐다",
+      "romanization": "ppida",
+      "tamilMeaning": "(கணுக்கால் போன்றவை) முறுகி வலித்தல்.",
+      "englishMeaning": "to sprain",
+      "sourceEnglish": "to sprain",
+      "category": "Injury Words",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "계단에서 발목을 삐었어요.",
+        "romanization": "Gyedaneseo balmogeul ppi-eosseoyo.",
+        "tamilMeaning": "படிக்கட்டில் கணுக்கால் முறுகிவிட்டது.",
+        "englishMeaning": "I sprained my ankle on the stairs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "injury-words"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v016",
+      "chapter": 56,
+      "korean": "베이다",
+      "romanization": "beida",
+      "tamilMeaning": "கத்தி போன்றவற்றால் வெட்டுப்படுதல்.",
+      "englishMeaning": "to get cut",
+      "sourceEnglish": "to get cut",
+      "category": "Injury Words",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요리를 하다가 손을 베었어요.",
+        "romanization": "Yorireul hadaga soneul be-eosseoyo.",
+        "tamilMeaning": "சமைக்கும்போது கையை வெட்டிக்கொண்டேன்.",
+        "englishMeaning": "I cut my hand while cooking.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "injury-words"
+      ],
+      "sourcePage": 267
+    },
+    {
+      "id": "ch56-v017",
+      "chapter": 56,
+      "korean": "작업 중지 및 긴급 대피",
+      "romanization": "jageop jungji mit geunggeup daepi",
+      "tamilMeaning": "வேலையை நிறுத்தி உடனே வெளியேறுதல்.",
+      "englishMeaning": "stop work and urgently evacuate",
+      "sourceEnglish": "stop work and urgently evacuate",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고가 나면 작업 중지 및 긴급 대피를 하세요.",
+        "romanization": "Sagoga namyeon jageop jungji mit geunggeup daepireul haseyo.",
+        "tamilMeaning": "விபத்து ஏற்பட்டால் வேலையை நிறுத்தி உடனே வெளியேறுங்கள்.",
+        "englishMeaning": "If an accident happens, stop work and urgently evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v018",
+      "chapter": 56,
+      "korean": "신고 및 응급조치",
+      "romanization": "singo mit eunggeupjochi",
+      "tamilMeaning": "புகார் செய்து அவசர நடவடிக்கை எடுத்தல்.",
+      "englishMeaning": "report and take emergency measures",
+      "sourceEnglish": "report and take emergency measures",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고가 나면 신고 및 응급조치를 하세요.",
+        "romanization": "Sagoga namyeon singo mit eunggeupjochireul haseyo.",
+        "tamilMeaning": "விபத்து ஏற்பட்டால் புகார் செய்து அவசர நடவடிக்கை எடுங்கள்.",
+        "englishMeaning": "If an accident happens, report it and take emergency measures.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v019",
+      "chapter": 56,
+      "korean": "현장 보존",
+      "romanization": "hyeonjang bojon",
+      "tamilMeaning": "விபத்து இடத்தை அப்படியே வைத்திருத்தல்.",
+      "englishMeaning": "preserve the site",
+      "sourceEnglish": "preserve the site",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고 원인을 조사할 때까지 현장을 보존하세요.",
+        "romanization": "Sago wonineul josahal ttaekkaji hyeonjangeul bojonhaseyo.",
+        "tamilMeaning": "விபத்துக் காரணத்தை ஆய்வு செய்யும்வரை இடத்தை அப்படியே வையுங்கள்.",
+        "englishMeaning": "Preserve the site until the cause of the accident is investigated.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v020",
+      "chapter": 56,
+      "korean": "소화기로 진화하기",
+      "romanization": "sohwagiro jinhwahagi",
+      "tamilMeaning": "தீயணைப்பானால் தீயை அணைத்தல்.",
+      "englishMeaning": "put out the fire with a fire extinguisher",
+      "sourceEnglish": "put out the fire with a fire extinguisher",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불이 나면 소화기로 진화하세요.",
+        "romanization": "Burina myeon sohwagiro jinhwahaseyo.",
+        "tamilMeaning": "தீ பிடித்தால் தீயணைப்பானால் அணையுங்கள்.",
+        "englishMeaning": "If there is a fire, put out the fire with an extinguisher.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v021",
+      "chapter": 56,
+      "korean": "진화가 어려우면 대피하기",
+      "romanization": "jinhwaga eoryeowomyeon daepihagi",
+      "tamilMeaning": "அணைப்பது கடினமானால் வெளியேறுதல்.",
+      "englishMeaning": "if it's difficult to put out, evacuate",
+      "sourceEnglish": "if it's difficult to put out, evacuate",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "진화가 어려우면 대피하세요.",
+        "romanization": "Jinhwaga eoryeowomyeon daepihaseyo.",
+        "tamilMeaning": "அணைப்பது கடினமானால் வெளியேறுங்கள்.",
+        "englishMeaning": "If it is difficult to put out, evacuate.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v022",
+      "chapter": 56,
+      "korean": "상태 파악하기",
+      "romanization": "sangtae paakhagi",
+      "tamilMeaning": "நிலைமையை அறிதல்.",
+      "englishMeaning": "assess the situation",
+      "sourceEnglish": "assess the situation",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 상태를 파악하세요.",
+        "romanization": "Meonjeo sangtaereul paakhaseyo.",
+        "tamilMeaning": "முதலில் நிலைமையை அறிந்துகொள்ளுங்கள்.",
+        "englishMeaning": "First assess the situation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v023",
+      "chapter": 56,
+      "korean": "도움 요청하기",
+      "romanization": "doum yocheonghagi",
+      "tamilMeaning": "உதவி கேட்குதல்.",
+      "englishMeaning": "call for help",
+      "sourceEnglish": "call for help",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위험하면 도움 요청하세요.",
+        "romanization": "Wiheomhamyeon doum yocheonghaseyo.",
+        "tamilMeaning": "ஆபத்தானால் உதவி கேளுங்கள்.",
+        "englishMeaning": "If it is dangerous, call for help.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v024",
+      "chapter": 56,
+      "korean": "응급 처치하기",
+      "romanization": "eunggeup cheochihagi",
+      "tamilMeaning": "முதலுதவி செய்தல்.",
+      "englishMeaning": "administer first aid",
+      "sourceEnglish": "administer first aid",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다친 사람이 있으면 응급 처치하세요.",
+        "romanization": "Dachin sarami isseumyeon eunggeup cheochihaseyo.",
+        "tamilMeaning": "காயமடைந்தவர் இருந்தால் முதலுதவி செய்யுங்கள்.",
+        "englishMeaning": "If someone is injured, administer first aid.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    },
+    {
+      "id": "ch56-v025",
+      "chapter": 56,
+      "korean": "소방서(119)에 신고하기",
+      "romanization": "sobangseo (119)e singohagi",
+      "tamilMeaning": "தீயணைப்பு நிலையம்(119)-க்கு அறிவித்தல்.",
+      "englishMeaning": "report to the fire department (119)",
+      "sourceEnglish": "report to the fire department (119)",
+      "category": "Emergency Steps",
+      "image": "/images/chapter-56/vocabulary/items/ch56-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불이 나면 소방서에 신고하세요.",
+        "romanization": "Burina myeon sobangseoe singohaseyo.",
+        "tamilMeaning": "தீ பிடித்தால் தீயணைப்பு நிலையத்திற்கு அறிவியுங்கள்.",
+        "englishMeaning": "If there is a fire, report it to the fire department.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-56",
+        "emergency-steps"
+      ],
+      "sourcePage": 270
+    }
+  ]
+}

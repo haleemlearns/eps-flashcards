@@ -1,0 +1,1010 @@
+{
+  "chapter": 54,
+  "slug": "chapter-54",
+  "title": "산업 안전 및 보건 수칙",
+  "englishTitle": "Industrial Safety and Health Regulations",
+  "description": "Learn the rules for working safely around chemicals, asbestos, noise, and confined spaces, the terms for preventing industrial accidents, how to tell someone what to do with -도록 하다, how to give a purpose with -기 위해, and what fourteen evacuation route signs mean.",
+  "heroImage": "/images/chapter-54/hero-industrial-safety-and-health-regulations.webp",
+  "categoryDescriptions": {
+    "Health Hazards": "The four hazards printed as colored labels on page 247: chemicals, asbestos, noise, and confined spaces.",
+    "Safety Rules": "Seven rules from the page 247 drawings for staying safe around those hazards.",
+    "Accident Prevention": "Seventeen terms from the four boxes on page 250 about preventing industrial accidents, including protective gear.",
+    "Safety Words": "Six useful words printed in the blue strips on pages 247 and 250."
+  },
+  "practicePattern": {
+    "korean": "폐 질환 등을 예방하기 위한 것이니까 꼭 착용하세요.",
+    "romanization": "Pye jilhwan deungeul yebanghagi wihan geosinikka kkok chagyonghaseyo.",
+    "tamilMeaning": "இது நுரையீரல் நோய் போன்றவற்றைத் தடுப்பதற்கானது என்பதால் கண்டிப்பாக அணியுங்கள்.",
+    "englishMeaning": "It is to prevent lung disease and similar illnesses, so be sure to wear it.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "instruct-dorok-hada",
+      "koreanPattern": "-도록 하다",
+      "tamilTitle": "ஒருவரை ஒன்றைச் செய்யச் சொல்லுதல்: ‘…செய்யுங்கள்; …செய்துவிடுங்கள்’",
+      "beginnerSummaryTamil": "மற்றவரை ஒரு செயலைச் செய்யச் சொல்ல வினைச்சொல்லுடன் -도록 하다 சேர்க்கப்படுகிறது. பணியிடத்தில் மேலாளர் அறிவுறுத்தல் கொடுக்கும்போது -도록 하세요 என்ற வடிவம் அடிக்கடி வரும்.",
+      "rules": [
+        {
+          "titleTamil": "எல்லா வினைகளுக்கும் ஒரே வடிவம்",
+          "formula": "받침 ○, × → -도록 하다 · 지키다 → 지키도록 하다, 신청하다 → 신청하도록 하다",
+          "explanationTamil": "வேர் மெய்யெழுத்தில் முடிந்தாலும் உயிரெழுத்தில் முடிந்தாலும் -도록 하다 மாறாது."
+        },
+        {
+          "titleTamil": "செய்ய வேண்டாம் என்று சொல்ல",
+          "formula": "-지 않도록 하다 · 늦다 → 늦지 않도록 하다",
+          "explanationTamil": "‘தாமதமாக வராமல் பார்த்துக்கொள்ளுங்கள்’ போன்ற எதிர்மறை அறிவுறுத்தலுக்கு வேருடன் -지 않도록 하다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "பேசுபவரே செய்வதாகச் சொல்ல",
+          "formula": "-도록 하겠습니다 · 가 보다 → 가 보도록 하겠습니다",
+          "explanationTamil": "யாரைச் செய்யச் சொல்கிறோம் என்று குறிப்பிடாவிட்டால் ‘செய்ய வைத்தல்’ என்ற பொருள் இருக்காது. -도록 하겠습니다 ‘நான் செய்கிறேன்’ என்று பணிவாக உறுதி கொடுக்கும் வடிவம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업을 할 때는 개인 보호구를 착용하도록 하세요.",
+          "romanization": "Jageobeul hal ttaeneun gaein bohogureul chagyonghadorok haseyo.",
+          "tamilMeaning": "வேலை செய்யும்போது தனிநபர் பாதுகாப்பு உபகரணங்களை அணியுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 248
+        },
+        {
+          "korean": "10일까지 휴가를 신청하도록 하세요.",
+          "romanization": "Sibilkkaji hyugareul sincheonghadorok haseyo.",
+          "tamilMeaning": "10-ஆம் தேதிக்குள் விடுமுறைக்கு விண்ணப்பியுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 248
+        },
+        {
+          "korean": "출근 시간에 늦지 않도록 하세요.",
+          "romanization": "Chulgeun sigane neutji antorok haseyo.",
+          "tamilMeaning": "வேலைக்கு வரும் நேரத்தில் தாமதமாகாமல் பார்த்துக்கொள்ளுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 248
+        }
+      ],
+      "tipTamil": "44-ஆம் பாடத்தின் -도록 இரண்டு செயல்களை இணைத்து ‘…செய்யும்படி’ என்று நோக்கத்தைச் சொல்கிறது. இங்கே -도록 하다 வாக்கியத்தை முடித்து, மற்றவரை ஒன்றைச் செய்யச் சொல்கிறது.",
+      "sourcePages": [
+        248
+      ]
+    },
+    {
+      "id": "purpose-gi-wihae",
+      "koreanPattern": "-기 위해",
+      "tamilTitle": "நோக்கத்தைச் சொல்லுதல்: ‘…செய்வதற்காக’",
+      "beginnerSummaryTamil": "ஒரு செயலை எதற்காகச் செய்கிறோம் என்று சொல்ல வினைச்சொல்லுடன் -기 위해 சேர்க்கப்படுகிறது. முன்னால் வருவது நோக்கம்; பின்னால் வருவது அதற்காகச் செய்யும் செயல்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல்லுடன்",
+          "formula": "받침 ○, × → -기 위해 · 벌다 → 벌기 위해, 만들다 → 만들기 위해",
+          "explanationTamil": "வேர் எப்படி முடிந்தாலும் -기 위해 மாறாது."
+        },
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன்",
+          "formula": "받침 ○ → 을 위해 · 건강을 위해 / 받침 × → 를 위해 · 친구를 위해",
+          "explanationTamil": "பெயர்ச்சொல் மெய்யெழுத்தில் முடிந்தால் 을 위해, உயிரெழுத்தில் முடிந்தால் 를 위해. ‘…க்காக’ என்று பொருள்."
+        },
+        {
+          "titleTamil": "இந்தப் பாடத்தில் வரும் மற்ற வடிவங்கள்",
+          "formula": "-기 위해서 · -기 위한 + 명사 · 예방하다 → 예방하기 위한 것",
+          "explanationTamil": "-기 위해서 என்பதற்கும் அதே பொருள்தான். பின்னால் பெயர்ச்சொல் வந்தால் -기 위한 என்று மாறும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "돈을 벌기 위해 한국에 가려고 해요.",
+          "romanization": "Doneul beolgi wihae Hanguge garyeogo haeyo.",
+          "tamilMeaning": "பணம் சம்பாதிப்பதற்காகக் கொரியாவுக்குப் போக நினைக்கிறேன்.",
+          "source": "textbook",
+          "sourcePage": 251
+        },
+        {
+          "korean": "음식을 만들기 위해 장을 봤어요.",
+          "romanization": "Eumsigeul mandeulgi wihae jangeul bwasseoyo.",
+          "tamilMeaning": "உணவு செய்வதற்காகக் கடைக்குப் போய்ப் பொருட்கள் வாங்கினேன்.",
+          "source": "textbook",
+          "sourcePage": 251
+        },
+        {
+          "korean": "아버지는 가족을 위해 일하십니다.",
+          "romanization": "Abeojineun gajogeul wihae ilhasimnida.",
+          "tamilMeaning": "அப்பா குடும்பத்திற்காக வேலை செய்கிறார்.",
+          "source": "textbook",
+          "sourcePage": 251
+        }
+      ],
+      "tipTamil": "25-ஆம் பாடத்தின் -(으)러 போகும், வரும் வினைகளுடன் மட்டுமே வரும். -기 위해 எல்லா வினைகளுடனும் வரலாம்; அறிவிப்பு, பாதுகாப்புப் பயிற்சி போன்ற முறையான பேச்சில் அதிகம் பயன்படுகிறது.",
+      "sourcePages": [
+        251
+      ]
+    }
+  ],
+  "source": {
+    "file": "54.pdf (user-provided source)",
+    "pages": "Printed pages 246–255",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 246–255. The source-book sidecar preserves the opener and objectives, the four page 247 hazard drawings with their rules and the unanswered picture conversations, the four page 250 accident prevention boxes with their unanswered sentence exercise, both related-word strips, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the fourteen evacuation route signs on the page 253 culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-24",
+    "reviewedPages": [
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "limitations": [
+      "Tracks 293, 294, 295, 296, and 297 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Conversation-completion, sentence-completion, and matching exercises, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Several entries on pages 247 and 250 are printed as text without a picture of their own, so their flashcards show the printed words instead of a photo.",
+      "Phrases printed under more than one hazard on page 247, such as 환기 장치를 켜다, are added to the flashcards once.",
+      "The page 250 English for 동작 중인 기계에 접촉 금지 says ‘approaching running machinery prohibited’, but 접촉 means touching. The printed English is kept, and the clearer meaning is added as learner support. ‘Safety and health prevention education’, ‘adherence to work regulations such as the installation of safety sign’, and ‘safety harness use’ are treated the same way.",
+      "The names 반장님 and 김진수 are printed without an English form, so ‘Foreman’ and ‘Kim Jinsu’ are learner support.",
+      "The fourteen evacuation signs on page 253 belong to the Culture & Information page. They appear in the source book and are not added to the flashcards.",
+      "Tamil translations, romanization, grammar explanations, and most flashcard example sentences are supplementary learner support, not printed textbook content. The Korean and English lines on the 안전모, 안전대, and 안전화 cards are printed on page 250."
+    ]
+  },
+  "categories": [
+    "Health Hazards",
+    "Safety Rules",
+    "Accident Prevention",
+    "Safety Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch54-v001",
+      "chapter": 54,
+      "korean": "화학물질",
+      "romanization": "hwahangmuljil",
+      "tamilMeaning": "இரசாயனப் பொருட்கள்.",
+      "englishMeaning": "chemical substances",
+      "sourceEnglish": "chemical substances",
+      "category": "Health Hazards",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "화학물질을 만질 때는 장갑을 끼세요.",
+        "romanization": "Hwahangmuljireul manjil ttaeneun janggabeul kkiseyo.",
+        "tamilMeaning": "இரசாயனப் பொருட்களைத் தொடும்போது கையுறை அணியுங்கள்.",
+        "englishMeaning": "Wear gloves when you touch chemicals.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "health-hazards"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v002",
+      "chapter": 54,
+      "korean": "석면",
+      "romanization": "seongmyeon",
+      "tamilMeaning": "கல்நார் (ஆஸ்பெஸ்டாஸ்).",
+      "englishMeaning": "asbestos",
+      "sourceEnglish": "asbestos",
+      "category": "Health Hazards",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "석면은 폐에 아주 해로워요.",
+        "romanization": "Seongmyeoneun pyee aju haerowoyo.",
+        "tamilMeaning": "கல்நார் நுரையீரலுக்கு மிகவும் தீங்கானது.",
+        "englishMeaning": "Asbestos is very harmful to the lungs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "health-hazards"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v003",
+      "chapter": 54,
+      "korean": "소음",
+      "romanization": "soeum",
+      "tamilMeaning": "இரைச்சல்; அதிகச் சத்தம்.",
+      "englishMeaning": "noise",
+      "sourceEnglish": "noise",
+      "category": "Health Hazards",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 작업장은 소음이 심해요.",
+        "romanization": "I jageopjangeun soeumi simhaeyo.",
+        "tamilMeaning": "இந்தப் பணியிடத்தில் இரைச்சல் அதிகமாக இருக்கிறது.",
+        "englishMeaning": "This workplace is very noisy.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "health-hazards"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v004",
+      "chapter": 54,
+      "korean": "밀폐공간",
+      "romanization": "milpyegonggan",
+      "tamilMeaning": "காற்றோட்டம் இல்லாத மூடிய இடம்.",
+      "englishMeaning": "confined spaces",
+      "sourceEnglish": "confined spaces",
+      "category": "Health Hazards",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밀폐공간에 혼자 들어가지 마세요.",
+        "romanization": "Milpyegonggane honja deureogaji maseyo.",
+        "tamilMeaning": "மூடிய இடத்திற்குள் தனியாகப் போகாதீர்கள்.",
+        "englishMeaning": "Do not go into a confined space alone.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "health-hazards"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v005",
+      "chapter": 54,
+      "korean": "흡연이나 음식물 섭취를 하지 않다",
+      "romanization": "heubyeonina eumsingmul seopchwireul haji anta",
+      "tamilMeaning": "புகைபிடிக்காமலும் உணவு உட்கொள்ளாமலும் இருத்தல்.",
+      "englishMeaning": "to not smoke or eat",
+      "sourceEnglish": "to not smoke or eat",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장에서는 흡연이나 음식물 섭취를 하지 않아요.",
+        "romanization": "Jageopjangeseoneun heubyeonina eumsingmul seopchwireul haji anayo.",
+        "tamilMeaning": "பணியிடத்தில் நாங்கள் புகைபிடிப்பதோ உணவு உட்கொள்வதோ இல்லை.",
+        "englishMeaning": "We do not smoke or eat in the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v006",
+      "chapter": 54,
+      "korean": "환기 장치를 켜다",
+      "romanization": "hwangi jangchireul kyeoda",
+      "tamilMeaning": "காற்றோட்டச் சாதனத்தை இயக்குதல்.",
+      "englishMeaning": "to turn on the ventilation system",
+      "sourceEnglish": "to turn on the ventilation system",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "냄새가 나서 환기 장치를 켰어요.",
+        "romanization": "Naemsaega naseo hwangi jangchireul kyeosseoyo.",
+        "tamilMeaning": "வாசனை வந்ததால் காற்றோட்டச் சாதனத்தை இயக்கினேன்.",
+        "englishMeaning": "There was a smell, so I turned on the ventilation system.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v007",
+      "chapter": 54,
+      "korean": "작업 후에 샤워하다",
+      "romanization": "jageop hue syawohada",
+      "tamilMeaning": "வேலைக்குப் பிறகு குளித்தல்.",
+      "englishMeaning": "to shower after work",
+      "sourceEnglish": "to shower after work",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "저는 매일 작업 후에 샤워해요.",
+        "romanization": "Jeoneun maeil jageop hue syawohaeyo.",
+        "tamilMeaning": "நான் தினமும் வேலைக்குப் பிறகு குளிக்கிறேன்.",
+        "englishMeaning": "I shower after work every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v008",
+      "chapter": 54,
+      "korean": "개인 보호구를 착용하다",
+      "romanization": "gaein bohogureul chagyonghada",
+      "tamilMeaning": "தனிநபர் பாதுகாப்பு உபகரணங்களை அணிதல்.",
+      "englishMeaning": "to wear personal protective equipment",
+      "sourceEnglish": "to wear personal protective equipment",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모두 개인 보호구를 착용했어요.",
+        "romanization": "Modu gaein bohogureul chagyonghaesseoyo.",
+        "tamilMeaning": "எல்லோரும் தனிநபர் பாதுகாப்பு உபகரணங்களை அணிந்தார்கள்.",
+        "englishMeaning": "Everyone put on personal protective equipment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v009",
+      "chapter": 54,
+      "korean": "출입 금지 장소에 들어가지 않다",
+      "romanization": "churip geumji jangsoe deureogaji anta",
+      "tamilMeaning": "நுழையத் தடை செய்யப்பட்ட இடத்திற்குள் போகாமல் இருத்தல்.",
+      "englishMeaning": "to not enter restricted areas",
+      "sourceEnglish": "to not enter restricted areas",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위험하니까 출입 금지 장소에 들어가지 마세요.",
+        "romanization": "Wiheomhanikka churip geumji jangsoe deureogaji maseyo.",
+        "tamilMeaning": "ஆபத்து என்பதால் நுழையத் தடை செய்யப்பட்ட இடத்திற்குள் போகாதீர்கள்.",
+        "englishMeaning": "It is dangerous, so do not enter restricted areas.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v010",
+      "chapter": 54,
+      "korean": "귀마개를 착용하다",
+      "romanization": "gwimagaereul chagyonghada",
+      "tamilMeaning": "காதடைப்பான் அணிதல்.",
+      "englishMeaning": "to wear earplugs",
+      "sourceEnglish": "to wear earplugs",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계 소리가 커서 귀마개를 착용했어요.",
+        "romanization": "Gigye soriga keoseo gwimagaereul chagyonghaesseoyo.",
+        "tamilMeaning": "இயந்திரச் சத்தம் அதிகமாக இருந்ததால் காதடைப்பான் அணிந்தேன்.",
+        "englishMeaning": "The machine was loud, so I wore earplugs.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v011",
+      "chapter": 54,
+      "korean": "산소 부족 시 작업을 중단하고 대피하다",
+      "romanization": "sanso bujok si jageobeul jungdanhago daepihada",
+      "tamilMeaning": "ஆக்ஸிஜன் குறைவாக இருந்தால் வேலையை நிறுத்திவிட்டுப் பாதுகாப்பான இடத்திற்கு வெளியேறுதல்.",
+      "englishMeaning": "to stop work and evacuate in the case of insufficient oxygen",
+      "sourceEnglish": "to stop work and evacuate in the case of insufficient oxygen",
+      "category": "Safety Rules",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산소 부족 시 바로 작업을 중단하고 대피하세요.",
+        "romanization": "Sanso bujok si baro jageobeul jungdanhago daepihaseyo.",
+        "tamilMeaning": "ஆக்ஸிஜன் குறைவாக இருந்தால் உடனே வேலையை நிறுத்திவிட்டுப் பாதுகாப்பான இடத்திற்கு வெளியேறுங்கள்.",
+        "englishMeaning": "If there is not enough oxygen, stop work and evacuate right away.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "safety-and-health-rules"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v012",
+      "chapter": 54,
+      "korean": "수칙을 지키다",
+      "romanization": "suchigeul jikida",
+      "tamilMeaning": "விதிகளைப் பின்பற்றுதல்.",
+      "englishMeaning": "to follow the rules",
+      "sourceEnglish": "to follow the rules",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "우리는 항상 안전 수칙을 지켜요.",
+        "romanization": "Urineun hangsang anjeon suchigeul jikyeoyo.",
+        "tamilMeaning": "நாங்கள் எப்போதும் பாதுகாப்பு விதிகளைப் பின்பற்றுகிறோம்.",
+        "englishMeaning": "We always follow the safety rules.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v013",
+      "chapter": 54,
+      "korean": "수칙을 어기다",
+      "romanization": "suchigeul eogida",
+      "tamilMeaning": "விதிகளை மீறுதல்.",
+      "englishMeaning": "to break the rules",
+      "sourceEnglish": "to break the rules",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수칙을 어기면 사고가 날 수 있어요.",
+        "romanization": "Suchigeul eogimyeon sagoga nal su isseoyo.",
+        "tamilMeaning": "விதிகளை மீறினால் விபத்து நடக்கலாம்.",
+        "englishMeaning": "If you break the rules, an accident can happen.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 247
+    },
+    {
+      "id": "ch54-v014",
+      "chapter": 54,
+      "korean": "정비, 수리, 교체 작업",
+      "romanization": "jeongbi, suri, gyoche jageop",
+      "tamilMeaning": "பராமரிப்பு, பழுதுபார்ப்பு, மாற்றும் வேலைகள்.",
+      "englishMeaning": "maintenance, repairs, and replacements",
+      "sourceEnglish": "maintenance, repairs, and replacements",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 정비, 수리, 교체 작업을 해요.",
+        "romanization": "Oneureun jeongbi, suri, gyoche jageobeul haeyo.",
+        "tamilMeaning": "இன்று பராமரிப்பு, பழுதுபார்ப்பு, மாற்றும் வேலைகளைச் செய்கிறோம்.",
+        "englishMeaning": "Today we are doing maintenance, repairs, and replacements.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v015",
+      "chapter": 54,
+      "korean": "안전보건교육 실시",
+      "romanization": "anjeonbogeongyoyuk silsi",
+      "tamilMeaning": "பாதுகாப்பு மற்றும் சுகாதாரப் பயிற்சி நடத்துதல்.",
+      "englishMeaning": "giving safety and health training",
+      "sourceEnglish": "implementation of safety and health prevention education",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 안전보건교육을 실시합니다.",
+        "romanization": "Naeil anjeonbogeongyoyugeul silsihamnida.",
+        "tamilMeaning": "நாளை பாதுகாப்பு மற்றும் சுகாதாரப் பயிற்சி நடத்துகிறோம்.",
+        "englishMeaning": "We are giving safety and health training tomorrow.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v016",
+      "chapter": 54,
+      "korean": "점검 수리 중 전원 차단",
+      "romanization": "jeomgeom suri jung jeonwon chadan",
+      "tamilMeaning": "ஆய்வு அல்லது பழுதுபார்ப்பின்போது மின்சாரத்தைத் துண்டித்தல்.",
+      "englishMeaning": "power cut-off during inspection or repair",
+      "sourceEnglish": "power cut-off during inspection or repair",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수리 중이라서 전원을 차단했어요.",
+        "romanization": "Suri jungiraseo jeonwoneul chadanhaesseoyo.",
+        "tamilMeaning": "பழுதுபார்ப்பு நடப்பதால் மின்சாரத்தைத் துண்டித்தேன்.",
+        "englishMeaning": "It is being repaired, so I cut off the power.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v017",
+      "chapter": 54,
+      "korean": "스위치 잠금장치 설치",
+      "romanization": "seuwichi jamgeumjangchi seolchi",
+      "tamilMeaning": "சுவிட்சுக்குப் பூட்டும் சாதனம் பொருத்துதல்.",
+      "englishMeaning": "installation of switch locking device",
+      "sourceEnglish": "installation of switch locking device",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스위치에 잠금장치를 설치했어요.",
+        "romanization": "Seuwichie jamgeumjangchireul seolchihaesseoyo.",
+        "tamilMeaning": "சுவிட்சில் பூட்டும் சாதனத்தைப் பொருத்தினேன்.",
+        "englishMeaning": "I installed a locking device on the switch.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v018",
+      "chapter": 54,
+      "korean": "안전보건표지판 설치 등 작업 수칙 준수",
+      "romanization": "anjeonbogeonpyojipan seolchi deung jageop suchik junsu",
+      "tamilMeaning": "பாதுகாப்பு மற்றும் சுகாதார அடையாளப் பலகை வைத்தல் போன்ற வேலை விதிமுறைகளைக் கடைப்பிடித்தல்.",
+      "englishMeaning": "following work rules, such as putting up safety signs",
+      "sourceEnglish": "adherence to work regulations such as the installation of safety sign",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "모두 작업 수칙을 준수합시다.",
+        "romanization": "Modu jageop suchigeul junsuhapsida.",
+        "tamilMeaning": "எல்லோரும் வேலை விதிமுறைகளைக் கடைப்பிடிப்போம்.",
+        "englishMeaning": "Let's all follow the work rules.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v019",
+      "chapter": 54,
+      "korean": "끼일 수 있는 곳",
+      "romanization": "kkiil su inneun got",
+      "tamilMeaning": "கை அல்லது கால் சிக்கிக்கொள்ளக்கூடிய இடங்கள்.",
+      "englishMeaning": "places where hands or feet could be trapped",
+      "sourceEnglish": "places where hands or feet could be trapped",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "끼일 수 있는 곳에 손을 넣지 마세요.",
+        "romanization": "Kkiil su inneun gose soneul neochi maseyo.",
+        "tamilMeaning": "சிக்கிக்கொள்ளக்கூடிய இடத்தில் கையை விடாதீர்கள்.",
+        "englishMeaning": "Do not put your hand where it could get trapped.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v020",
+      "chapter": 54,
+      "korean": "방호덮개 설치",
+      "romanization": "banghodeopgae seolchi",
+      "tamilMeaning": "பாதுகாப்பு மூடி பொருத்துதல்.",
+      "englishMeaning": "installation of protective covers",
+      "sourceEnglish": "installation of protective covers",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 기계에는 방호덮개가 있어요.",
+        "romanization": "I gigyeeneun banghodeopgaega isseoyo.",
+        "tamilMeaning": "இந்த இயந்திரத்தில் பாதுகாப்பு மூடி இருக்கிறது.",
+        "englishMeaning": "This machine has a protective cover.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v021",
+      "chapter": 54,
+      "korean": "방호장치 해체 금지",
+      "romanization": "banghojangchi haeche geumji",
+      "tamilMeaning": "பாதுகாப்புச் சாதனத்தைக் கழற்றத் தடை.",
+      "englishMeaning": "dismantling of safety devices prohibited",
+      "sourceEnglish": "dismantling of safety devices prohibited",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방호장치를 해체하지 마세요.",
+        "romanization": "Banghojangchireul haechehaji maseyo.",
+        "tamilMeaning": "பாதுகாப்புச் சாதனத்தைக் கழற்றாதீர்கள்.",
+        "englishMeaning": "Do not take the safety device apart.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v022",
+      "chapter": 54,
+      "korean": "동작 중인 기계에 접촉 금지",
+      "romanization": "dongjak jungin gigyee jeopchok geumji",
+      "tamilMeaning": "இயங்கிக்கொண்டிருக்கும் இயந்திரத்தைத் தொடத் தடை.",
+      "englishMeaning": "no touching running machinery",
+      "sourceEnglish": "approaching running machinery prohibited",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동작 중인 기계를 만지지 마세요.",
+        "romanization": "Dongjak jungin gigyereul manjiji maseyo.",
+        "tamilMeaning": "இயங்கிக்கொண்டிருக்கும் இயந்திரத்தைத் தொடாதீர்கள்.",
+        "englishMeaning": "Do not touch a machine that is running.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v023",
+      "chapter": 54,
+      "korean": "떨어질 수 있는 곳",
+      "romanization": "tteoreojil su inneun got",
+      "tamilMeaning": "உயரத்திலிருந்து விழக்கூடிய இடங்கள்.",
+      "englishMeaning": "places one could fall",
+      "sourceEnglish": "places one could fall",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "떨어질 수 있는 곳에서는 조심하세요.",
+        "romanization": "Tteoreojil su inneun goseseoneun josimhaseyo.",
+        "tamilMeaning": "விழக்கூடிய இடங்களில் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful in places where you could fall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v024",
+      "chapter": 54,
+      "korean": "작업 발판, 안전 난간 설치",
+      "romanization": "jageop balpan, anjeon nangan seolchi",
+      "tamilMeaning": "வேலை மேடையும் பாதுகாப்புத் தடுப்புக் கம்பியும் பொருத்துதல்.",
+      "englishMeaning": "installation of work platforms, safety rails",
+      "sourceEnglish": "installation of work platforms, safety rails",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "높은 곳에 작업 발판과 안전 난간을 설치했어요.",
+        "romanization": "Nopeun gose jageop balpangwa anjeon nanganeul seolchihaesseoyo.",
+        "tamilMeaning": "உயரமான இடத்தில் வேலை மேடையையும் பாதுகாப்புத் தடுப்புக் கம்பியையும் பொருத்தினோம்.",
+        "englishMeaning": "We installed a work platform and safety rails in a high place.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v025",
+      "chapter": 54,
+      "korean": "개구부 방호덮개 설치",
+      "romanization": "gaegubu banghodeopgae seolchi",
+      "tamilMeaning": "தரை போன்றவற்றில் உள்ள திறப்புகளுக்குப் பாதுகாப்பு மூடி பொருத்துதல்.",
+      "englishMeaning": "installation of protective covers on openings",
+      "sourceEnglish": "installation of protective covers on openings",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "개구부에 방호덮개를 설치하세요.",
+        "romanization": "Gaegubue banghodeopgaereul seolchihaseyo.",
+        "tamilMeaning": "திறப்பின் மேல் பாதுகாப்பு மூடியைப் பொருத்துங்கள்.",
+        "englishMeaning": "Install a protective cover on the opening.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v026",
+      "chapter": 54,
+      "korean": "안전대 착용",
+      "romanization": "anjeondae chagyong",
+      "tamilMeaning": "பாதுகாப்புப் பட்டை அணிதல்.",
+      "englishMeaning": "wearing a safety harness",
+      "sourceEnglish": "safety harness use",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지붕에서 일할 때는 안전대를 착용해요.",
+        "romanization": "Jibungeseo ilhal ttaeneun anjeondaereul chagyonghaeyo.",
+        "tamilMeaning": "கூரையில் வேலை செய்யும்போது பாதுகாப்புப் பட்டை அணிகிறோம்.",
+        "englishMeaning": "We wear a safety harness when we work on a roof.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v027",
+      "chapter": 54,
+      "korean": "개인 보호구 착용",
+      "romanization": "gaein bohogu chagyong",
+      "tamilMeaning": "தனிநபர் பாதுகாப்பு உபகரணங்கள் அணிதல்.",
+      "englishMeaning": "wearing personal protective equipment",
+      "sourceEnglish": "wearing personal protective equipment",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "개인 보호구 착용을 잊지 마세요.",
+        "romanization": "Gaein bohogu chagyongeul itji maseyo.",
+        "tamilMeaning": "தனிநபர் பாதுகாப்பு உபகரணங்கள் அணிவதை மறக்காதீர்கள்.",
+        "englishMeaning": "Do not forget to wear personal protective equipment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v028",
+      "chapter": 54,
+      "korean": "안전모",
+      "romanization": "anjeonmo",
+      "tamilMeaning": "பாதுகாப்புத் தலைக்கவசம்.",
+      "englishMeaning": "safety helmet",
+      "sourceEnglish": "safety helmet",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전모: 추락, 물체 낙하 등 위험 작업",
+        "romanization": "Anjeonmo: churak, mulche nakha deung wiheom jageop",
+        "tamilMeaning": "பாதுகாப்புத் தலைக்கவசம்: உயரத்திலிருந்து விழுதல், பொருள் மேலே விழுதல் போன்ற ஆபத்து உள்ள வேலைக்கு",
+        "englishMeaning": "safety helmet: for work with risk of fall or falling objects",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v029",
+      "chapter": 54,
+      "korean": "안전대",
+      "romanization": "anjeondae",
+      "tamilMeaning": "பாதுகாப்புப் பட்டை (உயரத்தில் வேலை செய்யும்போது உடலில் கட்டுவது).",
+      "englishMeaning": "safety harness",
+      "sourceEnglish": "safety harness",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전대: 추락할 위험이 있는 작업",
+        "romanization": "Anjeondae: churakhal wiheomi inneun jageop",
+        "tamilMeaning": "பாதுகாப்புப் பட்டை: உயரத்திலிருந்து விழும் ஆபத்து உள்ள வேலைக்கு",
+        "englishMeaning": "safety harness: for work with fall hazards",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v030",
+      "chapter": 54,
+      "korean": "안전화",
+      "romanization": "anjeonhwa",
+      "tamilMeaning": "பாதுகாப்புக் காலணி.",
+      "englishMeaning": "safety shoes",
+      "sourceEnglish": "safety shoes",
+      "category": "Accident Prevention",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전화: 물체의 낙하, 물체에 끼임 등 위험 작업",
+        "romanization": "Anjeonhwa: mulcheui nakha, mulchee kkiim deung wiheom jageop",
+        "tamilMeaning": "பாதுகாப்புக் காலணி: பொருள் மேலே விழுதல், பொருளில் சிக்கிக்கொள்ளுதல் போன்ற ஆபத்து உள்ள வேலைக்கு",
+        "englishMeaning": "safety shoes: for work with risk of falling objects or trapping hazards",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "accident-prevention"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v031",
+      "chapter": 54,
+      "korean": "사고를 막다",
+      "romanization": "sagoreul makda",
+      "tamilMeaning": "விபத்தைத் தடுத்தல்.",
+      "englishMeaning": "to prevent accidents",
+      "sourceEnglish": "to prevent accidents",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "조심하면 사고를 막을 수 있어요.",
+        "romanization": "Josimhamyeon sagoreul mageul su isseoyo.",
+        "tamilMeaning": "கவனமாக இருந்தால் விபத்தைத் தடுக்க முடியும்.",
+        "englishMeaning": "If you are careful, you can prevent accidents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v032",
+      "chapter": 54,
+      "korean": "사고를 줄이다",
+      "romanization": "sagoreul jurida",
+      "tamilMeaning": "விபத்துகளைக் குறைத்தல்.",
+      "englishMeaning": "to reduce accidents",
+      "sourceEnglish": "to reduce accidents",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전 교육으로 사고를 줄였어요.",
+        "romanization": "Anjeon gyoyugeuro sagoreul juryeosseoyo.",
+        "tamilMeaning": "பாதுகாப்புப் பயிற்சியால் விபத்துகளைக் குறைத்தோம்.",
+        "englishMeaning": "We reduced accidents through safety training.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v033",
+      "chapter": 54,
+      "korean": "조작하다",
+      "romanization": "jojakhada",
+      "tamilMeaning": "இயந்திரத்தை இயக்குதல்; கையாளுதல்.",
+      "englishMeaning": "to operate",
+      "sourceEnglish": "to operate",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 기계는 제가 조작할게요.",
+        "romanization": "I gigyeneun jega jojakhalgeyo.",
+        "tamilMeaning": "இந்த இயந்திரத்தை நான் இயக்குகிறேன்.",
+        "englishMeaning": "I will operate this machine.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 250
+    },
+    {
+      "id": "ch54-v034",
+      "chapter": 54,
+      "korean": "반드시",
+      "romanization": "bandeusi",
+      "tamilMeaning": "கட்டாயமாக; கண்டிப்பாக.",
+      "englishMeaning": "absolutely",
+      "sourceEnglish": "absolutely",
+      "category": "Safety Words",
+      "image": "/images/chapter-54/vocabulary/items/ch54-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장에서는 반드시 안전화를 신으세요.",
+        "romanization": "Jageopjangeseoneun bandeusi anjeonhwareul sineuseyo.",
+        "tamilMeaning": "பணியிடத்தில் கண்டிப்பாகப் பாதுகாப்புக் காலணி அணியுங்கள்.",
+        "englishMeaning": "Be sure to wear safety shoes in the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-54",
+        "safety-related-words"
+      ],
+      "sourcePage": 250
+    }
+  ]
+}

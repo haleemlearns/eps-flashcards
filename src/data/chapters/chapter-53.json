@@ -1,0 +1,1043 @@
+{
+  "chapter": 53,
+  "slug": "chapter-53",
+  "title": "산업 안전 및 보건 표지",
+  "englishTitle": "Industrial Safety and Health Signs",
+  "description": "Learn the warning and prohibition signs used at Korean workplaces, say what happened after something you did with -았더니/었더니, describe a state that continues with -아/어 있다, and read about fifteen more prohibition signs.",
+  "heroImage": "/images/chapter-53/hero-industrial-safety-and-health-signs.webp",
+  "categoryDescriptions": {
+    "Warning Signs": "Twelve yellow warning signs from pages 237 and 238, each with the explanation printed under it.",
+    "Prohibition Signs": "Fourteen red prohibition signs from pages 240 and 241. On a sign, -지 마시오 is the formal written form of -지 마세요.",
+    "Safety Words": "Nine useful words printed in the blue strips on pages 238 and 241."
+  },
+  "practicePattern": {
+    "korean": "여기 붙어 있는 경고 표지는 무슨 의미예요?",
+    "romanization": "Yeogi buteo inneun gyeonggo pyojineun museun uimiyeyo?",
+    "tamilMeaning": "இங்கே ஒட்டப்பட்டிருக்கும் எச்சரிக்கை அடையாளத்தின் பொருள் என்ன?",
+    "englishMeaning": "What does the warning sign posted here mean?",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "result-of-my-action-atdeoni",
+      "koreanPattern": "-았더니/었더니",
+      "tamilTitle": "நான் செய்ததும் நடந்தது: ‘…செய்தேன்; அதனால்/அப்போது…’",
+      "beginnerSummaryTamil": "பேசுபவர் தானே செய்த ஒரு செயல் பின்னால் நடந்த நிலைமைக்குப் பின்னணியாகவோ காரணமாகவோ இருந்தது என்று சொல்ல, வினைச்சொல்லுடன் -았더니/었더니 சேர்க்கப்படுகிறது. முதல் பகுதியில் நான் செய்தது வரும்; இரண்டாம் பகுதியில் அதற்குப் பிறகு நான் கண்டது அல்லது நடந்த விளைவு வரும்.",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ",
+          "formula": "ㅏ, ㅗ → -았더니 · 가다 → 갔더니",
+          "explanationTamil": "இறந்தகால வடிவமான 갔- உடன் 더니 சேர்ந்தது என்று நினைவில் கொள்ளலாம்."
+        },
+        {
+          "titleTamil": "மற்ற உயிரெழுத்துகள்",
+          "formula": "ㅓ, ㅜ, ㅣ… → -었더니 · 먹다 → 먹었더니",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ, ㅗ அல்லாமல் வேறு எழுத்து என்றால் -었더니 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைகள்",
+          "formula": "-하다 → -했더니 · 전화하다 → 전화했더니",
+          "explanationTamil": "하다 எப்போதும் 했더니 என்று மாறும்."
+        },
+        {
+          "titleTamil": "யார் செய்தார்?",
+          "formula": "(내가) 휴게실에 갔더니 + 반장님이 계셨어요",
+          "explanationTamil": "முதல் பகுதியின் செயலைப் பொதுவாகப் பேசுபவரே செய்திருப்பார். இரண்டாம் பகுதியில் வேறு ஒருவரோ, அங்கே கண்ட நிலைமையோ வரலாம்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "휴게실에 갔더니 반장님이 계셨어요.",
+          "romanization": "Hyugesire gatdeoni banjangnimi gyesyeosseoyo.",
+          "tamilMeaning": "ஓய்வறைக்குப் போனேன்; அங்கே மேற்பார்வையாளர் இருந்தார்.",
+          "source": "textbook",
+          "sourcePage": 238
+        },
+        {
+          "korean": "동료의 작업을 도와줬더니 밥을 사 줬어요.",
+          "romanization": "Dongnyoui jageobeul dowajwotdeoni babeul sa jwosseoyo.",
+          "tamilMeaning": "சக ஊழியரின் வேலைக்கு உதவினேன்; அதனால் அவர் எனக்குச் சாப்பாடு வாங்கிக் கொடுத்தார்.",
+          "source": "textbook",
+          "sourcePage": 238
+        },
+        {
+          "korean": "감기약을 먹었더니 졸려요.",
+          "romanization": "Gamgiyageul meogeotdeoni jollyeoyo.",
+          "tamilMeaning": "சளி மருந்து சாப்பிட்டதால் தூக்கம் வருகிறது.",
+          "source": "textbook",
+          "sourcePage": 238
+        }
+      ],
+      "tipTamil": "இரண்டாம் பகுதி ஏற்கெனவே நடந்ததையோ இப்போது உணர்வதையோ சொல்ல வேண்டும். ‘செய்யுங்கள்’ என்ற கட்டளையையோ ‘செய்வோம்’ என்ற அழைப்பையோ -았더니/었더니-க்குப் பின் சொல்ல முடியாது.",
+      "sourcePages": [
+        238
+      ]
+    },
+    {
+      "id": "lasting-result-a-eo-itda",
+      "koreanPattern": "-아/어 있다",
+      "tamilTitle": "செயல் முடிந்து அதன் நிலை தொடர்தல்: ‘…ஆகி இருக்கிறது’",
+      "beginnerSummaryTamil": "ஒரு செயல் முடிந்த பிறகும் அதன் விளைவு அப்படியே தொடர்கிறது என்று சொல்ல, செயப்படுபொருள் (을/를) எடுக்காத வினைச்சொல்லுடன் -아/어 있다 சேர்க்கப்படுகிறது. எடுத்துக்காட்டாக, 붙다 (ஒட்டுதல்) → 붙어 있다 (ஒட்டப்பட்டிருக்கிறது).",
+      "rules": [
+        {
+          "titleTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ அல்லது ㅗ",
+          "formula": "ㅏ, ㅗ → -아 있다 · 남다 → 남아 있다",
+          "explanationTamil": "வேருடன் -아 சேர்த்து, இடைவெளி விட்டு 있다 எழுதவும்."
+        },
+        {
+          "titleTamil": "மற்ற உயிரெழுத்துகள்",
+          "formula": "ㅓ, ㅜ, ㅣ… → -어 있다 · 붙다 → 붙어 있다",
+          "explanationTamil": "வேரின் கடைசி உயிரெழுத்து ㅏ, ㅗ அல்லாமல் வேறு எழுத்து என்றால் -어 있다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "-하다 வினைகள்",
+          "formula": "-하다 → -해 있다 · 도착하다 → 도착해 있다",
+          "explanationTamil": "하다 எப்போதும் 해 있다 என்று மாறும்."
+        },
+        {
+          "titleTamil": "பொருளை ஏற்கும் வினைகளுடன் சேராது",
+          "formula": "작업장 문을 열어 있었어요. (X)",
+          "explanationTamil": "열다 (திறத்தல்) பொருளை ஏற்கும் வினை என்பதால் -어 있다 சேராது. 열리다 (திறந்துகொள்ளுதல்) என்ற வினையுடன் ‘문이 열려 있어요’ என்று சொல்ல வேண்டும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "재고가 아직 남아 있어요.",
+          "romanization": "Jaegoga ajik nama isseoyo.",
+          "tamilMeaning": "சரக்கு இருப்பு இன்னும் மீதம் இருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 241
+        },
+        {
+          "korean": "휴게실 문이 열려 있어요.",
+          "romanization": "Hyugesil muni yeollyeo isseoyo.",
+          "tamilMeaning": "ஓய்வறைக் கதவு திறந்திருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 241
+        },
+        {
+          "korean": "작업장에 붙어 있는 금지표지의 의미를 익히세요.",
+          "romanization": "Jageopjange buteo inneun geumjipyojiui uimireul ikhiseyo.",
+          "tamilMeaning": "பணியிடத்தில் ஒட்டப்பட்டிருக்கும் தடை அடையாளங்களின் பொருளைக் கற்றுக்கொள்ளுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 241
+        }
+      ],
+      "tipTamil": "20-ஆம் பாடத்தின் -고 있다 ‘செய்துகொண்டிருக்கிறேன்’ என்று நடந்துகொண்டிருக்கும் செயலைச் சொல்கிறது. -아/어 있다 முடிந்த செயலின் நிலை தொடர்வதைச் சொல்கிறது.",
+      "sourcePages": [
+        241
+      ]
+    }
+  ],
+  "source": {
+    "file": "53.pdf (user-provided source)",
+    "pages": "Printed pages 236–245",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 236–245. The source-book sidecar preserves the opener and objectives, the twelve warning signs on pages 237 and 238 and the fourteen prohibition signs on pages 240 and 241 with their printed explanations, both related-word strips, both unanswered matching exercises, both grammar explanations, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the fifteen prohibition signs on the page 243 culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-24",
+    "reviewedPages": [
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245
+    ],
+    "limitations": [
+      "Tracks 288, 289, 290, 291, and 292 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Both matching exercises, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The seven related words on page 238 and the two on page 241 are printed without a picture, so their flashcards show the printed word instead of a photo.",
+      "‘No thoroughfare’ (통행 금지) and a few other sign titles are kept as Textbook English, with clearer meanings added as learner support.",
+      "The printed explanation under 휴대용 그라인더에 사용하지 마시오 on page 240 says not to work with a portable grinder, while the sign title says not to use the item with one. Both are kept as printed.",
+      "The page 239 English spells 다린두 as ‘Thalindu’. No English name is printed for 칸, so ‘Khan’ is learner support.",
+      "The fifteen prohibition signs on page 243 belong to the Culture & Information page. They appear in the source book and are not added to the flashcards.",
+      "Tamil translations, romanization, grammar explanations, and the flashcard examples of the nine related words are supplementary learner support, not printed textbook content. The Korean and English examples on the 26 sign cards are the explanations printed under the signs."
+    ]
+  },
+  "categories": [
+    "Warning Signs",
+    "Prohibition Signs",
+    "Safety Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch53-v001",
+      "chapter": 53,
+      "korean": "일반 경고표지",
+      "romanization": "ilban gyeonggopyoji",
+      "tamilMeaning": "பொது எச்சரிக்கை அடையாளம்.",
+      "englishMeaning": "general warning sign",
+      "sourceEnglish": "general warning sign",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위험한 곳이니까 조심하세요.",
+        "romanization": "Wiheomhan gosinikka josimhaseyo.",
+        "tamilMeaning": "ஆபத்தான இடம் என்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as this place is dangerous.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v002",
+      "chapter": 53,
+      "korean": "경고: 방사능 물질 또는 이온화 방사선",
+      "romanization": "gyeonggo: bangsaneung muljil ttoneun ionhwa bangsaseon",
+      "tamilMeaning": "எச்சரிக்கை: கதிரியக்கப் பொருட்கள் அல்லது அயனியாக்கும் கதிர்வீச்சு.",
+      "englishMeaning": "warning: radioactive materials or ionizing radiation",
+      "sourceEnglish": "warning: radioactive materials or ionizing radiation",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방사능이 나오는 물질이 있으니까 조심하세요.",
+        "romanization": "Bangsaneungi naoneun muljiri isseunikka josimhaseyo.",
+        "tamilMeaning": "கதிரியக்கம் வெளிவரும் பொருள் இருப்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as there is radioactive material.",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v003",
+      "chapter": 53,
+      "korean": "경고: 바닥면 장애물",
+      "romanization": "gyeonggo: badangmyeon jangaemul",
+      "tamilMeaning": "எச்சரிக்கை: தரையில் தடைப்பொருள்.",
+      "englishMeaning": "warning: obstacle on floor",
+      "sourceEnglish": "warning: obstacle on floor",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥에 장애물이 있으니까 조심하세요.",
+        "romanization": "Badage jangaemuri isseunikka josimhaseyo.",
+        "tamilMeaning": "தரையில் தடைப்பொருட்கள் இருப்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as there are obstacles on the floor.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v004",
+      "chapter": 53,
+      "korean": "경고: 추락",
+      "romanization": "gyeonggo: churak",
+      "tamilMeaning": "எச்சரிக்கை: உயரத்திலிருந்து விழும் ஆபத்து.",
+      "englishMeaning": "warning: fall",
+      "sourceEnglish": "warning: fall",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요.",
+        "romanization": "Tteoreojimyeon heorina meorireul dachil su isseunikka josimhaseyo.",
+        "tamilMeaning": "கீழே விழுந்தால் முதுகிலோ தலையிலோ காயம் ஏற்படலாம்; கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as you may hurt your back or head if you fall.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v005",
+      "chapter": 53,
+      "korean": "경고: 전기",
+      "romanization": "gyeonggo: jeongi",
+      "tamilMeaning": "எச்சரிக்கை: மின்சாரம்.",
+      "englishMeaning": "warning: electricity",
+      "sourceEnglish": "warning: electricity",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "감전될 수 있으니까 조심하세요.",
+        "romanization": "Gamjeondoel su isseunikka josimhaseyo.",
+        "tamilMeaning": "மின்சாரம் தாக்கலாம்; கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as you can get electrocuted.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v006",
+      "chapter": 53,
+      "korean": "경고: 미끄러운 표면",
+      "romanization": "gyeonggo: mikkeureoun pyomyeon",
+      "tamilMeaning": "எச்சரிக்கை: வழுக்கும் மேற்பரப்பு.",
+      "englishMeaning": "warning: slippery surface",
+      "sourceEnglish": "warning: slippery surface",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥이 미끄러우니까 조심하세요.",
+        "romanization": "Badagi mikkeureounikka josimhaseyo.",
+        "tamilMeaning": "தரை வழுக்கும் என்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as the floor is slippery.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v007",
+      "chapter": 53,
+      "korean": "경고: 생물학적 위해",
+      "romanization": "gyeonggo: saengmulhakjeok wihae",
+      "tamilMeaning": "எச்சரிக்கை: உயிரியல் ஆபத்து.",
+      "englishMeaning": "warning: biological hazard",
+      "sourceEnglish": "warning: biological hazard",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요.",
+        "romanization": "Saengmure inneun segyunina baireoseuga yuchuldoel su isseunikka josimhaseyo.",
+        "tamilMeaning": "உயிரினங்களில் உள்ள பாக்டீரியாவோ வைரஸோ வெளியே பரவலாம்; கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as live bacteria or viruses may leak out.",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v008",
+      "chapter": 53,
+      "korean": "경고: 지게차와 산업용 운반기계",
+      "romanization": "gyeonggo: jigechawa saneomnyong unbangigye",
+      "tamilMeaning": "எச்சரிக்கை: ஃபோர்க்லிஃப்ட்டும் பிற தொழிற்சாலை வாகனங்களும்.",
+      "englishMeaning": "warning: forklift trucks and other industrial vehicles",
+      "sourceEnglish": "warning: forklift trucks and other industrial vehicles",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요.",
+        "romanization": "Jigechawa saneomnyong unbangigyega danineun gosinikka josimhaseyo.",
+        "tamilMeaning": "ஃபோர்க்லிஃப்ட்டும் தொழிற்சாலை வாகனங்களும் செல்லும் இடம் என்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as there are forklifts and industrial equipment moving around.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v009",
+      "chapter": 53,
+      "korean": "경고: 독성 물질",
+      "romanization": "gyeonggo: dokseong muljil",
+      "tamilMeaning": "எச்சரிக்கை: நச்சுப் பொருட்கள்.",
+      "englishMeaning": "warning: toxic substances",
+      "sourceEnglish": "warning: toxic substances",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "독성이 있는 물질이니까 조심하세요.",
+        "romanization": "Dokseongi inneun muljirinikka josimhaseyo.",
+        "tamilMeaning": "நச்சுத்தன்மை உள்ள பொருள் என்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as there are toxic substances.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v010",
+      "chapter": 53,
+      "korean": "경고: 뜨거운 표면",
+      "romanization": "gyeonggo: tteugeoun pyomyeon",
+      "tamilMeaning": "எச்சரிக்கை: சூடான மேற்பரப்பு.",
+      "englishMeaning": "warning: hot surface",
+      "sourceEnglish": "warning: hot surface",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "표면이 뜨거우니까 조심하세요.",
+        "romanization": "Pyomyeoni tteugeounikka josimhaseyo.",
+        "tamilMeaning": "மேற்பரப்பு சூடாக இருப்பதால் கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as the surface is hot.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 237
+    },
+    {
+      "id": "ch53-v011",
+      "chapter": 53,
+      "korean": "경고: 인화 물질",
+      "romanization": "gyeonggo: inhwa muljil",
+      "tamilMeaning": "எச்சரிக்கை: எளிதில் தீப்பிடிக்கும் பொருட்கள்.",
+      "englishMeaning": "warning: flammable materials",
+      "sourceEnglish": "warning: flammable materials",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불이 붙을 수 있으니까 조심하세요.",
+        "romanization": "Buri buteul su isseunikka josimhaseyo.",
+        "tamilMeaning": "தீப்பிடிக்கலாம்; கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as this material could catch fire.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v012",
+      "chapter": 53,
+      "korean": "경고: 낙하물",
+      "romanization": "gyeonggo: nakhamul",
+      "tamilMeaning": "எச்சரிக்கை: மேலிருந்து விழும் பொருட்கள்.",
+      "englishMeaning": "warning: falling objects",
+      "sourceEnglish": "warning: falling objects",
+      "category": "Warning Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위에서 물체가 떨어질 수 있으니까 조심하세요.",
+        "romanization": "Wieseo mulchega tteoreojil su isseunikka josimhaseyo.",
+        "tamilMeaning": "மேலிருந்து பொருட்கள் விழலாம்; கவனமாக இருங்கள்.",
+        "englishMeaning": "Be careful as objects may fall from above.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "warning-signs"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v013",
+      "chapter": 53,
+      "korean": "미끄럽다",
+      "romanization": "mikkeureopda",
+      "tamilMeaning": "வழுக்கலாக இருத்தல்.",
+      "englishMeaning": "to be slippery",
+      "sourceEnglish": "to be slippery",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "비가 와서 길이 미끄러워요.",
+        "romanization": "Biga waseo giri mikkeureowoyo.",
+        "tamilMeaning": "மழை பெய்ததால் சாலை வழுக்கலாக இருக்கிறது.",
+        "englishMeaning": "The road is slippery because it rained.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v014",
+      "chapter": 53,
+      "korean": "그냥",
+      "romanization": "geunyang",
+      "tamilMeaning": "வெறும்; சும்மா.",
+      "englishMeaning": "just",
+      "sourceEnglish": "just",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이건 그냥 물이에요.",
+        "romanization": "Igeon geunyang murieyo.",
+        "tamilMeaning": "இது வெறும் தண்ணீர்தான்.",
+        "englishMeaning": "This is just water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v015",
+      "chapter": 53,
+      "korean": "위험하다",
+      "romanization": "wiheomhada",
+      "tamilMeaning": "ஆபத்தாக இருத்தல்.",
+      "englishMeaning": "to be dangerous",
+      "sourceEnglish": "to be dangerous",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "그 기계는 위험해요.",
+        "romanization": "Geu gigyeneun wiheomhaeyo.",
+        "tamilMeaning": "அந்த இயந்திரம் ஆபத்தானது.",
+        "englishMeaning": "That machine is dangerous.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v016",
+      "chapter": 53,
+      "korean": "상황",
+      "romanization": "sanghwang",
+      "tamilMeaning": "சூழ்நிலை.",
+      "englishMeaning": "situation",
+      "sourceEnglish": "situation",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위험한 상황에서는 작업을 멈추세요.",
+        "romanization": "Wiheomhan sanghwangeseoneun jageobeul meomchuseyo.",
+        "tamilMeaning": "ஆபத்தான சூழ்நிலையில் வேலையை நிறுத்துங்கள்.",
+        "englishMeaning": "Stop working in a dangerous situation.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v017",
+      "chapter": 53,
+      "korean": "알리다",
+      "romanization": "allida",
+      "tamilMeaning": "தெரிவித்தல்; அறிவித்தல்.",
+      "englishMeaning": "to notify",
+      "sourceEnglish": "to notify",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "사고가 나면 바로 반장님께 알리세요.",
+        "romanization": "Sagoga namyeon baro banjangnimkke alliseyo.",
+        "tamilMeaning": "விபத்து நடந்தால் உடனே மேற்பார்வையாளருக்குத் தெரிவியுங்கள்.",
+        "englishMeaning": "If there is an accident, notify the foreman right away.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v018",
+      "chapter": 53,
+      "korean": "취급하다",
+      "romanization": "chwigeuphada",
+      "tamilMeaning": "கையாளுதல்.",
+      "englishMeaning": "to handle",
+      "sourceEnglish": "to handle",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유리는 조심해서 취급하세요.",
+        "romanization": "Yurineun josimhaeseo chwigeuphaseyo.",
+        "tamilMeaning": "கண்ணாடியைக் கவனமாகக் கையாளுங்கள்.",
+        "englishMeaning": "Handle glass carefully.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v019",
+      "chapter": 53,
+      "korean": "데다",
+      "romanization": "deda",
+      "tamilMeaning": "சூடு பட்டுக் காயமடைதல்.",
+      "englishMeaning": "to get burned",
+      "sourceEnglish": "to get burned",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜨거운 물에 손을 데었어요.",
+        "romanization": "Tteugeoun mure soneul deeosseoyo.",
+        "tamilMeaning": "சூடான நீர் பட்டுக் கையில் தீக்காயம் ஏற்பட்டது.",
+        "englishMeaning": "I burned my hand with hot water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 238
+    },
+    {
+      "id": "ch53-v020",
+      "chapter": 53,
+      "korean": "일반적인 금지표지",
+      "romanization": "ilbanjeogin geumjipyoji",
+      "tamilMeaning": "பொதுத் தடை அடையாளம்.",
+      "englishMeaning": "general prohibition sign",
+      "sourceEnglish": "General prohibition sign",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "하지 마세요.",
+        "romanization": "Haji maseyo.",
+        "tamilMeaning": "செய்யாதீர்கள்.",
+        "englishMeaning": "Do not carry out action.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v021",
+      "chapter": 53,
+      "korean": "금연(담배를 피우지 마시오)",
+      "romanization": "geumyeon (dambaereul piuji masio)",
+      "tamilMeaning": "புகைபிடிக்கத் தடை.",
+      "englishMeaning": "no smoking",
+      "sourceEnglish": "No smoking",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "담배를 피우지 마세요.",
+        "romanization": "Dambaereul piuji maseyo.",
+        "tamilMeaning": "சிகரெட் புகைக்காதீர்கள்.",
+        "englishMeaning": "Do not smoke.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v022",
+      "chapter": 53,
+      "korean": "착화 금지; 화재, 발화원과 발연 금지",
+      "romanization": "chakhwa geumji; hwajae, balhwawongwa baryeon geumji",
+      "tamilMeaning": "தீ மூட்டத் தடை; தீ, தீயை உண்டாக்கும் பொருட்கள், புகை ஆகியவற்றுக்குத் தடை.",
+      "englishMeaning": "no ignition; fire, ignition sources, and smoke prohibited",
+      "sourceEnglish": "No ignition; fire, ignition sources, and smoke prohibited",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "불을 붙이지 마세요.",
+        "romanization": "Bureul buchiji maseyo.",
+        "tamilMeaning": "தீ மூட்டாதீர்கள்.",
+        "englishMeaning": "Do not light a fire.",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v023",
+      "chapter": 53,
+      "korean": "통행 금지(통행하지 마시오)",
+      "romanization": "tonghaeng geumji (tonghaenghaji masio)",
+      "tamilMeaning": "இந்த வழியாகச் செல்லத் தடை.",
+      "englishMeaning": "no passing through",
+      "sourceEnglish": "No thoroughfare",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지나가지 마세요.",
+        "romanization": "Jinagaji maseyo.",
+        "tamilMeaning": "இந்த வழியாகச் செல்லாதீர்கள்.",
+        "englishMeaning": "Do not pass through.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v024",
+      "chapter": 53,
+      "korean": "장갑을 착용하지 마시오",
+      "romanization": "janggabeul chagyonghaji masio",
+      "tamilMeaning": "கையுறை அணியாதீர்கள்.",
+      "englishMeaning": "do not wear gloves",
+      "sourceEnglish": "Do not wear gloves",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "장갑을 끼지 마세요.",
+        "romanization": "Janggabeul kkiji maseyo.",
+        "tamilMeaning": "கையுறை அணியாதீர்கள்.",
+        "englishMeaning": "Do not wear gloves.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v025",
+      "chapter": 53,
+      "korean": "물로 불을 끄지 마시오",
+      "romanization": "mullo bureul kkeuji masio",
+      "tamilMeaning": "தண்ணீரால் தீயை அணைக்காதீர்கள்.",
+      "englishMeaning": "do not put out fire with water",
+      "sourceEnglish": "Do not extinguish with water",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "물을 사용해서 불을 끄지 마세요.",
+        "romanization": "Mureul sayonghaeseo bureul kkeuji maseyo.",
+        "tamilMeaning": "தண்ணீரைப் பயன்படுத்தித் தீயை அணைக்காதீர்கள்.",
+        "englishMeaning": "Do not use water to put out fire.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v026",
+      "chapter": 53,
+      "korean": "손을 넣지 마시오(손 삽입 금지)",
+      "romanization": "soneul neochi masio (son sabip geumji)",
+      "tamilMeaning": "கையை உள்ளே விடாதீர்கள்.",
+      "englishMeaning": "do not put your hand in",
+      "sourceEnglish": "Do not insert hand",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기계나 물체의 안에 손을 넣지 마세요.",
+        "romanization": "Gigyena mulcheui ane soneul neochi maseyo.",
+        "tamilMeaning": "இயந்திரத்திற்குள்ளோ பொருளுக்குள்ளோ கையை விடாதீர்கள்.",
+        "englishMeaning": "Do not reach your hand inside the machine or object.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v027",
+      "chapter": 53,
+      "korean": "지게차, 산업용 차량 접근 금지",
+      "romanization": "jigecha, saneomnyong charyang jeopgeun geumji",
+      "tamilMeaning": "ஃபோர்க்லிஃப்ட்டும் தொழிற்சாலை வாகனங்களும் வரத் தடை.",
+      "englishMeaning": "forklift trucks and other industrial vehicles not allowed",
+      "sourceEnglish": "Forklift truck and other industrial vehicle access prohibited",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지게차나 산업용 차량을 타고 다니지 마세요.",
+        "romanization": "Jigechana saneomnyong charyangeul tago daniji maseyo.",
+        "tamilMeaning": "ஃபோர்க்லிஃப்ட்டையோ தொழிற்சாலை வாகனத்தையோ ஓட்டிச் செல்லாதீர்கள்.",
+        "englishMeaning": "Do not ride around on forklifts or industrial vehicles.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v028",
+      "chapter": 53,
+      "korean": "스위치의 상태를 바꾸지 마시오",
+      "romanization": "seuwichiui sangtaereul bakkuji masio",
+      "tamilMeaning": "சுவிட்சின் நிலையை மாற்றாதீர்கள்.",
+      "englishMeaning": "do not change the switch position",
+      "sourceEnglish": "Do not move the switch",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "스위치의 현재 상태를 바꾸지 마세요.",
+        "romanization": "Seuwichiui hyeonjae sangtaereul bakkuji maseyo.",
+        "tamilMeaning": "சுவிட்ச் இப்போது இருக்கும் நிலையை மாற்றாதீர்கள்.",
+        "englishMeaning": "Do not change the current state of the switch.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v029",
+      "chapter": 53,
+      "korean": "휴대용 그라인더에 사용하지 마시오",
+      "romanization": "hyudaeyong geuraindeoe sayonghaji masio",
+      "tamilMeaning": "இதைக் கையில் பிடிக்கும் அரைக்கும் மின்கருவியில் பயன்படுத்தாதீர்கள்.",
+      "englishMeaning": "do not use with a hand-held grinder",
+      "sourceEnglish": "Do not use with hand-held grinding machine",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴대용 그라인더를 사용해서 작업하지 마세요.",
+        "romanization": "Hyudaeyong geuraindeoreul sayonghaeseo jageophaji maseyo.",
+        "tamilMeaning": "கையில் பிடிக்கும் அரைக்கும் மின்கருவியைப் பயன்படுத்தி வேலை செய்யாதீர்கள்.",
+        "englishMeaning": "Do not use a portable grinder to work with this product.",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v030",
+      "chapter": 53,
+      "korean": "이 승강기를 승객용으로 사용하지 마시오",
+      "romanization": "i seunggangireul seunggaengnyongeuro sayonghaji masio",
+      "tamilMeaning": "இந்த மின்தூக்கியை ஆட்கள் செல்வதற்குப் பயன்படுத்தாதீர்கள்.",
+      "englishMeaning": "do not use this lift for people",
+      "sourceEnglish": "Do not use this lift for people",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이 승강기에 타지 마세요.",
+        "romanization": "I seunggangie taji maseyo.",
+        "tamilMeaning": "இந்த மின்தூக்கியில் ஏறாதீர்கள்.",
+        "englishMeaning": "Do not get on and ride this lift.",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v031",
+      "chapter": 53,
+      "korean": "야외용 신발 금지",
+      "romanization": "yaoeyong sinbal geumji",
+      "tamilMeaning": "வெளியே அணியும் காலணிகளுக்குத் தடை.",
+      "englishMeaning": "no outdoor shoes",
+      "sourceEnglish": "Outdoor footwear prohibited",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "밖에서 신는 신발을 신지 마세요.",
+        "romanization": "Bakkeseo sinneun sinbareul sinji maseyo.",
+        "tamilMeaning": "வெளியே அணியும் காலணிகளை அணியாதீர்கள்.",
+        "englishMeaning": "Do not wear shoes that you wear outside.",
+        "source": "textbook"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 240
+    },
+    {
+      "id": "ch53-v032",
+      "chapter": 53,
+      "korean": "만지지 마시오",
+      "romanization": "manjiji masio",
+      "tamilMeaning": "தொடாதீர்கள்.",
+      "englishMeaning": "do not touch",
+      "sourceEnglish": "Do not touch",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "만지지 마세요.",
+        "romanization": "Manjiji maseyo.",
+        "tamilMeaning": "தொடாதீர்கள்.",
+        "englishMeaning": "Do not touch.",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 241
+    },
+    {
+      "id": "ch53-v033",
+      "chapter": 53,
+      "korean": "기대지 마시오",
+      "romanization": "gidaeji masio",
+      "tamilMeaning": "சாயாதீர்கள்.",
+      "englishMeaning": "no leaning",
+      "sourceEnglish": "No leaning",
+      "category": "Prohibition Signs",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기대지 마세요.",
+        "romanization": "Gidaeji maseyo.",
+        "tamilMeaning": "சாயாதீர்கள்.",
+        "englishMeaning": "Do not lean",
+        "source": "textbook"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "prohibition-signs"
+      ],
+      "sourcePage": 241
+    },
+    {
+      "id": "ch53-v034",
+      "chapter": 53,
+      "korean": "통로",
+      "romanization": "tongno",
+      "tamilMeaning": "நடைவழி; செல்லும் வழி.",
+      "englishMeaning": "passage",
+      "sourceEnglish": "passage",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통로에 상자를 두지 마세요.",
+        "romanization": "Tongnoe sangjareul duji maseyo.",
+        "tamilMeaning": "நடைவழியில் பெட்டிகளை வைக்காதீர்கள்.",
+        "englishMeaning": "Do not leave boxes in the passage.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 241
+    },
+    {
+      "id": "ch53-v035",
+      "chapter": 53,
+      "korean": "지나가다",
+      "romanization": "jinagada",
+      "tamilMeaning": "கடந்து செல்லுதல்.",
+      "englishMeaning": "to pass through",
+      "sourceEnglish": "to pass through",
+      "category": "Safety Words",
+      "image": "/images/chapter-53/vocabulary/items/ch53-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통로가 좁아서 지나가기 힘들어요.",
+        "romanization": "Tongnoga jobaseo jinagagi himdeureoyo.",
+        "tamilMeaning": "நடைவழி குறுகலாக இருப்பதால் கடந்து செல்வது கடினம்.",
+        "englishMeaning": "The passage is narrow, so it is hard to pass through.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-53",
+        "safety-related-words"
+      ],
+      "sourcePage": 241
+    }
+  ]
+}

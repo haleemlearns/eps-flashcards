@@ -1,0 +1,1240 @@
+{
+  "chapter": 55,
+  "slug": "chapter-55",
+  "title": "산업 안전 및 위생 장비",
+  "englishTitle": "Industrial Safety and Hygiene Equipment",
+  "description": "Learn the names of safety and hygiene equipment, from helmets and masks to insulating, heat-resistant, and sanitary gear, how to say ‘just as you learned’ with -는/(으)ㄴ 대로, how to offer something and make a request with -(으)ㄹ 테니까, and what twenty-four directive signs mean.",
+  "heroImage": "/images/chapter-55/hero-industrial-safety-and-hygiene-equipment.webp",
+  "categoryDescriptions": {
+    "General Gear": "Six terms from page 257 for gear worn in most jobs.",
+    "Special Gear": "Seventeen terms from pages 257 and 260 for particular jobs.",
+    "Insulating Gear": "Four terms from page 260 for electrical work.",
+    "Heat Gear": "Six terms from page 260 for very hot work.",
+    "Hygiene Gear": "Six terms from page 260 for clean work.",
+    "Work Words": "Four useful words from the strips on pages 257 and 260."
+  },
+  "practicePattern": {
+    "korean": "교육받은 대로 안전대를 착용하세요.",
+    "romanization": "Gyoyukbadeun daero anjeondaereul chagyonghaseyo.",
+    "tamilMeaning": "பயிற்சியில் கற்றபடியே பாதுகாப்புப் பட்டையை அணியுங்கள்.",
+    "englishMeaning": "Wear the safety harness just as you were trained.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "same-way-daero",
+      "koreanPattern": "-는/(으)ㄴ 대로",
+      "tamilTitle": "அதேபோலச் செய்தல்: ‘…செய்வதுபோலவே; …செய்தபடியே’",
+      "beginnerSummaryTamil": "ஒரு செயலை அல்லது நிலையை மாற்றாமல் அப்படியே பின்பற்றுவதைச் சொல்ல வினைச்சொல் அல்லது உரிச்சொல்லுடன் -는/(으)ㄴ 대로 சேர்க்கப்படுகிறது. பயிற்சியில் கற்றபடி, மேலாளர் சொன்னபடி வேலை செய்யச் சொல்லும்போது அடிக்கடி வரும்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல், 있다/없다: இப்போது நடப்பது",
+          "formula": "-는 대로 · 말하다 → 말하는 대로, 나와 있다 → 나와 있는 대로",
+          "explanationTamil": "இப்போது நடக்கும் செயலைப் பின்பற்றினால், வேர் எப்படி முடிந்தாலும் -는 대로 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "வினைச்சொல்: முடிந்த செயல்",
+          "formula": "받침 ○ → -은 대로 · 읽다 → 읽은 대로 / 받침 ×, ㄹ → -ㄴ 대로 · 배우다 → 배운 대로",
+          "explanationTamil": "ஏற்கெனவே கற்றது, கேட்டது போன்றவற்றைப் பின்பற்றினால் கடந்தகால வடிவம் வரும். 듣다 என்ற வினை 들은 대로 என்று மாறும்."
+        },
+        {
+          "titleTamil": "உரிச்சொல்லுடனும் பெயர்ச்சொல்லுடனும்",
+          "formula": "좁다 → 좁은 대로, 비싸다 → 비싼 대로 · 명사 + 대로: 설명서대로",
+          "explanationTamil": "உரிச்சொல்லுக்கு -(으)ㄴ 대로. பெயர்ச்சொல்லுக்கு இடைவெளி இல்லாமல் நேராக 대로 சேர்க்கவும்; ‘…இன்படி’ என்று பொருள்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "반장님이 하는 대로 따라 하세요.",
+          "romanization": "Banjangnimi haneun daero ttara haseyo.",
+          "tamilMeaning": "மேற்பார்வையாளர் செய்வதுபோலவே நீங்களும் செய்யுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 258
+        },
+        {
+          "korean": "안전 교육 시간에 배운 대로 보호구를 착용하세요.",
+          "romanization": "Anjeon gyoyuk sigane baeun daero bohogureul chagyonghaseyo.",
+          "tamilMeaning": "பாதுகாப்புப் பயிற்சியில் கற்றபடியே பாதுகாப்பு உபகரணங்களை அணியுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 258
+        },
+        {
+          "korean": "설명서대로 만들었어요.",
+          "romanization": "Seolmyeongseodaero mandeureosseoyo.",
+          "tamilMeaning": "வழிமுறைக் கையேட்டின்படியே செய்தேன்.",
+          "source": "textbook",
+          "sourcePage": 258
+        }
+      ],
+      "tipTamil": "காலத்தைக் கவனியுங்கள்: 하는 대로 என்றால் ‘இப்போது செய்வதுபோலவே’; 한 대로 என்றால் ‘ஏற்கெனவே செய்தபடியே’. பின்னால் 만 சேர்த்தால் (배운 대로만) ‘அப்படி மட்டும் செய்தால் போதும்’ என்ற பொருள் வரும்.",
+      "sourcePages": [
+        258
+      ]
+    },
+    {
+      "id": "intention-and-request-tenikka",
+      "koreanPattern": "-(으)ㄹ 테니까",
+      "tamilTitle": "நான் செய்கிறேன், நீங்கள் இதைச் செய்யுங்கள்: ‘…செய்வேன்; ஆகவே…’",
+      "beginnerSummaryTamil": "‘நான் இதைச் செய்கிறேன்’ என்று சொல்லி, அதனால் மற்றவர் என்ன செய்ய வேண்டும் என்று கேட்க வினைச்சொல்லுடன் -(으)ㄹ 테니까 சேர்க்கப்படுகிறது. முதல் பகுதியைச் செய்பவர் ‘நான்’ (내가, 제가); இரண்டாம் பகுதி மற்றவருக்கான வேண்டுகோள் அல்லது அறிவுறுத்தல்.",
+      "rules": [
+        {
+          "titleTamil": "மெய்யெழுத்தில் முடியும் வேர்",
+          "formula": "받침 ○ → -을 테니까 · 있다 → 있을 테니까",
+          "explanationTamil": "வேர் மெய்யெழுத்தில் முடிந்தால் -을 테니까 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "உயிரெழுத்தில் அல்லது ㄹ-இல் முடியும் வேர்",
+          "formula": "받침 ×, 받침 ㄹ → -ㄹ 테니까 · 정리하다 → 정리할 테니까",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄹ 테니까. ㄹ-இல் முடிந்தால் ㄹ இரண்டு முறை வராது: 만들다 → 만들 테니까."
+        },
+        {
+          "titleTamil": "ஊகமாகவும் சொல்லலாம்",
+          "formula": "비가 오다 → 비가 올 테니까 + -(으)세요",
+          "explanationTamil": "முதல் பகுதி ‘நான்’ அல்லாமல் வேறு ஒருவரை அல்லது ஒன்றைப் பற்றி இருந்தால், அது பேசுபவரின் ஊகம்: ‘மழை பெய்யும்; ஆகவே…’. இந்தப் பொருளில் உரிச்சொல்லுடனும் வரும்."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "내가 작업 도구를 정리할 테니까 마두 씨는 작업장을 청소해 주세요.",
+          "romanization": "Naega jageop dogureul jeongnihal tenikka Madu ssineun jageopjangeul cheongsohae juseyo.",
+          "tamilMeaning": "நான் வேலைக் கருவிகளை ஒழுங்குபடுத்துகிறேன்; மாது, நீங்கள் பணியிடத்தைச் சுத்தம் செய்யுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 261
+        },
+        {
+          "korean": "작업 준비를 하고 있을 테니까 도착하면 연락하세요.",
+          "romanization": "Jageop junbireul hago isseul tenikka dochakhamyeon yeollakhaseyo.",
+          "tamilMeaning": "நான் வேலைக்கான ஏற்பாடுகளைச் செய்துகொண்டிருப்பேன்; வந்து சேர்ந்ததும் தொடர்புகொள்ளுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 261
+        },
+        {
+          "korean": "비가 올 테니까 우산을 가지고 가세요.",
+          "romanization": "Biga ol tenikka usaneul gajigo gaseyo.",
+          "tamilMeaning": "மழை பெய்யும்; ஆகவே குடையை எடுத்துச் செல்லுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 261
+        }
+      ],
+      "tipTamil": "22-ஆம் பாடத்தின் -(으)니까 ஏற்கெனவே தெரிந்த காரணத்தைச் சொல்கிறது. -(으)ㄹ 테니까 ‘நான் செய்வேன்’ என்ற உறுதியை அல்லது ‘அப்படி இருக்கும்’ என்ற ஊகத்தைக் காரணமாகச் சொல்கிறது. பின்னால் பெரும்பாலும் -(으)세요 அல்லது -아/어 주세요 வரும்.",
+      "sourcePages": [
+        261
+      ]
+    }
+  ],
+  "source": {
+    "file": "55.pdf (user-provided source)",
+    "pages": "Printed pages 256–265",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 256–265. The source-book sidecar preserves the opener and objectives, the page 257 safety equipment with its unanswered picture conversations, the page 260 safety and hygiene equipment with its three printed definitions and unanswered picture sentences, both related-word strips, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the useful expression, the twenty-four directive signs on the page 263 culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-24",
+    "reviewedPages": [
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265
+    ],
+    "limitations": [
+      "Tracks 298, 299, 300, 301, and 302 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. Conversation-completion, sentence-completion, and matching exercises, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "The headings 공통 안전 장비, 특화 안전 장비, 절연용 보호구, 방열 보호구, and 위생 보호구 are printed with their own English, so each one has a flashcard that shows pictures from its group. The heading 특화 안전 장비 is printed on both page 257 and page 260 and is added once.",
+      "Related words in the blue strips on pages 257 and 260 are printed without pictures, so their flashcards show the printed words instead of a photo.",
+      "The book spaces some compound words in two ways, such as 안전장갑 and 안전 장갑, or 위생장갑 and 위생 장갑. Each line keeps the spacing printed on its own page. Item 3 of the listening script says 절연화, a shorter word for insulating footwear; the word list on page 260 has 절연 장화.",
+      "The page 263 sign for 귀마개(청각 보호기) is printed in English as earplugs, but its picture shows earmuffs. 안전띠 on the same page is printed as safety harness, the English also used for 안전대 on page 257. The printed English is kept in both places.",
+      "The name 반장님 is printed without an English form, so ‘Foreman’ is learner support.",
+      "The twenty-four directive signs on page 263 belong to the Culture & Information page. They appear in the source book and are not added to the flashcards.",
+      "Tamil translations, romanization, grammar explanations, and most flashcard example sentences are supplementary learner support, not printed textbook content. The Korean and English definitions on the 절연용 보호구, 방열 보호구, and 위생 보호구 cards are printed on page 260."
+    ]
+  },
+  "categories": [
+    "General Gear",
+    "Special Gear",
+    "Insulating Gear",
+    "Heat Gear",
+    "Hygiene Gear",
+    "Work Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch55-v001",
+      "chapter": 55,
+      "korean": "공통 안전 장비",
+      "romanization": "gongtong anjeon jangbi",
+      "tamilMeaning": "எல்லா வேலைகளுக்கும் பொதுவான பாதுகாப்பு உபகரணங்கள்.",
+      "englishMeaning": "general safety equipment",
+      "sourceEnglish": "general safety equipment",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공통 안전 장비를 먼저 착용하세요.",
+        "romanization": "Gongtong anjeon jangbireul meonjeo chagyonghaseyo.",
+        "tamilMeaning": "பொதுவான பாதுகாப்பு உபகரணங்களை முதலில் அணியுங்கள்.",
+        "englishMeaning": "Put on the general safety equipment first.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v002",
+      "chapter": 55,
+      "korean": "안전모",
+      "romanization": "anjeonmo",
+      "tamilMeaning": "பாதுகாப்புத் தலைக்கவசம்.",
+      "englishMeaning": "safety helmet",
+      "sourceEnglish": "safety helmet",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업장에서는 항상 안전모를 쓰세요.",
+        "romanization": "Jageopjangeseoneun hangsang anjeonmoreul sseuseyo.",
+        "tamilMeaning": "பணியிடத்தில் எப்போதும் பாதுகாப்புத் தலைக்கவசம் அணியுங்கள்.",
+        "englishMeaning": "Always wear a safety helmet in the workplace.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v003",
+      "chapter": 55,
+      "korean": "안전장갑",
+      "romanization": "anjeonjanggap",
+      "tamilMeaning": "பாதுகாப்புக் கையுறை.",
+      "englishMeaning": "safety gloves",
+      "sourceEnglish": "safety gloves",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전장갑을 끼고 일해요.",
+        "romanization": "Anjeonjanggabeul kkigo ilhaeyo.",
+        "tamilMeaning": "பாதுகாப்புக் கையுறை அணிந்து வேலை செய்கிறேன்.",
+        "englishMeaning": "I work with safety gloves on.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v004",
+      "chapter": 55,
+      "korean": "작업복",
+      "romanization": "jageopbok",
+      "tamilMeaning": "வேலை உடை.",
+      "englishMeaning": "work clothes",
+      "sourceEnglish": "work clothes",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업복으로 갈아입고 나왔어요.",
+        "romanization": "Jageopbogeuro garaipgo nawasseoyo.",
+        "tamilMeaning": "வேலை உடைக்கு மாறிவிட்டு வந்தேன்.",
+        "englishMeaning": "I changed into my work clothes and came out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v005",
+      "chapter": 55,
+      "korean": "안전화",
+      "romanization": "anjeonhwa",
+      "tamilMeaning": "பாதுகாப்புக் காலணி.",
+      "englishMeaning": "safety shoes",
+      "sourceEnglish": "safety shoes",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "새 안전화가 좀 작아요.",
+        "romanization": "Sae anjeonhwaga jom jagayo.",
+        "tamilMeaning": "புதிய பாதுகாப்புக் காலணி கொஞ்சம் சிறியதாக இருக்கிறது.",
+        "englishMeaning": "My new safety shoes are a bit small.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v006",
+      "chapter": 55,
+      "korean": "안전대",
+      "romanization": "anjeondae",
+      "tamilMeaning": "பாதுகாப்புப் பட்டை (உயரத்தில் வேலை செய்யும்போது உடலில் கட்டுவது).",
+      "englishMeaning": "safety harness",
+      "sourceEnglish": "safety harness",
+      "category": "General Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안전대를 확인하고 올라가세요.",
+        "romanization": "Anjeondaereul hwaginhago ollagaseyo.",
+        "tamilMeaning": "பாதுகாப்புப் பட்டையைச் சரிபார்த்துவிட்டு மேலே ஏறுங்கள்.",
+        "englishMeaning": "Check your safety harness and then go up.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "general-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v007",
+      "chapter": 55,
+      "korean": "특화 안전 장비",
+      "romanization": "teukhwa anjeon jangbi",
+      "tamilMeaning": "குறிப்பிட்ட வேலைகளுக்கான சிறப்புப் பாதுகாப்பு உபகரணங்கள்.",
+      "englishMeaning": "specialized safety equipment",
+      "sourceEnglish": "specialized safety equipment",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업마다 필요한 특화 안전 장비가 달라요.",
+        "romanization": "Jageommada piryohan teukhwa anjeon jangbiga dallayo.",
+        "tamilMeaning": "ஒவ்வொரு வேலைக்கும் தேவையான சிறப்புப் பாதுகாப்பு உபகரணங்கள் வேறுபடும்.",
+        "englishMeaning": "Each job needs different specialized safety equipment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v008",
+      "chapter": 55,
+      "korean": "농약 방제복",
+      "romanization": "nongyak bangjebok",
+      "tamilMeaning": "பூச்சிக்கொல்லி தெளிக்கும்போது அணியும் பாதுகாப்பு உடை.",
+      "englishMeaning": "pesticide protection suit",
+      "sourceEnglish": "pesticide protection suit",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "농약을 뿌릴 때 방제복을 입어요.",
+        "romanization": "Nongyageul ppuril ttae bangjebogeul ibeoyo.",
+        "tamilMeaning": "பூச்சிக்கொல்லி தெளிக்கும்போது பாதுகாப்பு உடை அணிகிறேன்.",
+        "englishMeaning": "I wear a protective suit when I spray pesticide.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v009",
+      "chapter": 55,
+      "korean": "축산 작업복",
+      "romanization": "chuksan jageopbok",
+      "tamilMeaning": "கால்நடை வளர்ப்பு வேலைக்கான உடை.",
+      "englishMeaning": "livestock work clothes",
+      "sourceEnglish": "livestock work clothes",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "축산 작업복을 입고 축사를 청소했어요.",
+        "romanization": "Chuksan jageopbogeul ipgo chuksareul cheongsohaesseoyo.",
+        "tamilMeaning": "கால்நடை வேலைக்கான உடை அணிந்து கொட்டிலைச் சுத்தம் செய்தேன்.",
+        "englishMeaning": "I put on livestock work clothes and cleaned the barn.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v010",
+      "chapter": 55,
+      "korean": "안면 보호구",
+      "romanization": "anmyeon bohogu",
+      "tamilMeaning": "முகத்தைப் பாதுகாக்கும் கவசம்.",
+      "englishMeaning": "face protection equipment",
+      "sourceEnglish": "face protection equipment",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "안면 보호구로 얼굴을 보호해요.",
+        "romanization": "Anmyeon bohoguro eolgureul bohohaeyo.",
+        "tamilMeaning": "முகப் பாதுகாப்புக் கவசத்தால் முகத்தைப் பாதுகாக்கிறேன்.",
+        "englishMeaning": "I protect my face with face protection equipment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v011",
+      "chapter": 55,
+      "korean": "용접면",
+      "romanization": "yongjeommyeon",
+      "tamilMeaning": "வெல்டிங் செய்யும்போது முகத்தைக் காக்கும் கவசம்.",
+      "englishMeaning": "welding face shield",
+      "sourceEnglish": "welding face shield",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "용접할 때 꼭 용접면을 쓰세요.",
+        "romanization": "Yongjeophal ttae kkok yongjeommyeoneul sseuseyo.",
+        "tamilMeaning": "வெல்டிங் செய்யும்போது கண்டிப்பாக வெல்டிங் முகக் கவசம் அணியுங்கள்.",
+        "englishMeaning": "Be sure to wear a welding face shield when you weld.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v012",
+      "chapter": 55,
+      "korean": "보안경",
+      "romanization": "boangyeong",
+      "tamilMeaning": "பாதுகாப்புக் கண்ணாடி.",
+      "englishMeaning": "safety goggles",
+      "sourceEnglish": "safety goggles",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "눈을 보호하려고 보안경을 써요.",
+        "romanization": "Nuneul bohoharyeogo boangyeongeul sseoyo.",
+        "tamilMeaning": "கண்களைப் பாதுகாக்கப் பாதுகாப்புக் கண்ணாடி அணிகிறேன்.",
+        "englishMeaning": "I wear safety goggles to protect my eyes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v013",
+      "chapter": 55,
+      "korean": "방진 마스크",
+      "romanization": "bangjin maseukeu",
+      "tamilMeaning": "தூசியைத் தடுக்கும் முகக்கவசம்.",
+      "englishMeaning": "dust mask",
+      "sourceEnglish": "dust mask",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방진 마스크는 작은 먼지를 막아 줘요.",
+        "romanization": "Bangjin maseukeuneun jageun meonjireul maga jwoyo.",
+        "tamilMeaning": "தூசித் தடுப்பு முகக்கவசம் சிறிய தூசியைத் தடுக்கிறது.",
+        "englishMeaning": "A dust mask blocks fine dust.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v014",
+      "chapter": 55,
+      "korean": "방독 마스크",
+      "romanization": "bangdok maseukeu",
+      "tamilMeaning": "நச்சு வாயுவிலிருந்து காக்கும் முகக்கவசம்.",
+      "englishMeaning": "gas mask",
+      "sourceEnglish": "gas mask",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "유해 가스가 있으면 방독 마스크가 필요해요.",
+        "romanization": "Yuhae gaseuga isseumyeon bangdok maseukeuga piryohaeyo.",
+        "tamilMeaning": "தீங்கான வாயு இருந்தால் நச்சு வாயுத் தடுப்பு முகக்கவசம் தேவை.",
+        "englishMeaning": "If there is harmful gas, you need a gas mask.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v015",
+      "chapter": 55,
+      "korean": "송기 마스크",
+      "romanization": "songgi maseukeu",
+      "tamilMeaning": "சுத்தமான காற்றைக் குழாய் வழியாக வழங்கும் முகக்கவசம்.",
+      "englishMeaning": "air supply mask",
+      "sourceEnglish": "air supply mask",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "산소가 부족한 곳에서는 송기 마스크를 쓰세요.",
+        "romanization": "Sansoga bujokhan goseseoneun songgi maseukeureul sseuseyo.",
+        "tamilMeaning": "ஆக்ஸிஜன் குறைவாக உள்ள இடத்தில் காற்று வழங்கும் முகக்கவசம் அணியுங்கள்.",
+        "englishMeaning": "Wear an air supply mask where there is not enough oxygen.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v016",
+      "chapter": 55,
+      "korean": "귀마개",
+      "romanization": "gwimagae",
+      "tamilMeaning": "காதடைப்பான்.",
+      "englishMeaning": "earplugs",
+      "sourceEnglish": "earplugs",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "귀마개는 작아서 잃어버리기 쉬워요.",
+        "romanization": "Gwimagaeneun jagaseo ireobeorigi swiwoyo.",
+        "tamilMeaning": "காதடைப்பான் சிறியதாக இருப்பதால் எளிதில் தொலைந்துவிடும்.",
+        "englishMeaning": "Earplugs are small, so they are easy to lose.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v017",
+      "chapter": 55,
+      "korean": "귀덮개",
+      "romanization": "gwideopgae",
+      "tamilMeaning": "காது மூடி (இரு காதுகளையும் முழுவதும் மூடுவது).",
+      "englishMeaning": "earmuffs",
+      "sourceEnglish": "earmuffs",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "귀덮개를 쓰면 기계 소리가 작게 들려요.",
+        "romanization": "Gwideopgaereul sseumyeon gigye soriga jakge deullyeoyo.",
+        "tamilMeaning": "காது மூடி அணிந்தால் இயந்திரச் சத்தம் குறைவாகக் கேட்கும்.",
+        "englishMeaning": "With earmuffs on, the machine sounds quieter.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v018",
+      "chapter": 55,
+      "korean": "진행하다",
+      "romanization": "jinhaenghada",
+      "tamilMeaning": "வேலையை நடத்துதல்; தொடர்ந்து செய்தல்.",
+      "englishMeaning": "to proceed",
+      "sourceEnglish": "to proceed",
+      "category": "Work Words",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작업을 계획대로 진행하고 있어요.",
+        "romanization": "Jageobeul gyehoekdaero jinhaenghago isseoyo.",
+        "tamilMeaning": "வேலையைத் திட்டத்தின்படி நடத்திக்கொண்டிருக்கிறோம்.",
+        "englishMeaning": "We are carrying out the work as planned.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "work-related-words"
+      ],
+      "sourcePage": 257
+    },
+    {
+      "id": "ch55-v019",
+      "chapter": 55,
+      "korean": "무릎보호대",
+      "romanization": "mureupbohodae",
+      "tamilMeaning": "முழங்கால் பாதுகாப்புப் பட்டை.",
+      "englishMeaning": "knee pad",
+      "sourceEnglish": "knee pad",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "바닥에서 일할 때 무릎보호대를 해요.",
+        "romanization": "Badageseo ilhal ttae mureupbohodaereul haeyo.",
+        "tamilMeaning": "தரையில் வேலை செய்யும்போது முழங்கால் பாதுகாப்புப் பட்டை அணிகிறேன்.",
+        "englishMeaning": "I wear knee pads when I work on the floor.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v020",
+      "chapter": 55,
+      "korean": "구명조끼",
+      "romanization": "gumyeongjokki",
+      "tamilMeaning": "உயிர்காப்பு அங்கி (லைஃப் ஜாக்கெட்).",
+      "englishMeaning": "life jacket",
+      "sourceEnglish": "life jacket",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "배에서는 구명조끼를 꼭 입으세요.",
+        "romanization": "Baeeseoneun gumyeongjokkireul kkok ibeuseyo.",
+        "tamilMeaning": "படகில் கண்டிப்பாக உயிர்காப்பு அங்கி அணியுங்கள்.",
+        "englishMeaning": "Be sure to wear a life jacket on the boat.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v021",
+      "chapter": 55,
+      "korean": "오븐 장갑",
+      "romanization": "obeun janggap",
+      "tamilMeaning": "சூடான பாத்திரங்களைப் பிடிக்கும் கையுறை.",
+      "englishMeaning": "oven mitts",
+      "sourceEnglish": "oven mitts",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜨거운 냄비는 오븐 장갑을 끼고 잡아요.",
+        "romanization": "Tteugeoun naembineun obeun janggabeul kkigo jabayo.",
+        "tamilMeaning": "சூடான பாத்திரத்தை அதற்கான கையுறை அணிந்து பிடிக்கிறேன்.",
+        "englishMeaning": "I hold hot pots with oven mitts on.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v022",
+      "chapter": 55,
+      "korean": "절단방지 장갑",
+      "romanization": "jeoldanbangji janggap",
+      "tamilMeaning": "கை வெட்டுப்படாமல் தடுக்கும் கையுறை.",
+      "englishMeaning": "cut-resistant gloves",
+      "sourceEnglish": "cut-resistant gloves",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "칼을 쓸 때 절단방지 장갑을 껴요.",
+        "romanization": "Kareul sseul ttae jeoldanbangji janggabeul kkyeoyo.",
+        "tamilMeaning": "கத்தியைப் பயன்படுத்தும்போது வெட்டுத் தடுப்புக் கையுறை அணிகிறேன்.",
+        "englishMeaning": "I wear cut-resistant gloves when I use a knife.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v023",
+      "chapter": 55,
+      "korean": "방수 앞치마",
+      "romanization": "bangsu apchima",
+      "tamilMeaning": "நீர் புகாத ஏப்ரன்.",
+      "englishMeaning": "waterproof apron",
+      "sourceEnglish": "waterproof apron",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설거지할 때 방수 앞치마를 입어요.",
+        "romanization": "Seolgeojihal ttae bangsu apchimareul ibeoyo.",
+        "tamilMeaning": "பாத்திரம் கழுவும்போது நீர் புகாத ஏப்ரன் அணிகிறேன்.",
+        "englishMeaning": "I wear a waterproof apron when I wash dishes.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v024",
+      "chapter": 55,
+      "korean": "LED 램프",
+      "romanization": "elidi raempeu",
+      "tamilMeaning": "LED விளக்கு (படத்தில் தலையில் அணியும் வகை).",
+      "englishMeaning": "LED lamp",
+      "sourceEnglish": "led lamp",
+      "category": "Special Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "어두운 곳에서는 LED 램프를 켜요.",
+        "romanization": "Eoduun goseseoneun elidi raempeureul kyeoyo.",
+        "tamilMeaning": "இருட்டான இடத்தில் LED விளக்கைப் போடுகிறேன்.",
+        "englishMeaning": "I turn on an LED lamp in dark places.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "specialized-safety-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v025",
+      "chapter": 55,
+      "korean": "절연용 보호구",
+      "romanization": "jeoryeonyong bohogu",
+      "tamilMeaning": "மின்சாரம் தாக்காமல் காக்கும் பாதுகாப்பு உபகரணங்கள்.",
+      "englishMeaning": "insulating protective gear",
+      "sourceEnglish": "insulating protective gear",
+      "category": "Insulating Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기가 몸으로 흐르는 것을 막아 주는 장비",
+        "romanization": "Jeongiga momeuro heureuneun geoseul maga juneun jangbi",
+        "tamilMeaning": "மின்சாரம் உடலில் பாய்வதைத் தடுக்கும் உபகரணங்கள்",
+        "englishMeaning": "equipment that prevents electricity from flowing through the body",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "insulating-protective-gear"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v026",
+      "chapter": 55,
+      "korean": "절연 안전모",
+      "romanization": "jeoryeon anjeonmo",
+      "tamilMeaning": "மின்காப்புத் தலைக்கவசம்.",
+      "englishMeaning": "insulating helmet",
+      "sourceEnglish": "insulating helmet",
+      "category": "Insulating Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "전기 공사를 할 때 절연 안전모를 써요.",
+        "romanization": "Jeongi gongsareul hal ttae jeoryeon anjeonmoreul sseoyo.",
+        "tamilMeaning": "மின் வேலை செய்யும்போது மின்காப்புத் தலைக்கவசம் அணிகிறேன்.",
+        "englishMeaning": "I wear an insulating helmet when I do electrical work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "insulating-protective-gear"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v027",
+      "chapter": 55,
+      "korean": "절연 장화",
+      "romanization": "jeoryeon janghwa",
+      "tamilMeaning": "மின்காப்பு பூட்ஸ்.",
+      "englishMeaning": "insulating boots",
+      "sourceEnglish": "insulating boots",
+      "category": "Insulating Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "절연 장화가 젖지 않게 하세요.",
+        "romanization": "Jeoryeon janghwaga jeotji anke haseyo.",
+        "tamilMeaning": "மின்காப்பு பூட்ஸ் நனையாமல் பார்த்துக்கொள்ளுங்கள்.",
+        "englishMeaning": "Keep the insulating boots from getting wet.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "insulating-protective-gear"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v028",
+      "chapter": 55,
+      "korean": "절연 장갑",
+      "romanization": "jeoryeon janggap",
+      "tamilMeaning": "மின்காப்புக் கையுறை.",
+      "englishMeaning": "insulating gloves",
+      "sourceEnglish": "insulating gloves",
+      "category": "Insulating Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "절연 장갑에 구멍이 있는지 확인하세요.",
+        "romanization": "Jeoryeon janggabe gumeongi inneunji hwaginhaseyo.",
+        "tamilMeaning": "மின்காப்புக் கையுறையில் ஓட்டை இருக்கிறதா என்று சரிபாருங்கள்.",
+        "englishMeaning": "Check whether there are holes in the insulating gloves.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "insulating-protective-gear"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v029",
+      "chapter": 55,
+      "korean": "방열 보호구",
+      "romanization": "bangyeol bohogu",
+      "tamilMeaning": "கடும் வெப்பத்திலிருந்து காக்கும் பாதுகாப்பு உபகரணங்கள்.",
+      "englishMeaning": "heat-resistant protective equipment",
+      "sourceEnglish": "heat-resistant protective equipment",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜨거운 열로부터 몸을 보호하는 장비",
+        "romanization": "Tteugeoun yeollobuteo momeul bohohaneun jangbi",
+        "tamilMeaning": "கடும் வெப்பத்திலிருந்து உடலைப் பாதுகாக்கும் உபகரணங்கள்",
+        "englishMeaning": "equipment that protects the body from extreme heat",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v030",
+      "chapter": 55,
+      "korean": "방열두건",
+      "romanization": "bangyeoldugeon",
+      "tamilMeaning": "வெப்பம் தாங்கும் தலையுறை.",
+      "englishMeaning": "heat-resistant hood",
+      "sourceEnglish": "heat-resistant hood",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방열두건은 얼굴과 목을 보호해요.",
+        "romanization": "Bangyeoldugeoneun eolgulgwa mogeul bohohaeyo.",
+        "tamilMeaning": "வெப்பம் தாங்கும் தலையுறை முகத்தையும் கழுத்தையும் பாதுகாக்கிறது.",
+        "englishMeaning": "A heat-resistant hood protects your face and neck.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v031",
+      "chapter": 55,
+      "korean": "방열상의",
+      "romanization": "bangyeolsangui",
+      "tamilMeaning": "வெப்பம் தாங்கும் மேலாடை.",
+      "englishMeaning": "heat-resistant jacket",
+      "sourceEnglish": "heat-resistant jacket",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방열상의는 아주 두꺼워요.",
+        "romanization": "Bangyeolsanguineun aju dukkeowoyo.",
+        "tamilMeaning": "வெப்பம் தாங்கும் மேலாடை மிகவும் தடிமனாக இருக்கிறது.",
+        "englishMeaning": "The heat-resistant jacket is very thick.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v032",
+      "chapter": 55,
+      "korean": "방열장갑",
+      "romanization": "bangyeoljanggap",
+      "tamilMeaning": "வெப்பம் தாங்கும் கையுறை.",
+      "englishMeaning": "heat-resistant gloves",
+      "sourceEnglish": "heat-resistant gloves",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜨거운 것을 만질 때 방열장갑을 껴요.",
+        "romanization": "Tteugeoun geoseul manjil ttae bangyeoljanggabeul kkyeoyo.",
+        "tamilMeaning": "சூடான பொருளைத் தொடும்போது வெப்பம் தாங்கும் கையுறை அணிகிறேன்.",
+        "englishMeaning": "I wear heat-resistant gloves when I touch hot things.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v033",
+      "chapter": 55,
+      "korean": "방열하의",
+      "romanization": "bangyeolhaui",
+      "tamilMeaning": "வெப்பம் தாங்கும் கால்சட்டை.",
+      "englishMeaning": "heat-resistant pants",
+      "sourceEnglish": "heat-resistant pants",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방열하의를 먼저 입고 장화를 신으세요.",
+        "romanization": "Bangyeolhauireul meonjeo ipgo janghwareul sineuseyo.",
+        "tamilMeaning": "முதலில் வெப்பம் தாங்கும் கால்சட்டையை அணிந்துவிட்டு பூட்ஸ் அணியுங்கள்.",
+        "englishMeaning": "Put on the heat-resistant pants first, and then the boots.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v034",
+      "chapter": 55,
+      "korean": "방열장화",
+      "romanization": "bangyeoljanghwa",
+      "tamilMeaning": "வெப்பம் தாங்கும் பூட்ஸ்.",
+      "englishMeaning": "heat-resistant boots",
+      "sourceEnglish": "heat-resistant boots",
+      "category": "Heat Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "방열장화는 뜨거운 바닥에서 발을 보호해요.",
+        "romanization": "Bangyeoljanghwaneun tteugeoun badageseo bareul bohohaeyo.",
+        "tamilMeaning": "வெப்பம் தாங்கும் பூட்ஸ் சூடான தரையில் கால்களைப் பாதுகாக்கிறது.",
+        "englishMeaning": "Heat-resistant boots protect your feet on hot floors.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "heat-resistant-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v035",
+      "chapter": 55,
+      "korean": "위생 보호구",
+      "romanization": "wisaeng bohogu",
+      "tamilMeaning": "சுகாதாரப் பாதுகாப்பு உபகரணங்கள்.",
+      "englishMeaning": "hygiene protective equipment",
+      "sourceEnglish": "hygiene protective equipment",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "나쁜 것이 작업자의 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 착용하는 장비",
+        "romanization": "Nappeun geosi jageopjaui mome dachi anko jageommuri kkaekkeuthage yujidoedorok chagyonghaneun jangbi",
+        "tamilMeaning": "தீங்கானவை பணியாளரின் உடலில் படாமலும், செய்யும் பொருள் சுத்தமாக இருக்கும்படியும் அணியும் உபகரணங்கள்",
+        "englishMeaning": "equipment that prevents contaminants from touching the worker's body and keeps the work materials clean",
+        "source": "textbook"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v036",
+      "chapter": 55,
+      "korean": "위생복",
+      "romanization": "wisaengbok",
+      "tamilMeaning": "சுகாதார உடை.",
+      "englishMeaning": "sanitary clothing",
+      "sourceEnglish": "sanitary clothing",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위생복은 매일 깨끗이 빨아요.",
+        "romanization": "Wisaengbogeun maeil kkaekkeusi pparayo.",
+        "tamilMeaning": "சுகாதார உடையைத் தினமும் சுத்தமாகத் துவைக்கிறேன்.",
+        "englishMeaning": "I wash my sanitary clothing clean every day.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v037",
+      "chapter": 55,
+      "korean": "위생장갑",
+      "romanization": "wisaengjanggap",
+      "tamilMeaning": "சுகாதாரக் கையுறை.",
+      "englishMeaning": "sanitary gloves",
+      "sourceEnglish": "sanitary gloves",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "음식을 만질 때 위생장갑을 껴요.",
+        "romanization": "Eumsigeul manjil ttae wisaengjanggabeul kkyeoyo.",
+        "tamilMeaning": "உணவைத் தொடும்போது சுகாதாரக் கையுறை அணிகிறேன்.",
+        "englishMeaning": "I wear sanitary gloves when I touch food.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v038",
+      "chapter": 55,
+      "korean": "위생장화",
+      "romanization": "wisaengjanghwa",
+      "tamilMeaning": "சுகாதார பூட்ஸ்.",
+      "englishMeaning": "sanitary boots",
+      "sourceEnglish": "sanitary boots",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "위생장화를 신고 식품 공장에 들어가요.",
+        "romanization": "Wisaengjanghwareul singo sikpum gongjange deureogayo.",
+        "tamilMeaning": "சுகாதார பூட்ஸ் அணிந்து உணவுத் தொழிற்சாலைக்குள் செல்கிறேன்.",
+        "englishMeaning": "I go into the food factory wearing sanitary boots.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v039",
+      "chapter": 55,
+      "korean": "위생모",
+      "romanization": "wisaengmo",
+      "tamilMeaning": "சுகாதாரத் தொப்பி.",
+      "englishMeaning": "sanitary hat",
+      "sourceEnglish": "sanitary hat",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "머리카락이 떨어지지 않게 위생모를 써요.",
+        "romanization": "Meorikaragi tteoreojiji anke wisaengmoreul sseoyo.",
+        "tamilMeaning": "தலைமுடி விழாமல் இருக்கச் சுகாதாரத் தொப்பி அணிகிறேன்.",
+        "englishMeaning": "I wear a sanitary hat so that my hair does not fall.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v040",
+      "chapter": 55,
+      "korean": "위생마스크",
+      "romanization": "wisaengmaseukeu",
+      "tamilMeaning": "சுகாதார முகக்கவசம்.",
+      "englishMeaning": "sanitary mask",
+      "sourceEnglish": "sanitary mask",
+      "category": "Hygiene Gear",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v040.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "포장 작업을 할 때 위생마스크를 써요.",
+        "romanization": "Pojang jageobeul hal ttae wisaengmaseukeureul sseoyo.",
+        "tamilMeaning": "பொதியிடும் வேலை செய்யும்போது சுகாதார முகக்கவசம் அணிகிறேன்.",
+        "englishMeaning": "I wear a sanitary mask when I do packing work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "hygiene-protective-equipment"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v041",
+      "chapter": 55,
+      "korean": "열처리 작업",
+      "romanization": "yeolcheori jageop",
+      "tamilMeaning": "வெப்பப் பதப்படுத்தும் வேலை (உலோகம் போன்றவற்றைச் சூடாக்கிப் பதப்படுத்துதல்).",
+      "englishMeaning": "heat treatment",
+      "sourceEnglish": "heat treatment",
+      "category": "Work Words",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v041.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "내일 열처리 작업이 있어요.",
+        "romanization": "Naeil yeolcheori jageobi isseoyo.",
+        "tamilMeaning": "நாளை வெப்பப் பதப்படுத்தும் வேலை இருக்கிறது.",
+        "englishMeaning": "There is heat treatment work tomorrow.",
+        "source": "guided-practice"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "chapter-55",
+        "work-related-words"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v042",
+      "chapter": 55,
+      "korean": "화상을 입다",
+      "romanization": "hwasangeul ipda",
+      "tamilMeaning": "தீக்காயம் அடைதல்; சூடுபட்டுக் காயமடைதல்.",
+      "englishMeaning": "to get burned",
+      "sourceEnglish": "to get burned",
+      "category": "Work Words",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v042.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "뜨거운 물 때문에 화상을 입었어요.",
+        "romanization": "Tteugeoun mul ttaemune hwasangeul ibeosseoyo.",
+        "tamilMeaning": "வெந்நீரால் சூடுபட்டுக் காயமடைந்தேன்.",
+        "englishMeaning": "I got burned by hot water.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-55",
+        "work-related-words"
+      ],
+      "sourcePage": 260
+    },
+    {
+      "id": "ch55-v043",
+      "chapter": 55,
+      "korean": "평소",
+      "romanization": "pyeongso",
+      "tamilMeaning": "வழக்கமான நேரம்; சாதாரண நாட்கள்.",
+      "englishMeaning": "usual",
+      "sourceEnglish": "usual",
+      "category": "Work Words",
+      "image": "/images/chapter-55/vocabulary/items/ch55-v043.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "오늘은 평소보다 일찍 일어났어요.",
+        "romanization": "Oneureun pyeongsoboda iljjik ireonasseoyo.",
+        "tamilMeaning": "இன்று வழக்கத்தைவிடச் சீக்கிரமாக எழுந்தேன்.",
+        "englishMeaning": "I got up earlier than usual today.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-55",
+        "work-related-words"
+      ],
+      "sourcePage": 260
+    }
+  ]
+}

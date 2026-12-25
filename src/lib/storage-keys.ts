@@ -4,6 +4,9 @@ export const STORAGE_KEYS = {
   progress: "eps-topik-in-tamil-progress-v1",
   progressBackupFormat: "eps-topik-in-tamil-progress",
   speechPreferences: "eps-topik-in-tamil-korean-speech-v1",
+  studyLog: "eps-topik-in-tamil-study-log-v1",
+  timerSettings: "eps-topik-in-tamil-timer-settings-v1",
+  timerState: "eps-topik-in-tamil-timer-state-v1",
 } as const;
 
 /** Kept solely to migrate existing browser data and accept older backups. */

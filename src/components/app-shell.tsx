@@ -19,6 +19,7 @@ import {
 import { MotionConfig } from "framer-motion";
 import { useEffect, useState } from "react";
 import { KoreanAudioToolbar } from "@/components/korean-audio-toolbar";
+import { StudyTimerWidget } from "@/components/study-timer-widget";
 import { useLearningProgress } from "@/components/progress-provider";
 import { LEGACY_STORAGE_KEYS, STORAGE_KEYS } from "@/lib/storage-keys";
 import { cn, formatChapter } from "@/lib/utils";
@@ -163,6 +164,7 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
             </Link>;
           })}
         </nav>
+        <StudyTimerWidget />
       </div>
     </MotionConfig>
   );

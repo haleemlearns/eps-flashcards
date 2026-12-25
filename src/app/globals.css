@@ -400,7 +400,7 @@ html.dark .chapter-detail-hero { background: linear-gradient(115deg, #383451, #3
 .chapter-hero-progress-label b { color: var(--ink); font-weight: 700; }
 .chapter-progress-track { height: 6px; overflow: hidden; border-radius: 10px; background: rgba(135, 122, 184, .18); }
 .chapter-progress-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #9384f5, #eca9cf); transition: width .35s ease; }
-.chapter-mode-tabs { display: flex; max-width: 100%; gap: 5px; overflow-x: auto; padding: 5px; width: max-content; border: 1px solid var(--line); border-radius: 15px; background: var(--surface); box-shadow: var(--shadow-raised-small); scrollbar-width: thin; }
+.chapter-mode-tabs { position: sticky; top: 73px; z-index: 15; display: flex; max-width: 100%; gap: 5px; overflow-x: auto; padding: 5px; width: max-content; border: 1px solid var(--line); border-radius: 15px; background: var(--surface); box-shadow: var(--shadow-raised-small); scrollbar-width: thin; }
 .chapter-mode-tabs button { display: inline-flex; flex: none; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px; border: 0; border-radius: 10px; color: var(--muted); background: transparent; font-size: 9px; font-weight: 690; cursor: pointer; transition: .15s ease; white-space: nowrap; }
 .chapter-mode-tabs button:hover { color: var(--primary-strong); }
 .chapter-mode-tabs button.is-active { color: var(--primary-strong); background: var(--primary-wash); box-shadow: var(--shadow-inset); }
@@ -866,7 +866,7 @@ html.dark .pending-chapter-hero { background: linear-gradient(125deg, #463a2e, #
   .chapter-secondary-action { font-size: 8px; }
   .chapter-secondary-action span { min-width: 17px; height: 17px; }
   .chapter-hero-progress { right: 17px; bottom: 13px; left: 17px; }
-  .chapter-mode-tabs { width: 100%; justify-content: flex-start; overflow-x: auto; }
+  .chapter-mode-tabs { top: 59px; width: 100%; justify-content: flex-start; overflow-x: auto; }
   .chapter-mode-tabs button { min-height: 40px; flex: none; justify-content: center; padding: 0 9px; font-size: 8px; white-space: nowrap; }
   .chapter-material-intro { grid-template-columns: 38px minmax(0, 1fr); gap: 9px; padding: 12px; }
   .chapter-material-intro > .clay-badge { grid-column: 2; justify-self: start; }

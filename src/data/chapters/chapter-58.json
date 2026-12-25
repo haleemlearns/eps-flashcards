@@ -1,0 +1,1108 @@
+{
+  "chapter": 58,
+  "slug": "chapter-58",
+  "title": "근로기준법",
+  "englishTitle": "Labor Standards Act",
+  "description": "Learn working-condition words from the standard labor contract and pay stub words, how to say ‘not only … but also …’ with 뿐만 아니라, how to say ‘I hope …’ with -(으)면 좋겠다, and what the standard labor contract covers.",
+  "heroImage": "/images/chapter-58/hero-labor-standards-act.webp",
+  "categoryDescriptions": {
+    "Working Conditions": "Twelve working-condition words pictured on page 287.",
+    "Working Conditions Related Words": "Six related words from the strip on page 287.",
+    "Pay Stub Items": "Fifteen items from the pay stub table on page 290.",
+    "Pay Stub Related Words": "Five related words from the strip on page 290."
+  },
+  "practicePattern": {
+    "korean": "일이 많을 때는 기본 근무시간뿐만 아니라 야간이나 휴일에도 일할 수 있어요.",
+    "romanization": "Iri maneul ttaeneun gibon geunmusiganppunman anira yaganna hyuiledo ilhal su isseoyo.",
+    "tamilMeaning": "வேலை அதிகமாகும்போது அடிப்படை வேலை நேரம் மட்டுமல்லாமல் இரவிலோ விடுமுறை நாளிலோ கூட வேலை செய்யலாம்.",
+    "englishMeaning": "When there is a lot of work, I can work not only during basic working hours but also at night or on holidays.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "ppunman-anira",
+      "koreanPattern": "뿐만 아니라",
+      "tamilTitle": "‘…மட்டுமல்லாமல்…’: ‘뿐만 아니라’",
+      "beginnerSummaryTamil": "ஒரு விஷயத்துடன் மட்டும் நிற்காமல், அதனுடன் வேறு பலவும் உள்ளன என்று சொல்ல, பெயர்ச்சொல்லுடன் 뿐만 아니라 சேர்க்கப்படுகிறது: ‘A뿐만 아니라 B도…’. வினைச்சொல் அல்லது பண்புச்சொல்லுடன் சேர்க்கும்போது -(으)ㄹ 뿐만 아니라 என்று ஆகும்.",
+      "rules": [
+        {
+          "titleTamil": "பெயர்ச்சொல்லுடன் 그대로",
+          "formula": "명사 → 명사뿐만 아니라 · 임금뿐만 아니라 업무 내용도",
+          "explanationTamil": "பெயர்ச்சொல்லுக்குப் பிறகு நேராக 뿐만 아니라 சேர்க்கவும்; இரண்டாவது பகுதிக்கு 도 சேர்த்துச் சொல்லுவது இயல்பு."
+        },
+        {
+          "titleTamil": "வினைச்சொல், பண்புச்சொல்லுடன்: -(으)ㄹ 뿐만 아니라",
+          "formula": "동사/형용사 → -(으)ㄹ 뿐만 아니라 · 시설이 좋을 뿐만 아니라 깨끗해요",
+          "explanationTamil": "வினைச்சொல் அல்லது பண்புச்சொல்லுடன் சேர்க்கும்போது -(으)ㄹ 뿐만 아니라: 받침이 있으면 -을, 없거나 ㄹ이면 -ㄹ."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "표준근로계약서를 쓸 때 임금뿐만 아니라 업무 내용도 잘 확인해야 돼요.",
+          "romanization": "Pyojun geunro gyeyakseoreul sseul ttae imgumppunman anira eopmu naeyongdo jal hwaginhaeya dwaeyo.",
+          "tamilMeaning": "நிலையான தொழிலாளர் ஒப்பந்தத்தை எழுதும்போது ஊதியம் மட்டுமல்லாமல் வேலை விவரத்தையும் நன்றாகப் பார்க்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 288
+        },
+        {
+          "korean": "저는 호텔에서뿐만 아니라 자동차 부품 공장에서도 일한 적이 있어요.",
+          "romanization": "Jeoneun hoteleseoppunman anira jadongcha bupum gongjangeseo do ilhan jeogi isseoyo.",
+          "tamilMeaning": "நான் ஹோட்டலில் மட்டுமல்லாமல் வாகன உதிரிபாகத் தொழிற்சாலையிலும் வேலை செய்த அனுபவம் உள்ளது.",
+          "source": "textbook",
+          "sourcePage": 288
+        },
+        {
+          "korean": "외국인 근로자들은 제조업뿐만 아니라 건설업, 농·축산업 등 다양한 업종에서 일하고 있어요.",
+          "romanization": "Oegugin geunrojadeureun jejoyeopppunman anira geonseoreop, nong·chuksaneop deung dayanghan eopjongeseo ilhago isseoyo.",
+          "tamilMeaning": "வெளிநாட்டுத் தொழிலாளர்கள் உற்பத்தி மட்டுமல்லாமல் கட்டுமானம், விவசாயம்·கால்நடை உட்படப் பல்வேறு தொழில் வகைகளில் வேலை செய்கிறார்கள்.",
+          "source": "textbook",
+          "sourcePage": 288
+        },
+        {
+          "korean": "우리 회사 기숙사는 시설이 좋을 뿐만 아니라 깨끗해요.",
+          "romanization": "Uri hoesa gisuksaneun siseori joeul ppunman anira kkaekkeuthaeyo.",
+          "tamilMeaning": "எங்கள் நிறுவன விடுதி வசதிகள் நன்றாக இருப்பதுமட்டுமல்லாமல் சுத்தமாகவும் உள்ளது.",
+          "source": "textbook",
+          "sourcePage": 288
+        }
+      ],
+      "tipTamil": "‘A뿐만 아니라 B도…’ என்று இணைப்பது இயல்பு. 두 번째 부분은 보통 도가 붙습니다. சாதாரண வாக்கியத்தின் தொடக்கத்திலும் ‘…뿐만 아니라, …’ என்று பயன்படுத்தலாம்.",
+      "sourcePages": [
+        288
+      ]
+    },
+    {
+      "id": "eumyeon-joketda",
+      "koreanPattern": "-(으)면 좋겠다",
+      "tamilTitle": "அப்படி ஆனால் நன்றாக இருக்கும்: ‘-(으)면 좋겠다’",
+      "beginnerSummaryTamil": "ஒரு செயல் நடக்க வேண்டும் என்றோ, ஒரு நிலை ஏற்பட வேண்டும் என்றோ விருப்பத்தைச் சொல்ல, வினைச்சொல் அல்லது பண்புச்சொல்லுடன் -(으)면 좋겠다 சேர்க்கப்படுகிறது. வேர் மெய்யெழுத்தில் முடிந்தால் -으면, இல்லாவிட்டால் அல்லது ㄹ-இல் முடிந்தால் -면 சேர்க்கவும்.",
+      "rules": [
+        {
+          "titleTamil": "받침 ○: -으면 좋겠다 (மெய்யெழுத்தில் முடிந்தால்)",
+          "formula": "받침 ○ → -으면 좋겠다 · 다듬다 → 다듬으면 좋겠다",
+          "explanationTamil": "வேர் மெய்யெழுத்தில் (받침) முடிந்தால் -으면 좋겠다 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "받침 × அல்லது ㄹ: -면 좋겠다 (மெய்யெழுத்து இல்லாவிட்டால் அல்லது ㄹ)",
+          "formula": "받침 ×, 받침 ‘ㄹ’ → -면 좋겠다 · 고치다 → 고치면 좋겠다 · 만들다 → 만들면 좋겠다",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -면 좋겠다; ㄹ-இல் முடிந்தால் ㄹ ஒருமுறை மட்டும்: 만들다 → 만들면 좋겠다."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "이번 주말에는 휴일 근무가 없으면 좋겠어요.",
+          "romanization": "Ibeon jumalineun hyuil geunmuga eopseumyeon jokesseoyo.",
+          "tamilMeaning": "இந்த வார இறுதியில் விடுமுறை நாள் வேலை இல்லாவிட்டால் நன்றாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 291
+        },
+        {
+          "korean": "한국 회사에 취업하면 좋겠어요.",
+          "romanization": "Hanguk hoesae chwieophamyeon jokesseoyo.",
+          "tamilMeaning": "கொரிய நிறுவனத்தில் வேலை கிடைத்தால் நன்றாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 291
+        },
+        {
+          "korean": "가: 다라 씨는 올해 소원이 뭐예요? 나: 저는 돈을 많이 벌면 좋겠어요.",
+          "romanization": "Ga: Dara ssineun olhae sowoni mwoyeyo? Na: Jeoneun doneul mani beolmyeon jokesseoyo.",
+          "tamilMeaning": "அ: தாரா அவர்களே, இந்த ஆண்டு விருப்பம் என்ன? ஆ: நான் பணம் நிறையச் சம்பாதித்தால் நன்றாக இருக்கும்.",
+          "source": "textbook",
+          "sourcePage": 291
+        }
+      ],
+      "tipTamil": "‘-(으)면 좋겠다’는 விருப்பத்தைச் சொல்லும் polite வடிவம்; 일상 உரையாடலில் ‘-(으)면 좋겠어요’ என்று அடிக்கடிப் பயன்படும். ‘இந்த ஆண்டு விருப்பம் என்ன?’ என்ற கேள்விக்குப் பதிலாகவும் இந்த வடிவத்தைப் பயன்படுத்தலாம்.",
+      "sourcePages": [
+        291
+      ]
+    }
+  ],
+  "source": {
+    "file": "58.pdf (user-provided source)",
+    "pages": "Printed pages 286–295",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 286–295. The source-book sidecar preserves the opener and objectives, the twelve working-condition pictures and related-word strip with their unanswered conversation exercise, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the pronunciation rule and examples, the page 290 pay stub table with its related-word strip, the 에 대해서 tip box, and its unanswered matching exercise, the useful expression, the standard labor contract culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295
+    ],
+    "limitations": [
+      "Tracks 313, 314, 315, 316, and 317 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. The conversation completions, sentence and conversation completions, the pay stub matching exercise, the conversation questions, the speaking prompts, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Related words in the blue strips on pages 287 and 290 are printed without pictures, so their flashcards show the printed lines.",
+      "Printed English is kept exactly as printed, including ‘Can read and understand read pay stubs.’ in the objectives on page 286, ‘total deductible’ for 공제액 합계 on the page 290 pay stub, and the Tip box wording on page 290.",
+      "The pay stub table in Reading question 3 on page 294 differs from the page 290 pay stub above it, for example 휴일 근로 수당 179,640 and 지급액 합계 2,606,600. Each table is transcribed as printed on its own page.",
+      "In Reading question 1, the underlined parts differ by option. The sentences are transcribed as printed; the underlining is visible in the source scan.",
+      "The names 칼로, 직원, 닛차난, and 마두 are printed in Korean only. The English forms ‘Carlo’, ‘official’, ‘Nichanan’, and ‘Madhu’ used for the dialogue speakers are learner support, although Madhu and Nichanan also appear in the printed English.",
+      "The Tip box on page 290 introduces 에 대해서; its Korean sentence and printed English are transcribed in the source-book sidecar but it is not added as a separate grammar lesson.",
+      "Tamil translations, romanization, grammar explanations, and all flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Working Conditions",
+    "Working Conditions Related Words",
+    "Pay Stub Items",
+    "Pay Stub Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch58-v001",
+      "chapter": 58,
+      "korean": "근로 조건",
+      "romanization": "geunro jogeon",
+      "tamilMeaning": "வேலை நிலைமைகள்.",
+      "englishMeaning": "working conditions",
+      "sourceEnglish": "working conditions",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "표준근로계약서에서 근로 조건을 확인하세요.",
+        "romanization": "Pyojun geunro gyeyakseoeseo geunro jogeoneul hwaginhaeseyo.",
+        "tamilMeaning": "நிலையான தொழிலாளர் ஒப்பந்தத்தில் வேலை நிலைமைகளைப் பாருங்கள்.",
+        "englishMeaning": "Check the working conditions in the standard labor contract.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v002",
+      "chapter": 58,
+      "korean": "근로 계약 기간",
+      "romanization": "geunro gyeyak gigan",
+      "tamilMeaning": "வேலை ஒப்பந்தக் காலம்.",
+      "englishMeaning": "period of employment",
+      "sourceEnglish": "period of employment",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근로 계약 기간이 3년이에요?",
+        "romanization": "Geunro gyeyak gigani samnyeonieyo?",
+        "tamilMeaning": "வேலை ஒப்பந்தக் காலம் 3 ஆண்டுகளா?",
+        "englishMeaning": "Is the employment period three years?",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v003",
+      "chapter": 58,
+      "korean": "수습 기간",
+      "romanization": "suseup gigan",
+      "tamilMeaning": "பயிற்சிக் காலம் (வேலை பழகும் காலம்).",
+      "englishMeaning": "probationary period",
+      "sourceEnglish": "probationary period",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수습 기간에는 월급의 90%를 받아요.",
+        "romanization": "Suseup giganeun wolgeubui 90%reul badayo.",
+        "tamilMeaning": "பயிற்சிக் காலத்தில் மாதச் சம்பளத்தின் 90% பெறுகிறேன்.",
+        "englishMeaning": "During the probationary period, I receive 90% of my salary.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v004",
+      "chapter": 58,
+      "korean": "근로 시간",
+      "romanization": "geunro sigan",
+      "tamilMeaning": "வேலை நேரம்.",
+      "englishMeaning": "working hours",
+      "sourceEnglish": "working hours",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 근로 시간은 9시부터 6시까지예요.",
+        "romanization": "Je geunro siganeun ahopsi buteo yeoseosi kkajiyeyo.",
+        "tamilMeaning": "என் வேலை நேரம் காலை 9 மணி முதல் மாலை 6 மணி வரை.",
+        "englishMeaning": "My working hours are from 9 to 6.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v005",
+      "chapter": 58,
+      "korean": "휴게 시간",
+      "romanization": "hyuge sigan",
+      "tamilMeaning": "இடைவேளை நேரம்.",
+      "englishMeaning": "recess hours",
+      "sourceEnglish": "recess hours",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴게 시간에 잠깐 쉬어요.",
+        "romanization": "Hyuge sigane jamkkan swieoyo.",
+        "tamilMeaning": "இடைவேளை நேரத்தில் சிறிது ஓய்வெடுக்கிறேன்.",
+        "englishMeaning": "I rest briefly during recess hours.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v006",
+      "chapter": 58,
+      "korean": "임금",
+      "romanization": "imgeum",
+      "tamilMeaning": "ஊதியம்.",
+      "englishMeaning": "payment",
+      "sourceEnglish": "payment",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "임금은 매달 통장으로 들어와요.",
+        "romanization": "Imgeumeun maedal tongjangeuro deureowayo.",
+        "tamilMeaning": "ஊதியம் ஒவ்வொரு மாதமும் வங்கிக் கணக்கில் வருகிறது.",
+        "englishMeaning": "The payment comes into my bank account every month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v007",
+      "chapter": 58,
+      "korean": "임금 지급일",
+      "romanization": "imgeum jigyeoil",
+      "tamilMeaning": "ஊதியம் வழங்கும் நாள்.",
+      "englishMeaning": "payday",
+      "sourceEnglish": "payday",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "임금 지급일에 월급이 들어와요.",
+        "romanization": "Imgeum jigyeoire wolgeubi deureowayo.",
+        "tamilMeaning": "ஊதியம் வழங்கும் நாளில் மாதச் சம்பளம் வருகிறது.",
+        "englishMeaning": "My salary comes in on payday.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v008",
+      "chapter": 58,
+      "korean": "지급 방법",
+      "romanization": "jigeup bangbeop",
+      "tamilMeaning": "வழங்கும் முறை.",
+      "englishMeaning": "payment method",
+      "sourceEnglish": "payment method",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "임금은 통장으로 지급돼요.",
+        "romanization": "Imgeumeun tongjangeuro jigeup dwaeyo.",
+        "tamilMeaning": "ஊதியம் வங்கிக் கணக்கில் வழங்கப்படுகிறது.",
+        "englishMeaning": "The payment is made into my bank account.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v009",
+      "chapter": 58,
+      "korean": "업무 내용",
+      "romanization": "eopmu naeyong",
+      "tamilMeaning": "வேலை விவரம்.",
+      "englishMeaning": "job duties",
+      "sourceEnglish": "job duties",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "업무 내용과 임금 모두 마음에 들어요.",
+        "romanization": "Eopmu naeyonggwa imgeum modu maeume deureoyo.",
+        "tamilMeaning": "வேலை விவரமும் ஊதியமும் இரண்டுமே பிடித்திருக்கிறது.",
+        "englishMeaning": "I like both the job duties and the payment.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v010",
+      "chapter": 58,
+      "korean": "숙식",
+      "romanization": "sungsik",
+      "tamilMeaning": "தங்குமிடம் மற்றும் உணவு.",
+      "englishMeaning": "room and board",
+      "sourceEnglish": "room and board",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 숙식을 제공해요.",
+        "romanization": "Hoesaeseo sungsigeul jegonghaeyo.",
+        "tamilMeaning": "நிறுவனம் தங்குமிடமும் உணவும் வழங்குகிறது.",
+        "englishMeaning": "The company provides room and board.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v011",
+      "chapter": 58,
+      "korean": "제공하다",
+      "romanization": "jegonghada",
+      "tamilMeaning": "வழங்குதல்.",
+      "englishMeaning": "to provide",
+      "sourceEnglish": "to provide",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "회사에서 기숙사를 제공해요.",
+        "romanization": "Hoesaeseo gisuksareul jegonghaeyo.",
+        "tamilMeaning": "நிறுவனம் தங்கும் விடுதியை வழங்குகிறது.",
+        "englishMeaning": "The company provides a dormitory.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v012",
+      "chapter": 58,
+      "korean": "부담하다",
+      "romanization": "budamhada",
+      "tamilMeaning": "செலவை ஏற்றல்.",
+      "englishMeaning": "to bear a responsibility",
+      "sourceEnglish": "to bear a responsibility",
+      "category": "Working Conditions",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "숙박비를 근로자가 부담해요.",
+        "romanization": "Sukbakbireul geunrojaga budamhaeyo.",
+        "tamilMeaning": "தங்குமிடச் செலவைத் தொழிலாளர் ஏற்கிறார்.",
+        "englishMeaning": "The worker bears the accommodation cost.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v013",
+      "chapter": 58,
+      "korean": "월급이 들어오다",
+      "romanization": "wolgeubi deureooda",
+      "tamilMeaning": "மாதச் சம்பளம் வருதல்.",
+      "englishMeaning": "to receive one's monthly salary",
+      "sourceEnglish": "to receive one's monthly salary",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이번 달 월급이 많이 들어왔어요.",
+        "romanization": "Ibeon dal wolgeubi mani deureowasseoyo.",
+        "tamilMeaning": "இந்த மாதம் மாதச் சம்பளம் நிறைய வந்துவிட்டது.",
+        "englishMeaning": "A lot of salary came in this month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v014",
+      "chapter": 58,
+      "korean": "야간",
+      "romanization": "yagan",
+      "tamilMeaning": "இரவு நேரம்.",
+      "englishMeaning": "night-time",
+      "sourceEnglish": "night-time",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "야간에도 일할 수 있어요.",
+        "romanization": "Yaganeo do ilhal su isseoyo.",
+        "tamilMeaning": "இரவு நேரத்திலும் வேலை செய்யலாம்.",
+        "englishMeaning": "I can also work at night.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v015",
+      "chapter": 58,
+      "korean": "휴일",
+      "romanization": "hyuil",
+      "tamilMeaning": "விடுமுறை நாள்.",
+      "englishMeaning": "holiday",
+      "sourceEnglish": "holiday",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴일에도 일하면 수당을 받아요.",
+        "romanization": "Hyuiledo ilhamyeon sudangeul badayo.",
+        "tamilMeaning": "விடுமுறை நாளிலும் வேலை செய்தால் படி கிடைக்கும்.",
+        "englishMeaning": "If I work on a holiday, I receive extra pay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v016",
+      "chapter": 58,
+      "korean": "궁금하다",
+      "romanization": "gunggeumhada",
+      "tamilMeaning": "தெரிந்துகொள்ள ஆவலாக இருத்தல்.",
+      "englishMeaning": "to be curious",
+      "sourceEnglish": "to be curious",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근로 조건에 대해 궁금한 게 있어요.",
+        "romanization": "Geunro jogeone daehae gunggeumhan ge isseoyo.",
+        "tamilMeaning": "வேலை நிலைமைகள் பற்றித் தெரிந்துகொள்ள விரும்புவது உள்ளது.",
+        "englishMeaning": "I have something I'm curious about regarding the working conditions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v017",
+      "chapter": 58,
+      "korean": "기본",
+      "romanization": "gibon",
+      "tamilMeaning": "அடிப்படை.",
+      "englishMeaning": "basic",
+      "sourceEnglish": "basic",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기본 근로 시간은 8시간이에요.",
+        "romanization": "Gibon geunro siganeun yeodeo siganieyo.",
+        "tamilMeaning": "அடிப்படை வேலை நேரம் 8 மணி நேரம்.",
+        "englishMeaning": "Basic working hours are eight hours.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v018",
+      "chapter": 58,
+      "korean": "수당",
+      "romanization": "sudang",
+      "tamilMeaning": "கூடுதல் கொடுப்பனவு (படி).",
+      "englishMeaning": "extra pay",
+      "sourceEnglish": "extra pay",
+      "category": "Working Conditions Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "야간에 일하면 수당을 받아요.",
+        "romanization": "Yagane ilhamyeon sudangeul badayo.",
+        "tamilMeaning": "இரவில் வேலை செய்தால் படி கிடைக்கும்.",
+        "englishMeaning": "If I work at night, I receive extra pay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "working-conditions-related-words"
+      ],
+      "sourcePage": 287
+    },
+    {
+      "id": "ch58-v019",
+      "chapter": 58,
+      "korean": "기본급",
+      "romanization": "gibongeup",
+      "tamilMeaning": "அடிப்படைச் சம்பளம்.",
+      "englishMeaning": "base pay",
+      "sourceEnglish": "base pay",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기본급이 2,060,740원이에요.",
+        "romanization": "Gibongeubi 2,060,740 wonieyo.",
+        "tamilMeaning": "அடிப்படைச் சம்பளம் 2,060,740 வோன்.",
+        "englishMeaning": "The base pay is 2,060,740 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v020",
+      "chapter": 58,
+      "korean": "연장 근로 수당",
+      "romanization": "yeonjang geunro sudang",
+      "tamilMeaning": "மிகை நேரப் படி.",
+      "englishMeaning": "overtime pay",
+      "sourceEnglish": "overtime pay",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "연장 근로 수당이 추가됐어요.",
+        "romanization": "Yeonjang geunro sudangi chugadwaesseoyo.",
+        "tamilMeaning": "மிகை நேரப் படி சேர்க்கப்பட்டது.",
+        "englishMeaning": "Overtime pay was added.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v021",
+      "chapter": 58,
+      "korean": "야간 근로 수당",
+      "romanization": "yagan geunro sudang",
+      "tamilMeaning": "இரவு நேரப் படி.",
+      "englishMeaning": "night work allowance",
+      "sourceEnglish": "night work allowance",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "야간 근로 수당이 266,220원이에요.",
+        "romanization": "Yagan geunro sudangi 266,220 wonieyo.",
+        "tamilMeaning": "இரவு நேரப் படி 266,220 வோன்.",
+        "englishMeaning": "The night work allowance is 266,220 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v022",
+      "chapter": 58,
+      "korean": "휴일 근로 수당",
+      "romanization": "hyuil geunro sudang",
+      "tamilMeaning": "விடுமுறை நாள் படி.",
+      "englishMeaning": "holiday pay",
+      "sourceEnglish": "holiday pay",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "휴일에 일해서 휴일 근로 수당을 받았어요.",
+        "romanization": "Hyuile ilhaeseo hyuil geunro sudangeul badasseoyo.",
+        "tamilMeaning": "விடுமுறை நாளில் வேலை செய்ததால் விடுமுறை நாள் படி கிடைத்தது.",
+        "englishMeaning": "I worked on a holiday and received holiday pay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v023",
+      "chapter": 58,
+      "korean": "식대",
+      "romanization": "sikdae",
+      "tamilMeaning": "உணவுப் படி.",
+      "englishMeaning": "meal expense",
+      "sourceEnglish": "meal expense",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "식대는 따로 나와요.",
+        "romanization": "Sikdae-neun ttaro nawayo.",
+        "tamilMeaning": "உணவுப் படி தனியாக வருகிறது.",
+        "englishMeaning": "The meal expense comes separately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v024",
+      "chapter": 58,
+      "korean": "상여금",
+      "romanization": "sangyeogeum",
+      "tamilMeaning": "போனஸ் (வெகுமதித் தொகை).",
+      "englishMeaning": "bonus",
+      "sourceEnglish": "bonus",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "설날에 상여금을 받았어요.",
+        "romanization": "Seollare sangyeogeumeul badasseoyo.",
+        "tamilMeaning": "சந்திரன் புத்தாண்டில் போனஸ் கிடைத்தது.",
+        "englishMeaning": "I received a bonus at Lunar New Year.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v025",
+      "chapter": 58,
+      "korean": "지급액 합계",
+      "romanization": "jigeupaek hapgye",
+      "tamilMeaning": "வழங்கப்பட்ட மொத்தத் தொகை.",
+      "englishMeaning": "total payment",
+      "sourceEnglish": "total payment",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지급액 합계가 2,961,560원이에요.",
+        "romanization": "Jigeupaek hapgyega 2,961,560 wonieyo.",
+        "tamilMeaning": "வழங்கப்பட்ட மொத்தத் தொகை 2,961,560 வோன்.",
+        "englishMeaning": "The total payment is 2,961,560 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v026",
+      "chapter": 58,
+      "korean": "소득세",
+      "romanization": "sodeukse",
+      "tamilMeaning": "வருமான வரி.",
+      "englishMeaning": "income tax",
+      "sourceEnglish": "income tax",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "소득세가 급여에서 빠져요.",
+        "romanization": "Sodeuksaga geubyeoeseo ppajyeoyo.",
+        "tamilMeaning": "வருமான வரி சம்பளத்தில் பிடிக்கப்படுகிறது.",
+        "englishMeaning": "Income tax is deducted from my salary.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v027",
+      "chapter": 58,
+      "korean": "주민세",
+      "romanization": "juminsae",
+      "tamilMeaning": "குடியிருப்பு வரி.",
+      "englishMeaning": "resident tax",
+      "sourceEnglish": "resident tax",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "주민세가 2,140원이에요.",
+        "romanization": "Juminsaga 2,140 wonieyo.",
+        "tamilMeaning": "குடியிருப்பு வரி 2,140 வோன்.",
+        "englishMeaning": "The resident tax is 2,140 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v028",
+      "chapter": 58,
+      "korean": "국민연금",
+      "romanization": "gungminyeongeum",
+      "tamilMeaning": "தேசிய ஓய்வூதியம்.",
+      "englishMeaning": "national pension",
+      "sourceEnglish": "national pension",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "국민연금이 급여에서 빠져요.",
+        "romanization": "Gungminyeongeumi geubyeoeseo ppajyeoyo.",
+        "tamilMeaning": "தேசிய ஓய்வூதியம் சம்பளத்தில் பிடிக்கப்படுகிறது.",
+        "englishMeaning": "The national pension is deducted from my salary.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v029",
+      "chapter": 58,
+      "korean": "건강보험",
+      "romanization": "geongangboheom",
+      "tamilMeaning": "உடல்நலக் காப்பீடு.",
+      "englishMeaning": "health insurance",
+      "sourceEnglish": "health insurance",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "건강보험을 내야 해요.",
+        "romanization": "Geongangboheomeul naeya haeyo.",
+        "tamilMeaning": "உடல்நலக் காப்பீட்டைச் செலுத்த வேண்டும்.",
+        "englishMeaning": "I have to pay health insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v030",
+      "chapter": 58,
+      "korean": "고용보험",
+      "romanization": "goyongboheom",
+      "tamilMeaning": "வேலைவாய்ப்புக் காப்பீடு.",
+      "englishMeaning": "employment insurance",
+      "sourceEnglish": "employment insurance",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고용보험에 가입했어요.",
+        "romanization": "Goyongboheome gaiphaesseoyo.",
+        "tamilMeaning": "வேலைவாய்ப்புக் காப்பீட்டில் சேர்ந்துவிட்டேன்.",
+        "englishMeaning": "I joined employment insurance.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v031",
+      "chapter": 58,
+      "korean": "연말정산 환급",
+      "romanization": "yeonmaljeongsan hwangeup",
+      "tamilMeaning": "ஆண்டு இறுதி வரி திருப்பம்.",
+      "englishMeaning": "year-end tax refund",
+      "sourceEnglish": "year-end tax refund",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "2월에 연말정산 환급금을 받아요.",
+        "romanization": "Iwore yeonmaljeongsan hwangeumgeum badayo.",
+        "tamilMeaning": "பிப்ரவரியில் ஆண்டு இறுதி வரி திருப்பம் கிடைக்கும்.",
+        "englishMeaning": "I receive the year-end tax refund in February.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v032",
+      "chapter": 58,
+      "korean": "공제액 합계",
+      "romanization": "gongjeaek hapgye",
+      "tamilMeaning": "பிடித்தம் செய்யப்பட்ட மொத்தத் தொகை.",
+      "englishMeaning": "total deductible",
+      "sourceEnglish": "total deductible",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "공제액 합계가 65,240원이에요.",
+        "romanization": "Gongjeaek hapgyega 65,240 wonieyo.",
+        "tamilMeaning": "பிடித்தம் செய்யப்பட்ட மொத்தத் தொகை 65,240 வோன்.",
+        "englishMeaning": "The total deductible is 65,240 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v033",
+      "chapter": 58,
+      "korean": "실수령액",
+      "romanization": "silsuryeongaek",
+      "tamilMeaning": "உண்மையில் பெறும் தொகை (நிகரச் சம்பளம்).",
+      "englishMeaning": "net pay",
+      "sourceEnglish": "net pay",
+      "category": "Pay Stub Items",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "실수령액이 2,896,320원이에요.",
+        "romanization": "Silsuryeongaeki 2,896,320 wonieyo.",
+        "tamilMeaning": "உண்மையில் பெறும் தொகை 2,896,320 வோன்.",
+        "englishMeaning": "The net pay is 2,896,320 won.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-58",
+        "pay-stub-items"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v034",
+      "chapter": 58,
+      "korean": "실제로",
+      "romanization": "sillo",
+      "tamilMeaning": "உண்மையில்.",
+      "englishMeaning": "in reality",
+      "sourceEnglish": "in reality",
+      "category": "Pay Stub Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "실제로 받는 금액이 적어요.",
+        "romanization": "Sillo badneun geumaegi jeogeoyo.",
+        "tamilMeaning": "உண்மையில் பெறும் தொகை குறைவாக உள்ளது.",
+        "englishMeaning": "The amount actually received is small.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-related-words"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v035",
+      "chapter": 58,
+      "korean": "세금",
+      "romanization": "segeum",
+      "tamilMeaning": "வரி.",
+      "englishMeaning": "tax",
+      "sourceEnglish": "tax",
+      "category": "Pay Stub Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "세금은 급여에서 빠져요.",
+        "romanization": "Segeumeun geubyeoeseo ppajyeoyo.",
+        "tamilMeaning": "வரி சம்பளத்தில் பிடிக்கப்படுகிறது.",
+        "englishMeaning": "Tax is deducted from my salary.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-related-words"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v036",
+      "chapter": 58,
+      "korean": "보험",
+      "romanization": "boheom",
+      "tamilMeaning": "காப்பீடு.",
+      "englishMeaning": "insurance",
+      "sourceEnglish": "insurance",
+      "category": "Pay Stub Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "보험료는 매달 빠져요.",
+        "romanization": "Boheomnyoneun maedal ppajyeoyo.",
+        "tamilMeaning": "காப்பீட்டுத் தொகை ஒவ்வொரு மாதமும் பிடிக்கப்படுகிறது.",
+        "englishMeaning": "The insurance fee is deducted every month.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-related-words"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v037",
+      "chapter": 58,
+      "korean": "금액",
+      "romanization": "geumaek",
+      "tamilMeaning": "தொகை.",
+      "englishMeaning": "amount",
+      "sourceEnglish": "amount",
+      "category": "Pay Stub Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "표준근로계약서에서 본 금액과 달랐어요.",
+        "romanization": "Pyojun geunro gyeyakseoeseo bon geumaekgwa dallasseoyo.",
+        "tamilMeaning": "நிலையான தொழிலாளர் ஒப்பந்தத்தில் பார்த்த தொகையிலிருந்து வேறுபட்டது.",
+        "englishMeaning": "It was different from the amount in the standard labor contract.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-related-words"
+      ],
+      "sourcePage": 290
+    },
+    {
+      "id": "ch58-v038",
+      "chapter": 58,
+      "korean": "떨어지다",
+      "romanization": "tteoreojida",
+      "tamilMeaning": "குறைந்துவிடுதல் (தீர்ந்துபோதல்).",
+      "englishMeaning": "to run out (of)",
+      "sourceEnglish": "to run out (of)",
+      "category": "Pay Stub Related Words",
+      "image": "/images/chapter-58/vocabulary/items/ch58-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "생활비가 떨어졌어요.",
+        "romanization": "Saenghwalbiga tteoreojyeosseoyo.",
+        "tamilMeaning": "வாழ்க்கைச் செலவு குறைந்துவிட்டது.",
+        "englishMeaning": "My living expenses ran out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-58",
+        "pay-stub-related-words"
+      ],
+      "sourcePage": 290
+    }
+  ]
+}

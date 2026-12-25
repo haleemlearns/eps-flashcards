@@ -1,0 +1,1128 @@
+{
+  "chapter": 59,
+  "slug": "chapter-59",
+  "title": "출입국관리법",
+  "englishTitle": "Immigration Act",
+  "description": "Learn foreigner registration words and extension-of-stay words, how to say ‘even if …’ with -더라도, how to guess a reason with -는지/(으)ㄴ지, and how foreigner registration works in Korea.",
+  "heroImage": "/images/chapter-59/hero-immigration-act.webp",
+  "categoryDescriptions": {
+    "Foreigner Registration Documents": "Seven documents needed for foreigner registration pictured on page 297.",
+    "Foreigner Registration Procedure": "Six steps of the foreigner registration procedure pictured on page 297.",
+    "Foreigner Registration Related Words": "Six related words from the strip on page 297.",
+    "Extension of Stay": "Ten pictured words about extending a stay on page 300.",
+    "Extension of Stay Related Words": "Ten related words from the strip on page 300."
+  },
+  "practicePattern": {
+    "korean": "입국하고 90일 이내에는 해야 되니까 바쁘더라도 이번 달에 꼭 하세요.",
+    "romanization": "Ipgukhago 90il inaeneun haeya doenikka bappeudeorado ibeon dare kkok haseyo.",
+    "tamilMeaning": "நாட்டுக்குள் நுழைந்து 90 நாட்களுக்குள் செய்ய வேண்டும் என்பதால், பிஸியாக இருந்தாலும் இந்த மாதம் கண்டிப்பாகச் செய்யுங்கள்.",
+    "englishMeaning": "You must do it within 90 days of entering the country, so even if you're busy, be sure to do it this month.",
+    "note": "The Korean sentence is printed in the chapter-opening speech bubble. English, romanization, and Tamil are learner support."
+  },
+  "grammarLessons": [
+    {
+      "id": "deorado",
+      "koreanPattern": "-더라도",
+      "tamilTitle": "எப்படியிருந்தாலும் (…ஆனாலும் …): ‘-더라도’",
+      "beginnerSummaryTamil": "முதல் பகுதியின் நிலைமையை ஏற்றுக்கொண்டாலும், இரண்டாவது பகுதி நடப்பதில் மாற்றம் இல்லை என்று சொல்ல, வினைச்சொல் அல்லது பண்புச்சொல்லுடன் -더라도 சேர்க்கப்படுகிறது. ‘바쁘더라도…’ என்றால் ‘பிஸியாக இருந்தாலும்…’ என்று பொருள்.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல், பண்புச்சொல்லுடன் 그대로: -더라도",
+          "formula": "동사/형용사 어간 → -더라도 · 덥다 → 덥더라도 · 다르다 → 다르더라도",
+          "explanationTamil": "வினைச்சொல் அல்லது பண்புச்சொல்லின் வேருடன் -더라도 சேர்க்கவும். முதல் பகுதியால் எதிர்பார்த்ததைப் பொருட்படுத்தாமல் இரண்டாவது பகுதி நடக்கும் என்று இது காட்டுகிறது."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "작업장이 덥더라도 안전모를 꼭 쓰세요.",
+          "romanization": "Jageopjangi deopdeorado anjeonmoreul kkok sseuseyo.",
+          "tamilMeaning": "பணியிடம் வெப்பமாக இருந்தாலும் பாதுகாப்புத் தலைக்கவசத்தைக் கண்டிப்பாக அணியுங்கள்.",
+          "source": "textbook",
+          "sourcePage": 298
+        },
+        {
+          "korean": "서로 의견이 다르더라도 상대방을 존중해야 해요.",
+          "romanization": "Seoro uigyeoni dareudeorado sangdaebangeul jonjunghaeya haeyo.",
+          "tamilMeaning": "கருத்துகள் வேறுபட்டாலும் எதிராளியை மதிக்க வேண்டும்.",
+          "source": "textbook",
+          "sourcePage": 298
+        },
+        {
+          "korean": "출입국·외국인 사무소에 신청서를 접수하더라도 외국인 등록증을 바로 받을 수 없어요.",
+          "romanization": "Churipguk·oegugin samusoe sincheongseoreul jeopsuhadeorado oegugin deungnokjeungeul baro badeul su eopseoyo.",
+          "tamilMeaning": "குடிவரவு·வெளிநாட்டினர் அலுவலகத்தில் விண்ணப்பத்தைச் சமர்ப்பித்தாலும் வெளிநாட்டினர் பதிவு அட்டையை உடனே பெற முடியாது.",
+          "source": "textbook",
+          "sourcePage": 298
+        }
+      ],
+      "tipTamil": "‘-더라도’는 முதல் பகுதியின் நிலைமையை ஏற்றுக்கொண்டு, இரண்டாவது பகுதி அப்படியே நடக்கும் என்று காட்டுகிறது. ‘바쁘더라도’, ‘어렵더라도’ போல அடிக்கடிப் பயன்படும்; வேருடன் நேராகச் சேர்க்கலாம்.",
+      "sourcePages": [
+        298
+      ]
+    },
+    {
+      "id": "neunji-eunji",
+      "koreanPattern": "-는지/(으)ㄴ지",
+      "tamilTitle": "‘…-ஆ’ என ஊகித்துக் காரணம் சொல்ல: ‘-는지/(으)ㄴ지’",
+      "beginnerSummaryTamil": "முன் பகுதி உறுதியாகத் தெரியாவிட்டாலும், அது பின் பகுதிக்குக் காரணம் அல்லது அடிப்படை என்று ஊகித்துச் சொல்ல, வினைச்சொல் அல்லது பண்புச்சொல்லுடன் -는지/(으)ㄴ지 சேர்க்கப்படுகிறது.",
+      "rules": [
+        {
+          "titleTamil": "வினைச்சொல், 있다/없다: -는지",
+          "formula": "동사, 있다/없다 → -는지 · 걸리다 → 걸리는지",
+          "explanationTamil": "வினைச்சொல் அல்லது 있다/없다 뒤에는 -는지 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "형용사 받침○: -은지 (மெய்யெழுத்தில் முடிந்தால்)",
+          "formula": "형용사 받침 ○ → -은지 · 넓다 → 넓은지",
+          "explanationTamil": "வேர் மெய்யெழுத்தில் (받침) முடியும் பண்புச்சொல்லுடன் -은지 சேர்க்கவும்."
+        },
+        {
+          "titleTamil": "형용사 받침× 또는 받침 ‘ㄹ’: -ㄴ지 (மெய்யெழுத்து இல்லாவிட்டால் அல்லது ㄹ)",
+          "formula": "형용사 받침 ×, 받침 ‘ㄹ’ → -ㄴ지 · 유명하다 → 유명한지 · 힘들다 → 힘든지",
+          "explanationTamil": "வேர் உயிரெழுத்தில் முடிந்தால் -ㄴ지 சேர்க்கவும்; ㄹ-இல் முடிந்தால் ㄹ ஒருமுறை மட்டும்: 힘들다 → 힘든지."
+        }
+      ],
+      "examples": [
+        {
+          "korean": "아궁 씨가 지금 일하는지 전화를 안 받네요.",
+          "romanization": "Agung ssiga jigeum ilhaneunji jeonhwareul an banneyo.",
+          "tamilMeaning": "அகுங் அவர்கள் இப்போது வேலையில் இருக்கலாம், தொலைபேசி எடுக்கவில்லை.",
+          "source": "textbook",
+          "sourcePage": 301
+        },
+        {
+          "korean": "자하라 씨가 기분이 좋은지 표정이 밝아요.",
+          "romanization": "Jahara ssiga gibuni joeunji pyojeongi balkayo.",
+          "tamilMeaning": "ஜஹாரா அவர்களின் மனநிலை நன்றாக இருக்கலாம், முகம் மலர்ந்திருக்கிறது.",
+          "source": "textbook",
+          "sourcePage": 301
+        },
+        {
+          "korean": "가: 아궁 씨가 일을 금방 배우네요. 나: 그렇지요? 동티모르에서도 같은 일을 한 경험이 있는지 잘하네요.",
+          "romanization": "Ga: Agung ssiga ireul geumbang baeuneyo. Na: Geureochijyo? Dongtimoreuseodo gateun ireul han gyeongheomi inneunji jalhaneyo.",
+          "tamilMeaning": "அ: அகுங் அவர்கள் வேலையைச் சீக்கிரம் கற்றுக்கொள்கிறார்கள். ஆ: அப்படித்தானே? கிழக்கு திமோரிலும் இதே வேலை செய்த அனுபவம் இருக்கலாம், நன்றாகச் செய்கிறார்கள்.",
+          "source": "textbook",
+          "sourcePage": 301
+        }
+      ],
+      "tipTamil": "‘-는지/(으)ㄴ지’는 உறுதியாகத் தெரியாத காரணத்தை ஊகித்துச் சொல்லும் வடிவம். வினைச்சொல்லுடன் -는지, 받침 있는 형용사와 -은지, 받침 없는 형용사와 -ㄴ지 என்று பிரித்து நினைவில் வைக்கவும்.",
+      "sourcePages": [
+        301
+      ]
+    }
+  ],
+  "source": {
+    "file": "59.pdf (user-provided source)",
+    "pages": "Printed pages 296–305",
+    "notes": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 296–305. The source-book sidecar preserves the opener and objectives, the seven registration documents, six procedure steps, and six related words on page 297 with their green note boxes and unanswered text completion, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the 사이시옷 pronunciation rule and examples, the ten extension-of-stay pictures and ten related words on page 300 with their unanswered conversation exercise, the useful expression, the foreigner registration culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items.",
+    "verificationStatus": "verified",
+    "reviewedAt": "2026-12-23",
+    "reviewedPages": [
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "limitations": [
+      "Tracks 318, 319, 320, 321, and 322 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+      "The supplied pages contain no answer key. The registration text completion, the page 300 conversation completions, both grammar conversation and sentence completions, the grammar speaking prompts, both conversation speaking prompts, the conversation questions, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+      "Related words in the blue strips on pages 297 and 300 are printed without pictures, so their flashcards show the printed lines.",
+      "Printed English is kept exactly as printed, including ‘Can ask and answer questions the foreigner registration procedure.’ in the objectives on page 296 (without ‘about’), the mismatched English line under 마두’s ‘다른 건 더 필요한 거 없어요?’ in Conversation 2 on page 302, and the swapped English sentence order in 자하라’s following turn.",
+      "The four green note boxes on page 297 — about applying for an extension of stay or change of status with the integrated application form, the drug test at a Ministry of Justice-designated hospital, dormitory confirmation versus lease agreement, and documents the employer must prepare — are transcribed as paragraphs in the source-book sidecar but are not added as separate vocabulary cards.",
+      "In the pronunciation box on page 299 the bracket forms are transcribed exactly as printed, including 아랫니[아랜니 → 아랜니] where both printed forms are identical, and 뱃머리[밴머리 → 뱃머리].",
+      "In Reading question 1, the underlined parts differ by option. The sentences are transcribed as printed; the underlining is visible in the source scan.",
+      "The names 마두, 아궁, 자하라, 유수프, and 디안 are printed in Korean only. The English forms ‘Madhu’, ‘Agung’, ‘Zahra’, ‘Yusuf’, and ‘Dian’ used for the dialogue speakers are learner support, although Madhu, Agung, and Zahra also appear in the printed English lines.",
+      "Tamil translations, romanization, grammar explanations, and all flashcard example sentences are supplementary learner support, not printed textbook content."
+    ]
+  },
+  "categories": [
+    "Foreigner Registration Documents",
+    "Foreigner Registration Procedure",
+    "Foreigner Registration Related Words",
+    "Extension of Stay",
+    "Extension of Stay Related Words"
+  ],
+  "vocabulary": [
+    {
+      "id": "ch59-v001",
+      "chapter": 59,
+      "korean": "통합신청서(신고서)",
+      "romanization": "Tonghap sincheongseo(singoseo)",
+      "tamilMeaning": "ஒருங்கிணைந்த விண்ணப்பப் படிவம் (அறிக்கைப் படிவம்).",
+      "englishMeaning": "integrated application form (report form)",
+      "sourceEnglish": "(integrated) application form",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v001.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "통합신청서를 작성해서 제출하세요.",
+        "romanization": "Tonghap sincheongseoreul jakseonghaeseo jechulhaseyo.",
+        "tamilMeaning": "ஒருங்கிணைந்த விண்ணப்பப் படிவத்தை எழுதிச் சமர்ப்பிக்கவும்.",
+        "englishMeaning": "Fill out the integrated application form and submit it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v002",
+      "chapter": 59,
+      "korean": "마약 검사 확인서",
+      "romanization": "Mayak geomsa hwaginseo",
+      "tamilMeaning": "போதைப்பொருள் பரிசோதனை உறுதிப்படுத்தல் படிவம்.",
+      "englishMeaning": "drug test confirmation form",
+      "sourceEnglish": "drug test confirmation form",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v002.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "법무부에서 지정한 병원에서 마약 검사를 받고 확인서를 제출해야 해요.",
+        "romanization": "Beombueseo jijeonghan byeongwoneunoseo mayak geomsareul batgo hwaginseoreul jechulhaeya haeyo.",
+        "tamilMeaning": "நீதி அமைச்சகம் நியமித்த மருத்துவமனையில் போதைப்பொருள் பரிசோதனை செய்து உறுதிப்படுத்தல் படிவத்தைச் சமர்ப்பிக்க வேண்டும்.",
+        "englishMeaning": "You must take a drug test at a hospital designated by the Ministry of Justice and submit the confirmation form.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v003",
+      "chapter": 59,
+      "korean": "체류지 입증 서류",
+      "romanization": "Cheryuji ipjeung seoryu",
+      "tamilMeaning": "வசிப்பிட நிரூபண ஆவணம்.",
+      "englishMeaning": "proof of residency",
+      "sourceEnglish": "proof of residency",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v003.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "기숙사에 사니까 숙소 제공 확인서를 제출하면 돼요.",
+        "romanization": "Gisuksae sanikka sukso jegong hwaginseoreul jechulhamyeon dwaeyo.",
+        "tamilMeaning": "விடுதியில் வசிப்பதால் தங்குமிட வழங்கல் உறுதிப்படுத்தலைச் சமர்ப்பித்தால் போதும்.",
+        "englishMeaning": "Since I live in a dormitory, I can submit the accommodation confirmation form.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v004",
+      "chapter": 59,
+      "korean": "사업자등록증 사본",
+      "romanization": "Saeopja deungnokjeung sabon",
+      "tamilMeaning": "வணிகப் பதிவுச் சான்று நகல்.",
+      "englishMeaning": "copy of business license",
+      "sourceEnglish": "copy of business license",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v004.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "고용주가 준비한 사업자등록증 사본도 내야 해요.",
+        "romanization": "Goyongjuga junbihan saeopja deungnokjeung sabondo naeya haeyo.",
+        "tamilMeaning": "முதலாளி தயாரித்த வணிகப் பதிவுச் சான்று நகலையும் சமர்ப்பிக்க வேண்டும்.",
+        "englishMeaning": "I also have to submit a copy of the business license prepared by the employer.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v005",
+      "chapter": 59,
+      "korean": "여권",
+      "romanization": "Yeogwon",
+      "tamilMeaning": "கடவுச்சீட்டு (பாஸ்போர்ட்).",
+      "englishMeaning": "passport",
+      "sourceEnglish": "passport",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v005.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여권과 사진도 챙겨 가세요.",
+        "romanization": "Yeogwongwa sajindo chaenggyeo gaseyo.",
+        "tamilMeaning": "கடவுச்சீட்டையும் புகைப்படத்தையும் எடுத்துச் செல்லுங்கள்.",
+        "englishMeaning": "Take your passport and photo with you.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v006",
+      "chapter": 59,
+      "korean": "여권용 사진",
+      "romanization": "Yeogwonyong sajin",
+      "tamilMeaning": "கடவுச்சீட்டுக்கான புகைப்படம்.",
+      "englishMeaning": "passport-sized photo",
+      "sourceEnglish": "passport-sized photo",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v006.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "여권용 사진 1장을 준비하세요.",
+        "romanization": "Yeogwonyong sajin hanjangeul junbihaseyo.",
+        "tamilMeaning": "கடவுச்சீட்டுப் புகைப்படம் ஒன்றைத் தயார் செய்யுங்கள்.",
+        "englishMeaning": "Prepare one passport-sized photo.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v007",
+      "chapter": 59,
+      "korean": "수수료",
+      "romanization": "Susuryo",
+      "tamilMeaning": "செயலாக்கக் கட்டணம்.",
+      "englishMeaning": "processing fees",
+      "sourceEnglish": "processing fees",
+      "category": "Foreigner Registration Documents",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v007.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "수수료를 내고 외국인 등록증을 받았어요.",
+        "romanization": "Susuryoreul naego oegugin deungnokjeungeul badasseoyo.",
+        "tamilMeaning": "கட்டணத்தைச் செலுத்தி வெளிநாட்டினர் பதிவு அட்டையைப் பெற்றேன்.",
+        "englishMeaning": "I paid the processing fee and received the residence card.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-documents"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v008",
+      "chapter": 59,
+      "korean": "서류를 작성하다",
+      "romanization": "Seoryureul jakseonghada",
+      "tamilMeaning": "ஆவணங்களை எழுதுதல்.",
+      "englishMeaning": "to fill out the documents",
+      "sourceEnglish": "to fill out the form",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v008.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "먼저 서류를 작성해야 해요.",
+        "romanization": "Meonjeo seoryureul jakseonghaeya haeyo.",
+        "tamilMeaning": "முதலில் ஆவணங்களை எழுத வேண்டும்.",
+        "englishMeaning": "First, you have to fill out the documents.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v009",
+      "chapter": 59,
+      "korean": "방문 예약을 신청하다",
+      "romanization": "Bangmun yeyageul sincheonghada",
+      "tamilMeaning": "வருகை முன்பதிவை விண்ணப்பித்தல்.",
+      "englishMeaning": "to apply for a visit appointment",
+      "sourceEnglish": "to make an appointment for a visit",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v009.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "출입국 사무소에 가기 전에 방문 예약을 신청하세요.",
+        "romanization": "Churipguk samusoe gagi jeone bangmun yeyageul sincheonghaseyo.",
+        "tamilMeaning": "குடிவரவு அலுவலகத்திற்குச் செல்வதற்கு முன் வருகை முன்பதிவை விண்ணப்பிக்கவும்.",
+        "englishMeaning": "Apply for a visit appointment before going to the immigration office.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v010",
+      "chapter": 59,
+      "korean": "출입국·외국인 사무소에 방문하다",
+      "romanization": "Churipguk·oegugin samusoe bangmunhada",
+      "tamilMeaning": "குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்குச் செல்லுதல்.",
+      "englishMeaning": "to visit the immigration office",
+      "sourceEnglish": "to visit the immigration office",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v010.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서류를 준비한 다음에 출입국·외국인 사무소에 방문했어요.",
+        "romanization": "Seoryureul junbihan daeume churipguk·oegugin samusoe bangmunhaesseoyo.",
+        "tamilMeaning": "ஆவணங்களைத் தயார் செய்த பிறகு குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்குச் சென்றேன்.",
+        "englishMeaning": "After preparing the documents, I visited the immigration office.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v011",
+      "chapter": 59,
+      "korean": "서류를 제출하다",
+      "romanization": "Seoryureul jechulhada",
+      "tamilMeaning": "ஆவணங்களைச் சமர்ப்பித்தல்.",
+      "englishMeaning": "to submit the documents",
+      "sourceEnglish": "to submit the documents",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v011.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "작성한 서류를 제출하면 됩니다.",
+        "romanization": "Jakseonghan seoryureul jechulhamyeon doemnida.",
+        "tamilMeaning": "எழுதிய ஆவணங்களைச் சமர்ப்பித்தால் போதும்.",
+        "englishMeaning": "Just submit the documents you filled out.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v012",
+      "chapter": 59,
+      "korean": "체류허가 신청 확인서를 받다",
+      "romanization": "Cheryuheoga sincheong hwaginseoreul batda",
+      "tamilMeaning": "தங்குதல் அனுமதி விண்ணப்ப உறுதிப்படுத்தலைப் பெறுதல்.",
+      "englishMeaning": "to receive the certificate of application for permit of stay",
+      "sourceEnglish": "to receive the certificate of application for permit of stay",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v012.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "서류를 제출하고 체류허가 신청 확인서를 받았어요.",
+        "romanization": "Seoryureul jechulhago cheryuheoga sincheong hwaginseoreul badasseoyo.",
+        "tamilMeaning": "ஆவணங்களைச் சமர்ப்பித்து தங்குதல் அனுமதி விண்ணப்ப உறுதிப்படுத்தலைப் பெற்றேன்.",
+        "englishMeaning": "I submitted the documents and received the certificate of application for permit of stay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v013",
+      "chapter": 59,
+      "korean": "외국인 등록증을 발급받다/수령하다",
+      "romanization": "Oegugin deungnokjeungeul balgeupbatda/suryeonghada",
+      "tamilMeaning": "வெளிநாட்டினர் பதிவு அட்டையைப் பெறுதல்.",
+      "englishMeaning": "to be issued/receive the residence card",
+      "sourceEnglish": "to be issued/receive the residence card",
+      "category": "Foreigner Registration Procedure",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v013.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "몇 주 후에 외국인 등록증을 발급받을 수 있어요.",
+        "romanization": "Myeot ju hue oegugin deungnokjeungeul balgeupbadeul su isseoyo.",
+        "tamilMeaning": "சில வாரங்களுக்குப் பிறகு வெளிநாட்டினர் பதிவு அட்டையைப் பெறலாம்.",
+        "englishMeaning": "You can receive the residence card after a few weeks.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-procedure"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v014",
+      "chapter": 59,
+      "korean": "반복하다",
+      "romanization": "Banbokhada",
+      "tamilMeaning": "மீண்டும் செய்தல்.",
+      "englishMeaning": "to repeat",
+      "sourceEnglish": "to repeat",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v014.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "처음에는 반복하면 곧 익숙해질 거예요.",
+        "romanization": "Cheoeumeuneun banbokhamyeon got iksukhaejil geoyeyo.",
+        "tamilMeaning": "முதலில் மீண்டும் மீண்டும் செய்தால் விரைவில் பழகிவிடலாம்.",
+        "englishMeaning": "If you repeat it at first, you'll soon get used to it.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v015",
+      "chapter": 59,
+      "korean": "목록",
+      "romanization": "Mokrok",
+      "tamilMeaning": "பட்டியல்.",
+      "englishMeaning": "list",
+      "sourceEnglish": "list",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v015.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "필요한 서류 목록을 문자 메시지로 보내 줄게요.",
+        "romanization": "Piryo han seoryu mokrogeul munja mesijiro bonae julgeyo.",
+        "tamilMeaning": "தேவையான ஆவணப் பட்டியலை குறுஞ்செய்தியாக அனுப்பித் தருவேன்.",
+        "englishMeaning": "I'll send you the list of required documents by text message.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v016",
+      "chapter": 59,
+      "korean": "비회원",
+      "romanization": "Bihowon",
+      "tamilMeaning": "உறுப்பினர் அல்லாதவர்.",
+      "englishMeaning": "non-member",
+      "sourceEnglish": "non-member",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v016.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아이디가 없어도 비회원으로 신청할 수 있어요.",
+        "romanization": "Aidiga eopsedo bihowoneuro sincheonghal su isseoyo.",
+        "tamilMeaning": "ஐடி இல்லாவிட்டாலும் உறுப்பினர் அல்லாதவராக விண்ணப்பிக்கலாம்.",
+        "englishMeaning": "Even without an ID, you can apply as a non-member.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v017",
+      "chapter": 59,
+      "korean": "이내",
+      "romanization": "Inae",
+      "tamilMeaning": "உள்ளே (காலக்கெடுவிற்குள்).",
+      "englishMeaning": "within",
+      "sourceEnglish": "within",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v017.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "입국하고 90일 이내에는 등록을 해야 돼요.",
+        "romanization": "Ipgukhago 90il inaeneun deungrogeul haeya dwaeyo.",
+        "tamilMeaning": "நாட்டுக்குள் நுழைந்து 90 நாட்களுக்குள் பதிவு செய்ய வேண்டும்.",
+        "englishMeaning": "You must register within 90 days of entering the country.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v018",
+      "chapter": 59,
+      "korean": "고치다",
+      "romanization": "Gochida",
+      "tamilMeaning": "திருத்துதல்.",
+      "englishMeaning": "to revise",
+      "sourceEnglish": "to revise",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v018.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "잘못 쓴 곳이 있으면 정확히 고치세요.",
+        "romanization": "Jalmot sseun gosi isseumyeon jeonghwakhi gochiseyo.",
+        "tamilMeaning": "தவறாக எழுதிய இடம் இருந்தால் சரியாகத் திருத்துங்கள்.",
+        "englishMeaning": "If there's a wrong part, revise it accurately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v019",
+      "chapter": 59,
+      "korean": "정확히",
+      "romanization": "Jeonghwakhi",
+      "tamilMeaning": "சரியாக.",
+      "englishMeaning": "accurately",
+      "sourceEnglish": "accurately",
+      "category": "Foreigner Registration Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v019.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "이름을 정확히 써야 해요.",
+        "romanization": "Ireumeul jeonghwakhi sseoya haeyo.",
+        "tamilMeaning": "பெயரைச் சரியாக எழுத வேண்டும்.",
+        "englishMeaning": "You must write the name accurately.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "foreigner-registration-related-words"
+      ],
+      "sourcePage": 297
+    },
+    {
+      "id": "ch59-v020",
+      "chapter": 59,
+      "korean": "체류하다",
+      "romanization": "Cheryuhada",
+      "tamilMeaning": "தங்கியிருத்தல்.",
+      "englishMeaning": "to stay/sojourn",
+      "sourceEnglish": "to stay/sojourn",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v020.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "한국에서 계속 체류하고 싶어요.",
+        "romanization": "Hangukeseo gyesok cheryuhago sipeoyo.",
+        "tamilMeaning": "கொரியாவில் தொடர்ந்து தங்கியிருக்க விரும்புகிறேன்.",
+        "englishMeaning": "I want to keep staying in Korea.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v021",
+      "chapter": 59,
+      "korean": "체류 기간",
+      "romanization": "Cheryu gigan",
+      "tamilMeaning": "தங்கியிருக்கும் காலம்.",
+      "englishMeaning": "period of stay",
+      "sourceEnglish": "period of stay",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v021.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "제 체류 기간이 4개월 정도 남았어요.",
+        "romanization": "Je cheryu gigani 4gaewol jeongdo namasseoyo.",
+        "tamilMeaning": "எனது தங்கியிருக்கும் காலம் சுமார் 4 மாதங்கள் மீதமுள்ளது.",
+        "englishMeaning": "I have about four months left on my period of stay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v022",
+      "chapter": 59,
+      "korean": "체류 가능 기간",
+      "romanization": "Cheryu ganeung gigan",
+      "tamilMeaning": "தங்க அனுமதிக்கப்பட்ட காலம்.",
+      "englishMeaning": "permitted length of stay",
+      "sourceEnglish": "permitted length of stay",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v022.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체류 가능 기간은 4년 10개월이에요.",
+        "romanization": "Cheryu ganeung giganeun 4nyeon 10gaewolieyo.",
+        "tamilMeaning": "தங்க அனுமதிக்கப்பட்ட காலம் 4 ஆண்டு 10 மாதங்கள்.",
+        "englishMeaning": "The permitted length of stay is 4 years and 10 months.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v023",
+      "chapter": 59,
+      "korean": "체류 기간 만료일",
+      "romanization": "Cheryu gigan mallyoil",
+      "tamilMeaning": "தங்கியிருக்கும் காலம் முடியும் நாள்.",
+      "englishMeaning": "expiration date of period of stay",
+      "sourceEnglish": "expiration date of period of stay",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v023.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체류 기간 만료일이 언제예요?",
+        "romanization": "Cheryu gigan mallyo-iri eonjeyeyo?",
+        "tamilMeaning": "தங்கியிருக்கும் காலம் முடியும் நாள் எப்போது?",
+        "englishMeaning": "When is the expiration date of the period of stay?",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v024",
+      "chapter": 59,
+      "korean": "구직자",
+      "romanization": "Gujikja",
+      "tamilMeaning": "வேலை தேடுபவர்.",
+      "englishMeaning": "job seeker",
+      "sourceEnglish": "job seeker",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v024.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지금 새 직장을 찾고 있는 구직자예요.",
+        "romanization": "Jigeum sae jigjangeul chatgo inneun gujikjayeyo.",
+        "tamilMeaning": "இப்போது புதிய வேலையைத் தேடிக்கொண்டிருக்கும் வேலை தேடுபவர்.",
+        "englishMeaning": "I'm a job seeker looking for a new job now.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v025",
+      "chapter": 59,
+      "korean": "구직등록필증",
+      "romanization": "Gujik deungnokpiljeung",
+      "tamilMeaning": "வேலை தேடுவோர் பதிவுச் சான்று.",
+      "englishMeaning": "job seeker registration certificate",
+      "sourceEnglish": "job seeker registration certificate",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v025.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "구직등록필증을 발급받은 후 90일 안에 신청하면 돼요.",
+        "romanization": "Gujik deungnokpiljeungeul balgeupbadeun hu 90il ane sincheonghamyeon dwaeyo.",
+        "tamilMeaning": "வேலை தேடுவோர் பதிவுச் சான்றைப் பெற்ற பிறகு 90 நாட்களுக்குள் விண்ணப்பித்தால் போதும்.",
+        "englishMeaning": "After receiving the job seeker registration certificate, apply within 90 days.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v026",
+      "chapter": 59,
+      "korean": "자진 출국 각서",
+      "romanization": "Jajin chulguk gakseo",
+      "tamilMeaning": "தானாக நாடு திரும்பும் உறுதிமொழிப் படிவம்.",
+      "englishMeaning": "voluntary departure form",
+      "sourceEnglish": "voluntary departure form",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v026.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "일을 그만두면 자진 출국 각서를 써야 해요.",
+        "romanization": "Ireul geumandumyeon jajin chulguk gakseoreul sseoya haeyo.",
+        "tamilMeaning": "வேலையை விட்டால் தானாக நாடு திரும்பும் உறுதிமொழியை எழுத வேண்டும்.",
+        "englishMeaning": "If you quit the job, you must write a voluntary departure form.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v027",
+      "chapter": 59,
+      "korean": "사업장 변경 가능 횟수",
+      "romanization": "Saeopjang byeongyeong ganeung hoetsu",
+      "tamilMeaning": "பணியிடத்தை மாற்ற அனுமதிக்கப்பட்ட முறைகள்.",
+      "englishMeaning": "number of times permitted to change workplace",
+      "sourceEnglish": "number of times permitted to change workplace",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v027.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "처음 3년 동안 사업장 변경 가능 횟수는 세 번이에요.",
+        "romanization": "Cheoeum 3nyeon dongan saeopjang byeongyeong ganeung hoetsuneun se beonieyo.",
+        "tamilMeaning": "முதல் 3 ஆண்டுகளில் பணியிடத்தை மாற்ற அனுமதிக்கப்பட்ட முறைகள் மூன்று.",
+        "englishMeaning": "For the first three years, you may change workplaces three times.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v028",
+      "chapter": 59,
+      "korean": "연장하다",
+      "romanization": "Yeonjanghada",
+      "tamilMeaning": "நீட்டித்தல் (காலத்தை நீட்டுதல்).",
+      "englishMeaning": "to extend",
+      "sourceEnglish": "to extend",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v028.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체류 기간을 연장하고 싶어요.",
+        "romanization": "Cheryu giganeul yeonjanghago sipeoyo.",
+        "tamilMeaning": "தங்கியிருக்கும் காலத்தை நீட்ட விரும்புகிறேன்.",
+        "englishMeaning": "I want to extend my period of stay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v029",
+      "chapter": 59,
+      "korean": "허가를 받다",
+      "romanization": "Heogareul batda",
+      "tamilMeaning": "அனுமதி பெறுதல்.",
+      "englishMeaning": "to receive permission",
+      "sourceEnglish": "to receive permission",
+      "category": "Extension of Stay",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v029.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체류 기간 연장 허가를 받았어요.",
+        "romanization": "Cheryu gigan yeonjang heogareul badasseoyo.",
+        "tamilMeaning": "தங்கியிருக்கும் காலத்தை நீட்ட அனுமதி கிடைத்தது.",
+        "englishMeaning": "I received permission to extend my period of stay.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v030",
+      "chapter": 59,
+      "korean": "이직하다",
+      "romanization": "Ijikhada",
+      "tamilMeaning": "வேலையை மாற்றுதல்.",
+      "englishMeaning": "to change jobs",
+      "sourceEnglish": "to change jobs",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v030.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "더 좋은 조건의 회사로 이직하고 싶어요.",
+        "romanization": "Deo joeun jogeonui hoesaro ijikhago sipeoyo.",
+        "tamilMeaning": "நல்ல நிபந்தனைகள் உள்ள நிறுவனத்திற்கு வேலை மாற விரும்புகிறேன்.",
+        "englishMeaning": "I want to change jobs to a company with better conditions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v031",
+      "chapter": 59,
+      "korean": "소식",
+      "romanization": "Sosik",
+      "tamilMeaning": "செய்தி.",
+      "englishMeaning": "news",
+      "sourceEnglish": "news",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v031.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "요즘 마두 씨 소식을 들었어요?",
+        "romanization": "Yojum Madu ssi sosigeul deureosseoyo?",
+        "tamilMeaning": "சமீபத்தில் மாது அவர்களின் செய்தி கேள்விப்பட்டீர்களா?",
+        "englishMeaning": "Did you hear news of Madhu these days?",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v032",
+      "chapter": 59,
+      "korean": "차다",
+      "romanization": "Chada",
+      "tamilMeaning": "நிரம்பியிருத்தல்.",
+      "englishMeaning": "to be full",
+      "sourceEnglish": "to be full",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v032.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "다음 주까지 예약이 다 찼어요.",
+        "romanization": "Daeum jukkaji yeyagi da chasseoyo.",
+        "tamilMeaning": "அடுத்த வாரம் வரை முன்பதிவு முழுவதும் நிரம்பிவிட்டது.",
+        "englishMeaning": "Reservations are full until next week.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v033",
+      "chapter": 59,
+      "korean": "연락",
+      "romanization": "Yeollak",
+      "tamilMeaning": "தொடர்பு.",
+      "englishMeaning": "contact",
+      "sourceEnglish": "contact",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v033.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "친구가 바빠서 연락이 없어요.",
+        "romanization": "Chinguga bappaseo yeollagi eopseoyo.",
+        "tamilMeaning": "நண்பர் பிஸியாக இருப்பதால் தொடர்பு இல்லை.",
+        "englishMeaning": "My friend is busy, so there's no contact.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v034",
+      "chapter": 59,
+      "korean": "만료되다",
+      "romanization": "Mallyodoeda",
+      "tamilMeaning": "முடிவடைதல் (காலக்கெடு முடிதல்).",
+      "englishMeaning": "to expire",
+      "sourceEnglish": "to expire",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v034.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "체류 기간이 곧 만료돼요.",
+        "romanization": "Cheryu gigani got mallyodwaeyo.",
+        "tamilMeaning": "தங்கியிருக்கும் காலம் விரைவில் முடிவடையும்.",
+        "englishMeaning": "My period of stay expires soon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v035",
+      "chapter": 59,
+      "korean": "여유",
+      "romanization": "Yeoyu",
+      "tamilMeaning": "ஓய்வு நேரம் (நேரம் இருத்தல்).",
+      "englishMeaning": "spare time",
+      "sourceEnglish": "spare time",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v035.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "아직 좀 여유가 있지만 빨리 신청하세요.",
+        "romanization": "Ajik jom yeoyuga itjiman ppalli sincheonghaseyo.",
+        "tamilMeaning": "இன்னும் கொஞ்சம் நேரம் இருக்கிறது, ஆனால் சீக்கிரம் விண்ணப்பிக்கவும்.",
+        "englishMeaning": "You still have some spare time, but apply soon.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v036",
+      "chapter": 59,
+      "korean": "귀국하다",
+      "romanization": "Guigukhada",
+      "tamilMeaning": "சொந்த நாட்டிற்குத் திரும்புதல்.",
+      "englishMeaning": "to return to one's home country",
+      "sourceEnglish": "to return to one's home country",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v036.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "귀국할 날이 얼마 안 남았어요.",
+        "romanization": "Guigukhal nari eolma an namasseoyo.",
+        "tamilMeaning": "சொந்த நாட்டிற்குத் திரும்பும் நாள் அதிகம் இல்லை.",
+        "englishMeaning": "There aren't many days left until I return home.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v037",
+      "chapter": 59,
+      "korean": "지방고용노동관서",
+      "romanization": "Jibang goyong nodonggwanseo",
+      "tamilMeaning": "பிராந்திய வேலைவாய்ப்பு மற்றும் தொழிலாளர் அலுவலகம்.",
+      "englishMeaning": "regional employment and labor office",
+      "sourceEnglish": "regional employment and labor office",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v037.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "지방고용노동관서에서 구직등록필증을 받았어요.",
+        "romanization": "Jibang goyong nodonggwanseoeo gujik deungnokpiljeungeul badasseoyo.",
+        "tamilMeaning": "பிராந்திய வேலைவாய்ப்பு அலுவலகத்தில் வேலை தேடுவோர் பதிவுச் சான்றைப் பெற்றேன்.",
+        "englishMeaning": "I received the job seeker registration certificate at the regional employment and labor office.",
+        "source": "guided-practice"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v038",
+      "chapter": 59,
+      "korean": "물어보다",
+      "romanization": "Mureoboda",
+      "tamilMeaning": "கேட்டல்.",
+      "englishMeaning": "to ask",
+      "sourceEnglish": "to ask",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v038.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "동료에게 일하는 방법을 물어봤어요.",
+        "romanization": "Dongnyoege ilhaneun bangbeobeul mureobwasseoyo.",
+        "tamilMeaning": "சக ஊழியரிடம் வேலை செய்யும் முறையைக் கேட்டேன்.",
+        "englishMeaning": "I asked a colleague how to do the work.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    },
+    {
+      "id": "ch59-v039",
+      "chapter": 59,
+      "korean": "불만",
+      "romanization": "Bulman",
+      "tamilMeaning": "அதிருப்தி.",
+      "englishMeaning": "discontentment",
+      "sourceEnglish": "discontentment",
+      "category": "Extension of Stay Related Words",
+      "image": "/images/chapter-59/vocabulary/items/ch59-v039.webp",
+      "audio": null,
+      "exampleSentence": {
+        "korean": "근로 조건에 불만이 없어요.",
+        "romanization": "Geunro jogeone bulmani eopseoyo.",
+        "tamilMeaning": "வேலை நிலைமைகள் மீது அதிருப்தி இல்லை.",
+        "englishMeaning": "I have no discontentment with the working conditions.",
+        "source": "guided-practice"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "chapter-59",
+        "extension-of-stay-related-words"
+      ],
+      "sourcePage": 300
+    }
+  ]
+}

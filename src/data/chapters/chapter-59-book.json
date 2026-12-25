@@ -1,0 +1,2085 @@
+{
+  "chapter": 59,
+  "sourceFile": "59.pdf (user-provided source)",
+  "verificationStatus": "verified",
+  "reviewedAt": "2026-12-23",
+  "verificationNote": "All ten supplied PDF pages were rendered and visually reviewed. PDF pages 1–10 map in order to printed pages 296–305. The sidecar preserves the opener and objectives, the seven registration documents, six procedure steps, the six related words and four green note boxes on page 297 with their unanswered text completion, both grammar explanations and unanswered exercises, both conversations and speaking prompts, the 사이시옷 pronunciation rule and examples, the ten extension-of-stay pictures and ten related words on page 300 with their unanswered conversation exercise, the useful expression, the foreigner registration culture page, all three unmarked self-assessment statements, five unanswered reading questions, five unanswered listening questions, and all five printed listening-script items. Tracks 318–322 are marked unavailable after checking the repository and user-upload directory; no substitute speech is provided.",
+  "limitations": [
+    "Tracks 318, 319, 320, 321, and 322 are printed in the supplied pages. No playable recordings were supplied or found in the repository or user-upload directory, so they are marked unavailable; no generated speech is presented as textbook audio.",
+    "The supplied pages contain no answer key. The registration text completion, the page 300 conversation completions, both grammar conversation and sentence completions, the grammar speaking prompts, both conversation speaking prompts, the conversation questions, the EPS-TOPIK reading and listening questions, and all three self-assessment boxes remain unanswered or unmarked; only examples already completed in the source are preserved.",
+    "Related words in the blue strips on pages 297 and 300 are printed without pictures, so their flashcards show the printed lines.",
+    "Printed English is kept exactly as printed, including ‘Can ask and answer questions the foreigner registration procedure.’ in the objectives on page 296 (without ‘about’), the mismatched English line under 마두’s ‘다른 건 더 필요한 거 없어요?’ in Conversation 2 on page 302, and the swapped English sentence order in 자하라’s following turn.",
+    "The four green note boxes on page 297 — about applying for an extension of stay or change of status with the integrated application form, the drug test at a Ministry of Justice-designated hospital, dormitory confirmation versus lease agreement, and documents the employer must prepare — are transcribed as paragraphs in the source-book sidecar but are not added as separate vocabulary cards.",
+    "In the pronunciation box on page 299 the bracket forms are transcribed exactly as printed, including 아랫니[아랜니 → 아랜니] where both printed forms are identical, and 뱃머리[밴머리 → 뱃머리].",
+    "In Reading question 1, the underlined parts differ by option. The sentences are transcribed as printed; the underlining is visible in the source scan.",
+    "The names 마두, 아궁, 자하라, 유수프, and 디안 are printed in Korean only. The English forms ‘Madhu’, ‘Agung’, ‘Zahra’, ‘Yusuf’, and ‘Dian’ used for the dialogue speakers are learner support, although Madhu, Agung, and Zahra also appear in the printed English lines.",
+    "Tamil translations, romanization, grammar explanations, and all flashcard example sentences are supplementary learner support, not printed textbook content."
+  ],
+  "pages": [
+    {
+      "pdfPage": 1,
+      "printedPage": 296,
+      "title": {
+        "korean": "출입국관리법",
+        "sourceEnglish": "Immigration Act",
+        "learnerTamil": "출입국관리법 (நுழைவு·வெளியேற்ற மேலாண்மைச் சட்டம்)"
+      },
+      "image": "/images/chapter-59/source-pages/page-296.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "chapter-opening",
+          "kind": "chapter-intro",
+          "title": {
+            "korean": "출입국관리법",
+            "sourceEnglish": "Immigration Act",
+            "learnerTamil": "출입국관리법 (நுழைவு·வெளியேற்ற மேலாண்மைச் சட்டம்)"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 296,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/hero-immigration-act.webp",
+            "alt": "Printed page 296 Chapter 59 opener showing two men with coffee cups talking, plus two speech bubbles about registering as a foreigner within 90 days of entry.",
+            "width": 1655,
+            "height": 1530
+          },
+          "paragraphs": [
+            {
+              "korean": "문법: -더라도 · -는지/(으)ㄴ지",
+              "learnerEnglish": "Grammar: -더라도 · -는지/(으)ㄴ지",
+              "learnerTamil": "இலக்கணம்: -더라도 · -는지/(으)ㄴ지"
+            },
+            {
+              "korean": "외국인 등록 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Foreigner Registration",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "체류 기간 연장 관련 어휘",
+              "sourceEnglish": "Vocabulary Related to Extension of Stay",
+              "learnerTamil": "தங்கியிருக்கும் கால நீட்டிப்பு தொடர்பான சொற்கள்"
+            },
+            {
+              "korean": "문화와 정보: 외국인 등록(증)",
+              "sourceEnglish": "Culture & Information: Foreigner Registration (Residence Card)",
+              "learnerTamil": "கலாச்சாரமும் தகவலும்: வெளிநாட்டினர் பதிவு(அட்டை)"
+            }
+          ],
+          "examples": [
+            {
+              "korean": "제가 이번 달에는 바빠서 외국인 등록을 할 시간이 없는데 다음 달에 해도 돼요?",
+              "learnerEnglish": "I'm busy this month and don't have time to register as a foreigner. Can I do it next month?",
+              "learnerTamil": "இந்த மாதம் நான் பிஸியாக இருப்பதால் வெளிநாட்டினர் பதிவு செய்ய நேரம் இல்லை, அடுத்த மாதம் செய்தால் பரவாயில்லையா?"
+            },
+            {
+              "korean": "입국하고 90일 이내에는 해야 되니까 바쁘더라도 이번 달에 꼭 하세요.",
+              "learnerEnglish": "You must do it within 90 days of entering the country, so even if you're busy, be sure to do it this month.",
+              "learnerTamil": "நாட்டுக்குள் நுழைந்து 90 நாட்களுக்குள் செய்ய வேண்டும் என்பதால், பிஸியாக இருந்தாலும் இந்த மாதம் கண்டிப்பாகச் செய்யுங்கள்."
+            }
+          ]
+        },
+        {
+          "id": "learning-objectives",
+          "kind": "learning-objectives",
+          "title": {
+            "korean": "학습 목표",
+            "sourceEnglish": "LEARNING OBJECTIVES",
+            "learnerTamil": "கற்றல் நோக்கங்கள்"
+          },
+          "source": {
+            "pdfPage": 1,
+            "printedPage": 296,
+            "verification": "verified"
+          },
+          "paragraphs": [
+            {
+              "korean": "외국인 등록 절차에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions the foreigner registration procedure.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு நடைமுறை பற்றிக் கேட்டுப் பதிலளிக்க முடியும்."
+            },
+            {
+              "korean": "체류 기간 연장 방법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "Can ask and answer questions about how to extend the stay of one's residence.",
+              "learnerTamil": "தங்கியிருக்கும் காலத்தை நீட்டும் முறை பற்றிக் கேட்டுப் பதிலளிக்க முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "printedPage": 297,
+      "title": {
+        "korean": "어휘 1 · 외국인 등록 관련 어휘",
+        "sourceEnglish": "VOCABULARY 1 · Foreigner Registration",
+        "learnerTamil": "சொற்கள் 1 · வெளிநாட்டினர் பதிவு"
+      },
+      "image": "/images/chapter-59/source-pages/page-297.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "registration-documents",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "외국인 등록에 필요한 서류",
+            "sourceEnglish": "documents needed for foreigner registration",
+            "learnerTamil": "வெளிநாட்டினர் பதிவுக்குத் தேவையான ஆவணங்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 297,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/vocabulary/foreigner-registration-documents-and-procedure.webp",
+            "alt": "Printed page 297 documents needed for foreigner registration — integrated application form, drug test confirmation form, proof of residency, copy of business license, passport, passport-sized photo, and processing fees — followed by the six procedure steps and their green note boxes.",
+            "width": 1330,
+            "height": 1450
+          },
+          "paragraphs": [
+            {
+              "korean": "외국인 등록뿐만 아니라 체류 기간 및 체류 자격 관련 신청도 할 수 있어요.",
+              "sourceEnglish": "In addition to foreigner registration, you can also apply for an extension of stay or change of status.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு மட்டுமல்லாமல், தங்கியிருக்கும் காலம் மற்றும் தங்குதல் தகுதி தொடர்பான விண்ணப்பத்தையும் செய்யலாம்."
+            },
+            {
+              "korean": "법무부에서 지정한 병원에서 마약 검사를 받고 확인서를 제출해야 해요.",
+              "sourceEnglish": "You must undergo a drug test at a hospital designated by the Ministry of Justice and submit the clearance form.",
+              "learnerTamil": "நீதி அமைச்சகம் நியமித்த மருத்துவமனையில் போதைப்பொருள் பரிசோதனை செய்து உறுதிப்படுத்தல் படிவத்தைச் சமர்ப்பிக்க வேண்டும்."
+            },
+            {
+              "korean": "회사에서 기숙사를 제공하는 경우 ‘거주/숙소 제공확인서’를, 직접 집을 구한 경우 ‘임대차 계약서’를 제출해야 해요.",
+              "sourceEnglish": "If the company provides a dormitory, submit the ‘confirmation of residency/accommodation,’ and if you found a place on your own, submit the ‘lease agreement’.",
+              "learnerTamil": "நிறுவனம் விடுதியை வழங்கினால் ‘வசிப்பிட/தங்குமிட வழங்கல் உறுதிப்படுத்தலை’யும், நேரடியாக வீட்டைத் தேடினால் ‘வாடகை ஒப்பந்தத்தை’யும் சமர்ப்பிக்க வேண்டும்."
+            },
+            {
+              "korean": "고용주가 준비해야 하는 서류예요.",
+              "sourceEnglish": "These are the documents that the employer must prepare.",
+              "learnerTamil": "முதலாளி தயார் செய்ய வேண்டிய ஆவணங்கள் இவை."
+            }
+          ],
+          "vocabularyIds": [
+            "ch59-v001",
+            "ch59-v002",
+            "ch59-v003",
+            "ch59-v004",
+            "ch59-v005",
+            "ch59-v006",
+            "ch59-v007"
+          ]
+        },
+        {
+          "id": "registration-procedure",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "외국인 등록 절차",
+            "sourceEnglish": "foreigner registration procedure",
+            "learnerTamil": "வெளிநாட்டினர் பதிவு நடைமுறை"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 297,
+            "verification": "verified"
+          },
+          "vocabularyIds": [
+            "ch59-v008",
+            "ch59-v009",
+            "ch59-v010",
+            "ch59-v011",
+            "ch59-v012",
+            "ch59-v013"
+          ]
+        },
+        {
+          "id": "registration-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 297,
+            "verification": "verified",
+            "note": "The blue strip below the procedure steps contains six related words in one line."
+          },
+          "vocabularyIds": [
+            "ch59-v014",
+            "ch59-v015",
+            "ch59-v016",
+            "ch59-v017",
+            "ch59-v018",
+            "ch59-v019"
+          ]
+        },
+        {
+          "id": "registration-text-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 글을 완성하세요.",
+            "sourceEnglish": "Complete the text with the correct options.",
+            "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து உரையை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 2,
+            "printedPage": 297,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/foreigner-registration-text.webp",
+            "alt": "Printed page 297 word bank of 방문하다, 작성하다, 제출하다, and 발급받다, and an unanswered four-blank text about issuing a residence card.",
+            "width": 1330,
+            "height": 430
+          },
+          "activities": [
+            {
+              "id": "foreigner-registration-text-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 글을 완성하세요.",
+                "sourceEnglish": "Complete the text with the correct options.",
+                "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து உரையை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "방문하다 · 작성하다 · 제출하다 · 발급받다",
+                  "learnerEnglish": "visit · fill out · submit · be issued",
+                  "learnerTamil": "செல்லுதல் · எழுதுதல் · சமர்ப்பித்தல் · வழங்கப்படுதல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "foreigner-registration-text",
+                  "prompt": {
+                    "korean": "외국인 등록증을 발급받으려면 먼저 통합신청서를 (1)____________________아야/어야 합니다. 그런 다음 출입국·외국인 사무소에 (2)____________________아서/어서 작성한 통합신청서를 (3)____________________(스)비니다. 그러면 몇 주 후에 외국인 등록증을 (4)____________________(으)ㄹ 수 있습니다.",
+                    "learnerEnglish": "To be issued a residence card, first you must (1)____________________ the integrated application form. Then (2)____________________ the immigration office and (3)____________________ the filled-out integrated application form. Then, after a few weeks, you can (4)____________________ the residence card.",
+                    "learnerTamil": "வெளிநாட்டினர் பதிவு அட்டையைப் பெற, முதலில் ஒருங்கிணைந்த விண்ணப்பப் படிவத்தை (1)____________________ வேண்டும். பின்னர் குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்கு (2)____________________ எழுதிய ஒருங்கிணைந்த விண்ணப்பப் படிவத்தை (3)____________________. அப்போது சில வாரங்களுக்குப் பிறகு வெளிநாட்டினர் பதிவு அட்டையை (4)____________________லாம்."
+                  }
+                }
+              ],
+              "note": "All four printed answer lines remain empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "printedPage": 298,
+      "title": {
+        "korean": "문법 1 · -더라도",
+        "sourceEnglish": "GRAMMAR 1 · -더라도",
+        "learnerTamil": "இலக்கணம் 1 · -더라도"
+      },
+      "image": "/images/chapter-59/source-pages/page-298.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "deorado-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-더라도",
+            "learnerEnglish": "Grammar: -더라도",
+            "learnerTamil": "‘…ஆனாலும்…’ என்ற -더라도"
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 298,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/grammar/deorado-pattern.webp",
+            "alt": "Printed page 298 explanation of -더라도 in Korean and English with three examples.",
+            "width": 1321,
+            "height": 520
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-더라도’는 동사, 형용사에 붙어 앞 절의 가정된 상황을 인정하지만 뒤의 내용이 앞의 내용을 바탕으로 한 기대와 상관없이 이루어짐을 나타낸다.",
+              "sourceEnglish": "‘-더라도’ is attached to verbs and adjectives. It is used to acknowledge the assumed situation in the first clause but expresses that the content of the following clause is carried out regardless of the expectations of the content of the first clause.",
+              "learnerTamil": "‘-더라도’ வினைச்சொல், பண்புச்சொல்லுடன் சேர்ந்து, முன் பகுதியின் கற்பனை நிலைமையை ஏற்றுக்கொண்டாலும், பின் பகுதி முன் பகுதியை அடிப்படையாகக் கொண்ட எதிர்பார்ப்பைப் பொருட்படுத்தாமல் நடக்கும் என்று காட்டுகிறது."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "작업장이 덥더라도 안전모를 꼭 쓰세요.",
+              "learnerEnglish": "Even if the workplace is hot, be sure to wear a safety helmet.",
+              "learnerTamil": "பணியிடம் வெப்பமாக இருந்தாலும் பாதுகாப்புத் தலைக்கவசத்தைக் கண்டிப்பாக அணியுங்கள்."
+            },
+            {
+              "korean": "서로 의견이 다르더라도 상대방을 존중해야 해요.",
+              "learnerEnglish": "Even if your opinions differ, you must respect the other person.",
+              "learnerTamil": "கருத்துகள் வேறுபட்டாலும் எதிராளியை மதிக்க வேண்டும்."
+            },
+            {
+              "korean": "출입국·외국인 사무소에 신청서를 접수하더라도 외국인 등록증을 바로 받을 수 없어요.",
+              "learnerEnglish": "Even if you submit an application at the immigration office, you cannot receive the residence card right away.",
+              "learnerTamil": "குடிவரவு·வெளிநாட்டினர் அலுவலகத்தில் விண்ணப்பத்தைச் சமர்ப்பித்தாலும் வெளிநாட்டினர் பதிவு அட்டையை உடனே பெற முடியாது."
+            }
+          ]
+        },
+        {
+          "id": "deorado-conversations-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 298,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/deorado-conversations.webp",
+            "alt": "Printed page 298 word bank of 늦다, 없다, 어렵다, 대신 가다, and 실수하다, a completed example conversation, and four unanswered conversations.",
+            "width": 1321,
+            "height": 790
+          },
+          "examples": [
+            {
+              "korean": "가: 제가 이 일은 처음인데 실수하면 어떡하지요?\n나: 처음에는 실수하더라도 다시 하면 되니까 걱정하지 마세요.",
+              "learnerEnglish": "A: This is my first time doing this job. What if I make a mistake?\nB: Even if you make a mistake at first, you can do it again, so don't worry.",
+              "learnerTamil": "அ: இந்த வேலை எனக்கு முதல் முறை, தவறு செய்தால் என்ன செய்வது?\\nஆ: முதலில் தவறு செய்தாலும் மீண்டும் செய்தால் போதும், கவலைப்படாதீர்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "deorado-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "늦다 · 없다 · 어렵다 · 대신 가다 · 실수하다",
+                  "learnerEnglish": "be late · not exist · be difficult · go instead · make a mistake",
+                  "learnerTamil": "தாமதமாகுதல் · இல்லாதிருத்தல் · கடினமாக இருத்தல் · பதிலாகச் செல்லுதல் · தவறு செய்தல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "deorado-conversation-1",
+                  "prompt": {
+                    "korean": "가: 일이 쉽지 않네요. 힘들어요.\n나: 일이 처음에는 ____________________ 반복하면 곧 익숙해질 거예요.",
+                    "learnerEnglish": "A: The work isn't easy. It's hard.\nB: If you ____________________ work at first and repeat it, you'll soon get used to it.",
+                    "learnerTamil": "அ: வேலை எளிதல்ல. கடினமாக உள்ளது.\nஆ: வேலையை முதலில் ____________________ மீண்டும் செய்தால் விரைவில் பழகிவிடலாம்."
+                  }
+                },
+                {
+                  "id": "deorado-conversation-2",
+                  "prompt": {
+                    "korean": "가: 빨리 가야 되는데 다른 차들이 너무 느려서 답답해요.\n나: 너무 빨리 운전하지 마세요. 조금 ____________________ 안전하게 갑시다.",
+                    "learnerEnglish": "A: I have to go quickly, but the other cars are too slow and it's frustrating.\nB: Don't drive too fast. Even if it's a bit ____________________, let's go safely.",
+                    "learnerTamil": "அ: சீக்கிரம் போக வேண்டும், ஆனால் மற்ற வாகனங்கள் மிகவும் மெதுவாக இருப்பதால் எரிச்சலாக உள்ளது.\nஆ: மிக வேகமாக ஓட்டாதீர்கள். சிறிது ____________________ பாதுகாப்பாகச் செல்வோம்."
+                  }
+                },
+                {
+                  "id": "deorado-conversation-3",
+                  "prompt": {
+                    "korean": "가: 하이코리아에 회원 가입을 안 했는데 방문 예약을 신청할 수 있어요?\n나: 네, 아이디가 ____________________ 비회원으로 신청할 수 있어요.",
+                    "learnerEnglish": "A: I haven't registered as a member of HiKorea. Can I apply for a visit appointment?\nB: Yes, even if you don't have an ID, you can apply as a non-member.",
+                    "learnerTamil": "அ: ஹைகொரியாவில் உறுப்பினராகப் பதிவு செய்யவில்லை, வருகை முன்பதிவை விண்ணப்பிக்கலாமா?\nஆ: ஆம், ஐடி ____________________ உறுப்பினர் அல்லாதவராக விண்ணப்பிக்கலாம்."
+                  }
+                },
+                {
+                  "id": "deorado-conversation-4",
+                  "prompt": {
+                    "korean": "가: 제가 일이 생겨서 외국인 등록증을 받으러 못 가는데 다른 사람이 가도 돼요?\n나: 네, 외국인 등록증은 다른 사람이 ____________________ 받을 수 있어요.",
+                    "learnerEnglish": "A: Something came up and I can't go to receive my residence card. Can someone else go?\nB: Yes, someone else can receive the residence card ____________________.",
+                    "learnerTamil": "அ: வேலை ஏற்பட்டு வெளிநாட்டினர் பதிவு அட்டையைப் பெறச் செல்ல முடியவில்லை, வேறு ஒருவர் சென்றால் பரவாயில்லையா?\nஆ: ஆம், வெளிநாட்டினர் பதிவு அட்டையை வேறு ஒருவர் ____________________ பெறலாம்."
+                  }
+                }
+              ],
+              "note": "The printed example conversation is complete; the other four answer lines remain empty."
+            }
+          ]
+        },
+        {
+          "id": "deorado-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 말해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 3,
+            "printedPage": 298,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/deorado-speaking.webp",
+            "alt": "Printed page 298 completed speaking example about the foreigner registration procedure and three picture speaking prompts.",
+            "width": 1321,
+            "height": 635
+          },
+          "examples": [
+            {
+              "korean": "외국인 등록 절차가 복잡하다 / 입국한 후 90일 이내에 외국인 등록을 하다 → 외국인 등록 절차가 복잡하더라도 입국한 후 90일 이내에 외국인 등록을 해야 돼요.",
+              "learnerEnglish": "The foreigner registration procedure is complicated / register as a foreigner within 90 days of entry → Even if the foreigner registration procedure is complicated, you must register as a foreigner within 90 days of entry.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு நடைமுறை சிக்கலானது / நுழைந்த பிறகு 90 நாட்களுக்குள் பதிவு செய்தல் → வெளிநாட்டினர் பதிவு நடைமுறை சிக்கலாக இருந்தாலும் நுழைந்த பிறகு 90 நாட்களுக்குள் பதிவு செய்ய வேண்டும்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "deorado-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 말해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "필요한 서류가 많다 / 꼼꼼하게 챙기다",
+                  "learnerEnglish": "there are many required documents / prepare carefully",
+                  "learnerTamil": "தேவையான ஆவணங்கள் அதிகம் / கவனமாகத் தயார் செய்தல்"
+                },
+                {
+                  "korean": "수수료가 비싸다 / 수수료를 내다",
+                  "learnerEnglish": "the processing fee is expensive / pay the processing fee",
+                  "learnerTamil": "கட்டணம் விலை உயர்ந்தது / கட்டணத்தைச் செலுத்துதல்"
+                },
+                {
+                  "korean": "지금 외국인 등록 신청서를 접수하다 / 외국인 등록증을 바로 받을 수 없다",
+                  "learnerEnglish": "submit the foreigner registration application now / cannot receive the residence card right away",
+                  "learnerTamil": "இப்போது வெளிநாட்டினர் பதிவு விண்ணப்பத்தைச் சமர்ப்பித்தல் / வெளிநாட்டினர் பதிவு அட்டையை உடனே பெற முடியாது"
+                }
+              ],
+              "note": "The printed example is complete; all three picture prompts remain speaking prompts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "printedPage": 299,
+      "title": {
+        "korean": "대화 1 · 발음",
+        "sourceEnglish": "CONVERSATION 1 · PRONUNCIATION",
+        "learnerTamil": "உரையாடல் 1 · உச்சரிப்பு"
+      },
+      "image": "/images/chapter-59/source-pages/page-299.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "residence-card-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 299,
+            "verification": "verified",
+            "note": "Printed audio track 318; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/conversation/how-to-get-residence-card.webp",
+            "alt": "Printed page 299 conversation between Madhu and Agung about how to get the residence card and which documents are needed, with a photo of two men talking outside a factory.",
+            "width": 1370,
+            "height": 880
+          },
+          "audio": {
+            "track": 318,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "아궁 씨, 외국인 등록증을 발급받는 방법 알아요? 무슨 서류가 필요해요?",
+                  "sourceEnglish": "Agung, do you know how to get the residence card? What documents do we need?",
+                  "learnerTamil": "அகுங் அவர்களே, வெளிநாட்டினர் பதிவு அட்டையைப் பெறும் முறை தெரியுமா? என்ன ஆவணங்கள் தேவை?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "먼저 통합신청서하고 여권, 사진이 있어야 돼요. 그리고 체류지 입증 서류도 필요하고요. 마두 씨는 기숙사에 사니까 회사에서 숙소 제공 확인서를 받아서 제출하면 되겠네요.",
+                  "sourceEnglish": "First, you need the application form, your passport, and a photo. You also need proof of residence. Since you live in the dormitory, you can get the confirmation of accommodation form from the company and submit that.",
+                  "learnerTamil": "முதலில் ஒருங்கிணைந்த விண்ணப்பப் படிவம், கடவுச்சீட்டு, புகைப்படம் வேண்டும். மேலும் வசிப்பிட நிரூபண ஆவணமும் தேவை. மாது அவர்கள் விடுதியில் வசிப்பதால், நிறுவனத்திடம் இருந்து தங்குமிட வழங்கல் உறுதிப்படுத்தலைப் பெற்றுச் சமர்ப்பித்தால் போதும்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "더 필요한 건 없어요?",
+                  "sourceEnglish": "Is there anything else I need?",
+                  "learnerTamil": "வேறு தேவையானது இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "정확히 기억이 안 나는데 제가 필요한 서류 목록을 찾아서 문자 메시지로 알려 줄게요.",
+                  "sourceEnglish": "I don't remember exactly, but I'll find the list of required documents and let you know by text.",
+                  "learnerTamil": "சரியாக நினைவில்லை, ஆனால் தேவையான ஆவணப் பட்டியலைக் கண்டுபிடித்து குறுஞ்செய்தியில் தெரிவிப்பேன்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "정말 고마워요. 그런데 제가 이번 달에는 바빠서 외국인 등록을 할 시간이 없는데 다음 달에 해도 돼요?",
+                  "sourceEnglish": "Thank you so much. But I'm busy this month and I don't have time to go register, so can I go next month?",
+                  "learnerTamil": "மிக்க நன்றி. ஆனால் இந்த மாதம் நான் பிஸியாக இருப்பதால் வெளிநாட்டினர் பதிவு செய்ய நேரம் இல்லை, அடுத்த மாதம் செய்தால் பரவாயில்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "아궁",
+              "speakerEnglish": "Agung",
+              "lines": [
+                {
+                  "korean": "입국하고 90일 이내에는 해야 되니까 바쁘더라도 이번 달에 꼭 하세요.",
+                  "sourceEnglish": "After you enter the country you need to register within 90 days, so even though you're busy absolutely do it this month.",
+                  "learnerTamil": "நாட்டுக்குள் நுழைந்து 90 நாட்களுக்குள் செய்ய வேண்டும் என்பதால், பிஸியாக இருந்தாலும் இந்த மாதம் கண்டிப்பாகச் செய்யுங்கள்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "residence-card-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 299,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/residence-card-answer-me.webp",
+            "alt": "Printed page 299 two unanswered comprehension questions about the text message Agung will send and the registration deadline.",
+            "width": 1370,
+            "height": 225
+          },
+          "activities": [
+            {
+              "id": "residence-card-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "residence-card-question-1",
+                  "prompt": {
+                    "korean": "아궁 씨는 마두 씨에게 문자 메시지로 무엇을 보내 주기로 했어요?",
+                    "sourceEnglish": "What did Agung promise to send Madhu by text?",
+                    "learnerTamil": "அகுங் அவர்கள் மாது அவர்களுக்குக் குறுஞ்செய்தியில் எதை அனுப்புவதாக உறுதியளித்தார்?"
+                  }
+                },
+                {
+                  "id": "residence-card-question-2",
+                  "prompt": {
+                    "korean": "외국인 등록은 언제까지 해야 해요?",
+                    "sourceEnglish": "Until when must foreign workers complete the foreigner registration?",
+                    "learnerTamil": "வெளிநாட்டினர் பதிவை எப்போது வரை முடிக்க வேண்டும்?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "annual-leave-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 299,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/annual-leave-speaking.webp",
+            "alt": "Printed page 299 drawing of two men at a computer, two speaking cue sets, and a completed sample dialogue about filling out an annual leave application wrongly.",
+            "width": 1321,
+            "height": 530
+          },
+          "examples": [
+            {
+              "korean": "가: 연차신청서를 작성했는데 이렇게 하는 거 맞아요?\n나: 좀 잘못 쓴 것 같아요. 이렇게 하면 연차신청서를 내더라도 연차를 못 쓸 수 있어요.\n가: 아, 그래요? 그러면 어떻게 고치면 돼요?",
+              "learnerEnglish": "A: I filled out the annual leave application form. Is this right?\nB: I think you wrote it a bit wrong. If you do it this way, even if you submit the annual leave application form, you may not be able to take the leave.\nA: Oh, really? Then how should I fix it?",
+              "learnerTamil": "அ: ஆண்டு விடுமுறை விண்ணப்பப் படிவத்தை எழுதினேன், இப்படிச் செய்வது சரியா?\nஆ: கொஞ்சம் தவறாக எழுதியதுபோலத் தெரிகிறது. இப்படிச் செய்தால் விண்ணப்பத்தைச் சமர்ப்பித்தாலும் விடுமுறையைப் பயன்படுத்த முடியாமல் போகலாம்.\nஅ: ஓ, அப்படியா? அப்போது எப்படித் திருத்த வேண்டும்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "annual-leave-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "연차신청서를 작성하다, 연차신청서를 내다, 연차를 못 쓰다",
+                  "learnerEnglish": "fill out the annual leave application form, submit the annual leave application form, cannot take the leave",
+                  "learnerTamil": "ஆண்டு விடுமுறை விண்ணப்பப் படிவத்தை எழுதுதல், விண்ணப்பப் படிவத்தைச் சமர்ப்பித்தல், விடுமுறையைப் பயன்படுத்த முடியாது"
+                },
+                {
+                  "korean": "외국인 등록을 위해 통합신청서를 작성하다, 통합신청서를 내다, 외국인 등록증을 못 받다",
+                  "learnerEnglish": "fill out the integrated application form for foreigner registration, submit the integrated application form, cannot receive the residence card",
+                  "learnerTamil": "வெளிநாட்டினர் பதிவுக்காக ஒருங்கிணைந்த விண்ணப்பப் படிவத்தை எழுதுதல், விண்ணப்பப் படிவத்தைச் சமர்ப்பித்தல், வெளிநாட்டினர் பதிவு அட்டையைப் பெற முடியாது"
+                }
+              ],
+              "note": "The printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "sai-siot-nasal-pronunciation",
+          "kind": "pronunciation",
+          "title": {
+            "korean": "발음",
+            "sourceEnglish": "PRONUNCIATION",
+            "learnerTamil": "உச்சரிப்பு"
+          },
+          "source": {
+            "pdfPage": 4,
+            "printedPage": 299,
+            "verification": "verified",
+            "note": "Printed audio track 319; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/pronunciation/sai-siot-nasal.webp",
+            "alt": "Printed page 299 pronunciation rule that the inserted ㅅ is pronounced [ㄴ] before ㄴ or ㅁ sounds, with six example words.",
+            "width": 1321,
+            "height": 312
+          },
+          "audio": {
+            "track": 319,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "사이시옷 뒤에 ‘ㄴ, ㅁ’ 소리가 결합되는 경우에는 사이시옷을 [ㄴ]으로 발음한다.",
+              "sourceEnglish": "When the inserted ‘ㅅ’ is followed by ‘ㄴ’ or ‘ㅁ’, the ‘ㅅ’ is pronounced as [ㄴ].",
+              "learnerTamil": "사이시옷(ㅅ) 뒤에 ‘ㄴ, ㅁ’ ஒலி வரும்போது, 그 ㅅ-ஐ [ㄴ] என்று உச்சரிக்கவும்."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "(1) 콧날[콜날 → 콘날] · 콧노래[콜노래 → 콘노래] · 첫눈[철눈 → 천눈]",
+              "learnerEnglish": "(1) 콧날 [kolnal → konnal] (edge of the nose) · 콧노래 [kolnorae → konnorae] (humming) · 첫눈 [cheolnun → cheonnun] (first snow)",
+              "learnerTamil": "(1) 콧날[콜날 → 콘날] (மூக்கின் விளிம்பு) · 콧노래[콜노래 → 콘노래] (மெல்லப் பாடுதல்) · 첫눈[철눈 → 천눈] (முதல் பனி)"
+            },
+            {
+              "korean": "(2) 아랫니[아랜니 → 아랜니] · 콧물[콜물 → 콘물] · 뱃머리[밴머리 → 뱃머리]",
+              "learnerEnglish": "(2) 아랫니 [araenni → araenni] (lower teeth) · 콧물 [kolmul → konmul] (runny nose) · 뱃머리 [baenmeori → baetmeori] (bow of a boat)",
+              "learnerTamil": "(2) 아랫니[아랜니 → 아랜니] (கீழ் பற்கள்) · 콧물[콜물 → 콘물] (மூக்குச் சளி) · 뱃머리[밴머리 → 뱃머리] (படகின் முகப்பு)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "printedPage": 300,
+      "title": {
+        "korean": "어휘 2 · 체류 기간 연장 관련 어휘",
+        "sourceEnglish": "VOCABULARY 2 · Extension of Stay",
+        "learnerTamil": "சொற்கள் 2 · தங்கியிருக்கும் கால நீட்டிப்பு"
+      },
+      "image": "/images/chapter-59/source-pages/page-300.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "extension-of-stay",
+          "kind": "vocabulary",
+          "title": {
+            "korean": "체류 기간 연장 관련 어휘",
+            "sourceEnglish": "Extension of Stay",
+            "learnerTamil": "தங்கியிருக்கும் கால நீட்டிப்பு தொடர்பான சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 300,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/vocabulary/extension-of-stay.webp",
+            "alt": "Printed page 300 ten pictured extension-of-stay words, from staying and period of stay to a job seeker, a voluntary departure form, and receiving permission.",
+            "width": 1275,
+            "height": 1160
+          },
+          "vocabularyIds": [
+            "ch59-v020",
+            "ch59-v021",
+            "ch59-v022",
+            "ch59-v023",
+            "ch59-v024",
+            "ch59-v025",
+            "ch59-v026",
+            "ch59-v027",
+            "ch59-v028",
+            "ch59-v029"
+          ]
+        },
+        {
+          "id": "extension-related-words",
+          "kind": "related-words",
+          "title": {
+            "korean": "관련 어휘",
+            "learnerEnglish": "Related words",
+            "learnerTamil": "தொடர்புடைய சொற்கள்"
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 300,
+            "verification": "verified",
+            "note": "The blue strip below the pictures contains ten related words in three lines."
+          },
+          "vocabularyIds": [
+            "ch59-v030",
+            "ch59-v031",
+            "ch59-v032",
+            "ch59-v033",
+            "ch59-v034",
+            "ch59-v035",
+            "ch59-v036",
+            "ch59-v037",
+            "ch59-v038",
+            "ch59-v039"
+          ]
+        },
+        {
+          "id": "extension-conversations-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "알맞은 것을 골라 대화를 완성하세요.",
+            "sourceEnglish": "Complete the conversations with the correct options.",
+            "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 5,
+            "printedPage": 300,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/extension-of-stay-conversations.webp",
+            "alt": "Printed page 300 word bank of 체류 기간 만료일, 구직자, 체류 가능 기간, and 사업장 변경 가능 횟수, and four unanswered conversations.",
+            "width": 1275,
+            "height": 730
+          },
+          "activities": [
+            {
+              "id": "extension-conversation-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "알맞은 것을 골라 대화를 완성하세요.",
+                "sourceEnglish": "Complete the conversations with the correct options.",
+                "learnerTamil": "பொருத்தமானதைத் தேர்ந்தெடுத்து உரையாடல்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "체류 기간 만료일 · 구직자 · 체류 가능 기간 · 사업장 변경 가능 횟수",
+                  "learnerEnglish": "expiration date of period of stay · job seeker · permitted length of stay · number of times permitted to change workplace",
+                  "learnerTamil": "தங்கியிருக்கும் காலம் முடியும் நாள் · வேலை தேடுபவர் · தங்க அனுமதிக்கப்பட்ட காலம் · பணியிடத்தை மாற்ற அனுமதிக்கப்பட்ட முறைகள்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "extension-conversation-1",
+                  "prompt": {
+                    "korean": "가: 한국에서 일하면서 몇 번까지 직장을 바꿀 수 있어요?\n나: 처음 3년 동안 ____________________은/는 세 번이에요.",
+                    "learnerEnglish": "A: While working in Korea, how many times can I change jobs?\nB: For the first three years, the ____________________ is three times.",
+                    "learnerTamil": "அ: கொரியாவில் வேலை செய்யும்போது எத்தனை முறை வரை வேலையை மாற்றலாம்?\nஆ: முதல் 3 ஆண்டுகளில் ____________________ மூன்று முறை."
+                  }
+                },
+                {
+                  "id": "extension-conversation-2",
+                  "prompt": {
+                    "korean": "가: 귀국할 날이 얼마 안 남았지요? ____________________이/가 언제예요?\n나: 5월 23일인데 체류 기간을 연장할 거예요.",
+                    "learnerEnglish": "A: There isn't much time left until you return home, right? When is the ____________________?\nB: It's May 23, but I'll extend my period of stay.",
+                    "learnerTamil": "அ: சொந்த நாட்டிற்குத் திரும்பும் நாள் அதிகம் இல்லை அல்லவா? ____________________ எப்போது?\nஆ: மே 23, ஆனால் தங்கியிருக்கும் காலத்தை நீட்டுவேன்."
+                  }
+                },
+                {
+                  "id": "extension-conversation-3",
+                  "prompt": {
+                    "korean": "가: 지금 새 직장을 찾고 있는데 ____________________은/는 체류 기간을 연장할 수 없어요?\n나: 아니요, 구직등록필증을 발급받은 후 90일 안에 신청하면 돼요.",
+                    "learnerEnglish": "A: I'm looking for a new job now. Can't a ____________________ extend their period of stay?\nB: No, you can apply within 90 days after receiving the job seeker registration certificate.",
+                    "learnerTamil": "அ: இப்போது புதிய வேலையைத் தேடுகிறேன், ____________________ தங்கியிருக்கும் காலத்தை நீட்ட முடியாதா?\nஆ: இல்லை, வேலை தேடுவோர் பதிவுச் சான்றைப் பெற்ற பிறகு 90 நாட்களுக்குள் விண்ணப்பித்தால் போதும்."
+                  }
+                },
+                {
+                  "id": "extension-conversation-4",
+                  "prompt": {
+                    "korean": "가: E-9 비자를 받았는데 한국에서 몇 년 동안 일할 수 있어요?\n나: ____________________은/는 4년 10개월이에요. 3년 일하고 체류 기간을 연장하면 1년 10개월 더 일할 수 있어요.",
+                    "learnerEnglish": "A: I received an E-9 visa. How many years can I work in Korea?\nB: The ____________________ is 4 years and 10 months. If you work 3 years and extend your period of stay, you can work 1 year and 10 months more.",
+                    "learnerTamil": "அ: E-9 விசா கிடைத்தது, கொரியாவில் எத்தனை ஆண்டுகள் வேலை செய்யலாம்?\nஆ: ____________________ 4 ஆண்டு 10 மாதங்கள். 3 ஆண்டுகள் வேலை செய்து காலத்தை நீட்டினால் மேலும் 1 ஆண்டு 10 மாதங்கள் வேலை செய்யலாம்."
+                  }
+                }
+              ],
+              "note": "All four printed answer lines remain empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "printedPage": 301,
+      "title": {
+        "korean": "문법 2 · -는지/(으)ㄴ지",
+        "sourceEnglish": "GRAMMAR 2 · -는지/(으)ㄴ지",
+        "learnerTamil": "இலக்கணம் 2 · -는지/(으)ㄴ지"
+      },
+      "image": "/images/chapter-59/source-pages/page-301.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "neunji-grammar",
+          "kind": "grammar",
+          "title": {
+            "korean": "-는지/(으)ㄴ지",
+            "learnerEnglish": "Grammar: -는지/(으)ㄴ지",
+            "learnerTamil": "‘…-ஆ’ என ஊகிக்கும் -는지/(으)ㄴ지"
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/grammar/neunji-pattern.webp",
+            "alt": "Printed page 301 explanation of -는지/(으)ㄴ지 in Korean and English with a conjugation table and three examples.",
+            "width": 1485,
+            "height": 645
+          },
+          "paragraphs": [
+            {
+              "korean": "‘-는지/(으)ㄴ지’는 동사, 형용사에 붙어 앞의 내용이 확실하지는 않지만 뒤의 내용에 대한 근거거나 이유가 됨을 나타낸다.",
+              "sourceEnglish": "‘-는지/(으)ㄴ지’ is attached to verbs and adjectives, indicating that although the previous content is uncertain, it becomes the basis or reason for the following content.",
+              "learnerTamil": "‘-는지/(으)ㄴ지’ வினைச்சொல், பண்புச்சொல்லுடன் சேர்ந்து, முன் பகுதி உறுதியாகத் தெரியாவிட்டாலும் அது பின் பகுதிக்கு அடிப்படையோ காரணமோ ஆகும் என்று காட்டுகிறது."
+            },
+            {
+              "korean": "동사, 있다/없다 → -는지 (걸리다 → 걸리는지)",
+              "learnerEnglish": "verbs, 있다/없다 → -는지 (걸리다 → 걸리는지)",
+              "learnerTamil": "வினைச்சொல், 있다/없다 → -는지 (걸리다 → 걸리는지) — வினைச்சொல்லுடன் -는지 சேர்க்கவும்."
+            },
+            {
+              "korean": "형용사 받침 ○ → -은지 (넓다 → 넓은지)",
+              "learnerEnglish": "adjectives with a final consonant → -은지 (넓다 → 넓은지)",
+              "learnerTamil": "வேர் மெய்யெழுத்தில் முடியும் 형용사와 -은지 சேர்க்கவும் (넓다 → 넓은지)."
+            },
+            {
+              "korean": "형용사 받침 ×, 받침 ‘ㄹ’ → -ㄴ지 (유명하다 → 유명한지 · 힘들다 → 힘든지)",
+              "learnerEnglish": "adjectives without a final consonant or with ‘ㄹ’ → -ㄴ지 (유명하다 → 유명한지 · 힘들다 → 힘든지)",
+              "learnerTamil": "வேர் உயிரெழுத்தில் அல்லது ㄹ-இல் முடியும் 형용사와 -ㄴ지 சேர்க்கவும் (유명하다 → 유명한지 · 힘들다 → 힘든지)."
+            }
+          ],
+          "examples": [
+            {
+              "korean": "아궁 씨가 지금 일하는지 전화를 안 받네요.",
+              "learnerEnglish": "Agung isn't answering the phone, maybe because he's working now.",
+              "learnerTamil": "அகுங் அவர்கள் இப்போது வேலையில் இருக்கலாம், தொலைபேசி எடுக்கவில்லை."
+            },
+            {
+              "korean": "자하라 씨가 기분이 좋은지 표정이 밝아요.",
+              "learnerEnglish": "Zahra's expression is bright, maybe because she's in a good mood.",
+              "learnerTamil": "ஜஹாரா அவர்களின் மனநிலை நன்றாக இருக்கலாம், முகம் மலர்ந்திருக்கிறது."
+            },
+            {
+              "korean": "가: 아궁 씨가 일을 금방 배우네요. 나: 그렇지요? 동티모르에서도 같은 일을 한 경험이 있는지 잘하네요.",
+              "learnerEnglish": "A: Agung learns the work quickly.\nB: Right? Maybe because he has experience doing the same work in Timor-Leste, he does well.",
+              "learnerTamil": "அ: அகுங் அவர்கள் வேலையைச் சீக்கிரம் கற்றுக்கொள்கிறார்கள். ஆ: அப்படித்தானே? கிழக்கு திமோரிலும் இதே வேலை செய்த அனுபவம் இருக்கலாம், நன்றாகச் செய்கிறார்கள்."
+            }
+          ]
+        },
+        {
+          "id": "neunji-sentences-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 문장을 완성하세요.",
+            "sourceEnglish": "Complete the sentences as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/neunji-sentences.webp",
+            "alt": "Printed page 301 word bank of 아프다, 많다, 불다, 잘하다, and 마음에 들다, a completed example sentence, and four unanswered completions.",
+            "width": 1485,
+            "height": 680
+          },
+          "examples": [
+            {
+              "korean": "딜로바 씨가 아픈지 열이 나고 기침을 해요.",
+              "learnerEnglish": "Diloba has a fever and is coughing, maybe because she's sick.",
+              "learnerTamil": "திலோபா அவர்கள் நோய்வாய்ப்பட்டிருக்கலாம், காய்ச்சலும் இருமலும் உள்ளது."
+            }
+          ],
+          "activities": [
+            {
+              "id": "neunji-sentence-completion",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "[보기]와 같이 문장을 완성하세요.",
+                "sourceEnglish": "Complete the sentences as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போல வாக்கியங்களை நிறைவு செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "아프다 · 많다 · 불다 · 잘하다 · 마음에 들다",
+                  "learnerEnglish": "be sick · be many · blow · do well · be pleasing",
+                  "learnerTamil": "நோய்வாய்ப்படுதல் · அதிகமாக இருத்தல் · வீசுதல் · நன்றாகச் செய்தல் · பிடித்திருத்தல்"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "neunji-sentence-1",
+                  "prompt": {
+                    "korean": "(1) 바람이 강하게 ____________________ 창문이 흔들려요.",
+                    "learnerEnglish": "(1) The window is shaking, maybe because the wind is ____________________ strongly.",
+                    "learnerTamil": "(1) காற்று வலுவாக ____________________ ஜன்னல் அசைகிறது."
+                  }
+                },
+                {
+                  "id": "neunji-sentence-2",
+                  "prompt": {
+                    "korean": "(2) 마두 씨가 일을 ____________________ 동료들이 일하다가 모르는 게 있으면 마두 씨에게 물어요.",
+                    "learnerEnglish": "(2) When colleagues don't know something while working, they ask Madhu, maybe because Madhu ____________________ the work.",
+                    "learnerTamil": "(2) மாது அவர்கள் வேலையை ____________________ சக ஊழியர்கள் வேலையில் தெரியாதது இருந்தால் மாது அவர்களிடம் கேட்கிறார்கள்."
+                  }
+                },
+                {
+                  "id": "neunji-sentence-3",
+                  "prompt": {
+                    "korean": "(3) 출입국·외국인 사무소에 방문하려는 사람이 ____________________ 다음 주까지 예약이 다 찼어요.",
+                    "learnerEnglish": "(3) Reservations are full until next week, maybe because there are ____________________ people trying to visit the immigration office.",
+                    "learnerTamil": "(3) குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்குச் செல்ல விரும்புவோர் ____________________ அடுத்த வாரம் வரை முன்பதிவு நிரம்பிவிட்டது."
+                  }
+                },
+                {
+                  "id": "neunji-sentence-4",
+                  "prompt": {
+                    "korean": "(4) 자하라 씨는 근로 조건하고 임금이 ____________________ 그 회사에 불만 없이 잘 다니고 있어요.",
+                    "learnerEnglish": "(4) Zahra goes to work well without complaints, maybe because she ____________________ the working conditions and wages.",
+                    "learnerTamil": "(4) ஜஹாரா அவர்கள் வேலை நிலைமைகளும் ஊதியமும் ____________________ அதிருப்தி இன்றி அந்த நிறுவனத்தில் நன்றாக வேலை செய்கிறார்."
+                  }
+                }
+              ],
+              "note": "The printed example sentence is complete; the other four answer lines remain empty."
+            }
+          ]
+        },
+        {
+          "id": "neunji-speaking-practice",
+          "kind": "activity",
+          "title": {
+            "korean": "[보기]와 같이 말해 보세요.",
+            "sourceEnglish": "Practice speaking as shown in the example.",
+            "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 6,
+            "printedPage": 301,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/neunji-speaking.webp",
+            "alt": "Printed page 301 completed speaking example about extending a period of stay with a job seeker registration certificate, and three picture speaking prompts.",
+            "width": 1500,
+            "height": 640
+          },
+          "examples": [
+            {
+              "korean": "가: 요즘 마두 씨 소식을 들었어요?\n나: 체류 기간을 연장하고 싶은지 지방고용노동관서에서 구직등록필증을 받았다고 해요.",
+              "learnerEnglish": "A: Have you heard news of Madhu these days?\nB: I heard that, maybe because he wants to extend his period of stay, he received a job seeker registration certificate at the regional employment and labor office.",
+              "learnerTamil": "அ: சமீபத்தில் மாது அவர்களின் செய்தி கேள்விப்பட்டீர்களா?\nஆ: தங்கியிருக்கும் காலத்தை நீட்ட விரும்பலாம், பிராந்திய வேலைவாய்ப்பு அலுவலகத்தில் வேலை தேடுவோர் பதிவுச் சான்றைப் பெற்றதாகச் சொல்கிறார்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "neunji-speaking-prompts",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "[보기]와 같이 말해 보세요.",
+                "sourceEnglish": "Practice speaking as shown in the example.",
+                "learnerTamil": "எடுத்துக்காட்டைப் போலப் பேசிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "체류 기간 만료일이 얼마 남지 않았다 / 체류 기간 연장 서류를 준비하다",
+                  "learnerEnglish": "there isn't much time left until the expiration date of the period of stay / prepare the extension documents",
+                  "learnerTamil": "தங்கியிருக்கும் காலம் முடிய அதிக நாள் இல்லை / கால நீட்டிப்பு ஆவணங்களைத் தயார் செய்தல்"
+                },
+                {
+                  "korean": "일하고 있는 공장에 문제가 있다 / 작업장을 옮기다",
+                  "learnerEnglish": "there is a problem at the factory where I work / move workplaces",
+                  "learnerTamil": "வேலை செய்யும் தொழிற்சாலையில் பிரச்சினை உள்ளது / பணியிடத்தை மாற்றுதல்"
+                },
+                {
+                  "korean": "체류 기간 연장 허가를 받았다 / 1년 10개월 더 일하다",
+                  "learnerEnglish": "received permission to extend the period of stay / work 1 year and 10 months more",
+                  "learnerTamil": "தங்கியிருக்கும் கால நீட்டிப்புக்கு அனுமதி கிடைத்தது / மேலும் 1 ஆண்டு 10 மாதங்கள் வேலை செய்தல்"
+                }
+              ],
+              "note": "The printed example dialogue is complete; all three picture prompts remain speaking prompts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 302,
+      "title": {
+        "korean": "대화 2 · 유용한 표현",
+        "sourceEnglish": "CONVERSATION 2 · USEFUL EXPRESSION",
+        "learnerTamil": "உரையாடல் 2 · பயனுள்ள சொற்றொடர்"
+      },
+      "image": "/images/chapter-59/source-pages/page-302.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "extension-help-conversation",
+          "kind": "conversation",
+          "title": {
+            "korean": "대화",
+            "sourceEnglish": "CONVERSATION",
+            "learnerTamil": "உரையாடல்"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 302,
+            "verification": "verified",
+            "note": "Printed audio track 320; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/conversation/extension-of-stay-help.webp",
+            "alt": "Printed page 302 conversation between Madhu and Zahra about extending Madhu's period of stay, with a photo of a man and woman talking outside a factory.",
+            "width": 1389,
+            "height": 765
+          },
+          "audio": {
+            "track": 320,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "dialogue": [
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "자하라 씨, 제 체류 기간이 4개월 정도 남았는데, 어떻게 해야 돼요?",
+                  "sourceEnglish": "Zahra, there's about four months left of my period of stay, what should I do?",
+                  "learnerTamil": "ஜஹாரா அவர்களே, எனது தங்கியிருக்கும் காலம் சுமார் 4 மாதங்கள் மீதமுள்ளது, என்ன செய்ய வேண்டும்?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahra",
+              "lines": [
+                {
+                  "korean": "아, 그래요? 좀 여유가 있지만 빨리 체류 기간 연장 허가 신청을 하면 좋겠네요. 지난번에 해 봐서 방법을 알아요. 도와줄까요?",
+                  "sourceEnglish": "Oh, really? You still have some time, but it would be good to apply for an extension of stay soon. I've done it before, so I know how to do it. Shall I help you?",
+                  "learnerTamil": "ஓ, அப்படியா? சிறிது நேரம் இருக்கிறது, ஆனால் தங்கியிருக்கும் கால நீட்டிப்பு அனுமதியைச் சீக்கிரம் விண்ணப்பித்தால் நன்றாக இருக்கும். கடந்த முறை செய்ததால் முறை தெரியும். உதவட்டுமா?"
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "네, 좀 도와주세요. 제 친구한테 신청 방법을 물어봤는데 요즘 너무 바쁜지 연락이 없어요.",
+                  "sourceEnglish": "Yes, please help me. I asked my friend, but he hasn't contacted me because he has been so busy lately.",
+                  "learnerTamil": "ஆம், கொஞ்சம் உதவுங்கள். நண்பரிடம் விண்ணப்ப முறையைக் கேட்டேன், ஆனால் சமீபத்தில் மிகவும் பிஸியா என்று தொடர்பே இல்லை."
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahra",
+              "lines": [
+                {
+                  "korean": "고민이 많았겠어요. 체류 기간 연장 허가 신청은 혼자 할 수 없어요. 팀장님한테 체류 기간을 연장하고 싶다고 하면 체류 기간 연장에 필요한 서류를 준비해 줄 거예요.",
+                  "sourceEnglish": "You must have been worried so much. You can't apply for an extension of stay by yourself. If you tell your timjangnim you want to extend your stay he'll prepare the necessary documents for you.",
+                  "learnerTamil": "நிறையக் கவலைப்பட்டிருப்பீர்கள். தங்கியிருக்கும் கால நீட்டிப்பு அனுமதி விண்ணப்பத்தைத் தனியாகச் செய்ய முடியாது. 팀장님께 நீட்ட விரும்புவதாகச் சொன்னால் தேவையான ஆவணங்களைத் தயார் செய்து தருவார்."
+                }
+              ]
+            },
+            {
+              "speaker": "마두",
+              "speakerEnglish": "Madhu",
+              "lines": [
+                {
+                  "korean": "다른 건 더 필요한 거 없어요?",
+                  "sourceEnglish": "What should I do after receiving those documents?",
+                  "learnerTamil": "வேறு தேவையானது இல்லையா?"
+                }
+              ]
+            },
+            {
+              "speaker": "자하라",
+              "speakerEnglish": "Zahra",
+              "lines": [
+                {
+                  "korean": "음, 여권하고 외국인 등록증 챙겨 가면 돼요. 출입국·외국인 사무소에 가기 전에 방문 예약 신청하고요.",
+                  "sourceEnglish": "Apply for an appointment at the immigration office. When you go to the immigration office, make sure to bring your passport and residence card with you.",
+                  "learnerTamil": "ம், கடவுச்சீட்டையும் வெளிநாட்டினர் பதிவு அட்டையையும் எடுத்துச் சென்றால் போதும். குடிவரவு அலுவலகத்திற்குப் போவதற்கு முன் வருகை முன்பதிவை விண்ணப்பிக்கவும்."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "extension-help-answer-me",
+          "kind": "activity",
+          "title": {
+            "korean": "대답해 봐요!",
+            "sourceEnglish": "ANSWER ME!",
+            "learnerTamil": "பதிலளியுங்கள்!"
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 302,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/extension-of-stay-answer-me.webp",
+            "alt": "Printed page 302 two unanswered comprehension questions about how long Madhu has left and what he must ask his team leader for.",
+            "width": 1321,
+            "height": 240
+          },
+          "activities": [
+            {
+              "id": "extension-help-comprehension",
+              "kind": "open-response",
+              "instructions": {
+                "korean": "대화 내용을 생각하며 대답해 보세요.",
+                "learnerEnglish": "Answer the questions using the conversation.",
+                "learnerTamil": "உரையாடலை அடிப்படையாகக் கொண்டு வினாக்களுக்கு பதிலளியுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "extension-help-question-1",
+                  "prompt": {
+                    "korean": "마두 씨의 체류 기간 만료일은 얼마나 남았어요?",
+                    "sourceEnglish": "How much time does Madhu have until his period of stay expires?",
+                    "learnerTamil": "மாது அவர்களின் தங்கியிருக்கும் காலம் முடிய எவ்வளவு நேரம் மீதமுள்ளது?"
+                  }
+                },
+                {
+                  "id": "extension-help-question-2",
+                  "prompt": {
+                    "korean": "마두 씨가 팀장님에게 부탁해야 하는 것은 뭐예요?",
+                    "sourceEnglish": "What does Madhu need to ask his timjangnim for?",
+                    "learnerTamil": "மாது அவர்கள் 팀장님께க் கேட்க வேண்டியது என்ன?"
+                  }
+                }
+              ],
+              "note": "Both printed comprehension questions remain unanswered."
+            }
+          ]
+        },
+        {
+          "id": "workplace-change-speaking",
+          "kind": "activity",
+          "title": {
+            "korean": "제시된 표현을 활용하여 대화해 보세요.",
+            "sourceEnglish": "Practice speaking using the provided expressions.",
+            "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 302,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/workplace-change-speaking.webp",
+            "alt": "Printed page 302 drawing of a woman and a worried man, two speaking cue sets, and a completed sample dialogue about a friend whose contract is ending.",
+            "width": 1321,
+            "height": 590
+          },
+          "examples": [
+            {
+              "korean": "가: 친구가 일하고 있는 회사와의 계약이 곧 끝나는데 빨리 사업장 변경을 신청하고 싶대요.\n나: 친구가 마음이 급하겠어요.\n가: 혹시 우리 회사에서 일할 수 있어요?\n나: 저는 잘 모르겠네요. 팀장님께 물어보세요.",
+              "learnerEnglish": "A: My friend's contract with the company where he works is ending soon, and he wants to apply quickly to change workplaces.\nB: Your friend must be in a hurry.\nA: By any chance, could he work at our company?\nB: I'm not sure. Please ask the team leader.",
+              "learnerTamil": "அ: நண்பர் வேலை செய்யும் நிறுவனத்துடனான ஒப்பந்தம் விரைவில் முடிகிறது, சீக்கிரம் பணியிட மாற்றத்தை விண்ணப்பிக்க விரும்புகிறார்.\nஆ: நண்பர் அவசரப்படுவார்.\nஅ: ஒருவேளை எங்கள் நிறுவனத்தில் வேலை செய்யலாமா?\nஆ: எனக்கு நன்றாகத் தெரியாது. 팀장님께க் கேளுங்கள்."
+            }
+          ],
+          "activities": [
+            {
+              "id": "workplace-change-speaking-cues",
+              "kind": "speaking",
+              "instructions": {
+                "korean": "제시된 표현을 활용하여 대화해 보세요.",
+                "sourceEnglish": "Practice speaking using the provided expressions.",
+                "learnerTamil": "கொடுக்கப்பட்ட சொற்றொடர்களைப் பயன்படுத்தி உரையாடிப் பயிற்சி செய்யுங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "promptItems": [
+                {
+                  "korean": "일하고 있는 회사와의 계약이 곧 끝나다, 사업장 변경을 신청하다, 우리 회사에서 일하다",
+                  "learnerEnglish": "the contract with the company where he works is ending soon, apply to change workplaces, work at our company",
+                  "learnerTamil": "வேலை செய்யும் நிறுவனத்துடனான ஒப்பந்தம் விரைவில் முடிதல், பணியிட மாற்றத்தை விண்ணப்பித்தல், எங்கள் நிறுவனத்தில் வேலை செய்தல்"
+                },
+                {
+                  "korean": "체류 기간이 곧 만료되다, 체류 기간을 연장하다, 신청 방법을 알려 주다",
+                  "learnerEnglish": "the period of stay expires soon, extend the period of stay, tell how to apply",
+                  "learnerTamil": "தங்கியிருக்கும் காலம் விரைவில் முடிதல், காலத்தை நீட்டுதல், விண்ணப்ப முறையைச் சொல்லுதல்"
+                }
+              ],
+              "note": "The printed dialogue is a completed example; both cue sets remain speaking prompts."
+            }
+          ]
+        },
+        {
+          "id": "useful-expression-do-not-get-distracted",
+          "kind": "useful-expression",
+          "title": {
+            "korean": "한눈 팔면 안 돼요.",
+            "sourceEnglish": "Don't get distracted.",
+            "learnerTamil": "கவனம் சிதறக் கூடாது."
+          },
+          "source": {
+            "pdfPage": 7,
+            "printedPage": 302,
+            "verification": "verified",
+            "note": "Printed audio track 321; no playable recording was supplied or found."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/useful-expression/do-not-get-distracted.webp",
+            "alt": "Printed page 302 useful expression 한눈 팔면 안 돼요., meaning ‘Don't get distracted.’, with a short exchange about being careful when using a machine.",
+            "width": 1321,
+            "height": 250
+          },
+          "audio": {
+            "track": 321,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "examples": [
+            {
+              "korean": "가: 한눈 팔면 안 돼요. 기계를 사용할 때에는 위험해요.",
+              "sourceEnglish": "Don't get distracted. It's dangerous when using the machine.",
+              "learnerTamil": "அ: கவனம் சிதறக் கூடாது. இயந்திரத்தைப் பயன்படுத்தும்போது ஆபத்தானது."
+            },
+            {
+              "korean": "나: 네, 주의할게요.",
+              "sourceEnglish": "Yes, I'll be careful.",
+              "learnerTamil": "ஆ: சரி, கவனமாக இருப்பேன்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 303,
+      "title": {
+        "korean": "문화와 정보 · 외국인 등록(증)",
+        "sourceEnglish": "CULTURE & INFORMATION · Foreigner Registration (Residence Card)",
+        "learnerTamil": "கலாச்சாரமும் தகவலும் · வெளிநாட்டினர் பதிவு(அட்டை)"
+      },
+      "image": "/images/chapter-59/source-pages/page-303.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "registration-culture",
+          "kind": "culture",
+          "title": {
+            "korean": "외국인 등록(증)",
+            "sourceEnglish": "Foreigner Registration (Residence Card)",
+            "learnerTamil": "வெளிநாட்டினர் பதிவு(அட்டை)"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 303,
+            "verification": "verified",
+            "note": "The culture page explains foreigner registration in four Korean paragraphs with printed English translations, printed in two columns over a background residence card image."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/culture/foreigner-registration-explained.webp",
+            "alt": "Printed page 303 culture page explaining foreigner registration under the Immigration Act: who must register within 90 days, what the residence card shows and is used for, which documents are needed, and reporting changes within 15 days.",
+            "width": 1328,
+            "height": 1575
+          },
+          "paragraphs": [
+            {
+              "korean": "「출입국관리법」에 따르면, 외국인이 입국한 날부터 90일을 초과하여 대한민국에 체류하기 위해서는 입국한 날부터 90일 이내에 본인의 체류지를 관할하는 지방출입국·외국인관서(사무소 등)에 외국인 등록을 해야 합니다. 따라서 외국인 근로자는 1년 이상의 근로계약을 체결하고 한국에 입국했기 때문에 반드시 외국인 등록을 해야 합니다.",
+              "sourceEnglish": "In accordance with the Immigration Act, in order for a foreigner to stay in the Republic of Korea for more than 90 days from the date of entry, they must register as a foreigner at the local immigration office (or related offices) overseeing their place of residence within 90 days of their entry. Therefore, because foreign workers enter Korea with an employment contract of over one year, they are required to complete foreigner registration.",
+              "learnerTamil": "「출입국관리법」-இன்படி, வெளிநாட்டினர் நுழைந்த நாளிலிருந்து 90 நாட்களுக்கு மேல் கொரியாவில் தங்க, நுழைந்து 90 நாட்களுக்குள் தமது வசிப்பிடத்தைக் கண்காணிக்கும் உள்ளூர் குடிவரவு·வெளிநாட்டினர் அலுவலகத்தில் வெளிநாட்டினராகப் பதிவு செய்ய வேண்டும். எனவே 1 ஆண்டுக்கு மேலான வேலை ஒப்பந்தத்துடன் கொரியாவுக்கு வந்த வெளிநாட்டுத் தொழிலாளர்கள் கண்டிப்பாகப் பதிவு செய்ய வேண்டும்."
+            },
+            {
+              "korean": "외국인 등록은 국내에 장기 체류 중인 외국인의 현황을 파악하고, 아울러 여러 가지 편의를 제공하기 위하여 실시되고 있습니다. 외국인 등록증은 은행 계좌를 개설하거나 휴대전화 개통 신청, 주거 계약 등 다양한 상황에서 신분증으로 사용될 수 있습니다. 외국인 등록증에는 개인에게 주어진 외국인 등록번호와 함께 성명, 국가/지역, 체류 자격이 함께 표시됩니다.",
+              "sourceEnglish": "Foreigner registration is conducted to monitor the status of foreigners residing long-term in the country and to provide foreign residents with various conveniences. The residence card can be used as identification for various situations, such as opening a bank account, applying for a mobile phone plan, or signing a housing contract. The card includes the foreign registration number assigned to the individual, as well as their name, country/region of origin, and residency status.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு, நாட்டில் நீண்ட காலம் தங்கியிருக்கும் வெளிநாட்டினரின் நிலையைப் புரிந்துகொள்ளவும், பல வசதிகளை வழங்கவும் செய்யப்படுகிறது. வெளிநாட்டினர் பதிவு அட்டையை வங்கிக் கணக்கு திறத்தல், கைபேசி இணைப்பு விண்ணப்பம், வீட்டு ஒப்பந்தம் போன்ற பல சூழ்நிலைகளில் அடையாள அட்டையாகப் பயன்படுத்தலாம். அட்டையில் தனிநபருக்கு வழங்கப்பட்ட பதிவு எண்ணுடன் பெயர், நாடு/பிராந்தியம், தங்குதல் தகுதி ஆகியவை காட்டப்படும்."
+            },
+            {
+              "korean": "외국인 등록증을 신청할 때에는 통합신청서, 여권, 사진과 ‘체류지 입증 서류’가 필요합니다. 기숙사에서 사는 경우에는 회사로부터 받은 숙소 제공 확인서를 제출하고, 따로 집을 얻어 사는 경우에는 임대차 계약서를 제출하면 됩니다. 그리고 회사에서 받은 ‘사업자 등록증 사본’을 제출해야 하며, 경우에 따라서는 법무부가 지정한 의료기관에서 발행한 ‘마약 검사 확인서’를 제출해야 할 수 있습니다.",
+              "sourceEnglish": "When applying for a residence card, an application form, passport, photo, and proof of residence document are required. If you are living in a dormitory, a confirmation of accommodation from the company must be submitted, and if renting your own place, a lease agreement must be provided. Additionally, a copy of the company's business registration certificate and a drug test confirmation form issued by a medical institution designated by the Ministry of Justice must also be submitted.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு அட்டைக்கு விண்ணப்பிக்கும்போது ஒருங்கிணைந்த விண்ணப்பப் படிவம், கடவுச்சீட்டு, புகைப்படம் மற்றும் ‘வசிப்பிட நிரூபண ஆவணம்’ தேவை. விடுதியில் வசித்தால் நிறுவனத்திடம் இருந்து பெற்ற தங்குமிட வழங்கல் உறுதிப்படுத்தலைச் சமர்ப்பிக்கவும்; தனியாக வீடு பெற்று வசித்தால் வாடகை ஒப்பந்தத்தைச் சமர்ப்பித்தால் போதும். மேலும் நிறுவனத்திடம் இருந்து பெற்ற ‘வணிகப் பதிவுச் சான்று நகலை’ச் சமர்ப்பிக்க வேண்டும்; சில சமயங்களில் நீதி அமைச்சகம் நியமித்த மருத்துவ நிறுவனம் வழங்கிய ‘போதைப்பொருள் பரிசோதனை உறுதிப்படுத்தலை’யும் சமர்ப்பிக்க வேண்டியிருக்கும்."
+            },
+            {
+              "korean": "모든 서류가 준비되면 하이코리아 홈페이지(http://www.hikorea.go.kr)에서 방문 예약 신청하고, 관할 지방출입국·외국인 관서(사무소 등)를 방문하여 외국인 등록증을 신청하면 됩니다. 정해진 기간 내에 외국인 등록을 하지 않으면 불법 체류로 간주되어 처벌을 받을 수 있습니다. 또한 국적이나 여권이 변경된 경우에는 사유가 발생한 날로부터 15일 이내에 외국인 등록사항 변경 신고를 해야 합니다.",
+              "sourceEnglish": "Once all the documents are prepared, you can make an appointment on the HiKorea website (http://www.hikorea.go.kr) and visit the local immigration office (or related office) to apply for the residence card. Failure to complete foreigner registration within the designated period may result in being considered as an illegal resident, which can lead to penalties. Additionally, if there are changes to your nationality or passport, you must report the changes to your foreign registration details within 15 days of the occurrence.",
+              "learnerTamil": "எல்லா ஆவணங்களும் தயாரானால் ஹைகொரியா இணையதளத்தில்(http://www.hikorea.go.kr) வருகை முன்பதிவை விண்ணப்பித்து, அதிகார வரம்புள்ள உள்ளூர் குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்குச் சென்று விண்ணப்பித்தால் போதும். நிர்ணயிக்கப்பட்ட காலத்திற்குள் பதிவு செய்யாவிட்டால் சட்டவிரோதமாகத் தங்கியவராகக் கருதப்பட்டுத் தண்டனை பெறலாம். குடியுரிமை அல்லது கடவுச்சீட்டு மாறினால், காரணம் ஏற்பட்ட நாளிலிருந்து 15 நாட்களுக்குள் பதிவு விவர மாற்றத்தை அறிவிக்க வேண்டும்."
+            }
+          ]
+        },
+        {
+          "id": "registration-self-assessment",
+          "kind": "self-assessment",
+          "title": {
+            "korean": "확인해요 · self assessment",
+            "sourceEnglish": "SELF ASSESSMENT",
+            "learnerTamil": "சுய மதிப்பீடு"
+          },
+          "source": {
+            "pdfPage": 8,
+            "printedPage": 303,
+            "verification": "verified",
+            "note": "All three printed self-assessment checkboxes are empty and unmarked."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/practice/self-assessment.webp",
+            "alt": "Printed page 303 three self-assessment statements with all checkboxes blank.",
+            "width": 1321,
+            "height": 310
+          },
+          "selfAssessmentIds": [
+            "foreigner-registration-procedure-questions",
+            "extension-of-stay-method",
+            "speculate-reason"
+          ],
+          "paragraphs": [
+            {
+              "korean": "외국인 등록 절차에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about the foreigner registration procedure.",
+              "learnerTamil": "வெளிநாட்டினர் பதிவு நடைமுறை பற்றிக் கேட்டுப் பதிலளிக்க என்னால் முடியும்."
+            },
+            {
+              "korean": "체류 기간 연장 방법에 대해 묻고 대답할 수 있다.",
+              "sourceEnglish": "I can ask and answer questions about how to extend the stay of one's residence.",
+              "learnerTamil": "தங்கியிருக்கும் காலத்தை நீட்டும் முறை பற்றிக் கேட்டுப் பதிலளிக்க என்னால் முடியும்."
+            },
+            {
+              "korean": "어떤 상황이나 상태의 이유를 추측하여 말할 수 있다.",
+              "sourceEnglish": "I can speculate about the reason for a certain situation or condition.",
+              "learnerTamil": "ஒரு சூழ்நிலை அல்லது நிலையின் காரணத்தை ஊகித்துச் சொல்ல என்னால் முடியும்."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": 304,
+      "title": {
+        "korean": "읽기 · EPS-TOPIK",
+        "sourceEnglish": "READING · EPS-TOPIK",
+        "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+      },
+      "image": "/images/chapter-59/source-pages/page-304.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-reading",
+          "kind": "reading",
+          "title": {
+            "korean": "읽기",
+            "sourceEnglish": "READING · EPS-TOPIK",
+            "learnerTamil": "வாசிப்பு · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 9,
+            "printedPage": 304,
+            "verification": "verified"
+          },
+          "illustration": {
+            "src": "/images/chapter-59/reading/immigration-act-reading.webp",
+            "alt": "Printed page 304 EPS-TOPIK reading section with five questions, including a chat conversation between Yusuf and Dian, and no marked answers.",
+            "width": 1321,
+            "height": 2091
+          },
+          "paragraphs": [
+            {
+              "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+              "learnerEnglish": "Choose the sentence whose underlined part is correct.",
+              "learnerTamil": "பின்வருவனவற்றில் அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+              "learnerEnglish": "Choose the most suitable item for the blank.",
+              "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+              "learnerEnglish": "Read the text and choose the statement that matches it.",
+              "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "다음은 무엇에 대한 설명입니까?",
+              "learnerEnglish": "What is the following an explanation of?",
+              "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-reading-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed reading questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து வாசிப்பு வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "reading-question-1",
+                  "prompt": {
+                    "korean": "다음 중 밑줄 친 부분이 맞는 문장을 고르십시오.",
+                    "learnerEnglish": "Choose the sentence whose underlined part is correct.",
+                    "learnerTamil": "பின்வருவனவற்றில் அடிக்கோடிட்ட பகுதி சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-1-option-1",
+                      "text": {
+                        "korean": "① 오늘은 작업이 빨리 끝났는 편이에요.",
+                        "learnerEnglish": "① Today the work ended quickly, it seems.",
+                        "learnerTamil": "① இன்று வேலை சீக்கிரம் முடிந்துவிட்டதுபோலத் தெரிகிறது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-2",
+                      "text": {
+                        "korean": "② 타설했다가 갑자기 비가 와서 작업을 중단했어요.",
+                        "learnerEnglish": "② I was pouring concrete when rain suddenly came and stopped the work.",
+                        "learnerTamil": "② கான்கிரீட் ஊற்றிக்கொண்டிருந்தபோது திடீரென மழை வந்து வேலையை நிறுத்தினேன்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-3",
+                      "text": {
+                        "korean": "③ 제가 재고를 파악하면서 아궁 씨가 물건을 옮겨요.",
+                        "learnerEnglish": "③ While I check the inventory, Agung moves the goods.",
+                        "learnerTamil": "③ நான் இருப்பைப் பார்க்கும்போது அகுங் அவர்கள் பொருட்களை நகர்த்துகிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-1-option-4",
+                      "text": {
+                        "korean": "④ 외국인 등록증을 잃어버리더라도 다시 발급받을 수 있어요.",
+                        "learnerEnglish": "④ Even if you lose your residence card, you can be issued another one.",
+                        "learnerTamil": "④ வெளிநாட்டினர் பதிவு அட்டையை இழந்தாலும் மீண்டும் பெறலாம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-2",
+                  "prompt": {
+                    "korean": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+                    "learnerEnglish": "Choose the most suitable item for the blank.",
+                    "learnerTamil": "வெற்றிடத்திற்கு மிகவும் பொருத்தமானதைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-2-option-1",
+                      "text": {
+                        "korean": "① 제출했습니다",
+                        "learnerEnglish": "① submitted",
+                        "learnerTamil": "① சமர்ப்பித்தேன்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-2",
+                      "text": {
+                        "korean": "② 혼합했습니다",
+                        "learnerEnglish": "② mixed",
+                        "learnerTamil": "② கலந்தேன்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-3",
+                      "text": {
+                        "korean": "③ 절단했습니다",
+                        "learnerEnglish": "③ cut",
+                        "learnerTamil": "③ வெட்டினேன்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-2-option-4",
+                      "text": {
+                        "korean": "④ 조절했습니다",
+                        "learnerEnglish": "④ adjusted",
+                        "learnerTamil": "④ சரிசெய்தேன்"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "외국인 등록증을 발급받기 위해 필요한 서류를 작성했습니다. 그리고 출입국·외국인 사무소에 방문해서 작성한 서류를 ____________________.",
+                      "learnerEnglish": "I filled out the documents needed to be issued a residence card. Then I visited the immigration office and ____________________ the documents I filled out.",
+                      "learnerTamil": "வெளிநாட்டினர் பதிவு அட்டையைப் பெறத் தேவையான ஆவணங்களை எழுதினேன். பின்னர் குடிவரவு·வெளிநாட்டினர் அலுவலகத்திற்குச் சென்று எழுதிய ஆவணங்களை ____________________."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-3",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the text and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-3-option-1",
+                      "text": {
+                        "korean": "① 유수프 씨는 체류 기간이 만료됐어요.",
+                        "learnerEnglish": "① Yusuf's period of stay has expired.",
+                        "learnerTamil": "① யூசுப் அவர்களின் தங்கியிருக்கும் காலம் முடிந்துவிட்டது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-2",
+                      "text": {
+                        "korean": "② 유수프 씨는 체류 기간 만료일을 몰라요.",
+                        "learnerEnglish": "② Yusuf doesn't know the expiration date of his period of stay.",
+                        "learnerTamil": "② யூசுப் அவர்களுக்குத் தங்கியிருக்கும் காலம் முடியும் நாள் தெரியாது."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-3",
+                      "text": {
+                        "korean": "③ 유수프 씨는 체류 기간 연장을 신청하려고 해요.",
+                        "learnerEnglish": "③ Yusuf is trying to apply for an extension of his period of stay.",
+                        "learnerTamil": "③ யூசுப் அவர்கள் தங்கியிருக்கும் கால நீட்டிப்பை விண்ணப்பிக்க முயல்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-3-option-4",
+                      "text": {
+                        "korean": "④ 유수프 씨는 지금 체류 기간 연장을 신청할 수 있어요.",
+                        "learnerEnglish": "④ Yusuf can apply for an extension of his period of stay now.",
+                        "learnerTamil": "④ யூசுப் அவர்கள் இப்போது தங்கியிருக்கும் கால நீட்டிப்பை விண்ணப்பிக்கலாம்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "유수프: 5개월 후에 체류 기간이 만료돼요. 지금 체류 기간 연장을 신청해야겠지요?\n디안: 지금은 신청 못 해요. 체류 기간 만료일 4개월 전부터 신청할 수 있어요.",
+                      "learnerEnglish": "Yusuf: My period of stay expires in 5 months. I should apply to extend it now, right?\nDian: You can't apply now. You can apply from 4 months before the expiration date of your period of stay.",
+                      "learnerTamil": "யூசுப்: 5 மாதங்களில் எனது தங்கியிருக்கும் காலம் முடியும். இப்போது நீட்டிப்பை விண்ணப்பிக்க வேண்டுமல்லவா?\nதியான்: இப்போது விண்ணப்பிக்க முடியாது. காலம் முடியும் நாளுக்கு 4 மாதங்களுக்கு முன்பிருந்து விண்ணப்பிக்கலாம்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-4",
+                  "prompt": {
+                    "korean": "다음은 무엇에 대한 설명입니까?",
+                    "learnerEnglish": "What is the following an explanation of?",
+                    "learnerTamil": "பின்வருவது எதைப் பற்றிய விளக்கம்?"
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-4-option-1",
+                      "text": {
+                        "korean": "① 체류 가능 기간",
+                        "learnerEnglish": "① permitted length of stay",
+                        "learnerTamil": "① தங்க அனுமதிக்கப்பட்ட காலம்"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-2",
+                      "text": {
+                        "korean": "② 구직 신청 방법",
+                        "learnerEnglish": "② how to apply for a job",
+                        "learnerTamil": "② வேலை விண்ணப்ப முறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-3",
+                      "text": {
+                        "korean": "③ 외국인 등록 절차",
+                        "learnerEnglish": "③ foreigner registration procedure",
+                        "learnerTamil": "③ வெளிநாட்டினர் பதிவு நடைமுறை"
+                      }
+                    },
+                    {
+                      "id": "reading-question-4-option-4",
+                      "text": {
+                        "korean": "④ 체류 기간 연장 허가",
+                        "learnerEnglish": "④ permission to extend the period of stay",
+                        "learnerTamil": "④ தங்கியிருக்கும் கால நீட்டிப்பு அனுமதி"
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "E-9 비자 근로자가 3년의 체류 기간을 초과하여 체류하고자 하는 경우 이것을 받아야 합니다.",
+                      "learnerEnglish": "An E-9 visa worker who wants to stay beyond a 3-year period of stay must receive this.",
+                      "learnerTamil": "E-9 விசா தொழிலாளி 3 ஆண்டு தங்கியிருக்கும் காலத்தைத் தாண்டித் தங்க விரும்பினால் இதைப் பெற வேண்டும்."
+                    }
+                  ]
+                },
+                {
+                  "id": "reading-question-5",
+                  "prompt": {
+                    "korean": "다음 글을 읽고 내용과 같은 것을 고르십시오.",
+                    "learnerEnglish": "Read the text and choose the statement that matches it.",
+                    "learnerTamil": "பகுதியைப் படித்து அதனுடன் பொருந்தும் கூற்றைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "reading-question-5-option-1",
+                      "text": {
+                        "korean": "① 인터넷으로 외국인 등록증을 발급받을 수 있습니다.",
+                        "learnerEnglish": "① You can be issued a residence card online.",
+                        "learnerTamil": "① இணையம் வழியாக வெளிநாட்டினர் பதிவு அட்டையைப் பெறலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-2",
+                      "text": {
+                        "korean": "② 외국인 등록에 필요한 서류는 인터넷으로 내면 됩니다.",
+                        "learnerEnglish": "② Documents needed for foreigner registration can be submitted online.",
+                        "learnerTamil": "② வெளிநாட்டினர் பதிவுக்குத் தேவையான ஆவணங்களை இணையத்தில் சமர்ப்பிக்கலாம்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-3",
+                      "text": {
+                        "korean": "③ 체류 기간이 90일이 넘지 않아도 외국인 등록을 해야 합니다.",
+                        "learnerEnglish": "③ Even if your stay is not over 90 days, you must register as a foreigner.",
+                        "learnerTamil": "③ தங்கியிருக்கும் காலம் 90 நாட்களைத் தாண்டாவிட்டாலும் வெளிநாட்டினராகப் பதிவு செய்ய வேண்டும்."
+                      }
+                    },
+                    {
+                      "id": "reading-question-5-option-4",
+                      "text": {
+                        "korean": "④ 출입국·외국인 사무소에 방문하기 전에 미리 예약해야 됩니다.",
+                        "learnerEnglish": "④ You must make a reservation in advance before visiting the immigration office.",
+                        "learnerTamil": "④ குடிவரவு அலுவலகத்திற்குச் செல்வதற்கு முன் முன்பதிவு செய்ய வேண்டும்."
+                      }
+                    }
+                  ],
+                  "stimulus": [
+                    {
+                      "korean": "대한민국에서 90일을 초과하여 체류하려고 하는 외국인은 외국인 등록을 해야 합니다. 외국인 등록을 하려면 먼저 필요한 서류를 준비해서 인터넷으로 출입국·외국인 사무소 방문 예약을 신청합니다. 그리고 예약일에 출입국·외국인 사무소에 방문해서 준비한 서류를 내면 외국인 등록증을 발급받을 수 있습니다.",
+                      "learnerEnglish": "A foreigner who wants to stay in the Republic of Korea for more than 90 days must register as a foreigner. To register, first prepare the necessary documents and apply online for a visit appointment at the immigration office. Then, on the appointment date, visit the immigration office and submit the prepared documents to be issued a residence card.",
+                      "learnerTamil": "கொரியாவில் 90 நாட்களுக்கு மேல் தங்க விரும்பும் வெளிநாட்டினர் பதிவு செய்ய வேண்டும். பதிவு செய்ய, முதலில் தேவையான ஆவணங்களைத் தயார் செய்து இணையத்தில் குடிவரவு அலுவலக வருகை முன்பதிவை விண்ணப்பிக்கவும். பின்னர் முன்பதிவு நாளில் அலுவலகத்திற்குச் சென்று தயார் செய்த ஆவணங்களைச் சமர்ப்பித்தால் வெளிநாட்டினர் பதிவு அட்டையைப் பெறலாம்."
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed reading questions remain unanswered. In question 1 the underlined parts differ by option, as visible in the source scan. No option is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": 305,
+      "title": {
+        "korean": "듣기 · EPS-TOPIK",
+        "sourceEnglish": "LISTENING · EPS-TOPIK",
+        "learnerTamil": "கேட்டல் · EPS-TOPIK"
+      },
+      "image": "/images/chapter-59/source-pages/page-305.webp",
+      "imageWidth": 1655,
+      "imageHeight": 2341,
+      "verification": "verified",
+      "blocks": [
+        {
+          "id": "eps-topik-listening",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기",
+            "sourceEnglish": "LISTENING · EPS-TOPIK",
+            "learnerTamil": "கேட்டல் · EPS-TOPIK"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 305,
+            "verification": "verified",
+            "note": "Printed audio track 322; no playable recording was supplied or found. Questions 1 and 2 share the first instruction."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/listening/immigration-act-listening.webp",
+            "alt": "Printed page 305 EPS-TOPIK listening section with five multiple-choice groups and no marked answers.",
+            "width": 1485,
+            "height": 1430
+          },
+          "audio": {
+            "track": 322,
+            "status": "unavailable",
+            "note": "No playable recording was supplied or found in the repository or user-upload directory. No generated speech is presented as textbook audio."
+          },
+          "paragraphs": [
+            {
+              "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+              "learnerEnglish": "Listen to [1–2] and choose the answer that fits the question.",
+              "learnerTamil": "[1~2] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+            },
+            {
+              "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+              "learnerEnglish": "What are the two people talking about?",
+              "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+            },
+            {
+              "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+              "learnerEnglish": "Which of the following matches what you heard?",
+              "learnerTamil": "பின்வருவனவற்றில் கேட்டதுடன் பொருந்துவது எது?"
+            },
+            {
+              "korean": "여자의 체류 기간 연장 신청이 늦어지는 이유는 무엇입니까?",
+              "learnerEnglish": "Why is the woman's application to extend her period of stay being delayed?",
+              "learnerTamil": "பெண்ணின் தங்கியிருக்கும் கால நீட்டிப்பு விண்ணப்பம் தாமதமாவதற்குக் காரணம் என்ன?"
+            }
+          ],
+          "activities": [
+            {
+              "id": "eps-topik-listening-questions",
+              "kind": "select-one",
+              "instructions": {
+                "korean": "Review the five printed listening questions and choices.",
+                "learnerTamil": "அச்சிடப்பட்ட ஐந்து கேட்புப் பயிற்சி வினாக்களையும் தேர்வுகளையும் பாருங்கள்."
+              },
+              "answerKeyStatus": "not-provided",
+              "questions": [
+                {
+                  "id": "listening-question-1",
+                  "prompt": {
+                    "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen to [1–2] and choose the answer that fits the question.",
+                    "learnerTamil": "[1~2] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-1-option-1",
+                      "text": {
+                        "korean": "① 네, 외국인 등록증을 신청했어요.",
+                        "learnerEnglish": "① Yes, I applied for the residence card.",
+                        "learnerTamil": "① ஆம், வெளிநாட்டினர் பதிவு அட்டைக்கு விண்ணப்பித்தேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-2",
+                      "text": {
+                        "korean": "② 네, 외국인 등록증을 수령했어요.",
+                        "learnerEnglish": "② Yes, I received the residence card.",
+                        "learnerTamil": "② ஆம், வெளிநாட்டினர் பதிவு அட்டையைப் பெற்றேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-3",
+                      "text": {
+                        "korean": "③ 아니요, 외국인 등록증을 제출했어요.",
+                        "learnerEnglish": "③ No, I submitted the residence card.",
+                        "learnerTamil": "③ இல்லை, வெளிநாட்டினர் பதிவு அட்டையைச் சமர்ப்பித்தேன்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-1-option-4",
+                      "text": {
+                        "korean": "④ 아니요, 외국인 등록증을 준비했어요.",
+                        "learnerEnglish": "④ No, I prepared the residence card.",
+                        "learnerTamil": "④ இல்லை, வெளிநாட்டினர் பதிவு அட்டையைத் தயார் செய்தேன்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-2",
+                  "prompt": {
+                    "korean": "[1~2] 다음을 듣고 물음에 알맞은 대답을 고르십시오.",
+                    "learnerEnglish": "Listen to [1–2] and choose the answer that fits the question.",
+                    "learnerTamil": "[1~2] கேட்டு, கேள்விக்குப் பொருத்தமான பதிலைத் தேர்ந்தெடுக்கவும்."
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-2-option-1",
+                      "text": {
+                        "korean": "① 내일 예약하면 돼요.",
+                        "learnerEnglish": "① You can make the appointment tomorrow.",
+                        "learnerTamil": "① நாளை முன்பதிவு செய்தால் போதும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-2",
+                      "text": {
+                        "korean": "② 천천히 예약하면 돼요.",
+                        "learnerEnglish": "② You can make the appointment slowly.",
+                        "learnerTamil": "② மெதுவாக முன்பதிவு செய்தால் போதும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-3",
+                      "text": {
+                        "korean": "③ 퇴근 후에 예약하면 돼요.",
+                        "learnerEnglish": "③ You can make the appointment after work.",
+                        "learnerTamil": "③ வேலை முடித்த பிறகு முன்பதிவு செய்தால் போதும்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-2-option-4",
+                      "text": {
+                        "korean": "④ 인터넷으로 예약하면 돼요.",
+                        "learnerEnglish": "④ You can make the appointment online.",
+                        "learnerTamil": "④ இணையத்தில் முன்பதிவு செய்தால் போதும்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-3",
+                  "prompt": {
+                    "korean": "두 사람은 무엇에 대해 말하고 있습니까?",
+                    "learnerEnglish": "What are the two people talking about?",
+                    "learnerTamil": "இருவரும் எதைப் பற்றிப் பேசிக்கொண்டிருக்கிறார்கள்?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-3-option-1",
+                      "text": {
+                        "korean": "① 체류 가능 기간",
+                        "learnerEnglish": "① permitted length of stay",
+                        "learnerTamil": "① தங்க அனுமதிக்கப்பட்ட காலம்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-2",
+                      "text": {
+                        "korean": "② 체류 기간 만료일",
+                        "learnerEnglish": "② expiration date of period of stay",
+                        "learnerTamil": "② தங்கியிருக்கும் காலம் முடியும் நாள்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-3",
+                      "text": {
+                        "korean": "③ 구직 신청 방법",
+                        "learnerEnglish": "③ how to apply for a job",
+                        "learnerTamil": "③ வேலை விண்ணப்ப முறை"
+                      }
+                    },
+                    {
+                      "id": "listening-question-3-option-4",
+                      "text": {
+                        "korean": "④ 외국인 등록 절차",
+                        "learnerEnglish": "④ foreigner registration procedure",
+                        "learnerTamil": "④ வெளிநாட்டினர் பதிவு நடைமுறை"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-4",
+                  "prompt": {
+                    "korean": "다음 중 들은 내용과 같은 것은 무엇입니까?",
+                    "learnerEnglish": "Which of the following matches what you heard?",
+                    "learnerTamil": "பின்வருவனவற்றில் கேட்டதுடன் பொருந்துவது எது?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-4-option-1",
+                      "text": {
+                        "korean": "① 여자는 지금 예약을 취소할 겁니다.",
+                        "learnerEnglish": "① The woman will cancel the appointment now.",
+                        "learnerTamil": "① பெண் இப்போது முன்பதிவை ரத்து செய்வார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-2",
+                      "text": {
+                        "korean": "② 여자는 피곤해서 예약을 취소하려고 합니다.",
+                        "learnerEnglish": "② The woman is trying to cancel the appointment because she is tired.",
+                        "learnerTamil": "② பெண் சோர்வாக இருப்பதால் முன்பதிவை ரத்து செய்ய முயல்கிறார்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-3",
+                      "text": {
+                        "korean": "③ 오늘은 출입국·외국인 사무소에 가는 날입니다.",
+                        "learnerEnglish": "③ Today is the day to go to the immigration office.",
+                        "learnerTamil": "③ இன்று குடிவரவு அலுவலகத்திற்குச் செல்லும் நாள்."
+                      }
+                    },
+                    {
+                      "id": "listening-question-4-option-4",
+                      "text": {
+                        "korean": "④ 방문하기 한 시간 전까지 예약을 취소할 수 있습니다.",
+                        "learnerEnglish": "④ You can cancel the appointment up to one hour before the visit.",
+                        "learnerTamil": "④ வருகைக்கு ஒரு மணி நேரம் முன் வரை முன்பதிவை ரத்து செய்யலாம்."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "listening-question-5",
+                  "prompt": {
+                    "korean": "여자의 체류 기간 연장 신청이 늦어지는 이유는 무엇입니까?",
+                    "learnerEnglish": "Why is the woman's application to extend her period of stay being delayed?",
+                    "learnerTamil": "பெண்ணின் தங்கியிருக்கும் கால நீட்டிப்பு விண்ணப்பம் தாமதமாவதற்குக் காரணம் என்ன?"
+                  },
+                  "options": [
+                    {
+                      "id": "listening-question-5-option-1",
+                      "text": {
+                        "korean": "① 2주 전에 신청을 해서",
+                        "learnerEnglish": "① because she applied two weeks ago",
+                        "learnerTamil": "① இரண்டு வாரங்களுக்கு முன் விண்ணப்பித்ததால்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-2",
+                      "text": {
+                        "korean": "② 신청 기간이 아니어서",
+                        "learnerEnglish": "② because it was not the application period",
+                        "learnerTamil": "② விண்ணப்பக் காலம் இல்லாததால்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-3",
+                      "text": {
+                        "korean": "③ 필요한 서류를 몰라서",
+                        "learnerEnglish": "③ because she didn't know the required documents",
+                        "learnerTamil": "③ தேவையான ஆவணங்கள் தெரியாததால்"
+                      }
+                    },
+                    {
+                      "id": "listening-question-5-option-4",
+                      "text": {
+                        "korean": "④ 필요한 서류를 빨리 받지 못해서",
+                        "learnerEnglish": "④ because she couldn't receive the required documents quickly",
+                        "learnerTamil": "④ தேவையான ஆவணங்களைச் சீக்கிரம் பெற முடியாததால்"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "note": "All five printed listening questions remain unanswered; no option is selected and no substitute recording is provided."
+            }
+          ]
+        },
+        {
+          "id": "printed-listening-script",
+          "kind": "listening",
+          "title": {
+            "korean": "듣기지문",
+            "learnerEnglish": "Printed listening script",
+            "learnerTamil": "அச்சிடப்பட்ட கேட்புப் பகுதி உரை"
+          },
+          "source": {
+            "pdfPage": 10,
+            "printedPage": 305,
+            "verification": "verified",
+            "note": "The source page prints a five-item listening script below the questions. It is transcribed here, but is not a playable recording."
+          },
+          "illustration": {
+            "src": "/images/chapter-59/listening/printed-listening-script.webp",
+            "alt": "Printed page 305 five-item listening script; the source script is not a playable recording.",
+            "width": 1485,
+            "height": 745
+          },
+          "paragraphs": [
+            {
+              "korean": "1. 남: 외국인 등록증을 발급받았어요?",
+              "learnerEnglish": "1. Man: Were you issued a residence card?",
+              "learnerTamil": "1. ஆண்: வெளிநாட்டினர் பதிவு அட்டை கிடைத்ததா?"
+            },
+            {
+              "korean": "2. 여: 출입국·외국인 사무소 방문 예약을 어떻게 해요?",
+              "learnerEnglish": "2. Woman: How do I make a visit appointment at the immigration office?",
+              "learnerTamil": "2. பெண்: குடிவரவு அலுவலக வருகை முன்பதிவை எப்படிச் செய்வது?"
+            },
+            {
+              "korean": "3. 남: 한국에서 몇 년 동안 일할 수 있어요?\n여: 3년 일한 후에 1년 10개월 더 일할 수 있어요.",
+              "learnerEnglish": "3. Man: How many years can you work in Korea?\nWoman: After working 3 years, I can work 1 year and 10 months more.",
+              "learnerTamil": "3. ஆண்: கொரியாவில் எத்தனை ஆண்டுகள் வேலை செய்யலாம்?\nபெண்: 3 ஆண்டுகள் வேலை செய்த பிறகு, மேலும் 1 ஆண்டு 10 மாதங்கள் வேலை செய்யலாம்."
+            },
+            {
+              "korean": "4. 여: 내일 출입국·외국인 사무소에 가는 날인데 감기가 너무 심해요. 예약을 취소할 수 있을까요?\n남: 네, 예약 취소는 방문 하루 전까지 할 수 있어요.\n여: 그래요? 지금 바로 취소해야겠어요.",
+              "learnerEnglish": "4. Woman: Tomorrow is the day I go to the immigration office, but my cold is too severe. Can I cancel the appointment?\nMan: Yes, you can cancel the appointment up to the day before the visit.\nWoman: Really? I have to cancel right now.",
+              "learnerTamil": "4. பெண்: நாளை குடிவரவு அலுவலகத்திற்குச் செல்லும் நாள், ஆனால் சளி மிகவும் கடுமையாக உள்ளது. முன்பதிவை ரத்து செய்யலாமா?\nஆண்: ஆம், வருகைக்கு ஒரு நாள் முன் வரை முன்பதிவை ரத்து செய்யலாம்.\nபெண்: அப்படியா? இப்போதே ரத்து செய்ய வேண்டும்."
+            },
+            {
+              "korean": "5. 남: 체류 기간 연장은 신청했어요?\n여: 아니요, 아직 신청하지 못했어요.\n남: 2주 전에 체류 기간 연장을 신청한다고 했잖아요.\n여: 회사에서 서류를 늦게 받아서 이제 신청하려고 해요.",
+              "learnerEnglish": "5. Man: Did you apply to extend your period of stay?\nWoman: No, I haven't applied yet.\nMan: You said two weeks ago that you would apply to extend your period of stay.\nWoman: I received the documents late from the company, so I'm going to apply now.",
+              "learnerTamil": "5. ஆண்: தங்கியிருக்கும் கால நீட்டிப்பை விண்ணப்பித்தீர்களா?\nபெண்: இல்லை, இன்னும் விண்ணப்பிக்கவில்லை.\nஆண்: இரண்டு வாரங்களுக்கு முன் விண்ணப்பிப்பதாகச் சொன்னீர்கள் அல்லவா.\nபெண்: நிறுவனத்திடம் இருந்து ஆவணங்களைத் தாமதமாகப் பெற்றதால் இப்போது விண்ணப்பிக்கப் போகிறேன்."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

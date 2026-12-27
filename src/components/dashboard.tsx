@@ -14,9 +14,28 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
   const total = vocabulary.length;
   const learnedCount = vocabulary.filter((item) => progress.learnedIds.includes(item.id)).length;
   const learnedPercent = total ? Math.round((learnedCount / total) * 100) : 0;
-  const chapterOneItems = vocabulary.filter((item) => item.chapter === 1);
-  const chapterOneLearned = chapterOneItems.filter((item) => progress.learnedIds.includes(item.id)).length;
-  const chapterOnePercent = chapterOneItems.length ? Math.round((chapterOneLearned / chapterOneItems.length) * 100) : 0;
+  const learnedSet = new Set(progress.learnedIds);
+  const learnedByChapter = new Map<number, { learned: number; total: number }>();
+  vocabulary.forEach((item) => {
+    const entry = learnedByChapter.get(item.chapter) ?? { learned: 0, total: 0 };
+    entry.total += 1;
+    if (learnedSet.has(item.id)) entry.learned += 1;
+    learnedByChapter.set(item.chapter, entry);
+  });
+  const chapterStats = (chapterNumber: number) => learnedByChapter.get(chapterNumber) ?? { learned: 0, total: 0 };
+  const availableChapters = chapters.filter((chapter) => chapter.available);
+  const inProgressChapters = availableChapters.filter((chapter) => { const s = chapterStats(chapter.chapter); return s.learned > 0 && s.learned < s.total; });
+  const allChaptersComplete = availableChapters.length > 0 && availableChapters.every((chapter) => { const s = chapterStats(chapter.chapter); return s.total > 0 && s.learned >= s.total; });
+  const continueChapter: ChapterSummary = inProgressChapters[inProgressChapters.length - 1] ?? availableChapters.find((chapter) => chapterStats(chapter.chapter).learned === 0) ?? availableChapters[availableChapters.length - 1] ?? chapters[0];
+  const continueStats = chapterStats(continueChapter.chapter);
+  const continuePercent = continueStats.total ? Math.round((continueStats.learned / continueStats.total) * 100) : 0;
+  const continueItems = vocabulary.filter((item) => item.chapter === continueChapter.chapter);
+  const continueCategories = [...new Set(continueItems.map((item) => item.category))].slice(0, 3);
+  const continueLabel = allChaptersComplete ? `Revisit Chapter ${formatChapter(continueChapter.chapter)}` : continueStats.learned > 0 ? `Continue Chapter ${formatChapter(continueChapter.chapter)}` : learnedCount === 0 ? `Start Chapter ${formatChapter(continueChapter.chapter)}` : `Open Chapter ${formatChapter(continueChapter.chapter)}`;
+  const continueIndex = chapters.findIndex((chapter) => chapter.chapter === continueChapter.chapter);
+  const nextChapter = chapters[continueIndex + 1];
+  const prevChapter = chapters[continueIndex - 1];
+  const pathChapters = (nextChapter ? [continueChapter, nextChapter] : [prevChapter, continueChapter].filter((chapter): chapter is ChapterSummary => Boolean(chapter)));
   const dailyCount = progress.todayLearnedIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
   const goalPercent = Math.min(100, Math.round((dailyCount / progress.dailyGoal) * 100));
   const readyChapters = chapters.filter((chapter) => chapter.available).length;
@@ -24,8 +43,8 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
   const loadedDifficult = progress.difficultIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
   const loadedFavorites = progress.favoriteIds.filter((id) => vocabulary.some((item) => item.id === id)).length;
   const stats = [
-    { label: "Chapters on path", value: chapters.length, note: `${readyChapters} source-ready`, icon: BookOpen, tone: "lavender" },
-    { label: "Vocabulary words", value: total, note: "from supplied chapters", icon: Languages, tone: "blue" },
+    { label: "Chapters on path", value: chapters.length, note: readyChapters === chapters.length ? "all ready to study" : `${readyChapters} of ${chapters.length} ready`, icon: BookOpen, tone: "lavender" },
+    { label: "Vocabulary words", value: total, note: `across ${chapters.length} chapters`, icon: Languages, tone: "blue" },
     { label: "Learned words", value: learnedCount, note: `${learnedPercent}% of your library`, icon: Check, tone: "mint" },
     { label: "In your focus list", value: loadedDifficult, note: "ready for revision", icon: Flame, tone: "peach" },
     { label: "Saved favorites", value: loadedFavorites, note: "your personal collection", icon: Heart, tone: "pink" },
@@ -48,8 +67,8 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <ClayBadge tone="lavender"><span className="tiny-live-dot" /> YOUR LEARNING JOURNEY</ClayBadge>
           <h2>A little Korean,<br /><em>every day.</em></h2>
           <p>Meet people, introduce yourself, and grow your vocabulary one tactile flashcard at a time.</p>
-          <Link href="/chapters/1" className="clay-button clay-button-primary hero-cta">
-            <span>Open Chapter 01</span><ArrowRight size={17} />
+          <Link href={`/chapters/${continueChapter.chapter}`} className="clay-button clay-button-primary hero-cta">
+            <span>{continueLabel}</span><ArrowRight size={17} />
           </Link>
           <div className="hero-meta"><span><CircleDot size={13} /> {readyChapters} {readyChapters === 1 ? "chapter" : "chapters"} available</span><span className="hero-meta-dot">·</span><span>{total} source-based words</span></div>
         </div>
@@ -62,7 +81,7 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
           <div className="hero-word-pop"><div><strong lang="ko">안녕하세요</strong><span lang="ko-Latn">annyeonghaseyo</span></div><KoreanAudioButton text="안녕하세요" label="Listen to the Korean greeting annyeonghaseyo" size="small" /></div>
           <div className="hero-sticker hero-sticker-bottom" lang="ta">நல்வரவு <span>✦</span></div>
         </div>
-        <div className="hero-bottom-note"><span className="hero-bottom-icon"><BookOpen size={15} /></span><span><b>Chapter 01 · Self Introduction</b><small>Countries · Occupations · First words</small></span><ArrowUpRight size={17} /></div>
+        <div className="hero-bottom-note"><span className="hero-bottom-icon"><BookOpen size={15} /></span><span><b>Chapter {formatChapter(continueChapter.chapter)} · {continueChapter.englishTitle ?? "Korean chapter"}</b><small>{continueCategories.join(" · ")}</small></span><ArrowUpRight size={17} /></div>
       </motion.section>
 
       <section className="stats-grid" aria-label="Your learning statistics">
@@ -95,28 +114,31 @@ export function Dashboard({ chapters, vocabulary }: { chapters: ChapterSummary[]
         </ClayCard>
 
         <ClayCard className="chapter-snapshot">
-          <div className="chapter-snapshot-top"><div><span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h3>Chapter 01</h3><p>Self Introduction · <span lang="ko">자기소개</span> <KoreanAudioButton text="자기소개" label="Listen to the Chapter 1 Korean title" size="small" /></p></div><div className="chapter-number-bubble">01</div></div>
+          <div className="chapter-snapshot-top"><div><span className="eyebrow">{learnedCount === 0 ? "START YOUR JOURNEY" : "PICK UP WHERE YOU LEFT OFF"}</span><h3>Chapter {formatChapter(continueChapter.chapter)}</h3><p>{continueChapter.englishTitle ?? `Chapter ${formatChapter(continueChapter.chapter)}`}{continueChapter.title && <> · <span lang="ko">{continueChapter.title}</span> <KoreanAudioButton text={continueChapter.title} label={`Listen to the Chapter ${continueChapter.chapter} Korean title`} size="small" /></>}</p></div><div className="chapter-number-bubble">{formatChapter(continueChapter.chapter)}</div></div>
           <div className="chapter-snapshot-content">
-            <div className="snapshot-image"><VocabularyImage src="/images/chapter-01/countries/nepal-nepal.webp" alt="Nepal flag illustration" /></div>
-            <div className="snapshot-text"><ClayBadge tone="blue">{chapterOneItems.length} vocabulary cards</ClayBadge><p>Practice how to talk about where you’re from and what you do.</p><div className="snapshot-meter-label"><span>Chapter 01 mastery</span><b>{chapterOnePercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${chapterOnePercent}%` }} /></div></div>
+            <div className="snapshot-image"><VocabularyImage src={continueItems[0]?.image ?? "/images/chapter-01/countries/nepal-nepal.webp"} alt={continueItems[0] ? `${continueItems[0].englishMeaning} illustration` : "Chapter illustration"} /></div>
+            <div className="snapshot-text"><ClayBadge tone="blue">{continueItems.length} vocabulary cards</ClayBadge><p>{continueCategories.join(" · ")}</p><div className="snapshot-meter-label"><span>Chapter {formatChapter(continueChapter.chapter)} mastery</span><b>{continuePercent}%</b></div><div className="snapshot-meter"><span style={{ width: `${continuePercent}%` }} /></div></div>
           </div>
-          <Link href="/chapters/1" className="text-link">Explore this chapter <ChevronRight size={16} /></Link>
+          <Link href={`/chapters/${continueChapter.chapter}`} className="text-link">{continueLabel} <ChevronRight size={16} /></Link>
         </ClayCard>
       </section>
 
       <section className="path-section">
-        <div className="section-heading-row"><div><span className="eyebrow">YOUR 60-CHAPTER PATH</span><h2>Learn at your own pace.</h2><p>New chapters unlock as source vocabulary is added.</p></div><Link href="/chapters" className="text-link">See all chapters <ArrowRight size={16} /></Link></div>
+        <div className="section-heading-row"><div><span className="eyebrow">YOUR {chapters.length}-CHAPTER PATH</span><h2>Learn at your own pace.</h2><p>All {chapters.length} chapters are ready — move at your own pace.</p></div><Link href="/chapters" className="text-link">See all chapters <ArrowRight size={16} /></Link></div>
         <div className="chapter-preview-grid">
-          {chapters.slice(0, 3).map((chapter) => (
-            <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
-              <span className={`chapter-preview-number ${chapter.available ? "number-current" : ""}`}>{formatChapter(chapter.chapter)}</span>
-              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{chapter.available ? `${chapter.vocabularyCount} words · Ready to study` : "Awaiting source material"}</small></span>
+          {pathChapters.map((chapter) => {
+            const s = chapterStats(chapter.chapter);
+            const pct = s.total ? Math.round((s.learned / s.total) * 100) : 0;
+            const isCurrent = chapter.chapter === continueChapter.chapter;
+            return <Link key={chapter.chapter} href={chapter.available ? `/chapters/${chapter.chapter}` : "/chapters"} className={`chapter-preview-card ${chapter.available ? "is-ready" : "is-pending"}`}>
+              <span className={`chapter-preview-number ${isCurrent ? "number-current" : ""}`}>{formatChapter(chapter.chapter)}</span>
+              <span className="chapter-preview-copy"><strong>{chapter.englishTitle ?? `Chapter ${formatChapter(chapter.chapter)}`}</strong><small>{s.learned > 0 ? `${s.learned} of ${s.total} words · ${pct}% learned` : `${chapter.vocabularyCount} words · Ready to study`}</small>{s.learned > 0 && <span className="chapter-preview-progress"><i style={{ width: `${pct}%` }} /></span>}</span>
               <ChevronRight size={17} />
-            </Link>
-          ))}
+            </Link>;
+          })}
         </div>
       </section>
-      <div className="source-note"><Sparkles size={14} /><span>Chapter 01 vocabulary is based on the PDF you shared. Chapters without source files are kept empty—no guessed textbook words.</span></div>
+      <div className="source-note"><Sparkles size={14} /><span>All {chapters.length} chapters are built from the supplied textbook — English glosses use textbook wording, and Tamil meanings are learner-support translations. No guessed textbook words.</span></div>
     </div>
   );
 }

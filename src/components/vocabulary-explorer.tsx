@@ -9,6 +9,7 @@ import { useLearningProgress } from "@/components/progress-provider";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { ClayBadge, ClayButton, ClayCard, ClayModal, ClaySearchBar, VocabularyImage } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
+import { STORAGE_KEYS } from "@/lib/storage-keys";
 import type { ChapterSummary, VocabularyItem } from "@/types/vocabulary";
 
 type CollectionFilter = "all" | "favorites" | "learned" | "difficult";
@@ -38,6 +39,26 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
   const [studying, setStudying] = useState(false);
   const [studyItems, setStudyItems] = useState<VocabularyItem[]>([]);
   const [view, setView] = useState<"cards" | "list">("cards");
+  useEffect(() => {
+    try {
+      const stored = window.localStorage.getItem(STORAGE_KEYS.vocabularyView);
+      if (stored === "list" || stored === "cards") {
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- restore the last-used library view from browser storage after hydration.
+        setView(stored);
+      }
+    } catch {
+      // Browser storage is optional; the default Cards view stays.
+    }
+  }, []);
+
+  const changeView = (nextView: "cards" | "list") => {
+    setView(nextView);
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.vocabularyView, nextView);
+    } catch {
+      // The preference just will not persist in this browser session.
+    }
+  };
 
   const categories = useMemo(() => Array.from(new Set(items.map((item) => item.category))), [items]);
   // Stable global serial numbers (1..N across all chapters) that never change with filtering.
@@ -90,8 +111,8 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
         <label className="select-filter"><span>Difficulty</span><select value={difficulty} onChange={(event) => setDifficulty(event.target.value)}><option value="all">Any level</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label>
         <div className="explorer-filter-spacer" />
         <div className="vocabulary-view-toggle" role="group" aria-label="Vocabulary display">
-          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => setView("cards")}><LayoutGrid size={14} /> Cards</button>
-          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => setView("list")}><List size={14} /> Numbered list</button>
+          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => changeView("cards")}><LayoutGrid size={14} /> Cards</button>
+          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => changeView("list")}><List size={14} /> Numbered list</button>
         </div>
         <span className="filtered-count"><strong>{filtered.length}</strong> {filtered.length === 1 ? "word" : "words"}</span>
         <ClayButton variant="soft" icon={<Sparkles size={15} />} disabled={filtered.length === 0} onClick={() => { setStudyItems(filtered); setStudying(true); }}>Study results</ClayButton>

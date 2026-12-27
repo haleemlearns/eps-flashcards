@@ -27,9 +27,9 @@ import { cn, formatChapter } from "@/lib/utils";
 import type { ChapterSummary } from "@/types/vocabulary";
 
 const navigation = [
+  { href: "/", label: "Home", icon: Home },
   { href: "/vocabulary", label: "Vocabulary library", icon: Search },
   { href: "/grammar", label: "Grammar library", icon: ALargeSmall },
-  { href: "/", label: "Home", icon: Home },
   { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
@@ -37,7 +37,8 @@ const navigation = [
 ];
 
 const mobileNavigation = [
-  { href: "/vocabulary", label: "Vocabulary", icon: Search },
+  { href: "/", label: "Home", icon: Home },
+  { href: "/vocabulary", label: "Vocab", icon: Search },
   { href: "/grammar", label: "Grammar", icon: ALargeSmall },
   { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },

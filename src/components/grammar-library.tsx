@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ALargeSmall, ArrowRight, ChevronRight, Filter, LayoutGrid, Lightbulb, List, Search } from "lucide-react";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
 import { ClayBadge, ClayModal, ClaySearchBar } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
+import { STORAGE_KEYS } from "@/lib/storage-keys";
 import type { GrammarLesson } from "@/types/vocabulary";
 
 export interface GrammarLibraryEntry {
@@ -20,6 +21,26 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
   const [chapter, setChapter] = useState("all");
   const [selected, setSelected] = useState<GrammarLibraryEntry | null>(null);
   const [view, setView] = useState<"list" | "cards">("cards");
+  useEffect(() => {
+    try {
+      const stored = window.localStorage.getItem(STORAGE_KEYS.grammarView);
+      if (stored === "list" || stored === "cards") {
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- restore the last-used library view from browser storage after hydration.
+        setView(stored);
+      }
+    } catch {
+      // Browser storage is optional; the default Cards view stays.
+    }
+  }, []);
+
+  const changeView = (nextView: "list" | "cards") => {
+    setView(nextView);
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.grammarView, nextView);
+    } catch {
+      // The preference just will not persist in this browser session.
+    }
+  };
 
   const chapterOptions = useMemo(
     () => Array.from(new Map(entries.map((entry) => [entry.chapter, entry.chapterEnglishTitle])).entries()),
@@ -98,8 +119,8 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
         </label>
         <div className="explorer-filter-spacer" />
         <div className="vocabulary-view-toggle" role="group" aria-label="Grammar display">
-          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => setView("cards")}><LayoutGrid size={14} /> Cards</button>
-          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => setView("list")}><List size={14} /> Numbered list</button>
+          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => changeView("cards")}><LayoutGrid size={14} /> Cards</button>
+          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => changeView("list")}><List size={14} /> Numbered list</button>
         </div>
         <span className="filtered-count"><strong>{filtered.length}</strong> {filtered.length === 1 ? "pattern" : "patterns"}</span>
       </section>

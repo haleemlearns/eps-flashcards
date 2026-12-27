@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ALargeSmall, ArrowRight, ChevronRight, Filter, LayoutGrid, Lightbulb, List, Search } from "lucide-react";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
-import { ClayBadge, ClayCard, ClayModal, ClaySearchBar } from "@/components/ui-kit";
+import { ClayBadge, ClayModal, ClaySearchBar } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
 import type { GrammarLesson } from "@/types/vocabulary";
 
@@ -19,12 +19,24 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
   const [query, setQuery] = useState("");
   const [chapter, setChapter] = useState("all");
   const [selected, setSelected] = useState<GrammarLibraryEntry | null>(null);
-  const [view, setView] = useState<"list" | "cards">("list");
+  const [view, setView] = useState<"list" | "cards">("cards");
 
   const chapterOptions = useMemo(
     () => Array.from(new Map(entries.map((entry) => [entry.chapter, entry.chapterEnglishTitle])).entries()),
     [entries],
   );
+
+  // Position of each lesson inside its own chapter (பாடம் 01 / 02), shown beside the global number.
+  const lessonNumberById = useMemo(() => {
+    const counts = new Map<number, number>();
+    const positions = new Map<string, number>();
+    for (const entry of entries) {
+      const next = (counts.get(entry.chapter) ?? 0) + 1;
+      counts.set(entry.chapter, next);
+      positions.set(entry.lesson.id, next);
+    }
+    return positions;
+  }, [entries]);
 
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
@@ -93,29 +105,31 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
       </section>
 
       {filtered.length ? view === "cards" ? (
-        <section className="grammar-card-grid" aria-label="Grammar pattern cards">
+        <section className="grammar-lesson-grid" aria-label="Grammar pattern cards">
           {filtered.map((entry) => (
-            <ClayCard key={entry.lesson.id} className="grammar-pattern-card">
-              <button
-                type="button"
-                className="grammar-pattern-card-open"
-                onClick={() => setSelected(entry)}
-                aria-label={`Open grammar pattern ${entry.lesson.koreanPattern}, chapter ${formatChapter(entry.chapter)}`}
-              >
-                <span className="grammar-card-topline">
-                  <span className="grammar-list-number">#{entry.number}</span>
-                  <ClayBadge tone="lavender">Ch {formatChapter(entry.chapter)}</ClayBadge>
-                  <span className="grammar-card-pages">Pages {entry.lesson.sourcePages.join(", ")}</span>
-                </span>
-                <span className="grammar-card-pattern" lang="ko">{entry.lesson.koreanPattern}</span>
-                <span className="grammar-card-tamil" lang="ta">{entry.lesson.tamilTitle}</span>
-                <span className="grammar-card-summary" lang="ta">{entry.lesson.beginnerSummaryTamil}</span>
-                <span className="grammar-card-footer">
-                  <span>{entry.lesson.examples.length} {entry.lesson.examples.length === 1 ? "example" : "examples"}</span>
-                  <span className="grammar-card-view">View pattern <ArrowRight size={13} /></span>
-                </span>
-              </button>
-            </ClayCard>
+            <article key={entry.lesson.id} className="grammar-lesson-card clay-card grammar-full-card">
+              <header className="grammar-lesson-card-header">
+                <div className="grammar-lesson-card-meta">
+                  <span className="grammar-meta-left">
+                    <span className="grammar-list-number">#{entry.number}</span>
+                    <ClayBadge tone="lavender">Ch {formatChapter(entry.chapter)}</ClayBadge>
+                    <span className="grammar-lesson-number">பாடம் {String(lessonNumberById.get(entry.lesson.id) ?? 1).padStart(2, "0")}</span>
+                  </span>
+                  <span className="grammar-lesson-pages">புத்தகப் பக்கம் {entry.lesson.sourcePages.join(", ")}</span>
+                </div>
+                <div className="grammar-card-pattern-row">
+                  <div>
+                    <h3 className="grammar-lesson-pattern" lang="ko">{entry.lesson.koreanPattern}</h3>
+                    <h4 className="grammar-lesson-title" lang="ta">{entry.lesson.tamilTitle}</h4>
+                  </div>
+                  <KoreanAudioButton text={entry.lesson.koreanPattern} label={`Listen to ${entry.lesson.koreanPattern}`} />
+                </div>
+              </header>
+              <GrammarLessonBody lesson={entry.lesson} />
+              <footer className="grammar-full-footer">
+                <Link href={`/chapters/${entry.chapter}`} className="text-link">Open Chapter {formatChapter(entry.chapter)}{entry.chapterEnglishTitle ? ` · ${entry.chapterEnglishTitle}` : ""} <ArrowRight size={13} /></Link>
+              </footer>
+            </article>
           ))}
         </section>
       ) : (
@@ -168,24 +182,9 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
   );
 }
 
-function GrammarDetails({ entry }: { entry: GrammarLibraryEntry }) {
-  const { lesson, chapter, chapterEnglishTitle, number } = entry;
+function GrammarLessonBody({ lesson }: { lesson: GrammarLesson }) {
   return (
-    <div className="grammar-detail-content">
-      <div className="grammar-detail-top">
-        <span className="grammar-list-number">#{number}</span>
-        <ClayBadge tone="lavender">Chapter {formatChapter(chapter)}{chapterEnglishTitle ? ` · ${chapterEnglishTitle}` : ""}</ClayBadge>
-        <span className="grammar-detail-pages">Book pages {lesson.sourcePages.join(", ")}</span>
-      </div>
-
-      <div className="grammar-detail-pattern-row">
-        <div>
-          <h2 lang="ko">{lesson.koreanPattern}</h2>
-          <p lang="ta">{lesson.tamilTitle}</p>
-        </div>
-        <KoreanAudioButton text={lesson.koreanPattern} label={`Listen to ${lesson.koreanPattern}`} />
-      </div>
-
+    <>
       <div className="grammar-lesson-summary" lang="ta">
         <strong>சுருக்கமாக</strong>
         <p>{lesson.beginnerSummaryTamil}</p>
@@ -227,6 +226,29 @@ function GrammarDetails({ entry }: { entry: GrammarLibraryEntry }) {
           <div><strong>நினைவில் கொள்ளுங்கள்</strong><p>{lesson.tipTamil}</p></div>
         </aside>
       )}
+    </>
+  );
+}
+
+function GrammarDetails({ entry }: { entry: GrammarLibraryEntry }) {
+  const { lesson, chapter, chapterEnglishTitle, number } = entry;
+  return (
+    <div className="grammar-detail-content">
+      <div className="grammar-detail-top">
+        <span className="grammar-list-number">#{number}</span>
+        <ClayBadge tone="lavender">Chapter {formatChapter(chapter)}{chapterEnglishTitle ? ` · ${chapterEnglishTitle}` : ""}</ClayBadge>
+        <span className="grammar-detail-pages">Book pages {lesson.sourcePages.join(", ")}</span>
+      </div>
+
+      <div className="grammar-detail-pattern-row">
+        <div>
+          <h2 lang="ko">{lesson.koreanPattern}</h2>
+          <p lang="ta">{lesson.tamilTitle}</p>
+        </div>
+        <KoreanAudioButton text={lesson.koreanPattern} label={`Listen to ${lesson.koreanPattern}`} />
+      </div>
+
+      <GrammarLessonBody lesson={lesson} />
 
       <div className="grammar-detail-footer">
         <Link href={`/chapters/${chapter}`} className="clay-button clay-button-soft">

@@ -1847,18 +1847,8 @@ html.dark .vocabulary-list-row.is-learned .vocabulary-list-number { color: var(-
   .grammar-list-pattern strong { font-size: 15px; }
   .grammar-detail-pattern-row h2 { font-size: 23px; }
 }
-.grammar-card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(262px, 1fr)); gap: 14px; }
-.grammar-pattern-card { transition: transform .16s ease, box-shadow .16s ease; }
-.grammar-pattern-card:hover { transform: translateY(-2px); }
-.grammar-pattern-card-open { display: grid; gap: 8px; width: 100%; padding: 17px 18px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.grammar-card-topline { display: flex; align-items: center; gap: 8px; }
-.grammar-card-pages { margin-left: auto; color: var(--faint); font-size: 10px; font-weight: 680; white-space: nowrap; }
-.grammar-card-pattern { font-size: 25px; font-weight: 800; line-height: 1.25; letter-spacing: -.3px; }
-.grammar-card-tamil { display: -webkit-box; overflow: hidden; color: var(--muted); font-size: 12px; font-weight: 650; line-height: 1.5; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
-.grammar-card-summary { display: -webkit-box; overflow: hidden; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); background: var(--surface-soft); font-size: 12px; line-height: 1.6; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
-.grammar-card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 2px; color: var(--faint); font-size: 10.5px; font-weight: 700; }
-.grammar-card-view { display: inline-flex; align-items: center; gap: 4px; color: var(--primary-strong); }
-@media (max-width: 640px) {
-  .grammar-card-grid { grid-template-columns: minmax(0, 1fr); }
-  .grammar-card-pattern { font-size: 22px; }
-}
+/* Grammar library full cards: chapter-style lessons with global numbers. */
+.grammar-full-card { content-visibility: auto; contain-intrinsic-size: auto 620px; }
+.grammar-meta-left { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.grammar-card-pattern-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.grammar-full-footer { display: flex; justify-content: flex-end; margin-top: 12px; }

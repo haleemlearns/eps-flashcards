@@ -1787,3 +1787,33 @@ html.dark .study-timer-phase-badge.is-break { color: var(--mint); }
   .study-time-chart { gap: 6px; }
   .study-bucket-row { grid-template-columns: minmax(104px, 132px) 1fr 58px; gap: 9px; }
 }
+
+/* Vocabulary library: cards / numbered-list view toggle and list rows. */
+.vocabulary-view-toggle { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); box-shadow: var(--shadow-button); }
+.vocabulary-view-toggle button { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 0; border-radius: 10px; color: var(--muted); background: transparent; font-size: 10.5px; font-weight: 740; cursor: pointer; transition: color .16s ease, background .16s ease; }
+.vocabulary-view-toggle button:hover { color: var(--primary-strong); }
+.vocabulary-view-toggle button.is-selected { color: var(--primary-strong); background: var(--primary-wash); box-shadow: var(--shadow-inset); }
+.vocabulary-list-wrap { padding: 6px 8px; }
+.vocabulary-list { margin: 0; padding: 0; list-style: none; }
+.vocabulary-list-row { display: grid; grid-template-columns: 54px minmax(0, 1fr) auto auto auto; align-items: center; gap: 12px; padding: 9px 10px; border-bottom: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 56px; }
+.vocabulary-list-row:last-child { border-bottom: 0; }
+.vocabulary-list-row:hover { background: var(--surface-soft); border-radius: 12px; }
+.vocabulary-list-number { min-width: 44px; padding: 4px 8px; border-radius: 10px; color: var(--primary-strong); background: var(--primary-wash); font-size: 12.5px; font-weight: 820; font-variant-numeric: tabular-nums; text-align: center; }
+.vocabulary-list-row.is-learned .vocabulary-list-number { color: #1f7a5c; background: color-mix(in srgb, var(--mint) 34%, var(--surface)); }
+html.dark .vocabulary-list-row.is-learned .vocabulary-list-number { color: var(--mint); }
+.vocabulary-list-main { display: grid; gap: 2px; min-width: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.vocabulary-list-korean strong { font-size: 15px; letter-spacing: -.2px; }
+.vocabulary-list-romaji { margin-left: 8px; color: var(--faint); font-size: 11px; font-weight: 620; }
+.vocabulary-list-meanings { display: flex; flex-wrap: wrap; gap: 2px 16px; min-width: 0; }
+.vocabulary-list-meanings strong { color: var(--ink); font-size: 12.5px; font-weight: 700; }
+.vocabulary-list-meanings span { color: var(--muted); font-size: 12px; font-weight: 600; }
+.vocabulary-list-chapter { color: var(--muted); font-size: 9.5px; font-weight: 780; letter-spacing: .7px; text-transform: uppercase; white-space: nowrap; }
+.vocabulary-list-learned { display: inline-grid; width: 22px; height: 22px; place-items: center; color: var(--success); }
+.vocabulary-list-actions { display: inline-flex; gap: 6px; }
+@media (max-width: 640px) {
+  .vocabulary-list-row { grid-template-columns: 46px minmax(0, 1fr) auto auto; gap: 9px; padding: 8px; }
+  .vocabulary-list-chapter { display: none; }
+  .vocabulary-list-meanings { flex-direction: column; gap: 0; }
+  .vocabulary-list-korean strong { font-size: 14px; }
+  .vocabulary-view-toggle button { padding: 0 10px; }
+}

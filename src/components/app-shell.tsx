@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
+  ALargeSmall,
   ArrowUpRight,
   BarChart3,
   BookOpen,
@@ -31,6 +32,7 @@ const navigation = [
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
   { href: "/vocabulary", label: "Vocabulary library", icon: Search },
+  { href: "/grammar", label: "Grammar library", icon: ALargeSmall },
   { href: "/revision", label: "Revision", icon: RotateCcw },
   { href: "/progress", label: "Progress", icon: BarChart3 },
 ];
@@ -39,6 +41,7 @@ const mobileNavigation = [
   { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
+  { href: "/grammar", label: "Grammar", icon: ALargeSmall },
   { href: "/revision", label: "Review", icon: RotateCcw },
   { href: "/progress", label: "Progress", icon: BarChart3 },
 ];
@@ -49,6 +52,7 @@ const routeLabels: Record<string, string> = {
   "/practice": "Practice",
   "/exam": "Exam mode",
   "/vocabulary": "Vocabulary library",
+  "/grammar": "Grammar library",
   "/revision": "Revision room",
   "/progress": "Progress & backup",
 };

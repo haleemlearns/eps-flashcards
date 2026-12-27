@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Bookmark, Check, ChevronRight, Filter, Flame, Heart, Search, Sparkles, X } from "lucide-react";
+import { ArrowRight, Bookmark, Check, ChevronRight, Filter, Flame, Heart, LayoutGrid, List, Search, Sparkles, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { FlashcardStudy } from "@/components/flashcard-study";
 import { useLearningProgress } from "@/components/progress-provider";
@@ -27,8 +27,14 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
   const [selectedWord, setSelectedWord] = useState<VocabularyItem | null>(null);
   const [studying, setStudying] = useState(false);
   const [studyItems, setStudyItems] = useState<VocabularyItem[]>([]);
+  const [view, setView] = useState<"cards" | "list">("cards");
 
   const categories = useMemo(() => Array.from(new Set(items.map((item) => item.category))), [items]);
+  // Stable global serial numbers (1..N across all chapters) that never change with filtering.
+  const numberById = useMemo(() => {
+    const sorted = [...items].sort((a, b) => a.chapter - b.chapter || a.id.localeCompare(b.id));
+    return new Map(sorted.map((item, index) => [item.id, index + 1]));
+  }, [items]);
   const filtered = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase();
     return items.filter((item) => {
@@ -73,11 +79,43 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
         <label className="select-filter"><span>Category</span><select value={category} onChange={(event) => setCategory(event.target.value)}><option value="all">All categories</option>{categories.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>
         <label className="select-filter"><span>Difficulty</span><select value={difficulty} onChange={(event) => setDifficulty(event.target.value)}><option value="all">Any level</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></label>
         <div className="explorer-filter-spacer" />
+        <div className="vocabulary-view-toggle" role="group" aria-label="Vocabulary display">
+          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => setView("cards")}><LayoutGrid size={14} /> Cards</button>
+          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => setView("list")}><List size={14} /> Numbered list</button>
+        </div>
         <span className="filtered-count"><strong>{filtered.length}</strong> {filtered.length === 1 ? "word" : "words"}</span>
         <ClayButton variant="soft" icon={<Sparkles size={15} />} disabled={filtered.length === 0} onClick={() => { setStudyItems(filtered); setStudying(true); }}>Study results</ClayButton>
       </section>
 
-      {filtered.length ? <section className="vocabulary-grid" aria-label="Vocabulary results">
+      {filtered.length ? view === "list" ? (
+        <section className="vocabulary-list-wrap clay-card" aria-label="Vocabulary numbered list">
+          <ul className="vocabulary-list">
+            {filtered.map((item) => {
+              const favorite = progress.favoriteIds.includes(item.id);
+              const learned = progress.learnedIds.includes(item.id);
+              const difficult = progress.difficultIds.includes(item.id);
+              const number = numberById.get(item.id) ?? 0;
+              return (
+                <li key={item.id} className={`vocabulary-list-row${learned ? " is-learned" : ""}`}>
+                  <span className="vocabulary-list-number" aria-label={`Word number ${number}`}>{number}</span>
+                  <button type="button" className="vocabulary-list-main" onClick={() => setSelectedWord(item)} aria-label={`Open details for ${item.korean}, ${item.englishMeaning}`}>
+                    <span className="vocabulary-list-korean"><strong lang="ko">{item.korean}</strong><span className="vocabulary-list-romaji">{item.romanization}</span></span>
+                    <span className="vocabulary-list-meanings"><strong lang="ta">{item.tamilMeaning}</strong><span>{item.sourceEnglish ?? item.englishMeaning}</span></span>
+                  </button>
+                  <span className="vocabulary-list-chapter">Ch {formatChapter(item.chapter)}</span>
+                  {learned ? <span className="vocabulary-list-learned" title="Learned"><Check size={14} /><span className="sr-only">Learned</span></span> : <span />}
+                  <span className="vocabulary-list-actions">
+                    <KoreanAudioButton text={item.korean} label={`Listen to ${item.korean}`} size="small" />
+                    <button type="button" className={`tile-action ${favorite ? "is-favorite" : ""}`} onClick={() => progress.toggleFavorite(item.id)} aria-label={favorite ? "Remove from favorites" : "Add to favorites"} title={favorite ? "Remove favorite" : "Add favorite"}><Heart size={15} fill={favorite ? "currentColor" : "none"} /></button>
+                    <button type="button" className={`tile-action ${difficult ? "is-difficult" : ""}`} onClick={() => progress.toggleDifficult(item.id)} aria-label={difficult ? "Remove from difficult list" : "Mark as difficult"} title={difficult ? "Remove from difficult list" : "Mark difficult"}><Flame size={15} fill={difficult ? "currentColor" : "none"} /></button>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ) : (
+        <section className="vocabulary-grid" aria-label="Vocabulary results">
         {filtered.map((item, index) => {
           const favorite = progress.favoriteIds.includes(item.id);
           const learned = progress.learnedIds.includes(item.id);
@@ -104,7 +142,8 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
             </ClayCard>
           );
         })}
-      </section> : <div className="empty-state"><div className="empty-state-icon"><Search size={23} /></div><h3>No words found.</h3><p>Try a different spelling, clear a filter, or switch to another collection.</p><button type="button" className="text-link" onClick={() => { setQuery(""); setCollection("all"); setChapter("all"); setCategory("all"); setDifficulty("all"); }}>Clear all filters <ArrowRight size={15} /></button></div>}
+        </section>
+      ) : <div className="empty-state"><div className="empty-state-icon"><Search size={23} /></div><h3>No words found.</h3><p>Try a different spelling, clear a filter, or switch to another collection.</p><button type="button" className="text-link" onClick={() => { setQuery(""); setCollection("all"); setChapter("all"); setCategory("all"); setDifficulty("all"); }}>Clear all filters <ArrowRight size={15} /></button></div>}
 
       <ClayModal open={Boolean(selectedWord)} onClose={closeModal} label={selectedWord ? `${selectedWord.korean} vocabulary details` : "Vocabulary details"} className="word-detail-modal">
         {selectedWord && <VocabularyDetails item={selectedWord} onClose={closeModal} />}

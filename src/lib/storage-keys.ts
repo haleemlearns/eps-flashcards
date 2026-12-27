@@ -7,6 +7,8 @@ export const STORAGE_KEYS = {
   studyLog: "eps-topik-in-tamil-study-log-v1",
   timerSettings: "eps-topik-in-tamil-timer-settings-v1",
   timerState: "eps-topik-in-tamil-timer-state-v1",
+  vocabularyView: "eps-topik-in-tamil-vocabulary-view-v1",
+  grammarView: "eps-topik-in-tamil-grammar-view-v1",
 } as const;
 
 /** Kept solely to migrate existing browser data and accept older backups. */

@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ALargeSmall, ArrowRight, ChevronRight, Filter, Lightbulb, Search } from "lucide-react";
+import { ALargeSmall, ArrowRight, ChevronRight, Filter, LayoutGrid, Lightbulb, List, Search } from "lucide-react";
 import { KoreanAudioButton } from "@/components/korean-audio-button";
-import { ClayBadge, ClayModal, ClaySearchBar } from "@/components/ui-kit";
+import { ClayBadge, ClayCard, ClayModal, ClaySearchBar } from "@/components/ui-kit";
 import { formatChapter } from "@/lib/utils";
 import type { GrammarLesson } from "@/types/vocabulary";
 
@@ -19,6 +19,7 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
   const [query, setQuery] = useState("");
   const [chapter, setChapter] = useState("all");
   const [selected, setSelected] = useState<GrammarLibraryEntry | null>(null);
+  const [view, setView] = useState<"list" | "cards">("list");
 
   const chapterOptions = useMemo(
     () => Array.from(new Map(entries.map((entry) => [entry.chapter, entry.chapterEnglishTitle])).entries()),
@@ -84,10 +85,40 @@ export function GrammarLibrary({ entries }: { entries: GrammarLibraryEntry[] }) 
           </select>
         </label>
         <div className="explorer-filter-spacer" />
+        <div className="vocabulary-view-toggle" role="group" aria-label="Grammar display">
+          <button type="button" className={view === "cards" ? "is-selected" : ""} aria-pressed={view === "cards"} onClick={() => setView("cards")}><LayoutGrid size={14} /> Cards</button>
+          <button type="button" className={view === "list" ? "is-selected" : ""} aria-pressed={view === "list"} onClick={() => setView("list")}><List size={14} /> Numbered list</button>
+        </div>
         <span className="filtered-count"><strong>{filtered.length}</strong> {filtered.length === 1 ? "pattern" : "patterns"}</span>
       </section>
 
-      {filtered.length ? (
+      {filtered.length ? view === "cards" ? (
+        <section className="grammar-card-grid" aria-label="Grammar pattern cards">
+          {filtered.map((entry) => (
+            <ClayCard key={entry.lesson.id} className="grammar-pattern-card">
+              <button
+                type="button"
+                className="grammar-pattern-card-open"
+                onClick={() => setSelected(entry)}
+                aria-label={`Open grammar pattern ${entry.lesson.koreanPattern}, chapter ${formatChapter(entry.chapter)}`}
+              >
+                <span className="grammar-card-topline">
+                  <span className="grammar-list-number">#{entry.number}</span>
+                  <ClayBadge tone="lavender">Ch {formatChapter(entry.chapter)}</ClayBadge>
+                  <span className="grammar-card-pages">Pages {entry.lesson.sourcePages.join(", ")}</span>
+                </span>
+                <span className="grammar-card-pattern" lang="ko">{entry.lesson.koreanPattern}</span>
+                <span className="grammar-card-tamil" lang="ta">{entry.lesson.tamilTitle}</span>
+                <span className="grammar-card-summary" lang="ta">{entry.lesson.beginnerSummaryTamil}</span>
+                <span className="grammar-card-footer">
+                  <span>{entry.lesson.examples.length} {entry.lesson.examples.length === 1 ? "example" : "examples"}</span>
+                  <span className="grammar-card-view">View pattern <ArrowRight size={13} /></span>
+                </span>
+              </button>
+            </ClayCard>
+          ))}
+        </section>
+      ) : (
         <section className="grammar-list-wrap clay-card" aria-label="Grammar patterns numbered list">
           <ul className="grammar-list">
             {filtered.map((entry) => (

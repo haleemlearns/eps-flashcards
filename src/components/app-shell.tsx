@@ -27,23 +27,22 @@ import { cn, formatChapter } from "@/lib/utils";
 import type { ChapterSummary } from "@/types/vocabulary";
 
 const navigation = [
+  { href: "/vocabulary", label: "Vocabulary library", icon: Search },
+  { href: "/grammar", label: "Grammar library", icon: ALargeSmall },
   { href: "/", label: "Home", icon: Home },
   { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
-  { href: "/vocabulary", label: "Vocabulary library", icon: Search },
-  { href: "/grammar", label: "Grammar library", icon: ALargeSmall },
   { href: "/revision", label: "Revision", icon: RotateCcw },
-  { href: "/progress", label: "Progress", icon: BarChart3 },
 ];
 
 const mobileNavigation = [
+  { href: "/vocabulary", label: "Vocabulary", icon: Search },
+  { href: "/grammar", label: "Grammar", icon: ALargeSmall },
   { href: "/chapters", label: "Chapters", icon: LibraryBig },
   { href: "/practice", label: "Practice", icon: Sparkles },
   { href: "/exam", label: "Exam", icon: ClipboardList },
-  { href: "/grammar", label: "Grammar", icon: ALargeSmall },
   { href: "/revision", label: "Review", icon: RotateCcw },
-  { href: "/progress", label: "Progress", icon: BarChart3 },
 ];
 
 const routeLabels: Record<string, string> = {
@@ -153,6 +152,7 @@ export function AppShell({ children, primaryChapter }: { children: React.ReactNo
             <div className="topbar-actions">
               <Link className="topbar-search" href="/vocabulary" aria-label="Search vocabulary"><Search size={16} /><span>Search your words</span><kbd>⌘ K</kbd></Link>
               {pathname !== "/chapters" && <KoreanAudioToolbar />}
+              <Link href="/progress" className={cn("topbar-progress-button", pathname.startsWith("/progress") && "is-active")} aria-label="Progress" aria-current={pathname.startsWith("/progress") ? "page" : undefined} title="Progress"><BarChart3 size={18} /><span>Progress</span></Link>
               <button className="theme-toggle clay-icon-button" onClick={() => setDark((value) => !value)} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} title={dark ? "Light mode" : "Dark mode"}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
               <div className="profile-chip" aria-label="Learner profile"><span className="profile-avatar">E</span><span className="profile-name">My learning</span></div>
             </div>

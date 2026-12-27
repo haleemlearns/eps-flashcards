@@ -299,7 +299,7 @@ html.dark .snapshot-image { background: #302d46; }
 .section-heading-row h2 { margin: 6px 0 4px; font-size: 23px; font-weight: 770; letter-spacing: -.7px; }
 .section-heading-row p { margin: 0; color: var(--muted); font-size: 10px; }
 .path-section { display: flex; flex-direction: column; gap: 15px; }
-.chapter-preview-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.chapter-preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .chapter-preview-card { display: flex; align-items: center; gap: 11px; min-height: 72px; padding: 12px; border: 1px solid var(--line); border-radius: 17px; background: var(--surface); box-shadow: var(--shadow-raised-small); transition: transform .17s ease; }
 .chapter-preview-card:hover { transform: translateY(-2px); }
 .chapter-preview-number { display: grid; width: 37px; height: 37px; flex: none; place-items: center; border-radius: 13px; color: var(--faint); background: var(--surface-raised); font-size: 11px; font-weight: 800; }
@@ -1879,3 +1879,16 @@ html.dark .vocabulary-list-row.is-learned .vocabulary-list-number { color: var(-
   .vocab-list-korean { font-size: 17px; }
   .vocab-list-side .vocabulary-list-chapter { display: none; }
 }
+
+/* Progress lives in the topbar beside the dark-mode toggle. */
+.topbar-progress-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 38px; padding: 0 14px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); box-shadow: var(--shadow-raised-small); color: var(--muted); font-size: 13px; font-weight: 720; text-decoration: none; transition: color .16s ease, border-color .16s ease, background .16s ease, transform .16s ease; }
+.topbar-progress-button:hover { color: var(--primary-strong); border-color: var(--primary); transform: translateY(-1px); }
+.topbar-progress-button.is-active { color: var(--primary-strong); background: var(--primary-wash); border-color: var(--primary); }
+@media (max-width: 760px) {
+  .topbar-progress-button { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 13px; }
+  .topbar-progress-button span { display: none; }
+}
+
+/* Home path preview progress bars. */
+.chapter-preview-progress { display: block; height: 5px; margin-top: 5px; overflow: hidden; border-radius: 99px; background: var(--surface-soft); }
+.chapter-preview-progress i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #a092ff, #7664e9); }

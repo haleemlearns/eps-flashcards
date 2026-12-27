@@ -1852,3 +1852,30 @@ html.dark .vocabulary-list-row.is-learned .vocabulary-list-number { color: var(-
 .grammar-meta-left { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .grammar-card-pattern-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .grammar-full-footer { display: flex; justify-content: flex-end; margin-top: 12px; }
+
+/* Vocabulary numbered list: chapter-tile style rows; click the Korean word to listen. */
+.vocab-list-row { grid-template-columns: 50px 72px minmax(0, 1fr) auto auto; gap: 12px; padding: 10px 12px; }
+.vocab-list-thumb { display: block; width: 72px; height: 72px; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-soft); cursor: pointer; transition: border-color .16s ease, transform .16s ease; }
+.vocab-list-thumb:hover { border-color: var(--primary); transform: translateY(-1px); }
+.vocab-list-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.vocab-list-copy { display: grid; gap: 1px; min-width: 0; }
+.vocab-list-category { display: inline-flex; width: fit-content; padding: 2px 8px; border-radius: 99px; color: var(--primary-strong); background: var(--primary-wash); font-size: 8.5px; font-weight: 780; letter-spacing: .3px; }
+.vocab-list-korean { width: fit-content; padding: 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 19px; font-weight: 820; letter-spacing: -.2px; text-align: left; cursor: pointer; }
+.vocab-list-korean:hover { color: var(--primary-strong); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.vocab-list-romaji { color: var(--faint); font-size: 11px; font-weight: 620; }
+.vocab-list-meanings { display: grid; gap: 3px; padding: 2px 0 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.vocab-list-tamil, .vocab-list-english { display: grid; min-width: 0; }
+.vocab-list-tamil small, .vocab-list-english small { color: var(--faint); font-size: 8px; font-weight: 780; letter-spacing: .8px; }
+.vocab-list-tamil strong { color: var(--ink); font-size: 13px; font-weight: 720; line-height: 1.45; }
+.vocab-list-english strong { color: var(--muted); font-size: 12px; font-weight: 650; line-height: 1.45; }
+.vocab-list-side { display: grid; align-content: start; justify-items: end; gap: 5px; }
+@media (max-width: 640px) {
+  .vocab-list-row { grid-template-columns: 42px 50px minmax(0, 1fr) auto; grid-template-areas: "num thumb copy side" "num thumb actions side"; row-gap: 6px; padding: 9px 10px; }
+  .vocab-list-row .vocabulary-list-number { grid-area: num; align-self: center; }
+  .vocab-list-row .vocab-list-thumb { grid-area: thumb; align-self: center; width: 50px; height: 50px; border-radius: 11px; }
+  .vocab-list-row .vocab-list-copy { grid-area: copy; }
+  .vocab-list-row .vocab-list-side { grid-area: side; }
+  .vocab-list-row .vocabulary-list-actions { grid-area: actions; justify-self: end; }
+  .vocab-list-korean { font-size: 17px; }
+  .vocab-list-side .vocabulary-list-chapter { display: none; }
+}

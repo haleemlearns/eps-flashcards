@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+import { useKoreanSpeech } from "@/components/korean-speech-provider";
 import { ArrowRight, Bookmark, Check, ChevronRight, Filter, Flame, Heart, LayoutGrid, List, Search, Sparkles, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { FlashcardStudy } from "@/components/flashcard-study";
@@ -19,6 +21,14 @@ const collectionOptions: { id: CollectionFilter; label: string; icon: typeof Spa
 
 export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[]; chapters: ChapterSummary[] }) {
   const progress = useLearningProgress();
+  const speech = useKoreanSpeech();
+  const playKorean = (item: VocabularyItem) => {
+    if (!speech.supported) return;
+    const id = `korean-text:${item.korean}`;
+    if (speech.isCurrent(id) && speech.snapshot.status === "speaking") speech.pause();
+    else if (speech.isCurrent(id) && speech.snapshot.status === "paused") speech.resume();
+    else speech.speak(item.korean, { id, label: item.korean });
+  };
   const [query, setQuery] = useState("");
   const [collection, setCollection] = useState<CollectionFilter>("all");
   const [chapter, setChapter] = useState("all");
@@ -96,16 +106,25 @@ export function VocabularyExplorer({ items, chapters }: { items: VocabularyItem[
               const difficult = progress.difficultIds.includes(item.id);
               const number = numberById.get(item.id) ?? 0;
               return (
-                <li key={item.id} className={`vocabulary-list-row${learned ? " is-learned" : ""}`}>
+                <li key={item.id} className={`vocabulary-list-row vocab-list-row${learned ? " is-learned" : ""}`}>
                   <span className="vocabulary-list-number" aria-label={`Word number ${number}`}>{number}</span>
-                  <button type="button" className="vocabulary-list-main" onClick={() => setSelectedWord(item)} aria-label={`Open details for ${item.korean}, ${item.englishMeaning}`}>
-                    <span className="vocabulary-list-korean"><strong lang="ko">{item.korean}</strong><span className="vocabulary-list-romaji">{item.romanization}</span></span>
-                    <span className="vocabulary-list-meanings"><strong lang="ta">{item.tamilMeaning}</strong><span>{item.sourceEnglish ?? item.englishMeaning}</span></span>
+                  <button type="button" className="vocab-list-thumb" onClick={() => setSelectedWord(item)} aria-label={`Open details for ${item.korean}, ${item.englishMeaning}`}>
+                    <Image src={item.image} alt="" width={144} height={144} sizes="72px" loading="lazy" />
                   </button>
-                  <span className="vocabulary-list-chapter">Ch {formatChapter(item.chapter)}</span>
-                  {learned ? <span className="vocabulary-list-learned" title="Learned"><Check size={14} /><span className="sr-only">Learned</span></span> : <span />}
+                  <span className="vocab-list-copy">
+                    <span className="vocab-list-category">{item.category}</span>
+                    <button type="button" className="vocab-list-korean" lang="ko" onClick={() => playKorean(item)} aria-label={`Listen to ${item.korean}`} title="Click to listen">{item.korean}</button>
+                    <span className="vocab-list-romaji">{item.romanization}</span>
+                    <button type="button" className="vocab-list-meanings" onClick={() => setSelectedWord(item)} aria-label={`Open details for ${item.korean}, ${item.englishMeaning}`}>
+                      <span className="vocab-list-tamil"><small>தமிழ் · LEARNER SUPPORT</small><strong lang="ta">{item.tamilMeaning}</strong></span>
+                      <span className="vocab-list-english"><small>{item.sourceEnglish ? "TEXTBOOK ENGLISH" : "ENGLISH"}</small><strong>{item.sourceEnglish ?? item.englishMeaning}</strong></span>
+                    </button>
+                  </span>
+                  <span className="vocab-list-side">
+                    <span className="vocabulary-list-chapter">Ch {formatChapter(item.chapter)}</span>
+                    {learned && <span className="vocabulary-list-learned" title="Learned"><Check size={14} /><span className="sr-only">Learned</span></span>}
+                  </span>
                   <span className="vocabulary-list-actions">
-                    <KoreanAudioButton text={item.korean} label={`Listen to ${item.korean}`} size="small" />
                     <button type="button" className={`tile-action ${favorite ? "is-favorite" : ""}`} onClick={() => progress.toggleFavorite(item.id)} aria-label={favorite ? "Remove from favorites" : "Add to favorites"} title={favorite ? "Remove favorite" : "Add favorite"}><Heart size={15} fill={favorite ? "currentColor" : "none"} /></button>
                     <button type="button" className={`tile-action ${difficult ? "is-difficult" : ""}`} onClick={() => progress.toggleDifficult(item.id)} aria-label={difficult ? "Remove from difficult list" : "Mark as difficult"} title={difficult ? "Remove from difficult list" : "Mark difficult"}><Flame size={15} fill={difficult ? "currentColor" : "none"} /></button>
                   </span>
